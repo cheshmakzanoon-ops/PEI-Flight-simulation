@@ -1,0 +1,21 @@
+{
+  "scope": "synthetic Wood Islands-inspired seaward bank shading lab; not PEI map geometry or an in-game camera",
+  "frame": [1080,700],
+  "sun": [-0.59,0.66,0.47],
+  "cameraNearFarM":[0.045,2000],
+  "views": [
+    {"id":"low-westward","eye":[-62,15.5,73],"look":[-10,2.55,-0.1],"fov":39,"roi":[60,275,1020,500]},
+    {"id":"low-eastward","eye":[97,20.5,109],"look":[13,2.08,-0.1],"fov":35,"roi":[60,275,1020,495]},
+    {"id":"close-bank","eye":[-19,5.6,25],"look":[-7,2.08,0],"fov":35,"roi":[45,240,1035,595]}
+  ],
+  "gate": {
+    "minBankContributingPixelsEach":15000,
+    "minPureStrongRGBOver3Each":1500,
+    "maxGeometryTriCount":68000,
+    "sceneDraws":1,
+    "textureCount":0,
+    "resolution": "1080x700 native 1:1 and literal 1:1 crop; actual RGBA8/D24 4x studio framebuffer"
+  },
+  "stockBaseline":"independently authored plain studio sediment on identical geometry and shared lighting, not actual PEI stock",
+  "qualityHold":"Aesthetic HOLD if the coast reads as a painted stripe, plastic/toy cliff or repeating grid. Numerical change is not itself a visual GO."
+}

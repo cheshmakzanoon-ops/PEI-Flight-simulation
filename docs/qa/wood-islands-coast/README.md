@@ -44,3 +44,8 @@ the four individual device sample locations. The first offending curved mask
 cell is not a site survey. A narrowly fenced additive test must conserve
 original water, land and curtain samples; it must not change shoreline
 classification, terrain elevation, roads or player contact.
+
+The separate [original bank material studio](../../../tools/art/wood-islands-bank-study/)
+compares matte sediment, edge relief and moisture in a synthetic rig, not
+in these old terrain or curtain pixels. It cannot fix the measured coverage
+slit or classify the real bank. No renderer imports it.

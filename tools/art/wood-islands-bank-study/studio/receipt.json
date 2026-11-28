@@ -1,0 +1,555 @@
+{
+  "scope": "synthetic Wood Islands-inspired seaward bank shading lab; not PEI map geometry or an in-game camera",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "nativeFramebuffer": {
+    "size": [
+      1080,
+      700
+    ],
+    "RGBA": 8,
+    "depthBits": 24,
+    "samples": 4
+  },
+  "three": "187",
+  "sceneIndexedDraws": 1,
+  "sceneTriangles": 63638,
+  "vertices": 34455,
+  "boundAttributeBytes": 1518843,
+  "samplers": 0,
+  "shaderSHA": {
+    "vertex": "ad19d6b50c5553957e679930832af0570486553b14f52c969931e704c796366d",
+    "fragment": "939e237a7340ad403a7bf50a3693cd3ad29ceeb5222adbdcf5ba77a74473fb91"
+  },
+  "planSHA": "f357b01632548bda305c56d2977f85adc1b37ca1585fd6e727128a7cd3468feb",
+  "views": [
+    {
+      "view": {
+        "id": "low-westward",
+        "eye": [
+          -62,
+          15.5,
+          73
+        ],
+        "look": [
+          -10,
+          2.55,
+          -0.1
+        ],
+        "fov": 39,
+        "roi": [
+          60,
+          275,
+          1020,
+          500
+        ],
+        "matrix": [
+          [
+            0.8148617197096056,
+            0.08281854707433207,
+            -0.5737085200800149,
+            0,
+            -1.3877787807814457e-17,
+            0.9897406706576559,
+            0.14287548721223436,
+            0,
+            0.5796553956894598,
+            -0.11642376521410908,
+            0.8065017849586359,
+            0,
+            8.20658273666498,
+            -1.7072956159551151,
+            -96.65912859873097,
+            1
+          ],
+          [
+            1.8303139073338524,
+            0,
+            0,
+            0,
+            0,
+            2.8239128856008007,
+            0,
+            0,
+            0,
+            0,
+            -1.0000450010125228,
+            -1,
+            0,
+            0,
+            -0.09000202504556352,
+            0
+          ]
+        ],
+        "phaseProjection": [
+          1.8303139073338524,
+          0,
+          0,
+          0,
+          0,
+          2.8239128856008007,
+          0,
+          0,
+          0.0004629629629629262,
+          -0.0007142857142856577,
+          -1.0000450010125228,
+          -1,
+          0,
+          0,
+          -0.09000202504556352,
+          0
+        ],
+        "rangeM": 90.63836108403548
+      },
+      "renderSecPlainReadEnd": 0.4563,
+      "renderSecGain1ReadEnd": 0.0651,
+      "bankAny": 33246,
+      "bankPure": 31691,
+      "bankPureStrongRGBOver3": 31219,
+      "bankBounds": [
+        0,
+        287,
+        1080,
+        441
+      ],
+      "pureExteriorRGBMax": 0,
+      "skyContributorsBetweenFirstAndLastPureBankPerColumn": 0,
+      "alphaOpaqueExact": true,
+      "neutralRestoreExact": true,
+      "activeRepeatExact": true,
+      "allDepthRoleRastersExact": true,
+      "protectedRoles": {
+        "sky": {
+          "pure": 216390,
+          "any": 217181
+        },
+        "sea": {
+          "pure": 344981,
+          "any": 346174
+        },
+        "beach": {
+          "pure": 6078,
+          "any": 7645
+        },
+        "turf": {
+          "pure": 153500,
+          "any": 155114
+        }
+      },
+      "relativeToeDryContrast": {
+        "toe": {
+          "purePixels": 1556,
+          "candidateMedianLinearY": 0.092579
+        },
+        "dryInterior": {
+          "purePixels": 13430,
+          "candidateMedianLinearY": 0.174504
+        },
+        "scope": "fixed synthetic height below/above dry measurement masks, not real tide observations"
+      },
+      "bankPureLumaBeforeP10_50_90_99": [
+        0.069807,
+        0.148609,
+        0.222111,
+        0.244558
+      ],
+      "bankPureLumaAfterP10_50_90_99": [
+        0.068231,
+        0.157138,
+        0.227498,
+        0.265933
+      ],
+      "bankPureSignedLinearLumaChangeP10_50_90_99": [
+        -0.029811,
+        -0.000525,
+        0.046619,
+        0.102752
+      ],
+      "quarterPixel": {
+        "bothPure": 31379,
+        "RMSLinearDifferenceOfDeltas": 0.0058459,
+        "scope": "camera jitter only; still not moving-flight or real timing"
+      },
+      "files": [
+        {
+          "name": "low-westward-before.webp",
+          "sha256": "1973aa8a4480e996bb34a00fe7b6d3b6002b74f6836a232290771d9d50531b10"
+        },
+        {
+          "name": "low-westward-after.webp",
+          "sha256": "f0887c15e486cd96ab3b157383a89732295ca10d2214027946d5f6bb6721cce9"
+        },
+        {
+          "name": "low-westward-bank-role.png",
+          "sha256": "f7f81ab7fef62965fc4a541d23ef2667ec5bca89baae8616f0cadb2ec704bb27"
+        },
+        {
+          "name": "low-westward-1x.webp",
+          "sha256": "9382436e8cfe6edfff7a2fc7c44008ebba0eb0693addb755c8dda798812f2e66"
+        },
+        {
+          "name": "low-westward-toe-role.png",
+          "sha256": "7b793b653944404e6083cbd10c4f43275ae4f81e5797de64c63425e8c8aa3a82"
+        },
+        {
+          "name": "low-westward-dry-role.png",
+          "sha256": "f625201030426b397a2b5bf4ff3478003be2458d0e5a0532c3e313b8fa309c73"
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "low-eastward",
+        "eye": [
+          97,
+          20.5,
+          109
+        ],
+        "look": [
+          13,
+          2.08,
+          -0.1
+        ],
+        "fov": 35,
+        "roi": [
+          60,
+          275,
+          1020,
+          495
+        ],
+        "matrix": [
+          [
+            0.7923539248118385,
+            -0.08089208444201228,
+            0.6046748948897267,
+            0,
+            -1.3877787807814457e-17,
+            0.9911700916705876,
+            0.13259656623653293,
+            0,
+            -0.6100616836314797,
+            -0.10506340967408974,
+            0.7853575122912997,
+            0,
+            -10.361607190917061,
+            -1.0205430338960697,
+            -146.97566325190408,
+            1
+          ],
+          [
+            2.055663297828008,
+            0,
+            0,
+            0,
+            0,
+            3.171594802363213,
+            0,
+            0,
+            0,
+            0,
+            -1.0000450010125228,
+            -1,
+            0,
+            0,
+            -0.09000202504556352,
+            0
+          ]
+        ],
+        "phaseProjection": [
+          2.055663297828008,
+          0,
+          0,
+          0,
+          0,
+          3.171594802363213,
+          0,
+          0,
+          0.00046296296296296466,
+          -0.0007142857142857169,
+          -1.0000450010125228,
+          -1,
+          0,
+          0,
+          -0.09000202504556352,
+          0
+        ],
+        "rangeM": 138.91762451179477
+      },
+      "renderSecPlainReadEnd": 0.0472,
+      "renderSecGain1ReadEnd": 0.047,
+      "bankAny": 27021,
+      "bankPure": 25346,
+      "bankPureStrongRGBOver3": 24738,
+      "bankBounds": [
+        0,
+        290,
+        1080,
+        424
+      ],
+      "pureExteriorRGBMax": 0,
+      "skyContributorsBetweenFirstAndLastPureBankPerColumn": 0,
+      "alphaOpaqueExact": true,
+      "neutralRestoreExact": true,
+      "activeRepeatExact": true,
+      "allDepthRoleRastersExact": true,
+      "protectedRoles": {
+        "sky": {
+          "pure": 219301,
+          "any": 220094
+        },
+        "sea": {
+          "pure": 359447,
+          "any": 360790
+        },
+        "beach": {
+          "pure": 4314,
+          "any": 6009
+        },
+        "turf": {
+          "pure": 144029,
+          "any": 145652
+        }
+      },
+      "relativeToeDryContrast": {
+        "toe": {
+          "purePixels": 1010,
+          "candidateMedianLinearY": 0.103706
+        },
+        "dryInterior": {
+          "purePixels": 12339,
+          "candidateMedianLinearY": 0.173085
+        },
+        "scope": "fixed synthetic height below/above dry measurement masks, not real tide observations"
+      },
+      "bankPureLumaBeforeP10_50_90_99": [
+        0.084324,
+        0.158936,
+        0.228468,
+        0.250418
+      ],
+      "bankPureLumaAfterP10_50_90_99": [
+        0.080342,
+        0.159748,
+        0.230412,
+        0.265668
+      ],
+      "bankPureSignedLinearLumaChangeP10_50_90_99": [
+        -0.030955,
+        -0.003802,
+        0.037337,
+        0.082213
+      ],
+      "quarterPixel": {
+        "bothPure": 25108,
+        "RMSLinearDifferenceOfDeltas": 0.0056178,
+        "scope": "camera jitter only; still not moving-flight or real timing"
+      },
+      "files": [
+        {
+          "name": "low-eastward-before.webp",
+          "sha256": "14e62c818f736ea5d09524756e9f4bd1b22cdf26455cd48f16ee5ce7d3cf2fff"
+        },
+        {
+          "name": "low-eastward-after.webp",
+          "sha256": "e399e85f9498aa439dc4bae00bdea5b242a350158adc58aa5f2cdab5fba48538"
+        },
+        {
+          "name": "low-eastward-bank-role.png",
+          "sha256": "00093e29b143e42064a8b1ccf87840bf06ce65403b2e1deaf7d38aa7bab75c03"
+        },
+        {
+          "name": "low-eastward-1x.webp",
+          "sha256": "8e67cf6248630a03c8685b867a23283a906cf33c079fe6a793a08ecf8ad88593"
+        },
+        {
+          "name": "low-eastward-toe-role.png",
+          "sha256": "9c82414c4bb1d9b9edee1e1932f84a10a3b751c63e41b2c007912329756d6bc7"
+        },
+        {
+          "name": "low-eastward-dry-role.png",
+          "sha256": "17967fae1312a3dd9b718190151fa00c80eede020bf38d33c2b4c52e62da8395"
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "close-bank",
+        "eye": [
+          -19,
+          5.6,
+          25
+        ],
+        "look": [
+          -7,
+          2.08,
+          0
+        ],
+        "fov": 35,
+        "roi": [
+          45,
+          240,
+          1035,
+          595
+        ],
+        "matrix": [
+          [
+            0.9015230574682734,
+            0.0544912416548984,
+            -0.42928647944695786,
+            0,
+            -1.3877787807814457e-17,
+            0.9920398871358164,
+            0.1259240339711076,
+            0,
+            0.43273106758477126,
+            -0.11352342011437166,
+            0.8943468321811622,
+            0,
+            6.310661402277914,
+            -1.6820042736582097,
+            -31.220288504259457,
+            1
+          ],
+          [
+            2.055663297828008,
+            0,
+            0,
+            0,
+            0,
+            3.171594802363213,
+            0,
+            0,
+            0,
+            0,
+            -1.0000450010125228,
+            -1,
+            0,
+            0,
+            -0.09000202504556352,
+            0
+          ]
+        ],
+        "phaseProjection": [
+          2.055663297828008,
+          0,
+          0,
+          0,
+          0,
+          3.171594802363213,
+          0,
+          0,
+          0.00046296296296296466,
+          -0.0007142857142857169,
+          -1.0000450010125228,
+          -1,
+          0,
+          0,
+          -0.09000202504556352,
+          0
+        ],
+        "rangeM": 27.953361157470848
+      },
+      "renderSecPlainReadEnd": 0.1104,
+      "renderSecGain1ReadEnd": 0.0478,
+      "bankAny": 119542,
+      "bankPure": 118039,
+      "bankPureStrongRGBOver3": 116990,
+      "bankBounds": [
+        0,
+        271,
+        1080,
+        459
+      ],
+      "pureExteriorRGBMax": 0,
+      "skyContributorsBetweenFirstAndLastPureBankPerColumn": 0,
+      "alphaOpaqueExact": true,
+      "neutralRestoreExact": true,
+      "activeRepeatExact": true,
+      "allDepthRoleRastersExact": true,
+      "protectedRoles": {
+        "sky": {
+          "pure": 184721,
+          "any": 185544
+        },
+        "sea": {
+          "pure": 262352,
+          "any": 263178
+        },
+        "beach": {
+          "pure": 34839,
+          "any": 36377
+        },
+        "turf": {
+          "pure": 152897,
+          "any": 154511
+        }
+      },
+      "relativeToeDryContrast": {
+        "toe": {
+          "purePixels": 6173,
+          "candidateMedianLinearY": 0.053262
+        },
+        "dryInterior": {
+          "purePixels": 53202,
+          "candidateMedianLinearY": 0.137995
+        },
+        "scope": "fixed synthetic height below/above dry measurement masks, not real tide observations"
+      },
+      "bankPureLumaBeforeP10_50_90_99": [
+        0.045272,
+        0.119899,
+        0.202464,
+        0.228385
+      ],
+      "bankPureLumaAfterP10_50_90_99": [
+        0.044303,
+        0.124405,
+        0.199307,
+        0.247433
+      ],
+      "bankPureSignedLinearLumaChangeP10_50_90_99": [
+        -0.038613,
+        -0.001686,
+        0.045773,
+        0.089684
+      ],
+      "quarterPixel": {
+        "bothPure": 117671,
+        "RMSLinearDifferenceOfDeltas": 0.0045641,
+        "scope": "camera jitter only; still not moving-flight or real timing"
+      },
+      "files": [
+        {
+          "name": "close-bank-before.webp",
+          "sha256": "6c8d27de5ebe761bde87b42e6c57338be96770d446fb136a55208d81ed779df8"
+        },
+        {
+          "name": "close-bank-after.webp",
+          "sha256": "78f49fe28455b5d49231270bf8fea7690f0fe74a74f6b44a8baefa72dfd6d0a0"
+        },
+        {
+          "name": "close-bank-bank-role.png",
+          "sha256": "6377a3543de666defb8c206d2eee273d304eb6a8f20186cfc5e2ad8049806c3f"
+        },
+        {
+          "name": "close-bank-1x.webp",
+          "sha256": "8a7c811f32836128c51219733ae8dc6f41dcb048b256fd4482216cba04b1b87a"
+        },
+        {
+          "name": "close-bank-toe-role.png",
+          "sha256": "d15a438f43d2a3c9650693733a9433569e6c6f6bda30f190913c6bcaf6cb7a41"
+        },
+        {
+          "name": "close-bank-dry-role.png",
+          "sha256": "8b4206fb63a741f31aa901d21402cf36be3a483b75e0a0f9762dd3502f9c71a5"
+        }
+      ]
+    }
+  ],
+  "actualSubmissionDigests": {
+    "position": "3709dfb6d98c44d7b5c1f768ea5ee4af7d927078cc0b30157f86d02f7e4a8b08",
+    "normal": "f1d5ef84b33f0d5a11fc01224a3bd8e1375d7ef3907ce6456112f3403e788657",
+    "bankRole": "dddd21671bccdab26dd2c3271caf6e5ab08f96627ec982ac13f4ed061cb33c27",
+    "bankLocal": "df58de57c48c3c5bb72b552cddb410b2a1ed483723af3315a1907d3af3d2d0a6",
+    "triIndex": "33b8fd06e65b4f405e5a3e2cbf7d0d0c5c43c1b54db2d8d29b291849dd8cb611"
+  }
+}
