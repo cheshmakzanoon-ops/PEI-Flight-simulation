@@ -1,0 +1,111 @@
+{
+  "status": "PASS original submitted geometry/source address and physical comparison only. HOLD placement.",
+  "receiptSHA256": "fad3fe2c67d5aeaf5d83d8c0f7e76f3b0483f3cf1a5c266f2358fc6fffb2d993",
+  "nativeBundleSHA256": "1ebaeb4486545c5a5f131bc605eade3d23f8eb79b022b21c8ce97ebff2672f84",
+  "profile": {
+    "Three": "r187",
+    "viewport": [
+      1200,
+      760
+    ],
+    "travelM": [
+      9.520858319804068,
+      294.1932424162559
+    ],
+    "newSceneryDraws": 0,
+    "parkingAndRoadUseAlphaToCoverage": true,
+    "visibilityEvaluated": false
+  },
+  "byOwner": {
+    "road": {
+      "nativeVertices": 12990,
+      "pointCentres": {
+        "west": 5,
+        "south": 0,
+        "north": 12,
+        "east": 4
+      },
+      "wholeOneMetreCells": {
+        "west": 5,
+        "north": 13,
+        "east": 5
+      },
+      "conservativeFlagsOutsideActualTriangles": [
+        2,
+        8,
+        30,
+        38,
+        42,
+        47,
+        50,
+        51,
+        55,
+        61,
+        64
+      ],
+      "planClearance": [
+        {
+          "sourceRow": "2822",
+          "piece": 38,
+          "minimumM": 0.1392519167713342,
+          "maximumM": 0.8033048086984877,
+          "areaWeightedMeanM": 0.47037246586919323
+        },
+        {
+          "sourceRow": "2841",
+          "piece": 40,
+          "minimumM": 0.20085190881035686,
+          "maximumM": 0.7901733456022799,
+          "areaWeightedMeanM": 0.4599571009592241
+        }
+      ]
+    },
+    "parking": {
+      "nativeVertices": 23268,
+      "pointCentres": {
+        "west": 1,
+        "south": 15,
+        "north": 3,
+        "east": 11
+      },
+      "wholeOneMetreCells": {
+        "west": 1,
+        "south": 16,
+        "north": 4,
+        "east": 11
+      },
+      "conservativeFlagsOutsideActualTriangles": [
+        52
+      ],
+      "planClearance": [
+        {
+          "sourceRow": "way/1573499843",
+          "piece": 7,
+          "minimumM": 0.01699969115203981,
+          "maximumM": 0.039999984760632046,
+          "areaWeightedMeanM": 0.035312796749578906
+        },
+        {
+          "sourceRow": "relation/20414875",
+          "piece": 36,
+          "minimumM": 0.01699949074221152,
+          "maximumM": 0.04000017610596451,
+          "areaWeightedMeanM": 0.03942670857709734
+        },
+        {
+          "sourceRow": "relation/20414875",
+          "piece": 37,
+          "minimumM": 0.016999488321184142,
+          "maximumM": 0.04000003265311092,
+          "areaWeightedMeanM": 0.03919508548475267
+        }
+      ]
+    }
+  },
+  "expectedNumericalSHA256": {
+    "physical-receiver-result.json": "94f2661968360983a573218ce17127de3d855e678aa8cf20b1c4e9abb4c97fc0",
+    "source-span-result.json": "9faec163996fadd729433ff1c42acec64d7dd5e4a25e5c9c1e879d3f1bac9803",
+    "cell-result.json": "c6af3b8a091f18e48e8449ca3b597339684dbab99fc8ac253a23d0126ebb94b9",
+    "clearance-result.json": "2f0252745071088b673214eea77463bcfc2e83e5e89ba346f2f8944454b230f3"
+  }
+}

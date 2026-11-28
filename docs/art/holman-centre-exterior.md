@@ -129,3 +129,9 @@ The west still fails: under the tested slope limit even the best possible
 height adjustments within that footprint cannot pass. Check the western
 road and adjoining parking meshes as actually submitted before expanding
 the trial. Holman is still unmounted.
+
+The [ordinary-flight road and parking replay](../../tools/geodata/holman-native-receivers/)
+now identifies those original draw owners. The western road strip sits
+0.201–0.790 m above stock terrain; the southern parking follows its 17–40 mm
+cap. The existing bare-earth error cannot simply be applied to both. This
+qualifies the old geometry, not a corrected grade or public placement.

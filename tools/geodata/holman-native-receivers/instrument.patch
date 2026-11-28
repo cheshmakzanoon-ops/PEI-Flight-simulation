@@ -1,0 +1,49 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,4 @@
++import {qaHolmanOwners} from './render/qa-holman-stock-owners.ts';
+ import {HANGAR9_ROUTE,hangar9Consent,hangar9StockSearch} from './app/hangar9-preview-option.ts';
+ import {Hangar9Preview} from './render/hangar9-preview.ts';
+ import {EAST_RIM_ROUTE,eastRimConsent,eastRimStockSearch} from './app/east-roof-rim-option.ts';
+@@ -1184,7 +1185,11 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const drawWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const stockDrawWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const holmanStaged=Reflect.get(window,'__holmanStockCapture')==='record-submitted-receivers'?
++   qaHolmanOwners(renderer,scene,camera,()=>({site:SITES[activeSite]?.id,mode:ui.mode,flight:f,view}),
++                    ()=>({road:roads?.qaHolmanRoad(),parking:parking?.qaHolmanParking()})):undefined;
++ const drawWorld=()=>holmanStaged?holmanStaged(stockDrawWorld):stockDrawWorld();
+  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
+  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
+  renderer.setAnimationLoop((now:number)=>{
+--- a/src/render/roads.ts
++++ b/src/render/roads.ts
+@@ -96,6 +96,12 @@
+     base.customProgramCacheKey()!=='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1')return;
+    return {mesh:m,base:base as THREE.Material};
+   }
++  qaHolmanRoad(){
++   const t=this.tiles.get('-10,2'),m=this.visible.get('-10,2');
++   if(this.sourceGeometrySha256!=='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'||!t||!m||
++      m.parent!==this.root||!this.root.visible||!m.visible||m.material!==this.tileMaterial(t)||m.position.x!==-47500||m.position.z!==12500)return;
++   return m;
++  }
+   get pavementStatus(){return this.pavement.state;}
+   bordenStockRoads(){
+    if(this.seat)return;
+--- a/src/render/parking-surfaces.ts
++++ b/src/render/parking-surfaces.ts
+@@ -181,5 +181,11 @@
+   if(live.mesh.visible)seatParking(live.model,live.data,(x,z)=>w.visualGroundHeight(x,z));
+   live.stamp=stamp;
+  }
++ qaHolmanParking(){
++  const row=this.active.get('-45,11');
++  if(!row||!this.group.visible||!row.mesh.visible||row.mesh.parent!==this.group||row.mesh.material!==this.material||
++     row.model.geometry!==row.mesh.geometry||row.mesh.position.x!==row.data.ox||row.mesh.position.z!==row.data.oz)return;
++  return row.mesh;
++ }
+  get state(){return {id:MAPPED_PARKING.id,tiles:this.active.size,pending:this.todo.length,visible:this.group.visible};}
+ }
