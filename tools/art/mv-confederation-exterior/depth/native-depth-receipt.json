@@ -1,0 +1,29 @@
+{
+  "scope": "Detached real EGL opaque arbitration, no shore, actual route or mount approval.",
+  "samples": 4,
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "sharedCoverage": 6143,
+  "exactFullSharedPixels": 5743,
+  "foregroundAndBackgroundSubmissionOrdersExact": true,
+  "wrongConventionalPixelsThatDiffer": 6143,
+  "shaders": {
+    "conventional": [
+      "8a1876a23c0f5017c6d6b36e516f626557f2fb84b2c157814ae0548ca34e8923",
+      "2ed53d4698b3d5bc28c3ccf411f89122bb6cac64c3ca1ea327ccb1a2aa84468a"
+    ],
+    "sharedLog": [
+      "74d4e4a06aba19d777893aff1c953ed3969b9f82a9c4d65a371a521eeff53495",
+      "d2150e0255d4dabc1b0b92f1a8cedc5d0b716127a08568214628c9761d9dd82d"
+    ],
+    "stockDepthOccluder": [
+      "fcbeb1501c323f28867a41aefa1a3e3b3f7e6e45e8712864422778d38881d652",
+      "28228934a95a212dbbc705d1478bf1156b1405f2da432f58c4409eedb2e883fa"
+    ]
+  },
+  "imagesRGBA": [
+    "bf0a121987174a8d35c1f120060c0f51a30d8226abd61f4945e75f5b27b8976c",
+    "eb7c67033b9e65efb548d57d1bce0dc2c402cc8f939f106de9bd4ff6ae28620a",
+    "c1a4bd0351f4509385d5d6284841b4f4853e2ac1c6708caf93a3eb4c96c12da8",
+    "eb7c67033b9e65efb548d57d1bce0dc2c402cc8f939f106de9bd4ff6ae28620a"
+  ]
+}

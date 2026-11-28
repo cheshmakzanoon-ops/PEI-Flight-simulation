@@ -20,6 +20,10 @@ At the **same 84.23 m local camera**, the alternate study raises the original ki
 - The studio adds an authored sea and a separate four-sample mirrored pass of the same subject sign-clipped at the studio plane; its framebuffer texture is generated at runtime by the **studio capture only**. No added in-game water or reflection cost is implied. Mirrors never change fully owned opaque ship pixels in these captures. Proxy self-shadowing and patterned water illustrate depth, not any surveyed Northumberland Strait conditions, current tide, next schedule or real wake.
 - No accepted placement evidence. A live version needs an explicit safe wet footprint/clearance and protected navigation and shoreline geometry; a true route/camera and tests of real ocean, foreground, reflection, and performance. The [2026 terminal work notice](https://www.canada.ca/en/transport-canada/news/2026/10/government-of-canada-invests-73-million-in-new-infrastructure-at-peis-wood-islands-ferry-terminal-to-support-safe-ferry-service.html) is another reason not to mount against an assumed current wharf. No terrain, physics or app behavior is changed.
 
+The separate [depth compatibility test](depth/) shows why the detached
+material cannot be imported directly into the current game's water scene.
+Its adapter is verified only in an opaque native workbench, never mounted.
+
 ## Reproduce
 
 Use `makeConfederationDetached()` for the closed exterior. The separate exact option `{studyPose:'static-raised-negative-end'}` returns the nonanimated inspection alternative. The returned local-metre mesh has no parent; use its `dispose()` when done. It does not add a water plane. For a Linux capture: Node 24, Three 0.187 with project deps, TypeScript 5.9, Mesa EGL/GLES unit, Python 3, NumPy, Pillow.
