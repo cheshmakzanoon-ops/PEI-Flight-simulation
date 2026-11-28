@@ -65,3 +65,8 @@ dated source window:
 ```sh
 python3 assess-relief-limit.py /path/to/ordinary/native-paired /path/to/dated-window
 ```
+
+The [measured terrain geometry workbench](../../../../tools/art/wood-islands-measured-bank/)
+renders the respective shapes in Three.js with the same neutral finish
+and the original flight camera. It is a detached visual check, not
+an installation or permission to change the old wet/dry classifier.

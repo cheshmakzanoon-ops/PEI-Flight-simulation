@@ -1,0 +1,78 @@
+{
+  "scope": "Detached Three.js geometry comparison, not a live or present-day coastline replacement. The original recorded camera is reused with a neutral material and only a small crop, not the original scene shader or optics.",
+  "fixtureManifest": "8705f18d5797690da9059bf42e04c1361a158e6aa4d79b785548494e7ff16afb",
+  "errors": [],
+  "external": [],
+  "windows": [
+    {
+      "view": "literal",
+      "crop": [
+        0,
+        430,
+        796,
+        760
+      ],
+      "registeredOldRestoration": true,
+      "images": {
+        "old": {
+          "calls": 3,
+          "triangles": 25536,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "datedLand": 94302
+          },
+          "path": "old-literal.png",
+          "sha256": "5c6e8a691e3d2d623bfaa4cfc328b2d5f0d4c416bcc76bec9295b1c905e994d8"
+        },
+        "dated": {
+          "calls": 2,
+          "triangles": 94304,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "datedLand": 94302
+          },
+          "path": "dated-literal.png",
+          "sha256": "d80993d13068c879b8460e6dc40c09bde10b0add6eeacbf213351ee3052d9d8e"
+        }
+      },
+      "colorDelta": 162013
+    },
+    {
+      "view": "oblique",
+      "crop": [
+        1,
+        62,
+        1200,
+        604
+      ],
+      "registeredOldRestoration": true,
+      "images": {
+        "old": {
+          "calls": 3,
+          "triangles": 25536,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "datedLand": 94302
+          },
+          "path": "old-oblique.png",
+          "sha256": "4d946013374b79d4f8dedc12907b1a69a8c14042d42bdce744db052e3b140d28"
+        },
+        "dated": {
+          "calls": 2,
+          "triangles": 94304,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "datedLand": 94302
+          },
+          "path": "dated-oblique.png",
+          "sha256": "12493532dc2a369143a817ba876dcdf5ff7f489c7b64f3f9d0e66367fde5dc69"
+        }
+      },
+      "colorDelta": 336602
+    }
+  ]
+}
