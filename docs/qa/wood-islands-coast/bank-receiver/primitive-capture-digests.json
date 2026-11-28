@@ -1,0 +1,129 @@
+{
+  "compiledQAGraph": "e6430faeeecf87e606c0bebfa3d8bd5694de637175f332c9dcf84e8dbd3a26df",
+  "prelockedSourceAndCapture": "b1afd72ac8b39ae8c7a0fc1bb0c804e2e9a5f59743c35fab2fb48d4a080589ff",
+  "prelockedIDPlan": "0d2c8ec3ba276b797f8e71c3f97d54df20f0aff813d055b60eaec369d6e11352",
+  "preexistingQ2Profile": "a0f33c122d180e2d93194227b8e344d988d53cc2987db4b186dccb4d818c7a72",
+  "rawAllStagesSHA256": "cc1009535cc6a7ef1306d7f81e58ee2057533219917208d6cf19b2064b6fb2f4",
+  "rawAllStagesBytes": 793705,
+  "originalProgramPath": {
+    "35633": {
+      "file": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d.linked.glsl",
+      "sha256": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+      "bytes": 4908
+    },
+    "35632": {
+      "file": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a.linked.glsl",
+      "sha256": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+      "bytes": 12132
+    }
+  },
+  "actualOldNativeGeometry": {
+    "file": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107.typed",
+    "sha256": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+    "bytes": 16056
+  },
+  "actualOldUV": {
+    "file": "8ecfbc50d734ea0d66c8bac336cb4844e4892f080db44dc718a759cbbf59fbd6.typed",
+    "sha256": "8ecfbc50d734ea0d66c8bac336cb4844e4892f080db44dc718a759cbbf59fbd6",
+    "bytes": 10704
+  },
+  "literalSourcePasses": {
+    "original": {
+      "file": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4.png",
+      "sha256": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4",
+      "bytes": 1172768
+    },
+    "curtainA": {
+      "file": "088b8883ccd989051280cee7086e21b8d5dfdebf26c8d0907e22d28b14cf4f67.png",
+      "sha256": "088b8883ccd989051280cee7086e21b8d5dfdebf26c8d0907e22d28b14cf4f67",
+      "bytes": 1161590
+    },
+    "curtainB": {
+      "file": "735cd5816c4d69775fa992c562cf9c7ff8756087fcec38fb3cfeb74925271fe7.png",
+      "sha256": "735cd5816c4d69775fa992c562cf9c7ff8756087fcec38fb3cfeb74925271fe7",
+      "bytes": 1161486
+    },
+    "quad200A": {
+      "file": "d90946ffee8f1a1dcc674f84adf667157616f225b0ccee52f3f8bf527240375a.png",
+      "sha256": "d90946ffee8f1a1dcc674f84adf667157616f225b0ccee52f3f8bf527240375a",
+      "bytes": 1170417
+    },
+    "quad200B": {
+      "file": "9d8304c7507f06cb1a33e6f07295e2d742c2b1b858afb199ea258b7710edfc7e.png",
+      "sha256": "9d8304c7507f06cb1a33e6f07295e2d742c2b1b858afb199ea258b7710edfc7e",
+      "bytes": 1170452
+    },
+    "quad201A": {
+      "file": "c1b3a0d959bcd7a56bb328a319e6db9d6c64204bcd4c06931a19ff49ea90dc6c.png",
+      "sha256": "c1b3a0d959bcd7a56bb328a319e6db9d6c64204bcd4c06931a19ff49ea90dc6c",
+      "bytes": 1172559
+    },
+    "quad201B": {
+      "file": "2dac853c50e9be2a15a619604cd63153c57798d2f98a60596a5cbbce2589445c.png",
+      "sha256": "2dac853c50e9be2a15a619604cd63153c57798d2f98a60596a5cbbce2589445c",
+      "bytes": 1172516
+    },
+    "quad202A": {
+      "file": "c29acd535f18d35d04d0135cf9706f930e998a2eb6094454975b74ced9585960.png",
+      "sha256": "c29acd535f18d35d04d0135cf9706f930e998a2eb6094454975b74ced9585960",
+      "bytes": 1164244
+    },
+    "quad202B": {
+      "file": "1472fc0d7f05915c9c21cfb1b2349e61117b985fbf934ebf128b74434c1bd9b6.png",
+      "sha256": "1472fc0d7f05915c9c21cfb1b2349e61117b985fbf934ebf128b74434c1bd9b6",
+      "bytes": 1164178
+    },
+    "quadotherA": {
+      "file": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4.png",
+      "sha256": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4",
+      "bytes": 1172768
+    },
+    "quadotherB": {
+      "file": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4.png",
+      "sha256": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4",
+      "bytes": 1172768
+    },
+    "restore": {
+      "file": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4.png",
+      "sha256": "e1ebee6f51b0b667c9458a41f90b2cce9826a02a8749ffe7cbf60de538deb5c4",
+      "bytes": 1172768
+    }
+  },
+  "negativeControls": [
+    {
+      "travelM": 329.63599312766115,
+      "unmarkedOnEqualsOff": true,
+      "allInputsExactOriginal": false,
+      "oldCurtainMarkersEqualsOld": true
+    },
+    {
+      "travelM": 643.7849072812024,
+      "unmarkedOnEqualsOff": true,
+      "allInputsExactOriginal": true,
+      "oldCurtainMarkersEqualsOld": true
+    }
+  ],
+  "externalOrPageErrors": [],
+  "localAssets": [
+    {
+      "name": "cover.bin.gz",
+      "HTTP": 200,
+      "range": null
+    },
+    {
+      "name": "height.bin.gz",
+      "HTTP": 200,
+      "range": null
+    },
+    {
+      "name": "tiles.pack",
+      "HTTP": 206,
+      "range": "bytes 1392869-1409464/3844984"
+    },
+    {
+      "name": "tiles.pack",
+      "HTTP": 206,
+      "range": "bytes 1409465-1432749/3844984"
+    }
+  ]
+}

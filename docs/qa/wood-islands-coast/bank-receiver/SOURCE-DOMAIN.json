@@ -1,0 +1,922 @@
+{
+  "status": "SOURCE-DOMAIN CANDIDATES ONLY; NO RENDER, GEOGRAPHY CHANGE OR ADOPTION",
+  "rule": {
+    "scope": "Potential historical bare-earth dry-slope receiver in three candidate literal old curtain segments. Classify only the shipped 2021 atlas old wet/dry support, not a real coastline, tide, current substrate or a runtime scene.",
+    "quads": [
+      200,
+      201,
+      202
+    ],
+    "f32ReceiverP": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+    "coverDecodedSha256": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "candidateParallelOffsetsM": [
+      -16,
+      -8,
+      -4,
+      0,
+      2,
+      4,
+      6,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "innerMetricBandsM": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        16,
+        20
+      ]
+    ],
+    "segmentStations": [
+      0.05,
+      0.95,
+      19
+    ],
+    "signedGuard": 2.0,
+    "decision": "A candidate source half-strip passes conservatively only if guaranteed minimum bilinear metric on the entire horizontal Cartesian envelope of each proposed tile is >=+2 coordinate units AND all four official 2020 height taps are valid throughout. Unknown/ambiguous border stock, no fill or submerged-by-datum inference. Pixel classification still must be directly held on a real renderer.",
+    "physicalControls": "Qualified historical DTM registration and tide are separate. Exact stock heights, land/water/old curtain/vegetation/buildings and all depth/pixel roles must be verified before any production replacement."
+  },
+  "schema": 1,
+  "coverSHA256": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+  "oldGPUPrograms": {
+    "ground": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+    "water": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb"
+  },
+  "trueDatumInputs": {
+    "dtm": "f8cfb7f221a2b5465cfd427d9c9f4643ca969eee60214c845e57551ef85a96b8",
+    "dsm": "e2a856feb8af922bcc8a8409e263c7bff4650a2ea827fc526f6827c8eb7cdbe9"
+  },
+  "geometry": "1-m source pixel-centre quads inside each 5\u201395% along and +4..+20m landward mask. All four final Float32 XZ corners prove membership of convex strip; split each conservative axis-aligned envelope at atlas knots for whole-domain old bilinear bound. Require 4x4 surrounding official DTM and DSM taps all valid. No magic absolute-zero wet test.",
+  "cellAddressEncoding": "sha256 per listed sorted row-major native-window (uint16 little-endian row,column) addresses. Cells cannot be double-admitted across the 3 segments.",
+  "candidateBinary": {
+    "format": "WDD1 followed by u16LE version=1, u16LE stride=6, u32LE row count, then row,column,sourceQuad as three u16LE values; diagnostic only, not a mesh.",
+    "sha256": "731d1ce643dca739e8ed104e83e439f468a5c5885f8a5a0daebd8eb8db9c0920",
+    "bytes": 11478
+  },
+  "priorNonOverlapHold": {
+    "initialDecision": "HOLD due to proposed dry native cell receiving multiple old primitive claims; no mesh or runtime change. Preserve this full failure when making the stricter non-overlapping test.",
+    "overlapBeforeAnyAdoption": 17,
+    "duplicateSourceQuads": [
+      [
+        201,
+        202
+      ]
+    ],
+    "firstOverlappingNativeRowsCols": [
+      [
+        82,
+        170
+      ],
+      [
+        82,
+        171
+      ],
+      [
+        83,
+        169
+      ],
+      [
+        83,
+        170
+      ],
+      [
+        83,
+        171
+      ],
+      [
+        83,
+        172
+      ],
+      [
+        84,
+        169
+      ],
+      [
+        84,
+        170
+      ],
+      [
+        84,
+        171
+      ],
+      [
+        84,
+        172
+      ],
+      [
+        85,
+        170
+      ],
+      [
+        85,
+        171
+      ]
+    ],
+    "rawQ2SHA256": "30e4322aec7c56cbf44b4ed7c808de0236c703dde14125a11e69a07f23f1c10d"
+  },
+  "addendumSHA256": "e41857a331ca3c7bf2889d6ee00b803597465c8f5473a21d072a9d92bba7b16b",
+  "acceptedDistinctCells": 1911,
+  "byQuad": [
+    {
+      "oldSourceQuad": 200,
+      "wholeLine": {
+        "xz": [
+          [
+            34773.1171875,
+            61207.25390625
+          ],
+          [
+            34820.71875,
+            61207.25390625
+          ]
+        ],
+        "lengthM": 47.6015625
+      },
+      "pointProfiles": [
+        {
+          "landwardOffsetM": -16,
+          "sourceMetric": {
+            "min": -16.199681427438918,
+            "p10": -16.199681427438918,
+            "median": -16.199681427438918,
+            "p90": -16.199681427438918,
+            "max": -16.199681427438918
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -8,
+          "sourceMetric": {
+            "min": -8.099600331639522,
+            "p10": -8.099600331639522,
+            "median": -8.099600331639522,
+            "p90": -8.099600331639522,
+            "max": -8.099600331639522
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -4,
+          "sourceMetric": {
+            "min": -4.0495597837507376,
+            "p10": -4.0495597837507376,
+            "median": -4.0495597837507376,
+            "p90": -4.0495597837507376,
+            "max": -4.0495597837507376
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": 0,
+          "sourceMetric": {
+            "min": 0.0004807641380466521,
+            "p10": 0.0004807641380466521,
+            "median": 0.0004807641380466521,
+            "p90": 0.0004807641380466521,
+            "max": 0.0004807641380466521
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 2,
+          "sourceMetric": {
+            "min": 2.0255010380933527,
+            "p10": 2.0255010380933527,
+            "median": 2.0255010380933527,
+            "p90": 2.0255010380933527,
+            "max": 2.0255010380933527
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 4,
+          "sourceMetric": {
+            "min": 4.050521312048659,
+            "p10": 4.050521312048659,
+            "median": 4.050521312048659,
+            "p90": 4.050521312048659,
+            "max": 4.050521312048659
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 6,
+          "sourceMetric": {
+            "min": 6.075541586003965,
+            "p10": 6.075541586003965,
+            "median": 6.075541586003965,
+            "p90": 6.075541586003965,
+            "max": 6.075541586003965
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 8,
+          "sourceMetric": {
+            "min": 8.100561859937443,
+            "p10": 8.100561859937443,
+            "median": 8.100561859937443,
+            "p90": 8.100561859937443,
+            "max": 8.100561859937443
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 12,
+          "sourceMetric": {
+            "min": 12.150602407848055,
+            "p10": 12.150602407848055,
+            "median": 12.150602407848055,
+            "p90": 12.150602407848055,
+            "max": 12.150602407848055
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 16,
+          "sourceMetric": {
+            "min": 16.200642955758667,
+            "p10": 16.200642955758667,
+            "median": 16.200642955758667,
+            "p90": 16.200642955758667,
+            "max": 16.200642955758667
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 20,
+          "sourceMetric": {
+            "min": 20.25068350364745,
+            "p10": 20.25068350364745,
+            "median": 20.25068350364745,
+            "p90": 20.25068350364745,
+            "max": 20.25068350364745
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 24,
+          "sourceMetric": {
+            "min": 24.300724051558063,
+            "p10": 24.300724051558063,
+            "median": 24.300724051558063,
+            "p90": 24.300724051558063,
+            "max": 24.300724051558063
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        }
+      ],
+      "oldCoverStripAABBChecks": [
+        {
+          "depths": [
+            0,
+            4
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            0.0004807641380466521,
+            4.050521312048659
+          ],
+          "piecesOverStrictGuard": 0,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            4,
+            8
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            4.050521312048659,
+            8.100561859937443
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            8,
+            12
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            8.100561859937443,
+            12.150602407848055
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            12,
+            16
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            12.150602407848055,
+            16.200642955758667
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            16,
+            20
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            16.200642955758667,
+            20.25068350364745
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        }
+      ],
+      "fourCornerNativeDTMCellsEntirelyWithinDesignStrip": 631,
+      "sourceNoDataOrBrokenTapCollar": 0,
+      "strictlyDryAtAllPointsAndAllTapsValidCount": 631,
+      "rejectedByCoverGuardAfterTapTest": 0,
+      "admittedMinimumCoverMargin": 4.101937842453481,
+      "admittedDTMVertexRange": [
+        0.06434597820043564,
+        8.246397972106934
+      ],
+      "retainedCellsWithAtLeastOneNegativeDTMDatumSample": 0,
+      "retainedCellsInNativeWindowSHA256": "09cb1429c0dd8af72e9658b50d5dcb751a7093b0711d1bb88df65bf0312b7c7f",
+      "beforeOverlaps": 631,
+      "withheldMultiplyClaimed": 0
+    },
+    {
+      "oldSourceQuad": 201,
+      "wholeLine": {
+        "xz": [
+          [
+            34820.71875,
+            61207.25390625
+          ],
+          [
+            34868.3203125,
+            61220.421875
+          ]
+        ],
+        "lengthM": 49.38931213777312
+      },
+      "pointProfiles": [
+        {
+          "landwardOffsetM": -16,
+          "sourceMetric": {
+            "min": -16.79884515557285,
+            "p10": -16.686053113699273,
+            "median": -15.890161141318998,
+            "p90": -14.397780246035172,
+            "max": -14.003393424517043
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -8,
+          "sourceMetric": {
+            "min": -8.516345081538361,
+            "p10": -8.503931121059873,
+            "median": -8.274013802731275,
+            "p90": -7.191761870717744,
+            "max": -6.787872543976476
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -4,
+          "sourceMetric": {
+            "min": -4.5917484142587455,
+            "p10": -4.5804601527209,
+            "median": -4.408054044463881,
+            "p90": -3.7737018069678014,
+            "max": -3.4509186221498283
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": 0,
+          "sourceMetric": {
+            "min": -0.8327705650944495,
+            "p10": -0.8244299870070109,
+            "median": -0.6245121665648412,
+            "p90": -0.27107444966572997,
+            "max": -0.1576907256052209
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": 2,
+          "sourceMetric": {
+            "min": 0.9860276938557035,
+            "p10": 0.99787112323163,
+            "median": 1.1650956649446584,
+            "p90": 1.5956422000103998,
+            "max": 1.8778262241341963
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 4,
+          "sourceMetric": {
+            "min": 2.7621195890909007,
+            "p10": 2.7734232138966606,
+            "median": 2.9456859318174793,
+            "p90": 3.5799050211722716,
+            "max": 3.902642116261518
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 6,
+          "sourceMetric": {
+            "min": 4.496404794976456,
+            "p10": 4.505285177686062,
+            "median": 4.700164821911528,
+            "p90": 5.553236336042244,
+            "max": 5.916526502052875
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 8,
+          "sourceMetric": {
+            "min": 6.191365319805072,
+            "p10": 6.203763917047036,
+            "median": 6.433568571544242,
+            "p90": 7.515636144587279,
+            "max": 7.919479381580572
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 12,
+          "sourceMetric": {
+            "min": 9.110206067505146,
+            "p10": 9.461278195538103,
+            "median": 10.001149102005115,
+            "p90": 11.40764124274541,
+            "max": 11.892590621657973
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 16,
+          "sourceMetric": {
+            "min": 11.82484673652408,
+            "p10": 12.660708133057039,
+            "median": 13.525003607223539,
+            "p90": 15.255920315657534,
+            "max": 15.821975836517652
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 20,
+          "sourceMetric": {
+            "min": 14.554062747298133,
+            "p10": 15.774406854605797,
+            "median": 17.00513208719633,
+            "p90": 19.060473363341508,
+            "max": 19.707635026116122
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 24,
+          "sourceMetric": {
+            "min": 17.297854099815993,
+            "p10": 18.816952938405528,
+            "median": 20.441534541951228,
+            "p90": 22.821300385760946,
+            "max": 23.549568190467255
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        }
+      ],
+      "oldCoverStripAABBChecks": [
+        {
+          "depths": [
+            0,
+            4
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            -1.415905150515698,
+            4.360991476978086
+          ],
+          "piecesOverStrictGuard": 0,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            4,
+            8
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            2.203668004207202,
+            8.329254744774232
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            8,
+            12
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            5.657387232679014,
+            12.253791398752071
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            12,
+            16
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            8.883133873290149,
+            16.134601438890456
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            16,
+            20
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            11.60527430617276,
+            19.97168486518933
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        }
+      ],
+      "fourCornerNativeDTMCellsEntirelyWithinDesignStrip": 664,
+      "sourceNoDataOrBrokenTapCollar": 0,
+      "strictlyDryAtAllPointsAndAllTapsValidCount": 647,
+      "rejectedByCoverGuardAfterTapTest": 0,
+      "admittedMinimumCoverMargin": 2.6260254942681627,
+      "admittedDTMVertexRange": [
+        -0.6559498310089111,
+        6.945577621459961
+      ],
+      "retainedCellsWithAtLeastOneNegativeDTMDatumSample": 314,
+      "retainedCellsInNativeWindowSHA256": "987c50e2941ff5b556c770060a6a80ed47f800fa5bf98073f04611d18ac82d51",
+      "beforeOverlaps": 664,
+      "withheldMultiplyClaimed": 17
+    },
+    {
+      "oldSourceQuad": 202,
+      "wholeLine": {
+        "xz": [
+          [
+            34868.3203125,
+            61220.421875
+          ],
+          [
+            34915.921875,
+            61207.25390625
+          ]
+        ],
+        "lengthM": 49.38931213777312
+      },
+      "pointProfiles": [
+        {
+          "landwardOffsetM": -16,
+          "sourceMetric": {
+            "min": -14.292072230322646,
+            "p10": -13.98865609151132,
+            "median": -13.700383399348027,
+            "p90": -13.391212657804004,
+            "max": -13.369859956671064
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -8,
+          "sourceMetric": {
+            "min": -7.040382602344437,
+            "p10": -7.036235219880149,
+            "median": -6.959527212330613,
+            "p90": -6.598663820541037,
+            "max": -6.464005858010381
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": -4,
+          "sourceMetric": {
+            "min": -3.6310821906725153,
+            "p10": -3.627328832482976,
+            "median": -3.5697724369962316,
+            "p90": -3.358240262205868,
+            "max": -3.2506176803208575
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": 0,
+          "sourceMetric": {
+            "min": -0.2769723923008769,
+            "p10": -0.27418280396243516,
+            "median": -0.2076312232130988,
+            "p90": -0.08966832051207806,
+            "max": -0.05180484440654709
+          },
+          "dryVsWetPointCounts": [
+            0,
+            19
+          ]
+        },
+        {
+          "landwardOffsetM": 2,
+          "sourceMetric": {
+            "min": 1.3798444553070226,
+            "p10": 1.3837828694356744,
+            "median": 1.4396120760674194,
+            "p90": 1.5829208834716495,
+            "max": 1.6769540379105479
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 4,
+          "sourceMetric": {
+            "min": 3.0224415077401545,
+            "p10": 3.0262187783283023,
+            "median": 3.083551991570971,
+            "p90": 3.2948769257309207,
+            "max": 3.4024277704859855
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 6,
+          "sourceMetric": {
+            "min": 4.651087337651973,
+            "p10": 4.654038069577689,
+            "median": 4.719085643708354,
+            "p90": 5.003189132567627,
+            "max": 5.124257667611005
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 8,
+          "sourceMetric": {
+            "min": 6.266624940563418,
+            "p10": 6.2707484106567675,
+            "median": 6.347281060731689,
+            "p90": 6.707857503952255,
+            "max": 6.842443729335287
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 12,
+          "sourceMetric": {
+            "min": 9.10718067800957,
+            "p10": 9.45770055359235,
+            "median": 9.63754477462237,
+            "p90": 10.106262740412978,
+            "max": 10.267884346437086
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 16,
+          "sourceMetric": {
+            "min": 11.8440455340629,
+            "p10": 12.625247403174626,
+            "median": 12.913233146770096,
+            "p90": 13.490092635122437,
+            "max": 13.67874962180531
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 20,
+          "sourceMetric": {
+            "min": 14.624636415371754,
+            "p10": 15.736115534972942,
+            "median": 16.17434617716617,
+            "p90": 16.859347188104493,
+            "max": 17.075039555416026
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        },
+        {
+          "landwardOffsetM": 24,
+          "sourceMetric": {
+            "min": 17.448953321917315,
+            "p10": 18.80508720055666,
+            "median": 19.420883865839983,
+            "p90": 20.21402639930809,
+            "max": 20.456754147267873
+          },
+          "dryVsWetPointCounts": [
+            19,
+            0
+          ]
+        }
+      ],
+      "oldCoverStripAABBChecks": [
+        {
+          "depths": [
+            0,
+            4
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            -0.8045676970678528,
+            3.887993691771726
+          ],
+          "piecesOverStrictGuard": 0,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            4,
+            8
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            2.503597017213849,
+            7.311940540707951
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            8,
+            12
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            5.7554387295831475,
+            10.721311851715598
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            12,
+            16
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            8.876529179159206,
+            14.116107624776816
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        },
+        {
+          "depths": [
+            16,
+            20
+          ],
+          "sourceOnlyMetricLowerAndUpperOnWholeAABBs": [
+            11.635478954544055,
+            17.496327859887685
+          ],
+          "piecesOverStrictGuard": 18,
+          "totalPieces": 18
+        }
+      ],
+      "fourCornerNativeDTMCellsEntirelyWithinDesignStrip": 650,
+      "sourceNoDataOrBrokenTapCollar": 0,
+      "strictlyDryAtAllPointsAndAllTapsValidCount": 633,
+      "rejectedByCoverGuardAfterTapTest": 0,
+      "admittedMinimumCoverMargin": 3.074175949790458,
+      "admittedDTMVertexRange": [
+        -0.7162891030311584,
+        5.178497314453125
+      ],
+      "retainedCellsWithAtLeastOneNegativeDTMDatumSample": 397,
+      "retainedCellsInNativeWindowSHA256": "29ed441083fbf54a8f938e8aee80686a55652d4e75bc45e3783edd23e55475c9",
+      "beforeOverlaps": 650,
+      "withheldMultiplyClaimed": 17
+    }
+  ]
+}

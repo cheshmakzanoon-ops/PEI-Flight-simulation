@@ -1,0 +1,66 @@
+{
+  "scope": "Frozen slope-of-displacement cap of .08m per scene metre along each support-grid axis, diagnostic sensitivity .12. Generous ceiling from Manhattan steps times largest actual rounded edge length. Independent best possible improvement at each node, no joint fit or release.",
+  "maxRoundedGridEdgeM": 0.9860863719815889,
+  "byQuad": {
+    "200": {
+      "cells": 599,
+      "sourceNodes": 677,
+      "movableInteriorNodes": 523,
+      "fixedPerimeterNodes": 154,
+      "longestPossibleStepsToImmutable": 8,
+      "stockP90AbsM": 4.281992423651313,
+      "caps": [
+        {
+          "slope": 0.08,
+          "maxMovementM": 0.6310952780682169,
+          "bestIndependentP90AbsM": 4.180733786192119
+        },
+        {
+          "slope": 0.12,
+          "maxMovementM": 0.9466429171023253,
+          "bestIndependentP90AbsM": 4.144181035313221
+        }
+      ]
+    },
+    "201": {
+      "cells": 265,
+      "sourceNodes": 327,
+      "movableInteriorNodes": 205,
+      "fixedPerimeterNodes": 122,
+      "longestPossibleStepsToImmutable": 5,
+      "stockP90AbsM": 4.672444607748536,
+      "caps": [
+        {
+          "slope": 0.08,
+          "maxMovementM": 0.3944345487926355,
+          "bestIndependentP90AbsM": 4.672444607748536
+        },
+        {
+          "slope": 0.12,
+          "maxMovementM": 0.5916518231889533,
+          "bestIndependentP90AbsM": 4.672444607748536
+        }
+      ]
+    },
+    "202": {
+      "cells": 167,
+      "sourceNodes": 227,
+      "movableInteriorNodes": 110,
+      "fixedPerimeterNodes": 117,
+      "longestPossibleStepsToImmutable": 4,
+      "stockP90AbsM": 4.435719781078623,
+      "caps": [
+        {
+          "slope": 0.08,
+          "maxMovementM": 0.31554763903410843,
+          "bestIndependentP90AbsM": 4.414892074788881
+        },
+        {
+          "slope": 0.12,
+          "maxMovementM": 0.47332145855116264,
+          "bestIndependentP90AbsM": 4.406884594183207
+        }
+      ]
+    }
+  }
+}

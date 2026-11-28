@@ -1,0 +1,9 @@
+{
+ "scope":"Potential historical bare-earth dry-slope receiver in three candidate literal old curtain segments. Classify only the shipped 2021 atlas old wet/dry support, not a real coastline, tide, current substrate or a runtime scene.",
+ "quads":[200,201,202], "f32ReceiverP":"3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+ "coverDecodedSha256":"e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+ "candidateParallelOffsetsM":[-16,-8,-4,0,2,4,6,8,12,16,20,24], "innerMetricBandsM":[[0,4],[4,8],[8,12],[12,16],[16,20]],
+ "segmentStations":[0.05,0.95,19],"signedGuard":2.0,
+ "decision":"A candidate source half-strip passes conservatively only if guaranteed minimum bilinear metric on the entire horizontal Cartesian envelope of each proposed tile is >=+2 coordinate units AND all four official 2020 height taps are valid throughout. Unknown/ambiguous border stock, no fill or submerged-by-datum inference. Pixel classification still must be directly held on a real renderer.",
+ "physicalControls":"Qualified historical DTM registration and tide are separate. Exact stock heights, land/water/old curtain/vegetation/buildings and all depth/pixel roles must be verified before any production replacement."
+}

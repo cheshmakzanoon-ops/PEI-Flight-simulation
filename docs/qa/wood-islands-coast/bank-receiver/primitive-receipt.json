@@ -1,0 +1,107 @@
+{
+  "scope": "Geometry proof only: old actual vertex-address ranges, not a material survey, adopted art or new terrain.",
+  "receiptSHA256": "cc1009535cc6a7ef1306d7f81e58ee2057533219917208d6cf19b2064b6fb2f4",
+  "fixedSourceSixPositionHashes": {
+    "200": "4e9f7f5e8253f0b1acb39705eeb99398b8b428a6d475c259e5416c9eebcc7a2c",
+    "201": "c2e516b439094f2793b338f309b1e667fcc62b599085ca07416e651e1c5b8fea",
+    "202": "0691a912c45135f3b5d0749938159c163a270c68f086a1c6e15e6931028b934a"
+  },
+  "windows": [
+    {
+      "travelM": 280.67673759317756,
+      "sourceCurtainSamples": 26529,
+      "sourceCurtainPurePixels": 6475,
+      "everyPixelPartitionsExactly": true,
+      "parts": {
+        "quad200": {
+          "samples": 4802,
+          "purePixels": 1162,
+          "pixelsAny": 1236
+        },
+        "quad201": {
+          "samples": 867,
+          "purePixels": 159,
+          "pixelsAny": 271
+        },
+        "quad202": {
+          "samples": 20860,
+          "purePixels": 5123,
+          "pixelsAny": 5309
+        },
+        "quadother": {
+          "samples": 0,
+          "purePixels": 0,
+          "pixelsAny": 0
+        }
+      },
+      "allGlobalLinkedIDProgramPairs": {
+        "200": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "201": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "202": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "-1": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ]
+      }
+    },
+    {
+      "travelM": 329.63599312766115,
+      "sourceCurtainSamples": 0,
+      "sourceCurtainPurePixels": 0,
+      "everyPixelPartitionsExactly": true,
+      "parts": {
+        "quad200": {
+          "samples": 0,
+          "purePixels": 0,
+          "pixelsAny": 0
+        },
+        "quad201": {
+          "samples": 0,
+          "purePixels": 0,
+          "pixelsAny": 0
+        },
+        "quad202": {
+          "samples": 0,
+          "purePixels": 0,
+          "pixelsAny": 0
+        },
+        "quadother": {
+          "samples": 0,
+          "purePixels": 0,
+          "pixelsAny": 0
+        }
+      },
+      "allGlobalLinkedIDProgramPairs": {
+        "200": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "201": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "202": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ],
+        "-1": [
+          "9929fa5b6f2430affc5ae644d23f4728e951254e8151dee78d108e01bf3adf36",
+          "f3dab776f65843d6646148f625ea278bf4dd60f0ed65d5d71c756744d20e6d3c"
+        ]
+      }
+    },
+    {
+      "travelM": 643.7849072812024,
+      "allNativeImagesOld": true
+    }
+  ]
+}

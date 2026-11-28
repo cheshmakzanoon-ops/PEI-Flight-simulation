@@ -1,0 +1,86 @@
+{
+  "status": "Offline geometric comparison only. A camera/ownership/contact change is not accepted.",
+  "prelock": "ea1c1522b7e57d09f85add3d8581c613376b27efa15b7536622a3c9087fdb598",
+  "rawShaderPositionElementAuthority": "30e4322aec7c56cbf44b4ed7c808de0236c703dde14125a11e69a07f23f1c10d",
+  "dtm2020": "f8cfb7f221a2b5465cfd427d9c9f4643ca969eee60214c845e57551ef85a96b8",
+  "analysisDomain": "strict-render-height",
+  "sourceBinaryAllMapDryCells": 1911,
+  "cells": 1031,
+  "exposedGridBoundaryPinsOfDegreeFour": [
+    [
+      81,
+      172
+    ]
+  ],
+  "sourceAreaTriangulated": {
+    "triangles": 2062,
+    "entirelyBelowOldByOver025M": 1518,
+    "entirelyAboveOldByOver025M": 359,
+    "intersectsOldAtZeroTolerance": 99,
+    "minimumAndMaximumDeltaAcrossAllIntersections": [
+      -4.753759211703691,
+      3.5398397302643243
+    ]
+  },
+  "bySourceFace": {
+    "200": {
+      "triangles": 1198,
+      "entirelyBelowOldByOver025M": 720,
+      "entirelyAboveOldByOver025M": 352,
+      "intersectsOldAtZeroTolerance": 72,
+      "minimumAndMaximumDeltaAcrossAllIntersections": [
+        -4.733324894859136,
+        3.5398397302643243
+      ]
+    },
+    "201": {
+      "triangles": 530,
+      "entirelyBelowOldByOver025M": 485,
+      "entirelyAboveOldByOver025M": 7,
+      "intersectsOldAtZeroTolerance": 18,
+      "minimumAndMaximumDeltaAcrossAllIntersections": [
+        -4.753759211703691,
+        1.6807735866022178
+      ]
+    },
+    "202": {
+      "triangles": 334,
+      "entirelyBelowOldByOver025M": 313,
+      "entirelyAboveOldByOver025M": 0,
+      "intersectsOldAtZeroTolerance": 9,
+      "minimumAndMaximumDeltaAcrossAllIntersections": [
+        -4.689420371993525,
+        0.645846408834994
+      ]
+    }
+  },
+  "oldNewSignedAtAllUniqueVertices": {
+    "n": 1231,
+    "quantilesMinP10MedianP90Max": [
+      -4.753759211703691,
+      -4.559968405550391,
+      -3.1683535419910607,
+      2.051275533447088,
+      3.5398397302643234
+    ],
+    "absoluteOver025M": 1182,
+    "absoluteOver1M": 1056
+  },
+  "oldNewSignedAtExposedWeldVertices": {
+    "n": 393,
+    "quantilesMinP10MedianP90Max": [
+      -4.753759211703691,
+      -4.6721791410311075,
+      -3.785961643543094,
+      3.1817149609247553,
+      3.5398397302643234
+    ],
+    "absoluteOver025M": 375,
+    "absoluteOver1M": 343
+  },
+  "exposedEdges": 394,
+  "nonvacuousIntersectionCount": 2118,
+  "maxCoverageAreaResidualM2": 3.467448550509289e-12,
+  "smallestCandidateTriangleAreaM2": 0.479461669921875,
+  "interpretation": "Proposed historical DTM+0.12 minus original linked N112 geometry with its existing lift, sample-matched in XZ. Above/below is vertical surface containment (including all crossings in both source triangulations). It is not a count of visible oblique pixels, inferred material, or a new water/land decision."
+}
