@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "purpose": "Native paired quality control of the isolated V2 normal Standard option. This describes exactly the captured revision, not the default public route or a later bundle.",
+  "scope": "Wood Islands on neutral Chase flight, 1200×760 drawing buffer, 1x pixel ratio, alpha8/D24/4x MSAA; one old source cell [2779,2697]. No surveyed bank, collision, coastline rewrite, all-device approval, or performance benchmark.",
+  "version": {
+    "baselineMain": "50d22912858cc30115e7412f72ebb54bd3f707db",
+    "predecessorPrivateQ2Raw": "9717bacc4f32b8f9091a23bc38300be6671a98fd786449233cab2512a7a022b0",
+    "plainNormalV2BuildManifest": "5f9cc8096f5064bbbb2ad881a69a6dd67ed827d7699b402add6834d3ef0ca493",
+    "plainNormalV2SmokeReceipt": "776f1fbfa28769e47398a1d57a6320ab7728a278d2f5976659be903f3118c0b1",
+    "plainNormalV2Image": "081c112bd530438a420d6e9c580dab2c9d094b490ee06c13e9d903cd62c95e2c",
+    "qaSourceAndBuildManifest": "0478196d8406025a83ef5345e55211c966912b459ab1d5a729a34e0ed7d31fbf",
+    "testCloneBuildManifest": "dbc26aaabf067755ece2273cabdf11b3ac1c3b7c3820ffe2246d95217482fba3",
+    "rulesBeforeCapture": "a0f33c122d180e2d93194227b8e344d988d53cc2987db4b186dccb4d818c7a72",
+    "oldLinkPrelockBundle": "2915bf12d832a8183b94414b191b83185f36cece4911d5587421914faaa44949",
+    "rawCaptureReceipt": "685a9cc4b38a06c144cb4a747bf10c0d1e873e53f7360aa2f7d91a18d5abb96d",
+    "rawCaptureBytes": 589157,
+    "rawCorpusUniqueFiles": 46,
+    "rawCorpusBytes": 29593950,
+    "opticalScorer": "38ca173e74b1342b182ce8c5f0c4f8a3c49c6dc79b941009e715983d6c0ee170"
+  },
+  "unchangedNormalProductInputs": {
+    "src/render/wood-sky-underlay.ts": "23340ba4dad17f2b464dfe155d167c59bcc27b26019c88658c66adc6a983208f",
+    "src/render/wood-sky-owner-guards.ts": "58a653bfbb03504f83e0ae68e9607fed714c30d5d5702615040cf72146aba006",
+    "src/render/wood-stock-shadow-bounds.ts": "4ef2806a8ba37fee9541b7e0b0b97cb9da3bfa715a71572a8cd9a5094115754b",
+    "src/render/wood-blend-disjoint.ts": "b6def67e878b2503434cea71c0af0ae621abc47dc1f100814228be2dbe7ef47c",
+    "src/render/world.ts": "4e3dc958a0a708f6e28e3ef21313a765c15392998ca38f38d498ad942bc42173",
+    "src/render/vegetation.ts": "6ef73d39153c3acb79384222456e06f079b97cb446e724ea9c680d642861d782",
+    "src/app/wood-shore-preview-option.ts": "2d0f9562010a66a43a99b5243cbfaf2531c1475b3a4ee5f6a84644df63934bb9"
+  },
+  "privateInstrumentation": "Real V2 product option with only a private main draw hook and distinct QA observer. Probe IDs refer to native WebGL calls on the tagged source actor; no alternative underlay geometry, shader, ownership check, scene, or forced model/camera transform.",
+  "plain": {
+    "status": "PASS actual plain product condition and stock fallbacks; visual grade separate",
+    "maxMeasuredTravel": 277.86318593429064,
+    "phaseAtMeasuredTravel": "mounted",
+    "noOptionFlight": "stock-option",
+    "alternateViewport": "stock-viewport",
+    "outsideRequests": 0,
+    "errors": 0
+  },
+  "actualPaired": {
+    "status": "PASS optical, GPU source and old linked program checks",
+    "site": "wood-islands-harbour",
+    "camera": "Chase",
+    "originMode": "dispatch",
+    "network": [
+      {
+        "name": "cover.bin.gz",
+        "HTTP": 200,
+        "range": null
+      },
+      {
+        "name": "height.bin.gz",
+        "HTTP": 200,
+        "range": null
+      },
+      {
+        "name": "tiles.pack",
+        "HTTP": 206,
+        "range": "bytes 1392869-1409464/3844984"
+      },
+      {
+        "name": "tiles.pack",
+        "HTTP": 206,
+        "range": "bytes 1409465-1432749/3844984"
+      }
+    ],
+    "outsideRequests": 0,
+    "consoleOrPageErrors": 0,
+    "rule": "Each sample is old-off, unmodified product-on twice, and restored-off in a single RAF and pose, with opaque probes inserted independently; no changed native draw order among old receivers.",
+    "windows": [
+      {
+        "score": {
+          "travelM": 278.98860395608546,
+          "perPixelSkyConservationExact": true,
+          "originalTerrainSeaCurtainExact": true,
+          "oldSkySamples": 665,
+          "newSkySamples": 57,
+          "newCurtainSamples": 608,
+          "changedRGBPixels": 175,
+          "normalizedExteriorChanges": 0,
+          "effectivelyHiddenLater": false
+        },
+        "camera": {
+          "x": 35010.20323071675,
+          "y": 64.86039962089657,
+          "z": 61252.210297184436,
+          "heading": 5.637413483941685,
+          "pitch": 0.04000268470036601,
+          "bank": 0
+        },
+        "wireSha256": {
+          "water": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+          "water-index": "c8bc7022c99a652ee0d790ae4f228c5b6306e5c10b29fbe8efcdb3678c88ea7a",
+          "curtain": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+          "curtain-uv": "8ecfbc50d734ea0d66c8bac336cb4844e4892f080db44dc718a759cbbf59fbd6",
+          "terrain": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b",
+          "terrain-index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "seal": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247"
+        },
+        "candidatePackedFloat32Sha256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+        "nativeBlendedQueries": [
+          {
+            "id": 565,
+            "samples": false
+          },
+          {
+            "id": 622,
+            "samples": false
+          },
+          {
+            "id": 620,
+            "samples": false
+          },
+          {
+            "id": 619,
+            "samples": false
+          },
+          {
+            "id": 616,
+            "samples": false
+          },
+          {
+            "id": 618,
+            "samples": false
+          },
+          {
+            "id": 615,
+            "samples": false
+          },
+          {
+            "id": 614,
+            "samples": false
+          },
+          {
+            "id": 566,
+            "samples": false
+          },
+          {
+            "id": 188,
+            "samples": false
+          },
+          {
+            "id": 188,
+            "samples": false
+          }
+        ],
+        "rawImageSHA256": {
+          "original": "0f2a81b2f8478ceee9f7f9eae51180580fd0b2558f5dd89e551c2c7e4254e623",
+          "curtainA": "a81b45c7e2fb0f8b0bb9c103f0899784d91ec81194415ac4a23c346b305b1bb5",
+          "curtainB": "25335759f663f036f742111f2aa4bc61c9d5b16a56b9bdf86573e8efa3491943",
+          "terrainA": "9ef4ac29fdac3951ae327d5f40162e089679297e633b215a8afbcb2cb46f36d2",
+          "terrainB": "a39370308514237a90b10d118265af687b17050e4259d6c06592acc1ac0361c7",
+          "waterA": "e307c2a4268635c55a58a212774dad404e43f3f2f3811216582bb27cc1aad64d",
+          "waterB": "cb27693531254b1b8dd26f74b1f2edfbd49dfd238c376fedec73fda684f7e5c8",
+          "skyA": "a8f01914bdb0e3604c2926d6e7375f4cbebfc8d0199e59976398d1038a132e35",
+          "skyB": "20a26d0a122f9b53a8eda48dba4c3fc31fd59baa42bd8c113a587717b3d5bf90",
+          "seat": "8e51f62e1c985d1171eb92b29e6cde5851868ddb3dfa0b6bea9bae080ed8d13f",
+          "in-curtainA": "d4c93ba3cf05a5bc825494991f32dee6e92d01f90e3ccdab6b265b9345a2b348",
+          "in-curtainB": "8d650d313d4a1f4f30b3520545d0f568c15695c2d5ef25703f6fe01361a4dc3c",
+          "in-terrainA": "99bd7aadd840d8c13181fa06f657a9a7371bc8ff2ea5d8c5cbb49bcd8a2c893e",
+          "in-terrainB": "a71fab4fa4da0f64f7cec20e408c2612612074909c3bb227e486c89446d2b189",
+          "in-waterA": "6807ff9376b63b7412c355cb1f1aa0a3f6ec3f4ac5a6b591437fb8c036629ca6",
+          "in-waterB": "63b645f3098c0c3fc2f50f59d82b09636252b2f3de8b403bb0354ac1bef50ff5",
+          "in-skyA": "0c63cb25c5e6b381ff31f2ed5bd683c21fd9b9bc9c70527dea2df180e69b6e5a",
+          "in-skyB": "4facaddee2d00a3316a8b6b2b5e629af9b782a495561e00546b379e52dfd8900",
+          "sealA": "9c4a516efa16c4150ddb176cf40f92d2037cfbeb33b0dc578d2d561efcbd7218",
+          "sealB": "dbf8362f9a03dcef30879eba26202eba1066288be74284ce0c6c2876a0ce43b7",
+          "seatRepeat": "8e51f62e1c985d1171eb92b29e6cde5851868ddb3dfa0b6bea9bae080ed8d13f",
+          "restore": "0f2a81b2f8478ceee9f7f9eae51180580fd0b2558f5dd89e551c2c7e4254e623"
+        },
+        "oldDrawsPerMode": {
+          "original": 337,
+          "seat": 337,
+          "seatRepeat": 337,
+          "restore": 337
+        },
+        "oldNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "productNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "seal": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "bcb0d052b874c840f0320f1c4b6ce0314be1174fa1bdfc7f81e08ff0ad9d343b",
+            "drawCount": 192,
+            "indexed": null,
+            "guardValueAtNativeDraw": 1
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "actuallySubmittedProductInFrame": true,
+        "perSampleClaim": "608/665 unambiguously transferred old sky samples; old previously visible coast/terrain/water and other contributing samples preserved."
+      },
+      {
+        "score": {
+          "travelM": 329.63599312766115,
+          "unchangedOriginalColor": true,
+          "actualCameraClipUpperBounds": [
+            -30.37771097616678,
+            287.7673965962622,
+            24.048968048293318,
+            241.13461867930164,
+            128.10126463374763
+          ],
+          "literalAllNativeFramesIdentical": false,
+          "inapplicableBlendQueryBecauseNoProjectedShape": true
+        },
+        "camera": {
+          "x": 34980.77665296172,
+          "y": 65.23523961721777,
+          "z": 61210.98852439551,
+          "heading": 5.637413483941685,
+          "pitch": 0.040000808616210956,
+          "bank": 0
+        },
+        "wireSha256": {
+          "water": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+          "water-index": "c8bc7022c99a652ee0d790ae4f228c5b6306e5c10b29fbe8efcdb3678c88ea7a",
+          "curtain": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+          "curtain-uv": "8ecfbc50d734ea0d66c8bac336cb4844e4892f080db44dc718a759cbbf59fbd6",
+          "terrain": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b",
+          "terrain-index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        },
+        "candidatePackedFloat32Sha256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+        "nativeBlendedQueries": [],
+        "rawImageSHA256": {
+          "original": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "curtainA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "curtainB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "terrainA": "3d7b2acea7bd1c0e7bf165c4804e0968f9db3b39734fbd6479e1cb8ffab8a026",
+          "terrainB": "9b1046dc76602e50d8b2db8f7b1deb18c4424909ccf936afc22898dd147c06bb",
+          "waterA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "waterB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "skyA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "skyB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "seat": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-curtainA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-curtainB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-terrainA": "3d7b2acea7bd1c0e7bf165c4804e0968f9db3b39734fbd6479e1cb8ffab8a026",
+          "in-terrainB": "9b1046dc76602e50d8b2db8f7b1deb18c4424909ccf936afc22898dd147c06bb",
+          "in-waterA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-waterB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-skyA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "in-skyB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "sealA": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "sealB": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "seatRepeat": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535",
+          "restore": "7466608592a0f46e9a3dfebdd169cc1f56b61979807ebb190d14314a08d9c535"
+        },
+        "oldDrawsPerMode": {
+          "original": 337,
+          "seat": 337,
+          "seatRepeat": 337,
+          "restore": 337
+        },
+        "oldNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "productNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "actuallySubmittedProductInFrame": false
+      },
+      {
+        "score": {
+          "travelM": 645.4744191003559,
+          "unchangedOriginalColor": true,
+          "actualCameraClipUpperBounds": [
+            -354.2683373655764,
+            -17.02419833584463,
+            -361.6981658216919,
+            -1.799798315316366,
+            -186.23724374255107
+          ],
+          "literalAllNativeFramesIdentical": true,
+          "inapplicableBlendQueryBecauseNoProjectedShape": true
+        },
+        "camera": {
+          "x": 34797.26889003574,
+          "y": 67.59760684401815,
+          "z": 60953.93053037316,
+          "heading": 5.637413483941685,
+          "pitch": 0.04000000045626769,
+          "bank": 0
+        },
+        "wireSha256": {
+          "water": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+          "water-index": "c8bc7022c99a652ee0d790ae4f228c5b6306e5c10b29fbe8efcdb3678c88ea7a",
+          "curtain": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+          "curtain-uv": "8ecfbc50d734ea0d66c8bac336cb4844e4892f080db44dc718a759cbbf59fbd6",
+          "terrain": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b",
+          "terrain-index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        },
+        "candidatePackedFloat32Sha256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+        "nativeBlendedQueries": [],
+        "rawImageSHA256": {
+          "original": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "curtainA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "curtainB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "terrainA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "terrainB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "waterA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "waterB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "skyA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "skyB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "seat": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-curtainA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-curtainB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-terrainA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-terrainB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-waterA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-waterB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-skyA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "in-skyB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "sealA": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "sealB": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "seatRepeat": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86",
+          "restore": "2049d0bd49602efe6727692968bbd7d140ae1688d912bc78b5823571fe451f86"
+        },
+        "oldDrawsPerMode": {
+          "original": 336,
+          "seat": 336,
+          "seatRepeat": 336,
+          "restore": 336
+        },
+        "oldNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "productNativeFullPrograms": {
+          "sky": {
+            "vertex": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433",
+            "fragment": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+            "drawCount": 4,
+            "indexed": 6,
+            "guardValueAtNativeDraw": null
+          },
+          "water": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+            "drawCount": 25921,
+            "indexed": 153600,
+            "guardValueAtNativeDraw": null
+          },
+          "curtain": {
+            "vertex": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d",
+            "fragment": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+            "drawCount": 1338,
+            "indexed": null,
+            "guardValueAtNativeDraw": null
+          },
+          "terrain": {
+            "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+            "fragment": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+            "drawCount": 12769,
+            "indexed": 75264,
+            "guardValueAtNativeDraw": null
+          }
+        },
+        "actuallySubmittedProductInFrame": false
+      }
+    ]
+  }
+}

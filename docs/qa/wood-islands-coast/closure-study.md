@@ -43,3 +43,8 @@ ownership, ordered draw compatibility and fallbacks before public use.
 capture bundle and the trial plan; raw native control buffers are not bundled.
 The retained [packed test positions](one-cell-closure-packed.f32) are original
 derived coordinates, not an authoritative new shoreline.
+
+The [same-frame Standard renderer replay](standard-option-v2/) later verified
+the actual opt-in prototype's native draw and unaffected old receivers.
+The tested prototype is not yet a playable release. The rollout must still
+prove compatibility and isolate the work from default scenery loading.
