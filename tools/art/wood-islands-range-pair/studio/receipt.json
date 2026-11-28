@@ -1,0 +1,432 @@
+{
+  "scope": "Two documented companion silhouettes in a local presentation only; no land, placement, co-located world yaw or surveyed separation.",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "r187": "187",
+  "frame": [
+    1200,
+    760
+  ],
+  "sampleCount": 4,
+  "presentScale": "native 1:1 pixel crops",
+  "modelTriangles": 2005,
+  "sceneDraws": 2,
+  "modelDraws": 1,
+  "artTextureCount": 0,
+  "shaderSHA": {
+    "vertex": "292fbadda4dfa022a16ab91d56ee45d209d3740cd25570f63d41aee74982d4fd",
+    "fragment": "5cf40a4f2dd80a0913aa308121c8cb19d00d054e43a96719970e11fe5fce9e44"
+  },
+  "planSHA": "9eca1cf3448229407283a8027974c8b7bd7f7fc4b4aa1a8d4b09878ef4dd73c1",
+  "views": [
+    {
+      "view": {
+        "id": "close-entry-oblique",
+        "eye": [
+          -13,
+          6.65,
+          21
+        ],
+        "look": [
+          0,
+          4.62,
+          0
+        ],
+        "fov": 45,
+        "physicalFlightScale": false,
+        "matrix": [
+          [
+            0.850265146687862,
+            0.04311690052344035,
+            -0.5245856586079348,
+            0,
+            0,
+            0.9966392315005157,
+            0.0819160682287775,
+            0,
+            0.5263546146162955,
+            -0.06965037776863442,
+            0.8474076023666639,
+            0,
+            -1.776356839400251e-15,
+            -4.604473249532383,
+            -25.15991506532447,
+            1.0000000000000002
+          ],
+          [
+            1.5290019228362934,
+            0,
+            0,
+            0,
+            0,
+            2.4142135623730954,
+            0,
+            0,
+            0,
+            0,
+            -1.0000360006480118,
+            -1,
+            0,
+            0,
+            -0.09000162002916053,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          0.8502651466878618,
+          0.04311690052344033,
+          -0.5245856586079346,
+          6.938893903907225e-18,
+          0.9966392315005155,
+          0.0819160682287775,
+          0.5263546146162953,
+          -0.06965037776863439,
+          0.8474076023666637
+        ],
+        "rangeM": 24.781462830107508
+      },
+      "actualFrontPixels": 41066,
+      "actualRearPixels": 51085,
+      "actualPairPixels": 92151,
+      "actualPairBounds": [
+        343,
+        200,
+        839,
+        617
+      ],
+      "image": "close-entry-oblique.webp",
+      "imageSHA256": "b1f22a16e6f46cf390814d6fa0c77369a4e73032776f3b1bc008d738c21429fa",
+      "oneToOneCrop": "close-entry-oblique-crop.webp",
+      "oneToOneCropSHA256": "f98b15274010a33594dc619c71aa1fcb17ba1a3529a59c98724559927fcf5aa4",
+      "markerFiles": [
+        {
+          "owner": "front",
+          "file": "close-entry-oblique-front-role.png",
+          "sha": "d3cf1ef9945e857643abf5197c1d670434d9f05d486ccd78442836f44b717f73"
+        },
+        {
+          "owner": "rear",
+          "file": "close-entry-oblique-rear-role.png",
+          "sha": "9238859a5bbcc7872e885b97b43e010ea01fad20a7279270c7ca0a97d7d26bf9"
+        },
+        {
+          "owner": "pair",
+          "file": "close-entry-oblique-pair-role.png",
+          "sha": "8fb801970959b11c0fa05d1c137577b26cecbb2d534ca9bc3ca1d822fd3960a6"
+        }
+      ],
+      "exactColorRepeat": true
+    },
+    {
+      "view": {
+        "id": "close-reciprocal",
+        "eye": [
+          13,
+          6.65,
+          -21
+        ],
+        "look": [
+          0,
+          4.62,
+          0
+        ],
+        "fov": 45,
+        "physicalFlightScale": false,
+        "matrix": [
+          [
+            -0.8502651466878618,
+            -0.043116900523440346,
+            0.5245856586079346,
+            0,
+            -6.938893903907227e-18,
+            0.9966392315005157,
+            0.0819160682287775,
+            0,
+            -0.5263546146162953,
+            0.0696503777686344,
+            -0.8474076023666636,
+            0,
+            1.831867990631508e-15,
+            -4.604473249532382,
+            -25.159915065324455,
+            1
+          ],
+          [
+            1.5290019228362934,
+            0,
+            0,
+            0,
+            0,
+            2.4142135623730954,
+            0,
+            0,
+            0,
+            0,
+            -1.0000360006480118,
+            -1,
+            0,
+            0,
+            -0.09000162002916053,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.850265146687862,
+          -0.043116900523440346,
+          0.5245856586079347,
+          6.93889390390723e-18,
+          0.9966392315005155,
+          0.08191606822877752,
+          -0.5263546146162954,
+          0.06965037776863442,
+          -0.847407602366664
+        ],
+        "rangeM": 24.781462830107508
+      },
+      "actualFrontPixels": 28042,
+      "actualRearPixels": 73261,
+      "actualPairPixels": 101303,
+      "actualPairBounds": [
+        329,
+        177,
+        819,
+        625
+      ],
+      "image": "close-reciprocal.webp",
+      "imageSHA256": "937e0ca3480f04d0c012a17cbc75d6f713b797e2ad5969509e95e261998aafa7",
+      "oneToOneCrop": "close-reciprocal-crop.webp",
+      "oneToOneCropSHA256": "4364bde21fb6fb550d8a41b087302f3c028d9e7ae51742ee92c78db7e1dcc495",
+      "markerFiles": [
+        {
+          "owner": "front",
+          "file": "close-reciprocal-front-role.png",
+          "sha": "afd9813ef1386bf87d377086a863bb90ab1c1966f351950388ec65ea125f4fd2"
+        },
+        {
+          "owner": "rear",
+          "file": "close-reciprocal-rear-role.png",
+          "sha": "a8bc03f21373c166adf12bf129ab3769e02c544d7974af38dd5fd0382a060717"
+        },
+        {
+          "owner": "pair",
+          "file": "close-reciprocal-pair-role.png",
+          "sha": "989d4a0f7c8f774ac575eba75ac245050541d3ffe88c841c4680da692fa819e1"
+        }
+      ],
+      "exactColorRepeat": true
+    },
+    {
+      "view": {
+        "id": "virtual-flight-a",
+        "eye": [
+          -77,
+          30,
+          101
+        ],
+        "look": [
+          0,
+          4.52,
+          0
+        ],
+        "fov": 53,
+        "physicalFlightScale": true,
+        "matrix": [
+          [
+            0.795250938104902,
+            0.1192578419934232,
+            -0.5944354570231699,
+            0,
+            1.3877787807814457e-17,
+            0.9804629000356357,
+            0.19670409668766725,
+            0,
+            0.6062804181591827,
+            -0.15642911741994475,
+            0.7797140410303921,
+            0,
+            2.1926904736346842e-14,
+            -4.43169230816107,
+            -130.4237712354837,
+            1
+          ],
+          [
+            1.2702701485640462,
+            0,
+            0,
+            0,
+            0,
+            2.00568970825902,
+            0,
+            0,
+            0,
+            0,
+            -1.0000360006480118,
+            -1,
+            0,
+            0,
+            -0.09000162002916053,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          0.7952509381049021,
+          0.11925784199342318,
+          -0.5944354570231701,
+          -1.3877787807814457e-17,
+          0.9804629000356357,
+          0.19670409668766728,
+          0.6062804181591825,
+          -0.15642911741994472,
+          0.7797140410303921
+        ],
+        "rangeM": 129.53466871845544
+      },
+      "actualFrontPixels": 923,
+      "actualRearPixels": 1529,
+      "actualPairPixels": 2448,
+      "actualPairBounds": [
+        562,
+        347,
+        639,
+        415
+      ],
+      "image": "virtual-flight-a.webp",
+      "imageSHA256": "42c8bd8f8785f4c01b85643d0859a8fc1aed462c97b03969b19418213d6948f8",
+      "oneToOneCrop": "virtual-flight-a-crop.webp",
+      "oneToOneCropSHA256": "79fa8c69db58b06b394077d4f96ef631d393f5eeacfaf8d13ab7263a65992144",
+      "markerFiles": [
+        {
+          "owner": "front",
+          "file": "virtual-flight-a-front-role.png",
+          "sha": "c66d91b921ef3ecacd57acb710fe34226145f62cdd80d90d713ab54f3054ea51"
+        },
+        {
+          "owner": "rear",
+          "file": "virtual-flight-a-rear-role.png",
+          "sha": "a72c0387fa9d23acb24a1663377325ee0fcce130d131c5f652c3b1d1854be2a3"
+        },
+        {
+          "owner": "pair",
+          "file": "virtual-flight-a-pair-role.png",
+          "sha": "973e4c7744cfa22f9d266aa9259286be5be5a29c56954d7f3c5f1fc8804f2954"
+        }
+      ],
+      "exactColorRepeat": true
+    },
+    {
+      "view": {
+        "id": "virtual-flight-b",
+        "eye": [
+          77,
+          30,
+          -101
+        ],
+        "look": [
+          0,
+          4.52,
+          0
+        ],
+        "fov": 53,
+        "physicalFlightScale": true,
+        "matrix": [
+          [
+            -0.7952509381049022,
+            -0.11925784199342322,
+            0.5944354570231701,
+            0,
+            -2.775557561562892e-17,
+            0.980462900035636,
+            0.19670409668766725,
+            0,
+            -0.6062804181591829,
+            0.15642911741994472,
+            -0.7797140410303922,
+            0,
+            5.551115123125784e-17,
+            -4.431692308161071,
+            -130.4237712354837,
+            1.0000000000000002
+          ],
+          [
+            1.2702701485640462,
+            0,
+            0,
+            0,
+            0,
+            2.00568970825902,
+            0,
+            0,
+            0,
+            0,
+            -1.0000360006480118,
+            -1,
+            0,
+            0,
+            -0.09000162002916053,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.7952509381049018,
+          -0.11925784199342315,
+          0.5944354570231699,
+          -4.1633363423443333e-17,
+          0.9804629000356353,
+          0.19670409668766717,
+          -0.6062804181591823,
+          0.1564291174199446,
+          -0.7797140410303918
+        ],
+        "rangeM": 129.53466871845544
+      },
+      "actualFrontPixels": 845,
+      "actualRearPixels": 1638,
+      "actualPairPixels": 2482,
+      "actualPairBounds": [
+        560,
+        353,
+        636,
+        415
+      ],
+      "image": "virtual-flight-b.webp",
+      "imageSHA256": "8efed86547da1234999898b009d0264368d3dbef83b9877219c8960232679e88",
+      "oneToOneCrop": "virtual-flight-b-crop.webp",
+      "oneToOneCropSHA256": "007f32396bfbf133b4a1250f3311a112cba41cd08d73243d8a71679ef5a9e05a",
+      "markerFiles": [
+        {
+          "owner": "front",
+          "file": "virtual-flight-b-front-role.png",
+          "sha": "81f5d799c2c6268ad30759aff680f72c8a91139ad9a454d56763a1bab60f8860"
+        },
+        {
+          "owner": "rear",
+          "file": "virtual-flight-b-rear-role.png",
+          "sha": "d33e4cb7ca5afe4cb8bc43e2240a89851811f89d5d08d36218187cbeb60eb225"
+        },
+        {
+          "owner": "pair",
+          "file": "virtual-flight-b-pair-role.png",
+          "sha": "32eacbc27d473e1db6291c8c3eefd7c073abcda938b651d849bafc41f2fb7b4c"
+        }
+      ],
+      "exactColorRepeat": true
+    }
+  ],
+  "actualSubmissionDigests": {
+    "floor": {
+      "position": "b777848a0b95188be3ca3faf47fa5958485746a04f64050844ac299a9225dfc2",
+      "normal": "ce52f2d5ed862a7288b6c285a02059c7f8d2924b8aced51fb4c80998c771d289",
+      "pigment": "11879b18755b355e1ca2c6f989089adcd275e4c6cc63278d953f7c635bc88361",
+      "grainPoint": "b777848a0b95188be3ca3faf47fa5958485746a04f64050844ac299a9225dfc2",
+      "paintRole": "d088784b7ecb87f1ea17e6f982fa968ffefcc07b79de6ecc548fc00242868da6",
+      "rangeOwner": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+    },
+    "subject": {
+      "position": "9eda104e48e7fbb3b6912a66f9d31ff84637e6c6dc7e1fb065b1e5d659ed4daf",
+      "normal": "6b868880720c9dbddc3e0c88b442380400b5e08ef399d4cb9c9d97431fb434c5",
+      "pigment": "8908bd76e1dc228f8f706b75e403018414337c82061a85c694386f7d4c6de289",
+      "grainPoint": "b90c7edcdde67da1100303e0d1f29e9efec874a1d5056f32ce3a4d39b480c3da",
+      "paintRole": "433991f83fcde762061e8b329976df6310aa8bde2b0711a48eac9b30035478dd",
+      "rangeOwner": "3c2f0b99d534880d1ac6e7c74442c5d94a93bc9cc44409f51409c40593a74949"
+    }
+  }
+}

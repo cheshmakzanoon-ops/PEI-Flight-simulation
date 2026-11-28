@@ -1,0 +1,12 @@
+{
+  "scope":"Two documented companion silhouettes in a local presentation only; no land, placement, co-located world yaw or surveyed separation.",
+  "frame":[1200,760],
+  "sun":[-0.64,0.67,0.36],
+  "views":[
+    {"id":"close-entry-oblique","eye":[-13,6.65,21],"look":[0,4.62,0],"fov":45,"physicalFlightScale":false},
+    {"id":"close-reciprocal","eye":[13,6.65,-21],"look":[0,4.62,0],"fov":45,"physicalFlightScale":false},
+    {"id":"virtual-flight-a","eye":[-77,30,101],"look":[0,4.52,0],"fov":53,"physicalFlightScale":true},
+    {"id":"virtual-flight-b","eye":[77,30,-101],"look":[0,4.52,0],"fov":53,"physicalFlightScale":true}
+  ],
+  "maxPairTriangles":6000
+}

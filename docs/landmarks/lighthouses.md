@@ -43,3 +43,8 @@ The [Wood Islands Lighthouse studio](../../tools/art/wood-islands-exterior/) con
 The [same-source terrain replay](../../tools/geodata/wood-islands-terrain/)
 isolates how the locally coarse elevation was produced. It does not authorize
 a local terrain patch or a new lighthouse position.
+
+The [retired Wood Islands range-light pair](../../tools/art/wood-islands-range-pair/)
+is a separate original studio study of the low front light and taller rear
+light. Neither is operating or mounted in the simulator. The studio spacing,
+base support, and relative bearing are not measurements of today's park.
