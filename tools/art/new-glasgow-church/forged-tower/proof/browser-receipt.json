@@ -1,0 +1,73 @@
+{
+  "status": "PASS browser inspector, original/new toggles, literal reset, two lenses, drag and still link",
+  "errors": [],
+  "external": [],
+  "views": {
+    "frontNew": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "c2d0c1a146eee802070eae4c192f16f9393e9948bfc99a9b2dde14f2a628ac41"
+    },
+    "frontOld": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "e5a7c99f67202164760acbce6be66d0218694b781bfc9b5d2c74be452306eeef"
+    },
+    "frontRestored": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "c2d0c1a146eee802070eae4c192f16f9393e9948bfc99a9b2dde14f2a628ac41"
+    },
+    "quarter": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "e2a5dadb0000d0ccc6430c105d373ae4a55deaa4925552735a818a04b4f26550"
+    },
+    "whole": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "9e78189f5673b553169bf684c2c2c38f7354a2ca08edb1141bb3900fadef37d6"
+    },
+    "frontReset": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "c2d0c1a146eee802070eae4c192f16f9393e9948bfc99a9b2dde14f2a628ac41"
+    },
+    "drag": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "dfdb585d0a096ce6d6b8d063c897c167a743e26244fcb447ca9b93978f81a00a"
+    },
+    "dragReset": {
+      "pixels": [
+        760,
+        870,
+        3
+      ],
+      "rgbSHA256": "c2d0c1a146eee802070eae4c192f16f9393e9948bfc99a9b2dde14f2a628ac41"
+    }
+  },
+  "stillSHA256": "3b71de35b9bc1542066c42725e2454c2a5cddd481b2a0b60e3636c43e6b0000c",
+  "changedFrontBrowserPixels": 73078
+}

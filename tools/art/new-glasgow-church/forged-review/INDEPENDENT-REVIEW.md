@@ -1,0 +1,12 @@
+# New Glasgow thistle | independent final acceptance
+
+**Pass as a detached, historically informed close-up. Hold any advertised current recreation, absolute dimensions, release into the flight map or claim of photoreal map coverage.** This approval is for packet `bcb9139e02e845ecb44c496e1b66ce01dd5e90ffb7c9734bee9b8644239f55a4`, regenerated from the selected release allowlist.
+
+The two sealed visual references are a 2012 church oblique and a snow-obscured close-up from the same photographer, not two independently calibrated views. The final work reads clearly as two unequal tiers of wrought scrollwork, an attached central shaft, a dark fibrous-looking cup and oval bud, as well as two widening curved leaves with actual serrated depth. The final silhouette and more coherent metal surface are preferable to the early stacked polygonal nuts and folded fan. Individual teeth, clean pigment, dimensional thickness and some of the internal leaf relief are still artist choices, not measured reference. No source photo or contour pixels travel with this record.
+
+- Both native lossless pairs and the three-view receipt regenerate exactly in fresh 984×600, 4× Mesa GLES3 with the r187-expanded shaders. Genuine front, quarter, and whole detached frames change 44,072 / 40,058 / 361 pixels; zero outside the preregistered ornament projection. These are separate studio iterations, not a production same-session restore.
+- All 15,072 unchanged body attributes, the floor, and the previous 5,088 accepted shaft/scroll/support triangles remain byte-for-byte exact. The original eight-triangle cap stays and the new socket crosses its plane by 0.025 illustrative local m.
+- Independent check finds all 25 shells outward, 18,120 pairs with opposite edge direction, no proper nonadjacent edge-through-triangle crossings within a single part. Deliberate contacts between forged components and coplanar interactions are separate. The old folded geometry failed these checks; simple index-flipping was not a remedy.
+- 17,104 triangles total, 1.847 MB packed vertex data: 5,618 fewer triangles than the safe but oversampled V2. In the archived 80×77 whole-subject camera the result still changes only 14 native pixels, at a 3×7 apex. This detail therefore needs a cheaper apparent-size silhouette tier before any real gameplay use.
+
+The fresh release source test suite passes 9/9. See [measurement summary](FINAL-RECEIPT.json) and independent packet-dependent audits. No test depends on an external browser session.

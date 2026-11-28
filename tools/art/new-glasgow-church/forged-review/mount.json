@@ -1,0 +1,54 @@
+{
+  "classification": "Geometry custody and ordinary cap intersection only; no stress model or surveyed support.",
+  "checkSHA256": "3194ee15255e14c1356c78f5ea565764d357a3468e34b06d4ed1796fe94d2a61",
+  "geometryHashes": {
+    "old": {
+      "position": "4113b91f2db438204e0db35ebe88c9164e85105f52bd97429aec47dea5571f0b",
+      "normal": "d7b8017f65b43a328a09757bf59fd3d59403ecd5561779fdb88b3337ecaa2ff8",
+      "uv": "e470a0a243a68c056aa1485cb62c28e18481e56731c50fc641390f0ecae836b0",
+      "churchRole": "9bab3d9dac1f538af6f9b0ccbe02e5a96767fc8cde3028bf74e5c20d4eac8aa4"
+    },
+    "new": {
+      "position": "9cb9546ad1ebe6c72b78fc47abc5f927d611b6f6aa0adfdec85eb93d6d29e9c8",
+      "normal": "8383fce6e7a9411212389788b2ad126868d1c06f74c0654618fcfeaac7e51f99",
+      "uv": "2bf0f32c8448ae3dbc8f51002ecf8c343abacb764cc2a6195e398122658cdf8b",
+      "churchRole": "810c701e60cec19c7a43390eca5823f64b22e933f94064aae8204a87b69f790d"
+    }
+  },
+  "immutableBodyVertices": 15072,
+  "immutableFloor": true,
+  "oldOnlyVertices": 4056,
+  "newOnlyVertices": 36240,
+  "dirtyBodyAttributes": 0,
+  "capSourceTriangles": [
+    3384,
+    3385,
+    3386,
+    3387,
+    3388,
+    3389,
+    3390,
+    3391
+  ],
+  "retainedCapY": 11.229999542236328,
+  "oldFinialPoolHeights": [
+    11.204000473022461,
+    12.223999977111816
+  ],
+  "newSocketEmbedDepthM": 0.024999618530273438,
+  "capPlaneOverlapAreaM2": 0.00428490873434781,
+  "capPlaneOriginalAreaM2": 0.0043020333232561825,
+  "newSocketPlaneCrossSectionM2": 0.0048091325196798675,
+  "belongsToStudioOnly": true,
+  "drawGeometryBytesBoth": [
+    [
+      19128,
+      688608
+    ],
+    [
+      51312,
+      1847232
+    ]
+  ],
+  "scope": "New appended local metal is nearly all studio-only budgets. Cap triangulation is retained; the separately replaced old flower underside has an unfortunate internal name that does not mean the cap was modified."
+}

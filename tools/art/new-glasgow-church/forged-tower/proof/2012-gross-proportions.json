@@ -1,0 +1,61 @@
+{
+  "scope": "Only aggregate contrast robustness and broad relative dimensions; no source pixels or coordinates. Original 2012 author photo, not present-day geometry or calibration.",
+  "thresholds": {
+    "65": {
+      "normalized": {
+        "budToScroll": 0.09880239520958084,
+        "cupToScroll": 0.10179640718562874,
+        "leavesToScroll": 0.5059880239520959,
+        "leftLeafToRightReach": 1.1257861635220126
+      },
+      "widths": {
+        "lowerScroll": 334,
+        "leaves": 169,
+        "bud": 33,
+        "cup": 34
+      }
+    },
+    "85": {
+      "normalized": {
+        "budToScroll": 0.12202380952380952,
+        "cupToScroll": 0.1488095238095238,
+        "leavesToScroll": 0.5535714285714286,
+        "leftLeafToRightReach": 1.1257142857142857
+      },
+      "widths": {
+        "lowerScroll": 336,
+        "leaves": 186,
+        "bud": 41,
+        "cup": 50
+      }
+    },
+    "105": {
+      "normalized": {
+        "budToScroll": 0.12759643916913946,
+        "cupToScroll": 0.1543026706231454,
+        "leavesToScroll": 0.56973293768546,
+        "leftLeafToRightReach": 1.0756756756756756
+      },
+      "widths": {
+        "lowerScroll": 337,
+        "leaves": 192,
+        "bud": 43,
+        "cup": 52
+      }
+    },
+    "125": {
+      "normalized": {
+        "budToScroll": 0.1301775147928994,
+        "cupToScroll": 0.15976331360946747,
+        "leavesToScroll": 0.5739644970414202,
+        "leftLeafToRightReach": 1.086021505376344
+      },
+      "widths": {
+        "lowerScroll": 338,
+        "leaves": 194,
+        "bud": 44,
+        "cup": 54
+      }
+    }
+  }
+}

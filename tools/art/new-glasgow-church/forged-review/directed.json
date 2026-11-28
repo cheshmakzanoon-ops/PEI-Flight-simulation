@@ -1,0 +1,488 @@
+{
+  "status": "PASS",
+  "exactPacketHash": "bcb9139e02e845ecb44c496e1b66ce01dd5e90ffb7c9734bee9b8644239f55a4",
+  "exactUploadedPlanPositionHash": "9cb9546ad1ebe6c72b78fc47abc5f927d611b6f6aa0adfdec85eb93d6d29e9c8",
+  "newTriangleCount": 12080,
+  "undirectedTwiceEdges": 18120,
+  "sameDirectedPairs": 0,
+  "components": 25,
+  "componentsWithDirectedFailure": 0,
+  "examples": [],
+  "fullComponents": [
+    {
+      "firstTriangle": 0,
+      "triangles": 80,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7918702363967896,
+          11.204999923706055,
+          -12.0418701171875
+        ],
+        [
+          -1.7081297636032104,
+          11.28600025177002,
+          -11.9581298828125
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 0.0003075979488713477,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 80,
+      "triangles": 80,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7684775590896606,
+          11.239999771118164,
+          -12.018477439880371
+        ],
+        [
+          -1.7315224409103394,
+          12.130999565124512,
+          -11.981522560119629
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 0.0005767254804001754,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 160,
+      "triangles": 576,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -2.0336294174194336,
+          11.421358108520508,
+          -12.002479553222656
+        ],
+        [
+          -1.7577028274536133,
+          11.605770111083984,
+          -11.987152099609375
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 0.00012976180311677273,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 736,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.9473477602005005,
+          11.366911888122559,
+          -12.004776000976562
+        ],
+        [
+          -1.752689242362976,
+          11.53529167175293,
+          -11.99110221862793
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 2.114966094861113e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 944,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.8739938735961914,
+          11.521310806274414,
+          -12.00319766998291
+        ],
+        [
+          -1.7569372653961182,
+          11.631295204162598,
+          -11.991230964660645
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 7.794883517221014e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 1152,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.926792860031128,
+          11.391114234924316,
+          -12.000900268554688
+        ],
+        [
+          -1.8104934692382812,
+          11.435404777526855,
+          -11.988917350769043
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.2911644014246932e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 1360,
+      "triangles": 576,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.9521795511245728,
+          11.720529556274414,
+          -12.001440048217773
+        ],
+        [
+          -1.757765769958496,
+          11.855058670043945,
+          -11.988540649414062
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 5.40578437639836e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 1936,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.891103744506836,
+          11.677657127380371,
+          -12.004776000976562
+        ],
+        [
+          -1.7518601417541504,
+          11.80466365814209,
+          -11.99110221862793
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.5094214554275245e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 2144,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.8400943279266357,
+          11.792098045349121,
+          -12.00319766998291
+        ],
+        [
+          -1.7569034099578857,
+          11.873458862304688,
+          -11.991230964660645
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 5.547693904441309e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 2352,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.876627802848816,
+          11.699117660522461,
+          -12.000900268554688
+        ],
+        [
+          -1.7947927713394165,
+          11.730945587158203,
+          -11.989198684692383
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 6.437406723638255e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 2560,
+      "triangles": 576,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7421468496322632,
+          11.418828010559082,
+          -12.002479553222656
+        ],
+        [
+          -1.4631446599960327,
+          11.603196144104004,
+          -11.987152099609375
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 0.0001308594474878013,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 3136,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7472840547561646,
+          11.3643159866333,
+          -12.004776000976562
+        ],
+        [
+          -1.5503953695297241,
+          11.535212516784668,
+          -11.99110221862793
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 2.113700670265488e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 3344,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7431796789169312,
+          11.52070140838623,
+          -12.00319766998291
+        ],
+        [
+          -1.6246272325515747,
+          11.628888130187988,
+          -11.991230964660645
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 7.735055352632992e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 3552,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.6888442039489746,
+          11.388675689697266,
+          -12.000900268554688
+        ],
+        [
+          -1.5711716413497925,
+          11.433919906616211,
+          -11.988917350769043
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.3220909474095412e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 3760,
+      "triangles": 64,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7694014310836792,
+          11.525270462036133,
+          -12.019401550292969
+        ],
+        [
+          -1.7305985689163208,
+          11.542269706726074,
+          -11.980598449707031
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.9936241945882474e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 3824,
+      "triangles": 576,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7421157360076904,
+          11.718693733215332,
+          -12.001440048217773
+        ],
+        [
+          -1.5455548763275146,
+          11.853191375732422,
+          -11.988540649414062
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 5.4492586031525796e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 4400,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7481223344802856,
+          11.67577075958252,
+          -12.004776000976562
+        ],
+        [
+          -1.6073238849639893,
+          11.804603576660156,
+          -11.99110221862793
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.5092320713079997e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 4608,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7432169914245605,
+          11.791654586791992,
+          -12.00319766998291
+        ],
+        [
+          -1.6589384078979492,
+          11.871715545654297,
+          -11.991230964660645
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 5.506537800518106e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 4816,
+      "triangles": 208,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7047418355941772,
+          11.697347640991211,
+          -12.000900268554688
+        ],
+        [
+          -1.6219438314437866,
+          11.729866981506348,
+          -11.989198684692383
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 6.574845667431973e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 5024,
+      "triangles": 64,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7694014310836792,
+          11.794119834899902,
+          -12.019401550292969
+        ],
+        [
+          -1.7305985689163208,
+          11.81112003326416,
+          -11.980598449707031
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 1.9937244249229314e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 5088,
+      "triangles": 1136,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.918188452720642,
+          11.95279598236084,
+          -12.03128719329834
+        ],
+        [
+          -1.7458250522613525,
+          12.124518394470215,
+          -12.002713203430176
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 2.4001243391106768e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 6224,
+      "triangles": 756,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.8472070693969727,
+          11.952777862548828,
+          -12.015568733215332
+        ],
+        [
+          -1.7459149360656738,
+          12.032601356506348,
+          -11.996064186096191
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 4.290994957411474e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 6980,
+      "triangles": 1056,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7541799545288086,
+          11.954171180725098,
+          -12.00828742980957
+        ],
+        [
+          -1.5923880338668823,
+          12.11551284790039,
+          -11.979573249816895
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 2.345483318700466e-05,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 8036,
+      "triangles": 776,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7541083097457886,
+          11.953413009643555,
+          -11.997936248779297
+        ],
+        [
+          -1.66014564037323,
+          12.03358268737793,
+          -11.978053092956543
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 4.108554456208999e-06,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    },
+    {
+      "firstTriangle": 8812,
+      "triangles": 3268,
+      "badDirectedEdges": 0,
+      "AABB": [
+        [
+          -1.7893880605697632,
+          12.008000373840332,
+          -12.041694641113281
+        ],
+        [
+          -1.7032458782196045,
+          12.223999977111816,
+          -11.960762977600098
+        ]
+      ],
+      "orientedVolumeDiagnosticM3": 0.0005071093998650701,
+      "volumeIsMeaningfulOnlyIfWindingPasses": true
+    }
+  ]
+}

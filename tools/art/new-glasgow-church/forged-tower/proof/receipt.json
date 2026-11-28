@@ -1,0 +1,114 @@
+{
+  "scope": "True detached four-sample studio old/new original front, quarter and context; 2012 reference only. No camera calibration, provider pixels, stock-flight, measured 2020 tip or placement.",
+  "originalTriangles": 6376,
+  "revisedTriangles": 17104,
+  "nativeCapture": {
+    "r187": true,
+    "oneOpaqueChurchDraw": true,
+    "expandedThreeShaderDraw": true,
+    "assetPhotoTextures": 0,
+    "viewPlanSHA256": "e5a68599665cac92b1d7370a236ec1170293a5653573c15e53c11ce3a4406278"
+  },
+  "inputGeometryHashes": {
+    "prior": {
+      "position": "4113b91f2db438204e0db35ebe88c9164e85105f52bd97429aec47dea5571f0b",
+      "normal": "d7b8017f65b43a328a09757bf59fd3d59403ecd5561779fdb88b3337ecaa2ff8",
+      "uv": "e470a0a243a68c056aa1485cb62c28e18481e56731c50fc641390f0ecae836b0",
+      "churchRole": "9bab3d9dac1f538af6f9b0ccbe02e5a96767fc8cde3028bf74e5c20d4eac8aa4"
+    },
+    "new": {
+      "position": "9cb9546ad1ebe6c72b78fc47abc5f927d611b6f6aa0adfdec85eb93d6d29e9c8",
+      "normal": "8383fce6e7a9411212389788b2ad126868d1c06f74c0654618fcfeaac7e51f99",
+      "uv": "2bf0f32c8448ae3dbc8f51002ecf8c343abacb764cc2a6195e398122658cdf8b",
+      "churchRole": "810c701e60cec19c7a43390eca5823f64b22e933f94064aae8204a87b69f790d"
+    }
+  },
+  "shaderSourceHashes": {
+    "prior": {
+      "sun": [
+        0.43570381862935403,
+        0.7649022593715327,
+        -0.47443304695196326
+      ],
+      "vertex": "2d3b67b48bb9d3efb8ca91a728589865369f1c58be92c02914ba92ddbc89b8d7",
+      "fragment": "af766d1ba10b43e1177d7b06890a72c5027dc9ce7cf44e387206184467ebb04b"
+    },
+    "new": {
+      "sun": [
+        0.43570381862935403,
+        0.7649022593715327,
+        -0.47443304695196326
+      ],
+      "vertex": "2d3b67b48bb9d3efb8ca91a728589865369f1c58be92c02914ba92ddbc89b8d7",
+      "fragment": "69190b729211196e718259ad2690e4a0af114325213c8d43d156489591a91e43"
+    }
+  },
+  "views": [
+    {
+      "view": "ornament-front",
+      "oldNativeRGBA": "4cae98208ae22c5be19fbfb8ceb816c84cbe700846d784c44a100977a0ee1ff4",
+      "newNativeRGBA": "3f749efeff94d5b400f024f64d1511276216ec606f3b6757763aba29b98e5386",
+      "projectedJointBoxXYXY": [
+        347,
+        49,
+        633,
+        566
+      ],
+      "differentNativePixels": 44072,
+      "outsideBox": 0,
+      "bothImmediateRepeatedDrawsExact": true,
+      "losslessPair": "paired-iron.webp",
+      "sha256": "3b71de35b9bc1542066c42725e2454c2a5cddd481b2a0b60e3636c43e6b0000c",
+      "sourceCropXYXY": [
+        335,
+        39,
+        645,
+        576
+      ],
+      "cropSize": [
+        620,
+        537
+      ]
+    },
+    {
+      "view": "ornament-quarter",
+      "oldNativeRGBA": "e508c13b705e5a7d302ef18f12cfa6ac6bc9646946bb17b8cc0f5aace26727f0",
+      "newNativeRGBA": "cd53427c4109a5fb7e4f9c1cd9cb382c7b57da71c377901408866c6af8b1d218",
+      "projectedJointBoxXYXY": [
+        367,
+        49,
+        600,
+        563
+      ],
+      "differentNativePixels": 40058,
+      "outsideBox": 0,
+      "bothImmediateRepeatedDrawsExact": true,
+      "losslessPair": "paired-quarter.webp",
+      "sha256": "24d74e580b09efc1168169ad6162f23cf485287d2201219840ce2c9092f7e395",
+      "sourceCropXYXY": [
+        355,
+        39,
+        612,
+        573
+      ],
+      "cropSize": [
+        514,
+        534
+      ]
+    },
+    {
+      "view": "northwest-context",
+      "oldNativeRGBA": "b389c1a62229c129981739639791e32c64df139c7c8749bedf1cd30beb9965fa",
+      "newNativeRGBA": "a1b1174f999e7dc93858babd378341b588d8723803b943959fe0568acb388da4",
+      "projectedJointBoxXYXY": [
+        636,
+        37,
+        657,
+        79
+      ],
+      "differentNativePixels": 361,
+      "outsideBox": 0,
+      "bothImmediateRepeatedDrawsExact": true
+    }
+  ]
+}

@@ -53,3 +53,17 @@ above local ground**. The one-metre raster in the same footprint peaks at
 **14.03 m**, so it would cut the tall silhouette short if used alone.
 No support was found for lifting the whole roof to that height, and
 the larger mapped outline still cannot authorize a replacement.
+
+## The iron thistle, close up
+
+[Inspect the 2012 wrought-iron study](../../tools/art/new-glasgow-church/forged-tower/README.md)
+to compare the old block-in with the two-tier scrolls, channelled leaves and
+bracted flower. Both use the original illustrative socket and apex, with the
+unchanged church around them. The [three-quarter comparison](../../tools/art/new-glasgow-church/forged-tower/proof/paired-quarter.webp)
+is a matched native close view; it does not place the new mesh in flight or
+turn the 2020 point cluster into a measured ornament.
+
+The [independent forged-iron review](../../tools/art/new-glasgow-church/forged-review/INDEPENDENT-REVIEW.md)
+also checks the native unscaled overview. In that 80 × 77 pixel detached
+subject, the close-detail model changes only 14 pixels at the apex. It
+needs a cheaper silhouette tier before an in-flight replacement.
