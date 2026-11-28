@@ -48,3 +48,9 @@ The [same-frame Standard renderer replay](standard-option-v2/) later verified
 the actual opt-in prototype's native draw and unaffected old receivers.
 The tested prototype is not yet a playable release. The rollout must still
 prove compatibility and isolate the work from default scenery loading.
+
+The seam treatment does not remake the old upright bank. The later
+[matched NRCan elevation profiles](../../../tools/geodata/wood-islands-bank-profiles/)
+show the dated ground rising farther inland, with a several-metre
+difference under the old wall. The original geometry and water mask
+cannot be replaced independently near the edge.
