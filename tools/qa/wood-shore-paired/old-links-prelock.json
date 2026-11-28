@@ -1,0 +1,22 @@
+{
+  "source": "native-q2 predecessor role oracle; unchanged original host with four independent shader roles",
+  "sha256": "9717bacc4f32b8f9091a23bc38300be6671a98fd786449233cab2512a7a022b0",
+  "expectedNativePrograms": {
+    "sky": {
+      "35632": "a251f51837146367fbc2e0d7323f6ba118756166cfed42864789ed48d65f6ee9",
+      "35633": "91ac716d212890ec58cf591b4e0d288b6ae017592d247ca01ed23c093baa5433"
+    },
+    "water": {
+      "35632": "2065e51baeebaf9d3672da272e759e414d14ed787f3ba84925b245a80341e2cb",
+      "35633": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+    },
+    "curtain": {
+      "35632": "479322c3a7dfcf15ed1499346f673baa2bd78a83f22ab06adc67fa02770f6a8a",
+      "35633": "72e1da7cac2a32e96518629525e9721b89851dfed91cc536af1beb77ee47d36d"
+    },
+    "terrain": {
+      "35632": "5cb1e15225e1b99203c997412b72aea8543f59701f8497c502f802f0ca9936ed",
+      "35633": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+    }
+  }
+}

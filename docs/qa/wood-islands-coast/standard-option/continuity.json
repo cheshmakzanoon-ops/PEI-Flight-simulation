@@ -1,0 +1,74 @@
+{
+  "rawSHA256": "30e4322aec7c56cbf44b4ed7c808de0236c703dde14125a11e69a07f23f1c10d",
+  "scope": "Continuity of the observed software-rendered neutral Chase route, distinct from pixel eligibility or a general smooth-FPS claim. These are actual ordinary GPU submits; the three locked measurements are aligned to the same genuinely presented RAFs and are not counted twice.",
+  "ordinaryPresented": 179,
+  "lockedComparisonFrames": 3,
+  "lockedMatchedToLiveFrames": [
+    {
+      "sameRAFTravelM": 280.67673759317756,
+      "ordinaryActualSubmits": 1,
+      "matchedOrdinaryFrames": 1
+    },
+    {
+      "sameRAFTravelM": 329.63599312766115,
+      "ordinaryActualSubmits": 0,
+      "matchedOrdinaryFrames": 1
+    },
+    {
+      "sameRAFTravelM": 643.7849072812024,
+      "ordinaryActualSubmits": 0,
+      "matchedOrdinaryFrames": 1
+    }
+  ],
+  "firstTravelM": 4.4973842489452185,
+  "lastTravelM": 686.024186792129,
+  "maximumConsecutiveTravelGapM": 5.0688743933241085,
+  "actualSubmitAndAbsentSpans": [
+    {
+      "key": "no-product-draw",
+      "firstM": 4.4973842489452185,
+      "lastM": 4.4973842489452185,
+      "frames": 1
+    },
+    {
+      "key": "submitted",
+      "firstM": 9.557215452249853,
+      "lastM": 299.8094681442353,
+      "frames": 63
+    },
+    {
+      "key": "no-product-draw",
+      "firstM": 302.6231893735167,
+      "lastM": 686.024186792129,
+      "frames": 115
+    }
+  ],
+  "conservativeFrustumSpans": [
+    {
+      "key": "not-prepared",
+      "firstM": 4.4973842489452185,
+      "lastM": 4.4973842489452185,
+      "frames": 1
+    },
+    {
+      "key": "potential-visible",
+      "firstM": 9.557215452249853,
+      "lastM": 299.8094681442353,
+      "frames": 63
+    },
+    {
+      "key": "certified-offscreen",
+      "firstM": 302.6231893735167,
+      "lastM": 686.024186792129,
+      "frames": 115
+    }
+  ],
+  "possiblyVisibleButNoActualSubmit": {
+    "count": 0,
+    "phaseHistogram": {},
+    "travelM": []
+  },
+  "possiblyVisibleAbsentBetweenTwoConfirmedSubmits": [],
+  "nativeSubmitPhaseInvariant": true,
+  "caveat": "Potentially visible means no trivial whole-patch half-plane rejection using the captured geometry and frounded transforms. It does not assert that a visible stock sky sample exists, especially near the edge or when another opaque object occludes it."
+}

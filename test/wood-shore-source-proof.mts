@@ -1,0 +1,43 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {PlaneGeometry} from 'three';
+import {Terrain} from '../src/sim/terrain.ts';
+import {Cover} from '../src/sim/cover.ts';
+import {facet,GROUND_LIFT,WORLD_COLS,WORLD_ROWS} from '../src/sim/coastal-terrain.ts';
+import {woodStockClosure,WOOD_ARC_CELL} from '../src/sim/wood-coast-curtain-study.ts';
+import {makeWoodSkyGeometry} from '../src/render/wood-sky-underlay.ts';
+const byWorld=(p:string)=>readFileSync(new URL('../public/world/'+p,import.meta.url));
+const H=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex');
+const B=(b:ArrayBufferView)=>Buffer.from(b.buffer,b.byteOffset,b.byteLength);
+test('physical one-cell closure packs to the independently witnessed exact GPU source',()=>{
+ const t=JSON.parse(byWorld('terrain.json').toString()),m=JSON.parse(byWorld('cover.json').toString()),
+       tb=gunzipSync(byWorld(t.file)),cb=byWorld(m.file);
+ assert.equal(H(tb),t.sha256);assert.equal(H(cb),m.compressedSha256);
+ const T=new Terrain(t,new Int16Array(tb.buffer,tb.byteOffset,tb.byteLength/2));
+ const c=new Cover(m.width,m.height,gunzipSync(cb),undefined,m.compressedSha256);
+ const a=woodStockClosure(c,T);assert(a);assert.deepEqual(WOOD_ARC_CELL,[2779,2697]);
+ assert.equal(a.arcs.length,32);assert(a.errorBound<.0015);
+ const w=(T.right-T.left)/WORLD_COLS,d=(T.bottom-T.top)/WORLD_ROWS,n=112;
+ const x0=T.left+21*w,z0=T.top+21*d;
+ const g=new PlaneGeometry(w,d,n,n);g.rotateX(-Math.PI/2);
+ const P=g.getAttribute('position');
+ for(let k=0;k<P.count;k++)P.setY(k,T.atlasElevation(P.getX(k)+x0+w/2,P.getZ(k)+z0+d/2)+GROUND_LIFT);
+ assert.equal(H(B(P.array)),'b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b');
+ const visual=(x:number,z:number)=>{
+  const u=(x-x0)/w*n,v=(z-z0)/d*n;
+  const i=Math.floor(u),j=Math.floor(v),k=j*(n+1)+i;
+  assert(i>=0&&i<n&&j>=0&&j<n);
+  return facet(u-i,v-j,P.getY(k),P.getY(k+1),P.getY(k+n+1),P.getY(k+n+2));
+ };
+ const seal=makeWoodSkyGeometry(a,visual);assert(seal);
+ assert.equal(seal.getAttribute('position').count,192);
+ assert.equal(H(B(seal.getAttribute('position').array)),'332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247');
+ assert.equal(makeWoodSkyGeometry(a,()=>0),undefined);
+ const [i,j]=WOOD_ARC_CELL;
+ c.bytes[(j*m.width+i)*2+1]++;
+ assert.equal(woodStockClosure(c,T),undefined);
+ g.dispose();seal.dispose();
+});

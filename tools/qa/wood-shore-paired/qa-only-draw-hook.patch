@@ -1,0 +1,37 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -156,6 +156,7 @@
+ import {standardGreenGablesHouseRequested} from './app/scenery-profile.ts';
+ import {bowleyCoreRequested} from './app/scenery-profile.ts';
+ import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
++import {woodCoastOwnership,readProductOwners,readProductDebug} from './render/paired-wood-v3.ts';
+ import './app/style.css';
+ bootUI();
+ async function run(){
+@@ -1192,6 +1193,10 @@
+   }finally{stopWest2?.();}
+  };
+  const drawWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const pairedWood=woodShoreOption.allowed&&Reflect.get(window,'__woodCoastOnly')==='wood-product-v3-paired'?
++   woodCoastOwnership(renderer,scene,camera,()=>({site:SITES[activeSite].id,selected:SITES[ui.selected].id,
++     mode:ui.mode,flight:f,view}),()=>readProductOwners(world),()=>world.woodSeamState):undefined;
++ if(pairedWood)Reflect.set(window,'__woodProductReadOnly',()=>readProductDebug(world));
+  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
+  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
+  renderer.setAnimationLoop((now:number)=>{
+@@ -1697,11 +1702,14 @@
+       else if(hangar9Apron)hangar9Apron.render(route===HANGAR9_ROUTE&&view===0&&f.status!=='stopped'&&(ui.mode==='flight'||ui.mode==='paused')&&
+        !!buildings?.princeSurveyRoofActive&&!!buildings.princeRoofContactActive,drawWorld);
+       else{
++       const drawProduct=(enabled:boolean)=>{
+        const wood=woodSkyAddon;
+-       const endWood=wood&&route===WOOD_ISLANDS_HARBOUR_DEPARTURE.id&&view===0&&
++       const endWood=enabled&&wood&&route===WOOD_ISLANDS_HARBOUR_DEPARTURE.id&&view===0&&
+         (playing||ui.mode==='paused')&&f.status==='flying'?world.beginWoodSkyUnderlay(wood.runtime,renderer,camera,
+          (row,c,ap)=>vegetation.woodShadowDisjoint(row,c,ap,wood.bounds)):undefined;
+        try{drawWorld();}finally{endWood?.();}
++       };
++       if(pairedWood)pairedWood(drawProduct);else drawProduct(true);
+       }
+      }finally{eastWallGain.value=0;}
+     }finally{endQuay?.();}

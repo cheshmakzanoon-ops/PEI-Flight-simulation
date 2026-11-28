@@ -32,3 +32,21 @@ sightseeing through the harbour area, not exterior fidelity.
 
 [Native stock receipt](wood-islands-native-stock-receipt.json) ·
 [Local terrain limitations](../../tools/geodata/wood-islands-terrain/)
+
+## Optional one-cell shoreline seam treatment
+
+For the explicit Wood Islands preview, add
+`?departure=wood-islands-harbour&woodIslandsShoreJoin=1` to the local
+simulator URL and begin the normal flight. The option is separate from
+the base harbour pass. The rest of the world does not load the optional
+render module when the option is off.
+
+It only applies in the documented Standard Chase configuration with a
+1200 × 760 drawing buffer at device pixel ratio 1, native four-sample
+WebGL2 and the original local terrain, water and atmosphere draw.
+It silently leaves the original scene intact when those conditions or
+the signed source do not match. It is not a new coastline or a terrain,
+flight-contact or physics change. The rest of the bank remains stock.
+
+See [paired original and active captures](wood-islands-coast/standard-option/)
+for the same-frame native scope and the two out-of-view checks.

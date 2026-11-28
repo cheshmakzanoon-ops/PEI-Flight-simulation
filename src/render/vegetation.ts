@@ -1,3 +1,6 @@
+import type {WoodStockShadowBounds} from './wood-stock-shadow-bounds.ts';
+import type {DeviceAperture} from './wood-blend-disjoint.ts';
+import type {SkyRow} from './wood-sky-owner-guards.ts';
 import {opaqueCanopyCoverageBlend,inheritedCanopyCoverageBlend} from './canopy-coverage-alpha.ts';
 import type {OpenRoadLane} from './mapped-lane-canopy.ts';
 import type {RollingTreeShadows} from './rolling-tree-shadows.ts';
@@ -64,6 +67,22 @@ export class Vegetation {
  private stems=new THREE.InstancedBufferAttribute(new Float32Array(maxTrees*3),3).setUsage(THREE.DynamicDrawUsage);
  private shapes=new THREE.InstancedBufferAttribute(new Float32Array(maxTrees*4),4).setUsage(THREE.DynamicDrawUsage);
  private hedgeGround=new THREE.InstancedBufferAttribute(new Float32Array(maxTrees*4),4).setUsage(THREE.DynamicDrawUsage);
+ woodShadowDisjoint(row:SkyRow,camera:THREE.PerspectiveCamera,aperture:DeviceAperture,bounds:WoodStockShadowBounds){
+  const g=this.geom,m=this.shade.material,o=this.shade;
+  if(row.object!==o||row.geometry!==g||row.material!==m||row.group!==null||o.geometry!==g||
+     !(m instanceof THREE.ShaderMaterial)||m.vertexShader!==shadowV||m.fragmentShader!==shadowF||
+     g.getAttribute('stem')!==this.stems||g.getAttribute('shape')!==this.shapes||g.getAttribute('hedgeGround')!==this.hedgeGround||
+     m.precision&&m.precision!=='highp'||!m.forceSinglePass||!m.transparent||m.side!==THREE.DoubleSide||m.depthWrite||
+     m.blending!==THREE.NormalBlending||m.onBeforeCompile!==THREE.Material.prototype.onBeforeCompile||
+     m.customProgramCacheKey!==THREE.Material.prototype.customProgramCacheKey||
+     o.onBeforeRender!==THREE.Object3D.prototype.onBeforeRender||o.onAfterRender!==THREE.Object3D.prototype.onAfterRender)return false;
+  const e=g.index,t=g.getAttribute('uv');
+  if(!e||!(e.array instanceof Uint16Array)||e.normalized||e.count!==6||
+     !Array.from(e.array).every((x,i)=>x===[0,2,1,2,3,1][i])||
+     !t||t.count!==4||t.itemSize!==2||t.normalized||
+     !Array.from(t.array).every((x,i)=>x===[0,1,1,1,0,0,1,0][i]))return false;
+  return bounds.disjoint(g,camera,aperture);
+ }
  /** Construction-born ordinary shadow pointer, for exact local render custody. */
  stockBordenCanopyOwners(){
   if(this.shade.geometry!==this.geom||this.crown.geometry!==this.geom||

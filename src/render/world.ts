@@ -1,3 +1,7 @@
+import type {SkyRow} from './wood-sky-owner-guards.ts';
+import type {DeviceAperture} from './wood-blend-disjoint.ts';
+import type {WoodSkyUnderlay} from './wood-sky-underlay.ts';
+import type * as WoodAddon from './wood-sky-optional-runtime.ts';
 import {CAVENDISH_WATER_CORE as CAVENDISH_STANDARD_CORE} from '../sim/cavendish-water-core.generated.ts';
 import {prepareCavendishWaterSeat,type CavendishOwner} from './cavendish-water-seat.ts';
 import {BordenOpaqueScope} from './borden-opaque-scope.ts';
@@ -586,6 +590,29 @@ type KingsCrownStage={owner:Patch;stock:THREE.Mesh;measured:THREE.Mesh;morph:Kin
 type StMarysProposedGround=Readonly<{mesh:THREE.Mesh;gradeId:string;bounds:readonly [number,number,number,number];inChangedSupport:(x:number,z:number)=>boolean}>;
 interface Patch { relief?:ActiveRelief; id:string;i:number;j:number;lod:number;seams?:string;local:THREE.ShaderMaterial;status:'idle'|'loading'|'ready'|'missing'|'uncovered';retryAt?:number;failures?:number;detail?:THREE.Texture;detailSince?:number;coarse:THREE.Mesh;fine?:THREE.Mesh; x0:number;z0:number;w:number;d:number; }
 export class World {
+ private woodOldCurtain?:THREE.Mesh;
+ private woodOldOcean?:THREE.Mesh;
+ private woodSkyUnderlay?:WoodSkyUnderlay;
+ private woodSkySetup=false;
+ beginWoodSkyUnderlay(runtime:typeof WoodAddon,renderer:THREE.WebGLRenderer,camera:THREE.PerspectiveCamera,
+     special:(row:SkyRow,camera:THREE.PerspectiveCamera,aperture:DeviceAperture)=>boolean){
+  if(!this.woodSkySetup){
+   this.woodSkySetup=true;
+   const footprint=runtime.woodStockClosure(this.cover,this.terrain),curtain=this.woodOldCurtain,water=this.woodOldOcean;
+   if(footprint&&curtain&&water)this.woodSkyUnderlay=new runtime.WoodSkyUnderlay(renderer,this.scene,()=>{
+    const t=this.byId.get('21-21'),ground=t?.fine,sky=this.sky;
+    if(!t||!ground||!ground.visible||t.coarse.visible||t.lod!==112||t.relief||ground.material!==t.local||
+      !this.nativeRegularGroundStill('21-21',ground.geometry)||Array.isArray(curtain.material)||Array.isArray(sky.material)||Array.isArray(water.material))return;
+    return {sky:{object:sky,geometry:sky.geometry,material:sky.material},
+     water:{object:water,geometry:water.geometry,material:water.material},
+     curtain:{object:curtain,geometry:curtain.geometry,material:curtain.material},
+     ground:{object:ground,geometry:ground.geometry,material:ground.material}};
+   },async()=>await verifyDecodedCover(this.cover)==='e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9',
+   footprint,(x,z)=>this.visualGroundHeight(x,z),special);
+  }
+  return this.woodSkyUnderlay?.begin(camera);
+ }
+ get woodSeamState(){return this.woodSkyUnderlay?.state??'stock-option';}
  readonly sourisWaterTie={value:0};
  private readonly pinnedPastureDetail=new WeakSet<THREE.Texture>();
  private shoreFaces:THREE.Mesh[]=[];
@@ -1071,7 +1098,7 @@ export class World {
    }
    oceanMaterial.uniforms={...oceanMaterial.uniforms,sourisWaterTie:this.sourisWaterTie};
    const ocean=new THREE.Mesh(new THREE.PlaneGeometry(650000,650000,160,160),oceanMaterial);
-   ocean.rotation.x=-Math.PI/2;ocean.position.y=OCEAN_Y;scene.add(ocean);
+   ocean.rotation.x=-Math.PI/2;ocean.position.y=OCEAN_Y;scene.add(ocean);this.woodOldOcean=ocean;
    if(bordenCoast&&closeOpenCoast&&!legacyShore&&regularNorthRimTerrainSha){
     this.bordenOcean=ocean;this.bordenAtlasSha=regularNorthRimTerrainSha;
    }
@@ -1391,7 +1418,7 @@ export class World {
    }
    const m=new THREE.Mesh(g,rockGroups.has(key)?eastMaterial:material);
    if(boundedStone)stoneOwners.push({mesh:m,stock:material,authored:boundedStone});
-   m.name='shore-to-sea surface';if(legacyCulling.has(key))m.userData.stockCull=legacyCulling.get(key);
+   m.name='shore-to-sea surface';if(key==='2,5'&&m.material===material&&shortOpen)this.woodOldCurtain=m;if(legacyCulling.has(key))m.userData.stockCull=legacyCulling.get(key);
    if(this.tryonSeatEnabled&&key==='-2,-1'&&!cuts.has(key)&&!rockGroups.has(key)&&m.material===material)
     this.tryonSeatShore=m;
    if(key==='-4,2')this.bordenShore=m;
