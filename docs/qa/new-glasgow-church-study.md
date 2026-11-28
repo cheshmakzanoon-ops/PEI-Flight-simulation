@@ -44,3 +44,12 @@ is only image tone inside preselected masks, not a roof material,
 addition date, height or footing. The 2012 art is limited to the
 observed front and side; the site remains on stock geometry until
 the current envelope and ground contact can be verified.
+
+## Dated height evidence
+
+The [2020 raster and point-cloud follow-up](../../tools/geodata/new-glasgow-church-source/)
+found a compact group of native building-class returns up to **17.88 m
+above local ground**. The one-metre raster in the same footprint peaks at
+**14.03 m**, so it would cut the tall silhouette short if used alone.
+No support was found for lifting the whole roof to that height, and
+the larger mapped outline still cannot authorize a replacement.

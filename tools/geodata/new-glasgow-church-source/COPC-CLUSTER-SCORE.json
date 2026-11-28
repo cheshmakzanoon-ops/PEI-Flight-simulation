@@ -1,0 +1,247 @@
+{
+  "scope": "Same historical 2020 airborne acquisition only, no current roof or presentation claim.",
+  "prelock": "6e105588a549b3e7a2e65ffcabf62ca58c17ed8b970b73dae67cfe42ea1db313",
+  "rawWire": {
+    "receivedRemoteBytes": 3696819,
+    "remoteRanges": [
+      {
+        "byteRange": [
+          57223344,
+          57235055
+        ],
+        "sha": "d8414919e4792f37b5c41af68fba5145ee927cc2d49291642a6248dd413ce13b"
+      },
+      {
+        "byteRange": [
+          57223344,
+          57235055
+        ],
+        "sha": "d8414919e4792f37b5c41af68fba5145ee927cc2d49291642a6248dd413ce13b"
+      },
+      {
+        "byteRange": [
+          10279088,
+          10861993
+        ],
+        "sha": "cf34e1f7d17d278f809190a2aa6d6df681482eb8a07095845c18b8ae72b71c78"
+      },
+      {
+        "byteRange": [
+          12930794,
+          13569403
+        ],
+        "sha": "ccc7b601a4e4479be6cec56bcb1cfee35ebbbec8bad32b36f9f5de7d1d3edd99"
+      },
+      {
+        "byteRange": [
+          33167897,
+          34053515
+        ],
+        "sha": "9ea88eb41b701742751cf795c2d4c128603aa2ac691455e787932b5e2b9fc49d"
+      },
+      {
+        "byteRange": [
+          47462571,
+          47847974
+        ],
+        "sha": "6d9c0ffeb65ba666e52a1c9cce7a46da7d9e3cd2b5970cda028470a6a08b57af"
+      },
+      {
+        "byteRange": [
+          55308110,
+          56076991
+        ],
+        "sha": "5f45124dd4e6996d828e0a3c237188062c67abe695fd0f5eaa5d2884b0a0ef69"
+      },
+      {
+        "byteRange": [
+          56809735,
+          57221708
+        ],
+        "sha": "c62a39445a37ebc219ba7a1f5fff9414f3288dbb6aca176a4984dc1fa8b1024c"
+      }
+    ]
+  },
+  "noAbsoluteLASDatumClaim": true,
+  "localGroundControl": {
+    "count": 5107,
+    "median": -0.0010412597656248579,
+    "absP90": 0.04969083557128902
+  },
+  "canComparePointMinusInterpolatedLocalDTM": true,
+  "masks": {
+    "stock class6": {
+      "count": 903,
+      "pointAboveLocalDTMQuantiles": [
+        4.162136039733888,
+        5.556815164184571,
+        7.959183235168457,
+        10.598874961853026,
+        10.84353349761963,
+        14.104815509033203,
+        17.878000755310058
+      ],
+      "countsAbove": [
+        903,
+        903,
+        443,
+        162,
+        20,
+        11,
+        4,
+        0
+      ]
+    },
+    "stock first": {
+      "count": 924,
+      "pointAboveLocalDTMQuantiles": [
+        -0.03839218139648359,
+        5.372741847229005,
+        7.871705509185791,
+        10.617759784698487,
+        10.87507249984741,
+        14.088855295944212,
+        17.878000755310058
+      ],
+      "countsAbove": [
+        895,
+        895,
+        442,
+        164,
+        20,
+        11,
+        4,
+        0
+      ]
+    },
+    "stock-inset-1m class6": {
+      "count": 589,
+      "pointAboveLocalDTMQuantiles": [
+        5.506775726318359,
+        6.558995875549317,
+        8.380581596374512,
+        10.600560078430176,
+        10.784481086730958,
+        10.917244393310547,
+        10.978464439392091
+      ],
+      "countsAbove": [
+        589,
+        589,
+        348,
+        114,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stock-inset-1m first": {
+      "count": 586,
+      "pointAboveLocalDTMQuantiles": [
+        5.506775726318359,
+        6.553365673065186,
+        8.396748268127443,
+        10.602602043151855,
+        10.786605682373047,
+        10.917337359619141,
+        10.978464439392091
+      ],
+      "countsAbove": [
+        586,
+        586,
+        347,
+        114,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "comparator-only1m class6": {
+      "count": 3,
+      "pointAboveLocalDTMQuantiles": [
+        9.528909317016602,
+        9.537848292541504,
+        9.573604194641113,
+        9.673646620178221,
+        9.68615192337036,
+        9.696156165924071,
+        9.6986572265625
+      ],
+      "countsAbove": [
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "comparator-only1m first": {
+      "count": 3,
+      "pointAboveLocalDTMQuantiles": [
+        9.528909317016602,
+        9.537848292541504,
+        9.573604194641113,
+        9.673646620178221,
+        9.68615192337036,
+        9.696156165924071,
+        9.6986572265625
+      ],
+      "countsAbove": [
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "allTallClass6ReferenceGroups": {
+    "12": {
+      "n": 20,
+      "wholeEastingSpanM": 1.390363494399935,
+      "wholeNorthingSpanM": 1.5898129923734814,
+      "boundaryDistanceRangeM": [
+        0.08150004611965833,
+        0.9442644263670451
+      ],
+      "largestHeightAboveLocalDTM": 17.878000755310058,
+      "largestAbsoluteNativeHeightMUnresolvedDatum": 25.77,
+      "uniqueQuarterMetreCells": 16,
+      "firstReturns": 20
+    },
+    "14": {
+      "n": 11,
+      "wholeEastingSpanM": 1.0832826448604465,
+      "wholeNorthingSpanM": 0.9577058741124347,
+      "boundaryDistanceRangeM": [
+        0.08150004611965833,
+        0.8359922401989655
+      ],
+      "largestHeightAboveLocalDTM": 17.878000755310058,
+      "largestAbsoluteNativeHeightMUnresolvedDatum": 25.77,
+      "uniqueQuarterMetreCells": 9,
+      "firstReturns": 11
+    },
+    "16": {
+      "n": 4,
+      "wholeEastingSpanM": 0.23573153279721737,
+      "wholeNorthingSpanM": 0.5030071617220528,
+      "boundaryDistanceRangeM": [
+        0.1096535031934761,
+        0.46906134381360237
+      ],
+      "largestHeightAboveLocalDTM": 17.878000755310058,
+      "largestAbsoluteNativeHeightMUnresolvedDatum": 25.77,
+      "uniqueQuarterMetreCells": 3,
+      "firstReturns": 4
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "lens": "Dated PEI 2020 1m NP CanElevation bare earth and first-return surface; exact same EPSG:3979 and fixed integer window. No render, photograph, current geometry or roof material inference.",
+  "windowE0N0ColsRows": [2359908,310143,96,96],
+  "stockBuilding": "q03310/90",
+  "stockCompressedBuildingTile": "5ddee83dce2ad6915fcb83feb98328a174d458fbc0b88761914f44a316c63d15",
+  "dtmHeader": "93c9b02cf30096650c252e8299b3b0c4672aa8dcf48837bbd0985cffbb3d616b",
+  "dsmHeader": "a8b4d66c00fe586f3b13b41ed6718de3ef43dddf6c3307e4b04c144db833f7dd",
+  "masks": "Old plan interior, inset 1 and 2m; mapped-minus-old shadowed candidate from prior independent GeoLinc FID 60860, inset at least 1m from both boundaries; exterior terrain 2 to 7m from both plan bounds and with 2020 paired DSM-DTM <=.75m. Exterior and shape thresholds are not derived from elevation observations.",
+  "thresholdsMetresAboveLocalDTM": [0.5,1,2,4,6,8,10,12,14,16,18],
+  "refuse": "Surface evidence cannot distinguish contiguous roof from vegetation without geometric/temporal corroboration. Co-registration only, no 2012 or 2026 statements. No raster, photos, or comparator coordinates copied into game."
+}

@@ -1,0 +1,13 @@
+{
+  "scope":"Same historical 2020 airborne acquisition only, no current roof or presentation claim.",
+  "siblingRasterPrelockSHA":"a7d07bfcf7227615a5de7504887a5c373602816823a773d3de75fb387c5944fc",
+  "tile":"pei_2020_373000_706000",
+  "nativeHorizontalEPSG":2961,
+  "absoluteElevationDatum":"not supplied in the LAS header; local compatibility is a separately tested out-of-envelope class-2 residual, no vertical transformation authorized",
+  "wireBytes":57235056,
+  "etag":"8652076b4b4eb63c907739411bcc930f-7",
+  "first4096":"7a8cbf3119c9f0ba53c0adb779d7a598c4b98692e87aa9e84056357704d40ae2",
+  "readCap":12000000,
+  "rosters":"All finite unflagged returns in the same 96x96 projected raster X/Y footprint. Stock full, 1m inset and map-only inset kept distinct. Building class-6 and first returns separately; all ground controls class-2 and both base outlines at least 2m away. Never remove high outliers after seeing Z.",
+  "localAbsoluteCheck":{"minCount":180,"maxAbsoluteMedianMetres":0.12,"maxAbsP90Metres":0.30,"eligibility":"known local DTM interpolation, no datum change beyond the registered study"}
+}
