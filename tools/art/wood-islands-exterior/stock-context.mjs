@@ -59,10 +59,23 @@ const probe=Object.assign(Object.create(World.prototype),{terrain:land,mat:new T
 const t=probe.patch(land.left+i*wt,land.top+j*dt,wt,dt,112),orig=t.geometry;
 const X=orig.attributes.position.array.map((s,k)=>Math.fround(s+Math.fround(t.position.toArray()[k%3])));
 const seat=nativeFieldSeat(X,orig.index.array,112);
-const world=Object.assign(Object.create(Buildings.prototype),{mat:new T.ShaderMaterial(),t:land,atlasHash:tab.sha256});
-const m=world.generate(features,{...tile,x1:A.x,z1:A.z,x2:Z.x,z2:Z.z},false,84,false,tile.sha256);
+// Check the real stock constructor and normal emitter, then identify a row
+// with metadata only. This check never turns on an optional exterior.
+const world=new Buildings(new T.Scene(),land,tab.tiles,undefined,tab.sha256);
+const owner=world.tiles.find(t=>t.id===tile.id);assert(owner);
+assert.deepEqual([!!world.fitted,!!world.farms,!!world.homes],[true,true,true]);
+const ordinary=world.generate(features,owner);
+const m=world.generate(features,owner,false,84,false);
+assert(!m.geometry.index&&!m.geometry.groups.length&&m.geometry.drawRange.start===0&&m.geometry.drawRange.count===Infinity);
+m.updateMatrixWorld();
+for(const [k,v] of Object.entries(m.geometry.attributes))
+ assert.deepEqual(v.array,ordinary.geometry.attributes[k].array,'observing owner metadata must leave emitted '+k+' untouched');
+ordinary.geometry.dispose();
 const s=m.userData.beaconTriangles;assert(s?.length===2);
 const attr=m.geometry.attributes;
+assert.equal(attr.position.count,20268);
+assert.equal(sha(raw(attr.position.array)),'17a70a6dfda2da1b1bbaf5b8eea37b3fe04cef158764fca75397fb3fa9ed75b5');
+assert.equal(sha(raw(attr.position.array.subarray(s[0]*3,s[1]*3))),'8f440a45172d83d78ac4055fec6c9a8e6d8f58f6aff128bb119bd4df911cbcb3');
 const q=Object.fromEntries(Object.entries(attr).map(([k,v])=>[k,{
  count:v.count,completeSHA256:sha(raw(v.array)),exact84SHA256:sha(raw(v.array.subarray(s[0]*v.itemSize,s[1]*v.itemSize)))}]));
 const ys=(flag)=>Array.from({length:s[1]-s[0]},(_,i)=>s[0]+i).filter(i=>attr.topFlag.getX(i)===flag).map(i=>attr.position.getY(i));
@@ -113,13 +126,15 @@ for(let i=0;i<p0.count;i++)if(p0.getY(i)===0){lo=Math.min(lo,p0.getZ(i));hi=Math
 assert(wholeLongExtent>diameter&&hi-lo>diameter);
 study.dispose();
 const out={
- scope:'Canonical source CPU emitter snapshot, not native submitted scene or live camera. Detached appearance only.',
+ scope:'Ordinary stock constructor and emitter CPU replay, not native submitted scene or live camera. Detached appearance only.',
  actualProjectionBasis:[METRES_PER_LON,METRES_PER_LAT],
  placementHold:['2020 automatic roof segmentation is not wall/house or roof-component inventory','0.1 arc-second station locator is not a tower floor pin or measured bearing','No contemporary post-relocation foundation survey nor preferred native co-owner comparison','Long untested distance from current registered ordinary departures'],
  owners:{foldedTile:'21-21',aeb:'q1010/84',ownerTileWireSha:tile.sha256,ownerTileWireBytes:sl.length,fullAtlasSha:tab.sha256,
   original8PointRingSHA256:sha(JSON.stringify(target.footprint)),areaM2:area,stationLocatorInsideOldAEB:pointIn(loc),
   heightReturnAboveGround:target.height,minHeightReturnAboveGround:target.minHeight,neighborsByVertexFromOfficialLocator:near.slice(1)},
  submittedCPU:{aebTileVertexCount:attr.position.count,subjectInterval:s,roofTriangles:yRoof.length/3,
+  fullStockLayout:['fitted roofs','farm shells','house envelopes'],observationalTagPreservedAllAttributeBytes:true,
+  modelMatrix:m.matrixWorld.toArray(),
   roofDistinctY:[...new Set(yRoof)],wallYMinMax:vals(walls),attributes:q,
   groundGeometry:{positionSha:sha(raw(orig.attributes.position.array)),indexSha:sha(raw(orig.index.array)),uvSha:sha(raw(orig.attributes.uv.array))}},
  independentPlacementVeto:{bound:'Any point pair contained by the original roof ring must have distance <= maximum ring diameter. The detached body and eave knowingly exceed that bound even before placement and independently of rotation. No evidence that the complete as-built wall footprint equals this ring.',

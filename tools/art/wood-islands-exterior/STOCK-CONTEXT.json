@@ -1,5 +1,5 @@
 {
-  "scope": "Canonical source CPU emitter snapshot, not native submitted scene or live camera. Detached appearance only.",
+  "scope": "Ordinary stock constructor and emitter CPU replay, not native submitted scene or live camera. Detached appearance only.",
   "actualProjectionBasis": [
     76762.59317717304,
     111161.08375388647
@@ -41,12 +41,36 @@
     ]
   },
   "submittedCPU": {
-    "aebTileVertexCount": 19872,
+    "aebTileVertexCount": 20268,
     "subjectInterval": [
       5622,
       5688
     ],
     "roofTriangles": 6,
+    "fullStockLayout": [
+      "fitted roofs",
+      "farm shells",
+      "house envelopes"
+    ],
+    "observationalTagPreservedAllAttributeBytes": true,
+    "modelMatrix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      30479.508772115092,
+      0,
+      57671.759765063536,
+      1
+    ],
     "roofDistinctY": [
       21.526166915893555
     ],
@@ -56,33 +80,33 @@
     ],
     "attributes": {
       "position": {
-        "count": 19872,
-        "completeSHA256": "e65a22ff777496a623cf7d821212e64535a9e7ab73870154cceccfcda6b374a8",
+        "count": 20268,
+        "completeSHA256": "17a70a6dfda2da1b1bbaf5b8eea37b3fe04cef158764fca75397fb3fa9ed75b5",
         "exact84SHA256": "8f440a45172d83d78ac4055fec6c9a8e6d8f58f6aff128bb119bd4df911cbcb3"
       },
       "uv": {
-        "count": 19872,
-        "completeSHA256": "903e82f6a72ce4b600a77b1d4f5c6492fdddcc03f3695f9d69c10f139f6c5368",
+        "count": 20268,
+        "completeSHA256": "1e21c1cc1723c5b44586252922d29a5e00252a2a40b19a50048d5135f1785db5",
         "exact84SHA256": "766a660953f72b0158d8835c6d0fff10e8ad6e920e82d12fee098a72c32c6148"
       },
       "color": {
-        "count": 19872,
-        "completeSHA256": "6cec1456fa3031326f026652c2c58e288969f916865bbbc7e7d2edec85a8fbdf",
+        "count": 20268,
+        "completeSHA256": "3afbef7368dfe693900e589a18f0d1fb69d760c8c85ecaa8d97d0462f31002bd",
         "exact84SHA256": "f74a28f11bf78afde914a42e9615671bb17e23b26a19def9ec38304df23b1643"
       },
       "topFlag": {
-        "count": 19872,
-        "completeSHA256": "ae1f08c9ae5f5d7d31f24296c9b530472fa41490abdaf6aaee78b1c68bb6d835",
+        "count": 20268,
+        "completeSHA256": "688fd1c6a2bdce26a30d7160d91bdd3e9141606b2d38da7d8e47ed35266cca2d",
         "exact84SHA256": "b74b676650f8728134c577ea8c092cce37611f8c1c613e27aff1bfeb51ce5528"
       },
       "facadeStyle": {
-        "count": 19872,
-        "completeSHA256": "028fd3836fd985ed2bcc0c4bb37dd6869a6b28e3b6afaa97e494b94a599c6692",
+        "count": 20268,
+        "completeSHA256": "9da1f949e6e4e21a57e2154cfc58c0ef2ec0f3bc94fe2c3419c4ea787443e68e",
         "exact84SHA256": "efbb03b7a7f6fd3c29391d4d0281e1830a85caadd831c3f04716faca4107a42e"
       },
       "normal": {
-        "count": 19872,
-        "completeSHA256": "fa486c693c38c3981785214ffdfa71ae0b023d6f06c17dd802beff02bcfdda89",
+        "count": 20268,
+        "completeSHA256": "ed69a9cefeff835fd639af1b9ed5ff0423b868cfb85a32918d2a7b066ede6994",
         "exact84SHA256": "66a9ebcf8a105ea76936515e7447d1c0452aecfff919d36677226c39555b2f1b"
       }
     },
