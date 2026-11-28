@@ -1,0 +1,115 @@
+{
+  "scope": "Detached matrix, original old wall is retained in all four arms. Shape old vs joined, old atlas discard vs experimental flat-sea visibility. Neither sea mask is a survey, no gameplay claims.",
+  "nativeRaster": {
+    "samples": 4,
+    "alpha": 8,
+    "depth": 24,
+    "width": 1200,
+    "height": 760,
+    "dpr": 1
+  },
+  "results": {
+    "literal": {
+      "arms": {
+        "old-stock": {
+          "imageSHA": "0520910f815679f1a1199d1fb10766cfde7fcbd52b3fed8303ab0a49b67ab944",
+          "waterSamples": 114936,
+          "wallSamples": 46605
+        },
+        "joined-stock": {
+          "imageSHA": "931223da1716fbd6bafb95cbe232dfe8cc415bfa7ea25a0555b5080e422b94a0",
+          "waterSamples": 114967,
+          "wallSamples": 47417
+        },
+        "old-depth": {
+          "imageSHA": "2dfcad1519555bf42ab842cb667bd07eca934a9af44f4fe64e98f0587f94d9f0",
+          "waterSamples": 0,
+          "wallSamples": 12308
+        },
+        "joined-depth": {
+          "imageSHA": "30195ef3fb7fbe8c0a7ac99f2f7fccea63a2dd21b4afafa6bd424b077a74315d",
+          "waterSamples": 183354,
+          "wallSamples": 46915
+        }
+      },
+      "deltas": {
+        "old-stock to joined-stock": {
+          "pixelsWithNewSea": 14,
+          "pixelsWithLostSea": 0,
+          "oldWallSampleDelta": 812,
+          "anyRGBChanges": 266084
+        },
+        "old-depth to joined-depth": {
+          "pixelsWithNewSea": 46084,
+          "pixelsWithLostSea": 0,
+          "oldWallSampleDelta": 34607,
+          "anyRGBChanges": 299255
+        },
+        "old-stock to old-depth": {
+          "pixelsWithNewSea": 0,
+          "pixelsWithLostSea": 28868,
+          "oldWallSampleDelta": -34297,
+          "anyRGBChanges": 39108
+        },
+        "joined-stock to joined-depth": {
+          "pixelsWithNewSea": 22212,
+          "pixelsWithLostSea": 5010,
+          "oldWallSampleDelta": -502,
+          "anyRGBChanges": 28637
+        }
+      }
+    },
+    "oblique": {
+      "arms": {
+        "old-stock": {
+          "imageSHA": "699bab262672ae49dccc31139e8327c7d90d9e7f90b947f314959c439f352eef",
+          "waterSamples": 1631508,
+          "wallSamples": 144844
+        },
+        "joined-stock": {
+          "imageSHA": "ffda362974906d8220549dbd5d09c84a0378501395e35ce222b900387222a318",
+          "waterSamples": 1631550,
+          "wallSamples": 145730
+        },
+        "old-depth": {
+          "imageSHA": "dbe84972eb26778f98306daa5914eb6dd71bb2b031d26b3944f2217a9e6b0e1a",
+          "waterSamples": 0,
+          "wallSamples": 39437
+        },
+        "joined-depth": {
+          "imageSHA": "35997a11a9fc795d003a50c9cc5cde78762fa71dbb81e2a62be6ed0dc03de4ac",
+          "waterSamples": 1641358,
+          "wallSamples": 144777
+        }
+      },
+      "deltas": {
+        "old-stock to joined-stock": {
+          "pixelsWithNewSea": 13,
+          "pixelsWithLostSea": 0,
+          "oldWallSampleDelta": 886,
+          "anyRGBChanges": 343392
+        },
+        "old-depth to joined-depth": {
+          "pixelsWithNewSea": 410648,
+          "pixelsWithLostSea": 0,
+          "oldWallSampleDelta": 105340,
+          "anyRGBChanges": 763900
+        },
+        "old-stock to old-depth": {
+          "pixelsWithNewSea": 0,
+          "pixelsWithLostSea": 407993,
+          "oldWallSampleDelta": -105407,
+          "anyRGBChanges": 435144
+        },
+        "joined-stock to joined-depth": {
+          "pixelsWithNewSea": 19694,
+          "pixelsWithLostSea": 17055,
+          "oldWallSampleDelta": -953,
+          "anyRGBChanges": 37665
+        }
+      }
+    }
+  },
+  "errors": [],
+  "outside": []
+}

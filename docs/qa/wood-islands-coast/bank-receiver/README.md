@@ -70,3 +70,8 @@ The [measured terrain geometry workbench](../../../../tools/art/wood-islands-mea
 renders the respective shapes in Three.js with the same neutral finish
 and the original flight camera. It is a detached visual check, not
 an installation or permission to change the old wet/dry classifier.
+
+The subsequent [joined terrain workbench](../../../../tools/art/wood-islands-joined-bank/)
+verifies exact outer edges and isolates the atlas and depth-only sea
+rules in matched native-size views. It keeps the original wall in each
+arm and does not install a game patch.

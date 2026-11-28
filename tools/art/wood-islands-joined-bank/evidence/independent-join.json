@@ -1,0 +1,50 @@
+{
+  "scope": "Independent geometry/old/delta of detached smooth-normal fixture only. No native gameplay or color-owner measurement.",
+  "publicDataSHA256": {
+    "dated-e.bin": "1a916d20fc93b1b0b29f860e6d2862fd90b202b7f48d537f0cf1c758f316b4c5",
+    "dated-p.bin": "b56ace68bfad4b55ccdccd2fa9ef4f3681acbe4171bfa9656c72ee6e36bf109b",
+    "dry-body-e.bin": "9aff98cac610847a967367a41b3181534098e26ecd94f7b75f56e192a2f78900",
+    "dry-body-p.bin": "81267b08e6cacf571039a6973eb3d3e4c222a395cf1bf0af3ac9a94c112a1547",
+    "old-e.bin": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "old-p.bin": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b",
+    "old-wall.bin": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+    "shape.json": "7ab5510fa597aeae27357ea0c2562dcf8de8e189ece163ed10c9ad868cd7cc8a",
+    "signed-subregion.bin": "f6fbf92589ecc12f19d50beb73b5f65b862bdbafc81505884b1b72717df1f918",
+    "stock-outside-e.bin": "3ec77ad087f1e3feff31fdcb629aeddc87aa977d2aa438bcf2b528ecf0f6aa67"
+  },
+  "heldStockTriangles": 25004,
+  "replacedOldSourceCells": 42,
+  "joinedTriangles": 59304,
+  "identicalOldRemovedRegionAndJoinedOuterEdgeCount": 26,
+  "everyEmittedJoinTriangleUpward": true,
+  "smoothedNormalGainAt26SharedBoundaryEndpointsExactZeroOnFloat32": true,
+  "note": "Every actual outer segment has exactly matching old endpoint words; the boundary fade is zero at those uploaded endpoints. GPU interpolation/sampling and shade at the subpixel edge are not exhaustively proven.",
+  "images": [
+    {
+      "view": "literal",
+      "heldOldPNG": "0520910f815679f1a1199d1fb10766cfde7fcbd52b3fed8303ab0a49b67ab944",
+      "newFlatSmoothPNG": [
+        "dd9b3dc06717a886458ef008a0e7f430930b153a6a5b2c8d0bfb14bf6bc61b08",
+        "931223da1716fbd6bafb95cbe232dfe8cc415bfa7ea25a0555b5080e422b94a0"
+      ],
+      "changesNonzeroOver5Max": [
+        151328,
+        5555,
+        16
+      ]
+    },
+    {
+      "view": "oblique",
+      "heldOldPNG": "699bab262672ae49dccc31139e8327c7d90d9e7f90b947f314959c439f352eef",
+      "newFlatSmoothPNG": [
+        "b9b7aa2ad162e729234ca5a44d049a03c60d5b93014e8801b068642c82b9d225",
+        "ffda362974906d8220549dbd5d09c84a0378501395e35ce222b900387222a318"
+      ],
+      "changesNonzeroOver5Max": [
+        199703,
+        7198,
+        15
+      ]
+    }
+  ]
+}

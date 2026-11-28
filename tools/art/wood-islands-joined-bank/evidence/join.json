@@ -1,0 +1,18 @@
+{
+  "scope": "A joined Three.js visual geometry prototype only. No new shore classifier, props or physics. Conserve all outside old terrain faces and parent edge interpolation.",
+  "datedRasterSHA256": "7d31148faf9f35c508dfaffce0bce29b8fa4e126ef1145fd0c806c86de2b21e4",
+  "wholeParentCellsRemoved": 42,
+  "preservedStockIndexCountInOriginalOrder": 75012,
+  "patchVertexCount": 29666,
+  "patchTriangleCount": 59304,
+  "exactDirectedOriginalWeldEdges": 26,
+  "exactOriginalWeldFloat32Bits": true,
+  "sourceValidNewVertices": 22289,
+  "oldFallbackInvalid": 7377,
+  "unblendedMeasuredCoreVertices": 9342,
+  "maximumNewDeltaM": 4.994377200774998,
+  "patchP": "81267b08e6cacf571039a6973eb3d3e4c222a395cf1bf0af3ac9a94c112a1547",
+  "patchE": "9aff98cac610847a967367a41b3181534098e26ecd94f7b75f56e192a2f78900",
+  "outsideE": "3ec77ad087f1e3feff31fdcb629aeddc87aa977d2aa438bcf2b528ecf0f6aa67",
+  "result": "Geometry only. Requires exact rendering custody, independent color/water/props physics proof and current shoreline policy."
+}

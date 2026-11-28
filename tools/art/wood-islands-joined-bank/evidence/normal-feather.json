@@ -1,0 +1,82 @@
+{
+  "scope": "Detached Three.js joined dry-grade feasibility. Original mask, sea and coast wall retain the diagnostic role. No public scene, terrain physics or shoreline policy change. The original recorded camera is reused with a neutral material and only a small crop, not the original scene shader or optics.",
+  "fixtureManifest": "8f27d1ed8736186a5bfd7da23ffb8132fccb439af342b50acd97740687d901f7",
+  "errors": [],
+  "external": [],
+  "windows": [
+    {
+      "view": "literal",
+      "crop": [
+        0,
+        414,
+        1200,
+        760
+      ],
+      "registeredOldRestoration": true,
+      "images": {
+        "old": {
+          "calls": 3,
+          "triangles": 25536,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "joinedLand": 59304,
+            "outsideLand": 25004
+          },
+          "path": "old-literal.png",
+          "sha256": "0520910f815679f1a1199d1fb10766cfde7fcbd52b3fed8303ab0a49b67ab944"
+        },
+        "dated": {
+          "calls": 4,
+          "triangles": 84756,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "joinedLand": 59304,
+            "outsideLand": 25004
+          },
+          "path": "dated-literal.png",
+          "sha256": "931223da1716fbd6bafb95cbe232dfe8cc415bfa7ea25a0555b5080e422b94a0"
+        }
+      },
+      "colorDelta": 266084
+    },
+    {
+      "view": "oblique",
+      "crop": [
+        0,
+        35,
+        1200,
+        604
+      ],
+      "registeredOldRestoration": true,
+      "images": {
+        "old": {
+          "calls": 3,
+          "triangles": 25536,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "joinedLand": 59304,
+            "outsideLand": 25004
+          },
+          "path": "old-oblique.png",
+          "sha256": "699bab262672ae49dccc31139e8327c7d90d9e7f90b947f314959c439f352eef"
+        },
+        "dated": {
+          "calls": 4,
+          "triangles": 84756,
+          "stats": {
+            "oldLand": 25088,
+            "oldWall": 446,
+            "joinedLand": 59304,
+            "outsideLand": 25004
+          },
+          "path": "dated-oblique.png",
+          "sha256": "ffda362974906d8220549dbd5d09c84a0378501395e35ce222b900387222a318"
+        }
+      },
+      "colorDelta": 343392
+    }
+  ]
+}
