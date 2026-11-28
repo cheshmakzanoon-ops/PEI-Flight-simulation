@@ -1,0 +1,80 @@
+{
+  "scope": "Private Q3-based ordinary player A/B for original closed hull directional glint only; no gameplay/runtime release.",
+  "departure": "wood-islands-harbour",
+  "phaseInputs": "Same exact neutral air start, original Chase camera and independently declared physical distance bands. Protected roles never recolored, replaced, suppressed or moved.",
+  "travelBandsM": [
+    [
+      10,
+      18
+    ],
+    [
+      31,
+      39
+    ],
+    [
+      641,
+      661
+    ]
+  ],
+  "assetClosedPosition": [
+    34999.093580109395,
+    -0.055,
+    61390.67344975911
+  ],
+  "assetYawRad": 1.5707963267948966,
+  "unknownFit": "This is a fictitious at-sea static view; no as-built berth, motion, real tide, survey, wake or underwater source asserted.",
+  "aperture": [
+    28,
+    418,
+    459,
+    735
+  ],
+  "palette": [
+    [
+      231,
+      27,
+      89
+    ],
+    [
+      26,
+      195,
+      241
+    ]
+  ],
+  "conservation": "At every pixel: subject marked native k = marked stock water k minus marked same water with real opaque subject k. Compare blank original and same pose unlit proof. Other nonwater world effects may not change.",
+  "nonvacuity": "Both positives require at least 1000 colored stock-resolution subject pixels; no authored difference outside subject native marked pixels. Body support is from linked live local-to-camera transforms and all literal closed original triangles, not a picked crop.",
+  "laterBlends": "Every actual blended draw must be independently projected entirely outside the broad old aperture or give native negative ANY_SAMPLES_PASSED with actual viewport/source/depth, no color or depth writes during the auxiliary query. Includes instanced draw entry points.",
+  "sourceOnly": "Exact archived linked Q3 ocean/ship program, literal navy ferry active only for compares, no production mount. All route/camera/physics/public bytes inherited.",
+  "oldNativeSHA256": "2aec59cf89a9e8243df771455ce1c0386a43ef5ddeb0a742783e9a4e2ad27e69",
+  "oldSampleAuditSHA256": "9052e9263ea638b41630ea27e6518b8448a2f00dd7fadb3fefede17abaf47741",
+  "labSourceManifestSHA256": "20d334ccd7820d53fef7401721bdaee4d10c68e117c59c10947c1eb083e5f4da",
+  "minPureAfterSupport": [
+    200,
+    200
+  ],
+  "minStrongRGBOver2": [
+    64,
+    64
+  ],
+  "minimumAboveSeaSourceRoleVertices": 3696,
+  "maximumDirectGlintSuppression": 0.62,
+  "inwardFloatingReserveM": 0.022,
+  "independentPixelSquarePad": 0.8,
+  "receiver": "Full conservative actual projected nominal hull-only cast must be 4/4 original pure stock ocean before adding the identical ship. Native A/B counts must conserve original water through subject and stay identical active; glint support subset. No other layer may change, including alpha; actual ordered sorted draw preserved.",
+  "late": "Actual active uniforms still equal one, both ship and entire projected sea region fully behind the near plane. All reported images byte-identical original.",
+  "liveRaster": "r187 default RGBA8, D24, real 4\u00d7, no scissor/XR and no new samples/alphas. Same linked log expressions plus independent 0\u20134 sample ownership; no claim default-FBO depth subsample transfer.",
+  "host": {
+    "key": "wood-ferry-direct-glint-q1",
+    "port": 4707,
+    "shell": "bundled shared headless shell",
+    "script": "qa/drive.sh",
+    "ordinaryBegin": "isTrusted",
+    "relativePoseOnly": true
+  },
+  "lateAndColorThresholdsUnchanged": true,
+  "r187OpaqueContextCorrection": {
+    "priorPreBeginHoldSHA256": "2db4597c10cb209b83915f0444c8b5a43a899e8e73f7a6f14f594a568aed4bcd",
+    "why": "r187 WebGLRenderer creates stock context alpha:true while original logical alpha:false is unchanged. Preserve native D24/RGBA8 4x, actual alpha255, and exact marks. No fixture geometry, material or thresholds changed.",
+    "touched": "physical alpha/depth guard and observational status only"
+  }
+}

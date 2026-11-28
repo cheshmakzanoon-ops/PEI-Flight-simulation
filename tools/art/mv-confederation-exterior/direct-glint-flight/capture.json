@@ -1,0 +1,214 @@
+{
+  "sampleContract": "Unscaled lossless RGB crops of matching original and optically active frames. Left and right use identical camera, actual hull, old sky, terrain, old sea ownership and all other geometry. Original full RGBA8 PNGs and program/typed payloads were scored before cropping.",
+  "rawNativeReceiptSHA256": "553c4b0e9d4180e8a0c1468bf3d478d8216d68b3741803cc7187345313bc6b1e",
+  "sourceManifestSHA256": "c7590ea71e238c31160484f847dba711e2774aa62ca83ca2b6ce31dcbebdfb6c",
+  "bundlesManifestSHA256": "50d3c7ff8002d729fcbb6416d6ba73e168abc9041d4a1cae2515f55cb83537f6",
+  "trialPlanSHA256": "9a086d18d2ee06bccfd651d87810ed8829ddd7c0d8b44275f028f63e6efe8a55",
+  "scorerSHA256": "b9f12f254db9110c95340b0651f19f8ecc1743454d02960dae57ef1a98987ba1",
+  "cleanLaunch": {
+    "site": "wood-islands-harbour",
+    "mode": "dispatch",
+    "camera": "Chase",
+    "raster": {
+      "contextAttributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "bits": [
+        8,
+        24
+      ],
+      "samples": 4,
+      "log": true,
+      "dpr": 1,
+      "size": [
+        1200,
+        760
+      ]
+    },
+    "errors": [],
+    "outside": []
+  },
+  "positiveViews": [
+    {
+      "travel": 10.681656437606787,
+      "testedChangedActualPixelCentres": 3296,
+      "hitsOriginalHull3DWorldSunRay": 3296,
+      "allAlphaUnchanged": true,
+      "changedBBox": [
+        136,
+        533,
+        427,
+        642
+      ],
+      "maxRGBCodes": 54,
+      "nativeOldPNG": "0f0d7d1ab98cfb189c9441f813a009201eda649ebcb1047ad17a9056d25ede3f",
+      "nativeActivePNG": "521073d6ac22e5097ec3d6e42df6cda312e47355ffba08cd5126ee2dfb96515f",
+      "cropLTRB": [
+        121,
+        433,
+        441,
+        656
+      ],
+      "centralGutterPx": 6,
+      "file": "flight-1-1x.webp",
+      "webpSHA256": "cd7f25b671e299fcd2959085193034835e580902dd97b84f8f8094a267ca11d7",
+      "oldCropRGBSHA256": "38b89f286130546eb1a08a6713d69518b583663065f9168cc400785e31ade5c1",
+      "activeCropRGBSHA256": "d4189bfe03e9608ce52d088ae80cbc1460313504929a7381745a8c2436e42503",
+      "ferryMatrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        34999.09375,
+        -0.054999999701976776,
+        61390.671875,
+        1
+      ],
+      "viewMatrix": [
+        0.7990933060646057,
+        -0.06673736870288849,
+        0.597491443157196,
+        -0.0,
+        -6.938893903907228e-18,
+        0.9938197731971741,
+        0.11100564152002335,
+        0,
+        -0.6012070178985596,
+        -0.08870386332273483,
+        0.7941547632217407,
+        0,
+        8855.6337890625,
+        7735.078125,
+        -69856.15625,
+        1
+      ],
+      "projectionMatrix": [
+        1.2702701091766357,
+        0,
+        0,
+        0,
+        0,
+        2.0056896209716797,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004768371582,
+        -1,
+        0,
+        0,
+        -0.1600000411272049,
+        0
+      ]
+    },
+    {
+      "travel": 34.29694724565088,
+      "testedChangedActualPixelCentres": 5171,
+      "hitsOriginalHull3DWorldSunRay": 5171,
+      "allAlphaUnchanged": true,
+      "changedBBox": [
+        79,
+        565,
+        395,
+        707
+      ],
+      "maxRGBCodes": 55,
+      "nativeOldPNG": "9633391f49f88eab242cea6cde934c690b18453dc3f418b9c50976ab1ca9f273",
+      "nativeActivePNG": "c6ac6db7a974ec56afe1ee7a6e9b85a6ea492d175c46569a9615d2ae78120a21",
+      "cropLTRB": [
+        64,
+        453,
+        409,
+        720
+      ],
+      "centralGutterPx": 6,
+      "file": "flight-2-1x.webp",
+      "webpSHA256": "fe1d0dc975b04ff54a0e8a9dfc625a61c555dadfbaa79893a6d0c1e0b10466a2",
+      "oldCropRGBSHA256": "d5e61afab15ebd69d7aa2d480140c2b6c8d9b3d4ccfbb4838caf4cba8bcade54",
+      "activeCropRGBSHA256": "e4e5f6d3f04089e9ab21dff4089f72e7003f495e00b82a41cd8338a102535a6f",
+      "ferryMatrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        34999.09375,
+        -0.054999999701976776,
+        61390.671875,
+        1
+      ],
+      "viewMatrix": [
+        0.7997942566871643,
+        -0.06345478445291519,
+        0.5969109535217285,
+        -0.0,
+        -2.0816681711721685e-17,
+        0.9943970441818237,
+        0.10570964962244034,
+        0,
+        -0.6002742648124695,
+        -0.08454596996307373,
+        0.7953130006790161,
+        0,
+        8773.109375,
+        7361.5458984375,
+        -69885.2109375,
+        1
+      ],
+      "projectionMatrix": [
+        1.2702701091766357,
+        0,
+        0,
+        0,
+        0,
+        2.0056896209716797,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004768371582,
+        -1,
+        0,
+        0,
+        -0.1600000411272049,
+        0
+      ]
+    }
+  ],
+  "lateNegative": {
+    "travelM": 643.7849072812024,
+    "all20ImageBytesMatchOriginal": true,
+    "all20NativePNG": "fcea99db0fc9d7047735e30c4f81516b51f0381e71c3b8a4282e4e8034195941",
+    "activeGain": 1
+  },
+  "sunXYZ": [
+    -0.5988930463790894,
+    0.7386347651481628,
+    -0.3094280958175659
+  ],
+  "sourceHullPositionPrefixSHA256": "30e1866f46d44cad4ff526599a0bbab8ca6f96fca0677468589765abc793c05e"
+}

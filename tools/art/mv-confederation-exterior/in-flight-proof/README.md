@@ -37,3 +37,7 @@ or seabed. No game code imports or enables this fixture.
 The optional [scorer](score-conservation.py) runs on a retained native raw
 capture, the trial plan and the [closed art receipt](../studio/receipt.json).
 The full temporary capture buffers are not redistributed.
+
+[Next: matched direct-sun waterline test](../direct-glint-flight/) demonstrates
+a visible but limited contact-lighting gain on the same original steel. It
+does not change the ordinary playable map.
