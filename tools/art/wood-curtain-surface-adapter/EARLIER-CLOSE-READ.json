@@ -1,0 +1,13 @@
+{
+  "existingDetachedLabOnly": "tools/art/wood-islands-bank-study earlier intact sealed experiment; not the present shader and not a game capture",
+  "beforeImageSHA256": "6c8d27de5ebe761bde87b42e6c57338be96770d446fb136a55208d81ed779df8",
+  "afterImageSHA256": "78f49fe28455b5d49231270bf8fea7690f0fe74a74f6b44a8baefa72dfd6d0a0",
+  "gate": "use first/last pure bank y per column; top fractions 0..0.13 vs middle 0.32..0.62, inverse sRGB Rec.709; 12-pixel-eroded pure core for Gaussian band analysis (nearest mask rejects whole-paper labels)",
+  "plainAndActiveCapMedianLinearY": [0.072979748, 0.060628779],
+  "plainAndActiveMiddleMedianLinearY": [0.149481436, 0.137254186],
+  "activeMinusOldCapMedian": -0.011480663,
+  "signedLinearYDeltaBandRMSFineMesoBroad": [0.0041774918, 0.0066177831, 0.0116080354],
+  "bandDefinition": "[delta−blur0.8, blur0.8−blur2, blur2−blur6]",
+  "medianDeltaRGBDisplay": [6,-3,-5],
+  "conclusion": "Earlier art was strongest at broad scales with a dark cap and warm hue shift. The new adapter keeps original linear RGB ratios, has no extra tint/cap/moisture terms, and tries a small metre-scaled relief response instead. Original V1/V2 and improved sculpted scene remain unchanged."
+}

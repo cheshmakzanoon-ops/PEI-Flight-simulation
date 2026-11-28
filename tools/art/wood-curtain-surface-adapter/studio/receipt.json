@@ -1,0 +1,396 @@
+{
+  "scope": "synthetic mesh roles and byte-pinned ordinary world curtain shaders; detached, no discovered real owner",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "three": "r187",
+  "frame": [
+    1080,
+    700
+  ],
+  "color": "RGBA8, 4x MSAA, no dither",
+  "depth": "D24 multisample; exact resolved array via NV_read_depth, not individual sample readback",
+  "logarithmicDepthBuffer": true,
+  "logDepthBufFC": 0.10859532238103015,
+  "ownerDrawsBeforeAndAfter": 1,
+  "ownerTriangles": 12,
+  "selectedSpan": {
+    "first": 12,
+    "end": 24
+  },
+  "shaderSHA": {
+    "plain": {
+      "v": "b6cf1f8f4ca31fabb38751f2b2b7425e031d662c0c1f67a671ff30f5af53e384",
+      "f": "01688a143c823a9491bfad95577479daa0ffb908daef870250a6faf19838c1ca"
+    },
+    "plainActive": {
+      "v": "56361ebf6ec4ec3667f9cd225a2a1645cb0d1534d6f2165f292eb863f278984f",
+      "f": "af10683e99fb5333052cdd8c1967c13d634324e5f061e1423b3b7eb77c2106bf"
+    },
+    "mark": {
+      "v": "56361ebf6ec4ec3667f9cd225a2a1645cb0d1534d6f2165f292eb863f278984f",
+      "f": "ebb7dd9aaecfd5e07bf19fd43ef687901bff9df9e080be081811bbc495c36aee"
+    },
+    "aerial": {
+      "v": "b6cf1f8f4ca31fabb38751f2b2b7425e031d662c0c1f67a671ff30f5af53e384",
+      "f": "d8a4a48196e310f1145e8148be35d9cc7ba296cc56dcf2ba7eacb28ac9a3d6e4"
+    },
+    "aerialActive": {
+      "v": "56361ebf6ec4ec3667f9cd225a2a1645cb0d1534d6f2165f292eb863f278984f",
+      "f": "59581479d9ddae05c3d106a9dc33d04bf778c82e4ca138b52f1d068e996a44fc"
+    },
+    "context": {
+      "v": "b6cf1f8f4ca31fabb38751f2b2b7425e031d662c0c1f67a671ff30f5af53e384",
+      "f": "e9fd7915c86588c83413c19c354c8f546980998d749d02f420ca34463256fb19"
+    }
+  },
+  "oldShaderPins": {
+    "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "plain": "0310018adbfc058c02372e855ed5b5e36b6aaa7b56aebd268b9cce89a1a0ee4b",
+    "aerial": "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+  },
+  "assetless": true,
+  "planSHA": "619b0646c65b3d4df7afe5c4fbb35256316b846491c118757cd257b59859b427",
+  "windows": [
+    {
+      "view": {
+        "id": "west",
+        "eye": [
+          19370.3671875,
+          12,
+          -28039.34375
+        ],
+        "target": [
+          19421.3671875,
+          1.08,
+          -28112.34375
+        ],
+        "rangeM": 89.71759247772981,
+        "min": 480,
+        "matrices": [
+          [
+            0.8197591378790429,
+            0.06970735592535332,
+            -0.5684503851645317,
+            0,
+            0,
+            0.9925650586943398,
+            0.12171525894111151,
+            0,
+            0.5727084387922081,
+            -0.09977719573629004,
+            0.8136642768041336,
+            0,
+            179.33327779505703,
+            -4159.854950309051,
+            33824.24445981174,
+            1
+          ],
+          [
+            1.2999840701678835,
+            0,
+            0,
+            0,
+            0,
+            2.00568970825902,
+            0,
+            0,
+            0,
+            0,
+            -1.0000004571429617,
+            -1,
+            0,
+            0,
+            -0.16000003657143694,
+            0
+          ]
+        ]
+      },
+      "anySelectedBankAtPositiveY": 5290,
+      "pureSelected": 5026,
+      "pureBelowSeaInExposedNegative": 602,
+      "protectedPure": {
+        "water": 329791,
+        "turf": 41452,
+        "foreground": 107,
+        "other-curtains": 14172
+      },
+      "profiles": {
+        "plain": {
+          "pureSelectedRGBOver1": 2152,
+          "maxPureRGBDelta": 8,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.0082403,
+            0.0,
+            0.0082271
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "aa28af57f0e11c9614dfe8cad0ddc01731368a4c7a17fc6148b6a4cfea13dee3",
+          "repeatActiveExact": true
+        },
+        "aerial": {
+          "pureSelectedRGBOver1": 2152,
+          "maxPureRGBDelta": 8,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.0082403,
+            0.0,
+            0.0082271
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "aa28af57f0e11c9614dfe8cad0ddc01731368a4c7a17fc6148b6a4cfea13dee3",
+          "repeatActiveExact": true
+        }
+      },
+      "files": [
+        {
+          "file": "west-before.webp",
+          "sha256": "bff8161d03c35cc616fa0422889104fa45d6355b186c5a58d27ae8c3712cea0d"
+        },
+        {
+          "file": "west-after.webp",
+          "sha256": "0f8ef6fe395843656e12f546bc63a3b5b1083bdc67a5eede518ac67aa51e7788"
+        },
+        {
+          "file": "west-selected.png",
+          "sha256": "5205f04c724e7671552e6b3a265c842cfbe0e5d85fe01ddb200c678318802f4a"
+        },
+        {
+          "file": "west-compare-1x.webp",
+          "sha256": "2a700ddcaa3a281a6602282fe9e22851b893f5873360cbab23cbb73a30b57f1e"
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "east",
+        "eye": [
+          19504.3671875,
+          20,
+          -28003.34375
+        ],
+        "target": [
+          19421.3671875,
+          1.08,
+          -28112.34375
+        ],
+        "rangeM": 138.30389148538086,
+        "min": 280,
+        "matrices": [
+          [
+            0.7955992437357673,
+            -0.08287674543478697,
+            0.600127726765905,
+            0,
+            -1.3877787807814457e-17,
+            0.9905986600594459,
+            0.13680019988446895,
+            0,
+            -0.6058232773400799,
+            -0.10883813557098532,
+            0.7881195447889595,
+            0,
+            -32482.73727102555,
+            -1451.1852224395436,
+            10362.13498257918,
+            1
+          ],
+          [
+            1.2999840701678835,
+            0,
+            0,
+            0,
+            0,
+            2.00568970825902,
+            0,
+            0,
+            0,
+            0,
+            -1.0000004571429617,
+            -1,
+            0,
+            0,
+            -0.16000003657143694,
+            0
+          ]
+        ]
+      },
+      "anySelectedBankAtPositiveY": 2179,
+      "pureSelected": 1996,
+      "pureBelowSeaInExposedNegative": 218,
+      "protectedPure": {
+        "water": 319012,
+        "turf": 38317,
+        "foreground": 22,
+        "other-curtains": 9965
+      },
+      "profiles": {
+        "plain": {
+          "pureSelectedRGBOver1": 165,
+          "maxPureRGBDelta": 4,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.003954,
+            0.0,
+            0.003954
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "c57dbc4f441d4dffa5846fdf94d09f7d997dab2c9a00cbc94679cc74f707928c",
+          "repeatActiveExact": true
+        },
+        "aerial": {
+          "pureSelectedRGBOver1": 165,
+          "maxPureRGBDelta": 4,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.003954,
+            0.0,
+            0.003954
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "c57dbc4f441d4dffa5846fdf94d09f7d997dab2c9a00cbc94679cc74f707928c",
+          "repeatActiveExact": true
+        }
+      },
+      "files": [
+        {
+          "file": "east-before.webp",
+          "sha256": "5fd8da754119b37b7d8d64429f0da2faaf38fe55579774653cf110050cae9dd3"
+        },
+        {
+          "file": "east-after.webp",
+          "sha256": "1ffff005f7ba579d370596f3043d043c8304dadd97ec06bf5a496d95dd8ab0cf"
+        },
+        {
+          "file": "east-selected.png",
+          "sha256": "476789a85dbde3ed98579c880bd7457bf06ac21ef833a0554a09feaeb1f1e62f"
+        },
+        {
+          "file": "east-compare-1x.webp",
+          "sha256": "f50a83adb2766ca3aa898edad743f8001df5e4cc518923a820e7a1243ea59a12"
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "close",
+        "eye": [
+          19405.3671875,
+          5.2,
+          -28087.34375
+        ],
+        "target": [
+          19421.3671875,
+          1.15,
+          -28112.34375
+        ],
+        "rangeM": 29.95667705203633,
+        "min": 1000,
+        "matrices": [
+          [
+            0.8422714006615115,
+            0.07287749127589692,
+            -0.5341046329072867,
+            0,
+            6.93889390390723e-18,
+            0.9908189786121167,
+            0.13519523520465698,
+            0,
+            0.5390536964233673,
+            -0.1138710801185889,
+            0.8345384889176355,
+            0,
+            -1203.9993302152945,
+            -4617.702907075988,
+            33803.76291372292,
+            1.0000000000000002
+          ],
+          [
+            1.2999840701678835,
+            0,
+            0,
+            0,
+            0,
+            2.00568970825902,
+            0,
+            0,
+            0,
+            0,
+            -1.0000004571429617,
+            -1,
+            0,
+            0,
+            -0.16000003657143694,
+            0
+          ]
+        ]
+      },
+      "anySelectedBankAtPositiveY": 49788,
+      "pureSelected": 49001,
+      "pureBelowSeaInExposedNegative": 6471,
+      "protectedPure": {
+        "water": 308576,
+        "turf": 57235,
+        "foreground": 932,
+        "other-curtains": 7358
+      },
+      "profiles": {
+        "plain": {
+          "pureSelectedRGBOver1": 29239,
+          "maxPureRGBDelta": 11,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.0148362,
+            0.0,
+            0.0126582
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "b155923cbd6661eae3cf822f4f6dadc46b77509bd550e754d2391687db81af52",
+          "repeatActiveExact": true
+        },
+        "aerial": {
+          "pureSelectedRGBOver1": 29239,
+          "maxPureRGBDelta": 11,
+          "pureLinearLumaDeltaP10_50_90": [
+            -0.0148362,
+            0.0,
+            0.0126582
+          ],
+          "opaqueAlphaExact": true,
+          "unselectedRGBExact": true,
+          "stockGain0AndRollbackExact": true,
+          "sameActualResolvedDepth": true,
+          "depthR32SHA256": "b155923cbd6661eae3cf822f4f6dadc46b77509bd550e754d2391687db81af52",
+          "repeatActiveExact": true
+        }
+      },
+      "files": [
+        {
+          "file": "close-before.webp",
+          "sha256": "ec62798e14e535d290b8dd203203aab5e0e6e3809a6c178955362081bf3fb921"
+        },
+        {
+          "file": "close-after.webp",
+          "sha256": "b6873f0e86b2cb9bd87bf87fa370114debde0d1bfd419406828794c88a1c3490"
+        },
+        {
+          "file": "close-selected.png",
+          "sha256": "268b799d1c672db72371b7b85c8a9d56cdc0a9600ce0b06d25951f8c1a3b0b4a"
+        },
+        {
+          "file": "close-compare-1x.webp",
+          "sha256": "defa546c88638013b10b5c9874d65f8d84dbcb8a27a480cc0d311cf27d851b71"
+        }
+      ]
+    }
+  ]
+}
