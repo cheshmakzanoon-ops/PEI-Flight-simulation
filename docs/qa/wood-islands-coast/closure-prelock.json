@@ -1,0 +1,40 @@
+{
+  "scope": "Private real sky-only single cell [2779,2697] underlay. No chart, measured terrain or true new coastline; no stock source changes.",
+  "departure": "wood-islands-harbour",
+  "travelBandsM": [
+    [
+      278,
+      290
+    ],
+    [
+      329,
+      341
+    ],
+    [
+      641,
+      661
+    ]
+  ],
+  "expectedControls": "Native paired exact held old draw order. New old-style opaque shader is between real sky and existing opaque, no depth write/test. Source pin and two existing scene functions only.",
+  "palette": [
+    [
+      227,
+      34,
+      107
+    ],
+    [
+      23,
+      177,
+      237
+    ]
+  ],
+  "oldViewApertureXYXY": [
+    0,
+    532,
+    272,
+    760
+  ],
+  "newRawScopeSealing": "Complete world frame. On/off new curtain count may arise from old sky only; old water, ground, curtain and all untagged opaque unchanged.",
+  "closure": "Expected substantial aperture reduction on first true old stock part, exact unchanged stock and unprobed aperture at later second and true exit.",
+  "separateFromEarlierRefusal": "The first broader test refuses if any blended draw intersects its old large ROI at the second control. This distinct version omits the blend query only when every exact new geometry vertex has a signed margin below -0.12 outside one physical homogeneous clip half-plane, then requires stock exact; no weakening during any potentially visible attachment."
+}

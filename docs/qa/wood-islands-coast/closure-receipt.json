@@ -1,0 +1,128 @@
+{
+  "scope": "Private render-only sky closure. Original source, hardware alpha, coast sign and physics unchanged. No surveyed coastline or product admission.",
+  "nativeBuildManifestSHA256": "bb9f8557517ade5cf490783fcae60595647071518371e5c1cd50b545bf6c8776",
+  "nativeRawBundleReceiptSHA256": "9717bacc4f32b8f9091a23bc38300be6671a98fd786449233cab2512a7a022b0",
+  "phases": [
+    {
+      "metrics": {
+        "travelM": 278.4258945045279,
+        "perPixelSkyConservationExact": true,
+        "originalTerrainSeaCurtainExact": true,
+        "oldSkySamples": 677,
+        "newSkySamples": 61,
+        "newCurtainSamples": 616,
+        "changedRGBPixels": 177,
+        "normalizedExteriorChanges": 0,
+        "effectivelyHiddenLater": false
+      },
+      "actualPackedArcSHA256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+      "negativeActualBlendQueries": 11,
+      "stockOrderedDraws": 337,
+      "sameFrameVariantsRGBAByteSHA256": {
+        "original": "6c9aa0a4a0cd2391aa3ffa0ee80656a7ba0a9725b401333f353c1c294d4cd1e3",
+        "curtainA": "92670fc80795111ded592b2ac9606165b2ef75f2dd7798b707439a73a7f7f6ad",
+        "curtainB": "cc9d8d6c6fc9d008cc9fc1992f27efac94d83aef106d2cb3be97cbef86072585",
+        "terrainA": "d64e0752e8ebac5b7d34bfb9331792bbb6634e9c6ee274bc03eaf5c5936f26c7",
+        "terrainB": "eb9a379cb5db06e9a6c5a6ebfd01184a2a6e29a4ce60a2f3fbc740a378799275",
+        "waterA": "e0ac2f4ff60eb459de9d136b676e2ed417665b253c11a89014d245ecff94b6d7",
+        "waterB": "e1d9872e2f26c9a60a714cc153bb61bce32657a150459ebd9f7835f5fabb7f1c",
+        "skyA": "a530c4a8efe777d05818c968db985936baaffbb405bba470235e65ab23424463",
+        "skyB": "663cc115d3c5342452a5d20fd1e731b5e487355fa061c63d2ff46af3adfe7010",
+        "seat": "645430d884b2e54f6d3c18c1a33a626160a86aacb2356574b5061307e723aa17",
+        "in-curtainA": "c0cb89bbf35c75cde1f527430f0b423006b88965990fc49266b3fc9a1f3e2596",
+        "in-curtainB": "75ad6f9d561a08cca8974dba27442a09dd4b17aa675d89593ab0c188244d6b93",
+        "in-terrainA": "b07ed31505943e88554e6ea7477447d1e123d608de400e6bf3b69f4ded8877a6",
+        "in-terrainB": "6125ef482f29de01001903129a38dbe6d6fa30494bd66ece17d4467b2604093c",
+        "in-waterA": "db32ca9664ba6f40352251ed24b342a9d189e2052d797ca2f00ff870e9d2f915",
+        "in-waterB": "ab3457ee7961b2c4f34612cbba0da03ebe7230c198ebf0fd1cdc0b7405a19a17",
+        "in-skyA": "8c69cb95af455b24fb61756b8fb30853a10ee803b1a9fe46ac17b3e15310e94d",
+        "in-skyB": "f39d4d6df8714926504480ce3063dcf87a52a8394811d18071d9c122f03567af",
+        "sealA": "5e4b82af7b33b70610b3173883bd5aabaadec05c395128cf1de8fab670d9e515",
+        "sealB": "cb1752d74492835764c70f0131afc4577f696e6c0607c1fcff2fec02f38b77a5",
+        "restore": "6c9aa0a4a0cd2391aa3ffa0ee80656a7ba0a9725b401333f353c1c294d4cd1e3"
+      }
+    },
+    {
+      "metrics": {
+        "travelM": 333.0127293233664,
+        "unchangedOriginalColor": true,
+        "actualCameraClipUpperBounds": [
+          -34.40994386314196,
+          283.9425019720802,
+          19.391115154194267,
+          237.93580659734107,
+          124.17487358022481
+        ],
+        "literalAllNativeFramesIdentical": false,
+        "inapplicableBlendQueryBecauseNoProjectedShape": true
+      },
+      "actualPackedArcSHA256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+      "negativeActualBlendQueries": 0,
+      "stockOrderedDraws": 337,
+      "sameFrameVariantsRGBAByteSHA256": {
+        "original": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "curtainA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "curtainB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "terrainA": "4d893b4adb42c36c28ee631fb19ecaecd28f617696b1be81a539d8b977c2b662",
+        "terrainB": "a0e7c91a6ca5aa851df8e297457ea41c7340860631c997670236f768609771ac",
+        "waterA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "waterB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "skyA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "skyB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "seat": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-curtainA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-curtainB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-terrainA": "4d893b4adb42c36c28ee631fb19ecaecd28f617696b1be81a539d8b977c2b662",
+        "in-terrainB": "a0e7c91a6ca5aa851df8e297457ea41c7340860631c997670236f768609771ac",
+        "in-waterA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-waterB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-skyA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "in-skyB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "sealA": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "sealB": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91",
+        "restore": "4f1bbf737885e3dac92db7cbd84d84f303bc6e1f3a752b05a661b3752ebb6d91"
+      }
+    },
+    {
+      "metrics": {
+        "travelM": 643.7849072812024,
+        "unchangedOriginalColor": true,
+        "actualCameraClipUpperBounds": [
+          -352.5300229125587,
+          -15.387904328212244,
+          -359.62331276620716,
+          -0.500049928741646,
+          -184.54997224347608
+        ],
+        "literalAllNativeFramesIdentical": true,
+        "inapplicableBlendQueryBecauseNoProjectedShape": true
+      },
+      "actualPackedArcSHA256": "332254efcc9fc2dd25d755b755f64706548824a3864a4e4865e62b1274da7247",
+      "negativeActualBlendQueries": 0,
+      "stockOrderedDraws": 336,
+      "sameFrameVariantsRGBAByteSHA256": {
+        "original": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "curtainA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "curtainB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "terrainA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "terrainB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "waterA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "waterB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "skyA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "skyB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "seat": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-curtainA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-curtainB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-terrainA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-terrainB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-waterA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-waterB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-skyA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "in-skyB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "sealA": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "sealB": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c",
+        "restore": "90a9ff82d2be77da02f1e2c197376d45c1fc3106ee8fba2ffcf3fbad59eea01c"
+      }
+    }
+  ]
+}

@@ -49,3 +49,8 @@ The separate [original bank material studio](../../../tools/art/wood-islands-ban
 compares matte sediment, edge relief and moisture in a synthetic rig, not
 in these old terrain or curtain pixels. It cannot fix the measured coverage
 slit or classify the real bank. No renderer imports it.
+
+The [one-cell sky-closure trial](closure-study.md) replaces 616 of 677 old sky
+samples in an ordinary native flight capture without altering the old
+water, terrain or curtain coverage. It is a separate render-only
+experiment, not enabled in the game.
