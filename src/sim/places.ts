@@ -121,3 +121,10 @@ export function runwayAt(x:number,z:number){
  return RUNWAYS.find(r=>{const dx=x-r.p.x,dz=z-r.p.z,along=dx*r.dx+dz*r.dz;
  return along>=0&&along<=r.length&&Math.abs(dx*r.dz-dz*r.dx)<=r.width*.5;});
 }
+
+/** Informal inland sightseeing only. Appended after the existing dispatch entries. */
+export const TIGNISH_NEIGHBOUR_ROOF_DEPARTURE:Site={
+ id:'tignish-rooftops',name:'Tignish · neighbourhood pass',region:'Prince County',
+ lon:-64.0331739579,lat:46.9531230212,heading:331,height:52,
+ note:'Fly northwest across Tignish. Look just left of the nose for the long roof north of the church. Its broad form follows 2020 LiDAR, not a current survey. Virtual sightseeing only.',
+};

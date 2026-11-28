@@ -1,0 +1,41 @@
+  (window as any).__tignishPrep=()=>{
+    if((window as any).__tignishReady)return true;
+    const b=buildings as any,owner=b?.meshes.get('q221232');
+    if(!owner||!owner.userData.tignishRidge2020)return false;
+    if((window as any).__tignishPending)return false;
+    (window as any).__tignishPending=true;
+    void(async()=>{
+     const tile=b.tiles.find((t:any)=>t.id==='q221232'),raw=await b.pack.read(tile.offset,tile.bytes);
+     const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),(x:any)=>x.toString(16).padStart(2,'0')).join('');
+     if(digest!=='e463fe9b6df51d4d8ca540dc3074496fbee609a680a206e7b5ce0f5fbf9ecb8d')throw Error('source');
+     const rows=await (b.constructor as any).decodeChunk(raw); const make=(d:string)=>b.generate(rows,tile,false,158,false,d);
+     const fake=make('bad-wire'),now=make(digest),sg=fake.geometry,ng=now.geometry,R=owner.geometry;
+     const equal=(v:ArrayLike<number>,w:ArrayLike<number>)=>v.length===w.length&&Array.from(v).every((x,i)=>x===w[i]);
+     for(const k of Object.keys(R.attributes))if(!equal(R.attributes[k].array,ng.attributes[k].array))throw Error('registered differs from source-generated '+k);
+     const oldRange=fake.userData.beaconTriangles,newRange=now.userData.beaconTriangles;
+     for(const k of Object.keys(R.attributes)){
+      const a=sg.attributes[k],n=ng.attributes[k],j=a.itemSize;
+      if(!equal(a.array.subarray(0,oldRange[0]*j),n.array.subarray(0,newRange[0]*j))||!equal(a.array.subarray(oldRange[1]*j),n.array.subarray(newRange[1]*j)))throw Error('neighbor attribute changed '+k);
+     }
+     const guard=(geo:any,range:number[])=>{const a=geo.clone(),n=a.getAttribute('position').count,p=new Float32Array(n);
+      p.fill(1,range[0],range[1]);a.setAttribute('roofWitness',new THREE.BufferAttribute(p,1));return a;};
+     const marked=owner.material.clone();marked.vertexShader='attribute float roofWitness;varying float roofOwnerV;\n'+marked.vertexShader.replace('void main(){','void main(){roofOwnerV=roofWitness;');marked.fragmentShader='varying float roofOwnerV;\n'+marked.fragmentShader.replace('float mist=','if(roofOwnerV>.5){gl_FragColor=vec4(1.,0.,1.,1.);return;}float mist=');
+     const oldGuard=guard(sg,oldRange),newGuard=guard(ng,newRange);
+     for(const [geo,mat] of [[sg,owner.material],[oldGuard,marked],[newGuard,marked]]){const temp=new THREE.Scene(),mesh=new THREE.Mesh(geo,mat);mesh.frustumCulled=false;mesh.position.copy(owner.position);temp.add(mesh);renderer.render(temp,camera);}
+     renderer.render(scene,camera);(window as any).__tignishReady={b,owner,sg,ng,oldGuard,newGuard,marked,oldRange,newRange,R};})();
+    return false;
+  };
+  (window as any).__tignishFrame=()=>{
+   const {b,owner,sg,ng,oldGuard,newGuard,marked,oldRange,newRange,R}=(window as any).__tignishReady;
+   if(ui.mode!=='flight'||b.meshes.get('q221232')!==owner||owner.geometry!==R||!owner.userData.tignishRidge2020)throw Error('lost ordinary owner');
+   const project=(x:number,y:number,z:number)=>{const v=new THREE.Vector3(x,y,z).project(camera);return [(v.x+1)*renderer.domElement.width/2,(-v.y+1)*renderer.domElement.height/2,v.z];};
+   const windows:any={};const native=renderer.renderBufferDirect;
+   const draw=(key:string,geo:any,mat:any)=>{const queue:string[]=[],actual:any[]=[];
+    renderer.renderBufferDirect=function(...z){const [cam,sc,g,m,o]=z;if(cam!==camera||sc!==scene)throw Error('wrong direct frame');queue.push(o.uuid+':'+m.uuid);if(o===owner){if(g!==R||m!==owner.material)throw Error('wrong active owner');z[2]=geo;z[3]=mat;actual.push([o.uuid,g.getAttribute('position').count,geo.getAttribute('position').count]);}return native.apply(this,z);};
+    try{renderer.render(scene,camera);windows[key]={image:renderer.domElement.toDataURL('image/png'),queue,actual,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}finally{renderer.renderBufferDirect=native;}
+   };
+   try{draw('ordinary',R,owner.material);draw('stock',sg,owner.material);draw('stockMask',oldGuard,marked);draw('newMask',newGuard,marked);draw('restore',R,owner.material);}
+   finally{renderer.renderBufferDirect=native;renderer.render(scene,camera);}
+   let min=[1e6,1e6],max=[-1e6,-1e6];for(const [g,r] of [[sg,oldRange],[ng,newRange]])for(let i=r[0];i<r[1];i++){
+    const a=g.getAttribute('position'),q=project(a.getX(i)+owner.position.x,a.getY(i),a.getZ(i)+owner.position.z);if(q[2]<-1||q[2]>1)continue;min=[Math.min(min[0],q[0]),Math.min(min[1],q[1])];max=[Math.max(max[0],q[0]),Math.max(max[1],q[1])];}
+   return {pose:{site:SITES[activeSite].id,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,eye:camera.position.toArray(),viewMatrix:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),size:[renderer.domElement.width,renderer.domElement.height]},plannedBounds:[min,max],oldRange,newRange,frames:windows};};

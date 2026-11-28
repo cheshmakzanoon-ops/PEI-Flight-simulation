@@ -4,6 +4,8 @@
 
 ## Fly the province
 
+**Tignish, Prince County:** choose **Tignish · neighbourhood pass** to compare the low town skyline with a [2020 LiDAR-supported roof](qa/tignish-neighbour-roof.md) north of the church.
+
 | System | What is in this build |
 | --- | --- |
 | **World** | LiDAR-derived terrain, a 2025 satellite-colour mosaic, a refined coastline and water, 245 near-detail imagery tiles, 19,465 road segments and 85,866 LiDAR-derived building footprints. Woodland follows land cover with [streamed provincial stand heights](qa/forest-height-stream.md); [roof-centred tree stems are excluded](vegetation-clearance.md). Confederation Bridge, St. Dunstan’s Basilica and both [point light stations](landmarks/lighthouses.md) have custom models. The [Matthew and McLean Heritage Building](qa/souris-mclean.md) in Souris has a measured roof and a reconstructed storefront. The [former railway station in Summerside](qa/summerside-railway-station.md) replaces the old flat massing with a survey-informed exterior. Surveyed roof planes refine 108 existing outlines across [Kings](qa/kings-neutral-roofs.md), [Prince](qa/prince-neutral-roofs.md) and [Queens](qa/queens-neutral-roofs.md) counties, including a [Charlottetown gable checked against raw LiDAR](qa/queens-survey-roof.md). [Fifty-nine large roofs](qa/large-roof-tone.md) use colour from the verified 2025 satellite mosaic. [Hangar 4 at Slemon Park](qa/hangar-4.md) has a measured roof silhouette and lower annexes. Both lighthouse approaches use [higher-resolution measured coastal relief](coastal-relief.md). [South Lake](qa/south-lake.md) uses sheltered water shading without changing the shoreline. |
