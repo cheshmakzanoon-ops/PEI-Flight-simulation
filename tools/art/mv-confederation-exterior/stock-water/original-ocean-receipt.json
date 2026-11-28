@@ -1,0 +1,60 @@
+{
+  "scope": "Old ocean first-hit only, no new ferry, opacity or terrain installed",
+  "windows": [
+    {
+      "travelM": 14.055044990092181,
+      "wholeApertureNonFullPixels": 300,
+      "expectedFerryBodyBoxNonFullPixels": 0,
+      "exactRawMarkerIntegrity": "integer sample witness",
+      "nativeStockDrawP": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+      "nativeStockDrawE": "c8bc7022c99a652ee0d790ae4f228c5b6306e5c10b29fbe8efcdb3678c88ea7a",
+      "decision": "HOLD wet envelope attribution incomplete"
+    },
+    {
+      "travelM": 32.047741221950695,
+      "wholeApertureNonFullPixels": 880,
+      "expectedFerryBodyBoxNonFullPixels": 0,
+      "exactRawMarkerIntegrity": "integer sample witness",
+      "nativeStockDrawP": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+      "nativeStockDrawE": "c8bc7022c99a652ee0d790ae4f228c5b6306e5c10b29fbe8efcdb3678c88ea7a",
+      "decision": "HOLD wet envelope attribution incomplete"
+    },
+    {
+      "travelM": 641.532232693849,
+      "allFiveLateOldExact": true,
+      "fullVesselWithWaterlineBoxMaxClipW": -392.1605833839276
+    }
+  ],
+  "nativeCaptureReceiptSHA256": "920c2e4d21dcb638bbb140aba49dd5170f668d22fa7a060c962a7716007d1b7d",
+  "nativeBuildManifestSha256": "2726d76cc92815e3ab6abd842795bf2fe3ed4395a9cd0af345e13993dc0ef19e",
+  "gate": "HOLD: broad predeclared pixel aperture not exclusively native stock ocean. No object was present in these views.",
+  "wholeApertureXYXY": [
+    28,
+    418,
+    459,
+    735
+  ],
+  "fullNativeFrameSHA256": [
+    {
+      "original": "9797427f4e031bb15df0b1c84003f97d818228eeda3176942a8625c24056ffee",
+      "neutral": "9797427f4e031bb15df0b1c84003f97d818228eeda3176942a8625c24056ffee",
+      "red": "60120311204a4c22dad6dcf8ab0f0dd061246285be1a46b1e96e0a345a4cda8f",
+      "blue": "664ac475b0b9c8c87b36045b8a2ecc5adff4f018c1e0d031486d09cadcac721e",
+      "restore": "9797427f4e031bb15df0b1c84003f97d818228eeda3176942a8625c24056ffee"
+    },
+    {
+      "original": "232fbcdbdc1f7f5dc35a76ffbb1a0b2a9ba5bf3f1ac0806e91f5bfcb6e75b6d5",
+      "neutral": "232fbcdbdc1f7f5dc35a76ffbb1a0b2a9ba5bf3f1ac0806e91f5bfcb6e75b6d5",
+      "red": "dd7c84441eedb77a6618cdaa15eb6bcd7fecbfea2bb15ce69d2014c0998a6c73",
+      "blue": "cbf9ac71898f01567e6b6e029fd1dda6f80ac1e7ac2fdbc7473aa8153109721c",
+      "restore": "232fbcdbdc1f7f5dc35a76ffbb1a0b2a9ba5bf3f1ac0806e91f5bfcb6e75b6d5"
+    },
+    {
+      "original": "6424dc62c085c79239cd70adc867d15248684226fc6261eec05accc513385c49",
+      "neutral": "6424dc62c085c79239cd70adc867d15248684226fc6261eec05accc513385c49",
+      "red": "6424dc62c085c79239cd70adc867d15248684226fc6261eec05accc513385c49",
+      "blue": "6424dc62c085c79239cd70adc867d15248684226fc6261eec05accc513385c49",
+      "restore": "6424dc62c085c79239cd70adc867d15248684226fc6261eec05accc513385c49"
+    }
+  ]
+}

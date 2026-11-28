@@ -1,7 +1,7 @@
 893f9ba430f7232a007e6250b929bca4a779eab6327e5b0c99219453d7fa28a8  ./END-POSE-REGISTER.json
 25d58f412368d2570c512673d26d560f7674bd6d8e8992d6d0ff04cc7dba72f0  ./FIRST-LIGHT-RECEIPT.json
 0b82b7983900b92c7b11df62f0d43dc7d97afd7c23df6d826b396365445339cc  ./POSE-PRELOCK.json
-283dba67f27da0bdc23be98eb43377e3a4ceb9fe7b503ba47b90efb624bf951c  ./README.md
+e1e7d31922c75e59863ac7da377a1032d4e2936cd37b44c8cc3c5842708926d6  ./README.md
 117bfe0b4f10d1cd4ca3fcea8b3150789e7dab48863beb0b35c3440742fd0f55  ./SOURCES.json
 068c5bf983385c4b7b66a8f0d0b798172051a6922caa2105c1ab8e625c2a6fdb  ./capture.sh
 e6d7702bb4d4b0c97cb4d939f06fb6412cd7aa50d3efa34b02a7b010e6286879  ./compare-capture.py
@@ -17,6 +17,12 @@ b95b170cc94e204dda8d4577afcd40fdb3c1d889482e1d5a1c6398b27ad8c93a  ./depth/run.sh
 b587a5fe9a0aa36fa2f4cfed956fdfbbab40e3c96c0b82fe3f4e4820701e3656  ./egl_support.py
 8c8be6795534d42b261f1b6adf2880211d48087910b45c6161a9a0d83f8fbdbe  ./ferry-surface.ts
 8516757d3c8a503a1ebfbbd83fadd71e31fb57d011f8f12a583d5ff0c891c857  ./render-packet.mjs
+e17ffeba7d559a2ddfe2a4d4a7f45695a456b382e587063bd3dced84b4e69c0f  ./stock-water/README.md
+39c96e4e4577a97e48bc75362121ec62bb422ab354646324db234dd8a95ad541  ./stock-water/closed-footprint-check.json
+e006353b31a26f7463ed126bfaeb3d79d2bf131b8d41c738d5005a821c39e13f  ./stock-water/field-plan.json
+a2d502e7228f93790a86bb49ed03becf743d47f9453b6e3bc14bc5ae91810522  ./stock-water/original-ocean-receipt.json
+c159a8b9a009481b68f682efc29b715571f5f54faa244abc8de46e0988e95d92  ./stock-water/position-packet.mjs
+00d506f75ec266071c363e7a7ed8024de039659c1fc8b06d6fd38535ca9af666  ./stock-water/verify-closed-footprint.py
 c895de2e512831b4a5db58bd9417d996582c23a068430aca525a5ec04e47e19b  ./studio.py
 c54f38e182c0098993ff6a7658b01143508096a06893196e6a4af57189c3e151  ./studio/deck-detail-crop.webp
 f89459cc365d48e853fc55112e50f3c593355e40d07bd0a7eee1f3ea3ce93ac2  ./studio/deck-detail-role.png

@@ -1,0 +1,43 @@
+{
+  "scope": "Hypothetical closed original full geometry against actual stock water, not a drawn vessel.",
+  "sourceClosedPackedBodySha256": "8190bc961d05f22152e3c441ac14d73136d0c66075f141eca72f9fcc8565354d",
+  "windows": [
+    {
+      "travelM": 14.055044990092181,
+      "completeTaggedWaterInPredeclaredBodyBox": true,
+      "support": [
+        {
+          "edgeGuardPixels": 0.505,
+          "pureWaterPossibleHullPixels": 27470,
+          "nonFullWater": 0
+        },
+        {
+          "edgeGuardPixels": 8.505,
+          "pureWaterPossibleHullPixels": 37770,
+          "nonFullWater": 0
+        }
+      ]
+    },
+    {
+      "travelM": 32.047741221950695,
+      "completeTaggedWaterInPredeclaredBodyBox": true,
+      "support": [
+        {
+          "edgeGuardPixels": 0.505,
+          "pureWaterPossibleHullPixels": 33220,
+          "nonFullWater": 0
+        },
+        {
+          "edgeGuardPixels": 8.505,
+          "pureWaterPossibleHullPixels": 44256,
+          "nonFullWater": 0
+        }
+      ]
+    },
+    {
+      "travelM": 641.532232693849,
+      "wholeClosedPackedBodyMaxClipW": -398.14060858571804,
+      "fiveLiteralOldFrames": true
+    }
+  ]
+}

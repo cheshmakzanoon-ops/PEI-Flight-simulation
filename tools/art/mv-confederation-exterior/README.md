@@ -24,6 +24,9 @@ The separate [depth compatibility test](depth/) shows why the detached
 material cannot be imported directly into the current game's water scene.
 Its adapter is verified only in an opaque native workbench, never mounted.
 
+The [stock ocean witness](stock-water/) compares a hypothetical closed-model
+projection with actual existing in-game water. No vessel was drawn.
+
 ## Reproduce
 
 Use `makeConfederationDetached()` for the closed exterior. The separate exact option `{studyPose:'static-raised-negative-end'}` returns the nonanimated inspection alternative. The returned local-metre mesh has no parent; use its `dispose()` when done. It does not add a water plane. For a Linux capture: Node 24, Three 0.187 with project deps, TypeScript 5.9, Mesa EGL/GLES unit, Python 3, NumPy, Pillow.
