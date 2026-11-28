@@ -27,6 +27,10 @@ Its adapter is verified only in an opaque native workbench, never mounted.
 The [stock ocean witness](stock-water/) compares a hypothetical closed-model
 projection with actual existing in-game water. No vessel was drawn.
 
+The [native in-flight comparison](in-flight-proof/) rendered the actual closed
+asset in a separate private build. The sample ownership passed but light at
+the waterline still does not hold up, so this is not a selectable preview.
+
 ## Reproduce
 
 Use `makeConfederationDetached()` for the closed exterior. The separate exact option `{studyPose:'static-raised-negative-end'}` returns the nonanimated inspection alternative. The returned local-metre mesh has no parent; use its `dispose()` when done. It does not add a water plane. For a Linux capture: Node 24, Three 0.187 with project deps, TypeScript 5.9, Mesa EGL/GLES unit, Python 3, NumPy, Pillow.
