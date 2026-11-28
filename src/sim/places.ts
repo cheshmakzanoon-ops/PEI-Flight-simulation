@@ -93,6 +93,12 @@ export const KINGS_MAPPED_FARMLAND_DEPARTURE:Site={
  lon:-62.63729889216559,lat:46.39645292554363,heading:197.3,height:62,
  note:'Begin at 62 metres above the starting surface. Standard scenery streams close furrow detail over this mapped inland field. Virtual sightseeing only.',
 };
+/** Virtual seaward sightseeing, not a takeoff, approach procedure, or survey. */
+export const WOOD_ISLANDS_HARBOUR_DEPARTURE:Site={
+ id:'wood-islands-harbour',name:'Wood Islands · harbour pass',region:'Queens County',
+ lon:-62.74180423339354,lat:45.946935219494925,heading:323,height:63,
+ note:'Start 63 metres above the strait and fly northwest over Wood Islands Harbour using base scenery. Virtual sightseeing only.',
+};
 function cyyg10SimulatorEnds(){
  const p=project(...CYYG_10_MAP_LINE.west),q=project(...CYYG_10_MAP_LINE.east);
  const dx=q.x-p.x,dz=q.z-p.z,k=CYYG_10_SIZE.length/(2*Math.hypot(dx,dz));
