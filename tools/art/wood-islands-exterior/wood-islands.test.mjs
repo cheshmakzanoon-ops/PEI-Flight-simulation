@@ -78,7 +78,19 @@ test('sealed reciprocal device pixels: exact geometry/markers through the lighti
   }
  }
  assert.equal(sha(ev('wood-islands-two-reciprocal-native-scale.webp')),
-  'eaf0319eeddda480ecbf10d4063438132d7e840fe51ea59f2925dc5556cde706');
+  '7249cf7a4bbca164d2afd4986e9c8074a82d3e9bd6555476cf0eb72f90b14c33');
  assert(!x.material.uniforms.woodSunLocal.value.isTexture);
  x.dispose();x.dispose();
+});
+
+test('native material evidence shows a restrained distant change and retains the close cladding response',()=>{
+ const receipt=JSON.parse(read(new URL('./evidence/wall-response.json',import.meta.url)));
+ assert.equal(receipt.geometryAndNativeSubjectCoverageExact,true);
+ assert.deepEqual(receipt.views.map(r=>r.view),['harbour-side-1x','keeper-side-1x','harbour-structure','keeper-structure']);
+ for(const [i,row] of receipt.views.entries()){
+  const [,p90]=row.absDisplayLumaCodesP50P90;
+  assert(i<2?p90>0&&p90<1:p90>5&&p90<=8);
+  assert(row.changedRGBOnlyInWallRole>(i<2?1000:100000));
+  assert.notEqual(row.originalDecodedRGBSha256,row.authoredDecodedRGBSha256);
+ }
 });

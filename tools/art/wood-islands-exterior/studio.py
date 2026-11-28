@@ -59,7 +59,7 @@ def capture(t,proof):
  shaderUse(P)
  for name,m in zip(['modelMatrix','viewMatrix','projectionMatrix'],[np.eye(4).ravel().tolist(),*t['matrix']]):
   M4(un(name),1,0,words(m))
- v1(un('toneMappingExposure'),1.); v1(un('woodProof'),1. if proof else 0.)
+ v1(un('toneMappingExposure'),1.); v1(un('woodProof'),float(proof))
  v3(un('cameraPosition'),*t['eye']);v3(un('woodEyeLocal'),*t['eye']);v1(un('useLocalEye'),0.)
  v3(un('woodSunLocal'),*J['lights'])
  for k in ['floor','subject']:
@@ -83,6 +83,7 @@ for t in J['views']:
  init=Image.fromarray(p[:,:,:3]); q=D/(name+'.webp');init.save(q,lossless=True,method=4)
  box=(max(0,b[0]-19),max(0,b[1]-17),min(W,b[2]+19),min(H,b[3]+17))
  q1=D/(name+'-crop.webp');init.crop(box).save(q1,lossless=True,method=4)
+ wall=capture(t,2);Image.fromarray(wall[:,:,0]).save(D/(name+'-wall-role.png'),optimize=True)
  mask=D/(name+'-role.png');Image.fromarray(m[:,:,0]).save(mask,optimize=True)
  result.append({'view':t,'actualModelSilhouettePixels':int(eyes.sum()),'actualBoundsFromRole':b,
   'image':q.name,'imageSHA256':sha(q.read_bytes()),'oneToOneCrop':q1.name,'oneToOneCropSHA256':sha(q1.read_bytes()),

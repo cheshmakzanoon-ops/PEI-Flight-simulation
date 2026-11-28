@@ -16,6 +16,21 @@ Fifteen backed out-of-plane openings and eight distinct lantern panes were autho
 - [Keeper-side structure close-up](evidence/keeper-structure-crop.webp): unscaled detail crop at approximately 27 m.
 - One subject draw, **4,160 triangles**, no textures. The second draw is the plain studio floor. The saved frames are native resolution (1:1 pixel crops), from a real 4-sample Mesa GLES attachment after r187 shader expansion. They are not screenshots from a route. The retained first-light receipt and final receipt show exact packed geometry and marker equality; the capture regenerates both detailed views as well as the two whole flight-scale frames.
 
+## White paint and cedar courses
+
+The post-relocation photos show continuous horizontal lap shadows, not
+repeating dotted checks. The material now integrates the narrow lip across
+each pixel's projected width and suppresses subpixel contrast with distance.
+The cedar course spacing and colors are authored, not measured. No texture
+was copied, no geometry changed, and the lantern material is unchanged.
+
+[Unscaled close comparison, previous left and current right](comparisons/harbour-wall-lap-before-after-1x.png).
+The [native isolation receipt](evidence/wall-response.json) verifies unchanged
+submitted geometry and subject silhouettes. Only white-wall pixels changed.
+At flight scale, the 90th percentile absolute display-luma shift among full
+wall pixels was below one code in both views; at approximately 27 m it was
+5.79 and 7.00 codes. These still views do not establish temporal behavior.
+
 ## Inspect or reproduce
 
 For local inspection only, call `makeWoodIslandsDetached()` from `wood-islands.ts`; it returns a parentless local-metre `mesh` and `dispose()`. The original studio uses the `woodSunLocal` uniform, fixed axes and the tested typed geometry attributes. It never changes the host scene. The stock-source audit is a separate read-only process.
@@ -32,7 +47,10 @@ node --experimental-transform-types "$d/stock-context.mjs" . # optional stock CP
 (cd "$d" && sha256sum -c SHA256SUMS)
 ```
 
-The capture needs no browser, internet, unavailable reference bytes or bundled image input. It refuses an existing output directory. Actual captures record the driver, exact expanded shaders and submitted attributes. A same-environment replay reproduced the archived decoded colour and marker pixels exactly; lossless WebP file bytes can differ despite that. The comparator intentionally checks decoded pixels and exact submitted words. Other drivers may render numerical differences. The manifest verifies the frozen package files separately.
+The capture needs no browser, internet, unavailable reference bytes or bundled image input. It refuses an existing output directory. Actual captures record the driver, exact expanded shaders and submitted attributes. A same-environment replay reproduced the archived decoded colour and marker pixels exactly; lossless WebP file bytes can differ despite that. The comparator intentionally checks decoded pixels and exact submitted words.
+For a matched comparison with a fresh capture from the earlier package, pass
+the old and new output paths to `audit-wall-response.py`; the new capture
+includes explicit wall-only native masks. Other drivers may render numerical differences. The manifest verifies the frozen package files separately.
 
 ## Why it isn't in the game
 

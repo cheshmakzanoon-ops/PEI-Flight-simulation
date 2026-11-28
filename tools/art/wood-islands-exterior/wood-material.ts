@@ -58,6 +58,12 @@ float rack(vec2 U,float foot,float w,float course){
  float softLip=(1.-smoothstep(.043,.210,1.-v))*filtered(course,foot);
  return hue-.139*lap-.054*side+.055*softLip;
 }
+float lapIntegral(float coordinate,float spread,float from,float to){
+ float a=coordinate-.5*spread,b=coordinate+.5*spread;
+ float low=floor(a)*(to-from)+clamp(fract(a)-from,0.,to-from);
+ float high=floor(b)*(to-from)+clamp(fract(b)-from,0.,to-from);
+ return (high-low)/spread;
+}
 bool hPlane(vec3 p,vec3 d,vec3 n,float cap,inout vec2 t){
  float z=dot(d,n),v=cap-dot(p,n);
  if(abs(z)<1.e-7)return v>=0.;
@@ -107,21 +113,31 @@ void main(){
  float fp=max(length(dFdx(localP)),length(dFdy(localP)));
  float ufp=max(fwidth(boardUV.x),fwidth(boardUV.y));
  if(role<.5){
-  float v=fract(boardUV.y/.114),w=filtered(.114,ufp);
-  float courseLip=(smoothstep(.005,.069,v)-smoothstep(.083,.19,v))*w;
+  float u=boardUV.y/.146,spread=max(fwidth(u),.14);
+  float w=filtered(.146,ufp);
+  float courseLip=lapIntegral(u,spread,.105,.265)*w;
   vec3 shingleT=normalize(vec3(0.,1.,0.)-n*n.y);
   // Real geometric normals remain uniform per face. A little inward relief is
   // a derivative-bounded optical response only, not larger tile geometry.
-  n=normalize(n+shingleT*(.067*courseLip-.015*w));
+  n=normalize(n+shingleT*(.115*courseLip-.026*w));
  }
  float np=max(dot(n,L),0.),nv=max(.02,dot(n,view));
  vec3 C=coat;
  if(role<.5){
-  float tile=rack(boardUV,ufp,.229,.114);
-  float grain=(noise(vec2(boardUV.x*38.,boardUV.y*4.6))-.5)*.054*filtered(.035,ufp);
-  float age=(noise(boardUV/1.58)-.5)*.047;
-  C*=1.+tile+grain+age;
-  C*=mix(.83,1.,smoothstep(.29,1.52,p.y));
+  // The published current exterior shows long horizontal lap shadow, with
+  // narrow vertical joints subordinate. Metres here are authored, not surveyed.
+  float u=boardUV.y/.146,v=fract(u),course=filtered(.146,ufp);
+  float sp=max(fwidth(u),.16);
+  float r=floor(u),i=floor(boardUV.x/.252+.58*hash(vec2(r,21.)));
+  float tile=(hash(vec2(i,r))-.5)*.035*filtered(.252,ufp);
+  float occludedToe=(lapIntegral(u,sp,.015,.174)-.159)*course;
+  float taper=(lapIntegral(u,sp,.17,.80)-.63)*course;
+  float grain=(noise(vec2(boardUV.x*29.,boardUV.y*4.6))-.5)*.063*filtered(.048,ufp);
+  float wallAge=(noise(boardUV/1.58)-.5)*.038;
+  float shelteredEdge=(1.-smoothstep(.35,1.6,p.y));
+  float damp=noise(p.xz*1.63+p.y*vec2(-.09,.019));
+  float pale=1.+.83*tile-.168*occludedToe+.042*taper+grain+wallAge;
+  C*=pale*(1.-shelteredEdge*(.082+.065*damp));
  }else if(role<2.5){
   float wear=(noise(boardUV*vec2(11.,2.4))-.5)*.13*filtered(.18,ufp);
   float macro=(noise(boardUV*.48)-.5)*.12;
@@ -193,7 +209,9 @@ void main(){
  gl_FragColor=vec4(col,1.);
  #include <tonemapping_fragment>
  #include <colorspace_fragment>
- if(woodProof>.5){
+ if(woodProof>1.5){
+  gl_FragColor.rgb=role<.5?vec3(1.):vec3(0.);
+ }else if(woodProof>.5){
   gl_FragColor.rgb=role>10.5?vec3(0.):vec3(1.);
  }
 }
