@@ -1,0 +1,279 @@
+{
+  "scope": "Read-only numerical stock comparison, no approved grade, contact, building pose, wet change, or rebuild.",
+  "publisher": "Natural Resources Canada CanElevation; PEI 2020 acquisition-project DTM and same-source historical HRDEM Mosaic",
+  "record": "https://open.canada.ca/data/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+  "licence": "https://open.canada.ca/en/open-government-licence-canada",
+  "horizontal": "EPSG:3979",
+  "vertical": "CGVD2013, orthometric metres; EPSG:6647 by product metadata",
+  "requests": 14,
+  "responseBodyBytes": 3939537,
+  "sources": {
+    "2020": {
+      "URL": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+      "ETag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+      "originalBytes": 34973844421,
+      "ranges": [
+        {
+          "offset": 0,
+          "length": 8192,
+          "sha256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5",
+          "role": "header"
+        },
+        {
+          "offset": 512320,
+          "length": 8,
+          "sha256": "e3b611ff6b04ef65470e0686b0f748574eddb839c09ae6e618fd3e46327ac3f9",
+          "role": "63624 offset"
+        },
+        {
+          "offset": 915568,
+          "length": 4,
+          "sha256": "4f371077f7f9b0b342085d35905418dcc1ed5e716a86c73d8039751b4f58c9d8",
+          "role": "63624 length"
+        },
+        {
+          "offset": 33885694375,
+          "length": 928505,
+          "sha256": "90389d8277def33d36118189780d519f883e23d97ece6fdb5a4d05e75d1609bf",
+          "role": "63624 LZW"
+        }
+      ]
+    },
+    "mosaic": {
+      "URL": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/10_3-mosaic-1m-dtm.tif",
+      "ETag": "\"eb6a8f985dbf26b24d503d1502ce589b-2727\"",
+      "originalBytes": 731762494131,
+      "ranges": [
+        {
+          "offset": 0,
+          "length": 16384,
+          "sha256": "95b22c339c48fde5c107a8a37383cbf3f32ee2e7de96dcd818029e4361532e97",
+          "role": "header"
+        },
+        {
+          "offset": 3254248,
+          "length": 8,
+          "sha256": "0b639d8977c891dd6537071917b8e23ed27dcfd214a865ff24ab943fc8f03815",
+          "role": "1m 406286 offset"
+        },
+        {
+          "offset": 9265336,
+          "length": 4,
+          "sha256": "7c7e47774c3b48357141afd7ef2726e500c26b7a2052f04a575e3b743aee3551",
+          "role": "1m 406286 length"
+        },
+        {
+          "offset": 370984517944,
+          "length": 1100784,
+          "sha256": "6f05154a4225b8c3c5821e7123884e54a0a0b2400951334f14031def8f892e4e",
+          "role": "1m 406286 LZW"
+        },
+        {
+          "offset": 15278912,
+          "length": 8,
+          "sha256": "564f558fd89a7cfde75020535204abaf56a3b9f59f615492152e4f20dc501cfb",
+          "role": "32m 397 offset"
+        },
+        {
+          "offset": 15285012,
+          "length": 4,
+          "sha256": "5b55aa6fef52655b97e10ffbcfae509853e39baf854145f1811b824f938dd2ce",
+          "role": "32m 397 length"
+        },
+        {
+          "offset": 417582142,
+          "length": 1151480,
+          "sha256": "66b4381b28b48f9be817f8f40d13ee696aa5b056b6edcbd58ba04200e2c84fef",
+          "role": "32m 397 LZW"
+        },
+        {
+          "offset": 15278920,
+          "length": 8,
+          "sha256": "f8e9be3c001572977b8c141dc8d2a5638ad3547cdf2378ef10c68f59738dea42",
+          "role": "32m 398 offset"
+        },
+        {
+          "offset": 15285016,
+          "length": 4,
+          "sha256": "9824445b93d05f5e6895e9745490e9ea2d3eed4884ddb53d634bd3ac1715d668",
+          "role": "32m 398 length"
+        },
+        {
+          "offset": 418733630,
+          "length": 734144,
+          "sha256": "8a5cd5369ba8a2c26d1e75949480be604cd85d93405eec18fce68579aba1b9be",
+          "role": "32m 398 LZW"
+        }
+      ]
+    }
+  },
+  "nativeWindows": {
+    "PEI2020": [
+      164296,
+      83983,
+      48,
+      48
+    ],
+    "mosaic": [
+      425917,
+      212613,
+      48,
+      48
+    ],
+    "sameBaseFloat32SHA256": "c190eff6b24e097e789f69ce38dd9210441e3a5891945d5e00787c02fc2bb609",
+    "sampleCount": 2304,
+    "mosaic32m": [
+      13300,
+      6635,
+      20,
+      19
+    ],
+    "overviewFloat32SHA256": "289ece305454a0e1f818c7d26e65eeae0d4c777056abb2cb0e1dfcd950e21aa9"
+  },
+  "locator": {
+    "publicLonLat": [
+      -62.74613888888889,
+      45.949861111111105
+    ],
+    "EPSG3979": [
+      2425941.889393644,
+      287363.5721596818
+    ],
+    "nativeUnliftedM": 8.198237419128418,
+    "overviewUnliftedM": 7.442521572113037,
+    "local47mBilinearBeforeRoundM": 5.8446125984191895,
+    "legacyCurrentContactIncluding012MLiftM": 5.988978422697623,
+    "stockContactTapsM": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "localWarpFloatTapsM": [
+      [
+        6.620510101318359,
+        6.644163131713867
+      ],
+      [
+        4.607283115386963,
+        4.460340976715088
+      ]
+    ]
+  },
+  "oldAtlas": {
+    "offsetSize": [
+      2776,
+      2693,
+      7,
+      7
+    ],
+    "fourCornerRelevantStockRowsInt16LE": [
+      [
+        -32768,
+        0,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        -32768,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        4,
+        6,
+        6,
+        6,
+        7,
+        6,
+        5
+      ],
+      [
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        1
+      ],
+      [
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768
+      ],
+      [
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768,
+        -32768
+      ]
+    ],
+    "gdal": "3100300",
+    "matchAfterRound": 29,
+    "knownStockLand": 33,
+    "maximumInt16DifferenceM": 1,
+    "limit": "Local GDAL warp, not reproduction of legacy chunk transform, land-mask build or whole-atlas bytes."
+  },
+  "dryBound": {
+    "nativeCentreHull": [
+      2425917.5,
+      287339.5,
+      2425964.5,
+      287386.5
+    ],
+    "paddedWorldMetresXZ": [
+      34807.04107118804,
+      61122.302534613824,
+      34870.007716892906,
+      61185.90240292133
+    ],
+    "stockCpuPositionSHA256": "a0d91d47736aae52d8b59170ae9c6d1485fcf4fb175a93dbffbe040d967365ed",
+    "intersectingStockCells": [
+      79,
+      90,
+      80,
+      91
+    ],
+    "stockCoverDistanceM": [
+      21.61909432407265,
+      85.43066379171432
+    ],
+    "nearestOriginalCoverClasses": [
+      30
+    ],
+    "minimumNativeDTMM": 6.661541938781738,
+    "maximumStockVisualM": 6.389482021331787,
+    "nativeMinusStockMAtLeast": 0.27205991744995117,
+    "additionalVisualReserveM": 0.01,
+    "residualLowerAfterReserveM": 0.26205991744995116,
+    "closedMeasuredJoin": "HOLD: no stock visual tie within 0.20 m anywhere in the known native centre hull"
+  }
+}

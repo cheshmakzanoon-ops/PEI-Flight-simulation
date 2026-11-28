@@ -39,3 +39,7 @@ photograph or extra camera was used in this comparison.
 ## Detached artwork: Wood Islands
 
 The [Wood Islands Lighthouse studio](../../tools/art/wood-islands-exterior/) contains an original Three.js model of the relocated keeper’s light, with native-size views from two sides. It is not an in-game replacement. The available building outline does not fit the unscaled art, and matching the elevation and boundary of the actual site remains unresolved.
+
+The [same-source terrain replay](../../tools/geodata/wood-islands-terrain/)
+isolates how the locally coarse elevation was produced. It does not authorize
+a local terrain patch or a new lighthouse position.
