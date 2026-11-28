@@ -1,0 +1,81 @@
+{
+  "scope": "Portable delta of lawful survey-derived adaptive visual geometry. No runtime approval. Archive contains no original positions or exterior triangles.",
+  "packedSha256": "f5ed7b9667e2c7b2700c575f15a05ee9562070b15dded03eb21217e9de985dbf",
+  "rawSHA256": "f22562ca837216251abc779056be3d9489f60e46fa2126faf6787c6eef846333",
+  "wholeJoinedP": "6cbbfe9dd12311a2fe1edbc33482e688172df68371208815504a3dc71cbafe2c",
+  "wholeJoinedE": "7b0f306651019308650ebca6c25eaf3c4f02251e672739fb8a81c837ec246757",
+  "oldP": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b",
+  "oldE": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+  "nAddedVertices": 2683,
+  "nReplacementIndexWords": 16194,
+  "retainedOldCells": 12528,
+  "qualifiedCells": [
+    [
+      77,
+      90
+    ],
+    [
+      77,
+      91
+    ],
+    [
+      78,
+      90
+    ],
+    [
+      78,
+      91
+    ],
+    [
+      79,
+      89
+    ],
+    [
+      79,
+      90
+    ],
+    [
+      79,
+      91
+    ],
+    [
+      80,
+      89
+    ],
+    [
+      80,
+      90
+    ],
+    [
+      80,
+      91
+    ],
+    [
+      81,
+      89
+    ],
+    [
+      81,
+      90
+    ],
+    [
+      82,
+      89
+    ],
+    [
+      82,
+      90
+    ],
+    [
+      83,
+      89
+    ],
+    [
+      83,
+      90
+    ]
+  ],
+  "encoding": "WDP1 big-endian header (magic / version / replaced cell count / admitted stock vertex count / appended vertex count / replacement index word count); float32le pairs x/y/z then uint16le indices referencing full joined stream.",
+  "rawBytes": 64604,
+  "packedBytes": 37509
+}

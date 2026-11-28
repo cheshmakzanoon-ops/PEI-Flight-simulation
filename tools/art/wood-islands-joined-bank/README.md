@@ -95,3 +95,10 @@ an actual renderer must still propagate and authenticate its UV and
 material attributes. To repeat it, pass the native capture folder, the
 joined scratch folder and a fresh output folder to
 `merge-geometry.py`.
+
+### Follow-up: dry ground without changing the shoreline
+
+The [dry terrain revision](dry-grade/) keeps the original shore while
+protecting roads and foundations, then checks the reduced geometry in
+the ordinary flight renderer. It records the separate, still-uninstalled
+aircraft contact decision.

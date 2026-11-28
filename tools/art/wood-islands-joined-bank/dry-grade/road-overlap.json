@@ -1,0 +1,54 @@
+{
+  "scope": "Continuous stock and candidate terrain/road overlap before Cover/camera clipping, distinct linear facets; neither current road survey nor rendered decal visibility.",
+  "proof": "All affine extrema on explicit overlay vertices and zero crossing of original clearance. Float32 road vertices before composition.",
+  "registeredRoads": {
+    "15441": {
+      "intersections": 209,
+      "vertices": 817,
+      "minOldClearanceM": 0.2808024471391706,
+      "minCandidateClearanceM": 0.2816709217613935,
+      "worstCandidateOverStockM": 3.358171217215933e-07,
+      "worstNewObstructionWhereOldVisibleM": 0.0,
+      "newObstructionWitness": null
+    },
+    "15442": {
+      "intersections": 81,
+      "vertices": 379,
+      "minOldClearanceM": -0.08424948139439437,
+      "minCandidateClearanceM": -0.08424948139438726,
+      "worstCandidateOverStockM": 1.1137544367623582e-07,
+      "worstNewObstructionWhereOldVisibleM": 4.3688248810291874e-08,
+      "newObstructionWitness": [
+        34674.81149630521,
+        61102.5173181687
+      ]
+    },
+    "19059": {
+      "intersections": 149,
+      "vertices": 667,
+      "minOldClearanceM": 0.16929893931827777,
+      "minCandidateClearanceM": 0.16929915684429986,
+      "worstCandidateOverStockM": 0.00025244600464591205,
+      "worstNewObstructionWhereOldVisibleM": 0.0,
+      "newObstructionWitness": null
+    },
+    "19060": {
+      "intersections": 361,
+      "vertices": 1520,
+      "minOldClearanceM": 0.4930382140008547,
+      "minCandidateClearanceM": 0.49303827146281165,
+      "worstCandidateOverStockM": 0.014065846018071149,
+      "worstNewObstructionWhereOldVisibleM": 0.0,
+      "newObstructionWitness": null
+    },
+    "19062": {
+      "intersections": 187,
+      "vertices": 828,
+      "minOldClearanceM": 0.2737684963647098,
+      "minCandidateClearanceM": 0.2737684122337498,
+      "worstCandidateOverStockM": 1.749846634518514e-07,
+      "worstNewObstructionWhereOldVisibleM": 0.0,
+      "newObstructionWitness": null
+    }
+  }
+}

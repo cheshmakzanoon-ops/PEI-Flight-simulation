@@ -1,0 +1,141 @@
+{
+  "status": "CAPTURED actual ordinary frame geometry and role color-delta visibility. No pixel/sample-level release claims.",
+  "scope": "instrumented ordinary app, real scene and old mask, no shipping",
+  "errors": [],
+  "external": [],
+  "windows": [
+    {
+      "oldImage": {
+        "draws": [
+          75264
+        ],
+        "probed": [],
+        "imageSHA256": "7496419d0645acdeeda6825e69eaffb3a22dc46bb2538dc247dd8d8feb1cc091"
+      },
+      "candidate": {
+        "draws": [
+          91362
+        ],
+        "probed": [],
+        "imageSHA256": "f32c4644b86e07dc38dd2822040ef6d40dd5e9840617d816bda6f1f9b3d2d2dd"
+      },
+      "restore": {
+        "draws": [
+          75264
+        ],
+        "probed": [],
+        "imageSHA256": "7496419d0645acdeeda6825e69eaffb3a22dc46bb2538dc247dd8d8feb1cc091"
+      },
+      "at": [
+        35020.88667675166,
+        69.05311980902296,
+        61266.42999317828
+      ],
+      "status": "ready",
+      "identicalSubmittedQueueItems": 337,
+      "rgbDelta": 122914,
+      "alphaExact": true,
+      "sea": {
+        "oldPixels": 128369,
+        "newPixels": 128369,
+        "gained": 0,
+        "lost": 0,
+        "unmarkedColorUnchangedOnEveryTaggedPixel": true
+      },
+      "wall": {
+        "oldPixels": 14397,
+        "newPixels": 14397,
+        "gained": 0,
+        "lost": 0,
+        "unmarkedColorUnchangedOnEveryTaggedPixel": true
+      }
+    }
+  ],
+  "launch": [
+    35172.29522751503,
+    61479.28038704946
+  ],
+  "ordinary": {
+    "tag": "ready",
+    "x": 35011.51098075441,
+    "z": 61254.04224610704,
+    "mode": "flight"
+  },
+  "travel": 276.7377714400017,
+  "ordinaryNativeSurfaceQueries": {
+    "count": 1773,
+    "stockWetReturnedExactly": 1317,
+    "supportedDry": 223,
+    "exactDryVisualContact": 211,
+    "maxSupportedGapM": 0.11521473406852945,
+    "maxNewContactDeltaFromStock": 3.214739654024222,
+    "fixedWitnesses": [
+      {
+        "prior": {
+          "height": 5.042398388252076,
+          "land": true,
+          "runway": false
+        },
+        "sign": 0.19831347094930152,
+        "dryY": null,
+        "stockVisual": 3.4886669958544916,
+        "candidateContact": 5.042398388252076
+      },
+      {
+        "prior": {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        },
+        "sign": -0.04056849180130939,
+        "dryY": null,
+        "stockVisual": 4.661979452050826,
+        "candidateContact": -0.055
+      },
+      {
+        "prior": {
+          "height": 5.8761277616299665,
+          "land": true,
+          "runway": false
+        },
+        "sign": 52.26010112731677,
+        "dryY": 5.913225773626376,
+        "stockVisual": 5.913185789979419,
+        "candidateContact": 5.913225773626376
+      },
+      {
+        "prior": {
+          "height": 5.113264138288395,
+          "land": true,
+          "runway": false
+        },
+        "sign": 16.207272735249205,
+        "dryY": 4.921836891956136,
+        "stockVisual": 5.103419255656019,
+        "candidateContact": 4.927307249600326
+      },
+      {
+        "prior": {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        },
+        "sign": -74.21737004446749,
+        "dryY": null,
+        "stockVisual": 0.11999999731779099,
+        "candidateContact": -0.055
+      }
+    ],
+    "scope": "actual scene World.surface queries; not aircraft touchdown replay"
+  },
+  "displayedCrop": {
+    "boundsXYXY": [
+      0,
+      370,
+      640,
+      740
+    ],
+    "scale": 1,
+    "compatibleRendering": "Ordinary frame only; not the identical camera with the separately run dense capture."
+  }
+}

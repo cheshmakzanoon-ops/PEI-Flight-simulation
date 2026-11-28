@@ -1,0 +1,42 @@
+{
+  "scope": "Stock footprint wall sampling; before exact current building queue or authored model exceptions. No observed floating claim.",
+  "worldSourceSha": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "coveredSourceBuildings": 3,
+  "buildingsAbove0.50mDelta": 0,
+  "revealBaseBuildings": 0,
+  "top": [
+    {
+      "tile": "q1010",
+      "ordinal": 216,
+      "regFootprintSHA": "c7e885656c294a5e8f00036e3e2df5a861412a9761144f49d244aaab39040f58",
+      "wallPoints": 68,
+      "maxDeltaAbsM": 0.044965469474838926,
+      "maxOldGapM": -0.038284936318756735,
+      "maxNewGapM": -0.03773815230926214,
+      "newExposedWallBaseMoreThan5CmSites": 0,
+      "maxCandidateRisesAboveOldM": -0.0005467840094945942
+    },
+    {
+      "tile": "q1010",
+      "ordinal": 84,
+      "regFootprintSHA": "7d4e5899263fc54f9889353c247173274bc2b1d56f13355621ab6149242ceaee",
+      "wallPoints": 190,
+      "maxDeltaAbsM": 0.013239129185809162,
+      "maxOldGapM": -0.19439140591912007,
+      "maxNewGapM": -0.19439168201578916,
+      "newExposedWallBaseMoreThan5CmSites": 0,
+      "maxCandidateRisesAboveOldM": 0.002050591442047889
+    },
+    {
+      "tile": "q1010",
+      "ordinal": 245,
+      "regFootprintSHA": "728ab65fcdff73f2456eea3b230d33e8100b9cc498d0cef45bf8635d8cdd7b04",
+      "wallPoints": 98,
+      "maxDeltaAbsM": 2.9461298378663514e-07,
+      "maxOldGapM": -0.03214041312857052,
+      "maxNewGapM": -0.03214063401518352,
+      "newExposedWallBaseMoreThan5CmSites": 0,
+      "maxCandidateRisesAboveOldM": 2.9461298378663514e-07
+    }
+  ]
+}
