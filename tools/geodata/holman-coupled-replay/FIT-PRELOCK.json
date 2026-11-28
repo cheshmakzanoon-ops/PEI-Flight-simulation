@@ -1,0 +1,14 @@
+{
+  "scope": "Source-window visual-only diagnostic; no product or collision mapping is authorized by this trial.",
+  "sourceRGBA": null,
+  "source": "NRCan PEI 2020 HRDEM bare earth, 1m EPSG:3979 / CGVD2013",
+  "window": [2330384, 292000, 228, 196],
+  "signedDTMF32": "8f9a9f78c1b7b2d1412c022de065ed65544e9fa95f4e1b3d4657154f60befe83",
+  "stock8_13PositionF32": "381e78b0bbe5273169135623a3c8105e6b66660487cad93604e95774d092882b",
+  "stock8_13Elements": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+  "fixedStructure": "q032001 / 132; no horizontal or vertical shift",
+  "possibleMovableAuthorities": ["road 2841 south-of-intersection submitted subspan; may be refused", "parking runtime piece candidate relation/20414875 tile -45,11; may be refused"],
+  "holdBlocks": "Old 66 source xy + radius 2.1m excluded before parameter estimation. Additional blind integer-source blocks, ((ix//9) * 73 + (iy//9) * 47) % 7 = 2, excluded from calibration. Hold targets cannot tune settings.",
+  "sourceFitParameters": "Spline-free weighted masked residual: fixed normalized Gaussian sigma 2.5m cutoff 8m on allowed land, up to 0.68m vertical correction, smooth cubic attenuation over 7.0m measured boundary; fixed zero inside 2m exclusion of other known stock building base/sidewalk/road receiver.",
+  "releaseGate": "No reliance on this regular baseline alone. Block if new real native owners and old absence, adjacent road transitions, survey period, protected fits, and renderer/spatial grade continuity are not separately demonstrated. Historical DTM is not a curb survey."
+}

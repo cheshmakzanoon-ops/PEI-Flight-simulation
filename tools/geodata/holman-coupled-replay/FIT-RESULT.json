@@ -1,0 +1,81 @@
+{
+  "allowedCells": 3802,
+  "fitCells": 2900,
+  "blindCells": 508,
+  "originalHeldExcluded": true,
+  "cellLockedDisplacement": "a05e7a6133033af69f14ccc38f9c7875609df8c4351a754a336dd03803e96eb1",
+  "deltaBoundsM": [
+    -0.68,
+    0.2782579113311962
+  ],
+  "maxAdjacentDeltaM": 0.6369721749755917,
+  "byView": {
+    "west": {
+      "n": 56,
+      "stock": [
+        0.42101466178894054,
+        -0.34804927825927745
+      ],
+      "fit": [
+        0.42101466178894054,
+        -0.31650602340698253
+      ]
+    },
+    "south": {
+      "n": 452,
+      "stock": [
+        0.6257218885421753,
+        0.3685566234588622
+      ],
+      "fit": [
+        0.45575404812159176,
+        0.05667957884895414
+      ]
+    },
+    "pooled": {
+      "n": 508,
+      "stock": [
+        0.6234145092964172,
+        0.3347191858291625
+      ],
+      "fit": [
+        0.4308071424219999,
+        0.0458087482017665
+      ]
+    }
+  },
+  "baselineMethod": "true reconstructed stock regular facet, raw 1m CGVD2013 DTM; plane masks diagnostic only; no native co-owner promise",
+  "existing66Holdout": {
+    "west": {
+      "n": 12,
+      "originalP90M": 0.6014038991928102,
+      "candidateP90M": 0.570898072088439,
+      "candidateSignedMedianM": -0.22078298248266925
+    },
+    "south": {
+      "n": 18,
+      "originalP90M": 0.6111483144760131,
+      "candidateP90M": 0.3284093621334111,
+      "candidateSignedMedianM": 0.04145603477496429
+    },
+    "north": {
+      "n": 18,
+      "originalP90M": 0.3978165340423585,
+      "candidateP90M": 0.3978165340423585,
+      "candidateSignedMedianM": -0.14481961250305186
+    },
+    "east": {
+      "n": 18,
+      "originalP90M": 0.22031378030776969,
+      "candidateP90M": 0.1980697797568988,
+      "candidateSignedMedianM": 0.13561439990997304
+    },
+    "pooled": {
+      "n": 66,
+      "originalP90M": 0.576227729320526,
+      "candidateP90M": 0.42427808043613213,
+      "candidateSignedMedianM": 0.01829965848281856
+    }
+  },
+  "result": "HOLD: coverage, survey-adjacent validity and native seating not established"
+}

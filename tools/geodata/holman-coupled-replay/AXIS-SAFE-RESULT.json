@@ -1,0 +1,141 @@
+{
+  "footprintSHA256": "968ad71bc6d4046974be8faf4e8ce84b64cbc5131a146c953468c95e332a9d5b",
+  "maximumDistanceToImmutable": 22,
+  "values": [
+    {
+      "axisCap": 0.04,
+      "part": "west",
+      "n": 12,
+      "blocked": 4,
+      "bestAbsP90M": 0.5441869124248904,
+      "bestAbsSignedMedianM": 0.21016705687042636,
+      "necessary": false
+    },
+    {
+      "axisCap": 0.04,
+      "part": "south",
+      "n": 18,
+      "blocked": 0,
+      "bestAbsP90M": 0.4224991130028077,
+      "bestAbsSignedMedianM": 0.17231673856073015,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.04,
+      "part": "north",
+      "n": 18,
+      "blocked": 17,
+      "bestAbsP90M": 0.39781659563597177,
+      "bestAbsSignedMedianM": 0.1448195479260792,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.04,
+      "part": "east",
+      "n": 18,
+      "blocked": 11,
+      "bestAbsP90M": 0.19518919718042174,
+      "bestAbsSignedMedianM": 0.08044499033755555,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.04,
+      "part": "all",
+      "n": 66,
+      "blocked": 32,
+      "bestAbsP90M": 0.4304915403635664,
+      "bestAbsSignedMedianM": 0.0,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.06,
+      "part": "west",
+      "n": 12,
+      "blocked": 4,
+      "bestAbsP90M": 0.5061869124248902,
+      "bestAbsSignedMedianM": 0.21016705687042636,
+      "necessary": false
+    },
+    {
+      "axisCap": 0.06,
+      "part": "south",
+      "n": 18,
+      "blocked": 0,
+      "bestAbsP90M": 0.34280557788759697,
+      "bestAbsSignedMedianM": 0.0,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.06,
+      "part": "north",
+      "n": 18,
+      "blocked": 17,
+      "bestAbsP90M": 0.39781659563597177,
+      "bestAbsSignedMedianM": 0.1448195479260792,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.06,
+      "part": "east",
+      "n": 18,
+      "blocked": 11,
+      "bestAbsP90M": 0.186153765870729,
+      "bestAbsSignedMedianM": 0.05005854618254629,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.06,
+      "part": "all",
+      "n": 66,
+      "blocked": 32,
+      "bestAbsP90M": 0.39120180644865876,
+      "bestAbsSignedMedianM": 0.0,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.1,
+      "part": "west",
+      "n": 12,
+      "blocked": 4,
+      "bestAbsP90M": 0.4687194983180743,
+      "bestAbsSignedMedianM": 0.21016705687042636,
+      "necessary": false
+    },
+    {
+      "axisCap": 0.1,
+      "part": "south",
+      "n": 18,
+      "blocked": 0,
+      "bestAbsP90M": 0.2063243249854829,
+      "bestAbsSignedMedianM": 0.0,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.1,
+      "part": "north",
+      "n": 18,
+      "blocked": 17,
+      "bestAbsP90M": 0.39781659563597177,
+      "bestAbsSignedMedianM": 0.13387463946724454,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.1,
+      "part": "east",
+      "n": 18,
+      "blocked": 11,
+      "bestAbsP90M": 0.186153765870729,
+      "bestAbsSignedMedianM": 0.02127430779260553,
+      "necessary": true
+    },
+    {
+      "axisCap": 0.1,
+      "part": "all",
+      "n": 66,
+      "blocked": 32,
+      "bestAbsP90M": 0.36383667402000386,
+      "bestAbsSignedMedianM": 0.0,
+      "necessary": true
+    }
+  ]
+}

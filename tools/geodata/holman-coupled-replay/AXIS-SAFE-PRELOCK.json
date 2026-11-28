@@ -1,0 +1,8 @@
+{
+  "scope": "Necessary co-owner feasibility bound only. No optimized shape; no public mount.",
+  "sameDiagnosticFootprintAs": "f56338babffa59093bd49b380be1d85c43dedf336769291ecef688a7705ea552",
+  "signedCorrectionLimitM": 0.68,
+  "maximumAxisNeighbourCorrectionDeltaPerM": 0.06,
+  "sensitivityOnly": [0.04, 0.1],
+  "condition": "Every source-grid cell outside the frozen diagnostic support stays exact. For any other cell, absolute correction cannot exceed the nearest immutable cell taxicab distance times the axis neighbour cap. Give all cells independent best-case corrections within those bounds and independently bound statistics; that is only a necessary bound. It ignores terrain fit, derivative smoothing, curb details and aircraft/flight."
+}

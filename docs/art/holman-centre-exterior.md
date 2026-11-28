@@ -122,3 +122,10 @@ is still on hold.
 [Exact co-owner bound](holman-centre-coupled-bound.json) ·
 `node tools/qa/holman-ground-coowners.mjs` ·
 `node --experimental-strip-types --test test/holman-ground-coowners.test.ts`
+
+The follow-up [coupled ground replay](../../tools/geodata/holman-coupled-replay/)
+reproduced the stock terrain and tested a narrow, source-based correction.
+The west still fails: under the tested slope limit even the best possible
+height adjustments within that footprint cannot pass. Check the western
+road and adjoining parking meshes as actually submitted before expanding
+the trial. Holman is still unmounted.
