@@ -1,0 +1,101 @@
+{
+  "scope": "Actual old roles only. No app, source data, renderer contract or physics changes.",
+  "rawNativeReceiptSHA256": "fb9964f6bb11dbd8a443bca2a7bc7ff0a57ae2f64fa7e30f68a96fafbe009466",
+  "buildManifestSha256": "c890f8e2721d0881670b971202fdeae6607168718763ad0f2e6b5579c7eb4fa6",
+  "widthHeight": [
+    1200,
+    760
+  ],
+  "devicePixelRatio": 1,
+  "samples": 4,
+  "depth": 24,
+  "alpha": 8,
+  "apertureXYXY": [
+    0,
+    532,
+    272,
+    760
+  ],
+  "frozenMeasurements": [
+    {
+      "phase": 0,
+      "travelM": 282.9275947475939,
+      "pixelsInAperture": 62016,
+      "knownAllFourSamples": 62016,
+      "roleSampleTotals": {
+        "curtain": 27143,
+        "terrain": 143400,
+        "water": 76911,
+        "sky": 610
+      },
+      "unknownSamples": 0,
+      "exactSourcePositionDigests": {
+        "water": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+        "curtain": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+        "terrain": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b"
+      }
+    },
+    {
+      "phase": 1,
+      "travelM": 329.63599312766115,
+      "pixelsInAperture": 62016,
+      "knownAllFourSamples": 56409,
+      "roleSampleTotals": {
+        "curtain": 0,
+        "terrain": 226001,
+        "water": 0,
+        "sky": 0
+      },
+      "unknownSamples": 22063,
+      "exactSourcePositionDigests": {
+        "water": "1a3730461fd2401778c8c4c8afe58566a73741a1918472c37b06228691c7f8a5",
+        "curtain": "3e848215861b27b541d5dadec127a88ab66b1d420a7e785041902dbe76cf8107",
+        "terrain": "b0113e1548bdd5248538754b71e1888ae673d99d5f15a5e90697b063d85e902b"
+      }
+    },
+    {
+      "phase": 2,
+      "travelM": 643.7849072812024,
+      "lateUnmarkedRestoreExact": true,
+      "notAnAuthorityForLocalTerrain": true
+    }
+  ],
+  "rawFrameSha256": [
+    {
+      "original": "0ead52d29fbb9abcbb2dcd91e02f6ae4d8484a68c2e07a16f0bf75ff215abbeb",
+      "curtainA": "b7959e1bba6b150319b39ebedccc829264477d58afcf6314843d2bce20c4e597",
+      "curtainB": "8c713951ea3cab51d957e98394691391e15a0d6d547b28ca6604d9434e922c4c",
+      "terrainA": "e58da9ad6a4dd4fcd94a4e5c7229a16a12595531ca7a1d822e13273905a5d178",
+      "terrainB": "6f735d327421b476ae2b0cd870465103a2f0e231ba64e4e30029c5df11dc3cf4",
+      "waterA": "41f50a8470c770874e7d42d827c0d585a91cb73b70292c79a64cbe4fefca70fd",
+      "waterB": "f8c837e5743f317cf4eb2e4d4896b432389f5be16fa45dfbd8715502eaeda217",
+      "skyA": "e18a8c5d7354543f43aca6efa32eb405d1f792eee283eb367e0b278a968f9023",
+      "skyB": "00aaebcf5723012a465bcb5ad99391ecbfb2f43471f70c69f9aef7a11e555501",
+      "restore": "0ead52d29fbb9abcbb2dcd91e02f6ae4d8484a68c2e07a16f0bf75ff215abbeb"
+    },
+    {
+      "original": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "curtainA": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "curtainB": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "terrainA": "86df5282f787a24f82c65dbc9e4e1deedb8764631a66498e2b64eafc36d6e8ab",
+      "terrainB": "94b7b9a6fbab702120b8296085d44436e5a2d733c740d0adb9b7eaf0f29b5604",
+      "waterA": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "waterB": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "skyA": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "skyB": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0",
+      "restore": "eeaa7948f61c5015694211f07bc2eeef4ff10f10e40a0e5ce0bf5f500ea903b0"
+    },
+    {
+      "original": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "curtainA": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "curtainB": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "terrainA": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "terrainB": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "waterA": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "waterB": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "skyA": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "skyB": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489",
+      "restore": "fad0f265b1cd8b5ae906b56e79019917f3e143456fe72bfe1a1004db2237d489"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "worldOceanPlaneY": -0.054999999701976776,
+  "worldXZMins": [
+    34789.79841090736,
+    61203.42007093286
+  ],
+  "worldXZMaxes": [
+    34845.67286474693,
+    61213.20409125001
+  ],
+  "observedSkyClassHistogram": [
+    0,
+    10,
+    10,
+    4,
+    142
+  ],
+  "wholeObservedContributorCells": [
+    [
+      2778,
+      2697
+    ],
+    [
+      2779,
+      2697
+    ]
+  ],
+  "metricBilinearSignedDistanceStats": [
+    0.0049532276871673275,
+    0.007384198536939834,
+    0.05231409101745044,
+    0.38796383943903834,
+    2.00459947942727,
+    3.484012432273811,
+    3.8822778862449923
+  ],
+  "fourPixelCornerWideMinMax": [
+    -0.17689513728691963,
+    4.077549524175993
+  ],
+  "tapCodes": [
+    [
+      140,
+      140,
+      116,
+      116
+    ],
+    [
+      140,
+      142,
+      116,
+      124
+    ]
+  ],
+  "worldAtlasOrigin": [
+    -97488.49333500948,
+    -66696.65025233204,
+    194976.98667001948,
+    128946.85715450872
+  ],
+  "hypotheticalRoundedSeaCodesHistogram": {
+    "0": 132,
+    "1": 28,
+    "2": 6
+  },
+  "packedSurfaceIntersections": {
+    "pureSkyCenters": 142,
+    "allPackedTriangleCpuIndex": 20768,
+    "oldGroundIntersectionYs": [
+      3.809746624815034,
+      4.601758035919659
+    ],
+    "oldCoverOnGround": [
+      -0.6290769959534259,
+      -0.001651842443948226
+    ],
+    "oldCoverOnFartherStockSea": [
+      0.0049532276871673275,
+      3.306653939624084
+    ],
+    "anyOldNativeCurtainHitOnPureSkyCenters": false,
+    "limits": "Actual old F32 native P camera matrices and exact shipped signed cover; regular E layout reconstructed. Center rays are not per-sample native raster data."
+  }
+}
