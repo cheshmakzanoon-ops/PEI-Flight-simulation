@@ -48,7 +48,7 @@ test('all known scenery predicates see exact stock options with editor key, veto
  const main=R(new URL('../src/main.ts',import.meta.url),'utf8');
  assert(main.includes("if(datedCapeStand.requested&&directionalCanopy&&capeMode==='ordinary')"));
 });
-test('the actual frame submits once, restoring the Cape, all terrain leases and shoreline in both paint paths',()=>{
+test('the actual frame submits once, restoring Cape and Wood options with all ordinary terrain leases',()=>{
  const main=R(new URL('../src/main.ts',import.meta.url),'utf8');
  const dispatch='const submitWorld=';
  const frame='const rE=new THREE.Euler';
@@ -61,8 +61,9 @@ test('the actual frame submits once, restoring the Cape, all terrain leases and 
  const body=main.slice(main.indexOf(dispatch),main.indexOf(frame))+main.slice(main.indexOf(start),main.indexOf(boundary));
  assert(body.length>0);
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
+ const woodRoute='wood-islands-harbour';
  const paint=(cape,failAt,industrial=false,river=false,dune=false,lake=false,field=false,quay,west='ready',south='ready',roof=false,east=false)=>{
-  const calls=[],error=new Error(failAt),route=cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':east?'east-light':field?'kings-sand-dunes':
+  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':east?'east-light':field?'kings-sand-dunes':
    quay==='foreign'?'seacow-head-coast':quay||roof?SEAWARD_ROUTE:'northcape-wind-low';
   const light=cape==='light-preview',basin=cape==='basin-finish';
   const scope={scene:{},camera:{fov:53,zoom:1,position:{x:quay==='distant'?3000:5950,y:120,z:29811}},SITES:[{id:route}],
@@ -75,6 +76,16 @@ test('the actual frame submits once, restoring the Cape, all terrain leases and 
   // exactly as a plain page, or as a ready lighthouse page for the opt-in case.
   // This frame fixture has no explicit Hangar 9 Dispatch selection.
   scope.hangar9Apron=undefined;
+  // The source-sliced VM has no page bootstrap or asynchronous import.
+  // Model an unconsented/cold page, a settled Wood module, and that module
+  // being present while an unrelated departure renders.
+  const woodRuntime={},woodBounds={},transparentPeer={},aperture={};
+  scope.WOOD_ISLANDS_HARBOUR_DEPARTURE={id:woodRoute};
+  scope.woodSkyAddon=cape==='wood-ready'||cape==='wood-foreign'?{runtime:woodRuntime,bounds:woodBounds}:undefined;
+  scope.vegetation={woodShadowDisjoint:(row,c,ap,bounds)=>{
+   assert.equal(row,transparentPeer);assert.equal(c,scope.camera);assert.equal(ap,aperture);assert.equal(bounds,woodBounds);
+   return true;
+  }};
   scope.diagnostic=light;
   scope.capeLightPreview=light?{state:{phase:'active',solidDraws:1,paneDraws:1}}:undefined;
   scope.capeLightSupported=()=>true;
@@ -147,6 +158,12 @@ test('the actual frame submits once, restoring the Cape, all terrain leases and 
    };
   }
   scope.world={
+   beginWoodSkyUnderlay:(runtime,renderer,camera,prove)=>{
+    assert.equal(cape,'wood-ready');assert.equal(runtime,woodRuntime);
+    assert.equal(renderer,scope.renderer);assert.equal(camera,scope.camera);
+    assert.equal(prove(transparentPeer,camera,aperture),true);
+    return begin('wood');
+   },
    beginKingsRidgeDraw:c=>{assert.equal(c,scope.camera);return begin('ridge');},
    beginPrinceLandscapeDraw:()=>begin('prince'),
    beginRegularNorthRimDraw:c=>{assert.equal(c,scope.camera);return begin('rim');},
@@ -191,6 +208,12 @@ test('the actual frame submits once, restoring the Cape, all terrain leases and 
  for(const failAt of [undefined,'render']){
   assert.deepEqual(paint(false,failAt),[...lead,...wholePaint,...tail]);
   assert.deepEqual(paint(true,failAt),[...lead,'begin cape',...wholePaint,'end cape',...tail]);
+ }
+ for(const failAt of [undefined,'render']){
+  assert.deepEqual(paint('wood-cold',failAt),[...lead,...wholePaint,...tail]);
+  assert.deepEqual(paint('wood-foreign',failAt),[...lead,...wholePaint,...tail]);
+  assert.deepEqual(paint('wood-ready',failAt),[...lead,'begin rim','begin borden','begin wood',
+   ...submit,'end wood','end borden','end rim',...tail]);
  }
  assert.deepEqual(paint('rail-preview',undefined),[...lead,'begin rim','begin borden',
   'begin west2','begin south21','begin rail finish','render','end rail finish','end south21','end west2',
