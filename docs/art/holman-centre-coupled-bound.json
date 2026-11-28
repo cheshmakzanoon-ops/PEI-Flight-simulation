@@ -1,0 +1,692 @@
+{
+  "method": "Optimistic independent cell intervals against original 1m protected footprint; individual P90 and signed median minima need not be jointly attainable.",
+  "units": "metres",
+  "inputSHA256": "857664856ca9563743b5843add99f9773e8c3d0b9df692cf85d9f3c444316a9c",
+  "thresholds": {
+    "absoluteP90M": 0.45,
+    "absoluteSignedMedianM": 0.22
+  },
+  "cases": [
+    {
+      "enabled": [],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 10,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.22021453956252812
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 62,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0.03935046429752598
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 4,
+          "bestAbsP90M": 0.22512113133024123,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 5,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 12,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 37,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "parking"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 10,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.22021453956252812
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 10,
+          "bestAbsP90M": 0.15285180330626097,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 38,
+          "bestAbsP90M": 0.31645708514056126,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "parking"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 3,
+          "bestAbsP90M": 0.17412395040769232,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 1,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 4,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": true
+    },
+    {
+      "enabled": [
+        "peer-building"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 7,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.20362624761727455
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 59,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0.03935046429752598
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "peer-building"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 1,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 5,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 12,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 34,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "parking",
+        "peer-building"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 7,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.20362624761727455
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 10,
+          "bestAbsP90M": 0.15285180330626097,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 35,
+          "bestAbsP90M": 0.31645708514056126,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "parking",
+        "peer-building"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 1,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 1,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": true
+    },
+    {
+      "enabled": [
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 10,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.22021453956252812
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 17,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 61,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0.03935046429752598
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 4,
+          "bestAbsP90M": 0.22512113133024123,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 4,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 12,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 36,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "parking",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 10,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.22021453956252812
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 17,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 10,
+          "bestAbsP90M": 0.15285180330626097,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 37,
+          "bestAbsP90M": 0.31645708514056126,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "parking",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 3,
+          "bestAbsP90M": 0.17412395040769232,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 3,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": true
+    },
+    {
+      "enabled": [
+        "peer-building",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 7,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.20362624761727455
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 17,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 18,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 58,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0.03935046429752598
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "peer-building",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 1,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 16,
+          "bestAbsP90M": 0.6111482155944058,
+          "bestPossibleAbsSignedMedianM": 0.5084924758995097
+        },
+        "north": {
+          "points": 18,
+          "immutable": 4,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 12,
+          "bestAbsP90M": 0.2203138038106286,
+          "bestPossibleAbsSignedMedianM": 0.17387572577844868
+        },
+        "all": {
+          "points": 66,
+          "immutable": 33,
+          "bestAbsP90M": 0.5539541870056965,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "parking",
+        "peer-building",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 7,
+          "bestAbsP90M": 0.46500054446377026,
+          "bestPossibleAbsSignedMedianM": 0.20362624761727455
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 17,
+          "bestAbsP90M": 0.39781659563597177,
+          "bestPossibleAbsSignedMedianM": 0.1448195479260792
+        },
+        "east": {
+          "points": 18,
+          "immutable": 10,
+          "bestAbsP90M": 0.15285180330626097,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 34,
+          "bestAbsP90M": 0.31645708514056126,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": false
+    },
+    {
+      "enabled": [
+        "roads",
+        "parking",
+        "peer-building",
+        "walk"
+      ],
+      "sides": {
+        "west": {
+          "points": 12,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "south": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "north": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "east": {
+          "points": 18,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        },
+        "all": {
+          "points": 66,
+          "immutable": 0,
+          "bestAbsP90M": 0,
+          "bestPossibleAbsSignedMedianM": 0
+        }
+      },
+      "passesNecessaryCondition": true
+    }
+  ],
+  "minimal": [
+    {
+      "enabled": [
+        "roads",
+        "parking"
+      ],
+      "oneBoundForAllMovableM": {
+        "west": 0.15140400733798742,
+        "south": 0.2884924761019647,
+        "north": 0,
+        "east": 0,
+        "all": 0.12622768059372902
+      },
+      "unlimitedUnprotectedMovementM": {
+        "west": 0.015000544488430023,
+        "south": 0.2884924761019647,
+        "north": 0,
+        "east": 0,
+        "all": 0.10395418712869287
+      }
+    }
+  ],
+  "example300mm": {
+    "sides": {
+      "west": {
+        "points": 12,
+        "immutable": 3,
+        "bestAbsP90M": 0.3014040072723466,
+        "bestPossibleAbsSignedMedianM": 0.1355682019474594
+      },
+      "south": {
+        "points": 18,
+        "immutable": 0,
+        "bestAbsP90M": 0.31114821559440575,
+        "bestPossibleAbsSignedMedianM": 0.20849247589950975
+      },
+      "north": {
+        "points": 18,
+        "immutable": 1,
+        "bestAbsP90M": 0.12701360164982545,
+        "bestPossibleAbsSignedMedianM": 0
+      },
+      "east": {
+        "points": 18,
+        "immutable": 0,
+        "bestAbsP90M": 0,
+        "bestPossibleAbsSignedMedianM": 0
+      },
+      "all": {
+        "points": 66,
+        "immutable": 4,
+        "bestAbsP90M": 0.27622768058762076,
+        "bestPossibleAbsSignedMedianM": 0
+      }
+    },
+    "passesNecessaryCondition": true
+  },
+  "mountDecision": "HOLD: true grade fit, cross slopes, road/parking transitions and independent native review are not tested"
+}

@@ -88,3 +88,37 @@ The [numerical bound](holman-centre-ground-bound.json) and
 [reserved fixture](../../tools/qa/data/holman-ground/reserved-controls.json)
 do not fit a grade. Run `node tools/qa/holman-ground-bound.mjs` to
 recheck the lower bound.
+
+### Which ground surfaces would need to move?
+
+The same 66 independent survey controls also put a useful limit on the
+next attempt. Treat the full 1 m coverage cell as protected wherever
+it touches an existing road, parking, sidewalk or neighbouring building.
+At an overlap, **every** owner must agree to the same local change; the
+smallest movement limit applies. We tested all 16 class combinations.
+
+**Road and parking are the unique smallest combination not ruled out.**
+Parking alone still fails at the west edge. Roads alone still fail on the
+south edge, where the protected cells are parking, not road. Letting the
+sidewalk or neighbouring buildings move instead does not resolve either
+failure.
+
+With one equal limit on all cells that are allowed to move, the optimistic
+lower bound is **15.1 cm west** and **28.8 cm south**. The south limit
+does not drop even if unprotected ground can move freely. This is a
+necessary bound on the permitted magnitude at some cells, not a proposed
+translation of the building or a slope measurement. The calculations
+minimize the absolute 90th percentile and the absolute signed median
+separately and ignore grade continuity.
+
+A next grade fitting step should keep the Holman exterior, neighbours,
+sidewalk and ground outside the work area fixed, and re-seat only specific
+west road and south parking surfaces **if** their dated source and
+transitions support it. Reserve new independent controls for any fitted
+model and verify slope, entry, curb and existing pavement joins in normal
+flight. No ground geometry or scene was changed by this check; the exterior
+is still on hold.
+
+[Exact co-owner bound](holman-centre-coupled-bound.json) ·
+`node tools/qa/holman-ground-coowners.mjs` ·
+`node --experimental-strip-types --test test/holman-ground-coowners.test.ts`
