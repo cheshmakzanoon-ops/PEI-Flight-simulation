@@ -5,6 +5,12 @@
   "sharedCoverage": 6143,
   "exactFullSharedPixels": 5743,
   "foregroundAndBackgroundSubmissionOrdersExact": true,
+  "originalSubmittedLaneFormat": {
+    "paintRole": "unnormalized Uint8 GL_UNSIGNED_BYTE",
+    "positionNormalPigment": "Float32 GL_FLOAT"
+  },
+  "paintRoleOnlyApertureControlPixels": 2060,
+  "paintRoleOnlyRGBA": "01e3e9c258b1e628a951c1bd44eab90737068b2137359bf448eed9ecf814c19f",
   "wrongConventionalPixelsThatDiffer": 6143,
   "shaders": {
     "conventional": [

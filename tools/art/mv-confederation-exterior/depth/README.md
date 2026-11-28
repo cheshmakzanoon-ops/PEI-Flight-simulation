@@ -16,6 +16,13 @@ far plane. These are native role frames, not maritime scenery or a performance
 claim. This test fixes neither a world placement nor a render-order policy
 for translucent water. No runtime code imports this adapter.
 
+The replay verifies the actual attribute format and byte extent before every
+submission. The paint-role lane is unnormalized unsigned byte, not Float32.
+Earlier depth-only evidence used the wrong binding type for that lane. The
+corrected replay independently reproduces the four depth frame hashes and
+adds a fifth capture with 2,060 visible role-only raised-aperture pixels to
+prove that the linked role lane is active and useful.
+
 [Exact run receipt](native-depth-receipt.json)
 
 After installing the same dependencies as the parent studio, invoke from
@@ -25,7 +32,7 @@ the repo root with a new output path:
 bash tools/art/mv-confederation-exterior/depth/run.sh /tmp/new-pei-ferry-depth
 ```
 
-The runner produces four native PNGs in the named directory and prints
+The runner produces five native PNGs in the named directory and prints
 decoded evidence to stdout. The current fixture uses OpenGL ES 3.2 Mesa
 software (see receipt); compare full-frame decoded hashes on matching
 drivers. It makes no network requests. Before considering an optional

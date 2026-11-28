@@ -24,25 +24,33 @@ for buf,ms in [(raster,True),(resolve,False)]:
  assert F('CheckFramebufferStatus',U,U)(0x8d40)==0x8cd5
 B(0x8d40,raster);N=I();F('GetIntegerv',None,U,V)(0x80a9,C.byref(N));assert N.value==4
 bindA=F('BindBuffer',None,U,U);bindVAO=F('BindVertexArray',None,U);attrs={}
-for slot,geometry in [('ship',r['shipGeometry']),('plane',{'position':r['plane']})]:
+for slot,geometry in [('ship',r['shipGeometry']),('raised',r['raisedGeometry']),('plane',{'position':r['plane']})]:
  attrs[slot]={}
  for k,v in geometry.items():
-  raw=base64.b64decode(v['b']);assert H(raw)==v['sha']
+  raw=base64.b64decode(v['b'],validate=True)
+  fmt={'Float32Array':(0x1406,4),'Uint8Array':(0x1401,1)}[v['constructor']]
+  assert v['normalized'] is False and H(raw)==v['sha']
+  assert len(raw)==v['count']*v['components']*fmt[1]
+  assert v['constructor']==('Uint8Array' if k=='paintRole' else 'Float32Array')
+  assert v['components']==(1 if k=='paintRole' else 3)
+  if k=='paintRole':assert len(set(raw))>2
   if slot=='ship':assert r['candidateGeometryDigests'][k]==v['sha']
   b=gen('GenBuffers');bindA(0x8892,b)
   F('BufferData',None,U,C.c_ssize_t,V,U)(0x8892,len(raw),C.c_char_p(raw),0x88e4)
-  attrs[slot][k]=(b,v['components'],v['count'])
+  attrs[slot][k]=(b,v['components'],v['count'],fmt[0])
 at=F('GetAttribLocation',I,U,C.c_char_p); u=F('GetUniformLocation',I,U,C.c_char_p)
 use=F('UseProgram',None,U)
 words=lambda values:(f*len(values))(*values)
-def draw(p,mesh,pose):
+def draw(p,mesh,pose,mark=1):
  q=P[p];use(q)
  vi=gen('GenVertexArrays');bindVAO(vi)
- for k,(buf,size,count) in attrs[mesh].items():
+ for k,(buf,size,count,fmt) in attrs[mesh].items():
   j=at(q,k.encode())
-  if j<0:continue
+  if j<0:
+   assert k!='paintRole'
+   continue
   bindA(0x8892,buf);F('EnableVertexAttribArray',None,U)(j)
-  F('VertexAttribPointer',None,U,I,U,byte,I,V)(j,size,0x1406,0,0,None)
+  F('VertexAttribPointer',None,U,I,U,byte,I,V)(j,size,fmt,0,0,None)
  for name,val in {**r['models'][pose],'projectionMatrix':r['projectionMatrix'],'viewMatrix':r['viewMatrix'],
                   'cameraPosition':r['cameraPosition'],'ferrySun':[-.53,.79,-.3]}.items():
   j=u(q,name.encode())
@@ -50,7 +58,7 @@ def draw(p,mesh,pose):
   if len(val)==16:F('UniformMatrix4fv',None,I,I,byte,V)(j,1,0,words(val))
   if len(val)==9:F('UniformMatrix3fv',None,I,I,byte,V)(j,1,0,words(val))
   if len(val)==3:F('Uniform3f',None,I,f,f,f)(j,*val)
- for name,num in [('logDepthBufFC',r['logDepthBufFC']),('ferryProof',1),('toneMappingExposure',1)]:
+ for name,num in [('logDepthBufFC',r['logDepthBufFC']),('ferryProof',mark),('toneMappingExposure',1)]:
   j=u(q,name.encode())
   if j>=0:F('Uniform1f',None,I,f)(j,num)
  F('DrawArrays',None,U,I,I)(0x4,0,attrs[mesh]['position'][2])
@@ -79,11 +87,18 @@ assert np.array_equal(a,old) and np.array_equal(a0,a1)
 assert np.array_equal(a0,n0) and np.array_equal(n0,n1)
 assert np.array_equal(f0,f1) and np.array_equal(f0[full],a[full])
 assert np.array_equal(f0[~support],a0[~support]) and not np.array_equal(f0,err)
+aperture=capture(('sharedLog','raised',3,2))
+assert np.all(aperture[:,:,0]==aperture[:,:,1]) and np.all(aperture[:,:,0]==aperture[:,:,2])
+paintEvidence=int((aperture[:,:,0]>0).sum())
+assert paintEvidence>300
 output=Path(sys.argv[1]);output.mkdir()
-for k,data in zip(['subject','foreground','background','wrong-depth'],[a,n1,f1,err]):
+for k,data in zip(['subject','foreground','background','wrong-depth','paint-role'],[a,n1,f1,err,aperture]):
  Image.fromarray(data).save(output/(k+'.png'),optimize=True)
 print(json.dumps({'scope':'Detached real EGL opaque arbitration, no shore, actual route or mount approval.',
                   'samples':N.value,'driver':driver,'sharedCoverage':int(support.sum()),'exactFullSharedPixels':int(full.sum()),
                   'foregroundAndBackgroundSubmissionOrdersExact':True,
+                  'originalSubmittedLaneFormat':{'paintRole':'unnormalized Uint8 GL_UNSIGNED_BYTE','positionNormalPigment':'Float32 GL_FLOAT'},
+                  'paintRoleOnlyApertureControlPixels':paintEvidence,
+                  'paintRoleOnlyRGBA':H(aperture.tobytes()),
                   'wrongConventionalPixelsThatDiffer':int(np.any(err!=f1,axis=2).sum()),
                   'shaders':r['shaders'],'imagesRGBA':[H(z.tobytes())for z in [a,n1,f1,err]]},indent=2))
