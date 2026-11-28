@@ -1,0 +1,126 @@
+{
+  "scope": "Actual native CanvasTexture.image in the same browser/profile, 128 x 2048 atlas segment per installed runway. Independent upright reference string from native Canvas font; the terrain shader and approach-frame convention determine orientation, not a source photograph or a surveyed marking. Six threshold crops sampled in physical approach orientation. Binarized IoU on the number field clear of threshold stripes (identical \u00b11-row raster phase allowance for both candidate orientations).",
+  "three": "187",
+  "registeredRunways": 3,
+  "totalNativeAtlasPixels": 786432,
+  "changed": 6635,
+  "outsideSixNumberBoxes": 0,
+  "oldRGBA": "9f42a7256d39a2b8a3d8303957dd7054d3a3aba15a7d7210d7a0d0f8ad226b57",
+  "newRGBA": "c7fc315402e648733159ec349cd8809eedfc288f40c3010fb277704331317494",
+  "rows": [
+    {
+      "strip": "CYYG03",
+      "end": "03",
+      "previous": {
+        "uprightIoU": 0.34405940594059403,
+        "upDownMirrorIoU": 0.9817518248175182
+      },
+      "proposed": {
+        "uprightIoU": 0.9806763285024155,
+        "upDownMirrorIoU": 0.3333333333333333
+      },
+      "nativeRGBAChanged": 1168,
+      "numberOnlyAtlasBox": [
+        26,
+        31,
+        102,
+        80
+      ]
+    },
+    {
+      "strip": "CYYG03",
+      "end": "21",
+      "previous": {
+        "uprightIoU": 0.3675889328063241,
+        "upDownMirrorIoU": 0.9885057471264368
+      },
+      "proposed": {
+        "uprightIoU": 0.9827586206896551,
+        "upDownMirrorIoU": 0.36229022704837116
+      },
+      "nativeRGBAChanged": 913,
+      "numberOnlyAtlasBox": [
+        26,
+        1968,
+        102,
+        2017
+      ]
+    },
+    {
+      "strip": "CYYG10",
+      "end": "10",
+      "previous": {
+        "uprightIoU": 0.43194706994328924,
+        "upDownMirrorIoU": 0.9752281616688396
+      },
+      "proposed": {
+        "uprightIoU": 0.9727272727272728,
+        "upDownMirrorIoU": 0.47047434656340753
+      },
+      "nativeRGBAChanged": 866,
+      "numberOnlyAtlasBox": [
+        154,
+        31,
+        230,
+        80
+      ]
+    },
+    {
+      "strip": "CYYG10",
+      "end": "28",
+      "previous": {
+        "uprightIoU": 0.27927927927927926,
+        "upDownMirrorIoU": 0.942987457240593
+      },
+      "proposed": {
+        "uprightIoU": 0.9464082098061574,
+        "upDownMirrorIoU": 0.29711246200607905
+      },
+      "nativeRGBAChanged": 1296,
+      "numberOnlyAtlasBox": [
+        154,
+        1968,
+        230,
+        2017
+      ]
+    },
+    {
+      "strip": "CYSU05",
+      "end": "05",
+      "previous": {
+        "uprightIoU": 0.3905172413793103,
+        "upDownMirrorIoU": 0.9587628865979382
+      },
+      "proposed": {
+        "uprightIoU": 0.9629629629629629,
+        "upDownMirrorIoU": 0.3830888697152718
+      },
+      "nativeRGBAChanged": 1085,
+      "numberOnlyAtlasBox": [
+        282,
+        24,
+        358,
+        73
+      ]
+    },
+    {
+      "strip": "CYSU05",
+      "end": "23",
+      "previous": {
+        "uprightIoU": 0.22633744855967078,
+        "upDownMirrorIoU": 0.9463548830811555
+      },
+      "proposed": {
+        "uprightIoU": 0.9396551724137931,
+        "upDownMirrorIoU": 0.24859663191659984
+      },
+      "nativeRGBAChanged": 1307,
+      "numberOnlyAtlasBox": [
+        282,
+        1975,
+        358,
+        2024
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "scope": "Ordinary Standard user-selected airport departures. Normal Chase camera in flight, immediately rendering previous/revised/erased original numbers and restoring the previous source within a JS callback. Not an approach-procedure or speed benchmark. Independent coloured-zone replay recorded separately.",
+  "revision": "187",
+  "provenance": {
+    "nativeAtlasSize": [
+      384,
+      2048
+    ],
+    "nativeRendererViewport": [
+      1000,
+      640
+    ],
+    "downloadedImages": false,
+    "sharedWorldShaderAndTerrain": true,
+    "frameComparison": "Every attached pair contains original and revised native pixels from the same fixed synchronous flight window."
+  },
+  "ordinary": [
+    {
+      "dispatch": "cyyg",
+      "mode": "flight",
+      "camera": "Chase",
+      "aircraftXYZ": [
+        5568.249767907244,
+        48.519999999999996,
+        24470.87752687558
+      ],
+      "cameraXYZ": [
+        5565.583865536608,
+        52.72,
+        24487.46476466033
+      ],
+      "draws": 161,
+      "triangles": 291270,
+      "geometries": 257,
+      "allFourCountsEqual": true,
+      "changedPixels": 8769,
+      "originalVersusNoNumber": 7693,
+      "revisedVersusNoNumber": 5471,
+      "changedBoundingBoxXYXY": [
+        372,
+        288,
+        630,
+        341
+      ],
+      "rgbaSha256": {
+        "original": "fb87917c71d47548ca2e8482b2cadf6330624efa3f57f53a88565918320a144b",
+        "next": "85ea750bff8182fd6ec02b4ae2e6e5e32e48d48e6451ab4ec40fadd79c63d7c8",
+        "erased": "c7f285332c30da35858ada67db50be0bdcc71b7bcdb36b1caede8b01967b591a",
+        "restored": "fb87917c71d47548ca2e8482b2cadf6330624efa3f57f53a88565918320a144b"
+      },
+      "identicalRestoration": true,
+      "losslessPairCropXYXY": [
+        215,
+        252,
+        785,
+        412
+      ],
+      "losslessPairFile": "ordinary-cyyg.webp",
+      "losslessPairSHA256": "fe487ceb5747e0e7e2b513a37448c04c3dcf5bb595e79dfae5c22d198884e77d",
+      "secondIndependentFlightWindow": {
+        "basis": "A separately colored magenta atlas uses six predefined number rectangles. The visible native support is measured by comparing the original and sentinel, not computed from the old-versus-fixed difference.",
+        "draws": 161,
+        "triangles": 291270,
+        "allFourCountersUnchanged": true,
+        "changedNumberPixels": 8769,
+        "sentinelSupportPixels": 23271,
+        "changedNumberOutsideSentinelPixels": 0,
+        "restoredPixelsExact": true,
+        "rgbaSha256": {
+          "original": "e1704e44fe216cf6dfd4b6da38fd690a914e8c52c9bd0949e1b095f8898c2a2d",
+          "corrected": "5b4a35c8545b7eb90e9ccdb2eda2304ddd514c1105b1f1a70116f1cf926545f0",
+          "magentaBoxControl": "f7e5f50bb8a001fc67f43e1bd0a155ab1af7527aedd52e6754d61161309a345d",
+          "restored": "e1704e44fe216cf6dfd4b6da38fd690a914e8c52c9bd0949e1b095f8898c2a2d"
+        }
+      }
+    },
+    {
+      "dispatch": "cysu",
+      "mode": "flight",
+      "camera": "Chase",
+      "aircraftXYZ": [
+        -49332.46176127973,
+        14.471847895371884,
+        7611.053205930337
+      ],
+      "cameraXYZ": [
+        -49342.292460354845,
+        18.671850987828293,
+        7624.676890976679
+      ],
+      "draws": 170,
+      "triangles": 288333,
+      "geometries": 216,
+      "allFourCountsEqual": true,
+      "changedPixels": 13366,
+      "originalVersusNoNumber": 12114,
+      "revisedVersusNoNumber": 8514,
+      "changedBoundingBoxXYXY": [
+        314,
+        285,
+        703,
+        347
+      ],
+      "rgbaSha256": {
+        "original": "4c91ed4cce35af4080ed6d0b0827e5bb568767e8da0b078c2d1e9a7f1e3a5606",
+        "next": "db0c7dda31e9271818e64e1b4d4044e4e00f7bd41a0e147c5e7b9c21774e5fbb",
+        "erased": "e84c943dab98767956287896920437c9d1dc34225c6299417ccb890ed3681ff0",
+        "restored": "4c91ed4cce35af4080ed6d0b0827e5bb568767e8da0b078c2d1e9a7f1e3a5606"
+      },
+      "identicalRestoration": true,
+      "losslessPairCropXYXY": [
+        215,
+        252,
+        785,
+        412
+      ],
+      "losslessPairFile": "ordinary-cysu.webp",
+      "losslessPairSHA256": "2a170a458cf8332192e21e3fad2bf79c3e93f8fed0feb04ea30aeb27062bc097",
+      "secondIndependentFlightWindow": {
+        "basis": "A separately colored magenta atlas uses six predefined number rectangles. The visible native support is measured by comparing the original and sentinel, not computed from the old-versus-fixed difference.",
+        "draws": 170,
+        "triangles": 288333,
+        "allFourCountersUnchanged": true,
+        "changedNumberPixels": 13361,
+        "sentinelSupportPixels": 44538,
+        "changedNumberOutsideSentinelPixels": 0,
+        "restoredPixelsExact": true,
+        "rgbaSha256": {
+          "original": "929eee54c611c1e9c6d8883792463aa7150db42c8a0e209a19a0b37bcf7ee5de",
+          "corrected": "c1752952d1e87889f59830082f05c6d422800d8e19061eb729bb14de70c49486",
+          "magentaBoxControl": "ea79137a455ec7aaeeb3a42c7fc855f3db4ebeb6294fe3c47d4cb70351157bba",
+          "restored": "929eee54c611c1e9c6d8883792463aa7150db42c8a0e209a19a0b37bcf7ee5de"
+        }
+      }
+    }
+  ]
+}

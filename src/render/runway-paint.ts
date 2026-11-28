@@ -31,8 +31,9 @@ export function runwayAtlas(){
    g.fillStyle='#d6d7c9';
    for(const xx of [12,22,32,42,82,92,102,112])g.fillRect(xx,9*k,5,27*k);
    g.font='bold 46px sans-serif';g.textAlign='center';g.textBaseline='middle';g.save();
-   // The low end is at the bottom of the texture so the number is read when approaching along +along.
-   g.translate(w/2,58*k);g.scale(1,1.0);g.fillText(r.ends[e],0,0,69);g.restore();
+   // Atlas rows at this end advance into the runway; glyph tops must face the far end.
+   // The 180-degree far-end transform above handles its reciprocal without another texture.
+   g.translate(w/2,58*k);g.scale(1,-1);g.fillText(r.ends[e],0,0,69);g.restore();
    for(const q of [27,94])g.fillRect(q,225*k,8,36*k);
    g.restore();
   }g.restore();
