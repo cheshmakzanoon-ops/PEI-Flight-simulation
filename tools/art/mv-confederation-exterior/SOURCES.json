@@ -1,0 +1,23 @@
+{
+  "subject":{"name":"MV Confederation","officialNumber":"815540","IMO":"9050008","builtYear":1993,"builtPlace":"Pictou, Nova Scotia"},
+  "official":{
+    "registryCatalogue":"https://open.canada.ca/data/en/dataset/bf00b7f4-e370-46b7-94e4-0bdedc98531b",
+    "registryRecord":"https://data.tc.gc.ca/v1.3/api/eng/vessel-registration-query-system/canadian-registry-large-vessels/official-number/815540",
+    "registryObservedResponseSHA256":"b01dd33bda15cdaef8265f3602210f5fad9745f83f69bb82d560ee6f51df1e53",
+    "registryLicence":"Open Government Licence – Canada",
+    "recordedAuthority":{"Vessel Length (m)":96.012,"Vessel Breadth (m)":18.7147,"Vessel Depth (m)":12.0396,"construction":"steel"},
+    "tsbTypeAndAppearance":"https://www.tsb.gc.ca/eng/rapports-reports/marine/2022/m22a0312/m22a0312.html",
+    "historicalTsbParticulars":"https://www.tsb-bst.gc.ca/eng/rapports-reports/marine/2005/m05m0052/m05m0052.html",
+    "operatorVisorDescription2024":"https://www.ferries.ca/media-releases/ns-pei-ferry/northumberland-ferries-limited-update-on-mv-confederation",
+    "transport2026ServiceContext":"https://tc.canada.ca/en/corporate-services/transparency/corporate-management-reporting/evaluation-reports/2026-evaluation-ferry-services-contribution-program",
+    "transport2026TerminalWork":"https://www.canada.ca/en/transport-canada/news/2026/10/government-of-canada-invests-73-million-in-new-infrastructure-at-peis-wood-islands-ferry-terminal-to-support-safe-ferry-service.html"
+  },
+  "observedReferenceOnly":[
+    {"imagePage":"https://commons.wikimedia.org/wiki/File:MV_Confederation_Ferry_Boat_in_the_Northumberland_Strait_(25351904476).jpg","photographer":"Tony Webster","date":"2015-09-21","licence":"CC BY-SA 2.0","previewSHA256":"92889178b68e0d405eb7a9d5eb87c60a06b507fd9452bd1de35257a383f6326f","qualitativeOnly":"double-ended silhouette; interrupted navy strakes; dark raised bridge; end masts"},
+    {"imagePage":"https://commons.wikimedia.org/wiki/File:2021-08-21_01a_Ferry_terminal_at_Wood_Islands_PEI_Canada.jpg","photographer":"Gordon Leggett","date":"2021-08-21","licence":"CC BY-SA 4.0","previewSHA256":"c759cb1b0549b7217a7f07faf99b37cec73943800288d1c46eecae185a1fd91c","qualitativeOnly":"docked panorama shows a curved outer visor shell raised around a vehicle throat. The montage is not a calibrated lens, measured open angle, mechanism or seat."},
+    {"imagePage":"https://commons.wikimedia.org/wiki/File:2022-09-10_02_MV_CONFEDERATION_-_IMO_9050008_entering_The_Cut_at_Wood_Islands,_PEI_Canada.jpg","photographer":"Gordon Leggett","date":"2022-09-10","licence":"CC BY-SA 4.0","previewSHA256":"5a7861b5dad97c2ae06be2aac5ff0cd3e098fbfc4c81a457702d539eed1f7000","qualitativeOnly":"broadside proportions and closed ends; title and image description disagree about direction, not assigned a side or heading"},
+    {"imagePage":"https://commons.wikimedia.org/wiki/File:2022-09-11_03_MV_CONFEDERATION_-_IMO_9050008_leaving_Wood_Islands,_PEI_Canada.jpg","photographer":"Gordon Leggett","date":"2022-09-11","licence":"CC BY-SA 4.0","previewSHA256":"d9ee94ea9c13341809dc4cf29d85892ad2f2c2ec1ea6860d373c5bc3c5853d77","qualitativeOnly":"oblique closed bow, dark glazing, strap separates blue and white curves"},
+    {"imagePage":"https://commons.wikimedia.org/wiki/File:2022-09-10_01_MV_CONFEDERATION_-_IMO_9050008_at_Caribou,_NS_Canada.jpg","photographer":"Gordon Leggett","date":"2022-09-10","licence":"CC BY-SA 4.0","previewSHA256":"edb43fc0dc43d472432d3d0658d56a68360aa500f486ba542e0aecd74a9e11e5","qualitativeOnly":"differently foreshortened end; cut-out rail/side decks, hint of plate seams and uneven watered lower coating"}
+  ],
+  "modelScope":"Only registered breadth is directly carried over as a geometric constraint. ~114.2m over artwork end tips is authored scale, distinct from the 96.012m registry field. Hull lines, deck elevations, rail/window count, actual current paint, submerged section, positions, door geometry and open angle are not measured facts. No logo, nameplate, map, third-party pixels, derivative texture, donor model, loading survey or operator endorsement is included."
+}

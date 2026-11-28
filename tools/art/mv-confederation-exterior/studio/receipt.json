@@ -1,0 +1,701 @@
+{
+  "scope": "Original detached physical-scale MV Confederation exterior; no game, route or vessel placement",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "r187": "187",
+  "frame": [
+    1200,
+    760
+  ],
+  "sampleCount": 4,
+  "presentScale": "literal 1:1 native pixel crops",
+  "modelTriangles": 10772,
+  "sceneDraws": 3,
+  "modelDraws": 1,
+  "artTextureCount": 0,
+  "extraStudioMirrorDraws": 1,
+  "studioResolutionMirrorTargetBytes": 3648000,
+  "shaderSHA": {
+    "original": {
+      "vertex": "907db11b871ba757a69c77eed2dd837ee474d1ce957a1544f7b9ed52d986a0fd",
+      "fragment": "184c75a16fe75fea0636ae1a609a2e526211b4685d932c12f6bf17bed48879d5"
+    },
+    "mirror": {
+      "vertex": "22a7284306b106d16463871e7883cd13214d71aae08249eb93de2d2b213937ab",
+      "fragment": "2046b7ae15f97a7d8b145b63e9e7da77a5ffdeb8a9b7dbc4240e8dbf22e46c0b"
+    },
+    "water": {
+      "vertex": "bc9e90f14f8fbdf131bb8ae3f34abf1bbf56983a57ecce498f1109168a6d08ed",
+      "fragment": "3d8e9e04df80610729bf6e50006786e5880158417835e1c3468c75a7c328b83e"
+    }
+  },
+  "planSHA": "0b82b7983900b92c7b11df62f0d43dc7d97afd7c23df6d826b396365445339cc",
+  "views": [
+    {
+      "view": {
+        "id": "oblique-end-a",
+        "eye": [
+          -242,
+          84,
+          -181
+        ],
+        "look": [
+          0,
+          8,
+          0
+        ],
+        "fov": 48,
+        "flightScale": true,
+        "matrix": [
+          [
+            -0.5989405739421507,
+            0.19530900456622244,
+            -0.7766109589886036,
+            0,
+            4.163336342344337e-17,
+            0.9698018074168262,
+            0.24389435075675153,
+            0,
+            0.8007934745524886,
+            0.146078222423497,
+            -0.5808536511443689,
+            0,
+            -5.784261958297066e-14,
+            -7.75841445933462,
+            -313.56148839594,
+            1
+          ],
+          [
+            1.4224899568060032,
+            0,
+            0,
+            0,
+            0,
+            2.2460367739042155,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.5989405739421506,
+          0.1953090045662224,
+          -0.7766109589886034,
+          -1.3877787807814454e-17,
+          0.969801807416826,
+          0.24389435075675153,
+          0.8007934745524885,
+          0.14607822242349694,
+          -0.5808536511443689
+        ],
+        "mirrorMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mirrorNormal": [
+          -0.5989405739421506,
+          0.1953090045662224,
+          -0.7766109589886034,
+          1.3877787807814454e-17,
+          -0.969801807416826,
+          -0.24389435075675153,
+          0.8007934745524885,
+          0.14607822242349694,
+          -0.5808536511443689
+        ],
+        "rangeM": 311.61033358988595
+      },
+      "actualModelSilhouettePixels": 12196,
+      "actualBoundsFromRole": [
+        455,
+        323,
+        719,
+        431
+      ],
+      "image": "oblique-end-a.webp",
+      "imageSHA256": "bf162ff5567ea7e9f1159d2dc775f5358915a48c62937c025e480376a63c7b8c",
+      "oneToOneCrop": "oblique-end-a-crop.webp",
+      "oneToOneCropSHA256": "1565c873fa73cefe287d23937e563ebf30e68e6f7d7f71f5be1698748b205403",
+      "markerSHA256": "0794ecef6e07e67a1812373233dd1c1dae93cb8a8f3246ba6502881aa362ab7e",
+      "exactColorRepeat": true,
+      "pureShipUnchangedByMirror": true,
+      "privateMirrorHits": 8294,
+      "studioWaterPixelsChangedByMirror": 9851
+    },
+    {
+      "view": {
+        "id": "oblique-end-b",
+        "eye": [
+          252,
+          83,
+          176
+        ],
+        "look": [
+          0,
+          8,
+          0
+        ],
+        "fov": 48,
+        "flightScale": true,
+        "matrix": [
+          [
+            0.5725886373929063,
+            -0.1943407958492046,
+            0.7964759302058241,
+            0,
+            -1.3877787807814457e-17,
+            0.971498327610204,
+            0.2370464077993524,
+            0,
+            -0.8198428217216609,
+            -0.13573007964071437,
+            0.5562689036358139,
+            0,
+            -8.58202398035246e-14,
+            -7.771986620881644,
+            -318.29011329911714,
+            1.0000000000000002
+          ],
+          [
+            1.4224899568060032,
+            0,
+            0,
+            0,
+            0,
+            2.2460367739042155,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          0.5725886373929062,
+          -0.19434079584920455,
+          0.796475930205824,
+          1.3877787807814454e-17,
+          0.9714983276102038,
+          0.23704640779935238,
+          -0.8198428217216607,
+          -0.13573007964071437,
+          0.5562689036358139
+        ],
+        "mirrorMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mirrorNormal": [
+          0.5725886373929062,
+          -0.19434079584920455,
+          0.796475930205824,
+          -1.3877787807814454e-17,
+          -0.9714983276102038,
+          -0.23704640779935238,
+          -0.8198428217216607,
+          -0.13573007964071437,
+          0.5562689036358139
+        ],
+        "rangeM": 316.39374203672236
+      },
+      "actualModelSilhouettePixels": 11944,
+      "actualBoundsFromRole": [
+        455,
+        322,
+        721,
+        428
+      ],
+      "image": "oblique-end-b.webp",
+      "imageSHA256": "c5d436aad2271fdc704094e532403cd4bd881d41def0246093a8bbee4a322382",
+      "oneToOneCrop": "oblique-end-b-crop.webp",
+      "oneToOneCropSHA256": "4b9d9e51e21eb903c9d8c8d6476c028da84ff9a78e722851235c159cf0feb8f4",
+      "markerSHA256": "e9faf1c191a271d4b4631be4579fb6cae2b58b21b6c3afec2572af19e82b3ef4",
+      "exactColorRepeat": true,
+      "pureShipUnchangedByMirror": true,
+      "privateMirrorHits": 8188,
+      "studioWaterPixelsChangedByMirror": 9599
+    },
+    {
+      "view": {
+        "id": "deck-detail",
+        "eye": [
+          -98,
+          26,
+          -113
+        ],
+        "look": [
+          0,
+          9,
+          -4
+        ],
+        "fov": 49,
+        "flightScale": false,
+        "matrix": [
+          [
+            -0.7436332822429281,
+            0.07702615314228771,
+            -0.6641359147589525,
+            0,
+            6.93889390390723e-18,
+            0.9933414767479298,
+            0.11520725051941014,
+            0,
+            0.6685877216496051,
+            0.0856719458419322,
+            -0.7386817827421002,
+            0,
+            2.6743508865984293,
+            -8.597385507363642,
+            -151.55174960973935,
+            1
+          ],
+          [
+            1.3897231630711906,
+            0,
+            0,
+            0,
+            0,
+            2.194299731165038,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.7436332822429279,
+          0.0770261531422877,
+          -0.6641359147589525,
+          2.081668171172168e-17,
+          0.9933414767479297,
+          0.11520725051941011,
+          0.668587721649605,
+          0.08567194584193223,
+          -0.7386817827421002
+        ],
+        "mirrorMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mirrorNormal": [
+          -0.7436332822429279,
+          0.0770261531422877,
+          -0.6641359147589525,
+          -2.081668171172168e-17,
+          -0.9933414767479297,
+          -0.11520725051941011,
+          0.668587721649605,
+          0.08567194584193223,
+          -0.7386817827421002
+        ],
+        "rangeM": 147.56015722409623
+      },
+      "actualModelSilhouettePixels": 43663,
+      "actualBoundsFromRole": [
+        315,
+        284,
+        794,
+        483
+      ],
+      "image": "deck-detail.webp",
+      "imageSHA256": "731c7e2daeb773e54d80e2a4d00d2561f550326a4b15820d63d75ad15d3e5b2b",
+      "oneToOneCrop": "deck-detail-crop.webp",
+      "oneToOneCropSHA256": "c54f38e182c0098993ff6a7658b01143508096a06893196e6a4af57189c3e151",
+      "markerSHA256": "f89459cc365d48e853fc55112e50f3c593355e40d07bd0a7eee1f3ea3ce93ac2",
+      "exactColorRepeat": true,
+      "pureShipUnchangedByMirror": true,
+      "privateMirrorHits": 33705,
+      "studioWaterPixelsChangedByMirror": 37090
+    },
+    {
+      "view": {
+        "id": "end-closed",
+        "eye": [
+          -22,
+          16,
+          -111
+        ],
+        "look": [
+          0,
+          9,
+          -30
+        ],
+        "fov": 42,
+        "gateComparison": true,
+        "model": "subject",
+        "matrix": [
+          [
+            -0.9650382342013951,
+            0.021783849607946798,
+            -0.2612023553219073,
+            0,
+            -3.469446951953615e-18,
+            0.9965403927791248,
+            0.08310984032969776,
+            0,
+            0.2621091500300086,
+            0.0802041735565314,
+            -0.9616995809579314,
+            0,
+            7.863274500900259,
+            -6.562738328316181,
+            -113.82486274868751,
+            1
+          ],
+          [
+            1.6498897409727409,
+            0,
+            0,
+            0,
+            0,
+            2.6050890646938014,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.965038234201395,
+          0.021783849607946798,
+          -0.2612023553219072,
+          3.4694469519536126e-18,
+          0.9965403927791248,
+          0.08310984032969772,
+          0.2621091500300085,
+          0.08020417355653138,
+          -0.9616995809579308
+        ],
+        "mirrorMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mirrorNormal": [
+          -0.965038234201395,
+          0.021783849607946798,
+          -0.2612023553219072,
+          -3.4694469519536126e-18,
+          -0.9965403927791248,
+          -0.08310984032969772,
+          0.2621091500300085,
+          0.08020417355653138,
+          -0.9616995809579308
+        ],
+        "rangeM": 84.22588675698226
+      },
+      "authoredAperturePixels": 0,
+      "authoredApertureRoleSHA256": "b5ef8d916e2982a1998b6a6fba6faba88203446a46498ad7dab79b1c34fb0dd1",
+      "actualModelSilhouettePixels": 77173,
+      "actualBoundsFromRole": [
+        405,
+        165,
+        782,
+        557
+      ],
+      "image": "end-closed.webp",
+      "imageSHA256": "04c14ea551f2b40bfdc44943f0d92b281fd32ab8c020ede57dd3f0c55b38c28c",
+      "oneToOneCrop": "end-closed-crop.webp",
+      "oneToOneCropSHA256": "ea01bd286abe97140163b7774a6da9deec43049d6d88b83e0ee9c43de5626d71",
+      "markerSHA256": "f5d965c15ca6066f87c4143796e132a34effc792bbc49dfc5ab7efde8987daf9",
+      "exactColorRepeat": true,
+      "pureShipUnchangedByMirror": true,
+      "privateMirrorHits": 62436,
+      "studioWaterPixelsChangedByMirror": 53236
+    },
+    {
+      "view": {
+        "id": "end-static-raised",
+        "eye": [
+          -22,
+          16,
+          -111
+        ],
+        "look": [
+          0,
+          9,
+          -30
+        ],
+        "fov": 42,
+        "gateComparison": true,
+        "model": "raised",
+        "matrix": [
+          [
+            -0.9650382342013951,
+            0.021783849607946798,
+            -0.2612023553219073,
+            0,
+            -3.469446951953615e-18,
+            0.9965403927791248,
+            0.08310984032969776,
+            0,
+            0.2621091500300086,
+            0.0802041735565314,
+            -0.9616995809579314,
+            0,
+            7.863274500900259,
+            -6.562738328316181,
+            -113.82486274868751,
+            1
+          ],
+          [
+            1.6498897409727409,
+            0,
+            0,
+            0,
+            0,
+            2.6050890646938014,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.965038234201395,
+          0.021783849607946798,
+          -0.2612023553219072,
+          3.4694469519536126e-18,
+          0.9965403927791248,
+          0.08310984032969772,
+          0.2621091500300085,
+          0.08020417355653138,
+          -0.9616995809579308
+        ],
+        "mirrorMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mirrorNormal": [
+          -0.965038234201395,
+          0.021783849607946798,
+          -0.2612023553219072,
+          -3.4694469519536126e-18,
+          -0.9965403927791248,
+          -0.08310984032969772,
+          0.2621091500300085,
+          0.08020417355653138,
+          -0.9616995809579308
+        ],
+        "rangeM": 84.22588675698226
+      },
+      "authoredAperturePixels": 38622,
+      "authoredApertureRoleSHA256": "3dc17376fc5de1c30f70ac182922341735cf46f9c609bcbbbcd95c174f817069",
+      "actualModelSilhouettePixels": 87438,
+      "actualBoundsFromRole": [
+        393,
+        165,
+        782,
+        557
+      ],
+      "image": "end-static-raised.webp",
+      "imageSHA256": "e300fcba2c5d76e9782714c570f1f327b12bd8b51467a9b9f4851554c58556db",
+      "oneToOneCrop": "end-static-raised-crop.webp",
+      "oneToOneCropSHA256": "2de418a780cf7cfcf11b24cc3d6a20b14b9cbcbb8f44f4d694bf9cb2d1cddd05",
+      "markerSHA256": "d30c7e89ba7838688d9b7e6859739a1f7c216406d83a19f354bcf7a2363cd6ca",
+      "exactColorRepeat": true,
+      "pureShipUnchangedByMirror": true,
+      "privateMirrorHits": 53020,
+      "studioWaterPixelsChangedByMirror": 45808
+    }
+  ],
+  "modelBounds": {
+    "min": [
+      -9.35735034942627,
+      -4.079999923706055,
+      -57.099998474121094
+    ],
+    "max": [
+      9.35735034942627,
+      25.829999923706055,
+      57.099998474121094
+    ]
+  },
+  "dimensions": {
+    "registeredLengthM": 96.012,
+    "registeredBreadthM": 18.7147,
+    "registeredDepthM": 12.0396,
+    "illustratedLengthM": 114.2,
+    "studioWaterY": 0,
+    "hullDeckY": 6.62
+  },
+  "spans": [
+    {
+      "roleName": "closed flared hull and deck",
+      "start": 0,
+      "end": 3696
+    },
+    {
+      "roleName": "paired open end bulwarks",
+      "start": 3696,
+      "end": 4512
+    },
+    {
+      "roleName": "layered passenger decks and actual recesses",
+      "start": 4512,
+      "end": 24216
+    },
+    {
+      "roleName": "central dual-facing bridge with exterior recesses",
+      "start": 24216,
+      "end": 29532
+    },
+    {
+      "roleName": "two masts and one illustrative seated workboat",
+      "start": 29532,
+      "end": 32316
+    }
+  ],
+  "raisedSpans": [
+    {
+      "roleName": "common flared hull with physical nose aperture",
+      "start": 0,
+      "end": 3459
+    },
+    {
+      "roleName": "paired open end bulwarks",
+      "start": 3459,
+      "end": 3987
+    },
+    {
+      "roleName": "single original aperture and seated lifted visor",
+      "start": 3987,
+      "end": 5124
+    },
+    {
+      "roleName": "layered passenger decks and actual recesses",
+      "start": 5124,
+      "end": 24828
+    },
+    {
+      "roleName": "central dual-facing bridge with exterior recesses",
+      "start": 24828,
+      "end": 30144
+    },
+    {
+      "roleName": "two masts and one illustrative seated workboat",
+      "start": 30144,
+      "end": 32928
+    }
+  ],
+  "raisedModelTriangles": 10976,
+  "endStudyPlanSHA": "893f9ba430f7232a007e6250b929bca4a779eab6327e5b0c99219453d7fa28a8",
+  "actualSubmissionDigests": {
+    "floor": {
+      "position": "b25b69fb9c47f9bcd468ad413d8ea14afba8412a363941e21a7a24e6fc2a7b9a",
+      "normal": "92309ed4a18b4977af371bc68b756d2057ec2f1da90bca88d6db38f10ce601f0",
+      "paintRole": "76a3029ab956145ec834d74877849f4fbf8ee3ae1d973ec6b3b5f65def1fcf5d",
+      "pigment": "387eb5520200d5a3653b2a7c4798a55b68da9c946dfda71925399a270577450e"
+    },
+    "subject": {
+      "position": "8190bc961d05f22152e3c441ac14d73136d0c66075f141eca72f9fcc8565354d",
+      "normal": "14c496f451258144be4cea39e3dd6be934c97ac049af96e1e05d9f02e84db78b",
+      "paintRole": "7ec02973aba2e8603942c7df72730f344ff9299b80753679372d5578a57454a7",
+      "pigment": "bcd97e2748d12cbebe5f88ea27dc7c9484fa2a7313e297e69c921d169e6bdcdd"
+    },
+    "raised": {
+      "position": "471f5d0faaf76cff31816681a97a24b4ff12b0d331798adf0fd0c9c5efff93b6",
+      "normal": "8efd90d8c1aa501ef68b9360b0a1b7ca5a818a270bb9b7c55a8554dabe3981aa",
+      "paintRole": "7d00bbe968ebf206628abed659cc6de7c8f35b351df505fb6f028e3df72b7f3c",
+      "pigment": "830b5342b9e725fae28f5730e973779f1462bcae107cd5ae1b780c711fc1b5b7"
+    }
+  }
+}

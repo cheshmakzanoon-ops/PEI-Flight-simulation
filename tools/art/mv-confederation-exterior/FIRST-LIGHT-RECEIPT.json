@@ -1,0 +1,323 @@
+{
+  "scope": "Original detached physical-scale MV Confederation exterior; no game, route or vessel placement",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "r187": "187",
+  "frame": [
+    1200,
+    760
+  ],
+  "sampleCount": 4,
+  "presentScale": "literal 1:1 native pixel crops",
+  "modelTriangles": 10916,
+  "sceneDraws": 2,
+  "modelDraws": 1,
+  "artTextureCount": 0,
+  "shaderSHA": {
+    "vertex": "f4ab11590369fceb88df7cdf97b837f9660e69452054940d74c7852139449b57",
+    "fragment": "b008f57e9d7a49e154d8b7e9e1942a6e54069008241c52f9b599a9d50a85167a"
+  },
+  "planSHA": "0b82b7983900b92c7b11df62f0d43dc7d97afd7c23df6d826b396365445339cc",
+  "views": [
+    {
+      "view": {
+        "id": "oblique-end-a",
+        "eye": [
+          -242,
+          84,
+          -181
+        ],
+        "look": [
+          0,
+          8,
+          0
+        ],
+        "fov": 48,
+        "flightScale": true,
+        "matrix": [
+          [
+            -0.5989405739421507,
+            0.19530900456622244,
+            -0.7766109589886036,
+            0,
+            4.163336342344337e-17,
+            0.9698018074168262,
+            0.24389435075675153,
+            0,
+            0.8007934745524886,
+            0.146078222423497,
+            -0.5808536511443689,
+            0,
+            -5.784261958297066e-14,
+            -7.75841445933462,
+            -313.56148839594,
+            1
+          ],
+          [
+            1.4224899568060032,
+            0,
+            0,
+            0,
+            0,
+            2.2460367739042155,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.5989405739421506,
+          0.1953090045662224,
+          -0.7766109589886034,
+          -1.3877787807814454e-17,
+          0.969801807416826,
+          0.24389435075675153,
+          0.8007934745524885,
+          0.14607822242349694,
+          -0.5808536511443689
+        ],
+        "rangeM": 311.61033358988595
+      },
+      "actualModelSilhouettePixels": 12196,
+      "actualBoundsFromRole": [
+        455,
+        323,
+        719,
+        431
+      ],
+      "image": "oblique-end-a.webp",
+      "imageSHA256": "bdbbb2b8352d0162bb7ada4af6f9ae1aaf5778fdeac68280bf4febf8b45d728e",
+      "oneToOneCrop": "oblique-end-a-crop.webp",
+      "oneToOneCropSHA256": "bfa353fe1a56b13ab135dca93a70a0b2561877327f550b8e24f826d259806db0",
+      "markerSHA256": "0794ecef6e07e67a1812373233dd1c1dae93cb8a8f3246ba6502881aa362ab7e",
+      "exactColorRepeat": true
+    },
+    {
+      "view": {
+        "id": "oblique-end-b",
+        "eye": [
+          252,
+          83,
+          176
+        ],
+        "look": [
+          0,
+          8,
+          0
+        ],
+        "fov": 48,
+        "flightScale": true,
+        "matrix": [
+          [
+            0.5725886373929063,
+            -0.1943407958492046,
+            0.7964759302058241,
+            0,
+            -1.3877787807814457e-17,
+            0.971498327610204,
+            0.2370464077993524,
+            0,
+            -0.8198428217216609,
+            -0.13573007964071437,
+            0.5562689036358139,
+            0,
+            -8.58202398035246e-14,
+            -7.771986620881644,
+            -318.29011329911714,
+            1.0000000000000002
+          ],
+          [
+            1.4224899568060032,
+            0,
+            0,
+            0,
+            0,
+            2.2460367739042155,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          0.5725886373929062,
+          -0.19434079584920455,
+          0.796475930205824,
+          1.3877787807814454e-17,
+          0.9714983276102038,
+          0.23704640779935238,
+          -0.8198428217216607,
+          -0.13573007964071437,
+          0.5562689036358139
+        ],
+        "rangeM": 316.39374203672236
+      },
+      "actualModelSilhouettePixels": 11944,
+      "actualBoundsFromRole": [
+        455,
+        322,
+        721,
+        428
+      ],
+      "image": "oblique-end-b.webp",
+      "imageSHA256": "95f307701ef00f75aaa671df45db7f665e9aefa86557d773289bed6143ae6259",
+      "oneToOneCrop": "oblique-end-b-crop.webp",
+      "oneToOneCropSHA256": "bc17784dff6a24544cbc16a810b3bc9eed72580b211ac1fbcdd7b4709649d7f7",
+      "markerSHA256": "e9faf1c191a271d4b4631be4579fb6cae2b58b21b6c3afec2572af19e82b3ef4",
+      "exactColorRepeat": true
+    },
+    {
+      "view": {
+        "id": "deck-detail",
+        "eye": [
+          -98,
+          26,
+          -113
+        ],
+        "look": [
+          0,
+          9,
+          -4
+        ],
+        "fov": 49,
+        "flightScale": false,
+        "matrix": [
+          [
+            -0.7436332822429281,
+            0.07702615314228771,
+            -0.6641359147589525,
+            0,
+            6.93889390390723e-18,
+            0.9933414767479298,
+            0.11520725051941014,
+            0,
+            0.6685877216496051,
+            0.0856719458419322,
+            -0.7386817827421002,
+            0,
+            2.6743508865984293,
+            -8.597385507363642,
+            -151.55174960973935,
+            1
+          ],
+          [
+            1.3897231630711906,
+            0,
+            0,
+            0,
+            0,
+            2.194299731165038,
+            0,
+            0,
+            0,
+            0,
+            -1.00010000500025,
+            -1,
+            0,
+            0,
+            -0.8000400020001,
+            0
+          ]
+        ],
+        "normalMatrix": [
+          -0.7436332822429279,
+          0.0770261531422877,
+          -0.6641359147589525,
+          2.081668171172168e-17,
+          0.9933414767479297,
+          0.11520725051941011,
+          0.668587721649605,
+          0.08567194584193223,
+          -0.7386817827421002
+        ],
+        "rangeM": 147.56015722409623
+      },
+      "actualModelSilhouettePixels": 43663,
+      "actualBoundsFromRole": [
+        315,
+        284,
+        794,
+        483
+      ],
+      "image": "deck-detail.webp",
+      "imageSHA256": "46ae2b8f62010e14c65f81c2c39a496282dd99cb688a461b0c460462c0293460",
+      "oneToOneCrop": "deck-detail-crop.webp",
+      "oneToOneCropSHA256": "9514fd38bf43ba01dfeccedb427a104458c39b30e1610888c9e6d6bf19c0dd3b",
+      "markerSHA256": "f89459cc365d48e853fc55112e50f3c593355e40d07bd0a7eee1f3ea3ce93ac2",
+      "exactColorRepeat": true
+    }
+  ],
+  "modelBounds": {
+    "min": [
+      -9.35735034942627,
+      -4.079999923706055,
+      -57.099998474121094
+    ],
+    "max": [
+      9.35735034942627,
+      25.829999923706055,
+      57.099998474121094
+    ]
+  },
+  "dimensions": {
+    "registeredLengthM": 96.012,
+    "registeredBreadthM": 18.7147,
+    "registeredDepthM": 12.0396,
+    "illustratedLengthM": 114.2,
+    "studioWaterY": 0,
+    "hullDeckY": 6.62
+  },
+  "spans": [
+    {
+      "roleName": "closed flared hull and deck",
+      "start": 0,
+      "end": 3696
+    },
+    {
+      "roleName": "paired open end bulwarks",
+      "start": 3696,
+      "end": 4512
+    },
+    {
+      "roleName": "layered passenger decks and actual recesses",
+      "start": 4512,
+      "end": 24216
+    },
+    {
+      "roleName": "central dual-facing bridge with exterior recesses",
+      "start": 24216,
+      "end": 29532
+    },
+    {
+      "roleName": "two masts and one illustrative seated workboat",
+      "start": 29532,
+      "end": 32748
+    }
+  ],
+  "actualSubmissionDigests": {
+    "floor": {
+      "position": "b25b69fb9c47f9bcd468ad413d8ea14afba8412a363941e21a7a24e6fc2a7b9a",
+      "normal": "92309ed4a18b4977af371bc68b756d2057ec2f1da90bca88d6db38f10ce601f0",
+      "paintRole": "76a3029ab956145ec834d74877849f4fbf8ee3ae1d973ec6b3b5f65def1fcf5d",
+      "pigment": "387eb5520200d5a3653b2a7c4798a55b68da9c946dfda71925399a270577450e"
+    },
+    "subject": {
+      "position": "d109333474541d2efb1de29c68702fc846d77c7ef5a604481a290355eec5f926",
+      "normal": "05b64ec0b44192d8455c2e4a68854e9ec9132201ce8da3ab6c0aeb59c27698d5",
+      "paintRole": "c6ea145f9533d31c00a1c2c39fce1ead476bf2f28daa24d638c573b1c9f46a50",
+      "pigment": "e716ec10f10e8f50d59cfd6aeeec7a4779d82f8ce915b24bd39bcbbbc471eb68"
+    }
+  }
+}
