@@ -1,0 +1,26 @@
+{
+  "beforeSHA256": "ef44161d67e3907941801e52a2a91ec0ca93de8d76c3495d99fc5d6048b45b72",
+  "afterSHA256": "397a026614512730c1e967813cb27a49f9a537105b88402db8f6d45c2d0efb6c",
+  "edits": [
+    {
+      "before": "     const allowed=new Set<string>(),rootY=new Map<string,number>(j.rootSeats.map((v:number[])=>[v[0]+':'+v[1],v[2]]));\n",
+      "after": "     const originalAddresses:Array<string|undefined>=new Array(g.instanceCount);\n     const allowed=new Set<string>(),rootY=new Map<string,number>(j.rootSeats.map((v:number[])=>[v[0]+':'+v[1],v[2]]));\n"
+    },
+    {
+      "before": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);\n",
+      "after": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);originalAddresses[k]=key;\n"
+    },
+    {
+      "before": "         const clear=()=>{\n",
+      "after": "         const attributeLoss=()=>{\n          const changed:string[]=[],revision=vegetation.stockCanopyRevision;\n          if(!prepared())changed.push('native-preflight');\n          if(cell.fine!==actual)changed.push('terrain-object');\n          for(const p of ports)if(!p.ownPreview())changed.push('role:'+p.role);\n          if(g.instanceCount!==originGeneration.instances)changed.push('stock-wood-count');\n          if(revision!==originGeneration.revision)changed.push('stock-wood-revision');\n          const attributes=[['stem',src],['shape',shape],['hedgeGround',hedge]] as const;\n          const versions=[originGeneration.stem,originGeneration.shape,originGeneration.hedge];\n          for(let i=0;i<attributes.length;i++){\n           const [name,a]=attributes[i];\n           if(g.getAttribute(name)!==a)changed.push('stock-wood-binding:'+name);\n           if((a as THREE.BufferAttribute).version!==versions[i])changed.push('stock-wood-version:'+name);\n          }\n          const oldLocal=new Map<string,number>(),nowLocal=new Map<string,number>();\n          for(let k=0;k<flag.length;k++){\n           // Original layout needs its own saved receiver addresses, not pointers\n           // into the in-place streams that have just changed.\n           const old=originalAddresses[k];if(old!==undefined)oldLocal.set(old,k);\n          }\n          let unknown=0,duplicate=0,changedRole=0;\n          const NS=g.getAttribute('stem'),NP=g.getAttribute('shape'),NH=g.getAttribute('hedgeGround');\n          for(let k=0;k<g.instanceCount;k++){\n           const x=NS.getX(k),z=NS.getZ(k),h=NP.getX(k),w=NP.getY(k),key=x+':'+z;\n           const hx=x+.43*h,hz=z+.21*h,rx=.71*w,rz=.595*w;\n           const overlap=x>=X-margin&&x<=U+margin&&z>=Z-margin&&z<=V+margin||\n             hx+rx>=X-margin&&hx-rx<=U+margin&&hz+rz>=Z-margin&&hz-rz<=V+margin;\n           const spec=expected.get(key);\n           if(!spec){if(overlap)unknown++;continue;}\n           if(!overlap||nowLocal.has(key))duplicate++;\n           const next=[x,z,NS.getY(k),h,w,NP.getZ(k),NP.getW(k),NH.getX(k),NH.getY(k),NH.getZ(k),NH.getW(k)];\n           if(!next.every((v,i)=>v===(spec as number[])[i]))changedRole++;\n           nowLocal.set(key,k);\n          }\n          let moved=0,missing=0;\n          for(const [k,i]of oldLocal){const at=nowLocal.get(k);if(at===undefined)missing++;else if(i!==at)moved++;}\n          return {changed,oldStockCount:originGeneration.instances,newStockCount:g.instanceCount,\n           oldRevision:originGeneration.revision,newRevision:revision,oldLocal:oldLocal.size,newLocal:nowLocal.size,\n           moved,missing,unknown,duplicate,changedRole,terrainVisible:actual.visible,stockTile:cell.seams};\n         };\n         const clear=()=>{\n"
+    },
+    {
+      "before": "             if(!clear())return normal.call(this,observedCameraScene,observedCamera);\n",
+      "after": "             const attribution=reason==='native owner generation changed'?attributeLoss():null;\n             if(!clear())return normal.call(this,observedCameraScene,observedCamera);\n"
+    },
+    {
+      "before": "             const result={reason,rows,restoreRealTime:f.time,restoreContact:sceneSurface(point.x,point.z).height,stillStock:ports.every(p=>p.inStock()),\n",
+      "after": "             const result={reason,attribution,rows,restoreRealTime:f.time,restoreContact:sceneSurface(point.x,point.z).height,stillStock:ports.every(p=>p.inStock()),\n"
+    }
+  ]
+}

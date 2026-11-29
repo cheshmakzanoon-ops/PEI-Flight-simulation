@@ -12,7 +12,11 @@ p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, s
 p.add_argument('--atomic-probe',action='store_true',help='Prepare a one-frame all-owner commit and rollback test.')
 p.add_argument('--lifecycle-probe',action='store_true',help='Prepare repeated ordinary frames and a requested stock unload.')
 p.add_argument('--dated-bearing',action='store_true',help='Prepare the dated window-face bearing replay, without contact changes.')
+cases=p.add_mutually_exclusive_group()
+cases.add_argument('--attribute-native-retirement',action='store_true',help='Report the exact cause and local effect of stock woodland retirement.')
+cases.add_argument('--typed-woodland-rebind',action='store_true',help='Rebind both native woodland draw roles while retaining typed World contact.')
 a=p.parse_args()
+if a.attribute_native_retirement or a.typed_woodland_rebind:a.lifecycle_probe=True
 if a.dated_bearing and (a.contact_probe or a.atomic_probe or a.lifecycle_probe):
     p.error('The dated optical replay does not use the contact or lifetime probes.')
 if a.lifecycle_probe:a.atomic_probe=True
@@ -89,6 +93,21 @@ if a.lifecycle_probe:
         if instrument.count(edit['before'])!=1:raise SystemExit('Ambiguous Cape stage edit.')
         instrument=instrument.replace(edit['before'],edit['after'])
     if h(instrument)!=patch['afterSHA256']:raise SystemExit('Unrecognized Cape lifetime source output.')
+if a.attribute_native_retirement or a.typed_woodland_rebind:
+    def apply_word_patch(name,code):
+        patch=json.loads((tool/name).read_text())
+        sha=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+        if sha(code)!=patch['beforeSHA256']:raise SystemExit('Unrecognized Cape woodland starting owner: '+name)
+        for edit in patch['edits']:
+            if code.count(edit['before'])!=1:raise SystemExit('Ambiguous Cape woodland edit: '+name)
+            code=code.replace(edit['before'],edit['after'])
+        if sha(code)!=patch['afterSHA256']:raise SystemExit('Unrecognized Cape woodland output: '+name)
+        return code
+    name='woodland-rebind-source.json' if a.typed_woodland_rebind else 'woodland-attribution-source.json'
+    instrument=apply_word_patch(name,instrument)
+    if a.typed_woodland_rebind:
+        world=app/'src/render/world.ts'
+        world.write_text(apply_word_patch('woodland-typed-world-source.json',world.read_text()))
 main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')

@@ -94,3 +94,20 @@ python tools/qa/cape-bear-compound/prepare.py "$BEARING" --dated-bearing
 PEI_CHROME=/path/to/chromium python "$BEARING/qa/capture_bearing_flight.py" "$BEARING" 4752
 PEI_CHROME=/path/to/chromium python "$BEARING/qa/capture_bearing_flight.py" "$BEARING" 4751 --base-look
 ```
+
+### Woodland changes during flight
+
+The [attributed ordinary retirement](recorded-woodland-retirement-detail.json) identifies why the old guard declined a real frame. The province woodland roster changed from 12,452 to 12,597 entries. All 245 local casters moved to different slots, but every local signed coordinate, stem, shape and hedge word still agreed. No other ownership check changed in that replay. The original ground contact and the repeated restored framebuffer were exact.
+
+A [separate typed rebind replay](recorded-typed-woodland-rebind.json) keeps the local ground and contact registered while the ordinary woodland stream changes generations. The recorded run keeps the lease for 41 advancing frames over 104.05 m. It revalidates the 245 signed local roles and remaps the 82 reseated roots and 113 shadow owners onto the new slots. The test reuses the current world query without replacing its public method. Contact at the measured reference stays at 9.943772 m through the rebind and returns to 6.706798 m on requested safe unload. Each active frame has one scoped receiver submission and the repeated restored framebuffer is identical.
+
+The rebind fixture uses the prior art bearing. It does not combine the independently tested dated orientation with typed contact. The install is confined to the private browser replay, on a high, ordinary Chase trajectory. It does not exercise an unsuitable low-altitude return to stock, forced terrain LOD retirement, an asynchronous owner release before physics or per-frame exterior isolation after rebinding. The measured point is not a whole support surface. There is no playable integration or device performance result. Before a player mode is considered, a render-and-contact fence has to make ownership decisions before the fixed-step solver, not solely inside a later draw.
+
+```sh
+RETIRE=$(mktemp -d)
+REBIND=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$RETIRE" --attribute-native-retirement
+python tools/qa/cape-bear-compound/prepare.py "$REBIND" --typed-woodland-rebind
+PEI_CHROME=/path/to/chromium python "$RETIRE/qa/capture_lifecycle.py" "$RETIRE" 4753 --attribute-native-retirement
+PEI_CHROME=/path/to/chromium python "$REBIND/qa/capture_lifecycle.py" "$REBIND" 4756 --typed-woodland-rebind
+```

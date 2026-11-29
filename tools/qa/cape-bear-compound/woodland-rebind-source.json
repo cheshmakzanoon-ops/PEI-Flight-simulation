@@ -1,0 +1,58 @@
+{
+  "beforeSHA256": "ef44161d67e3907941801e52a2a91ec0ca93de8d76c3495d99fc5d6048b45b72",
+  "afterSHA256": "b6f85f217cab2e984a3b31442cedc97de400a4c4ca778dcfdeccfab938b5414f",
+  "edits": [
+    {
+      "before": "     const allowed=new Set<string>(),rootY=new Map<string,number>(j.rootSeats.map((v:number[])=>[v[0]+':'+v[1],v[2]]));\n",
+      "after": "     const originalAddresses:Array<string|undefined>=new Array(g.instanceCount);\n     const allowed=new Set<string>(),rootY=new Map<string,number>(j.rootSeats.map((v:number[])=>[v[0]+':'+v[1],v[2]]));\n"
+    },
+    {
+      "before": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);\n",
+      "after": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);originalAddresses[k]=key;\n"
+    },
+    {
+      "before": "      const nativeAt=(x:number,z:number)=>nativeSurface.call(world,x,z);\n",
+      "after": "      const nativeAt=(x:number,z:number)=>world.qaCapeStockSurface(x,z);\n      let contactRelease:(()=>boolean)|undefined;\n"
+    },
+    {
+      "before": "       port('contact',()=>{Object.defineProperty(world,'surface',{value:newAt,configurable:true});},()=>{\n        if(world.surface===newAt)Reflect.deleteProperty(world,'surface');\n        if(world.surface!==nativeSurface)throw Error('foreign contact could not be restored');\n       },()=>world.surface===nativeSurface&&!Object.prototype.hasOwnProperty.call(world,'surface'),()=>world.surface===newAt)\n",
+      "after": "       port('contact',()=>{\n        contactRelease=world.qaClaimCapeContact(field,actual,stock!,newGrade!);\n        if(!contactRelease||world.surface!==nativeSurface)throw Error('Could not take typed Cape contact');\n       },()=>{\n        if(contactRelease){if(!contactRelease())throw Error('Could not release typed Cape contact');contactRelease=undefined;}\n        if(world.surface!==nativeSurface||world.qaCapeContactOwned)throw Error('Original typed Cape contact not restored');\n       },()=>world.surface===nativeSurface&&!world.qaCapeContactOwned,\n        ()=>world.surface===nativeSurface&&world.qaCapeContactOwned&&!!contactRelease)\n"
+    },
+    {
+      "before": "        scopedShadeDraws:calls,faultReached,ports:ports.map(x=>x.role)};\n",
+      "after": "        scopedShadeDraws:calls,faultReached,typedSurfaceNeverReplaced:world.surface===nativeSurface,ports:ports.map(x=>x.role)};\n"
+    },
+    {
+      "before": "         const rows:any[]=[];\n",
+      "after": "         const rows:any[]=[],renewals:any[]=[];\n         let seen=originGeneration;\n"
+    },
+    {
+      "before": "         const still=()=>prepared()&&cell.fine===actual&&ports.every(p=>p.ownPreview())&&\n           g.instanceCount===originGeneration.instances&&vegetation.stockCanopyRevision===originGeneration.revision&&\n           (src as THREE.BufferAttribute).version===originGeneration.stem&&\n           (shape as THREE.BufferAttribute).version===originGeneration.shape&&(hedge as THREE.BufferAttribute).version===originGeneration.hedge;\n",
+      "after": "         const sceneOwns=()=>prepared()&&cell.fine===actual&&ports.every(p=>p.ownPreview())&&\n          g.getAttribute('stem')===src&&g.getAttribute('shape')===shape&&g.getAttribute('hedgeGround')===hedge;\n         const stamp=()=>({stem:(src as THREE.BufferAttribute).version,shape:(shape as THREE.BufferAttribute).version,\n           hedge:(hedge as THREE.BufferAttribute).version,instances:g.instanceCount,revision:vegetation.stockCanopyRevision});\n         const still=()=>{\n          const n=stamp();return sceneOwns()&&Object.entries(seen).every(([k,v])=>n[k as keyof typeof n]===v);\n         };\n         const attributeLoss=()=>{\n          const changed:string[]=[],revision=vegetation.stockCanopyRevision;\n          if(!prepared())changed.push('native-preflight');\n          if(cell.fine!==actual)changed.push('terrain-object');\n          for(const p of ports)if(!p.ownPreview())changed.push('role:'+p.role);\n          if(g.instanceCount!==originGeneration.instances)changed.push('stock-wood-count');\n          if(revision!==originGeneration.revision)changed.push('stock-wood-revision');\n          const attributes=[['stem',src],['shape',shape],['hedgeGround',hedge]] as const;\n          const versions=[originGeneration.stem,originGeneration.shape,originGeneration.hedge];\n          for(let i=0;i<attributes.length;i++){\n           const [name,a]=attributes[i];\n           if(g.getAttribute(name)!==a)changed.push('stock-wood-binding:'+name);\n           if((a as THREE.BufferAttribute).version!==versions[i])changed.push('stock-wood-version:'+name);\n          }\n          const oldLocal=new Map<string,number>(),nowLocal=new Map<string,number>();\n          for(let k=0;k<flag.length;k++){\n           // Original layout needs its own saved receiver addresses, not pointers\n           // into the in-place streams that have just changed.\n           const old=originalAddresses[k];if(old!==undefined)oldLocal.set(old,k);\n          }\n          let unknown=0,duplicate=0,changedRole=0;\n          const NS=g.getAttribute('stem'),NP=g.getAttribute('shape'),NH=g.getAttribute('hedgeGround');\n          for(let k=0;k<g.instanceCount;k++){\n           const x=NS.getX(k),z=NS.getZ(k),h=NP.getX(k),w=NP.getY(k),key=x+':'+z;\n           const hx=x+.43*h,hz=z+.21*h,rx=.71*w,rz=.595*w;\n           const overlap=x>=X-margin&&x<=U+margin&&z>=Z-margin&&z<=V+margin||\n             hx+rx>=X-margin&&hx-rx<=U+margin&&hz+rz>=Z-margin&&hz-rz<=V+margin;\n           const spec=expected.get(key);\n           if(!spec){if(overlap)unknown++;continue;}\n           if(!overlap||nowLocal.has(key))duplicate++;\n           const next=[x,z,NS.getY(k),h,w,NP.getZ(k),NP.getW(k),NH.getX(k),NH.getY(k),NH.getZ(k),NH.getW(k)];\n           if(!next.every((v,i)=>v===(spec as number[])[i]))changedRole++;\n           nowLocal.set(key,k);\n          }\n          let moved=0,missing=0;\n          for(const [k,i]of oldLocal){const at=nowLocal.get(k);if(at===undefined)missing++;else if(i!==at)moved++;}\n          return {changed,oldStockCount:originGeneration.instances,newStockCount:g.instanceCount,\n           oldRevision:originGeneration.revision,newRevision:revision,oldLocal:oldLocal.size,newLocal:nowLocal.size,\n           moved,missing,unknown,duplicate,changedRole,terrainVisible:actual.visible,stockTile:cell.seams};\n         };\n         const refreshWoodland=()=>{\n          if(!sceneOwns()||!movedCrown||!tagged)return false;\n          const n=stamp(),replacement=new Float32Array(n.instances),rebound=(src.array as Float32Array).slice(0,n.instances*3);\n          const local=new Set<string>();\n          let shadows=0,roots=0;\n          for(let k=0;k<n.instances;k++){\n           const x=src.getX(k),z=src.getZ(k),h=shape.getX(k),w=shape.getY(k),key=x+':'+z;\n           if(![x,z,h,w].every(Number.isFinite)||h<0||w<0)return false;\n           const hx=x+.43*h,hz=z+.21*h,rx=.71*w,rz=.595*w;\n           const overlap=x>=X-margin&&x<=U+margin&&z>=Z-margin&&z<=V+margin||\n            hx+rx>=X-margin&&hx-rx<=U+margin&&hz+rz>=Z-margin&&hz-rz<=V+margin;\n           const pinned=expected.get(key) as number[]|undefined;\n           if(!overlap){if(pinned)return false;continue;}\n           if(!pinned||local.has(key))return false;\n           const words=[x,z,src.getY(k),h,w,shape.getZ(k),shape.getW(k),hedge.getX(k),hedge.getY(k),hedge.getZ(k),hedge.getW(k)];\n           if(!words.every((v,i)=>Object.is(v,pinned[i])))return false;\n           local.add(key);\n           if(wanted.has(key)){replacement[k]=1;shadows++;}\n           const ry=rootY.get(key);if(ry!==undefined){rebound[k*3+1]=ry;roots++;}\n          }\n          if(local.size!==245||shadows!==113||roots!==82)return false;\n          // Allocate only on an observed stock generation; preserve every unowned\n          // word from the new live ground source, not from the stale previous roster.\n          const nextCrown=g.clone(),nextShade=g.clone();\n          nextCrown.setAttribute('stem',new THREE.InstancedBufferAttribute(rebound,3));\n          nextShade.setAttribute('qaOwnerCut',new THREE.InstancedBufferAttribute(replacement,1));\n          nextCrown.instanceCount=nextShade.instanceCount=n.instances;\n          const crownOld=movedCrown,shadeOld=tagged;\n          movedCrown=nextCrown;tagged=nextShade;\n          originalCrown.geometry=nextCrown;shade!.geometry=nextShade;\n          if(!sceneOwns())throw Error('Refresh lost an exact picture owner');\n          const contact=sceneSurface(point.x,point.z).height;\n          if(contact!==atomic.applied)throw Error('Rebound woodland changed live contact');\n          renewals.push({from:seen,to:n,local:local.size,roots,shadows,t:f.time,contact});\n          seen=n;crownOld.dispose();shadeOld.dispose();return true;\n         };\n"
+    },
+    {
+      "before": "           const target=first&&rows.length>=8&&f.time-first.t>=.40&&travel>=18;\n",
+      "after": "           let refreshed=false;\n           if(natural&&!still())refreshed=refreshWoodland();\n           const lastRenewal=renewals.at(-1);\n           const target=first&&(natural?\n            lastRenewal&&rows.length>=16&&f.time-lastRenewal.t>.55:\n            rows.length>=8&&f.time-first.t>=.40&&travel>=18);\n"
+    },
+    {
+      "before": "            reason=!still()?'native owner generation changed':!natural&&target?'test requested unload':\n",
+      "after": "            reason=!still()?'native owner generation changed':target?(natural?'verified live woodland rebinding':'test requested unload'):\n"
+    },
+    {
+      "before": "             if(!clear())return normal.call(this,observedCameraScene,observedCamera);\n",
+      "after": "             const attribution=reason==='native owner generation changed'?attributeLoss():null;\n             if(!clear())return normal.call(this,observedCameraScene,observedCamera);\n"
+    },
+    {
+      "before": "             const result={reason,rows,restoreRealTime:f.time,restoreContact:sceneSurface(point.x,point.z).height,stillStock:ports.every(p=>p.inStock()),\n",
+      "after": "             const result={reason,attribution,renewals,rows,restoreRealTime:f.time,restoreContact:sceneSurface(point.x,point.z).height,stillStock:ports.every(p=>p.inStock()),\n"
+    },
+    {
+      "before": "             fullDraws:renderer.info.render.calls,triangles:renderer.info.render.triangles,revision:vegetation.stockCanopyRevision});\n",
+      "after": "             fullDraws:renderer.info.render.calls,triangles:renderer.info.render.triangles,revision:vegetation.stockCanopyRevision,refreshed});\n"
+    },
+    {
+      "before": "       if(lease.state==='preview')lease.restore(true);\n       if(world.surface===newAt)Reflect.deleteProperty(world,'surface');\n",
+      "after": "       if(lease.state==='preview')lease.restore(true);\n       if(contactRelease){if(!contactRelease())throw Error('Emergency typed release failed');contactRelease=undefined;}\n"
+    }
+  ]
+}

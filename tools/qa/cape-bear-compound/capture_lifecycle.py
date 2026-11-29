@@ -8,13 +8,20 @@ ap=argparse.ArgumentParser(description='Replay the protected Cape render without
 ap.add_argument('work',type=Path);ap.add_argument('port',type=int)
 ap.add_argument('--base-look',action='store_true',help='Use the separate optional Scenery camera for lower-course visibility.')
 ap.add_argument('--all-frames',action='store_true',help='Save all signed marker PNGs as well as the ordinary comparisons.')
-ap.add_argument('--expect-native-owner-change',action='store_true')
+kind=ap.add_mutually_exclusive_group()
+kind.add_argument('--expect-native-owner-change',action='store_true')
+kind.add_argument('--attribute-native-retirement',action='store_true')
+kind.add_argument('--typed-woodland-rebind',action='store_true')
 a=ap.parse_args();d=a.work;port=a.port;u=f'http://127.0.0.1:{port}'
-out=d/('evidence-natural' if a.expect_native_owner_change else 'evidence-base' if a.base_look else 'evidence');out.mkdir(exist_ok=True)
+special=a.attribute_native_retirement or a.typed_woodland_rebind
+if special and a.base_look:ap.error('The woodland generation check uses the ordinary Chase departure.')
+key='evidence-rebind' if a.typed_woodland_rebind else 'evidence-attributed' if a.attribute_native_retirement else 'evidence-natural'
+out=d/(key if a.expect_native_owner_change or special else 'evidence-base' if a.base_look else 'evidence');out.mkdir(exist_ok=True)
 site='cape-bear-private-base-look' if a.base_look else 'cape-bear-museum-low'
 view='Scenery' if a.base_look else 'Chase'
 server=subprocess.Popen([sys.executable,str(d/'qa/serve.py'),'--port',str(port)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 result={'scope':'Detached visual validation only. Stock flight, controls and terrain contact remain unchanged; not gameplay scenery.','camera':view,'errors':[],'outsideRequests':[],'captures':[]}
+if special:result['scope']='Private rebind/retirement test. Contact changes only while the real owner transaction is safely held; not playable scenery.'
 def save():(out/'receipt.json').write_text(json.dumps(result,indent=2)+'\n')
 sha=lambda x:hashlib.sha256(x).hexdigest()
 def read(s,name):
@@ -31,7 +38,7 @@ try:
   tab.on('pageerror',lambda e:(result['errors'].append(str(e)),save()))
   tab.on('console',lambda e:(result['errors'].append(e.text),save())if e.type=='error'else None)
   tab.route(re.compile(r'^(?!'+re.escape(u)+r'/)https?://'),lambda r:(result['outsideRequests'].append(r.request.url),r.abort()))
-  tab.add_init_script('window.__capeCohortQA=true; window.__capeAtomicQA=true; window.__capeLifecycleQA=true; window.__capeLifecycleNaturalLoss='+('true' if a.expect_native_owner_change else 'false'))
+  tab.add_init_script('window.__capeCohortQA=true; window.__capeAtomicQA=true; window.__capeLifecycleQA=true; window.__capeLifecycleNaturalLoss='+('true' if a.expect_native_owner_change or special else 'false'))
   tab.goto(u+'/?departure='+site+'&diagnostics'+('&sceneryObserver' if a.base_look else ''),wait_until='domcontentloaded')
   tab.wait_for_function("s=>{const x=window.__capeCohortState?.();return x?.mode==='dispatch'&&x.site===s&&x.ready&&window.__capeAtomicReady?.()}",arg=site,timeout=150000)
   tab.get_by_role('button',name='Begin flight',exact=True).click()
@@ -94,8 +101,22 @@ try:
   assert atomic['stablePilot'] and atomic['equalsPriorVisualModel'] and atomic['faultImageRestored'] and atomic['secondImageRestored'] and atomic['sameSubmissionsAsPriorVisualModel'],atomic
   assert atomic['faultReached']==1 and atomic['scopedShadeDraws']==1 and atomic['stockAgain']==atomic['old'] and atomic['applied']-atomic['old']>3.2,atomic
   life=f['lifetime'];rows=life['rows']
-  reason='native owner generation changed' if a.expect_native_owner_change else 'test requested unload'
+  reason=('verified live woodland rebinding' if a.typed_woodland_rebind else
+   'native owner generation changed' if a.expect_native_owner_change or a.attribute_native_retirement else 'test requested unload')
   assert life['reason']==reason and len(rows)>=8,life
+  if a.attribute_native_retirement:
+   source=life['attribution']
+   assert 'stock-wood-revision' in source['changed'],source
+   assert all(x.startswith('stock-wood-') for x in source['changed']),source
+   assert source['oldLocal']==source['newLocal']==245 and source['moved']>0,source
+   assert not any(source[x] for x in ('missing','unknown','duplicate','changedRole')),source
+  if a.typed_woodland_rebind:
+   assert atomic['typedSurfaceNeverReplaced'],atomic
+   rest=life['renewals']
+   assert len(rest)>=1 and sum(x['refreshed'] for x in rows)==len(rest),rest
+   assert all(x['local']==245 and x['roots']==82 and x['shadows']==113 and x['contact']==atomic['applied'] and x['to']['revision']>x['from']['revision'] for x in rest),rest
+   assert life['restoreRealTime']-rest[-1]['t']>.55,rest
+   assert rows[-1]['t']-rest[-1]['t']>=.5-1e-9 and sum(row['t']>=rest[-1]['t'] for row in rows)>=6,rest
   assert life['stillStock'] and life['repeatedStockPixelsExact'] and life['naturalProgress'] and life['restoreContact']==atomic['old'],life
   assert rows[-1]['t']-rows[0]['t']>.32 and life['actualTravelM']>16,life
   assert all(x['phase']=='preview' and x['shadeSubmissions']==1 and x['contact']==atomic['applied'] for x in rows),life

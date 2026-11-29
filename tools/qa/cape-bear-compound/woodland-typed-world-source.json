@@ -1,0 +1,22 @@
+{
+  "beforeSHA256": "8e6e36ea39d59bc4b48c48cbd058542e5946e3446d791a6af12f211e85337b39",
+  "afterSHA256": "58cda352bb0db0d8438391dcf9de09355dd8f88972fd937c58319c1f6def7c29",
+  "edits": [
+    {
+      "before": "import {cyyg10BlockGLSL,cyyg10BlocksIntersect} from './cyyg10-white-blocks.ts';\n",
+      "after": "import type {PrivateCapeContactField} from '../sim/qa-cape-contact-field.ts';\nimport {cyyg10BlockGLSL,cyyg10BlocksIntersect} from './cyyg10-white-blocks.ts';\n"
+    },
+    {
+      "before": " private dryWood?:DryContact;\n",
+      "after": " private qaCapeContact?:Readonly<{field:PrivateCapeContactField;owner:THREE.Mesh}>;\n get qaCapeContactOwned(){return this.qaCapeContact!==undefined;}\n /** Private two-mode native proof; stock is evaluated through its original fallbacks. */\n qaCapeStockSurface(x:number,z:number):Surface{\n  const pond=this.freshwaterAt(x,z);if(pond)return {height:pond.spec.waterY,land:false,runway:false};\n  const land=this.cover.distance(this.terrain,x,z)>=0;\n  return {height:this.flightGroundHeight(x,z,land,false),land,runway:!!runwayAt(x,z)};\n }\n qaClaimCapeContact(field:PrivateCapeContactField,owner:THREE.Mesh,\n  stock:THREE.BufferGeometry,replacement:THREE.BufferGeometry){\n  const t=this.byId.get('25-20');\n  if(this.qaCapeContact||!t||t.fine!==owner||t.lod!==112||t.relief||t.seams!=='112:56,112,112,56'||\n    owner.geometry!==replacement||stock.index?.count!==25088*3||replacement.index?.count!==28626*3||\n    field.grid.spec.id!=='cape-bear-contact-prospect'||field.grid.spec.tileX!==t.i||\n    field.grid.spec.tileZ!==t.j||this.grades.has('25-20'))return;\n  const pin=this.qaCapeContact={field,owner};\n  return ()=>{\n   if(this.qaCapeContact!==pin)return false;\n   this.qaCapeContact=undefined;return true;\n  };\n }\n private dryWood?:DryContact;\n"
+    },
+    {
+      "before": "  const pond=this.freshwaterAt(x,z);if(pond)return pond.spec.waterY;\n",
+      "after": "  return this.flightGroundHeight(x,z,land,true);\n }\n private flightGroundHeight(x:number,z:number,land:boolean|undefined,useCape:boolean){\n  const pond=this.freshwaterAt(x,z);if(pond)return pond.spec.waterY;\n"
+    },
+    {
+      "before": "  if(covered&&this.dryWood)return this.dryWood.height(x,z,this.cover.distance(this.terrain,x,z),stock);\n",
+      "after": "  if(useCape&&this.qaCapeContact&&covered){\n   const h=this.qaCapeContact.field.height(x,z,stock,covered,!!runwayAt(x,z));\n   if(h!==stock)return h;\n  }\n  if(covered&&this.dryWood)return this.dryWood.height(x,z,this.cover.distance(this.terrain,x,z),stock);\n"
+    }
+  ]
+}
