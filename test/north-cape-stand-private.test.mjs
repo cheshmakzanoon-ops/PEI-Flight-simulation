@@ -64,7 +64,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
  const woodRoute='wood-islands-harbour';
  const paint=(cape,failAt,industrial=false,river=false,dune=false,lake=false,field=false,quay,west='ready',south='ready',roof=false,east=false)=>{
-  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'||cape==='wood-dry-ready'||cape==='wood-dry-refused'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':east?'east-light':field?'kings-sand-dunes':
+  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'||cape==='wood-dry-ready'||cape==='wood-dry-refused'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':cape==='bridge-ready'||cape==='bridge-reserved'?'bridge':east?'east-light':field?'kings-sand-dunes':
    quay==='foreign'?'seacow-head-coast':quay||roof?SEAWARD_ROUTE:'northcape-wind-low';
   const light=cape==='light-preview',basin=cape==='basin-finish';
   const scope={scene:{},camera:{fov:53,zoom:1,position:{x:quay==='distant'?3000:5950,y:120,z:29811}},SITES:[{id:route}],
@@ -179,10 +179,15 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
     assert.equal(prove(transparentPeer,camera,aperture),true);
     return begin('wood');
    },
-   beginKingsRidgeDraw:c=>{assert.equal(c,scope.camera);return begin('ridge');},
-   beginPrinceLandscapeDraw:()=>begin('prince'),
-   beginRegularNorthRimDraw:c=>{assert.equal(c,scope.camera);return begin('rim');},
-   beginBordenShoreArc:c=>{assert.equal(c,scope.camera);return begin('borden');},
+   beginKingsRidgeDraw:c=>{assert.equal(c,scope.camera);if(cape!=='bridge-ready')return begin('ridge');},
+   beginPrinceLandscapeDraw:()=>{if(cape!=='bridge-ready')return begin('prince');},
+   beginRegularNorthRimDraw:c=>{assert.equal(c,scope.camera);if(cape!=='bridge-ready')return begin('rim');},
+   beginBordenShoreArc:c=>{assert.equal(c,scope.camera);if(cape!=='bridge-ready')return begin('borden');},
+   beginBridgeSun:(c,reserved)=>{
+    assert.equal(c,scope.camera);
+    assert.equal(reserved,cape!=='bridge-ready');
+    if(cape==='bridge-ready')return begin('bridge');
+   },
    beginWest2RimDraw:c=>{
     assert.equal(c,scope.camera);
     if(west==='refused'){calls.push('refuse west2');return;}
@@ -223,6 +228,10 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
  for(const failAt of [undefined,'render']){
   assert.deepEqual(paint(false,failAt),[...lead,...wholePaint,...tail]);
   assert.deepEqual(paint(true,failAt),[...lead,'begin cape',...wholePaint,'end cape',...tail]);
+ }
+ for(const failAt of [undefined,'render']){
+  assert.deepEqual(paint('bridge-ready',failAt),['begin bridge',...submit,'end bridge']);
+  assert.deepEqual(paint('bridge-reserved',failAt),[...lead,...wholePaint,...tail]);
  }
  for(const failAt of [undefined,'render']){
   assert.deepEqual(paint('wood-cold',failAt),[...lead,...wholePaint,...tail]);
