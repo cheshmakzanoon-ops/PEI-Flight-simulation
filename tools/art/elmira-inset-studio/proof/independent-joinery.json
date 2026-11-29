@@ -1,0 +1,42 @@
+{
+  "inputSHA256": "5c949406920a2be74c682521e7137ec32fe07c389e41427b3275fcb6271d3758",
+  "insets": [
+    {
+      "inset": 0.9,
+      "manifoldPositiveVolumeBraceAndPad": [
+        15,
+        15
+      ],
+      "minimumPositiveBracePadCrossSectionM2": 0.008666025443985067,
+      "minimumPositiveBracketBeyondBackingPlaneCrossSectionM2": 0.007694702989887419,
+      "numberOfActualSupportOrderChecks": 135,
+      "oldRoofAbovePadMinMaxM": [
+        0.025999834898885743,
+        0.026000150198910915
+      ],
+      "padAboveIntersectedSoffitMinMaxM": [
+        0.017999718437702428,
+        0.018000257026594135
+      ]
+    },
+    {
+      "inset": 1.5,
+      "manifoldPositiveVolumeBraceAndPad": [
+        15,
+        15
+      ],
+      "minimumPositiveBracePadCrossSectionM2": 0.008568038779747312,
+      "minimumPositiveBracketBeyondBackingPlaneCrossSectionM2": 0.0076259763808452985,
+      "numberOfActualSupportOrderChecks": 135,
+      "oldRoofAbovePadMinMaxM": [
+        0.025999823152826534,
+        0.026000146214217437
+      ],
+      "padAboveIntersectedSoffitMinMaxM": [
+        0.017999855477938365,
+        0.018000231459253224
+      ]
+    }
+  ],
+  "scope": "Detached actually constructed Float32 body and existing verified roof stage; solid brace, pad and current roof/soffit contact on explicit test loci only, not a claim of surveyed dimensions."
+}

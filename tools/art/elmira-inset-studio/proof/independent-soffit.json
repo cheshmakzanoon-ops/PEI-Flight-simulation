@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "actualSoffitFace": 32,
+      "coveredAtLeast1\u00b5mByAnAuthenticatedOldRoofM2": 0.017598890965018654,
+      "highestCoverageByLikelyOwnRoofFace": [
+        19
+      ],
+      "lowerOldPairs": [
+        {
+          "face": 5,
+          "maxDeltaM": 0.22009591929714567,
+          "positiveIntersectXYAreaM2": 1.066275804958486e-09
+        }
+      ],
+      "newPlanWithoutSomeHigherOldRoofM2": 0,
+      "wholeXYAreaM2": 0.017598890965018654
+    },
+    {
+      "actualSoffitFace": 33,
+      "coveredAtLeast1\u00b5mByAnAuthenticatedOldRoofM2": 0.039051205381042564,
+      "highestCoverageByLikelyOwnRoofFace": [
+        20
+      ],
+      "lowerOldPairs": [
+        {
+          "face": 5,
+          "maxDeltaM": 0.2200959402022491,
+          "positiveIntersectXYAreaM2": 7.531325945367635e-16
+        }
+      ],
+      "newPlanWithoutSomeHigherOldRoofM2": 0,
+      "wholeXYAreaM2": 0.039051205381042564
+    },
+    {
+      "actualSoffitFace": 34,
+      "coveredAtLeast1\u00b5mByAnAuthenticatedOldRoofM2": 0.11244001971719797,
+      "highestCoverageByLikelyOwnRoofFace": [
+        21
+      ],
+      "lowerOldPairs": [
+        {
+          "face": 5,
+          "maxDeltaM": 0.2200959522720476,
+          "positiveIntersectXYAreaM2": 1.4036348301259328e-16
+        }
+      ],
+      "newPlanWithoutSomeHigherOldRoofM2": 0,
+      "wholeXYAreaM2": 0.11244001971719797
+    },
+    {
+      "actualSoffitFace": 35,
+      "coveredAtLeast1\u00b5mByAnAuthenticatedOldRoofM2": 0.08033361908618956,
+      "highestCoverageByLikelyOwnRoofFace": [
+        21
+      ],
+      "lowerOldPairs": [
+        {
+          "face": 5,
+          "maxDeltaM": 0.2200959472805426,
+          "positiveIntersectXYAreaM2": 1.9904504230638953e-16
+        }
+      ],
+      "newPlanWithoutSomeHigherOldRoofM2": 2.9569236977897734e-16,
+      "wholeXYAreaM2": 0.08033361908618986
+    }
+  ],
+  "nAboveLowerWithStrictProjection": 4,
+  "scope": "Exact 1.50 arm actual candidate raw and original 36. Above a lower co-located roof face need not be visible; physical overlap and signed projected area distinguished.",
+  "sumAboveLowerPairOverlapM2": 1.0662768974996059e-09,
+  "sumReportedUncoveredCandidateAreaM2": 2.9569236977897734e-16
+}

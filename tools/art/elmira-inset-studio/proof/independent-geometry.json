@@ -1,0 +1,280 @@
+{
+  "fixtures": [
+    {
+      "authoredCircularSashPanelRecessDepthMinMaxM": [
+        0.08899999999999775,
+        0.11200000000000099
+      ],
+      "bodyAreaGameM2": 155.15813263804495,
+      "bracesReported": 15,
+      "coarseCoownerCount": [
+        9,
+        8
+      ],
+      "failedPaneRays": [],
+      "inset": 0.9,
+      "manifestOriginalIndexModeAllNonindexed": true,
+      "minReportedClearanceAtBearingCorners": 0.025999893787071886,
+      "paneCentresWithFirstHitActualGlass": 180,
+      "paneRayTotal": 180,
+      "roofMeasuredAndClosurePositionsPinned": true,
+      "roofOriginLiteralIdentical": true,
+      "roofPenetrationByBodyMesh": {
+        "brace": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.02599960245662203,
+          "testedActualPotentialRoofOverlaps": 836
+        },
+        "frame": {
+          "facePairsAboveOneMicrometre": 5,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": 9.360727522889079e-06,
+          "testedActualPotentialRoofOverlaps": 621
+        },
+        "iron": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "pane": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "shingles": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.10117651768279057,
+          "testedActualPotentialRoofOverlaps": 5259
+        },
+        "slate": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "soffit": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.04399960861004541,
+          "testedActualPotentialRoofOverlaps": 225
+        },
+        "substrate": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.04099972463886559,
+          "testedActualPotentialRoofOverlaps": 128
+        }
+      },
+      "sourceModelGeometryNotes": {
+        "brace": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.10998433083295822,
+          "maximumSignedEdgeOutsetM": -0.07119965522305627,
+          "minimumY": -1.5542817115783691,
+          "triangleCount": 1320,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "frame": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.6197598576545715,
+          "maximumSignedEdgeOutsetM": 1.699359600948469e-05,
+          "minimumY": -3.749000072479248,
+          "triangleCount": 4120,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "iron": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -1.0420894622802734,
+          "maximumSignedEdgeOutsetM": -0.7999995752457956,
+          "minimumY": -2.5299999713897705,
+          "triangleCount": 192,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "pane": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -0.5230000019073486,
+          "maximumSignedEdgeOutsetM": -0.9849997792505878,
+          "minimumY": -2.552999973297119,
+          "triangleCount": 2196,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "shingles": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.4084705710411072,
+          "maximumSignedEdgeOutsetM": -0.8670005908590399,
+          "minimumY": -2.753000020980835,
+          "triangleCount": 19530,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "slate": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -2.7760000228881836,
+          "maximumSignedEdgeOutsetM": -0.8810069519251407,
+          "minimumY": -3.7170000076293945,
+          "triangleCount": 4608,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "soffit": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.7053791880607605,
+          "maximumSignedEdgeOutsetM": 0.0006028630107408617,
+          "minimumY": -0.613888680934906,
+          "triangleCount": 69,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "substrate": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.6991099715232849,
+          "maximumSignedEdgeOutsetM": -0.8909996841873831,
+          "minimumY": -3.825000047683716,
+          "triangleCount": 196,
+          "verticesOutsideByOneMillimetre": 0
+        }
+      },
+      "totalBodyTriangles": 32231,
+      "upperUVUnchanged": true
+    },
+    {
+      "authoredCircularSashPanelRecessDepthMinMaxM": [
+        0.08899999999999864,
+        0.11200000000000121
+      ],
+      "bodyAreaGameM2": 124.4598865405926,
+      "bracesReported": 15,
+      "coarseCoownerCount": [
+        9,
+        8
+      ],
+      "failedPaneRays": [],
+      "inset": 1.5,
+      "manifestOriginalIndexModeAllNonindexed": true,
+      "minReportedClearanceAtBearingCorners": 0.0259998858117917,
+      "paneCentresWithFirstHitActualGlass": 180,
+      "paneRayTotal": 180,
+      "roofMeasuredAndClosurePositionsPinned": true,
+      "roofOriginLiteralIdentical": true,
+      "roofPenetrationByBodyMesh": {
+        "brace": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.02599958078446285,
+          "testedActualPotentialRoofOverlaps": 868
+        },
+        "frame": {
+          "facePairsAboveOneMicrometre": 5,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": 9.360727522889079e-06,
+          "testedActualPotentialRoofOverlaps": 647
+        },
+        "iron": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "pane": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "shingles": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.11571588378240971,
+          "testedActualPotentialRoofOverlaps": 7080
+        },
+        "slate": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": null,
+          "testedActualPotentialRoofOverlaps": 0
+        },
+        "soffit": {
+          "facePairsAboveOneMicrometre": 12,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": 0.2213787067864743,
+          "testedActualPotentialRoofOverlaps": 297
+        },
+        "substrate": {
+          "facePairsAboveOneMicrometre": 0,
+          "maximumBodyPointAboveAnyIntersectingMeasuredRoofPlaneM": -0.04099955999599292,
+          "testedActualPotentialRoofOverlaps": 160
+        }
+      },
+      "sourceModelGeometryNotes": {
+        "brace": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.17305085062980652,
+          "maximumSignedEdgeOutsetM": -0.1479996645537991,
+          "minimumY": -1.48015558719635,
+          "triangleCount": 1320,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "frame": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 2.1138124465942383,
+          "maximumSignedEdgeOutsetM": 1.699359600948469e-05,
+          "minimumY": -3.749000072479248,
+          "triangleCount": 4120,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "iron": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -0.9790229797363281,
+          "maximumSignedEdgeOutsetM": -1.3999995723024856,
+          "minimumY": -2.5299999713897705,
+          "triangleCount": 192,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "pane": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -0.5230000019073486,
+          "maximumSignedEdgeOutsetM": -1.5849999006216962,
+          "minimumY": -2.552999973297119,
+          "triangleCount": 2196,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "shingles": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 0.9194270372390747,
+          "maximumSignedEdgeOutsetM": -1.4670006274415481,
+          "minimumY": -2.753000020980835,
+          "triangleCount": 20544,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "slate": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": -2.7760000228881836,
+          "maximumSignedEdgeOutsetM": -1.4810069571960556,
+          "minimumY": -3.7170000076293945,
+          "triangleCount": 4188,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "soffit": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 2.206418514251709,
+          "maximumSignedEdgeOutsetM": 0.0006028630107408617,
+          "minimumY": -0.613888680934906,
+          "triangleCount": 82,
+          "verticesOutsideByOneMillimetre": 0
+        },
+        "substrate": {
+          "degenerateBelowOneSquareMicrometre": 0,
+          "highestY": 2.1984803676605225,
+          "maximumSignedEdgeOutsetM": -1.490999863122478,
+          "minimumY": -3.825000047683716,
+          "triangleCount": 222,
+          "verticesOutsideByOneMillimetre": 0
+        }
+      },
+      "totalBodyTriangles": 32864,
+      "upperUVUnchanged": true
+    }
+  ],
+  "legacy18ClosurePositionSHA256": "45ba406f64f8312a33eb5ab0348b25585b47173eeebf52414c9bb492cb596464",
+  "measuredFirst108PositionSHA256": "abb80bf7b5f804055a70677930ea91d4c073bcd15539915b578d8ee32c16ddba",
+  "measuredFirst108SlopeUVSHA256": "78096f93ac85faf480e958b32c6989dd5554851bc3f8f6b0bb3206dfcb6ff230",
+  "scope": "Detached studio actual CPU Three geometry. No render/optical claim, no photo-derived coordinate or game imported.",
+  "sourceWordSeals": {
+    "src/batch.ts": "8732c660523d52d35b0865931915895deef2cd05c9d818e08dad316c98749371",
+    "src/envelope.ts": "98d685198ecc815c310608e8938ddf21ce0a0a4f454a37aaccf968de77830133",
+    "src/model.ts": "858e1c0b39c75161331783ca06a8fdfcaba2504ed257e807deaa990c7387218f",
+    "src/studio.ts": "bc27f65582fc0bb29f95763772472023f7c8388739450469fe80e4faa4fed244",
+    "vendor/eaves/timber-surface.ts": "891b0ded5d52967448e095793f04e0bce268675c09daa02854c52f42db15b9c9",
+    "vendor/roof/fit.json": "e54429bb53fdb0f7b87800a613f0d25c77032f023cf6abedd0619ace66e8fad9",
+    "vendor/roof/roof.ts": "2799ffcb9a0794c36caff5f194150b579cf2e8c147591b6d64b41ace8aacb5f0",
+    "vendor/roof/shingle-finish.ts": "7ecfc40002537174566341f734c0d24fa75e6994890ab418fe6025bc00d71897",
+    "vendor/runtime/elmira.generated.ts": "326a41a839c27b92d07508053e6d80cbada71de0a3d6068530c2056ac3bf2d5c"
+  },
+  "stageMeshReceiptSHA256": "5c949406920a2be74c682521e7137ec32fe07c389e41427b3275fcb6271d3758"
+}

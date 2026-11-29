@@ -1,0 +1,14 @@
+# Elmira studio art, not active scenery
+The desktop comparison holds one measured 36-face/108-position hipped roof (same position words in the same order at the same absolute source translation). A separately named mesh borrows the six existing roof discontinuity closures; they are not measured merely because the upper roof is. Original workshop procedural shingles are shading only. The two lower bodies are illustrative and share the same synthetic footing elevation; a geometric 0.90m or 1.50m inward setback is a design choice, not a reading of the source or a reconstructed wall footprint. The preceding separate photo calibration could not determine a real metric inset. No changes to the flight scene, original station tile, foundation, museum platform, collision, light/roads/terrain, or source photography; no raw photo metadata required at runtime.
+ 
+An original weather-worn cedar wall meets a slate-painted lower board skirting, with simple back and partially supported short return interpretations. Positive separate physical rectangular recesses receive stepped nine-over-nine sashes, sloped sills and a large panelled door with divided transom. All openings and timber locations are art, not measurements or inferred historic window positions. New art meshes use procedural textures from the earlier original workshop (not photographs). The two plausible projection envelopes drive different brace reach while no old roof point is changed. Actual profile trim resolves roof plane breaks and positive contact comes from a shaped wall socket and separate sloped pad seated against continuously clipped original roof support. Soffit and fascia are *studio additions* within the true measured plan projection, including exact immutable upper fascia seam endpoints. Base boxes reach the common plain exhibition floor, not a survey or flight grade.
+
+## Offline technical QA
+From this detached folder, use existing original repo Node dependencies, Three r187 and Node24:
+ 
+    sha256sum -c INPUTS.sha256
+    sha256sum -c MODEL.sha256
+    node node_modules/typescript/bin/tsc -p tsconfig.json
+    node --disable-warning=ExperimentalWarning test-native-free.mjs | cmp - MODEL.json
+ 
+The pure Three test proves both sets of 108 exact roof positions, original translation and separate closure, all 180 pane centres and fifteen above-/under-cap rays, oriented manifold timber brace and bearing shells, exact same-variant emitted buffers, modest detached mesh costs and physically supported stage edges. Continuous design pad witness uses actual sealed old triangle clips (0.021672m² per pad), not only point samples. No native driver, pixels, actual stock cosmetics, hardware timing, ground contact or site accuracy is implied by these tests. The matching-camera UI and any later native QA are independently sealed. Physical studio scenes are intentionally isolated from the flight application.

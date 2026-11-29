@@ -1,0 +1,210 @@
+[
+  {
+    "inset": 0.9,
+    "measuredVertexCount": 108,
+    "immutableRoofDigest": "abb80bf7b5f804055a70677930ea91d4c073bcd15539915b578d8ee32c16ddba",
+    "closureDigest": "45ba406f64f8312a33eb5ab0348b25585b47173eeebf52414c9bb492cb596464",
+    "independentBodyGuide": {
+      "panels": 29,
+      "fasciaRuns": 12,
+      "minimumDesignSeparationM": 0.044
+    },
+    "realGeometryPaneHits": 180,
+    "actualClosedDistinctBraceSolids": 15,
+    "actualClosedDistinctPadSolids": 15,
+    "braceVolumesM3": [
+      0.0175728,
+      0.01792997,
+      0.01757279,
+      0.01792995,
+      0.01757278,
+      0.01792995,
+      0.01757279,
+      0.01792996,
+      0.01757279,
+      0.01757279,
+      0.01792995,
+      0.0175728,
+      0.01757277,
+      0.01792999,
+      0.01757277
+    ],
+    "continuousDeclaredPadContactXZAreaPerBearingM2": 0.021672,
+    "nearStageFoundationFirstHits": 4,
+    "positiveOriginalRoofRaysUnderBoth": 15,
+    "realUnderCapRayMinMaxM": [
+      0.16199998588096964,
+      0.16200000629546885
+    ],
+    "batchDigests": {
+      "studio substrate": {
+        "position": "14f5b8a44c4d2fa5816306aa70e42f8b0b6eaf0c23fcfd72983ad652131342ba",
+        "normal": "3fede408f43ed267c9508f3621237f1d1e0859130ba7df6db84ca933293d0b36",
+        "uv": "82b46f817dbbbfcc0899aab7cd713077e341c4ab35192e2eeee5b83a4f92edc1",
+        "color": "e2f9318a38135005fceff5ac0de1b2cbf7d4c83eaad99a8a73753e450cbece43"
+      },
+      "studio shingles": {
+        "position": "2b9b2f359e7614dd8ca244e8dfc5e7e0a1059863c01d449e3d9cfcd5593a63bb",
+        "normal": "95a281027a7c7d34f0ce4f4a43cd6af34c6dc471cda474419ad9d94f72f76883",
+        "uv": "182e4c5fb964cddee3429ae4197e43c6d7efe487212e27541633b1e02e936741",
+        "color": "d623b73a4a2831d4648ddfe5bea8827dc7d3dcc520c53f5b0e98d43d8a7d32af"
+      },
+      "studio slate": {
+        "position": "4c768e1aae98198ae4cdd26b1c1cbbe851990ef0b11d723fb347205702ba1c76",
+        "normal": "995b3c8dfef2eb5506c253f66635f404ceab67d953bb5dd91490086deb4ea4b3",
+        "uv": "82646b683c323cfcf8a2da0121894f4faec1e3de1b742b4525618725f0a7aa18",
+        "color": "4240aab6caaac0884d756acf69f602c6f6caf15985c5cb74c0e47bf67eb341b0"
+      },
+      "studio frame": {
+        "position": "1c3264327707c0cdc222caf83e3fdd3cd8d8d62f305bdc7d335b32af92439c58",
+        "normal": "f4dc8beff98328a77d7eb4aa9ea9680edfb581fc74a67e4b6e1c0f8ed2532f88",
+        "uv": "fad0c60f7a4bb6d8b13b4c52b8d3318752aac926ddc310862803f072755cf711",
+        "color": "ec4f1ca51e0c39da0e1839db1524180f6cf95fb10fdc6d886ab4be1e9a67b2a9"
+      },
+      "studio soffit": {
+        "position": "9bd1752ec72f2e23b5de4fafdfdd41589c330ad0202e20a0a37bcd42b30f9349",
+        "normal": "7a6f59687edf76643c6c8deadb7023b48f2be1c5b686eb6db99c3eeae8600197",
+        "uv": "06b79eb571303fdc1053ee929d350d418dd6cb605ade519816939ce768265475",
+        "color": "a394f4a9118dba667e0de3016d880f142f28a77fc5a2344404093ed6314199a5"
+      },
+      "studio pane": {
+        "position": "785945b060cc03f3a3c0e7b54dda4210387c7755fb7e523b5014788124d63558",
+        "normal": "5e3071d6bdbbbc7b30cbf9debe45ba4e2cf6c7e72b41a51e1abdb7e6f4288d02",
+        "uv": "d19afa2e23beddc16eb863244c7a6a722959d1f64d2cde4d5e14a8a3663f99d8",
+        "color": "370c1d550d4f58d2b2a42ec072292d30c6f54451fc15fdc8820bbbfdc0cba44a"
+      },
+      "studio brace": {
+        "position": "32568beffe1545289f74d35e40df01cf7fc609ca942c4e24c739c1692ddf3f83",
+        "normal": "87aa7c82caf8e53f877d2fde76940e25c698d3a27c0d9a704115214c87dbc104",
+        "uv": "fbc23f33b5f8820448a19387bddf122c437cbd68196528d1c89b957691792fb0",
+        "color": "bd0854379e4548fa2e4784fada1ce9dde80f0dc06188be18895a29a6e56cee84"
+      },
+      "studio iron": {
+        "position": "6d9d1c11f34bd937e1c3aa9619b0d5a820af5daf0eab6e5639ca46f59e1ad513",
+        "normal": "9cae370e855aff9fde516dd76366d682416834256fb89aaac7317b066ae966f5",
+        "uv": "858114e1383a29b4629b16446971c8358281523584e985009f79400da93b7c5f",
+        "color": "d75df60d816fce7b3f604a9efb736077984db5af8b5fcd47f4e19fae09361a72"
+      }
+    },
+    "triangles": {
+      "substrate": 196,
+      "shingles": 19530,
+      "slate": 4608,
+      "frame": 4120,
+      "soffit": 69,
+      "pane": 2196,
+      "brace": 1320,
+      "iron": 192
+    },
+    "roofTransform": [
+      87099.00258646974,
+      40,
+      6692.147346078038
+    ],
+    "note": "CPU signed geometric shell, vertical rays and opaque authored surfaces; not WebGL, visual/frame quality or real station layout."
+  },
+  {
+    "inset": 1.5,
+    "measuredVertexCount": 108,
+    "immutableRoofDigest": "abb80bf7b5f804055a70677930ea91d4c073bcd15539915b578d8ee32c16ddba",
+    "closureDigest": "45ba406f64f8312a33eb5ab0348b25585b47173eeebf52414c9bb492cb596464",
+    "independentBodyGuide": {
+      "panels": 39,
+      "fasciaRuns": 12,
+      "minimumDesignSeparationM": 0.044
+    },
+    "realGeometryPaneHits": 180,
+    "actualClosedDistinctBraceSolids": 15,
+    "actualClosedDistinctPadSolids": 15,
+    "braceVolumesM3": [
+      0.02880147,
+      0.02938691,
+      0.02880153,
+      0.02938692,
+      0.02880152,
+      0.02938686,
+      0.02880155,
+      0.02938692,
+      0.02880154,
+      0.0288015,
+      0.0293869,
+      0.02880151,
+      0.02880151,
+      0.02938691,
+      0.02880153
+    ],
+    "continuousDeclaredPadContactXZAreaPerBearingM2": 0.021672,
+    "nearStageFoundationFirstHits": 4,
+    "positiveOriginalRoofRaysUnderBoth": 15,
+    "realUnderCapRayMinMaxM": [
+      0.1619999909784463,
+      0.16200000736744202
+    ],
+    "batchDigests": {
+      "studio substrate": {
+        "position": "288a0f68566ac49ad396e4ab489f9577325f1ae6964c7353b14f58cdd6cc4421",
+        "normal": "7c0c8168fd7e63fae4bae86db490df6add0a2ae88931f51326dae1f895813e48",
+        "uv": "ca2b7d0288cab2c30b445de64bee98a077cb24469a864fa6eb9d49279a897fbb",
+        "color": "237ab425e837c26ff49b16fe1ce6783ab32c3d51519d45a3f1d470928af04861"
+      },
+      "studio shingles": {
+        "position": "7532336878b24a8492e7c3f88033c7204d3f61e6ab6c86d52f5b6c3152073030",
+        "normal": "84b00c9c2d1a5054337cf720c5f1cf0e3b9a6a3ed9762086fb9e32d03091381f",
+        "uv": "6ac7bf9b5b96ca6dd41ecdf737991f1245be0aec6791be1153587c48a5a74bdc",
+        "color": "3c60fc1291f09be4adb31e4c3a1d6c8a26c4486a02ce59d9349209f24666c9b3"
+      },
+      "studio slate": {
+        "position": "89635d507204e4d100caec087239171313f059b580f465f507b217f9069a16b0",
+        "normal": "7076049ca9d74fb91140bf2a09d8a6ca66b0a2f9b91eb236bfa18219511c567f",
+        "uv": "adb9e0bba58bd18c755e2f3ce11d7dbb6151e1c57c74cbf2278eba6531c2f271",
+        "color": "d94b61f17e59fa9e9cf948bf6d139ec707fe28a70aab9a3396fae61a1b825625"
+      },
+      "studio frame": {
+        "position": "9222e32a98eff7abbbdf3d854ada0ea2a2f25b547e9e0388b3ee00be4a7e15b7",
+        "normal": "b79c906e225a64e94f1c79e74356b5bda564d7c7d48d3955b7b3559795ec04c5",
+        "uv": "75f7abb52209d357eb588417820575d8713b868ca2e088e8225ac2db42c3563a",
+        "color": "ec4f1ca51e0c39da0e1839db1524180f6cf95fb10fdc6d886ab4be1e9a67b2a9"
+      },
+      "studio soffit": {
+        "position": "7dc43d771bad78417b49272f46e34f97d1482ba1132b6a188f9a3ec98d049fe7",
+        "normal": "d1197203d60859664f658242b313d40a6e62843beea736baebe560c3e2ccf1f6",
+        "uv": "8198848c8e52307ce3a6e69754ce0ec6f2ba880a229034c097063b5576282c08",
+        "color": "977744bb19f7be8846f98649b340c40de001462c40b2d3d999a110735c53301b"
+      },
+      "studio pane": {
+        "position": "e35bc8654bdbe5cd3bd80642dec79b15efe8fa70f8fe9c48050b6d602c626fc6",
+        "normal": "e910fbf8d6bcc10e76c2430156f5c7ae862231374561a1f460f18d5d757081cb",
+        "uv": "219904f8fd081ca4919cd9012008e924e87b2f953a00556857f734b9d35dad34",
+        "color": "370c1d550d4f58d2b2a42ec072292d30c6f54451fc15fdc8820bbbfdc0cba44a"
+      },
+      "studio brace": {
+        "position": "13918306c439196f58dd1e42f3306512d9730350114e10088b02f3c0007d8e2f",
+        "normal": "f6ffc21588dc671f9a2f42e42f1156c0effad2776b77a8f38300efcd1293ff82",
+        "uv": "8f99512cc14831c35c749ff8cee55fb1adf639c238d88b51bccee4a4ca62b0bb",
+        "color": "bd0854379e4548fa2e4784fada1ce9dde80f0dc06188be18895a29a6e56cee84"
+      },
+      "studio iron": {
+        "position": "2518c8b88f1caba2d4a3050bb718f59f1a53b6c8eb38cecd20faba3157326d1d",
+        "normal": "c7c6ff1731e9f8786e31093e9859df95b28afd5eda41f4abfa4ec371e3347ecf",
+        "uv": "ad40de68efa71344c0ce77a4683ab99e69cc452c6dfb83df40f10a61c58e9bb5",
+        "color": "d75df60d816fce7b3f604a9efb736077984db5af8b5fcd47f4e19fae09361a72"
+      }
+    },
+    "triangles": {
+      "substrate": 222,
+      "shingles": 20544,
+      "slate": 4188,
+      "frame": 4120,
+      "soffit": 82,
+      "pane": 2196,
+      "brace": 1320,
+      "iron": 192
+    },
+    "roofTransform": [
+      87099.00258646974,
+      40,
+      6692.147346078038
+    ],
+    "note": "CPU signed geometric shell, vertical rays and opaque authored surfaces; not WebGL, visual/frame quality or real station layout."
+  }
+]

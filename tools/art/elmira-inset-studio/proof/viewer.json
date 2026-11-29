@@ -1,0 +1,85 @@
+{
+  "scope": "Detached 3D artwork comparison only; no game scene or field measurements.",
+  "conditions": [
+    {
+      "css": [
+        1120,
+        700
+      ],
+      "frames": [
+        {
+          "pose": "track",
+          "imageSHA256": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617",
+          "imagePixels": [
+            1044,
+            336
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 22187,
+          "matchingCameraProjection": true
+        },
+        {
+          "pose": "opposite",
+          "imageSHA256": "4d6db1d027ae64fe2138884d9065a8b51cf8ead97d61b663d3104b46d837417b",
+          "imagePixels": [
+            1044,
+            336
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 23756,
+          "matchingCameraProjection": true
+        },
+        {
+          "pose": "joinery",
+          "imageSHA256": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2",
+          "imagePixels": [
+            1044,
+            336
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 88026,
+          "matchingCameraProjection": true
+        }
+      ],
+      "noHorizontalOverflow": true
+    },
+    {
+      "css": [
+        414,
+        844
+      ],
+      "frames": [
+        {
+          "pose": "track",
+          "imageSHA256": "54eaebdccdef7dac03560a97b695172ad93c92680aa2607f3c9c3a4a02157d26",
+          "imagePixels": [
+            384,
+            235
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 4418,
+          "matchingCameraProjection": true
+        },
+        {
+          "pose": "opposite",
+          "imageSHA256": "e25cfc5aaef89d83e75a6245d57f393ccd186cfbfcad4da28e00be9cc33457ca",
+          "imagePixels": [
+            384,
+            235
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 4663,
+          "matchingCameraProjection": true
+        },
+        {
+          "pose": "joinery",
+          "imageSHA256": "98dfb162069f9615dcd630bf6335f8967a53419b2348a9fc626ae6e02297a574",
+          "imagePixels": [
+            384,
+            235
+          ],
+          "changedPixelsBetweenDifferentBodyOptions": 15578,
+          "matchingCameraProjection": true
+        }
+      ],
+      "noHorizontalOverflow": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

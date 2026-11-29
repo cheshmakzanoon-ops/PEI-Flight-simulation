@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142126">
+<title>Elmira | Railway station exterior study</title>
+<link rel="stylesheet" href="./src/studio.css">
+</head>
+<body>
+<main>
+<header>
+ <div>
+  <p class="kicker"><i></i> PEI FLIGHT SIM · MATERIAL &amp; GEOMETRY STUDIO</p>
+  <h1>Elmira railway station</h1>
+  <p class="intro">One measured roof. Two interpretations of the timber body beneath it.</p>
+ </div>
+ <span class="badge">ART STUDY · NOT IN FLIGHT</span>
+</header>
+<section class="toolbar" aria-label="Comparison controls">
+ <div class="segmented" aria-label="Preset camera">
+  <button type="button" data-pose="track" aria-pressed="true">Track side <kbd>1</kbd></button>
+  <button type="button" data-pose="opposite" aria-pressed="false">Other end <kbd>2</kbd></button>
+  <button type="button" data-pose="joinery" aria-pressed="false">Under the eaves <kbd>3</kbd></button>
+ </div>
+ <p class="lens">MATCHED CAMERA + LIGHT</p>
+</section>
+<section aria-label="Side-by-side Three.js render" class="stage">
+ <div class="stage-head">
+  <div><small>INTERPRETATION A</small><strong>0.90 m inset</strong></div>
+  <div><small>INTERPRETATION B</small><strong>1.50 m inset</strong></div>
+ </div>
+ <canvas id="paired-view" aria-label="Two original Three.js reconstructions under the same surveyed roof"></canvas>
+ <div class="centrepin"></div>
+ <p id="status" role="status">Preparing the comparison…</p>
+</section>
+<footer>
+ <div><span class="key verified"></span>Roof: original 2020 measured mesh</div>
+ <div><span class="key assumed"></span>Walls and fittings: original art, not surveyed</div>
+ <p>Historic appearances are documented by the <a href="https://www.historicplaces.ca/en/rep-reg/image-image.aspx?id=4604" target="_blank" rel="noopener">Canadian Register’s 2004 photographs</a>. No reference pixels appear in these models.</p>
+</footer>
+</main>
+<script type="module" src="./src/studio.ts"></script>
+</body>
+</html>

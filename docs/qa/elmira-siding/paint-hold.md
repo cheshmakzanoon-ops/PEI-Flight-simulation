@@ -16,3 +16,5 @@ The older program placed the approximate wall at the footprint used to fit the r
 [Registered procedure](../../../tools/qa/elmira-siding/paint/PROSPECTIVE.md) · [Recorded first refusal](paint-result.json) · [Independent frame replay](paint-independent.json) · [Original wall](README.md)
 
 A later [two-photo wall-line study](../../../tools/geodata/elmira-station/photo-inset/) confirmed the photographed overhang but could not recover its metric setback. The measured roof was held fixed, and no wall or site geometry was pushed into the game.
+
+A later [detached Three.js model comparison](../../../tools/art/elmira-inset-studio/) shows two explicitly interpretive wall inset choices beneath the unchanged measured roof, without adding either to the flight scene.
