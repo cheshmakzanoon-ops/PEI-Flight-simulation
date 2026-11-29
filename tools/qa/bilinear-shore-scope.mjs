@@ -113,3 +113,34 @@ function certifyChange({
   }
   return {rectangles,possible,unauthorized,unresolved,areaUpperBound,extremeOld:finite(extremeOld)?extremeOld:null};
 }
+
+/**
+ * Necessary exact topological witness for joining two bilinear interpolation
+ * cells at one registered level. x/z are native integer sample-grid offsets,
+ * corners are 00, 10, 01, 11. Does not claim either in-cell contour is the
+ * connected branch a caller intends or that the coastline is real.
+ */
+export function sharedBilinearIsolineEdge(a,b,level) {
+  const valid=c=>c&&Number.isSafeInteger(c.x)&&Number.isSafeInteger(c.z)&&list(c.corners,4);
+  if(!valid(a)||!valid(b)||!finite(level))throw new TypeError('Invalid shared bilinear cells or level');
+  if(a.x===b.x&&a.z===b.z)throw new RangeError('This witness needs two distinct cells');
+  const common=[];
+  for(let j=0;j<2;j++)for(let i=0;i<2;i++){
+    const x=a.x+i,z=a.z+j,k=x-b.x,l=z-b.z;
+    if(k<0||k>1||l<0||l>1)continue;
+    const p=a.corners[j*2+i],q=b.corners[l*2+k];
+    if(p!==q)throw new Error('Shared sample bytes disagree');
+    common.push({x,z,value:p});
+  }
+  if(!common.length)return {kind:'disjoint',intersects:false};
+  if(common.length===1){
+    const [corner]=common;
+    return {kind:'corner',intersects:corner.value===level,corner};
+  }
+  const [p,q]=common;
+  const aLevel=p.value-level,bLevel=q.value-level;
+  if(aLevel===0&&bLevel===0)return {kind:'edge',intersects:true,entire:true,start:p,end:q};
+  if(aLevel*bLevel>0||p.value===q.value)return {kind:'edge',intersects:false,entire:false,start:p,end:q};
+  const t=(level-p.value)/(q.value-p.value);
+  return {kind:'edge',intersects:true,entire:false,start:p,end:q,at:[p.x+(q.x-p.x)*t,p.z+(q.z-p.z)*t]};
+}

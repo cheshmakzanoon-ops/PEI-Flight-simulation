@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {certifyWetScope as certify,certifyDryScope} from './bilinear-shore-scope.mjs';
+import {certifyWetScope as certify,certifyDryScope,sharedBilinearIsolineEdge} from './bilinear-shore-scope.mjs';
 
 const f = (values, {origin=[0,0],spacing=[1,1],width=2,height=2}={}) =>
   ({origin,spacing,width,height,values:Float64Array.from(values)});
@@ -93,4 +93,29 @@ test('the exact Brudenell stock Cover cell cannot be assigned a positive land ma
   assert.ok(q.rectangles>=1&&q.unresolved>=1);
   assert.ok(Math.abs(q.minOldOnUnauthorized+20)<1e-7);
   assert.ok(Math.abs(q.areaUpperBound-spacing[0]*spacing[1])<1e-7);
+});
+
+test('Seacow native source cells share a level-zero corner, not a positive contour',()=>{
+  const left={x:1070,z:1839,corners:[138,128,118,109]};
+  const right={x:1071,z:1838,corners:[147,140,128,118]};
+  assert.deepEqual(sharedBilinearIsolineEdge(left,right,129),
+    {kind:'corner',intersects:false,corner:{x:1071,z:1839,value:128}});
+  assert.equal(sharedBilinearIsolineEdge(left,right,128).intersects,true);
+});
+test('coherent neighboring bilinear cells share an exact interpolated original edge',()=>{
+  const left={x:0,z:0,corners:[122,132,130,124]};
+  const right={x:1,z:0,corners:[132,131,124,120]};
+  assert.deepEqual(sharedBilinearIsolineEdge(left,right,128),
+    {kind:'edge',intersects:true,entire:false,start:{x:1,z:0,value:132},end:{x:1,z:1,value:124},at:[1,.5]});
+  assert.equal(sharedBilinearIsolineEdge(left,right,140).intersects,false);
+  assert.throws(()=>sharedBilinearIsolineEdge(left,{...right,corners:[131,131,124,120]},128),
+    /Shared sample bytes disagree/);
+});
+test('a whole exact shared level edge is distinct from a corner or disjoint pair',()=>{
+  assert.deepEqual(sharedBilinearIsolineEdge(
+    {x:0,z:0,corners:[0,1,0,1]}, {x:1,z:0,corners:[1,0,1,0]},1),
+    {kind:'edge',intersects:true,entire:true,start:{x:1,z:0,value:1},end:{x:1,z:1,value:1}});
+  assert.deepEqual(sharedBilinearIsolineEdge(
+    {x:0,z:0,corners:[1,1,1,1]}, {x:2,z:2,corners:[1,1,1,1]},1),
+    {kind:'disjoint',intersects:false});
 });

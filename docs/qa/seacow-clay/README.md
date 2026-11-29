@@ -43,3 +43,6 @@ details improved how the shader is sampled, but did **not** remove the
 retaining-wall look. This version is not in the playable build either.
 The [engineering notes](../../../tools/art/seacow-clay-study/sparse/)
 document the original buffer sizes and exact replay instructions.
+
+[Why the old pale shoreline line is still present](stock-sky-gap.md)
+documents a different scene defect and two held geometric repairs.
