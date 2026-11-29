@@ -1,0 +1,204 @@
+{
+  "scope": "CPU-only old-terrain and old procedural donor source opportunity, no product/camera/raster/native imagery or actual shadow claim",
+  "status": "Source-visibility possibility only; independent actual stock dry role and useful physical/color upper bound still required",
+  "sources": {
+    "prelock": "635b87022e8ab12bc2d6f9e448ac89319bc239dd867142f7d9daf964a24812a0",
+    "earlierDetachedReedHold": "575b076d482cc1aac539c52aecbfe69b58c1a9a641a1542b2ce021d9c39dd95a",
+    "marsh": "990d64ffc2ae0dc25ef3a5b130dac2463c330cb10dc098eaf4292c11938c7113",
+    "cover": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "height": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d"
+  },
+  "normalStockTerrainComparisonOnly": {
+    "tiles": [
+      {
+        "name": "18-12",
+        "model": [
+          15232.577083595554,
+          0,
+          6568.609494547921
+        ],
+        "vertexCount": 12769,
+        "sha": {
+          "P": "d9d827637caa198a501fc05e53f9c66694148c70dec03c6350d193bd60c7b7dd",
+          "UV": "e0dda35685d312b47608e2fe283e5c4ac1e1f7f803ef6d828666c8b800bc4aff",
+          "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      },
+      {
+        "name": "18-13",
+        "model": [
+          15232.577083595554,
+          0,
+          12429.830274298314
+        ],
+        "vertexCount": 12769,
+        "sha": {
+          "P": "c51427935aecd8cf2187a56b6c9254c3cc59736a50de2f4e86bcdee8ec85b95e",
+          "UV": "8e8a4a6239a6929ab50d2d806a7b68ded0940d6f803c0106ac3bb960b15a99c6",
+          "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      }
+    ],
+    "allLocalOriginalN112GroundSourceVertexBounds": [
+      0.09999999731779098,
+      4.071815032958984
+    ],
+    "numLocalSourceVertices": 225
+  },
+  "sun": [
+    -0.5988930707832083,
+    0.7386347872992903,
+    -0.3094280865713243
+  ],
+  "oldSourceMeshTriangles": 193,
+  "oldSeamCentreZ": 9499.219884423117,
+  "oldSeamProtectionM": 25,
+  "countUniqueCells": 272,
+  "receiver": {
+    "apertures": [
+      {
+        "simSec": 1.2999999999999974,
+        "distanceBracketPotential": 91053,
+        "afterOldMeshAndSeamGuard": 26000,
+        "allClosedSourceSupport": 12507,
+        "sampledIndependentPixelsStrideTwo": true,
+        "byTile": {
+          "18-12": 12507
+        },
+        "seamMarshControlCpuPixels": 21191,
+        "viewportPixelBounds": [
+          748,
+          446,
+          1198,
+          758
+        ],
+        "cellCount": 135,
+        "quantilesOfPaperFlatFractionCeiling": [
+          0.04323506035583484,
+          0.1516890197237062,
+          0.26380734347891294,
+          0.28857523642418614,
+          0.29248627498836116,
+          0.29248627498836116
+        ],
+        "maxUniformOldLightLossCeilingFraction": [
+          0.011076751000255207,
+          0.03886247612756109,
+          0.06758700535410166,
+          0.07393249858801462,
+          0.07493450020362971,
+          0.07493450020362971
+        ],
+        "sourceOpportunity": true
+      },
+      {
+        "simSec": 1.4666666666666635,
+        "distanceBracketPotential": 90948,
+        "afterOldMeshAndSeamGuard": 26061,
+        "allClosedSourceSupport": 12557,
+        "sampledIndependentPixelsStrideTwo": true,
+        "byTile": {
+          "18-12": 12557
+        },
+        "seamMarshControlCpuPixels": 19903,
+        "viewportPixelBounds": [
+          748,
+          446,
+          1198,
+          758
+        ],
+        "cellCount": 139,
+        "quantilesOfPaperFlatFractionCeiling": [
+          0.04323506035583484,
+          0.12320574662475116,
+          0.25120214369972554,
+          0.2879366507589883,
+          0.29248627498836116,
+          0.29248627498836116
+        ],
+        "maxUniformOldLightLossCeilingFraction": [
+          0.011076751000255207,
+          0.031565108639399056,
+          0.0643575740057148,
+          0.07376889399610442,
+          0.07493450020362971,
+          0.07493450020362971
+        ],
+        "sourceOpportunity": true
+      },
+      {
+        "simSec": 2.5555555555555487,
+        "distanceBracketPotential": 90479,
+        "afterOldMeshAndSeamGuard": 26467,
+        "allClosedSourceSupport": 13890,
+        "sampledIndependentPixelsStrideTwo": true,
+        "byTile": {
+          "18-12": 13890
+        },
+        "seamMarshControlCpuPixels": 13164,
+        "viewportPixelBounds": [
+          744,
+          448,
+          1198,
+          758
+        ],
+        "cellCount": 186,
+        "quantilesOfPaperFlatFractionCeiling": [
+          0.07067573334001667,
+          0.13305636930660344,
+          0.20444664577123972,
+          0.2650868041469548,
+          0.2804418277075311,
+          0.2976065458019542
+        ],
+        "maxUniformOldLightLossCeilingFraction": [
+          0.01810700606231832,
+          0.03408882188846865,
+          0.052378892718251496,
+          0.06791480106244296,
+          0.07184873271845837,
+          0.07624630512281472
+        ],
+        "sourceOpportunity": true
+      },
+      {
+        "simSec": 2.7111111111111037,
+        "distanceBracketPotential": 90405,
+        "afterOldMeshAndSeamGuard": 26529,
+        "allClosedSourceSupport": 14426,
+        "sampledIndependentPixelsStrideTwo": true,
+        "byTile": {
+          "18-12": 14426
+        },
+        "seamMarshControlCpuPixels": 11167,
+        "viewportPixelBounds": [
+          744,
+          448,
+          1198,
+          758
+        ],
+        "cellCount": 200,
+        "quantilesOfPaperFlatFractionCeiling": [
+          0.03130700644743553,
+          0.12831836110600953,
+          0.2013439163441558,
+          0.2684724708436979,
+          0.28145272441871905,
+          0.2976065458019542
+        ],
+        "maxUniformOldLightLossCeilingFraction": [
+          0.008020803304714887,
+          0.032874952018895,
+          0.051583978567510985,
+          0.06878220327400525,
+          0.07210772278496107,
+          0.07624630512281472
+        ],
+        "sourceOpportunity": true
+      }
+    ],
+    "minimumAllClosedOpportunities": 2000,
+    "eligible": true,
+    "trajectoriesAreCpuPredictions": true
+  }
+}

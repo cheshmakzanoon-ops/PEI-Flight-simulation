@@ -1,0 +1,67 @@
+{
+  "complete": true,
+  "pass": true,
+  "frames": [
+    {
+      "sha": "062bb86cf92305a5138edd6e1a40d8ce7eae6804df277d668ade7718dc773dd7",
+      "time": 1.388888888888886,
+      "roles": {
+        "eligible": {
+          "any": 63027,
+          "pure": 63025
+        },
+        "seam": {
+          "any": 124903,
+          "pure": 123996
+        },
+        "peer": {
+          "any": 169668,
+          "pure": 167940
+        },
+        "wet": {
+          "any": 76579,
+          "pure": 75256
+        }
+      },
+      "pureAndClosed": 50949,
+      "cells": 139,
+      "largest8Connected": 50949,
+      "ownSourceHeightRange": [
+        0.09999999731779098,
+        3.8593895626068115
+      ],
+      "pass": true
+    },
+    {
+      "sha": "20da7c22ceae40ba1d19f7f4b140c0e341360441007bd919fd91731de848561c",
+      "time": 2.588888888888882,
+      "roles": {
+        "eligible": {
+          "any": 73203,
+          "pure": 73203
+        },
+        "seam": {
+          "any": 123404,
+          "pure": 122580
+        },
+        "peer": {
+          "any": 160350,
+          "pure": 158768
+        },
+        "wet": {
+          "any": 84965,
+          "pure": 83601
+        }
+      },
+      "pureAndClosed": 57370,
+      "cells": 196,
+      "largest8Connected": 57370,
+      "ownSourceHeightRange": [
+        0.09999999731779098,
+        3.8593895626068115
+      ],
+      "pass": true
+    }
+  ],
+  "scope": "old-only true visible Tracadie closed-receiver qualification; no new visible material, runner or shadow"
+}

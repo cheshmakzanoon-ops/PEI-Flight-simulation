@@ -1,0 +1,63 @@
+{
+  "scope": "detached exact new direct-only shader raw, independent old N112/table closed geometry; perceptual judgement separate",
+  "receiptFrames": [
+    {
+      "time": 1.3777777777777749,
+      "nativeSHA256": "76589ebd4d88cdd54c9fa2e1ba9e739db97177b2ce7f369818436dfa32950b08",
+      "scopeAny": 54566,
+      "scopePure": 54566,
+      "changed": 48136,
+      "moreThanTwoOldPureAndNewPure": 2,
+      "canProjectWholePixel": 54566,
+      "sourcePureCentreBeforeNativeSample": 54558,
+      "tableCentreFractionQuantiles": [
+        3.416298124487919e-07,
+        0.12129309581535858,
+        0.17570600493182442,
+        0.1872464485504515
+      ],
+      "clear": true,
+      "qFloorY": [
+        0.11999999731779099,
+        3.8393895626068115
+      ],
+      "nativelyMarkedProtectedPure": {
+        "seam": 124113,
+        "peer": 168001,
+        "wet": 75199
+      },
+      "strongBrighten": 0,
+      "passForColourAndScope": false
+    },
+    {
+      "time": 2.611111111111104,
+      "nativeSHA256": "e6fa554c1873886644da2c1584442e63d65d3f55702b497f0345e7f337c12cf5",
+      "scopeAny": 60996,
+      "scopePure": 60996,
+      "changed": 54532,
+      "moreThanTwoOldPureAndNewPure": 6,
+      "canProjectWholePixel": 60996,
+      "sourcePureCentreBeforeNativeSample": 60996,
+      "tableCentreFractionQuantiles": [
+        3.2990904235559717e-06,
+        0.1010371353505833,
+        0.15535781554978356,
+        0.18239789631543935
+      ],
+      "clear": true,
+      "qFloorY": [
+        0.11999999731779099,
+        3.8393895626068115
+      ],
+      "nativelyMarkedProtectedPure": {
+        "seam": 122607,
+        "peer": 158574,
+        "wet": 83858
+      },
+      "strongBrighten": 0,
+      "passForColourAndScope": false
+    }
+  ],
+  "complete": true,
+  "pass": false
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Actual first audited detached original Tracadie medium Lambert response only. No new geometry, canopy, shadows or installation.",
+  "rawSHA256": "6fa178880cc2dcf36016c4d07df0698f3430752313bd090efa0fca2a69eaabc1",
+  "frames": [
+    {
+      "candidateNativeSample": [
+        [
+          "unresolvedReedArea",
+          18,
+          1,
+          1
+        ]
+      ],
+      "elapsed": 1.3777777777777749,
+      "nativeOriginalPure": 63011,
+      "candidatePure": 54566,
+      "strongBoth": 2,
+      "largestStrongComponent": 2,
+      "nonzeroOutsideSignedDirect": 0,
+      "nonzeroCandidatePureOutsideOldSigned": 0,
+      "strongIncreases": 0,
+      "preservedProtected": {
+        "seam": [
+          124113,
+          0
+        ],
+        "peer": [
+          168001,
+          0
+        ],
+        "wet": [
+          75199,
+          0
+        ]
+      },
+      "candidateSampledLumaMedianWhenChanged": -1.0,
+      "activatedNativeColourComputation": true,
+      "originalAndOffBadRestoreRGBA": true,
+      "unchangedSubmittedCallsAndTriangles": true,
+      "pass": false
+    },
+    {
+      "candidateNativeSample": [
+        [
+          "unresolvedReedArea",
+          18,
+          1,
+          1
+        ]
+      ],
+      "elapsed": 2.611111111111104,
+      "nativeOriginalPure": 73660,
+      "candidatePure": 60996,
+      "strongBoth": 6,
+      "largestStrongComponent": 2,
+      "nonzeroOutsideSignedDirect": 0,
+      "nonzeroCandidatePureOutsideOldSigned": 0,
+      "strongIncreases": 0,
+      "preservedProtected": {
+        "seam": [
+          122607,
+          0
+        ],
+        "peer": [
+          158574,
+          0
+        ],
+        "wet": [
+          83858,
+          0
+        ]
+      },
+      "candidateSampledLumaMedianWhenChanged": -1.0,
+      "activatedNativeColourComputation": true,
+      "originalAndOffBadRestoreRGBA": true,
+      "unchangedSubmittedCallsAndTriangles": true,
+      "pass": false
+    }
+  ],
+  "pass": false
+}
