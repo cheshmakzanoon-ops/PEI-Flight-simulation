@@ -1,0 +1,23 @@
+{
+  "scope": "Detached geometric coverage only. Fixed source geometry and stock simulated sun, not a local photograph, physically calibrated lighting, emitted in-game layer or survey. Four by four subpixel lattice at every study texel; clipped to existing old receiver 20151; covers never intersect another receiver in this study.",
+  "srcSHA256": "247509755d1d504ef4d8d1efe2cc1e61b0db8b2cb4fdf2c8b0a679e1536b5d39",
+  "projectedFace": 20151,
+  "cellM": 0.05,
+  "lensUnitSDF_m": 0.028571428571428574,
+  "fieldDimensions": [
+    450,
+    302
+  ],
+  "boundsXZ": [
+    -5,
+    -5,
+    17.5,
+    10.100000000000001
+  ],
+  "nativeSubsamples": 16,
+  "areaApproxM2": 138.75562500000004,
+  "nonzeroCoverageTexels": 56074,
+  "fullCoverageTexels": 54945,
+  "sdfBytes": 135900,
+  "sdfSHA256": "4d6c17a9da5d06ab21da64f29ff3b02518077d1432623c808b76b8c739617e8a"
+}

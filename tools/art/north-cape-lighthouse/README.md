@@ -109,3 +109,6 @@ interpretation. It is not a whole surveyed shell or a game placement.
 The [matched private flight evidence](ordinary-route/) shows the original
 and candidate lighthouse at the same live Chase frames. It keeps the ground
 and other scenery intact and shows precisely what remains unverified.
+
+The [detached contact-light study](contact-light-study/) adds a simulated shadow to
+the same old ground in matched Chase captures. It is not an installed Standard feature.

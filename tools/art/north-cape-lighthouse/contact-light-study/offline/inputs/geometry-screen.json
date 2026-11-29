@@ -1,0 +1,65 @@
+{
+  "scope": "Detached exact render-facet projection using the authored high-detail opaque tower and the existing World sun. No atmospheric/tide, actual image, cast-light strength or elevation contact update. Coverage evaluated at clipped projected vertices only; area sums multiply-overlapped fragments.",
+  "anchorXZ": [
+    -61171.941248259456,
+    -61997.00112926205
+  ],
+  "oldSeatY": 5.209488561540124,
+  "unscaledSunTowardLight": [
+    -0.6,
+    0.74,
+    -0.31
+  ],
+  "towerPositionSHA256": "432fa94f6ec9ed9909a7d21abc270cb42d4dfca25c078bfa06693dceca4c1545",
+  "opaqueTriangles": 3910,
+  "ordinaryGroundPositionSHA256": "326064733d6c25b7285ea3f66084ed8ddbc740b15079d9d22b57cde4f2e54c3f",
+  "groundIndicesSHA256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+  "localSearchM": 55,
+  "receivers": [
+    {
+      "id": 20151,
+      "coarse": [
+        107,
+        89,
+        1
+      ],
+      "vertices": [
+        [
+          -30.37737588727032,
+          5.756364345550537,
+          10.260461141144333
+        ],
+        [
+          24.02472372210468,
+          5.180759906768799,
+          10.260461141144333
+        ],
+        [
+          24.02472372210468,
+          4.613504886627197,
+          -42.07193631979317
+        ]
+      ],
+      "casterPolygonFragments": 3883,
+      "projectedAreaWithOverlapM2": 305.1031812350708
+    }
+  ],
+  "fragmentCount": 3883,
+  "projectedVertexCount": 11658,
+  "projectedVertexExtentsXZ": [
+    [
+      -3.9553055023709938,
+      16.472392985350446
+    ],
+    [
+      -3.965163115894169,
+      9.608165274371448
+    ]
+  ],
+  "projectedHeight": [
+    5.215806817888232,
+    5.38396744583633
+  ],
+  "minLegacyDryCoverAtProjectedVertices": 84.8821926806653,
+  "overlapInclusiveAreaM2": 305.1031812350708
+}

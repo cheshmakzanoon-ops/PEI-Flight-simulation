@@ -1,0 +1,64 @@
+{
+  "scope": "Model projected onto historical native matrices; before real occlusion and screen coverage. No RGB change or native shadow measured.",
+  "oldNativeReceiptSHA256": "20b26a9a720a9d66d6f1a9b7106610a3b9ddc79fb14466d4452c9d75d03dbaec",
+  "views": {
+    "286": {
+      "travelMetres": 287.97300091609543,
+      "inFieldBeforeOccluders": 552,
+      "potentialGroundCentresWithNonzeroBlock": 258,
+      "potentialQuarterBlocked": 243,
+      "potentialHalfBlocked": 231,
+      "potentialNearFullBlock": 196,
+      "sumModelledBlockedFractionOverPixelCentres": 222.09470512589354,
+      "fractionOfUnlitAmbientAndSimulatedSunTotalRemovedAtLargest": 0.202146066835081,
+      "screenCentreBoundsInclusive": [
+        760,
+        425,
+        787,
+        437
+      ],
+      "groundFootprint_m_min_max": [
+        1.6023946545945904,
+        1.878598214820331
+      ],
+      "sunTermNormalized": 0.2280260240491502,
+      "priorNativeBodyRGBStrongNotThisCandidate": 921
+    },
+    "407": {
+      "travelMetres": 407.79912392337087,
+      "inFieldBeforeOccluders": 3422,
+      "potentialGroundCentresWithNonzeroBlock": 1485,
+      "potentialQuarterBlocked": 1408,
+      "potentialHalfBlocked": 1378,
+      "potentialNearFullBlock": 1302,
+      "sumModelledBlockedFractionOverPixelCentres": 1371.8743548362736,
+      "fractionOfUnlitAmbientAndSimulatedSunTotalRemovedAtLargest": 0.202146066835081,
+      "screenCentreBoundsInclusive": [
+        944,
+        545,
+        991,
+        587
+      ],
+      "groundFootprint_m_min_max": [
+        0.49908484795601005,
+        0.6593276685444875
+      ],
+      "sunTermNormalized": 0.2280260240491502,
+      "priorNativeBodyRGBStrongNotThisCandidate": 3282
+    },
+    "610": {
+      "travelMetres": 611.8576533630552,
+      "inFieldBeforeOccluders": 0,
+      "potentialGroundCentresWithNonzeroBlock": 0,
+      "potentialQuarterBlocked": 0,
+      "potentialHalfBlocked": 0,
+      "potentialNearFullBlock": 0,
+      "sumModelledBlockedFractionOverPixelCentres": 0.0,
+      "fractionOfUnlitAmbientAndSimulatedSunTotalRemovedAtLargest": 0.0,
+      "screenCentreBoundsInclusive": null,
+      "groundFootprint_m_min_max": null,
+      "sunTermNormalized": 0.2280260240491502,
+      "priorNativeBodyRGBStrongNotThisCandidate": 0
+    }
+  }
+}
