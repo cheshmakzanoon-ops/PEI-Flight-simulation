@@ -1,0 +1,204 @@
+{
+  "schema": "oleary-2020-roof-core-aggregate-hold-1",
+  "scope": "Historical held whole-roof interior check, unchanged authored candidate. No new scenery, eave reconstruction, current shape, proprietary details, source lines or held sample values.",
+  "owners": {
+    "aebLeaf": "q20213",
+    "fixedOrdinals": [
+      124,
+      180
+    ],
+    "blindActuallyScored": [
+      124
+    ]
+  },
+  "decision": "HOLD; both stock roofs stay unchanged",
+  "frozenScopeSHA256": "e3cbc5e788f96dfb123763e63576bdfe5901d04bc51c13ece83712008d4ca488",
+  "frozenAnalyticAuthorSHA256": "82434be49a06802fe0e5a2a4d02bada63997150a4be680fce5d8a8cc3efb15b6",
+  "checkProvenance": {
+    "pairedStockEvidenceSHA256": "fa26bbd35f2c78facea11f9a22d5e0ad83aee977e3d448b229d4633e8e6d6452",
+    "detachedFloat32ReceiverValidationSHA256": "375fff42824156e7eb11442fccbf4b116da213e53f3af66f0257a52ee3535ed5"
+  },
+  "source": {
+    "originalObjectName": "pei_2020_306000_740000.copc.laz",
+    "originalObjectBytes": 62829621,
+    "etag": "\"aea3b24a99d4d9ea7c81d69f8e0a8874-8\"",
+    "projectObservationYear": 2020,
+    "horizontalEPSG": 2961,
+    "verticalDatum": "CGVD2013 orthometric metres",
+    "licence": "Open Government Licence \u2013 Canada",
+    "originalBodyCapBytes": 8000000,
+    "exactBodyReadBytes": 2591015,
+    "exactConditional206RangeReads": 13,
+    "packedDataNodesRead": 10,
+    "additionalBlindBodyBytes": 0,
+    "singleOriginalFile": true
+  },
+  "authorOnly": {
+    "124": {
+      "state": "eligible for one-shot independent historical interior evaluation",
+      "occupied": 235,
+      "possible": 235,
+      "nominee": "one fixed continuous two-wing roof with connector",
+      "authorP90M": 0.23312595707956082,
+      "enumeratedOriginalTemplates": 160
+    },
+    "180": {
+      "state": "HOLD before blind; no eligible fixed whole-roof model",
+      "occupied": 353,
+      "possible": 353,
+      "enumeratedOriginalTemplates": 43,
+      "preblindRefusals": {
+        "author-P90": 41,
+        "author-class": 2
+      },
+      "brandedCurrentShapeClaim": false,
+      "heldValuesExamined": false
+    }
+  },
+  "frozenGates": {
+    "authorMinimumBins": 96,
+    "authorOccupancyMinimumFraction": 0.3,
+    "authorEachPlaneClassBinsMinimum": 12,
+    "authorP90AbsoluteMMax": 0.35,
+    "heldMinimumBins": 72,
+    "heldEachStripBinsMinimum": 18,
+    "heldEachStripOccupancyMinimumFraction": 0.25,
+    "heldEachPlaneAcrossStripsBinsMinimum": 12,
+    "heldEachRequiredStripPerPlaneBinsMinimum": 5,
+    "heldMedianAbsMMax": 0.17,
+    "heldMedianBiasAbsMMax": 0.14,
+    "heldP90AbsMMax": 0.38,
+    "heldStripP90AbsMMax": 0.48,
+    "heldPerPlaneP90MMax": 0.48,
+    "fractionAbsErrorsAbove65cmMax": 0.08,
+    "P90VsBothComparatorAbsoluteImprovementMMin": 0.25,
+    "P90VsBothComparatorRelativeImprovementFractionMin": 0.35,
+    "nativeProjectionMatchMMax": 0.002
+  },
+  "singleBlind124": {
+    "heldOccupiedBins": 209,
+    "deduplicatedOriginalPulses": 1256,
+    "byStrip": [
+      {
+        "heldStrip": 0,
+        "occupied": 75,
+        "registeredEligible": 75,
+        "pitchSideCounts": [
+          11,
+          23,
+          22,
+          10
+        ],
+        "candidate": {
+          "medianAbsM": 0.162824333013333,
+          "P90AbsM": 0.913116620162086,
+          "signedMedianM": 0.009946259696349102
+        }
+      },
+      {
+        "heldStrip": 1,
+        "occupied": 67,
+        "registeredEligible": 67,
+        "pitchSideCounts": [
+          14,
+          13,
+          16,
+          14
+        ],
+        "candidate": {
+          "medianAbsM": 0.11745920652531083,
+          "P90AbsM": 0.20326644836013655,
+          "signedMedianM": -0.03789582448385431
+        }
+      },
+      {
+        "heldStrip": 2,
+        "occupied": 67,
+        "registeredEligible": 67,
+        "pitchSideCounts": [
+          13,
+          15,
+          16,
+          15
+        ],
+        "candidate": {
+          "medianAbsM": 0.10600969353188816,
+          "P90AbsM": 0.19457516183949508,
+          "signedMedianM": -0.030115395476450146
+        }
+      }
+    ],
+    "byPitch": [
+      {
+        "pitchClass": 0,
+        "occupied": 38,
+        "candidate": {
+          "medianAbsM": 0.10919669835249124,
+          "P90AbsM": 0.1940530226694442,
+          "signedMedianM": -0.0818311373563958
+        }
+      },
+      {
+        "pitchClass": 1,
+        "occupied": 51,
+        "candidate": {
+          "medianAbsM": 0.12258304918380958,
+          "P90AbsM": 0.5291582499364296,
+          "signedMedianM": 0.009946259696349102
+        }
+      },
+      {
+        "pitchClass": 2,
+        "occupied": 54,
+        "candidate": {
+          "medianAbsM": 0.12380652293922267,
+          "P90AbsM": 0.721956274311771,
+          "signedMedianM": -0.0359619872908965
+        }
+      },
+      {
+        "pitchClass": 3,
+        "occupied": 39,
+        "candidate": {
+          "medianAbsM": 0.10251899999470027,
+          "P90AbsM": 0.17800828937603666,
+          "signedMedianM": -0.040735986374542676
+        }
+      }
+    ],
+    "crossWingConnectorStrip0": [
+      27,
+      24,
+      24
+    ],
+    "candidate": {
+      "medianAbsM": 0.12203024670603213,
+      "P90AbsM": 0.4697727580330154,
+      "signedMedianM": -0.023075389561952875
+    },
+    "actualUnshiftedStock": {
+      "medianAbsM": 0.38200122070313114,
+      "P90AbsM": 1.7484987792968785,
+      "signedMedianM": 0.17399877929687335
+    },
+    "authorAlignedActualStock": {
+      "medianAbsM": 0.38050000000000495,
+      "P90AbsM": 1.7500000000000047,
+      "signedMedianM": 0.17549999999999955
+    },
+    "authorFlatStock": {
+      "medianAbsM": 0.38050000000000495,
+      "P90AbsM": 1.7500000000000047,
+      "signedMedianM": 0.17549999999999955
+    },
+    "alignedAndFlatAreSameConstantNotIndependent": true,
+    "fractionAbsoluteAbove65cm": 0.06698564593301436,
+    "nativePhysicalVsAnalyticEveryHeldProbeMaxM": 4.968652700654275e-05,
+    "failed": [
+      "strip 0 absolute P90",
+      "pitch class 1 absolute P90",
+      "pitch class 2 absolute P90",
+      "global absolute P90"
+    ]
+  }
+}

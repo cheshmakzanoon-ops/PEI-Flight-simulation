@@ -41,6 +41,10 @@ frame and independent original-shape checks. The first incomplete
 run is kept separately and is not substituted for either finished
 frame.
 
+The [independent historical roof check](oleary-historical-core-hold.md)
+kept both stock roofs. The better candidate did not meet the
+predeclared whole-roof accuracy limits.
+
 ## Source custody
 
 The [coordinate possibilities](candidate-tile-locators.json) only guide
