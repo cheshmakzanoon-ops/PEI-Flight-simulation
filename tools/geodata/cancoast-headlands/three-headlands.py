@@ -1,5 +1,6 @@
-"""Extract three predeclared PEI headland comparisons from one OGL ZIP component."""
+"""Extract fixed PEI geography from one authenticated OGL ZIP component."""
 from pathlib import Path
+import argparse
 from hashlib import sha256
 from collections import defaultdict
 import struct,zlib,binascii,json,math,subprocess,re
@@ -9,6 +10,11 @@ regions={
  'Queens-Cavendish':[-63.458,46.474,-63.398,46.513],
  'Kings-East-Point':[-61.987,46.425,-61.940,46.475],
 }
+ap=argparse.ArgumentParser(description=__doc__)
+ap.add_argument('--province',action='store_true',help='extract the entire simulator atlas extent, before excluding neighbours')
+province=ap.parse_args().province
+if province:
+ regions={'pei-atlas-extent':[-64.47,45.94,-61.93,47.10]}
 db=Path('ca-material.dbf').read_bytes();shx=Path('ca-material.shx').read_bytes();prj=Path('ca-material.prj').read_bytes()
 assert sha256(db).hexdigest()=='810685711a117e2e17c4bd3bd836e235e19c8055dc21a9a2edd26ac9aebc2e95'
 assert sha256(shx).hexdigest()=='332104193222643c7004fe785a9817b83f4746077252ef7e0f8e536f501848a2'
@@ -91,9 +97,9 @@ for k,l in lengths.items():
  headmarks[k]={'bboxWgs84':regions[k],'recordsTouched':len(features[k]),'pieceCount':len(edges[k]),
    'metresByClass':dict(sorted((t,round(d,3)) for t,d in l.items()))}
  print(k,headmarks[k],flush=True)
-proof={'scope':'Historical national textual material classification for three rectangular reach prospects. Neither current substrate boundary nor scene/water authority.',
+proof={'scope':('Historical national textual material classification for the full project atlas rectangle, before filtering PEI land from mainland.' if province else 'Historical national textual material classification for three rectangular reach prospects. Neither current substrate boundary nor scene/water authority.'),
  'publisher':'Natural Resources Canada, Geological Survey of Canada', 'catalogue':'https://open.canada.ca/data/en/dataset/73714ed4-a795-a7ae-7e93-36100ce7c242',
  'license':'https://open.canada.ca/en/open-government-licence-canada','sourceETag':tag,
  'component':member,'zlibCRC32':hex(crc),'originalComponentBytes':total,'recordCount':j,'summary':headmarks}
-with open('three-headland-prospect.json','x') as f:json.dump(proof,f,indent=2)
-with open('private-three-headland-segments.json','x') as f:json.dump(edges,f,separators=(',',':'))
+with open('pei-atlas-prospect.json' if province else 'three-headland-prospect.json','x') as f:json.dump(proof,f,indent=2)
+with open('private-pei-atlas-segments.json' if province else 'private-three-headland-segments.json','x') as f:json.dump(edges,f,separators=(',',':'))

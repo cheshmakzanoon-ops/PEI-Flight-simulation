@@ -1,0 +1,608 @@
+{
+  "scope": "Historical CanCoast provincial graphic fit enquiries, not a shoreline, current substrate ownership, water level, source imagery, or product revision. Source bbox before stock gate includes neighbours; qualified side looks only at game PEI land map. Lengths count screened source structure, not surveyed unique coast.",
+  "prelockSHA": "44cbbfefa7e21042513fc9e4ab035ccf64e298a9a0e54028917c532391995ff4",
+  "historicalGeometrySHA": "922245aa87b2f0d9939bca8d2484250af29b8c8256ee4dcd4c1b166eefebc7af",
+  "pin": {
+    "scope": "Province-wide historical shoreline material alignment screen, not current geology, shoreline redraw, licensing of imagery, or an installed game feature.",
+    "source": "Natural Resources Canada CanCoast Coastal Materials 2.0; exact archived component and accompanying projection/records",
+    "geographicBounds": [
+      -64.47,
+      45.94,
+      -61.93,
+      47.1
+    ],
+    "sampling": {
+      "pieceMaximumLengthGameM": 20,
+      "maxAbsoluteStockCenterDistanceM": 28,
+      "normalOffsetsGameM": [
+        -55,
+        55
+      ],
+      "minimumAbsoluteSignedOppositeSideM": 9,
+      "landSideNeedsFinitePositiveProjectedPEIHeight": true,
+      "waterSideCannotHaveAnyBasePEIHeight": true,
+      "continuityNoGapsLargerThanM": 1.2,
+      "minimumConnectedCandidateLengthM": 300
+    },
+    "antiMisuse": "Use source textual classes without deriving shoreline locations or shading occupied land. Require native closure, independent exposed-surface geometry & dated references before any player material/collision change."
+  },
+  "stock": {
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "summary": {
+    "sourceSegments": 59230,
+    "qualifiedPieces": 98846,
+    "linkedGroupsAtLeast300M": 1058,
+    "reasons": {
+      "offStockCentre": 50899,
+      "noOpposedSides": 20217,
+      "notOriginalPeiMask": 635,
+      "notPositivePeiLand": 10498,
+      "exactDuplicates": 0
+    }
+  },
+  "classes": [
+    {
+      "class": "Fluid silty clay and clayey silt",
+      "originalClippedGameM": 16579.919,
+      "qualifiedGameM": 11262.81,
+      "qualifiedPieces": 651,
+      "groupsAtLeast300M": 4
+    },
+    {
+      "class": "Sand and gravel",
+      "originalClippedGameM": 266342.349,
+      "qualifiedGameM": 152556.283,
+      "qualifiedPieces": 8898,
+      "groupsAtLeast300M": 90
+    },
+    {
+      "class": "Sand and gravel and locally diamicton",
+      "originalClippedGameM": 343553.123,
+      "qualifiedGameM": 206187.441,
+      "qualifiedPieces": 11914,
+      "groupsAtLeast300M": 135
+    },
+    {
+      "class": "Sand and locally gravel",
+      "originalClippedGameM": 6231.604,
+      "qualifiedGameM": 0,
+      "qualifiedPieces": 0,
+      "groupsAtLeast300M": 0
+    },
+    {
+      "class": "Sand, gravel, and pockets of finer sediment",
+      "originalClippedGameM": 125774.106,
+      "qualifiedGameM": 44857.034,
+      "qualifiedPieces": 2601,
+      "groupsAtLeast300M": 12
+    },
+    {
+      "class": "sedimentary rocks",
+      "originalClippedGameM": 463606.311,
+      "qualifiedGameM": 284941.326,
+      "qualifiedPieces": 16624,
+      "groupsAtLeast300M": 157
+    },
+    {
+      "class": "Thick and continuous till",
+      "originalClippedGameM": 1815558.73,
+      "qualifiedGameM": 989064.131,
+      "qualifiedPieces": 58158,
+      "groupsAtLeast300M": 660
+    }
+  ],
+  "longestHistoricalReaches": [
+    {
+      "class": "sedimentary rocks",
+      "pieces": 1065,
+      "sourceRecords": [
+        78592
+      ],
+      "clipLengthNominalM": 18905.666,
+      "centreWgs84": [
+        -62.6318362,
+        46.4611555
+      ],
+      "drySideStockAltitudeM": [
+        0.34,
+        3.596,
+        8.256
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 679,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 12051.594,
+      "centreWgs84": [
+        -63.9854596,
+        46.9010055
+      ],
+      "drySideStockAltitudeM": [
+        0.024,
+        3.679,
+        8.66
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 680,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 11699.435,
+      "centreWgs84": [
+        -63.7797801,
+        46.3129538
+      ],
+      "drySideStockAltitudeM": [
+        0.184,
+        5.225,
+        9.756
+      ]
+    },
+    {
+      "class": "Sand, gravel, and pockets of finer sediment",
+      "pieces": 625,
+      "sourceRecords": [
+        71221
+      ],
+      "clipLengthNominalM": 10851.193,
+      "centreWgs84": [
+        -62.1324025,
+        46.4783871
+      ],
+      "drySideStockAltitudeM": [
+        0.369,
+        5.188,
+        11.802
+      ]
+    },
+    {
+      "class": "sedimentary rocks",
+      "pieces": 588,
+      "sourceRecords": [
+        78592
+      ],
+      "clipLengthNominalM": 10506.434,
+      "centreWgs84": [
+        -62.6485537,
+        46.4342869
+      ],
+      "drySideStockAltitudeM": [
+        1,
+        4.807,
+        13.059
+      ]
+    },
+    {
+      "class": "sedimentary rocks",
+      "pieces": 561,
+      "sourceRecords": [
+        78592
+      ],
+      "clipLengthNominalM": 9749.229,
+      "centreWgs84": [
+        -63.3228158,
+        46.1523395
+      ],
+      "drySideStockAltitudeM": [
+        0.076,
+        4.862,
+        10.654
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 550,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 9707.717,
+      "centreWgs84": [
+        -64.0179883,
+        46.391099
+      ],
+      "drySideStockAltitudeM": [
+        0.066,
+        1.714,
+        5.489
+      ]
+    },
+    {
+      "class": "Fluid silty clay and clayey silt",
+      "pieces": 530,
+      "sourceRecords": [
+        28817
+      ],
+      "clipLengthNominalM": 9181.447,
+      "centreWgs84": [
+        -62.1570776,
+        46.3614872
+      ],
+      "drySideStockAltitudeM": [
+        0.334,
+        8.65,
+        20.681
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 458,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 8389.676,
+      "centreWgs84": [
+        -64.2574417,
+        46.8409743
+      ],
+      "drySideStockAltitudeM": [
+        0.194,
+        6.919,
+        17.265
+      ]
+    },
+    {
+      "class": "Sand and gravel and locally diamicton",
+      "pieces": 457,
+      "sourceRecords": [
+        70967
+      ],
+      "clipLengthNominalM": 8212.096,
+      "centreWgs84": [
+        -62.4126734,
+        46.1900963
+      ],
+      "drySideStockAltitudeM": [
+        0.006,
+        2.648,
+        10.23
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 450,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 7979.103,
+      "centreWgs84": [
+        -62.469524,
+        46.1321672
+      ],
+      "drySideStockAltitudeM": [
+        0.149,
+        2.117,
+        11.372
+      ]
+    },
+    {
+      "class": "sedimentary rocks",
+      "pieces": 442,
+      "sourceRecords": [
+        75020
+      ],
+      "clipLengthNominalM": 7747.903,
+      "centreWgs84": [
+        -62.9793087,
+        46.0736093
+      ],
+      "drySideStockAltitudeM": [
+        0.015,
+        12.123,
+        25.14
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 422,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 7394.641,
+      "centreWgs84": [
+        -62.5783409,
+        46.2214801
+      ],
+      "drySideStockAltitudeM": [
+        0.161,
+        4.172,
+        8.63
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 416,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 7361.076,
+      "centreWgs84": [
+        -63.794455,
+        46.3620824
+      ],
+      "drySideStockAltitudeM": [
+        0.071,
+        4.089,
+        8.087
+      ]
+    },
+    {
+      "class": "Sand and gravel",
+      "pieces": 389,
+      "sourceRecords": [
+        78653
+      ],
+      "clipLengthNominalM": 7217.496,
+      "centreWgs84": [
+        -63.8235317,
+        46.631822
+      ],
+      "drySideStockAltitudeM": [
+        0.12,
+        2.204,
+        4.848
+      ]
+    },
+    {
+      "class": "Sand, gravel, and pockets of finer sediment",
+      "pieces": 397,
+      "sourceRecords": [
+        71221
+      ],
+      "clipLengthNominalM": 7027.799,
+      "centreWgs84": [
+        -62.0239976,
+        46.4653165
+      ],
+      "drySideStockAltitudeM": [
+        0.966,
+        3.285,
+        7.3
+      ]
+    },
+    {
+      "class": "Sand, gravel, and pockets of finer sediment",
+      "pieces": 411,
+      "sourceRecords": [
+        71221
+      ],
+      "clipLengthNominalM": 6899.608,
+      "centreWgs84": [
+        -62.3741657,
+        46.4692656
+      ],
+      "drySideStockAltitudeM": [
+        0.469,
+        5.461,
+        10.753
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 390,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 6800.001,
+      "centreWgs84": [
+        -62.8076074,
+        45.9639254
+      ],
+      "drySideStockAltitudeM": [
+        0.195,
+        6.741,
+        19.366
+      ]
+    },
+    {
+      "class": "Sand and gravel and locally diamicton",
+      "pieces": 359,
+      "sourceRecords": [
+        70998
+      ],
+      "clipLengthNominalM": 6686.816,
+      "centreWgs84": [
+        -63.1081694,
+        46.4235396
+      ],
+      "drySideStockAltitudeM": [
+        0.267,
+        2.172,
+        5.721
+      ]
+    },
+    {
+      "class": "Sand and gravel",
+      "pieces": 346,
+      "sourceRecords": [
+        78664
+      ],
+      "clipLengthNominalM": 6397.459,
+      "centreWgs84": [
+        -63.8880655,
+        46.6672504
+      ],
+      "drySideStockAltitudeM": [
+        0.02,
+        2,
+        3.809
+      ]
+    },
+    {
+      "class": "Sand and gravel and locally diamicton",
+      "pieces": 365,
+      "sourceRecords": [
+        70998
+      ],
+      "clipLengthNominalM": 6191.857,
+      "centreWgs84": [
+        -62.4719419,
+        45.9965941
+      ],
+      "drySideStockAltitudeM": [
+        0.392,
+        8.124,
+        17.621
+      ]
+    },
+    {
+      "class": "Sand and gravel",
+      "pieces": 342,
+      "sourceRecords": [
+        79056
+      ],
+      "clipLengthNominalM": 6057.909,
+      "centreWgs84": [
+        -64.2158266,
+        46.9020696
+      ],
+      "drySideStockAltitudeM": [
+        0.143,
+        2.178,
+        3.985
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 349,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 6048.07,
+      "centreWgs84": [
+        -64.1581818,
+        46.9510818
+      ],
+      "drySideStockAltitudeM": [
+        0.729,
+        4.474,
+        19.871
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 340,
+      "sourceRecords": [
+        75130
+      ],
+      "clipLengthNominalM": 6030.992,
+      "centreWgs84": [
+        -63.8632023,
+        46.6223725
+      ],
+      "drySideStockAltitudeM": [
+        0.118,
+        1.286,
+        2.967
+      ]
+    },
+    {
+      "class": "sedimentary rocks",
+      "pieces": 356,
+      "sourceRecords": [
+        78592
+      ],
+      "clipLengthNominalM": 6026.655,
+      "centreWgs84": [
+        -62.2824595,
+        46.3424426
+      ],
+      "drySideStockAltitudeM": [
+        0.44,
+        8.259,
+        13.734
+      ]
+    },
+    {
+      "class": "Sand and gravel",
+      "pieces": 334,
+      "sourceRecords": [
+        79056
+      ],
+      "clipLengthNominalM": 5744.452,
+      "centreWgs84": [
+        -63.9902598,
+        47.0044679
+      ],
+      "drySideStockAltitudeM": [
+        0.521,
+        3.818,
+        5.822
+      ]
+    },
+    {
+      "class": "Sand and gravel and locally diamicton",
+      "pieces": 329,
+      "sourceRecords": [
+        70998
+      ],
+      "clipLengthNominalM": 5736.233,
+      "centreWgs84": [
+        -63.1567257,
+        46.415443
+      ],
+      "drySideStockAltitudeM": [
+        0.015,
+        5.453,
+        10.397
+      ]
+    },
+    {
+      "class": "sedimentary rocks",
+      "pieces": 324,
+      "sourceRecords": [
+        75020
+      ],
+      "clipLengthNominalM": 5641.63,
+      "centreWgs84": [
+        -62.9088275,
+        46.099092
+      ],
+      "drySideStockAltitudeM": [
+        0.292,
+        12.315,
+        35.01
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 334,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 5504.987,
+      "centreWgs84": [
+        -62.6740949,
+        45.9605191
+      ],
+      "drySideStockAltitudeM": [
+        0.527,
+        5.563,
+        14.014
+      ]
+    },
+    {
+      "class": "Thick and continuous till",
+      "pieces": 320,
+      "sourceRecords": [
+        76706
+      ],
+      "clipLengthNominalM": 5490.62,
+      "centreWgs84": [
+        -63.1463476,
+        46.238267
+      ],
+      "drySideStockAltitudeM": [
+        1,
+        3.719,
+        7.865
+      ]
+    }
+  ]
+}

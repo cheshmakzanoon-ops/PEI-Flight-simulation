@@ -52,3 +52,13 @@ Cavendish test, parts of the historical line differed from the coarse
 stock signed trace by more than 170 m in either direction. In the other
 two test boxes the stock distance extrema were within 12 m. Neither
 agreement nor discrepancy is a new shoreline or a measure of erosion.
+
+## Whole-island source screen
+
+The same exact component can be streamed with `--province`. This uses
+the entire simulator atlas rectangle first, including neighboring coasts.
+The [province alignment screen](../../../data/cancoast-atlas-screen/)
+requires opposing stock wet/dry samples and support from the original
+PEI elevation mask before retaining a historical reach. It leaves the
+three previously published local extracts byte-identical and does not
+automatically tint any shoreline.

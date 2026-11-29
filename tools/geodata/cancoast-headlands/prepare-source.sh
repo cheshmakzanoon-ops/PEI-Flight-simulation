@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
-if [ "$#" != 1 ]; then echo "Usage: bash prepare-source.sh <new scratch directory>" >&2; exit 64; fi
+if [ "$#" -lt 1 ] || [ "$#" -gt 2 ] || { [ "$#" -eq 2 ] && [ "$2" != "--province" ]; }; then
+  echo "Usage: bash prepare-source.sh <new scratch directory> [--province]" >&2
+  exit 64
+fi
+mode=${2-}
 tools=$(cd "$(dirname -- "$0")" && pwd -P)
 mkdir -- "$1"
 cd -- "$1"
@@ -19,4 +23,8 @@ curl -fsS --max-time 45 --max-filesize 65536 -D zip-tail.headers -r '2420351342-
 grep -iq '^content-range: bytes 2420351342-2420416877/2420416878' zip-tail.headers
 grep -iq '^etag: "0x8DB570AB981AF92"' zip-tail.headers
 python3 "$tools/selective_cancoast.py"
-python3 "$tools/three-headlands.py"
+if [ -n "$mode" ]; then
+  python3 "$tools/three-headlands.py" "$mode"
+else
+  python3 "$tools/three-headlands.py"
+fi

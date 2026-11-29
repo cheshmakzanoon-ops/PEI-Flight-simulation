@@ -1,0 +1,16 @@
+{
+  "scope": "Province-wide historical shoreline material alignment screen, not current geology, shoreline redraw, licensing of imagery, or an installed game feature.",
+  "source": "Natural Resources Canada CanCoast Coastal Materials 2.0; exact archived component and accompanying projection/records",
+  "geographicBounds": [-64.47, 45.94, -61.93, 47.10],
+  "sampling": {
+    "pieceMaximumLengthGameM": 20,
+    "maxAbsoluteStockCenterDistanceM": 28,
+    "normalOffsetsGameM": [-55, 55],
+    "minimumAbsoluteSignedOppositeSideM": 9,
+    "landSideNeedsFinitePositiveProjectedPEIHeight": true,
+    "waterSideCannotHaveAnyBasePEIHeight": true,
+    "continuityNoGapsLargerThanM": 1.2,
+    "minimumConnectedCandidateLengthM": 300
+  },
+  "antiMisuse": "Use source textual classes without deriving shoreline locations or shading occupied land. Require native closure, independent exposed-surface geometry & dated references before any player material/collision change."
+}
