@@ -1,0 +1,14 @@
+{
+  "check": "Separate mathematical support, not a renderer result",
+  "halfMaximumGridFootprint": ".10",
+  "minimumDistanceToPassiveCellBoundaryByRole": {
+    "glass": "0.17",
+    "reveal": "0.145",
+    "sill": "0.135",
+    "mullion": "0.2"
+  },
+  "exactAxisRoleSamples": 16160,
+  "gainAt14": "1",
+  "gainAt20": "0",
+  "gainNonincreasing": true
+}

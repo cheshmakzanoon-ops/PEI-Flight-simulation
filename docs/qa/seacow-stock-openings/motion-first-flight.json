@@ -1,0 +1,397 @@
+{
+  "rawReceiptSHA256": "73cf4f412b96e84893e3c5aa4957dcebe5706eb16848815be5c613d15864992d",
+  "plannedFrames": 16,
+  "completedFrames": 11,
+  "actualContinuousAdmission": false,
+  "stableOriginalCellIDs": [],
+  "partialMakesNoPromotion": true,
+  "captures": [
+    {
+      "time": 14.044444444444398,
+      "changed": 0,
+      "supportCount": 41,
+      "strictFullCoverageCount": 21,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        4
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 239944,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          11,
+          16,
+          26,
+          27
+        ]
+      ]
+    },
+    {
+      "time": 14.666666666666618,
+      "changed": 0,
+      "supportCount": 0,
+      "strictFullCoverageCount": 0,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        0
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 239944,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "time": 15.21111111111106,
+      "changed": 0,
+      "supportCount": 59,
+      "strictFullCoverageCount": 30,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        9
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 239944,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          12,
+          16,
+          17,
+          19,
+          26,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "time": 15.888888888888836,
+      "changed": 0,
+      "supportCount": 69,
+      "strictFullCoverageCount": 26,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        6
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 239944,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          11,
+          27,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "time": 16.411111111111122,
+      "changed": 0,
+      "supportCount": 82,
+      "strictFullCoverageCount": 39,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        8
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 241196,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          11,
+          16,
+          21,
+          26,
+          27,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "time": 17.011111111111216,
+      "changed": 0,
+      "supportCount": 92,
+      "strictFullCoverageCount": 62,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        12
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 241368,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          11,
+          12,
+          16,
+          17,
+          21,
+          26,
+          27,
+          28,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "time": 17.61111111111131,
+      "changed": 0,
+      "supportCount": 101,
+      "strictFullCoverageCount": 59,
+      "nontrivialCohortCountByBand": [
+        0,
+        0,
+        11
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 241368,
+      "qualifiedChartCellsByBand": [
+        [],
+        [],
+        [
+          11,
+          12,
+          16,
+          17,
+          26,
+          27,
+          49,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "time": 18.211111111111403,
+      "changed": 54,
+      "supportCount": 125,
+      "strictFullCoverageCount": 76,
+      "nontrivialCohortCountByBand": [
+        0,
+        8,
+        6
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 241368,
+      "qualifiedChartCellsByBand": [
+        [],
+        [
+          26,
+          27,
+          28,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        [
+          11,
+          12,
+          16,
+          17,
+          21,
+          47
+        ]
+      ]
+    },
+    {
+      "time": 18.811111111111497,
+      "changed": 110,
+      "supportCount": 143,
+      "strictFullCoverageCount": 95,
+      "nontrivialCohortCountByBand": [
+        0,
+        10,
+        4
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 241368,
+      "qualifiedChartCellsByBand": [
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          28,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        [
+          11,
+          12,
+          21,
+          49
+        ]
+      ]
+    },
+    {
+      "time": 19.41111111111159,
+      "changed": 118,
+      "supportCount": 160,
+      "strictFullCoverageCount": 109,
+      "nontrivialCohortCountByBand": [
+        0,
+        11,
+        5
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 222,
+      "triangles": 242904,
+      "qualifiedChartCellsByBand": [
+        [],
+        [
+          16,
+          17,
+          19,
+          26,
+          27,
+          28,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        [
+          11,
+          12,
+          21,
+          47,
+          49
+        ]
+      ]
+    },
+    {
+      "time": 20.011111111111685,
+      "changed": 143,
+      "supportCount": 193,
+      "strictFullCoverageCount": 125,
+      "nontrivialCohortCountByBand": [
+        0,
+        10,
+        5
+      ],
+      "outside": 0,
+      "mixedKeptChanged": 0,
+      "fullKeptChanged": 0,
+      "qualifiedDarkCount": 0,
+      "insideStockBranchChanges": 0,
+      "completeBranchMismatch": 0,
+      "calls": 218,
+      "triangles": 240434,
+      "qualifiedChartCellsByBand": [
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          28,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        [
+          11,
+          12,
+          21,
+          47,
+          49
+        ]
+      ]
+    }
+  ]
+}

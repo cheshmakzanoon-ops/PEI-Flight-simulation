@@ -35,3 +35,18 @@ still need checks before touching the shipped renderer.
 
 [Download the lossless test capsule](native.zip) or follow the
 [detached replay instructions](../../../tools/qa/seacow-stock-openings/).
+
+## Motion gate: initial flight stayed incomplete
+
+A separate [fixed sixteen-frame motion test](../../../tools/qa/seacow-stock-openings/motion/)
+checks the same original panes as camera distance changes. Its first flight
+recorded [eleven actual frames](motion-first-flight.json) up to 20.0111
+simulation seconds before the wall limit stopped it. Native optical checks
+found no change on distant-window samples, 54 affected pixels at 18.2111 seconds,
+and 143 at 20.0111 seconds. This includes the first fade samples without
+darkening, outside changes or lost intact-window controls. It does **not**
+include the full-gain sequence and does not approve a default change.
+
+The [independent aperture calculation](motion-aperture-support.json) confirms
+that any footprint narrower than the fade cutoff stays isolated from a
+neighboring window cell. It is a mathematical control, not a moving render.
