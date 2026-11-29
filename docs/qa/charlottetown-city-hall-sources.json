@@ -1,0 +1,33 @@
+{
+  "scope": "Source links, record IDs and survey range metadata only. No photographs, derivative plates, raw point cells or vectors are included.",
+  "productReference": "4ef37efe5f89035c07df2913d499f5c708901e5e",
+  "identifiedParcelPID": "343566",
+  "buildingAtlasTile": "q12000113",
+  "ordinal": 108,
+  "provinceBuildingServiceItemId": "4d13aa3be0524e2fa478894e7aefbcd1",
+  "provinceBuildingsLayer": "https://gis.princeedwardisland.ca/server/rest/services/GeoLincData/Building_Footprints_2026/MapServer/0",
+  "provinceParcelsLayer": "https://gis.princeedwardisland.ca/server/rest/services/property_parcels/MapServer/0",
+  "pointCloudNameGridCRS": "EPSG:2954",
+  "croppedPointCoordinatesCRS": "EPSG:2961",
+  "probeObjects": {
+    "389000_687000": {
+      "source": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_389000_687000.copc.laz",
+      "wholeSize": 54461435,
+      "etag": "457b29a4ccfbcf153398440d131f1bdc-7",
+      "rawROIRecords": 19485,
+      "readBytes": 3474427
+    },
+    "390000_687000": {
+      "source": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_390000_687000.copc.laz",
+      "wholeSize": 49770045,
+      "etag": "c17d479236802bc5de76f7292e0e380d-6",
+      "rawROIRecords": 21742,
+      "readBytes": 2977341
+    }
+  },
+  "copcAcquisitionLayer": "2020, single contributing source ID 26975; full object hashes not claimed in scout",
+  "copcRegionalRecord": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/PEI-Prince_Edward_Island_2020-1m",
+  "launchAuthority": "HOLD; not a product diff or full-shape source acquisition",
+  "publishedLayerObject": 141180,
+  "readMethod": "ETag-validated range reads (not full-object hashes). The manifest records inputs for a future independent replay."
+}
