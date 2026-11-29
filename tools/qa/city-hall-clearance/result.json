@@ -1,0 +1,73 @@
+{
+  "scope": "Offline stock-source geometry, not a current curb survey or a tower foundation. Standard mapped caps are checked under the base verified land mask.",
+  "sceneGeometrySourceSHA256": {
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "walk": "e2dce7c86c4b5cd45ea45fb92ed89c2ae504306e4349e1291e627a669630e384",
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "compactUpperCellsSHA256": "422f502954aa10a87059d73369c043dcf5d867c90c0f1fb207598a5dd7067750",
+  "checkedSourceTriangleCounts": {
+    "road": 57,
+    "sidewalkTop": 195
+  },
+  "controlCases": [
+    {
+      "controlExpansionM": 0,
+      "roadDistanceM": 8.48632300840849,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 0.7138448478729515
+    },
+    {
+      "controlExpansionM": 0.25,
+      "roadDistanceM": 8.236476488451384,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 1.6973344269445858
+    },
+    {
+      "controlExpansionM": 0.5,
+      "roadDistanceM": 7.98662996849295,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 3.341696865556573
+    },
+    {
+      "controlExpansionM": 0.75,
+      "roadDistanceM": 7.736783448535842,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 5.253617090558134
+    },
+    {
+      "controlExpansionM": 1.0,
+      "roadDistanceM": 7.4869369285762515,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 6.9489092996975925
+    },
+    {
+      "controlExpansionM": 1.5,
+      "roadDistanceM": 6.98724388866071,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 9.788996426521479
+    },
+    {
+      "controlExpansionM": 2.0,
+      "roadDistanceM": 6.487550848746496,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 10.911428291430417
+    },
+    {
+      "controlExpansionM": 3.0,
+      "roadDistanceM": 5.488164768914257,
+      "roadOverlapM2": 0.0,
+      "mappedWalkDistanceM": 0.0,
+      "mappedWalkOverlapM2": 13.062800061055336
+    }
+  ],
+  "decision": "A whole tower or ground extrusion stays held. Require separately registered ground walls and independent sidewalk clearance."
+}

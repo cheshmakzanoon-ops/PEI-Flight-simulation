@@ -19,6 +19,15 @@ The publicly posted [November 2021 roof tender](https://cdnsm5-hosted.civiclive.
 
 A [source manifest](charlottetown-city-hall-sources.json) records the site IDs and the two public survey objects. No unlicensed imagery or plans are included.
 
+## Street clearance is a separate gate
+
+The upper support is **8.49 m** from the nearest original road mesh, but
+its downward projection already overlaps **0.714 m²** of the mapped sidewalk.
+A 0.50 m margin would overlap **3.342 m²**. A roof can legitimately overhang a
+walk; these numbers rule out using that projection for a wall or plinth, not
+the tower itself. The scene stays unchanged until a separate wall line and
+sidewalk clearance can be established. [Repeat the stock triangle check](../../tools/qa/city-hall-clearance/README.md).
+
 ## Pre-register these gates before making a playable variant
 
 1. **New tower support is its own authority.** Admit only the separately measured tower base/belfry footprint intersecting its exact, selected legal-site support, with verified street width, curb/sidewalk clearance and any visible connection to the existing body. A footprint inferred from high roof returns alone is not a ground footprint. Prelock corners and wall bearing lines from openly licensed survey/ortho plus independent exterior observations. If the shape needs unsupported overhangs, has no authenticated foundation, touches a protected street owner, or moves a second AEB row, keep it detached. Do not infer rights from a public map disclaimer or redraw the 136 m² old-only and 253 m² current-only outlines wholesale.
