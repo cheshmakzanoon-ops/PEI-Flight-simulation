@@ -1,0 +1,959 @@
+{
+  "source": {
+    "base": "3415afe6282946438b15b6c55ad16d3b4bce1a00",
+    "opaqueSHA": "caea29f6bd43c16f63d0b95a0b09edfa62ef21c6a35d1fe31aef637dc74ab52b",
+    "backgroundSHA": "c280fad4bcad33e2fe833e3a4034e49710d1b4cf6066ae2611f314207128a29b",
+    "bodyPinsSHA": "281083ae447c2c65275c6abad04ca97df51b4c03a451c4f82baf585f85b636e3",
+    "route": {
+      "id": "qa-borden-arc-harbour",
+      "name": "Borden local flight regression",
+      "region": "QA",
+      "lat": 46.24841398837631,
+      "lon": -63.705187795575,
+      "heading": 344,
+      "height": 51,
+      "note": "Temporary replay seed. Not a navigation route."
+    },
+    "viewport": [
+      840,
+      540
+    ]
+  },
+  "native": [
+    {
+      "rejected": [
+        {
+          "why": "resident canopy geometry / buffers / extent",
+          "geometry": "InstancedBufferGeometry",
+          "name": "Mixed woodland canopies",
+          "material": "",
+          "type": "ShaderMaterial",
+          "id": 566,
+          "count": 4,
+          "tile": null,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "uniformsSame": true,
+          "atmosphericLabGain": null,
+          "hasOrtho": false,
+          "orthoGain": null,
+          "shaderMemo": {
+            "accepted": true,
+            "resolvedSHA": "36a7d6dcc88136f600300e5918499f3047ad607815e9781fcbb4925a0ad16409"
+          },
+          "nativeMemo": {
+            "valid": true,
+            "definitions": true,
+            "template": true
+          },
+          "depth": {
+            "write": true,
+            "test": true,
+            "func": 3,
+            "transparent": false,
+            "visible": true
+          },
+          "defines": "",
+          "shaderBodySHA256": "36a7d6dcc88136f600300e5918499f3047ad607815e9781fcbb4925a0ad16409",
+          "vertexPrefixSHA256": "79db48693a35f8dd1f69cd9201012b1e9c02577a8557369c74c85ea0990dce27",
+          "fragmentPrefixSHA256": "e783cba8f4e2f9f2a2c3109dae79300990b1c30659fbfaf6398aecd53ce360f0",
+          "linkedVertexSHA256": "2257efbf67bcd9ec7741695d013559a7ddf1bb719ca852cad5c5c96c7ba9b653",
+          "linkedFragmentSHA256": "7601f40db88c1124c633fa712a9511809cf30da5aa215c943e8e03dd344ad55a",
+          "sourcePinned": true,
+          "prefixPinned": true
+        }
+      ],
+      "custody": {
+        "earlier": false,
+        "land": 1,
+        "water": 1,
+        "shore": 1,
+        "skies": 1,
+        "pointOwners": 1,
+        "pointExpected": true,
+        "scope": [
+          -0.22169782066768584,
+          -0.43770669288594516,
+          0.10828450936101551,
+          -0.21550175830275325
+        ]
+      },
+      "late": null,
+      "geometry": {
+        "authority": {
+          "box": [
+            -38866.87246486079,
+            27761.663306623333,
+            -38819.270661474555,
+            27809.070239400728
+          ],
+          "oldChordErrorM": 10.010938255977276,
+          "boundedCurveErrorM": 0.05245366039196199,
+          "arcBaseSegments": 25,
+          "drawTriangles": 58,
+          "knotGroundMin": 4.478680288452635,
+          "knotGroundMax": 5.740308529016177,
+          "maxSlopePerAxis": 0.12688041717689258,
+          "relativeSeatOverlapM": 0.015
+        },
+        "centreCount": 113,
+        "stockGroundTriangleCount": 8,
+        "stockArcTriangleCount": 58
+      },
+      "stages": [
+        {
+          "name": "point frame exists",
+          "ok": true
+        },
+        {
+          "name": "point renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "point geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "point persistent original source",
+          "ok": true
+        },
+        {
+          "name": "point in-view",
+          "ok": true
+        },
+        {
+          "name": "point exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "point earlier opaque custody",
+          "ok": false
+        },
+        {
+          "name": "arc frame exists",
+          "ok": true
+        },
+        {
+          "name": "arc renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "arc geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "arc persistent original source",
+          "ok": true
+        },
+        {
+          "name": "arc in-view",
+          "ok": true
+        },
+        {
+          "name": "arc exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "arc expects completed point pass",
+          "ok": false
+        }
+      ],
+      "trueFlight": true,
+      "armed": true,
+      "before": [
+        238,
+        270578,
+        0
+      ],
+      "after": [
+        238,
+        270578,
+        0
+      ],
+      "exactRestore": true,
+      "sameRGB": true,
+      "view": "Chase",
+      "x": -38783.531889699734,
+      "y": 50.981108908553516,
+      "z": 27950.578530945546,
+      "heading": 6.003932626860493,
+      "eye": [
+        -38777.76395329134,
+        55.16792138416504,
+        27971.267695601648
+      ],
+      "time": 0.3222222222222222,
+      "renderer": "187",
+      "msaa": 4,
+      "gl": 0,
+      "air": 1,
+      "detail": null,
+      "ordinaryTravelM": 16.489361952207606,
+      "ordinaryAerial": true,
+      "band": 12
+    },
+    {
+      "rejected": [],
+      "custody": {
+        "earlier": true,
+        "land": 1,
+        "water": 1,
+        "shore": 1,
+        "skies": 1,
+        "pointOwners": 1,
+        "pointExpected": true,
+        "scope": [
+          -0.26796119606935975,
+          -0.5648514814687831,
+          0.11663678181243964,
+          -0.28050921600492695
+        ]
+      },
+      "late": {
+        "ok": false,
+        "reason": "unregistered later colour or stale GPU words",
+        "objectName": "Survey propeller \u2022 shutter sweep",
+        "n": 2
+      },
+      "geometry": {
+        "authority": {
+          "box": [
+            -38866.87246486079,
+            27761.663306623333,
+            -38819.270661474555,
+            27809.070239400728
+          ],
+          "oldChordErrorM": 10.010938255977276,
+          "boundedCurveErrorM": 0.05245366039196199,
+          "arcBaseSegments": 25,
+          "drawTriangles": 58,
+          "knotGroundMin": 4.478680288452635,
+          "knotGroundMax": 5.740308529016177,
+          "maxSlopePerAxis": 0.12688041717689258,
+          "relativeSeatOverlapM": 0.015
+        },
+        "centreCount": 152,
+        "stockGroundTriangleCount": 8,
+        "stockArcTriangleCount": 58
+      },
+      "stages": [
+        {
+          "name": "point frame exists",
+          "ok": true
+        },
+        {
+          "name": "point renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "point geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "point persistent original source",
+          "ok": true
+        },
+        {
+          "name": "point in-view",
+          "ok": true
+        },
+        {
+          "name": "point exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "point earlier opaque custody",
+          "ok": true
+        },
+        {
+          "name": "point later colour custody",
+          "ok": false
+        },
+        {
+          "name": "arc frame exists",
+          "ok": true
+        },
+        {
+          "name": "arc renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "arc geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "arc persistent original source",
+          "ok": true
+        },
+        {
+          "name": "arc in-view",
+          "ok": true
+        },
+        {
+          "name": "arc exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "arc expects completed point pass",
+          "ok": false
+        }
+      ],
+      "trueFlight": true,
+      "armed": true,
+      "before": [
+        238,
+        270578,
+        0
+      ],
+      "after": [
+        238,
+        270578,
+        0
+      ],
+      "exactRestore": true,
+      "sameRGB": true,
+      "view": "Chase",
+      "x": -38790.579270036826,
+      "y": 51.141261002403716,
+      "z": 27922.44494541555,
+      "heading": 6.003932626860493,
+      "eye": [
+        -38784.42476483995,
+        55.30262365402704,
+        27944.67720933415
+      ],
+      "time": 0.8888888888888877,
+      "renderer": "187",
+      "msaa": 4,
+      "gl": 0,
+      "air": 1,
+      "detail": null,
+      "ordinaryTravelM": 45.49219292405415,
+      "ordinaryAerial": true,
+      "band": 45
+    },
+    {
+      "rejected": [],
+      "custody": {
+        "earlier": true,
+        "land": 1,
+        "water": 1,
+        "shore": 1,
+        "skies": 1,
+        "pointOwners": 1,
+        "pointExpected": true,
+        "scope": [
+          -0.4992662072069219,
+          -1.2334589059910095,
+          0.1552276428250359,
+          -0.5394516234033718
+        ]
+      },
+      "late": {
+        "ok": true,
+        "reason": "all eligible later colour bounds disjoint",
+        "n": 2,
+        "canopySlots": 99,
+        "canopyFast": 99
+      },
+      "geometry": {
+        "authority": {
+          "box": [
+            -38866.87246486079,
+            27761.663306623333,
+            -38819.270661474555,
+            27809.070239400728
+          ],
+          "oldChordErrorM": 10.010938255977276,
+          "boundedCurveErrorM": 0.05245366039196199,
+          "arcBaseSegments": 25,
+          "drawTriangles": 58,
+          "knotGroundMin": 4.478680288452635,
+          "knotGroundMax": 5.740308529016177,
+          "maxSlopePerAxis": 0.12688041717689258,
+          "relativeSeatOverlapM": 0.015
+        },
+        "centreCount": 309,
+        "stockGroundTriangleCount": 8,
+        "stockArcTriangleCount": 58
+      },
+      "stages": [
+        {
+          "name": "point frame exists",
+          "ok": true
+        },
+        {
+          "name": "point renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "point geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "point persistent original source",
+          "ok": true
+        },
+        {
+          "name": "point in-view",
+          "ok": true
+        },
+        {
+          "name": "point exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "point earlier opaque custody",
+          "ok": true
+        },
+        {
+          "name": "point later colour custody",
+          "ok": true
+        },
+        {
+          "name": "arc frame exists",
+          "ok": true
+        },
+        {
+          "name": "arc renderer/owner/frame",
+          "ok": true
+        },
+        {
+          "name": "arc geometry ownership",
+          "ok": true
+        },
+        {
+          "name": "arc persistent original source",
+          "ok": true
+        },
+        {
+          "name": "arc in-view",
+          "ok": true
+        },
+        {
+          "name": "arc exact camera matrices",
+          "ok": true
+        },
+        {
+          "name": "arc expects completed point pass",
+          "ok": true
+        }
+      ],
+      "trueFlight": true,
+      "armed": true,
+      "before": [
+        237,
+        267277,
+        0
+      ],
+      "after": [
+        239,
+        267335,
+        309
+      ],
+      "exactRestore": true,
+      "sameRGB": false,
+      "view": "Chase",
+      "x": -38806.611302654404,
+      "y": 51.62229732346314,
+      "z": 27858.44542392951,
+      "heading": 6.003932626860493,
+      "eye": [
+        -38800.739480086355,
+        55.78404051004965,
+        27879.54907793288
+      ],
+      "time": 2.1777777777777723,
+      "renderer": "187",
+      "msaa": 4,
+      "gl": 0,
+      "air": 1,
+      "detail": {
+        "denied": {
+          "rejected": [
+            {
+              "why": "explicit QA denial of exact recorded body",
+              "geometry": "PlaneGeometry",
+              "name": "",
+              "material": "",
+              "type": "ShaderMaterial",
+              "id": 371,
+              "count": 81,
+              "tile": [
+                6,
+                10
+              ],
+              "position": [
+                -57883.79291766177,
+                0,
+                -5153.832064952882
+              ],
+              "uniformsSame": true,
+              "atmosphericLabGain": 1,
+              "hasOrtho": true,
+              "orthoGain": 0,
+              "shaderMemo": {
+                "accepted": true,
+                "resolvedSHA": "36a7637687409f31d19dbecb9acc0648def9d77af972fcf0c6d34f9800de35f8"
+              },
+              "nativeMemo": {
+                "valid": true,
+                "definitions": true,
+                "template": true
+              },
+              "depth": {
+                "write": true,
+                "test": true,
+                "func": 3,
+                "transparent": false,
+                "visible": true
+              },
+              "defines": "",
+              "shaderBodySHA256": "36a7637687409f31d19dbecb9acc0648def9d77af972fcf0c6d34f9800de35f8",
+              "vertexPrefixSHA256": "1fd12f6518b84b0473ccfbd3e6fafa42ac1c00647f82cbb31068cf24bb9ca913",
+              "fragmentPrefixSHA256": "266cca88b51201adf5059bd73b963b6916da73bc579da5306bb5efa0644340f1",
+              "linkedVertexSHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+              "linkedFragmentSHA256": "e3708cfb8fd99015e271dd8f71ba3a2a8c292caf2ded6e98a1622908e6e9bc71",
+              "sourcePinned": true,
+              "prefixPinned": true
+            },
+            {
+              "why": "explicit QA denial of exact recorded body",
+              "geometry": "PlaneGeometry",
+              "name": "",
+              "material": "",
+              "type": "ShaderMaterial",
+              "id": 380,
+              "count": 81,
+              "tile": [
+                6,
+                11
+              ],
+              "position": [
+                -57883.79291766177,
+                0,
+                707.3887147975192
+              ],
+              "uniformsSame": true,
+              "atmosphericLabGain": 1,
+              "hasOrtho": true,
+              "orthoGain": 0,
+              "shaderMemo": {
+                "accepted": true,
+                "resolvedSHA": "36a7637687409f31d19dbecb9acc0648def9d77af972fcf0c6d34f9800de35f8"
+              },
+              "nativeMemo": {
+                "valid": true,
+                "definitions": true,
+                "template": true
+              },
+              "depth": {
+                "write": true,
+                "test": true,
+                "func": 3,
+                "transparent": false,
+                "visible": true
+              },
+              "defines": "",
+              "shaderBodySHA256": "36a7637687409f31d19dbecb9acc0648def9d77af972fcf0c6d34f9800de35f8",
+              "vertexPrefixSHA256": "1fd12f6518b84b0473ccfbd3e6fafa42ac1c00647f82cbb31068cf24bb9ca913",
+              "fragmentPrefixSHA256": "266cca88b51201adf5059bd73b963b6916da73bc579da5306bb5efa0644340f1",
+              "linkedVertexSHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+              "linkedFragmentSHA256": "e3708cfb8fd99015e271dd8f71ba3a2a8c292caf2ded6e98a1622908e6e9bc71",
+              "sourcePinned": true,
+              "prefixPinned": true
+            },
+            {
+              "why": "explicit QA denial of exact recorded body",
+              "geometry": "PlaneGeometry",
+              "name": "",
+              "material": "",
+              "type": "ShaderMaterial",
+              "id": 430,
+              "count": 81,
+              "tile": [
+                9,
+                13
+              ],
+              "position": [
+                -39604.700417347434,
+                0,
+                12429.830274298314
+              ],
+              "uniformsSame": true,
+              "atmosphericLabGain": 1,
+              "hasOrtho": true,
+              "orthoGain": 0,
+              "shaderMemo": {
+                "accepted": true,
+                "resolvedSHA": "a9f11d483349659ed8efcb5377ecba70bab832b9408a5ddf7aac0d6161bc6029"
+              },
+              "nativeMemo": {
+                "valid": true,
+                "definitions": true,
+                "template": true
+              },
+              "depth": {
+                "write": true,
+                "test": true,
+                "func": 3,
+                "transparent": false,
+                "visible": true
+              },
+              "defines": "",
+              "shaderBodySHA256": "a9f11d483349659ed8efcb5377ecba70bab832b9408a5ddf7aac0d6161bc6029",
+              "vertexPrefixSHA256": "1fd12f6518b84b0473ccfbd3e6fafa42ac1c00647f82cbb31068cf24bb9ca913",
+              "fragmentPrefixSHA256": "266cca88b51201adf5059bd73b963b6916da73bc579da5306bb5efa0644340f1",
+              "linkedVertexSHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+              "linkedFragmentSHA256": "7202d2afd94298f975f50bda1dbca85b1b3e793febfb5548a90371226e993f04",
+              "sourcePinned": true,
+              "prefixPinned": true
+            },
+            {
+              "why": "explicit QA denial of exact recorded body",
+              "geometry": "PlaneGeometry",
+              "name": "",
+              "material": "",
+              "type": "ShaderMaterial",
+              "id": 599,
+              "count": 3249,
+              "tile": [
+                9,
+                14
+              ],
+              "position": [
+                -39604.700417347434,
+                0,
+                18291.05105404871
+              ],
+              "uniformsSame": true,
+              "atmosphericLabGain": 1,
+              "hasOrtho": true,
+              "orthoGain": 0,
+              "shaderMemo": {
+                "accepted": true,
+                "resolvedSHA": "a9f11d483349659ed8efcb5377ecba70bab832b9408a5ddf7aac0d6161bc6029"
+              },
+              "nativeMemo": {
+                "valid": true,
+                "definitions": true,
+                "template": true
+              },
+              "depth": {
+                "write": true,
+                "test": true,
+                "func": 3,
+                "transparent": false,
+                "visible": true
+              },
+              "defines": "",
+              "shaderBodySHA256": "a9f11d483349659ed8efcb5377ecba70bab832b9408a5ddf7aac0d6161bc6029",
+              "vertexPrefixSHA256": "1fd12f6518b84b0473ccfbd3e6fafa42ac1c00647f82cbb31068cf24bb9ca913",
+              "fragmentPrefixSHA256": "266cca88b51201adf5059bd73b963b6916da73bc579da5306bb5efa0644340f1",
+              "linkedVertexSHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+              "linkedFragmentSHA256": "7202d2afd94298f975f50bda1dbca85b1b3e793febfb5548a90371226e993f04",
+              "sourcePinned": true,
+              "prefixPinned": true
+            }
+          ],
+          "custody": {
+            "earlier": false,
+            "land": 1,
+            "water": 1,
+            "shore": 1,
+            "skies": 1,
+            "pointOwners": 1,
+            "pointExpected": true,
+            "scope": [
+              -0.4992662072069219,
+              -1.2334589059910095,
+              0.1552276428250359,
+              -0.5394516234033718
+            ]
+          },
+          "late": null,
+          "geometry": {
+            "authority": {
+              "box": [
+                -38866.87246486079,
+                27761.663306623333,
+                -38819.270661474555,
+                27809.070239400728
+              ],
+              "oldChordErrorM": 10.010938255977276,
+              "boundedCurveErrorM": 0.05245366039196199,
+              "arcBaseSegments": 25,
+              "drawTriangles": 58,
+              "knotGroundMin": 4.478680288452635,
+              "knotGroundMax": 5.740308529016177,
+              "maxSlopePerAxis": 0.12688041717689258,
+              "relativeSeatOverlapM": 0.015
+            },
+            "centreCount": 309,
+            "stockGroundTriangleCount": 8,
+            "stockArcTriangleCount": 58
+          },
+          "stages": [
+            {
+              "name": "point frame exists",
+              "ok": true
+            },
+            {
+              "name": "point renderer/owner/frame",
+              "ok": true
+            },
+            {
+              "name": "point geometry ownership",
+              "ok": true
+            },
+            {
+              "name": "point persistent original source",
+              "ok": true
+            },
+            {
+              "name": "point in-view",
+              "ok": true
+            },
+            {
+              "name": "point exact camera matrices",
+              "ok": true
+            },
+            {
+              "name": "point earlier opaque custody",
+              "ok": false
+            },
+            {
+              "name": "arc frame exists",
+              "ok": true
+            },
+            {
+              "name": "arc renderer/owner/frame",
+              "ok": true
+            },
+            {
+              "name": "arc geometry ownership",
+              "ok": true
+            },
+            {
+              "name": "arc persistent original source",
+              "ok": true
+            },
+            {
+              "name": "arc in-view",
+              "ok": true
+            },
+            {
+              "name": "arc exact camera matrices",
+              "ok": true
+            },
+            {
+              "name": "arc expects completed point pass",
+              "ok": false
+            }
+          ]
+        },
+        "countsDenied": [
+          237,
+          267277,
+          0
+        ],
+        "deniedSameAsStock": true,
+        "repairRestoreExact": true,
+        "changed": 877,
+        "outside": 0,
+        "alpha": 0,
+        "addedSky": 0,
+        "cleared": 875,
+        "foreign": {
+          "exercised": true,
+          "sameWithRepair": true,
+          "sameCounts": true,
+          "trace": {
+            "rejected": [],
+            "custody": {
+              "earlier": true,
+              "land": 1,
+              "water": 1,
+              "shore": 1,
+              "skies": 1,
+              "pointOwners": 1,
+              "pointExpected": true,
+              "scope": [
+                -0.4992662072069219,
+                -1.2334589059910095,
+                0.1552276428250359,
+                -0.5394516234033718
+              ]
+            },
+            "late": {
+              "ok": false,
+              "reason": "unregistered later colour or stale GPU words",
+              "objectName": "QA genuine translucent foreground",
+              "n": 3
+            },
+            "geometry": {
+              "authority": {
+                "box": [
+                  -38866.87246486079,
+                  27761.663306623333,
+                  -38819.270661474555,
+                  27809.070239400728
+                ],
+                "oldChordErrorM": 10.010938255977276,
+                "boundedCurveErrorM": 0.05245366039196199,
+                "arcBaseSegments": 25,
+                "drawTriangles": 58,
+                "knotGroundMin": 4.478680288452635,
+                "knotGroundMax": 5.740308529016177,
+                "maxSlopePerAxis": 0.12688041717689258,
+                "relativeSeatOverlapM": 0.015
+              },
+              "centreCount": 309,
+              "stockGroundTriangleCount": 8,
+              "stockArcTriangleCount": 58
+            },
+            "stages": [
+              {
+                "name": "point frame exists",
+                "ok": true
+              },
+              {
+                "name": "point renderer/owner/frame",
+                "ok": true
+              },
+              {
+                "name": "point geometry ownership",
+                "ok": true
+              },
+              {
+                "name": "point persistent original source",
+                "ok": true
+              },
+              {
+                "name": "point in-view",
+                "ok": true
+              },
+              {
+                "name": "point exact camera matrices",
+                "ok": true
+              },
+              {
+                "name": "point earlier opaque custody",
+                "ok": true
+              },
+              {
+                "name": "point later colour custody",
+                "ok": false
+              },
+              {
+                "name": "arc frame exists",
+                "ok": true
+              },
+              {
+                "name": "arc renderer/owner/frame",
+                "ok": true
+              },
+              {
+                "name": "arc geometry ownership",
+                "ok": true
+              },
+              {
+                "name": "arc persistent original source",
+                "ok": true
+              },
+              {
+                "name": "arc in-view",
+                "ok": true
+              },
+              {
+                "name": "arc exact camera matrices",
+                "ok": true
+              },
+              {
+                "name": "arc expects completed point pass",
+                "ok": false
+              }
+            ]
+          }
+        },
+        "finalStockExact": true
+      },
+      "ordinaryTravelM": 111.46919513096493,
+      "ordinaryAerial": true,
+      "band": 110,
+      "images": {
+        "stock": {
+          "file": "110-stock.png",
+          "sha256": "cd64d55f0b2459830fe48766f081e636b4516578e91a22c00ad918b6c58cc37d"
+        },
+        "repair": {
+          "file": "110-repair.png",
+          "sha256": "1ab9210b4b2cb29f4d293623ecd3054421ca0131e585dce8dcb12ecf34dc7f1f"
+        },
+        "restore": {
+          "file": "110-restore.png",
+          "sha256": "cd64d55f0b2459830fe48766f081e636b4516578e91a22c00ad918b6c58cc37d"
+        },
+        "denied": {
+          "file": "110-denied.png",
+          "sha256": "cd64d55f0b2459830fe48766f081e636b4516578e91a22c00ad918b6c58cc37d"
+        },
+        "repairRestore": {
+          "file": "110-repairRestore.png",
+          "sha256": "1ab9210b4b2cb29f4d293623ecd3054421ca0131e585dce8dcb12ecf34dc7f1f"
+        },
+        "oldSky": {
+          "file": "110-oldSky.png",
+          "sha256": "dfb2b5aee788e3e1d54ca314de441e70db2dc04f645db6b6431761cd11ae8447"
+        },
+        "newSky": {
+          "file": "110-newSky.png",
+          "sha256": "5c861afe015b80ba2b78ed3009b7fe13b38e0840e3ac92e0a5b15cee57ca8db5"
+        },
+        "foreignStock": {
+          "file": "110-foreignStock.png",
+          "sha256": "9eca56e724986403b6210146d11e71c9b72eb2aca662928929e24c4cb52792b3"
+        },
+        "foreignRepair": {
+          "file": "110-foreignRepair.png",
+          "sha256": "9eca56e724986403b6210146d11e71c9b72eb2aca662928929e24c4cb52792b3"
+        },
+        "finalStock": {
+          "file": "110-finalStock.png",
+          "sha256": "cd64d55f0b2459830fe48766f081e636b4516578e91a22c00ad918b6c58cc37d"
+        }
+      },
+      "rawScore": {
+        "changed": 877,
+        "stronger": 877,
+        "outside": 0,
+        "cleared": 875,
+        "addedSky": 0,
+        "alpha": 0,
+        "bounds": [
+          318,
+          482,
+          369,
+          540
+        ],
+        "deniedEqualsStock": true,
+        "restoreStock": true,
+        "restoreRepair": true,
+        "finalStock": true,
+        "foreignActuallyChanges": true,
+        "foreignGuardExact": true
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "dispatchStart": [
+    -38779.52522979638,
+    27966.573709406875
+  ],
+  "legacyMechanicalEarlyPositive": false,
+  "status": "NATIVE COUNTERFACTUAL VERIFIED; EARLY REGRESSION STILL HOLD"
+}

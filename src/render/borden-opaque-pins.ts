@@ -45,6 +45,11 @@ export const BORDEN_STOCK_DEPTH_PROGRAMS=new Set([
  'e76b75c7cd39a611cb7ab671a7b060f4890e9403af6c33311ccfdaf86b8d2d8b',
  'e83eea1e1e92eb71482da8aef6ad60f7881ff468f2aee22dbbb9f6695f3e44e3',
  'fa1470fedc07129c412085390240c9f3576ff6e6ae47ee44410834d7cbe9e8f3',
+ // The actual Harbour roster also uses these two Standard aerial + floor
+ // + meadow variants. Their exact orthophoto seams change only land RGB;
+ // the original linked precision/depth and resident-geometry checks remain.
+ '36a7637687409f31d19dbecb9acc0648def9d77af972fcf0c6d34f9800de35f8',
+ 'a9f11d483349659ed8efcb5377ecba70bab832b9408a5ddf7aac0d6161bc6029',
  // Normal short-flight distant atlas variants. Their audited changes are
  // orthophoto, pavement or receiving-light color; depth remains r187 stock.
  '1da81aec63d7d28aca6cd577c82588bab256d397233b48b11dd6ab1ae4f0d345',

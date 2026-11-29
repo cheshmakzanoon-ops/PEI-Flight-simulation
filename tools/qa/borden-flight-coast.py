@@ -94,6 +94,7 @@ def stage(repo, root, deps):
     for name in ('index.html','package.json','package-lock.json','tsconfig.json','vite.config.ts'):
         shutil.copy2(repo/name,root/name)
     shutil.copytree(repo/'src',root/'src')
+    (root/'tools').symlink_to(repo/'tools',target_is_directory=True)
     (root/'public').symlink_to(repo/'public',target_is_directory=True)
     (root/'node_modules').symlink_to(deps,target_is_directory=True)
     places=root/'src/sim/places.ts'

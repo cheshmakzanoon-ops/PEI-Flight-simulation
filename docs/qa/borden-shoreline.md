@@ -37,3 +37,27 @@ python tools/qa/borden-flight-coast.py --checkout . --out /tmp/pei-borden-flight
 ```
 
 These replay seeds exist only in the disposable test copy; they are not player departures or real-world flight guidance.
+
+## A later pass with Standard aerial tile seams
+
+![Matched ordinary Harbour Chase crops showing the gap and the verified correction](borden-orthophoto-continuity.webp)
+
+The current Standard render sometimes submits additional terrain variants
+for the transitions between aerial tiles. Two exact variants in this view
+are now recognized by the existing opaque-depth guard. They change the
+ground colour only: the vertex body, depth path, linked program profile,
+current geometry, and unknown-owner refusals are unchanged.
+
+At **111.47 m** through the same virtual Harbour flight, the repair changed
+877 pixels in the original sky mask; 875 no longer show sky. It changed no exterior
+RGB, output alpha, or existing scene geometry. Temporarily refusing only
+those two exact source bodies brought back the byte-identical stock frame.
+A real translucent object crossing the protected view still vetoed the
+repair and preserved the complete original frame.
+
+The earlier 12 m and 45 m checks on this current build still returned stock
+under separate resident-geometry guards. This later test does not replace
+the legacy early-positive test or change those guards.
+
+The [counterfactual witness](../../tools/qa/borden-orthophoto/) records the
+ordinary camera, exact shader hashes and raw-frame comparisons.
