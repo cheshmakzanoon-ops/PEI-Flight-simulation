@@ -1,0 +1,19 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,4 @@
++import {recordPrinceWoodlandStock} from './render/prince-low-woodland-stock-frame-witness.ts';
+ import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
+ import type {SeacowClayPreview} from './render/seacow-clay-preview/controller.ts';
+ import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
+@@ -1301,7 +1302,10 @@
+     else if(basinFinish)basinFinish.render(basinFrame(),()=>renderer.render(scene,camera));
+     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+-    else renderer.render(scene,camera);
++    else{
++     const ordinary=()=>renderer.render(scene,camera);
++     if(!recordPrinceWoodlandStock(renderer,scene,camera,vegetation,SITES[activeSite].id,ui.mode,view,f,aircraft.root,ordinary))ordinary();
++    }
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };

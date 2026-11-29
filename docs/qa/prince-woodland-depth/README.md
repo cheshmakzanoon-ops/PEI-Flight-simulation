@@ -42,3 +42,6 @@ readbacks directly.
 No change to live scenery, source tree locations, individual species,
 flight, ground contact or hardware timing was made. See the
 [repeatable detached procedure](../../../tools/qa/prince-woodland-old-roles/).
+
+The [follow-up 3D branch trial](additive-hold/) proved depth in motion but
+was held because it enlarged the old crowns and occluded unrelated trees.

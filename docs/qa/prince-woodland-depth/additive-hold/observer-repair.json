@@ -1,0 +1,17 @@
+{
+  "scope": "Only native diagnostic literal post-tone-map color component assignments changed. No appearance/pose/scope difference; original invalid has no ground-truth images.",
+  "payloadExactExceptTwoGLSLMarkersAndLock": [
+    {
+      "path": "app/src/render/qa-prince-branch-model.ts",
+      "invalidV1SHA256": "baf0d43018e23e6fea2f8c76f9bd332ede42c2138e51ce9a5997721e3e6e8e70",
+      "replacementSHA256": "4e12510e579ec7847a03865604cc66e53aa03d9e9b6cd7a754febb8233c11af9",
+      "changedGLSL": "if(id==qaTriplet.x)gl_FragColor.r=qaReverse==0?1.:0.;if(id==qaTriplet.y)gl_FragColor.g=qaReverse==0?1.:0.;if(id==qaTriplet.z)gl_FragColor.b=qaReverse==0?1.:0.;"
+    },
+    {
+      "path": "app/src/render/prince-low-woodland-stock-frame-witness.ts",
+      "invalidV1SHA256": "d611d649b5bc1d4c154e529cc6f8896709e11ad9aec1aedc446062ef5d4bebff",
+      "replacementSHA256": "f647d87ca70dee37b2f5a21de2ced2939a5419e9b83702506423a2cd4f4234f4",
+      "changedGLSL": "if(qaTriplet.x==qaSubject)gl_FragColor.r=qaReverse==0?1.:0.;if(qaTriplet.y==qaSubject)gl_FragColor.g=qaReverse==0?1.:0.;if(qaTriplet.z==qaSubject)gl_FragColor.b=qaReverse==0?1.:0.;"
+    }
+  ]
+}

@@ -1,0 +1,1875 @@
+{
+  "scope": "Detached normalized branch A/B and actual same-anchor forwards. No playable mount, default, artist aesthetic or performance claim. Source math conservative no-padding; unstamped controls are not positives.",
+  "frozenManifestSHA256": "360a72a9f5e6c9f7dbe1efbf1522f7bdf89ecdfebde50adbe300eaaa1695ae0d",
+  "prelockSHA256": "971044584d41ae0829c788865397ecc402237c1aa9ffd05f84dce2a963b53c2c",
+  "rawReceiptSHA256": "277603378c6a8634ba03414e69eb6f968f53095c779f31350aa3622d63d67d4c",
+  "complete": true,
+  "errors": [],
+  "frames": [
+    {
+      "geometrySourceExact": true,
+      "nativeT": 2.433333333333327,
+      "actualMovementM": 121.95362246283575,
+      "aperture": 0,
+      "companion": false,
+      "sourceRevision": 3,
+      "oldDraws": 151,
+      "oldTriangles": 370213,
+      "addedExactDraws": 3,
+      "addedExactTriangles": 10882,
+      "protectiveOptionalHardScope": {
+        "hard": {
+          "visibleOriginalFull": 633,
+          "coverageMixed": 1218,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        },
+        "eleven": {
+          "visibleOriginalFull": 0,
+          "coverageMixed": 0,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": false,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        }
+      },
+      "oldRootSameIdentityFullReduction": {
+        "2": 0,
+        "3": 131,
+        "5": 13,
+        "6": 0,
+        "8": 109,
+        "10": 78
+      },
+      "registeredIndependentGeometryScope": {
+        "2": 15219,
+        "3": 14310,
+        "5": 19971,
+        "6": 11054,
+        "8": 9705,
+        "10": 12666
+      },
+      "oldUnionAny": 44373,
+      "combinedUnionAny": 51468,
+      "addedOutsideOldUnion": 7095,
+      "growthPct": 15.989453045771077,
+      "growthUnionUnder8PctOrNoObservation": false,
+      "lostPureOldFullUnionPixels": 0,
+      "oldOpaqueRolePixels": 41686,
+      "actualChangedPx": 23190,
+      "actualRgbStrongGT2": 21624,
+      "pureNewRolePx": 15816,
+      "mixedNewRolePx": 7429,
+      "visibleOriginalRootLeaders": 5,
+      "protectedFullIndependentRGB": {
+        "near": {
+          "full": 114462,
+          "changed": 0
+        },
+        "far": {
+          "full": 127835,
+          "changed": 12
+        },
+        "aircraft": {
+          "full": 12509,
+          "changed": 0
+        },
+        "hard": {
+          "full": 633,
+          "changed": 0
+        }
+      },
+      "scopeSpills": {
+        "changedOutsideActuallyVisibleBranch": 0,
+        "changedOutsideProjectedExactBranch": 0,
+        "markedBranchOutsideProjectedExactBranch": 0,
+        "newCombinedSilhouetteOutsideIndependentBranch": 0
+      },
+      "roles": {
+        "2": {
+          "oldSingleChannelObservedRole": 4920,
+          "combinedObservedRole": 4962,
+          "newRelativeSilhouettePx": 42,
+          "growthPct": 0.8536585365853658,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 1278,
+            "biggest": 783,
+            "extent": [
+              155,
+              116
+            ]
+          },
+          "strongWithinNewPure": 1229,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "3": {
+          "oldSingleChannelObservedRole": 5966,
+          "combinedObservedRole": 9637,
+          "newRelativeSilhouettePx": 3671,
+          "growthPct": 61.53201475025143,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 4446,
+            "biggest": 3806,
+            "extent": [
+              164,
+              99
+            ]
+          },
+          "strongWithinNewPure": 4351,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "5": {
+          "oldSingleChannelObservedRole": 11657,
+          "combinedObservedRole": 12827,
+          "newRelativeSilhouettePx": 1177,
+          "growthPct": 10.096937462468903,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 5457,
+            "biggest": 3007,
+            "extent": [
+              123,
+              205
+            ]
+          },
+          "strongWithinNewPure": 5194,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "6": {
+          "oldSingleChannelObservedRole": 6119,
+          "combinedObservedRole": 6705,
+          "newRelativeSilhouettePx": 586,
+          "growthPct": 9.576728223565942,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 1607,
+            "biggest": 455,
+            "extent": [
+              129,
+              99
+            ]
+          },
+          "strongWithinNewPure": 1581,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "8": {
+          "oldSingleChannelObservedRole": 6633,
+          "combinedObservedRole": 7269,
+          "newRelativeSilhouettePx": 734,
+          "growthPct": 11.065882707673753,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 0,
+            "biggest": 0,
+            "extent": [
+              0,
+              0
+            ]
+          },
+          "strongWithinNewPure": 0,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": false
+        },
+        "10": {
+          "oldSingleChannelObservedRole": 9111,
+          "combinedObservedRole": 10264,
+          "newRelativeSilhouettePx": 1233,
+          "growthPct": 13.533091866973988,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 3028,
+            "biggest": 1541,
+            "extent": [
+              133,
+              109
+            ]
+          },
+          "strongWithinNewPure": 2984,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        }
+      },
+      "passesNumericalPrimary": false
+    },
+    {
+      "geometrySourceExact": true,
+      "nativeT": 2.5333333333333266,
+      "actualMovementM": 126.96638209675326,
+      "aperture": 0,
+      "companion": true,
+      "sourceRevision": 3,
+      "oldDraws": 151,
+      "oldTriangles": 370213,
+      "addedExactDraws": 3,
+      "addedExactTriangles": 10882,
+      "protectiveOptionalHardScope": {
+        "hard": {
+          "visibleOriginalFull": 609,
+          "coverageMixed": 1281,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        },
+        "eleven": {
+          "visibleOriginalFull": 0,
+          "coverageMixed": 0,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": false,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        }
+      },
+      "oldRootSameIdentityFullReduction": {
+        "2": 0,
+        "3": 229,
+        "5": 11,
+        "6": 0,
+        "8": 119,
+        "10": 77
+      },
+      "registeredIndependentGeometryScope": {
+        "2": 18130,
+        "3": 16568,
+        "5": 23107,
+        "6": 13152,
+        "8": 11040,
+        "10": 14549
+      },
+      "oldUnionAny": 53375,
+      "combinedUnionAny": 62900,
+      "addedOutsideOldUnion": 9525,
+      "growthPct": 17.84543325526932,
+      "growthUnionUnder8PctOrNoObservation": false,
+      "lostPureOldFullUnionPixels": 0,
+      "oldOpaqueRolePixels": 50346,
+      "actualChangedPx": 29874,
+      "actualRgbStrongGT2": 28481,
+      "pureNewRolePx": 23957,
+      "mixedNewRolePx": 5953,
+      "visibleOriginalRootLeaders": 6,
+      "protectedFullIndependentRGB": {
+        "near": {
+          "full": 125140,
+          "changed": 0
+        },
+        "far": {
+          "full": 127313,
+          "changed": 4
+        },
+        "aircraft": {
+          "full": 12506,
+          "changed": 0
+        },
+        "hard": {
+          "full": 609,
+          "changed": 0
+        }
+      },
+      "scopeSpills": {
+        "changedOutsideActuallyVisibleBranch": 0,
+        "changedOutsideProjectedExactBranch": 0,
+        "markedBranchOutsideProjectedExactBranch": 0,
+        "newCombinedSilhouetteOutsideIndependentBranch": 0
+      },
+      "roles": {
+        "2": {
+          "oldSingleChannelObservedRole": 6588,
+          "combinedObservedRole": 6719,
+          "newRelativeSilhouettePx": 131,
+          "growthPct": 1.9884638737097753,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 1888,
+            "biggest": 1066,
+            "extent": [
+              170,
+              64
+            ]
+          },
+          "strongWithinNewPure": 1821,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "3": {
+          "oldSingleChannelObservedRole": 6843,
+          "combinedObservedRole": 11192,
+          "newRelativeSilhouettePx": 4528,
+          "growthPct": 66.16980856349554,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 5380,
+            "biggest": 4592,
+            "extent": [
+              177,
+              108
+            ]
+          },
+          "strongWithinNewPure": 5266,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "5": {
+          "oldSingleChannelObservedRole": 13863,
+          "combinedObservedRole": 15511,
+          "newRelativeSilhouettePx": 1656,
+          "growthPct": 11.94546634927505,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 6940,
+            "biggest": 4020,
+            "extent": [
+              134,
+              220
+            ]
+          },
+          "strongWithinNewPure": 6588,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "6": {
+          "oldSingleChannelObservedRole": 7302,
+          "combinedObservedRole": 8008,
+          "newRelativeSilhouettePx": 706,
+          "growthPct": 9.668583949602848,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 2239,
+            "biggest": 1043,
+            "extent": [
+              146,
+              113
+            ]
+          },
+          "strongWithinNewPure": 2207,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "8": {
+          "oldSingleChannelObservedRole": 7716,
+          "combinedObservedRole": 8792,
+          "newRelativeSilhouettePx": 1191,
+          "growthPct": 15.435458786936236,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 3258,
+            "biggest": 2838,
+            "extent": [
+              122,
+              128
+            ]
+          },
+          "strongWithinNewPure": 3204,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "10": {
+          "oldSingleChannelObservedRole": 11099,
+          "combinedObservedRole": 12803,
+          "newRelativeSilhouettePx": 1778,
+          "growthPct": 16.01946121272187,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 4252,
+            "biggest": 2213,
+            "extent": [
+              141,
+              118
+            ]
+          },
+          "strongWithinNewPure": 4178,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        }
+      },
+      "passesNumericalPrimary": false
+    },
+    {
+      "geometrySourceExact": true,
+      "nativeT": 4.822222222222208,
+      "actualMovementM": 241.72258242344486,
+      "aperture": 1,
+      "companion": false,
+      "sourceRevision": 4,
+      "oldDraws": 151,
+      "oldTriangles": 367465,
+      "addedExactDraws": 4,
+      "addedExactTriangles": 10528,
+      "protectiveOptionalHardScope": {
+        "hard": {
+          "visibleOriginalFull": 789,
+          "coverageMixed": 1351,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        },
+        "eleven": {
+          "visibleOriginalFull": 686,
+          "coverageMixed": 125,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        }
+      },
+      "oldRootSameIdentityFullReduction": {
+        "1": 0,
+        "4": 0,
+        "7": 0,
+        "9": 0,
+        "12": 26,
+        "13": 63
+      },
+      "registeredIndependentGeometryScope": {
+        "1": 17724,
+        "4": 27029,
+        "7": 10886,
+        "9": 12293,
+        "12": 18970,
+        "13": 8253
+      },
+      "oldUnionAny": 33047,
+      "combinedUnionAny": 36830,
+      "addedOutsideOldUnion": 3783,
+      "growthPct": 11.447332586921657,
+      "growthUnionUnder8PctOrNoObservation": false,
+      "lostPureOldFullUnionPixels": 0,
+      "oldOpaqueRolePixels": 30155,
+      "actualChangedPx": 15715,
+      "actualRgbStrongGT2": 14778,
+      "pureNewRolePx": 10633,
+      "mixedNewRolePx": 5110,
+      "visibleOriginalRootLeaders": 4,
+      "protectedFullIndependentRGB": {
+        "near": {
+          "full": 100952,
+          "changed": 0
+        },
+        "far": {
+          "full": 118794,
+          "changed": 18
+        },
+        "aircraft": {
+          "full": 12406,
+          "changed": 0
+        },
+        "hard": {
+          "full": 789,
+          "changed": 0
+        },
+        "eleven": {
+          "full": 686,
+          "changed": 0
+        }
+      },
+      "scopeSpills": {
+        "changedOutsideActuallyVisibleBranch": 0,
+        "changedOutsideProjectedExactBranch": 0,
+        "markedBranchOutsideProjectedExactBranch": 0,
+        "newCombinedSilhouetteOutsideIndependentBranch": 0
+      },
+      "roles": {
+        "1": {
+          "oldSingleChannelObservedRole": 8909,
+          "combinedObservedRole": 9795,
+          "newRelativeSilhouettePx": 886,
+          "growthPct": 9.944999438769784,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 3475,
+            "biggest": 2835,
+            "extent": [
+              200,
+              181
+            ]
+          },
+          "strongWithinNewPure": 3389,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "4": {
+          "oldSingleChannelObservedRole": 8330,
+          "combinedObservedRole": 9014,
+          "newRelativeSilhouettePx": 684,
+          "growthPct": 8.211284513805522,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 2749,
+            "biggest": 1167,
+            "extent": [
+              162,
+              238
+            ]
+          },
+          "strongWithinNewPure": 2492,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "7": {
+          "oldSingleChannelObservedRole": 8063,
+          "combinedObservedRole": 9325,
+          "newRelativeSilhouettePx": 1262,
+          "growthPct": 15.651742527595188,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 3538,
+            "biggest": 3137,
+            "extent": [
+              126,
+              97
+            ]
+          },
+          "strongWithinNewPure": 3504,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "9": {
+          "oldSingleChannelObservedRole": 5182,
+          "combinedObservedRole": 5773,
+          "newRelativeSilhouettePx": 591,
+          "growthPct": 11.404862987263606,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 0,
+            "biggest": 0,
+            "extent": [
+              0,
+              0
+            ]
+          },
+          "strongWithinNewPure": 0,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": false
+        },
+        "12": {
+          "oldSingleChannelObservedRole": 2000,
+          "combinedObservedRole": 2474,
+          "newRelativeSilhouettePx": 507,
+          "growthPct": 25.35,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 871,
+            "biggest": 383,
+            "extent": [
+              101,
+              175
+            ]
+          },
+          "strongWithinNewPure": 834,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "13": {
+          "oldSingleChannelObservedRole": 601,
+          "combinedObservedRole": 499,
+          "newRelativeSilhouettePx": 0,
+          "growthPct": 0.0,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 0,
+            "biggest": 0,
+            "extent": [
+              0,
+              0
+            ]
+          },
+          "strongWithinNewPure": 0,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": false
+        }
+      },
+      "passesNumericalPrimary": false
+    },
+    {
+      "geometrySourceExact": true,
+      "nativeT": 4.922222222222207,
+      "actualMovementM": 246.73706084866643,
+      "aperture": 1,
+      "companion": true,
+      "sourceRevision": 4,
+      "oldDraws": 151,
+      "oldTriangles": 367465,
+      "addedExactDraws": 4,
+      "addedExactTriangles": 10528,
+      "protectiveOptionalHardScope": {
+        "hard": {
+          "visibleOriginalFull": 764,
+          "coverageMixed": 1354,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        },
+        "eleven": {
+          "visibleOriginalFull": 1148,
+          "coverageMixed": 283,
+          "changedPure": 0,
+          "positiveOpticalControlAvailable": true,
+          "structuralScopeStillPartOfExactOriginalQueue": true
+        }
+      },
+      "oldRootSameIdentityFullReduction": {
+        "1": 0,
+        "4": 0,
+        "7": 0,
+        "9": 0,
+        "12": 15,
+        "13": 167
+      },
+      "registeredIndependentGeometryScope": {
+        "1": 21337,
+        "4": 32634,
+        "7": 12854,
+        "9": 14046,
+        "12": 21822,
+        "13": 9308
+      },
+      "oldUnionAny": 40024,
+      "combinedUnionAny": 45489,
+      "addedOutsideOldUnion": 5465,
+      "growthPct": 13.654307415550669,
+      "growthUnionUnder8PctOrNoObservation": false,
+      "lostPureOldFullUnionPixels": 0,
+      "oldOpaqueRolePixels": 36681,
+      "actualChangedPx": 19975,
+      "actualRgbStrongGT2": 18962,
+      "pureNewRolePx": 15666,
+      "mixedNewRolePx": 4359,
+      "visibleOriginalRootLeaders": 6,
+      "protectedFullIndependentRGB": {
+        "near": {
+          "full": 81136,
+          "changed": 0
+        },
+        "far": {
+          "full": 119641,
+          "changed": 2
+        },
+        "aircraft": {
+          "full": 12475,
+          "changed": 0
+        },
+        "hard": {
+          "full": 764,
+          "changed": 0
+        },
+        "eleven": {
+          "full": 1148,
+          "changed": 0
+        }
+      },
+      "scopeSpills": {
+        "changedOutsideActuallyVisibleBranch": 0,
+        "changedOutsideProjectedExactBranch": 0,
+        "markedBranchOutsideProjectedExactBranch": 0,
+        "newCombinedSilhouetteOutsideIndependentBranch": 0
+      },
+      "roles": {
+        "1": {
+          "oldSingleChannelObservedRole": 11291,
+          "combinedObservedRole": 12500,
+          "newRelativeSilhouettePx": 1209,
+          "growthPct": 10.707643255690373,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 4467,
+            "biggest": 3737,
+            "extent": [
+              220,
+              196
+            ]
+          },
+          "strongWithinNewPure": 4376,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "4": {
+          "oldSingleChannelObservedRole": 9763,
+          "combinedObservedRole": 10771,
+          "newRelativeSilhouettePx": 1008,
+          "growthPct": 10.32469527809075,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 3208,
+            "biggest": 1088,
+            "extent": [
+              181,
+              263
+            ]
+          },
+          "strongWithinNewPure": 2938,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "7": {
+          "oldSingleChannelObservedRole": 10198,
+          "combinedObservedRole": 12037,
+          "newRelativeSilhouettePx": 1839,
+          "growthPct": 18.032947636791526,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 4515,
+            "biggest": 4089,
+            "extent": [
+              136,
+              146
+            ]
+          },
+          "strongWithinNewPure": 4473,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "9": {
+          "oldSingleChannelObservedRole": 5669,
+          "combinedObservedRole": 6498,
+          "newRelativeSilhouettePx": 829,
+          "growthPct": 14.623390368671723,
+          "growthUnder15PctOrNoObservation": true,
+          "pureNewRoleConnected": {
+            "n": 1942,
+            "biggest": 588,
+            "extent": [
+              179,
+              99
+            ]
+          },
+          "strongWithinNewPure": 1911,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "12": {
+          "oldSingleChannelObservedRole": 2384,
+          "combinedObservedRole": 2973,
+          "newRelativeSilhouettePx": 610,
+          "growthPct": 25.58724832214765,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 1278,
+            "biggest": 574,
+            "extent": [
+              118,
+              197
+            ]
+          },
+          "strongWithinNewPure": 1236,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        },
+        "13": {
+          "oldSingleChannelObservedRole": 760,
+          "combinedObservedRole": 784,
+          "newRelativeSilhouettePx": 179,
+          "growthPct": 23.55263157894737,
+          "growthUnder15PctOrNoObservation": false,
+          "pureNewRoleConnected": {
+            "n": 256,
+            "biggest": 110,
+            "extent": [
+              40,
+              129
+            ]
+          },
+          "strongWithinNewPure": 252,
+          "pureNewRoleOutsideIndependentlyProjectedRole": 0,
+          "legible": true
+        }
+      },
+      "passesNumericalPrimary": false
+    }
+  ],
+  "companions": [
+    {
+      "aperture": 0,
+      "realForwardAdvanceM": 5.012759633917511,
+      "sameVisibleOriginalBranchRoles": [
+        2,
+        3,
+        5,
+        6,
+        10
+      ],
+      "fixedNativeUniqueCornerMatching": [
+        {
+          "rootId": 2,
+          "fixedSites": 77000,
+          "uniqueProvokedTriangleDonors": 1400,
+          "sameNearSitesActualCodeInBoth": 146,
+          "sameDeepSitesActualCodeInBoth": 159,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 539,
+              "literalEBO": [
+                668,
+                670,
+                671
+              ],
+              "actualUniqueProvokingVertexCode": 672,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                3,
+                5,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79505.50390625,
+                35.53174686431885,
+                -19351.162109375
+              ],
+              "readbackTruePixels": [
+                [
+                  237,
+                  514
+                ],
+                [
+                  209,
+                  531
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 1346,
+              "literalEBO": [
+                2284,
+                2285,
+                2286
+              ],
+              "actualUniqueProvokingVertexCode": 2287,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                8,
+                2,
+                2
+              ],
+              "trueFixedWorldXYZ": [
+                -79508.76953125,
+                33.461809158325195,
+                -19357.792317708332
+              ],
+              "readbackTruePixels": [
+                [
+                  326,
+                  526
+                ],
+                [
+                  306,
+                  543
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.012759633917511,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              3.4622114652302116,
+              3.46221526019508
+            ],
+            "relativeMotionVectorPx": [
+              8.235538010000454,
+              -0.02833384827511054
+            ],
+            "relativeMotionMagnitudePx": 8.235586750263778,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 0.5386763338579568,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  237.8182790202167,
+                  514.2054780865659
+                ],
+                "companionScreen": [
+                  209.3002454403475,
+                  531.8423500633413
+                ],
+                "primaryDepth": 67.36989175752387,
+                "companionDepth": 62.38933728443226,
+                "motion": [
+                  -28.518033579869183,
+                  17.63687197677541
+                ]
+              },
+              {
+                "primaryScreen": [
+                  326.8819287870351,
+                  526.0923482573055
+                ],
+                "companionScreen": [
+                  306.5994332171664,
+                  543.7008863858058
+                ],
+                "primaryDepth": 70.83210322275409,
+                "companionDepth": 65.85155254462734,
+                "motion": [
+                  -20.28249556986873,
+                  17.6085381285003
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 3,
+          "fixedSites": 81400,
+          "uniqueProvokedTriangleDonors": 1480,
+          "sameNearSitesActualCodeInBoth": 2269,
+          "sameDeepSitesActualCodeInBoth": 61,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 412,
+              "literalEBO": [
+                416,
+                417,
+                418
+              ],
+              "actualUniqueProvokingVertexCode": 419,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                5,
+                3,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79509.69270833333,
+                34.20973459879557,
+                -19412.27783203125
+              ],
+              "readbackTruePixels": [
+                [
+                  909,
+                  515
+                ],
+                [
+                  933,
+                  532
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 1261,
+              "literalEBO": [
+                2112,
+                2114,
+                2115
+              ],
+              "actualUniqueProvokingVertexCode": 2116,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                2,
+                7,
+                3
+              ],
+              "trueFixedWorldXYZ": [
+                -79517.10546875,
+                40.906915028889976,
+                -19410.527180989586
+              ],
+              "readbackTruePixels": [
+                [
+                  866,
+                  431
+                ],
+                [
+                  884,
+                  440
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.012759633917511,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              6.6660325102711795,
+              6.666016066883458
+            ],
+            "relativeMotionVectorPx": [
+              -5.0813029541054675,
+              -7.212705259486427
+            ],
+            "relativeMotionMagnitudePx": 8.822854236108864,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 1.5783461314108553,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  909.6158069698206,
+                  515.5242589774932
+                ],
+                "companionScreen": [
+                  933.1180242662275,
+                  532.1291506000058
+                ],
+                "primaryDepth": 71.64244753796083,
+                "companionDepth": 66.66189506842056,
+                "motion": [
+                  23.50221729640691,
+                  16.604891622512582
+                ]
+              },
+              {
+                "primaryScreen": [
+                  866.2592623659893,
+                  431.55892348026055
+                ],
+                "companionScreen": [
+                  884.6801767082908,
+                  440.9511098432867
+                ],
+                "primaryDepth": 78.30848004823201,
+                "companionDepth": 73.32791113530402,
+                "motion": [
+                  18.420914342301444,
+                  9.392186363026156
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 5,
+          "fixedSites": 83050,
+          "uniqueProvokedTriangleDonors": 1510,
+          "sameNearSitesActualCodeInBoth": 1286,
+          "sameDeepSitesActualCodeInBoth": 7,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 406,
+              "literalEBO": [
+                560,
+                561,
+                562
+              ],
+              "actualUniqueProvokingVertexCode": 563,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                4,
+                1,
+                7
+              ],
+              "trueFixedWorldXYZ": [
+                -79507.27864583334,
+                24.45611302057902,
+                -19373.330240885418
+              ],
+              "readbackTruePixels": [
+                [
+                  493,
+                  626
+                ],
+                [
+                  485,
+                  651
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 255,
+              "literalEBO": [
+                256,
+                258,
+                259
+              ],
+              "actualUniqueProvokingVertexCode": 260,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                1,
+                6,
+                5
+              ],
+              "trueFixedWorldXYZ": [
+                -79513.54296875,
+                29.786980787913006,
+                -19374.136555989582
+              ],
+              "readbackTruePixels": [
+                [
+                  509,
+                  547
+                ],
+                [
+                  503,
+                  565
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.012759633917511,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              5.666745049398742,
+              5.666731878605788
+            ],
+            "relativeMotionVectorPx": [
+              1.748723057583959,
+              -7.511711243491504
+            ],
+            "relativeMotionMagnitudePx": 7.7125766211897355,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 1.3425556797122629,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  493.24796977796376,
+                  626.0347509713456
+                ],
+                "companionScreen": [
+                  485.48449124770156,
+                  651.4106410420635
+                ],
+                "primaryDepth": 70.29109587795392,
+                "companionDepth": 65.3105653521634,
+                "motion": [
+                  -7.763478530262205,
+                  25.3758900707179
+                ]
+              },
+              {
+                "primaryScreen": [
+                  509.33607203102525,
+                  547.8592909458794
+                ],
+                "companionScreen": [
+                  503.321316558347,
+                  565.7234697731058
+                ],
+                "primaryDepth": 75.95784092735266,
+                "companionDepth": 70.97729723076918,
+                "motion": [
+                  -6.014755472678246,
+                  17.864178827226397
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 6,
+          "fixedSites": 77000,
+          "uniqueProvokedTriangleDonors": 1400,
+          "sameNearSitesActualCodeInBoth": 649,
+          "sameDeepSitesActualCodeInBoth": 123,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 464,
+              "literalEBO": [
+                520,
+                521,
+                522
+              ],
+              "actualUniqueProvokingVertexCode": 523,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                4,
+                4,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79504.42708333333,
+                34.854558308919266,
+                -19420.005208333332
+              ],
+              "readbackTruePixels": [
+                [
+                  1023,
+                  525
+                ],
+                [
+                  1057,
+                  544
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 976,
+              "literalEBO": [
+                1544,
+                1545,
+                1546
+              ],
+              "actualUniqueProvokingVertexCode": 1547,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                7,
+                4,
+                1
+              ],
+              "trueFixedWorldXYZ": [
+                -79509.79622395834,
+                33.134569803873696,
+                -19418.298014322918
+              ],
+              "readbackTruePixels": [
+                [
+                  972,
+                  526
+                ],
+                [
+                  1000,
+                  543
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.012759633917511,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              5.521496372282854,
+              5.521498898000573
+            ],
+            "relativeMotionVectorPx": [
+              -6.637206947957225,
+              -1.484138883122455
+            ],
+            "relativeMotionMagnitudePx": 6.801116400592452,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 2.265789023673959,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  1023.1460720328447,
+                  525.3875997414137
+                ],
+                "companionScreen": [
+                  1057.8978675582835,
+                  544.2299891254826
+                ],
+                "primaryDepth": 66.3340980946814,
+                "companionDepth": 61.353545444857446,
+                "motion": [
+                  34.75179552543875,
+                  18.842389384068838
+                ]
+              },
+              {
+                "primaryScreen": [
+                  972.5531799447868,
+                  526.3505542622391
+                ],
+                "companionScreen": [
+                  1000.6677685222684,
+                  543.7088047631855
+                ],
+                "primaryDepth": 71.85559446696425,
+                "companionDepth": 66.87504434285802,
+                "motion": [
+                  28.114588577481527,
+                  17.358250500946383
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 10,
+          "fixedSites": 77000,
+          "uniqueProvokedTriangleDonors": 1400,
+          "sameNearSitesActualCodeInBoth": 1448,
+          "sameDeepSitesActualCodeInBoth": 44,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 416,
+              "literalEBO": [
+                424,
+                425,
+                426
+              ],
+              "actualUniqueProvokingVertexCode": 427,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                4,
+                1,
+                7
+              ],
+              "trueFixedWorldXYZ": [
+                -79510.365234375,
+                32.33626238505046,
+                -19368.657552083332
+              ],
+              "readbackTruePixels": [
+                [
+                  447,
+                  532
+                ],
+                [
+                  436,
+                  550
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 1013,
+              "literalEBO": [
+                1616,
+                1618,
+                1619
+              ],
+              "actualUniqueProvokingVertexCode": 1620,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                2,
+                5,
+                5
+              ],
+              "trueFixedWorldXYZ": [
+                -79520.43294270834,
+                34.40707270304362,
+                -19364.152506510418
+              ],
+              "readbackTruePixels": [
+                [
+                  423,
+                  485
+                ],
+                [
+                  412,
+                  497
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.012759633917511,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              9.795545908564236,
+              9.79553900747851
+            ],
+            "relativeMotionVectorPx": [
+              -0.13560991148688117,
+              -5.265867158302285
+            ],
+            "relativeMotionMagnitudePx": 5.267613024604224,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 2.4571024332814764,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  447.46274111212955,
+                  532.6679802264254
+                ],
+                "companionScreen": [
+                  436.58101942179275,
+                  550.3182152002632
+                ],
+                "primaryDepth": 72.53186772992194,
+                "companionDepth": 67.55131916618848,
+                "motion": [
+                  -10.881721690336803,
+                  17.650234973837883
+                ]
+              },
+              {
+                "primaryScreen": [
+                  423.9552690022661,
+                  485.60710999217235
+                ],
+                "companionScreen": [
+                  412.9379374004424,
+                  497.99147780770795
+                ],
+                "primaryDepth": 82.32741363848618,
+                "companionDepth": 77.34685817366699,
+                "motion": [
+                  -11.017331601823685,
+                  12.384367815535597
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        }
+      ],
+      "frozenDepthAndParallaxPass": true
+    },
+    {
+      "aperture": 1,
+      "realForwardAdvanceM": 5.014478425221569,
+      "sameVisibleOriginalBranchRoles": [
+        1,
+        4,
+        7,
+        12
+      ],
+      "fixedNativeUniqueCornerMatching": [
+        {
+          "rootId": 1,
+          "fixedSites": 81400,
+          "uniqueProvokedTriangleDonors": 1480,
+          "sameNearSitesActualCodeInBoth": 1246,
+          "sameDeepSitesActualCodeInBoth": 14,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 606,
+              "literalEBO": [
+                804,
+                805,
+                806
+              ],
+              "actualUniqueProvokingVertexCode": 807,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                6,
+                4,
+                2
+              ],
+              "trueFixedWorldXYZ": [
+                -79622.37239583333,
+                31.41520627339681,
+                -19351.623697916664
+              ],
+              "readbackTruePixels": [
+                [
+                  240,
+                  581
+                ],
+                [
+                  210,
+                  605
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 1359,
+              "literalEBO": [
+                2308,
+                2310,
+                2311
+              ],
+              "actualUniqueProvokingVertexCode": 2312,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                2,
+                6,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79628.12760416667,
+                37.357975006103516,
+                -19359.946940104164
+              ],
+              "readbackTruePixels": [
+                [
+                  356,
+                  495
+                ],
+                [
+                  338,
+                  511
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.014478425221569,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              5.0930434183828766,
+              5.092506892600795
+            ],
+            "relativeMotionVectorPx": [
+              11.284174874012706,
+              -8.447026454610125
+            ],
+            "relativeMotionMagnitudePx": 14.095561660046858,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 0.2017173755586367,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  240.30103510717043,
+                  581.0863454955162
+                ],
+                "companionScreen": [
+                  210.67058837816444,
+                  605.04183629287
+                ],
+                "primaryDepth": 65.0879133806011,
+                "companionDepth": 60.071249319647904,
+                "motion": [
+                  -29.630446729005996,
+                  23.955490797353832
+                ]
+              },
+              {
+                "primaryScreen": [
+                  356.8284271094475,
+                  495.73871717372856
+                ],
+                "companionScreen": [
+                  338.4821552544542,
+                  511.24718151647227
+                ],
+                "primaryDepth": 70.18095679898397,
+                "companionDepth": 65.1637562122487,
+                "motion": [
+                  -18.34627185499329,
+                  15.508464342743707
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 4,
+          "fixedSites": 83050,
+          "uniqueProvokedTriangleDonors": 1510,
+          "sameNearSitesActualCodeInBoth": 479,
+          "sameDeepSitesActualCodeInBoth": 14,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 252,
+              "literalEBO": [
+                252,
+                253,
+                254
+              ],
+              "actualUniqueProvokingVertexCode": 255,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                5,
+                4,
+                3
+              ],
+              "trueFixedWorldXYZ": [
+                -79619.91015625,
+                29.6883544921875,
+                -19404.284505208332
+              ],
+              "readbackTruePixels": [
+                [
+                  866,
+                  612
+                ],
+                [
+                  889,
+                  640
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 301,
+              "literalEBO": [
+                348,
+                350,
+                351
+              ],
+              "actualUniqueProvokingVertexCode": 352,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                4,
+                6,
+                2
+              ],
+              "trueFixedWorldXYZ": [
+                -79624.93229166666,
+                25.530492146809895,
+                -19405.085286458332
+              ],
+              "readbackTruePixels": [
+                [
+                  854,
+                  634
+                ],
+                [
+                  874,
+                  661
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.014478425221569,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              5.431548219799879,
+              5.431872582703363
+            ],
+            "relativeMotionVectorPx": [
+              -2.995454278699299,
+              -0.6534326889221802
+            ],
+            "relativeMotionMagnitudePx": 3.0658963802989176,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 3.168337631732115,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  866.3205172912363,
+                  612.4631086235988
+                ],
+                "companionScreen": [
+                  889.8678624232695,
+                  640.0949964114442
+                ],
+                "primaryDepth": 62.79272319604934,
+                "companionDepth": 57.776501951011596,
+                "motion": [
+                  23.547345132033115,
+                  27.631887787845358
+                ]
+              },
+              {
+                "primaryScreen": [
+                  854.0942451520426,
+                  634.240656128553
+                ],
+                "companionScreen": [
+                  874.6461360053764,
+                  661.2191112274762
+                ],
+                "primaryDepth": 68.22427141584922,
+                "companionDepth": 63.20837453371496,
+                "motion": [
+                  20.551890853333816,
+                  26.978455098923178
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 7,
+          "fixedSites": 77000,
+          "uniqueProvokedTriangleDonors": 1400,
+          "sameNearSitesActualCodeInBoth": 1560,
+          "sameDeepSitesActualCodeInBoth": 46,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 604,
+              "literalEBO": [
+                800,
+                801,
+                802
+              ],
+              "actualUniqueProvokingVertexCode": 803,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                5,
+                1,
+                6
+              ],
+              "trueFixedWorldXYZ": [
+                -79625.78255208334,
+                33.14925765991211,
+                -19391.494140625
+              ],
+              "readbackTruePixels": [
+                [
+                  702,
+                  548
+                ],
+                [
+                  710,
+                  568
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 470,
+              "literalEBO": [
+                532,
+                533,
+                534
+              ],
+              "actualUniqueProvokingVertexCode": 535,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                5,
+                2,
+                5
+              ],
+              "trueFixedWorldXYZ": [
+                -79630.234375,
+                36.855136235555015,
+                -19390.8662109375
+              ],
+              "readbackTruePixels": [
+                [
+                  689,
+                  495
+                ],
+                [
+                  696,
+                  510
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.014478425221569,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              4.037247328917147,
+              4.036875156161841
+            ],
+            "relativeMotionVectorPx": [
+              -1.4259704480402888,
+              -5.177687117093228
+            ],
+            "relativeMotionMagnitudePx": 5.3704595335220064,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 0.8635425614608782,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  702.1910094665151,
+                  548.4672286539393
+                ],
+                "companionScreen": [
+                  710.6830715874598,
+                  568.6252291263853
+                ],
+                "primaryDepth": 68.2750099379191,
+                "companionDepth": 63.258363148837816,
+                "motion": [
+                  8.492062120944752,
+                  20.15800047244602
+                ]
+              },
+              {
+                "primaryScreen": [
+                  689.8927981143231,
+                  495.27867072024753
+                ],
+                "companionScreen": [
+                  696.9588897872276,
+                  510.2589840756003
+                ],
+                "primaryDepth": 72.31225726683624,
+                "companionDepth": 67.29523830499966,
+                "motion": [
+                  7.066091672904463,
+                  14.980313355352791
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        },
+        {
+          "rootId": 12,
+          "fixedSites": 83050,
+          "uniqueProvokedTriangleDonors": 1510,
+          "sameNearSitesActualCodeInBoth": 105,
+          "sameDeepSitesActualCodeInBoth": 6,
+          "passes": true,
+          "anchors": [
+            {
+              "rawIndexTriangle": 265,
+              "literalEBO": [
+                276,
+                278,
+                279
+              ],
+              "actualUniqueProvokingVertexCode": 280,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                2,
+                6,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79630.41015625,
+                26.659668286641438,
+                -19406.01171875
+              ],
+              "readbackTruePixels": [
+                [
+                  845,
+                  598
+                ],
+                [
+                  863,
+                  620
+                ]
+              ]
+            },
+            {
+              "rawIndexTriangle": 1036,
+              "literalEBO": [
+                1820,
+                1821,
+                1822
+              ],
+              "actualUniqueProvokingVertexCode": 1823,
+              "fixedPositiveBarycentricWeightsTwelfths": [
+                7,
+                1,
+                4
+              ],
+              "trueFixedWorldXYZ": [
+                -79636.93098958334,
+                29.376326878865562,
+                -19403.004069010418
+              ],
+              "readbackTruePixels": [
+                [
+                  797,
+                  548
+                ],
+                [
+                  811,
+                  565
+                ]
+              ]
+            }
+          ],
+          "articleGeometry": {
+            "realOrdinaryNeutralForwardDistanceM": 5.014478425221569,
+            "bothAnchorsActuallyOpticalAccordingToIndependentProof": true,
+            "positiveCameraDepthGapsM": [
+              6.20019318323466,
+              6.199876961414702
+            ],
+            "relativeMotionVectorPx": [
+              -4.72551634303727,
+              -5.161678111441006
+            ],
+            "relativeMotionMagnitudePx": 6.998101573601338,
+            "fixedFirstOldPlaneCounterfactualResidualPx": 1.5060664461134865,
+            "planesNote": "Descriptive only; compares first rays to one fixed original plane, not exact moving billboard.",
+            "anchors": [
+              {
+                "primaryScreen": [
+                  845.3186767182143,
+                  598.2124273998995
+                ],
+                "companionScreen": [
+                  863.6308641419546,
+                  620.4520595860398
+                ],
+                "primaryDepth": 73.5523048315954,
+                "companionDepth": 68.53626167328912,
+                "motion": [
+                  18.312187423740284,
+                  22.239632186140284
+                ]
+              },
+              {
+                "primaryScreen": [
+                  797.5378563307179,
+                  548.8675976702835
+                ],
+                "companionScreen": [
+                  811.1245274114209,
+                  565.9455517449828
+                ],
+                "primaryDepth": 79.75249801483005,
+                "companionDepth": 74.73613863470382,
+                "motion": [
+                  13.586671080703013,
+                  17.077954074699278
+                ]
+              }
+            ],
+            "meetsFrozenDepthAndDisplacement": true
+          }
+        }
+      ],
+      "frozenDepthAndParallaxPass": true
+    }
+  ],
+  "independentPreregisteredNumericalPass": false,
+  "authoredAdditionalPerIdentityFullPreservation": false
+}

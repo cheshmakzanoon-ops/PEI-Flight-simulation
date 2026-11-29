@@ -1,0 +1,642 @@
+{
+  "scope": "Direct optical/counts checks; independent literal triangle/anchor reproject and art inspection still required for an overall decision.",
+  "complete": true,
+  "direct": [
+    {
+      "sourceEpoch": 3,
+      "distanceM": 121.95362246283575,
+      "restored": true,
+      "queueSamePlusExactBranches": true,
+      "nativeCalls": 151,
+      "extraDraws": 3,
+      "extraTris": 10882,
+      "oldAny": 44373,
+      "oldFull": 41686,
+      "branchAny": 23245,
+      "branchFull": 15863,
+      "pureIDs": 15816,
+      "unionNewOutsideOld": 7095,
+      "unionGrowth": 0.15989453045771077,
+      "oldFullNoLongerFull": 0,
+      "any": 23190,
+      "strong": 21624,
+      "outsideNativeBranch": 0,
+      "maxRGB": 119,
+      "opaqueProtected": {
+        "near": {
+          "full": 114462,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "far": {
+          "full": 127835,
+          "changedFull": 12,
+          "strongFull": 12
+        },
+        "aircraft": {
+          "full": 12509,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "hard": {
+          "full": 633,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "eleven": {
+          "full": 0,
+          "changedFull": 0,
+          "strongFull": 0
+        }
+      },
+      "root": [
+        {
+          "id": 2,
+          "active": true,
+          "pure": 1278,
+          "pureStrong": 1229,
+          "largestEight": 783,
+          "extent": [
+            155,
+            116
+          ],
+          "oldAny": 4920,
+          "newOutsideOld": 42,
+          "gainRatio": 0.00853658536585366,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 3,
+          "active": true,
+          "pure": 4446,
+          "pureStrong": 4351,
+          "largestEight": 3806,
+          "extent": [
+            164,
+            99
+          ],
+          "oldAny": 5966,
+          "newOutsideOld": 3671,
+          "gainRatio": 0.6153201475025143,
+          "oldFullNoLongerSameRole": 131,
+          "readable": true
+        },
+        {
+          "id": 5,
+          "active": true,
+          "pure": 5457,
+          "pureStrong": 5194,
+          "largestEight": 3007,
+          "extent": [
+            123,
+            205
+          ],
+          "oldAny": 11657,
+          "newOutsideOld": 1177,
+          "gainRatio": 0.10096937462468902,
+          "oldFullNoLongerSameRole": 13,
+          "readable": true
+        },
+        {
+          "id": 6,
+          "active": true,
+          "pure": 1607,
+          "pureStrong": 1581,
+          "largestEight": 455,
+          "extent": [
+            129,
+            99
+          ],
+          "oldAny": 6119,
+          "newOutsideOld": 586,
+          "gainRatio": 0.09576728223565942,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 8,
+          "active": true,
+          "pure": 0,
+          "pureStrong": 0,
+          "largestEight": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "oldAny": 6633,
+          "newOutsideOld": 734,
+          "gainRatio": 0.11065882707673752,
+          "oldFullNoLongerSameRole": 109,
+          "readable": false
+        },
+        {
+          "id": 10,
+          "active": true,
+          "pure": 3028,
+          "pureStrong": 2984,
+          "largestEight": 1541,
+          "extent": [
+            133,
+            109
+          ],
+          "oldAny": 9111,
+          "newOutsideOld": 1233,
+          "gainRatio": 0.13533091866973987,
+          "oldFullNoLongerSameRole": 78,
+          "readable": true
+        }
+      ],
+      "directChecks": {
+        "completeOriginalRestore": true,
+        "exactOriginalQueueAndCost": true,
+        "strong2000": true,
+        "atLeastFourReadablySigned": true,
+        "aggregateWithin8pct": false,
+        "perRootWithin15pct": false,
+        "allStockFullRemainCovered": true,
+        "sameRootFullStaySame": false,
+        "nativeExteriorExact": true,
+        "fullyOpaqueProtected": false
+      },
+      "passesCurrentPrimaryGates": false
+    },
+    {
+      "sourceEpoch": 3,
+      "distanceM": 126.96638209675326,
+      "restored": true,
+      "queueSamePlusExactBranches": true,
+      "nativeCalls": 151,
+      "extraDraws": 3,
+      "extraTris": 10882,
+      "oldAny": 53375,
+      "oldFull": 50346,
+      "branchAny": 29910,
+      "branchFull": 24006,
+      "pureIDs": 23957,
+      "unionNewOutsideOld": 9525,
+      "unionGrowth": 0.17845433255269322,
+      "oldFullNoLongerFull": 0,
+      "any": 29874,
+      "strong": 28481,
+      "outsideNativeBranch": 0,
+      "maxRGB": 139,
+      "opaqueProtected": {
+        "near": {
+          "full": 125140,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "far": {
+          "full": 127313,
+          "changedFull": 4,
+          "strongFull": 4
+        },
+        "aircraft": {
+          "full": 12506,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "hard": {
+          "full": 609,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "eleven": {
+          "full": 0,
+          "changedFull": 0,
+          "strongFull": 0
+        }
+      },
+      "root": [
+        {
+          "id": 2,
+          "active": true,
+          "pure": 1888,
+          "pureStrong": 1821,
+          "largestEight": 1066,
+          "extent": [
+            170,
+            64
+          ],
+          "oldAny": 6588,
+          "newOutsideOld": 131,
+          "gainRatio": 0.019884638737097754,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 3,
+          "active": true,
+          "pure": 5380,
+          "pureStrong": 5266,
+          "largestEight": 4592,
+          "extent": [
+            177,
+            108
+          ],
+          "oldAny": 6843,
+          "newOutsideOld": 4528,
+          "gainRatio": 0.6616980856349555,
+          "oldFullNoLongerSameRole": 229,
+          "readable": true
+        },
+        {
+          "id": 5,
+          "active": true,
+          "pure": 6940,
+          "pureStrong": 6588,
+          "largestEight": 4020,
+          "extent": [
+            134,
+            220
+          ],
+          "oldAny": 13863,
+          "newOutsideOld": 1656,
+          "gainRatio": 0.11945466349275048,
+          "oldFullNoLongerSameRole": 11,
+          "readable": true
+        },
+        {
+          "id": 6,
+          "active": true,
+          "pure": 2239,
+          "pureStrong": 2207,
+          "largestEight": 1043,
+          "extent": [
+            146,
+            113
+          ],
+          "oldAny": 7302,
+          "newOutsideOld": 706,
+          "gainRatio": 0.09668583949602849,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 8,
+          "active": true,
+          "pure": 3258,
+          "pureStrong": 3204,
+          "largestEight": 2838,
+          "extent": [
+            122,
+            128
+          ],
+          "oldAny": 7716,
+          "newOutsideOld": 1191,
+          "gainRatio": 0.15435458786936238,
+          "oldFullNoLongerSameRole": 119,
+          "readable": true
+        },
+        {
+          "id": 10,
+          "active": true,
+          "pure": 4252,
+          "pureStrong": 4178,
+          "largestEight": 2213,
+          "extent": [
+            141,
+            118
+          ],
+          "oldAny": 11099,
+          "newOutsideOld": 1778,
+          "gainRatio": 0.16019461212721867,
+          "oldFullNoLongerSameRole": 77,
+          "readable": true
+        }
+      ],
+      "directChecks": {
+        "completeOriginalRestore": true,
+        "exactOriginalQueueAndCost": true,
+        "strong2000": true,
+        "atLeastFourReadablySigned": true,
+        "aggregateWithin8pct": false,
+        "perRootWithin15pct": false,
+        "allStockFullRemainCovered": true,
+        "sameRootFullStaySame": false,
+        "nativeExteriorExact": true,
+        "fullyOpaqueProtected": false
+      },
+      "passesCurrentPrimaryGates": null
+    },
+    {
+      "sourceEpoch": 4,
+      "distanceM": 241.72258242344486,
+      "restored": true,
+      "queueSamePlusExactBranches": true,
+      "nativeCalls": 151,
+      "extraDraws": 4,
+      "extraTris": 10528,
+      "oldAny": 33047,
+      "oldFull": 30155,
+      "branchAny": 15743,
+      "branchFull": 10633,
+      "pureIDs": 10633,
+      "unionNewOutsideOld": 3783,
+      "unionGrowth": 0.11447332586921657,
+      "oldFullNoLongerFull": 0,
+      "any": 15715,
+      "strong": 14778,
+      "outsideNativeBranch": 0,
+      "maxRGB": 122,
+      "opaqueProtected": {
+        "near": {
+          "full": 100952,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "far": {
+          "full": 118794,
+          "changedFull": 18,
+          "strongFull": 17
+        },
+        "aircraft": {
+          "full": 12406,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "hard": {
+          "full": 789,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "eleven": {
+          "full": 686,
+          "changedFull": 0,
+          "strongFull": 0
+        }
+      },
+      "root": [
+        {
+          "id": 1,
+          "active": true,
+          "pure": 3475,
+          "pureStrong": 3389,
+          "largestEight": 2835,
+          "extent": [
+            200,
+            181
+          ],
+          "oldAny": 8909,
+          "newOutsideOld": 886,
+          "gainRatio": 0.09944999438769783,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 4,
+          "active": true,
+          "pure": 2749,
+          "pureStrong": 2492,
+          "largestEight": 1167,
+          "extent": [
+            162,
+            238
+          ],
+          "oldAny": 8330,
+          "newOutsideOld": 684,
+          "gainRatio": 0.08211284513805522,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 7,
+          "active": true,
+          "pure": 3538,
+          "pureStrong": 3504,
+          "largestEight": 3137,
+          "extent": [
+            126,
+            97
+          ],
+          "oldAny": 8063,
+          "newOutsideOld": 1262,
+          "gainRatio": 0.1565174252759519,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 9,
+          "active": true,
+          "pure": 0,
+          "pureStrong": 0,
+          "largestEight": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "oldAny": 5182,
+          "newOutsideOld": 591,
+          "gainRatio": 0.11404862987263605,
+          "oldFullNoLongerSameRole": 0,
+          "readable": false
+        },
+        {
+          "id": 12,
+          "active": true,
+          "pure": 871,
+          "pureStrong": 834,
+          "largestEight": 383,
+          "extent": [
+            101,
+            175
+          ],
+          "oldAny": 2000,
+          "newOutsideOld": 507,
+          "gainRatio": 0.2535,
+          "oldFullNoLongerSameRole": 26,
+          "readable": true
+        },
+        {
+          "id": 13,
+          "active": true,
+          "pure": 0,
+          "pureStrong": 0,
+          "largestEight": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "oldAny": 601,
+          "newOutsideOld": 0,
+          "gainRatio": 0.0,
+          "oldFullNoLongerSameRole": 63,
+          "readable": false
+        }
+      ],
+      "directChecks": {
+        "completeOriginalRestore": true,
+        "exactOriginalQueueAndCost": true,
+        "strong2000": true,
+        "atLeastFourReadablySigned": true,
+        "aggregateWithin8pct": false,
+        "perRootWithin15pct": false,
+        "allStockFullRemainCovered": true,
+        "sameRootFullStaySame": false,
+        "nativeExteriorExact": true,
+        "fullyOpaqueProtected": false
+      },
+      "passesCurrentPrimaryGates": false
+    },
+    {
+      "sourceEpoch": 4,
+      "distanceM": 246.73706084866643,
+      "restored": true,
+      "queueSamePlusExactBranches": true,
+      "nativeCalls": 151,
+      "extraDraws": 4,
+      "extraTris": 10528,
+      "oldAny": 40024,
+      "oldFull": 36681,
+      "branchAny": 20025,
+      "branchFull": 15688,
+      "pureIDs": 15666,
+      "unionNewOutsideOld": 5465,
+      "unionGrowth": 0.1365430741555067,
+      "oldFullNoLongerFull": 0,
+      "any": 19975,
+      "strong": 18962,
+      "outsideNativeBranch": 0,
+      "maxRGB": 137,
+      "opaqueProtected": {
+        "near": {
+          "full": 81136,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "far": {
+          "full": 119641,
+          "changedFull": 2,
+          "strongFull": 2
+        },
+        "aircraft": {
+          "full": 12475,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "hard": {
+          "full": 764,
+          "changedFull": 0,
+          "strongFull": 0
+        },
+        "eleven": {
+          "full": 1148,
+          "changedFull": 0,
+          "strongFull": 0
+        }
+      },
+      "root": [
+        {
+          "id": 1,
+          "active": true,
+          "pure": 4467,
+          "pureStrong": 4376,
+          "largestEight": 3737,
+          "extent": [
+            220,
+            196
+          ],
+          "oldAny": 11291,
+          "newOutsideOld": 1209,
+          "gainRatio": 0.10707643255690373,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 4,
+          "active": true,
+          "pure": 3208,
+          "pureStrong": 2938,
+          "largestEight": 1088,
+          "extent": [
+            181,
+            263
+          ],
+          "oldAny": 9763,
+          "newOutsideOld": 1008,
+          "gainRatio": 0.10324695278090751,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 7,
+          "active": true,
+          "pure": 4515,
+          "pureStrong": 4473,
+          "largestEight": 4089,
+          "extent": [
+            136,
+            146
+          ],
+          "oldAny": 10198,
+          "newOutsideOld": 1839,
+          "gainRatio": 0.18032947636791527,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 9,
+          "active": true,
+          "pure": 1942,
+          "pureStrong": 1911,
+          "largestEight": 588,
+          "extent": [
+            179,
+            99
+          ],
+          "oldAny": 5669,
+          "newOutsideOld": 829,
+          "gainRatio": 0.14623390368671724,
+          "oldFullNoLongerSameRole": 0,
+          "readable": true
+        },
+        {
+          "id": 12,
+          "active": true,
+          "pure": 1278,
+          "pureStrong": 1236,
+          "largestEight": 574,
+          "extent": [
+            118,
+            197
+          ],
+          "oldAny": 2384,
+          "newOutsideOld": 610,
+          "gainRatio": 0.2558724832214765,
+          "oldFullNoLongerSameRole": 15,
+          "readable": true
+        },
+        {
+          "id": 13,
+          "active": true,
+          "pure": 256,
+          "pureStrong": 252,
+          "largestEight": 110,
+          "extent": [
+            40,
+            129
+          ],
+          "oldAny": 760,
+          "newOutsideOld": 179,
+          "gainRatio": 0.2355263157894737,
+          "oldFullNoLongerSameRole": 167,
+          "readable": true
+        }
+      ],
+      "directChecks": {
+        "completeOriginalRestore": true,
+        "exactOriginalQueueAndCost": true,
+        "strong2000": true,
+        "atLeastFourReadablySigned": true,
+        "aggregateWithin8pct": false,
+        "perRootWithin15pct": false,
+        "allStockFullRemainCovered": true,
+        "sameRootFullStaySame": false,
+        "nativeExteriorExact": true,
+        "fullyOpaqueProtected": false
+      },
+      "passesCurrentPrimaryGates": null
+    }
+  ]
+}
