@@ -1,0 +1,59 @@
+{
+  "basis": "Unmodified published 1200x760 stock, real option and marker source; exact second format native data. Independent no-render inspection only.",
+  "rawSHA": "bd78f0e47d05bbaeeadfc462eeb5ef9032a717adfa2099eaee203735338568ab",
+  "source": {
+    "0": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+    "1": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+    "2": "9ae4c7ce429ff5d110a2019fb9e7c35ff400d7562e6dc10161f11a719001ab10",
+    "3": "5f8d24a76d3ecd934e257223890074bfb722352fb275076999785383b4383126",
+    "5": "7b63a0d1794b42de1597379b8ab20220637615f916dd2d0830f2e257678717df",
+    "6": "2ff8d533f332b1c725f6846b6042395564d9fe62613e7d6051829f16b513d92e",
+    "7": "972d02be05f46d7f630e371a908288c0c09220681bda647986947676bed2401f"
+  },
+  "fixedDeclarations": 8,
+  "opticalFrames": [
+    {
+      "t": 14.044444444444398,
+      "glPrograms": {
+        "stock": 1,
+        "actualOption": 5,
+        "marker": 6,
+        "stockShadow": 3
+      },
+      "oldAndNewDepthQuadVAO": [
+        2,
+        8
+      ],
+      "nativeRosterRevision": 10,
+      "activeRoots": 1166,
+      "stockDrawsTriangles": [
+        334,
+        324427
+      ],
+      "genuineActualDrawsAddedDuringSameFrameCompare": 2,
+      "stockShadowVAO": 4
+    },
+    {
+      "t": 18.07777777777805,
+      "glPrograms": {
+        "stock": 1,
+        "actualOption": 5,
+        "marker": 6,
+        "stockShadow": 3
+      },
+      "oldAndNewDepthQuadVAO": [
+        2,
+        8
+      ],
+      "nativeRosterRevision": 12,
+      "activeRoots": 1260,
+      "stockDrawsTriangles": [
+        335,
+        356275
+      ],
+      "genuineActualDrawsAddedDuringSameFrameCompare": 2,
+      "stockShadowVAO": 4
+    }
+  ],
+  "complete": true
+}

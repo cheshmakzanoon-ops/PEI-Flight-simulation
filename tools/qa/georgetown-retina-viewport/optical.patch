@@ -1,0 +1,24 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -0,0 +1 @@
++import {forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+@@ -890 +891,3 @@
+-  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
++  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href,
++   pixel=renderer.getPixelRatio(),
++   requestedViewport=forestViewportMode(Math.floor(innerWidth*pixel),Math.floor(innerHeight*pixel),pixel);
+@@ -909 +912 @@
+-    w===1200&&h===760&&renderer.getPixelRatio()===1&&q.x===0&&q.y===0&&
++    requestedViewport!==undefined&&forestViewportMode(w,h,renderer.getPixelRatio())===requestedViewport&&q.x===0&&q.y===0&&
+--- a/src/app/landmark-preview-dispatch.ts
++++ b/src/app/landmark-preview-dispatch.ts
+@@ -10,2 +10,2 @@
+-  title:'Georgetown distant woodland',description:'See how the air softens a distant belt of trees. Nearby trees, terrain and flying stay the same.',
+-  selectedDescription:'Wait for Georgetown woodland airlight to be ready, then begin in Chase. Another camera or an unavailable asset uses the original trees.'},
++  title:'Georgetown distant woodland',description:'See how the air softens distant trees. This Chase preview needs a 1,200 × 760 game canvas at 1× pixel ratio. Nearby trees and flying stay the same.',
++  selectedDescription:'Wait for Georgetown woodland airlight to be ready, then begin in Chase. Other game sizes, pixel ratios, cameras or unavailable assets use the original trees.'},
+--- a/src/render/woodland-air-witness.ts
++++ b/src/render/woodland-air-witness.ts
+@@ -30 +30 @@
+- expect(r.getRenderTarget()===null&&!r.xr.isPresenting&&!gl.isContextLost()&&gl.getParameter(gl.SAMPLES)===4&&r.domElement.width===1200&&r.domElement.height===760,'foreign native target');
++ expect(r.getRenderTarget()===null&&!r.xr.isPresenting&&!gl.isContextLost()&&gl.getParameter(gl.SAMPLES)===4&&r.domElement.width===1440&&r.domElement.height===912,'foreign native target');

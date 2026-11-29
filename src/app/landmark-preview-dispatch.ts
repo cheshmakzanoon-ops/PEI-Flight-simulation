@@ -7,7 +7,7 @@ import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-
 
 const CARDS=[
  {route:GEORGETOWN_AIR_ROUTE,flag:GEORGETOWN_AIR_TOKEN,accept:(raw:string)=>georgetownAirOption(raw).requested,
-  title:'Georgetown distant woodland',description:'See how the air softens distant trees. This Chase preview needs a 1,200 × 760 game canvas at 1× pixel ratio. Nearby trees and flying stay the same.',
+  title:'Georgetown distant woodland',description:'See how the air softens distant trees. In Chase, use a 1,200 × 760 viewport at 1×, or 960 × 608 on a 2× display. Other sizes use the original trees. Nearby trees and flying stay the same.',
   selectedDescription:'Wait for Georgetown woodland airlight to be ready, then begin in Chase. Other game sizes, pixel ratios, cameras or unavailable assets use the original trees.'},
  {route:SEACOW_CLAY_ROUTE,flag:SEACOW_CLAY_TOKEN,accept:(raw:string)=>seacowClayOptions(raw).requested,
   title:'Seacow Head clay material',

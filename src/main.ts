@@ -1,3 +1,4 @@
+import {forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
 import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
 import type {GeorgetownWoodlandAir} from './render/georgetown-woodland-air/controller.ts';
 import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
@@ -885,7 +886,9 @@ async function run(){
   });
  }
  if(forestAir.requested){
-  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
+  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href,
+   pixel=renderer.getPixelRatio(),
+   requestedViewport=forestViewportMode(Math.floor(innerWidth*pixel),Math.floor(innerHeight*pixel),pixel);
   const caps=renderer.capabilities,attr=g.getContextAttributes(),
    originalSamplePath=!!attr?.depth&&attr.antialias&&g.getParameter(g.SAMPLES)===4&&caps.isWebGL2&&
     caps.logarithmicDepthBuffer&&!caps.reversedDepthBuffer;
@@ -904,7 +907,7 @@ async function run(){
     !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&!renderer.shadowMap.enabled&&!renderer.xr.enabled&&
     !renderer.xr.isPresenting&&!renderer.getScissorTest()&&!scene.overrideMaterial&&!scene.fog&&
     renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&renderer.outputColorSpace===THREE.SRGBColorSpace&&
-    w===1200&&h===760&&renderer.getPixelRatio()===1&&q.x===0&&q.y===0&&
+    requestedViewport!==undefined&&forestViewportMode(w,h,renderer.getPixelRatio())===requestedViewport&&q.x===0&&q.y===0&&
     Math.floor(q.z*renderer.getPixelRatio())===w&&Math.floor(q.w*renderer.getPixelRatio())===h&&
     camera.parent===null&&camera.layers.mask===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
     camera.far===350000&&camera.zoom===1&&camera.aspect===q.z/q.w&&camera.view===null&&camera.filmOffset===0;

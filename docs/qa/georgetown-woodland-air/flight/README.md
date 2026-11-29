@@ -4,7 +4,7 @@
 
 **How to try it:** choose **Georgetown harbour** in Dispatch, select **Preview Georgetown distant woodland**, wait for **“Georgetown woodland airlight preview ready.”**, then select **Begin flight** in **Chase**. Look past the near crowns: the trees across the harbour soften into the same air as the ground. Select **Turn off Georgetown distant woodland** in Dispatch to go back. You can also open `?departure=georgetown-low&georgetownWoodlandAir=1`.
 
-**This first preview requires a 1,200 × 760 game canvas at 1× pixel ratio, ordinary WebGL 2, and four-sample antialiasing.** If this profile or the original assets are unavailable, or you begin before Ready, that flight keeps the original appearance. A normal pause keeps an already active appearance. Opening the flight atlas or help, changing camera or render size, or losing the graphics context retires it; merely returning does not turn it back on. Re-enter Dispatch and begin a fresh ready flight. Standard scenery without this choice never loads the optional renderer.
+**Use one of two tested viewport formats: 1,200 × 760 at 1×, or [960 × 608 CSS pixels on a 2× browser display](../hidpi/) with 1,440 × 912 internal rendering.** Both need ordinary WebGL 2 and four-sample antialiasing. If the viewport matches neither format, the original assets are unavailable, or you begin before Ready, that flight keeps the original appearance. A normal pause keeps an already active appearance. Opening the flight atlas or help, changing camera or render size, or losing the graphics context retires it; merely returning does not turn it back on. Re-enter Dispatch and begin a fresh ready flight. Standard scenery without this choice never loads the optional renderer.
 
 ## What changed
 

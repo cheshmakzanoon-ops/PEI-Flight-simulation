@@ -1,0 +1,46 @@
+{
+  "scope": "Real viewer only, second exact pixel ratio prospectively; no shader override or browser camera posing",
+  "pass": true,
+  "cases": {
+    "plainHasNoOptionalController": true,
+    "manualCardNavigation": true,
+    "requestedExactViewer": [
+      960,
+      608,
+      2,
+      1440,
+      912
+    ],
+    "deviceReadyNoPaintInDispatch": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0,
+      "activeRoots": 208,
+      "scans": 2
+    },
+    "trustObservedOnBegin": true,
+    "liveAfterRealReady": {
+      "phase": "ready",
+      "admitted": true,
+      "draws": 4,
+      "activeRoots": 208,
+      "scans": 3
+    },
+    "onePixelResizeRetires": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "returnCannotRearm": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "unsupportedDialogUsesStock": {
+      "phase": "stock",
+      "admitted": false,
+      "draws": 0
+    }
+  },
+  "errors": []
+}
