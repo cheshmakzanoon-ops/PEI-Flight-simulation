@@ -1,0 +1,1092 @@
+{
+  "actualOldSHA256": "52b43ee62c4393271fa1474eb85b5e0b49a321adb22b1428cb256e7e1a1ecce0",
+  "alignment": "CGVD2013 unchanged; subtract common .12m virtual rendering lift only",
+  "geometryContinuitySHA256": "4b69bd34969c5a9fc999afa6ca79669b96e50e16d33402e0c398d4e1f119ce51",
+  "geometrySHA256": "8c241d16ff0ec73fbb8cc6ccf16d4eb4b8096ce15ee6fa6b7f7978a7eaeaf44e",
+  "independentOldSHA256": "7a80e129286566151e78e1a2e8e6ffda6aee7a319f294bdd44d60cf042f5f7f8",
+  "independentProtocolSHA256": "c8fe6dbb84013ebb14e5db843b8f1495d84b58a3b09565f5eaf91d9f58061f44",
+  "nativePlanSHA256": "9fdb6450d026a8213fe1313ca8fb7d7fc8708d186bef983ca7f01d61cee2cbed",
+  "originalSurveyFreeWindowSHA256": "bc3725a5881cd3b7f23a09222681addfe7abafca41464084c7ec79e932e0520e",
+  "policySHA256": "5e86cebf40b7c27340e7d0c8d3bdc3bf503c7084c45b54cac6b65c7c9916d49a",
+  "referenceCustody": {
+    "attemptedBytes": 2148236,
+    "completeExactRanges": [
+      {
+        "bytes": 8192,
+        "offset": 0,
+        "role": "head/primary IFD/GeoKeys",
+        "sha256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5"
+      },
+      {
+        "bytes": 8,
+        "offset": 449752,
+        "role": "primary tile 55803 source address",
+        "sha256": "f76e80e51d20a5dcef6b4e2bb9a78cc709b1200ebee70d859eb4acf7444b2b9c"
+      },
+      {
+        "bytes": 4,
+        "offset": 884284,
+        "role": "primary tile 55803 source length",
+        "sha256": "2ea2a8432be518301090cf45fc1c0def9c938302d9937424aa63ea6f0616bb04"
+      },
+      {
+        "bytes": 8,
+        "offset": 449760,
+        "role": "primary tile 55804 source address",
+        "sha256": "dc57a742c7369f9ee22039c0035e83c1606ee166b970443d2d00c9ccf935e766"
+      },
+      {
+        "bytes": 4,
+        "offset": 884288,
+        "role": "primary tile 55804 source length",
+        "sha256": "b36a5c6373a37891ae242c1af13b752d2f94d3ca0cefa5cfcfa97caa02577059"
+      },
+      {
+        "bytes": 1113790,
+        "offset": 29288899237,
+        "role": "primary tile 55803 original LZW (evaluator only)",
+        "sha256": "0e8b03c58b9c574272a95f4dd852933f2a5df162f67f8ffdb4709663c3c750e4"
+      },
+      {
+        "bytes": 1026230,
+        "offset": 29290013035,
+        "role": "primary tile 55804 original LZW (evaluator only)",
+        "sha256": "ebf7786533bd1fc7c0d8d21dcd1c50c7dace317b3e3558d7a999aab7ec469505"
+      }
+    ],
+    "note": "Native decompression of the two unavoidable contributing tiles in memory; only authorized one-pixel readbacks enter paired scores. No height, image, reference word, probe-location array, or raw staging artifacts exported.",
+    "publisher": "Natural Resources Canada CanElevation, Prince Edward Island 2020 named project 1 m DTM",
+    "requestCountIncludingRefused": 7,
+    "scope": "Same-acquisition finer product consistency, not a raw-return or independent acquisition validation.",
+    "source": {
+      "axisOrder": "Easting/Northing",
+      "first8192SHA256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5",
+      "horizontalCRS": "EPSG:3979",
+      "license": "https://open.canada.ca/en/open-government-licence-canada",
+      "nativeNoData": -32767.0,
+      "nativeTileSide": 512,
+      "objectBytes": 34973844421,
+      "primaryFullResolutionTiles": [
+        55803,
+        55804
+      ],
+      "rasterRowsColumns": [
+        108635,
+        197442
+      ],
+      "sourceProductCatalogue": "https://open.canada.ca/data/dataset/957782bf-847c-4644-a757-e383c0057995",
+      "strongETag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+      "unresampledPixelAreaNorthwestCornerEastingNorthing": [
+        2261621,
+        371370
+      ],
+      "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+      "verticalDatum": "CGVD2013 orthometric metre as specified for the original project product; GeoTIFF projected keys are horizontal"
+    },
+    "transportCaps": {
+      "bodyBytes": 3000000,
+      "requestCount": 7
+    }
+  },
+  "result": {
+    "bothModelsSameReference": {
+      "candidate": {
+        "absoluteP90M": 0.7466560966428668,
+        "meanAbsoluteM": 0.31470643876367166,
+        "medianAbsoluteM": 0.22525488398175408,
+        "medianSignedM": 0.20448156952916463
+      },
+      "candidateP90OverOld": 0.36410305603445237,
+      "old": {
+        "absoluteP90M": 2.050672424381454,
+        "meanAbsoluteM": 1.2274135163680648,
+        "medianAbsoluteM": 1.1476600987176795,
+        "medianSignedM": 1.1476600987176795
+      }
+    },
+    "checks": {
+      "all19ParentsAboveFloor": true,
+      "bothFoldsInEveryParent": true,
+      "candidateAbsoluteP90": false,
+      "candidateRelativeP90": true,
+      "candidateSignedMedianBias": false,
+      "enoughParentsAboveHigherFloor": true,
+      "nativeCoverageFloorInEachOriginalWindow": true,
+      "nativeCoverageGlobal": true,
+      "noPerParentMAERegression": true,
+      "pooledPairedMetricBins": true
+    },
+    "decision": "HOLD original 1 m finer-product consistency; no alternate source or score",
+    "equalParentMeanOfMAEs": {
+      "candidate": 0.3151175207657407,
+      "old": 1.2277318105124815
+    },
+    "folds": {
+      "A": {
+        "paired1mBins": 1661,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.5847920587198256,
+            "meanAbsoluteM": 0.27249537603358664,
+            "medianAbsoluteM": 0.20632051880988556,
+            "medianSignedM": 0.18417561642413105
+          },
+          "candidateP90OverOld": 0.27901662796154225,
+          "old": {
+            "absoluteP90M": 2.0959039717175187,
+            "meanAbsoluteM": 1.2917039597192799,
+            "medianAbsoluteM": 1.1975298583361358,
+            "medianSignedM": 1.1975298583361358
+          }
+        }
+      },
+      "B": {
+        "paired1mBins": 609,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.9558373644484696,
+            "meanAbsoluteM": 0.42983382003570964,
+            "medianAbsoluteM": 0.31332494344009376,
+            "medianSignedM": 0.31240443621019054
+          },
+          "candidateP90OverOld": 0.5348846086002841,
+          "old": {
+            "absoluteP90M": 1.7869973244318211,
+            "meanAbsoluteM": 1.0520663465710727,
+            "medianAbsoluteM": 0.9976154461085684,
+            "medianSignedM": 0.9976154461085684
+          }
+        }
+      }
+    },
+    "metricSemantics": "For each unchanged original source XY, signed errors = predicted surface minus original Float32 reference. Median paired errors for each EPSG2961 half-open 1 m cell, quantile(method=linear) then equal 1 m cell weights. The mask is the identical strictly declared source NoData only.",
+    "originalWindowsCountsOnly": [
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1029,
+        "plannedMetricBins": 88,
+        "plannedNativePixels": 102,
+        "validMetricBins": 88,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1029,
+        "plannedMetricBins": 29,
+        "plannedNativePixels": 37,
+        "validMetricBins": 29,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1030,
+        "plannedMetricBins": 88,
+        "plannedNativePixels": 101,
+        "validMetricBins": 88,
+        "validNativePixels": 101
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1030,
+        "plannedMetricBins": 32,
+        "plannedNativePixels": 37,
+        "validMetricBins": 32,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1139,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1139,
+        "plannedMetricBins": 34,
+        "plannedNativePixels": 37,
+        "validMetricBins": 34,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1140,
+        "plannedMetricBins": 89,
+        "plannedNativePixels": 102,
+        "validMetricBins": 89,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1140,
+        "plannedMetricBins": 31,
+        "plannedNativePixels": 36,
+        "validMetricBins": 31,
+        "validNativePixels": 36
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1141,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 103,
+        "validMetricBins": 87,
+        "validNativePixels": 103
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1141,
+        "plannedMetricBins": 34,
+        "plannedNativePixels": 37,
+        "validMetricBins": 34,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1142,
+        "plannedMetricBins": 90,
+        "plannedNativePixels": 102,
+        "validMetricBins": 90,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1142,
+        "plannedMetricBins": 34,
+        "plannedNativePixels": 38,
+        "validMetricBins": 34,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1143,
+        "plannedMetricBins": 90,
+        "plannedNativePixels": 102,
+        "validMetricBins": 90,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1143,
+        "plannedMetricBins": 31,
+        "plannedNativePixels": 37,
+        "validMetricBins": 31,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1251,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1251,
+        "plannedMetricBins": 30,
+        "plannedNativePixels": 37,
+        "validMetricBins": 30,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1252,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1252,
+        "plannedMetricBins": 31,
+        "plannedNativePixels": 38,
+        "validMetricBins": 31,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1253,
+        "plannedMetricBins": 86,
+        "plannedNativePixels": 102,
+        "validMetricBins": 86,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1253,
+        "plannedMetricBins": 35,
+        "plannedNativePixels": 38,
+        "validMetricBins": 35,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1255,
+        "plannedMetricBins": 88,
+        "plannedNativePixels": 103,
+        "validMetricBins": 88,
+        "validNativePixels": 103
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1255,
+        "plannedMetricBins": 33,
+        "plannedNativePixels": 35,
+        "validMetricBins": 33,
+        "validNativePixels": 35
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1363,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1363,
+        "plannedMetricBins": 30,
+        "plannedNativePixels": 37,
+        "validMetricBins": 30,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1366,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1366,
+        "plannedMetricBins": 31,
+        "plannedNativePixels": 37,
+        "validMetricBins": 31,
+        "validNativePixels": 37
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1367,
+        "plannedMetricBins": 86,
+        "plannedNativePixels": 102,
+        "validMetricBins": 86,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1367,
+        "plannedMetricBins": 35,
+        "plannedNativePixels": 38,
+        "validMetricBins": 35,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1368,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1368,
+        "plannedMetricBins": 31,
+        "plannedNativePixels": 35,
+        "validMetricBins": 31,
+        "validNativePixels": 35
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1369,
+        "plannedMetricBins": 89,
+        "plannedNativePixels": 103,
+        "validMetricBins": 89,
+        "validNativePixels": 103
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1369,
+        "plannedMetricBins": 33,
+        "plannedNativePixels": 38,
+        "validMetricBins": 33,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1479,
+        "plannedMetricBins": 86,
+        "plannedNativePixels": 103,
+        "validMetricBins": 86,
+        "validNativePixels": 103
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1479,
+        "plannedMetricBins": 32,
+        "plannedNativePixels": 38,
+        "validMetricBins": 32,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1480,
+        "plannedMetricBins": 87,
+        "plannedNativePixels": 102,
+        "validMetricBins": 87,
+        "validNativePixels": 102
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1480,
+        "plannedMetricBins": 30,
+        "plannedNativePixels": 38,
+        "validMetricBins": 30,
+        "validNativePixels": 38
+      },
+      {
+        "fold": "A",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1481,
+        "plannedMetricBins": 85,
+        "plannedNativePixels": 103,
+        "validMetricBins": 85,
+        "validNativePixels": 103
+      },
+      {
+        "fold": "B",
+        "nativeCoveragePass": true,
+        "nativeNoData": 0,
+        "parent": 1481,
+        "plannedMetricBins": 33,
+        "plannedNativePixels": 36,
+        "validMetricBins": 33,
+        "validNativePixels": 36
+      }
+    ],
+    "parentAggregates": [
+      {
+        "candidateMinusOldMAEM": -1.425315618201231,
+        "countsByFold": {
+          "A": 88,
+          "B": 29
+        },
+        "paired1mBins": 117,
+        "parent": 1029,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 1.5376335998568045,
+            "meanAbsoluteM": 0.756273240770692,
+            "medianAbsoluteM": 0.5961491520828304,
+            "medianSignedM": 0.5961491520828304
+          },
+          "candidateP90OverOld": 0.6561987633851982,
+          "old": {
+            "absoluteP90M": 2.3432436719698466,
+            "meanAbsoluteM": 2.181588858971923,
+            "medianAbsoluteM": 2.1983946120934057,
+            "medianSignedM": 2.1983946120934057
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.0634654376134831,
+        "countsByFold": {
+          "A": 88,
+          "B": 32
+        },
+        "paired1mBins": 120,
+        "parent": 1030,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 1.0264761022756141,
+            "meanAbsoluteM": 0.8069561236044448,
+            "medianAbsoluteM": 0.8389082024345971,
+            "medianSignedM": 0.8389082024345971
+          },
+          "candidateP90OverOld": 0.4175256174940026,
+          "old": {
+            "absoluteP90M": 2.4584745444759655,
+            "meanAbsoluteM": 1.870421561217928,
+            "medianAbsoluteM": 1.896686191281848,
+            "medianSignedM": 1.896686191281848
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.5662205303736084,
+        "countsByFold": {
+          "A": 87,
+          "B": 34
+        },
+        "paired1mBins": 121,
+        "parent": 1139,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.5103336428682539,
+            "meanAbsoluteM": 0.2621410729542909,
+            "medianAbsoluteM": 0.22310259424669,
+            "medianSignedM": -0.0024678292032298543
+          },
+          "candidateP90OverOld": 0.44617394200199717,
+          "old": {
+            "absoluteP90M": 1.1437997489910998,
+            "meanAbsoluteM": 0.8283616033278993,
+            "medianAbsoluteM": 0.7919776276381683,
+            "medianSignedM": 0.7919776276381683
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.5595590566782441,
+        "countsByFold": {
+          "A": 89,
+          "B": 31
+        },
+        "paired1mBins": 120,
+        "parent": 1140,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.15196096538699871,
+            "meanAbsoluteM": 0.08087004553888018,
+            "medianAbsoluteM": 0.07514617461534989,
+            "medianSignedM": -0.011088155993029147
+          },
+          "candidateP90OverOld": 0.15353661776581756,
+          "old": {
+            "absoluteP90M": 0.9897376117714008,
+            "meanAbsoluteM": 0.6404291022171243,
+            "medianAbsoluteM": 0.735228190125957,
+            "medianSignedM": 0.735228190125957
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.0383984616919628,
+        "countsByFold": {
+          "A": 87,
+          "B": 34
+        },
+        "paired1mBins": 121,
+        "parent": 1141,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.36530014258595145,
+            "meanAbsoluteM": 0.1909421680086969,
+            "medianAbsoluteM": 0.16464141296949464,
+            "medianSignedM": 0.16464141296949464
+          },
+          "candidateP90OverOld": 0.27749133387938396,
+          "old": {
+            "absoluteP90M": 1.3164380216094784,
+            "meanAbsoluteM": 1.2293406297006597,
+            "medianAbsoluteM": 1.2241437296092492,
+            "medianSignedM": 1.2241437296092492
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.2524489612605907,
+        "countsByFold": {
+          "A": 90,
+          "B": 34
+        },
+        "paired1mBins": 124,
+        "parent": 1142,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.257373609775976,
+            "meanAbsoluteM": 0.08867082658901528,
+            "medianAbsoluteM": 0.04748465543272129,
+            "medianSignedM": 0.02290697301434541
+          },
+          "candidateP90OverOld": 0.18395664187595134,
+          "old": {
+            "absoluteP90M": 1.39909930487605,
+            "meanAbsoluteM": 1.341119787849606,
+            "medianAbsoluteM": 1.3414837069436683,
+            "medianSignedM": 1.3414837069436683
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.2868638499505405,
+        "countsByFold": {
+          "A": 90,
+          "B": 31
+        },
+        "paired1mBins": 121,
+        "parent": 1143,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 1.0594772240691768,
+            "meanAbsoluteM": 0.7410429126407551,
+            "medianAbsoluteM": 0.6985924986457874,
+            "medianSignedM": 0.6985924986457874
+          },
+          "candidateP90OverOld": 0.4863415213167366,
+          "old": {
+            "absoluteP90M": 2.178463441082954,
+            "meanAbsoluteM": 2.0279067625912957,
+            "medianAbsoluteM": 2.094965565592503,
+            "medianSignedM": 2.094965565592503
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.1767357388307833,
+        "countsByFold": {
+          "A": 87,
+          "B": 30
+        },
+        "paired1mBins": 117,
+        "parent": 1251,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.8481199676718504,
+            "meanAbsoluteM": 0.3631173695159389,
+            "medianAbsoluteM": 0.2688978594939062,
+            "medianSignedM": 0.2688978594939062
+          },
+          "candidateP90OverOld": 0.5073619207269232,
+          "old": {
+            "absoluteP90M": 1.6716271620398822,
+            "meanAbsoluteM": 1.5398531083467222,
+            "medianAbsoluteM": 1.5426649357545692,
+            "medianSignedM": 1.5426649357545692
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.7336231899877175,
+        "countsByFold": {
+          "A": 87,
+          "B": 31
+        },
+        "paired1mBins": 118,
+        "parent": 1252,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.3411028079197674,
+            "meanAbsoluteM": 0.15972223690009915,
+            "medianAbsoluteM": 0.13041027493396662,
+            "medianSignedM": 0.0688323809563407
+          },
+          "candidateP90OverOld": 0.32211437414067173,
+          "old": {
+            "absoluteP90M": 1.0589493524769036,
+            "meanAbsoluteM": 0.8933454268878166,
+            "medianAbsoluteM": 0.9398860282687576,
+            "medianSignedM": 0.9398860282687576
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.0392860887398796,
+        "countsByFold": {
+          "A": 86,
+          "B": 35
+        },
+        "paired1mBins": 121,
+        "parent": 1253,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.5351460869114852,
+            "meanAbsoluteM": 0.3237765537482332,
+            "medianAbsoluteM": 0.3452388108448581,
+            "medianSignedM": 0.3452388108448581
+          },
+          "candidateP90OverOld": 0.3518759396235719,
+          "old": {
+            "absoluteP90M": 1.5208373936676978,
+            "meanAbsoluteM": 1.3630626424881127,
+            "medianAbsoluteM": 1.474710794965695,
+            "medianSignedM": 1.474710794965695
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.4863330670756664,
+        "countsByFold": {
+          "A": 88,
+          "B": 33
+        },
+        "paired1mBins": 121,
+        "parent": 1255,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.3112037473118505,
+            "meanAbsoluteM": 0.16227736948587218,
+            "medianAbsoluteM": 0.15853197130205032,
+            "medianSignedM": -0.15853197130205032
+          },
+          "candidateP90OverOld": 0.3577669166761214,
+          "old": {
+            "absoluteP90M": 0.8698505446035316,
+            "meanAbsoluteM": 0.6486104365615386,
+            "medianAbsoluteM": 0.7134973943445146,
+            "medianSignedM": 0.7134973943445146
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.988946640329283,
+        "countsByFold": {
+          "A": 87,
+          "B": 30
+        },
+        "paired1mBins": 117,
+        "parent": 1363,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.6002403148143663,
+            "meanAbsoluteM": 0.4907950126786125,
+            "medianAbsoluteM": 0.48839701322213,
+            "medianSignedM": 0.48839701322213
+          },
+          "candidateP90OverOld": 0.35292031097204546,
+          "old": {
+            "absoluteP90M": 1.7007814403232544,
+            "meanAbsoluteM": 1.4797416530078955,
+            "medianAbsoluteM": 1.622075730913867,
+            "medianSignedM": 1.622075730913867
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.7522730351032713,
+        "countsByFold": {
+          "A": 87,
+          "B": 31
+        },
+        "paired1mBins": 118,
+        "parent": 1366,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.7806691086156575,
+            "meanAbsoluteM": 0.2653135055851402,
+            "medianAbsoluteM": 0.10902239202965447,
+            "medianSignedM": 0.07997884564468016
+          },
+          "candidateP90OverOld": 0.5992229782330886,
+          "old": {
+            "absoluteP90M": 1.3028023573421599,
+            "meanAbsoluteM": 1.0175865406884115,
+            "medianAbsoluteM": 0.9606151230600233,
+            "medianSignedM": 0.9606151230600233
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -1.1808640058671982,
+        "countsByFold": {
+          "A": 86,
+          "B": 35
+        },
+        "paired1mBins": 121,
+        "parent": 1367,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.715001099894014,
+            "meanAbsoluteM": 0.40024742111872597,
+            "medianAbsoluteM": 0.380520302185106,
+            "medianSignedM": 0.380520302185106
+          },
+          "candidateP90OverOld": 0.3889976338820239,
+          "old": {
+            "absoluteP90M": 1.8380602801066424,
+            "meanAbsoluteM": 1.581111426985924,
+            "medianAbsoluteM": 1.5885523955726608,
+            "medianSignedM": 1.5885523955726608
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.9043555368295927,
+        "countsByFold": {
+          "A": 87,
+          "B": 31
+        },
+        "paired1mBins": 118,
+        "parent": 1368,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.3237583005925135,
+            "meanAbsoluteM": 0.18697404598064493,
+            "medianAbsoluteM": 0.1743109225668853,
+            "medianSignedM": 0.1743109225668853
+          },
+          "candidateP90OverOld": 0.23896175818126106,
+          "old": {
+            "absoluteP90M": 1.3548540279274779,
+            "meanAbsoluteM": 1.0913295828102376,
+            "medianAbsoluteM": 1.1528458651894322,
+            "medianSignedM": 1.1528458651894322
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.6634321046115883,
+        "countsByFold": {
+          "A": 89,
+          "B": 33
+        },
+        "paired1mBins": 122,
+        "parent": 1369,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.3456954717976014,
+            "meanAbsoluteM": 0.26350241475501995,
+            "medianAbsoluteM": 0.2601522937068186,
+            "medianSignedM": 0.2601522937068186
+          },
+          "candidateP90OverOld": 0.3305285872908815,
+          "old": {
+            "absoluteP90M": 1.0458867556087434,
+            "meanAbsoluteM": 0.9269345193666082,
+            "medianAbsoluteM": 0.97933943100651,
+            "medianSignedM": 0.97933943100651
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.6220298469499078,
+        "countsByFold": {
+          "A": 86,
+          "B": 32
+        },
+        "paired1mBins": 118,
+        "parent": 1479,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.2747714693630133,
+            "meanAbsoluteM": 0.16239337811812246,
+            "medianAbsoluteM": 0.1573905228143122,
+            "medianSignedM": 0.060928256067628084
+          },
+          "candidateP90OverOld": 0.2698494734679305,
+          "old": {
+            "absoluteP90M": 1.01823978320887,
+            "meanAbsoluteM": 0.7844232250680303,
+            "medianAbsoluteM": 0.7801563847246964,
+            "medianSignedM": 0.7801563847246964
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.853542638549521,
+        "countsByFold": {
+          "A": 87,
+          "B": 30
+        },
+        "paired1mBins": 117,
+        "parent": 1480,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.21846563120301,
+            "meanAbsoluteM": 0.1026493910011497,
+            "medianAbsoluteM": 0.09123900377394634,
+            "medianSignedM": 0.09123900377394634
+          },
+          "candidateP90OverOld": 0.20730881299034987,
+          "old": {
+            "absoluteP90M": 1.053817385048553,
+            "meanAbsoluteM": 0.9561920295506706,
+            "medianAbsoluteM": 1.0023844662490546,
+            "medianSignedM": 1.0023844662490546
+          }
+        }
+      },
+      {
+        "candidateMinusOldMAEM": -0.7459776965440083,
+        "countsByFold": {
+          "A": 85,
+          "B": 33
+        },
+        "paired1mBins": 118,
+        "parent": 1481,
+        "passMAERegression": true,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.3595588128131257,
+            "meanAbsoluteM": 0.17956780555473772,
+            "medianAbsoluteM": 0.160056139827784,
+            "medianSignedM": 0.160056139827784
+          },
+          "candidateP90OverOld": 0.30023430263583367,
+          "old": {
+            "absoluteP90M": 1.1975940445727453,
+            "meanAbsoluteM": 0.925545502098746,
+            "medianAbsoluteM": 0.9132610426227519,
+            "medianSignedM": 0.9132610426227519
+          }
+        }
+      }
+    ],
+    "policy": {
+      "globalNativePercent": 95,
+      "highParentsEach": 64,
+      "highParentsMinimumCount": 12,
+      "maxCandidateAbsoluteP90M": 0.4,
+      "maxCandidateP90FractionOfStock": 0.68,
+      "maxGlobalAbsSignedMedianM": 0.15,
+      "maxPerParentAbsoluteErrorMeanRegressionM": 0.15,
+      "minAllParentsEach": 32,
+      "minEachFoldEachParent": 8,
+      "minPairedBins": 1550,
+      "minimumPerWindowNativePercent": 90
+    },
+    "strata": {
+      "core": {
+        "paired1mBins": 760,
+        "plannedMetricBins": 760,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.35928181749296556,
+            "meanAbsoluteM": 0.17933421418156,
+            "medianAbsoluteM": 0.13561146689913706,
+            "medianSignedM": 0.10077241433748618
+          },
+          "candidateP90OverOld": 0.20914477976894927,
+          "old": {
+            "absoluteP90M": 1.7178617505532712,
+            "meanAbsoluteM": 1.2253866806316187,
+            "medianAbsoluteM": 1.218950468297118,
+            "medianSignedM": 1.218950468297118
+          }
+        }
+      },
+      "mixed": {
+        "paired1mBins": 9,
+        "plannedMetricBins": 9
+      },
+      "taper": {
+        "paired1mBins": 1501,
+        "plannedMetricBins": 1501,
+        "stats": {
+          "candidate": {
+            "absoluteP90M": 0.8164782010815479,
+            "meanAbsoluteM": 0.3839153215215671,
+            "medianAbsoluteM": 0.30134747837348286,
+            "medianSignedM": 0.29259382515005683
+          },
+          "candidateP90OverOld": 0.3885920535606677,
+          "old": {
+            "absoluteP90M": 2.1011191392108017,
+            "meanAbsoluteM": 1.2271783489250656,
+            "medianAbsoluteM": 1.083926899662476,
+            "medianSignedM": 1.083926899662476
+          }
+        }
+      }
+    },
+    "summary": {
+      "missingOriginalNoDataCells": 0,
+      "pairedMetricBins": 2270,
+      "plannedMetricBins": 2270,
+      "plannedNativeCells": 2646,
+      "validNativeCells": 2646,
+      "validRasterCentresPerPairedBin": 1.1656387665198238
+    }
+  },
+  "scope": "Frozen original vs coarse-derived intact 19. Consistency against the 2020 named fine DTM; may share survey inputs with original overview. No raw points, independent acquisition, refit, collision or playable accuracy claim.",
+  "strataSHA256": "37e31e50a6d7a7e4a0b8e021b214a4d05a7922ddea9a5b0a5400273db1f31ca5",
+  "originalAggregateReceiptSHA256": "a50db3d8990b3be3a27c35448066552ae62f6782fb3ed0156265a73236a2532f",
+  "publishedReceiptScope": "Unaltered numerical results and public source custody; private operational authorization removed. No selected reference heights are included."
+}

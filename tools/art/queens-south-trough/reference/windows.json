@@ -1,0 +1,481 @@
+{
+  "scope": "Geometry-only prospective fine reference comparison of immutable published coarse-derived N vs O, 19 fixed 15-16 parents; no sampler input, no author fit, no held dataset body/metadata inspected, no approval to acquire.",
+  "sourceReceiptSHA256": "8c241d16ff0ec73fbb8cc6ccf16d4eb4b8096ce15ee6fa6b7f7978a7eaeaf44e",
+  "oldWordSHA256": "2366392ac5679b7141ee297ed786cfcdd4168e937dfaabf3dde28ec6a87501c5",
+  "newWordSHA256": "a3d4fa5fb50648060ee1d2598c2696e53ad5095bd97827f9257ad6d0676f8ff4",
+  "projection": {
+    "CRS": "EPSG:2961",
+    "alwaysXY": true,
+    "gradeReference": "CGVD2013 metre must be externally authenticated before release",
+    "transform": "linear project inverse from exact old world then GDAL EPSG:4326\u21922961, dense closed perimeter and .501 m interior reserve",
+    "worldOrigin": [
+      -3046.515416718781,
+      30013.492613549497
+    ],
+    "metresPerLongitudeLatitude": [
+      76762.59317717304,
+      111161.08375388647
+    ]
+  },
+  "unitWindows": "Integer absolute [e0,n0,e1,n1], half-open per cell with closed source support check. Do not reinterpret axes from the asset object name. For another original CRS use approved deterministic axis transform, no geometry or reselect; fail if incompatible.",
+  "rule": "A=12 m centered in original parent; B=8 m centered on original NW 1/4 in each axis; round transformed center to nearest integer, ties up. Actual source pixel eligibility is determined at original eligible point XY in registered cell, not at a ghost bin center.",
+  "cellCount": 3952,
+  "windows": [
+    {
+      "parent": 1029,
+      "fold": "A",
+      "box": [
+        479634,
+        5122062,
+        479646,
+        5122074
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.930478400943002
+    },
+    {
+      "parent": 1029,
+      "fold": "B",
+      "box": [
+        479622,
+        5122077,
+        479630,
+        5122085
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.983830090761977
+    },
+    {
+      "parent": 1030,
+      "fold": "A",
+      "box": [
+        479689,
+        5122062,
+        479701,
+        5122074
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.74761123658976
+    },
+    {
+      "parent": 1030,
+      "fold": "B",
+      "box": [
+        479677,
+        5122077,
+        479685,
+        5122085
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.80081865510902
+    },
+    {
+      "parent": 1139,
+      "fold": "A",
+      "box": [
+        479525,
+        5122010,
+        479537,
+        5122022
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.984735907777353
+    },
+    {
+      "parent": 1139,
+      "fold": "B",
+      "box": [
+        479513,
+        5122025,
+        479521,
+        5122033
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.038372638883995
+    },
+    {
+      "parent": 1140,
+      "fold": "A",
+      "box": [
+        479579,
+        5122010,
+        479591,
+        5122022
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.804229364519358
+    },
+    {
+      "parent": 1140,
+      "fold": "B",
+      "box": [
+        479568,
+        5122025,
+        479576,
+        5122033
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.85438361143075
+    },
+    {
+      "parent": 1141,
+      "fold": "A",
+      "box": [
+        479634,
+        5122009,
+        479646,
+        5122021
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.64855413195029
+    },
+    {
+      "parent": 1141,
+      "fold": "B",
+      "box": [
+        479622,
+        5122025,
+        479630,
+        5122033
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.674221217079207
+    },
+    {
+      "parent": 1142,
+      "fold": "A",
+      "box": [
+        479689,
+        5122009,
+        479701,
+        5122021
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.831524431386622
+    },
+    {
+      "parent": 1142,
+      "fold": "B",
+      "box": [
+        479677,
+        5122024,
+        479685,
+        5122032
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.491207256593242
+    },
+    {
+      "parent": 1143,
+      "fold": "A",
+      "box": [
+        479743,
+        5122009,
+        479755,
+        5122021
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 20.010686621267006
+    },
+    {
+      "parent": 1143,
+      "fold": "B",
+      "box": [
+        479732,
+        5122024,
+        479740,
+        5122032
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.308693638751937
+    },
+    {
+      "parent": 1251,
+      "fold": "A",
+      "box": [
+        479524,
+        5121958,
+        479536,
+        5121970
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.67847344373141
+    },
+    {
+      "parent": 1251,
+      "fold": "B",
+      "box": [
+        479513,
+        5121973,
+        479521,
+        5121981
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.728762140030943
+    },
+    {
+      "parent": 1252,
+      "fold": "A",
+      "box": [
+        479579,
+        5121957,
+        479591,
+        5121969
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.774692041575314
+    },
+    {
+      "parent": 1252,
+      "fold": "B",
+      "box": [
+        479567,
+        5121972,
+        479575,
+        5121980
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.186630619120972
+    },
+    {
+      "parent": 1253,
+      "fold": "A",
+      "box": [
+        479634,
+        5121957,
+        479646,
+        5121969
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.958154120203172
+    },
+    {
+      "parent": 1253,
+      "fold": "B",
+      "box": [
+        479622,
+        5121972,
+        479630,
+        5121980
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.364611129399849
+    },
+    {
+      "parent": 1255,
+      "fold": "A",
+      "box": [
+        479743,
+        5121957,
+        479755,
+        5121969
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.94934501838749
+    },
+    {
+      "parent": 1255,
+      "fold": "B",
+      "box": [
+        479731,
+        5121972,
+        479739,
+        5121980
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.002409043522198
+    },
+    {
+      "parent": 1363,
+      "fold": "A",
+      "box": [
+        479524,
+        5121905,
+        479536,
+        5121917
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.90058088028384
+    },
+    {
+      "parent": 1363,
+      "fold": "B",
+      "box": [
+        479513,
+        5121920,
+        479521,
+        5121928
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.41915036805184
+    },
+    {
+      "parent": 1366,
+      "fold": "A",
+      "box": [
+        479688,
+        5121905,
+        479700,
+        5121917
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.822123992020217
+    },
+    {
+      "parent": 1366,
+      "fold": "B",
+      "box": [
+        479677,
+        5121920,
+        479685,
+        5121928
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.872008508528914
+    },
+    {
+      "parent": 1367,
+      "fold": "A",
+      "box": [
+        479743,
+        5121905,
+        479755,
+        5121917
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.63975161618895
+    },
+    {
+      "parent": 1367,
+      "fold": "B",
+      "box": [
+        479731,
+        5121920,
+        479739,
+        5121928
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 8.69281477131073
+    },
+    {
+      "parent": 1368,
+      "fold": "A",
+      "box": [
+        479797,
+        5121904,
+        479809,
+        5121916
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.808799280169108
+    },
+    {
+      "parent": 1368,
+      "fold": "B",
+      "box": [
+        479786,
+        5121919,
+        479794,
+        5121927
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.510787447199073
+    },
+    {
+      "parent": 1369,
+      "fold": "A",
+      "box": [
+        479852,
+        5121904,
+        479864,
+        5121916
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.990297237596128
+    },
+    {
+      "parent": 1369,
+      "fold": "B",
+      "box": [
+        479840,
+        5121919,
+        479848,
+        5121927
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.218929270958373
+    },
+    {
+      "parent": 1479,
+      "fold": "A",
+      "box": [
+        479743,
+        5121852,
+        479755,
+        5121864
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.93970531380525
+    },
+    {
+      "parent": 1479,
+      "fold": "B",
+      "box": [
+        479731,
+        5121867,
+        479739,
+        5121875
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.382975311047112
+    },
+    {
+      "parent": 1480,
+      "fold": "A",
+      "box": [
+        479797,
+        5121852,
+        479809,
+        5121864
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 20.118381742199585
+    },
+    {
+      "parent": 1480,
+      "fold": "B",
+      "box": [
+        479786,
+        5121867,
+        479794,
+        5121875
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.200956460827008
+    },
+    {
+      "parent": 1481,
+      "fold": "A",
+      "box": [
+        479852,
+        5121852,
+        479864,
+        5121864
+      ],
+      "wholeCellCount": 144,
+      "conservativeSourcePerimeterClearanceM": 19.969952016596096
+    },
+    {
+      "parent": 1481,
+      "fold": "B",
+      "box": [
+        479840,
+        5121867,
+        479848,
+        5121875
+      ],
+      "wholeCellCount": 64,
+      "conservativeSourcePerimeterClearanceM": 9.022728396495381
+    }
+  ]
+}

@@ -10,3 +10,5 @@ The nearest existing generic-road ribbon is 327.96m from the 19 cells. The neare
 **Replay:** from an installed Three.js checkout, invoke Python 3 with NumPy/GDAL/GEOS: `python3 tools/art/queens-south-trough/replay.py . /new/empty/output`. Node 24 and a C++17 compiler are needed. The runner reads original published data, recomputes both meshes locally, and checks six reference JSON reports. No photographs, raw survey sample files or generated full mesh buffers are included. GEOS round-touch behavior can slightly alter connected component splits on other builds; do not accept a mismatched hash silently. All source values and collider probes are in simulation metres, not navigation information.
 
 See [the subsequent original-only flight check](stock-native.md) for the separate live-camera verification. No proposed terrain was installed.
+
+The separate [finer-grid consistency check](finer-product-result.md) improved on the original error but failed two frozen release limits. The proposal stays out of the game.
