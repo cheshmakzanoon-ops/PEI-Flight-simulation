@@ -1,0 +1,83 @@
+{
+  "scope": "Detached northern Gulf repeat reduction for named offshore windows only. Not installed and not sea state or terrain contact.",
+  "nativeReceiptsSHA256": "30828cdf4714201d0b15337475c8c95ed69a59cd156c25552d8ddbc8f8e5fbc1",
+  "nativeStageSeals": {
+    "NATIVE-FIRST-RAW.sha256": "9acddaf2700702f5a025674a693b49517ae337488bbc76027bfd67fd262b63d1",
+    "FIXTURE-BUILD.sha256": "2e32020fa6c9364ac7abd1ce0adbd4d5b2dfad7fede2e5a9e94416282e437c2f",
+    "RAW-PALETTE-REPLAY.sha256": "6026b71037ffbb98ce09a897a5221409a7245061e104cd6bcb3028810f3e8d7c"
+  },
+  "views": [
+    {
+      "site": "northcape-wind-low",
+      "when": 3,
+      "newSupport": 17074,
+      "fullySigned": 17030,
+      "strongPure": 1660,
+      "repeatMeasure": {
+        "east86": {
+          "pairs": 27391,
+          "old": 0.4981482489438815,
+          "new": 0.09069327591015398,
+          "meaningfulReduction": true
+        },
+        "south86": {
+          "pairs": 29360,
+          "old": 0.49326241258984516,
+          "new": 0.10436318401572181,
+          "meaningfulReduction": true
+        }
+      },
+      "sampledContrastRatio": 1.0723584097733636,
+      "metricPlanarSamples": 82946,
+      "pass": true,
+      "elapsedSeconds": 3.077777777777769,
+      "exactComparisonFlags": {
+        "oldOffRestoreSameNativeRGBA": true,
+        "activeRepeatQAGainSameNativeRGBA": true,
+        "queueSame": true,
+        "rendererDraws": 358,
+        "submittedTriangles": 382412,
+        "exactOutsideTwoPixelDerivativeMargin": true,
+        "strongChangesInPartlySignedWater": 0,
+        "strongChangesOutsideAllSignedWater": 0,
+        "smallChangesOutsideSignedWaterWithinDerivativeMargin": 14
+      }
+    },
+    {
+      "site": "dalvay-lake-coastal-pass",
+      "when": 5,
+      "newSupport": 393024,
+      "fullySigned": 392401,
+      "strongPure": 318669,
+      "repeatMeasure": {
+        "east86": {
+          "pairs": 8932,
+          "old": 0.6762655667257048,
+          "new": 0.006039329024941658,
+          "meaningfulReduction": true
+        },
+        "south86": {
+          "pairs": 7896,
+          "old": 0.7369763005016629,
+          "new": 0.03856748567946952,
+          "meaningfulReduction": true
+        }
+      },
+      "sampledContrastRatio": 0.9985524814627003,
+      "metricPlanarSamples": 28012,
+      "pass": true,
+      "elapsedSeconds": 5.077777777777762,
+      "exactComparisonFlags": {
+        "oldOffRestoreSameNativeRGBA": true,
+        "activeRepeatQAGainSameNativeRGBA": true,
+        "queueSame": true,
+        "rendererDraws": 207,
+        "submittedTriangles": 296977,
+        "exactOutsideTwoPixelDerivativeMargin": true,
+        "strongChangesInPartlySignedWater": 299,
+        "strongChangesOutsideAllSignedWater": 0,
+        "smallChangesOutsideSignedWaterWithinDerivativeMargin": 17
+      }
+    }
+  ]
+}

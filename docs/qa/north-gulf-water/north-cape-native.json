@@ -1,0 +1,412 @@
+{
+  "when": 3,
+  "site": "northcape-wind-low",
+  "view": 0,
+  "sim": {
+    "x": -61575.80619019344,
+    "z": -61514.49423274344,
+    "y": 122.86889924167363,
+    "heading": 2.426007660272118,
+    "pitch": 0.040049777801229584,
+    "bank": 0,
+    "gamma": 0.006608443242879903,
+    "speed": 52.037629826444245,
+    "throttle": 0.56,
+    "engineOut": false,
+    "time": 3.077777777777769,
+    "vertical": 0.3438852201907997,
+    "alpha": 0.05744078226598966,
+    "stalled": false,
+    "status": "flying",
+    "notice": ""
+  },
+  "begin": {
+    "trusted": true
+  },
+  "projection": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+  ],
+  "viewMatrix": [
+    -0.7535135273173988,
+    0.06902222214305304,
+    -0.6537991258789867,
+    0,
+    -2.775557561562892e-17,
+    0.9944735354864951,
+    0.10498755743892063,
+    -0.0,
+    0.6574324027226616,
+    0.0791095447302391,
+    -0.7493492615482332,
+    0,
+    -5956.659798894809,
+    8992.468292180909,
+    -86389.34824316444,
+    1
+  ],
+  "eye": [
+    -61590.38424680851,
+    127.03492551479123,
+    -61531.08322045507
+  ],
+  "oldWaterY": -0.055,
+  "hashes": [
+    "80f33170de0baf3fc548e494c3138387a84b47830ec84bf046d148b42df3c1a5",
+    "2186d0fe3d93b47137740f09dee134a3eea96f8710ea32533ff5b9defc8fe85c",
+    "d07f42c800b259d39f1c48c61cc2bc819a6285754ce581107ea762c72a0aa7b1",
+    "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496"
+  ],
+  "reads": {
+    "old": {
+      "bottom": "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          4,
+          5,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "off": {
+      "bottom": "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          6,
+          7,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "a": {
+      "bottom": "bc6f9d80fe5a4f9a40dbed225cdd5d25efa4294cdfd775bc533371ed4a9de6c2",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          6,
+          7,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "26eb4d2ec7078e3386f3bd5858b299ed83880511a0ee619b38cef4057518c8b5",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "b": {
+      "bottom": "7aa8bcf124ef82c8d5cee8b2778ec2af4f6982d7bdcc463ac334c719705daafc",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          6,
+          7,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "7d81827ee5df0b4ac37d9354d5b08f0778b7d7e1ef8b99900bc9c5bdced11883",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "candidate": {
+      "bottom": "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          8,
+          9,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "qaCandidate": {
+      "bottom": "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          6,
+          7,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "repeat": {
+      "bottom": "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          8,
+          9,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    },
+    "restore": {
+      "bottom": "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d",
+      "calls": 358,
+      "tris": 382412,
+      "actual": [
+        [
+          4,
+          5,
+          4,
+          153600,
+          5123,
+          0,
+          true,
+          true,
+          [
+            {
+              "key": "skyMap",
+              "unit": 0,
+              "handle": 1,
+              "version": 1,
+              "sourceVersion": 5
+            },
+            {
+              "key": "rippleMap",
+              "unit": 4,
+              "handle": 2,
+              "version": 1,
+              "sourceVersion": 3
+            },
+            {
+              "key": "coverMap",
+              "unit": 3,
+              "handle": 3,
+              "version": 1,
+              "sourceVersion": 3
+            }
+          ]
+        ]
+      ],
+      "sha256": "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+      "queueSHA256": "6f8ede37461a57decde3bdd6062dd0eb7639a5cba0b7e7b817650aa432e00533"
+    }
+  }
+}

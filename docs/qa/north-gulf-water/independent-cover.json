@@ -1,0 +1,240 @@
+{
+  "scope": "stock source and nonoccluded synthetic-cadence planar opportunity, not actual pixel contribution, identity or tide",
+  "pins": {
+    "coverGzip": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "disjoins": [
+    {
+      "i": 0,
+      "j": 1,
+      "gapM": 33477.26599060111
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "gapM": 38874.16295380084
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "gapM": 95698.36801333935
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "gapM": 92485.10947674482
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "gapM": 54503.37247931395
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "gapM": 48096.242547042355
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "gapM": 129307.24868338092
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "gapM": 69686.25486900994
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "gapM": 79464.19959188982
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "gapM": 88866.41168837444
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "gapM": 63888.316951333385
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "gapM": 32912.68928255785
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "gapM": 152218.8170045572
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "gapM": 54315.96880620959
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "gapM": 96424.72044094032
+    }
+  ],
+  "aperture": [
+    {
+      "route": "northcape-wind-low",
+      "spawnShore": -95.07830499070266,
+      "forecastTicksOverCoverLand": 121,
+      "disk": {
+        "x": -61333.31194856122,
+        "z": -60960.73833063144,
+        "lon": -63.999,
+        "lat": 47.0484,
+        "inner": 920,
+        "outer": 1720
+      },
+      "range": 3,
+      "atlasCenterFootprint": [
+        47.60180338623522,
+        47.40693277739291
+      ],
+      "pad": 67.18146292677798,
+      "oldAtlasExtentClearanceM": 4015.911921700601,
+      "oldDryCentersWithinPaddedDisk": 1773,
+      "nearestOldDryCenterWithinPaddedDiskM": 23.432016685172883,
+      "wetCandidates": {
+        "count": 4457,
+        "possible": 2240,
+        "disconnected": 0,
+        "minShore": -254,
+        "maxShore": 254
+      },
+      "forecast": [
+        {
+          "fixedTick": 270,
+          "t": 2.9999999999999916,
+          "eye": [
+            -61594.58162475125,
+            126.99482333021267,
+            -61535.69794611869
+          ],
+          "ordinaryUnoccludedCandidatePixelCenters": 17045,
+          "allFourInputsAlreadyDeepAndConnected": 16009,
+          "allControlsFullyWeighted": 0,
+          "rejectedSupport": 1036,
+          "rangeM": [
+            1191.9499845423463,
+            2333.935251528273
+          ],
+          "boundingBox": [
+            0,
+            342,
+            749,
+            403
+          ]
+        },
+        {
+          "fixedTick": 285,
+          "t": 3.1666666666666576,
+          "eye": [
+            -61588.575253719384,
+            127.05219580823416,
+            -61529.09435663708
+          ],
+          "ordinaryUnoccludedCandidatePixelCenters": 17188,
+          "allFourInputsAlreadyDeepAndConnected": 16153,
+          "allControlsFullyWeighted": 0,
+          "rejectedSupport": 1035,
+          "rangeM": [
+            1184.8574305210548,
+            2336.6399336810887
+          ],
+          "boundingBox": [
+            0,
+            342,
+            752,
+            404
+          ]
+        }
+      ]
+    },
+    {
+      "route": "dalvay-lake-coastal-pass",
+      "spawnShore": -254,
+      "forecastTicksOverCoverLand": 0,
+      "disk": {
+        "x": 9733.496814865764,
+        "z": 8242.59436035102,
+        "lon": -63.0732,
+        "lat": 46.42585,
+        "inner": 470,
+        "outer": 1050
+      },
+      "range": 5,
+      "atlasCenterFootprint": [
+        47.60180338623522,
+        47.40693277739291
+      ],
+      "pad": 67.18146292677798,
+      "oldAtlasExtentClearanceM": 52957.612541825656,
+      "oldDryCentersWithinPaddedDisk": 80,
+      "nearestOldDryCenterWithinPaddedDiskM": 908.1014503965702,
+      "wetCandidates": {
+        "count": 1741,
+        "possible": 1560,
+        "disconnected": 0,
+        "minShore": -254,
+        "maxShore": 190
+      },
+      "forecast": [
+        {
+          "fixedTick": 450,
+          "t": 4.999999999999985,
+          "eye": [
+            9720.763277262187,
+            115.70888035719776,
+            8319.22761792508
+          ],
+          "ordinaryUnoccludedCandidatePixelCenters": 399213,
+          "allFourInputsAlreadyDeepAndConnected": 393634,
+          "allControlsFullyWeighted": 266447,
+          "rejectedSupport": 5579,
+          "rangeM": [
+            215.5838078445765,
+            951.5271732128468
+          ],
+          "boundingBox": [
+            0,
+            417,
+            1199,
+            759
+          ]
+        },
+        {
+          "fixedTick": 465,
+          "t": 5.166666666666651,
+          "eye": [
+            9720.762045530993,
+            115.76711255922237,
+            8327.955513006667
+          ],
+          "ordinaryUnoccludedCandidatePixelCenters": 397235,
+          "allFourInputsAlreadyDeepAndConnected": 391482,
+          "allControlsFullyWeighted": 260481,
+          "rejectedSupport": 5753,
+          "rangeM": [
+            215.6923538661713,
+            944.0946517470281
+          ],
+          "boundingBox": [
+            0,
+            418,
+            1199,
+            759
+          ]
+        }
+      ]
+    }
+  ]
+}

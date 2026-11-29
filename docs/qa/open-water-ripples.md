@@ -5,7 +5,7 @@ wind-slope layers. A smooth two-axis offset from the existing procedural
 wind fields breaks the fixed 86 m repeat without adding a texture sample,
 new artwork, or a draw. It retains the old wave directions, roughness
 palette and phase, and changes neither the sea surface nor flight contact.
-The effect is bounded to four offshore viewing areas: Northumberland Strait,
+The initial effect covered four offshore viewing areas: Northumberland Strait,
 Cape Egmont, Cape Tryon, and Panmure Head. It fades toward their edges, near
 the inherited shoreline and beyond the close viewing range. It never enables
 from shoreline distance alone, since the atlas also uses negative values for

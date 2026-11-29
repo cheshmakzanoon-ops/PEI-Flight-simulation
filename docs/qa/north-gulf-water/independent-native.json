@@ -1,0 +1,280 @@
+{
+  "scope": "independent CPU native stored readback, existing physical water and Cover only; exact original controls and fixed planar measurements",
+  "frames": [
+    {
+      "route": "northcape-wind-low",
+      "time": 3.077777777777769,
+      "nativeJSONsha256": "699012ddfbd3d740bc47a013fff105ed9753c1b11f35439b5110125e88d84946",
+      "readbackHashes": {
+        "old": [
+          "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+          "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d"
+        ],
+        "off": [
+          "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+          "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d"
+        ],
+        "a": [
+          "26eb4d2ec7078e3386f3bd5858b299ed83880511a0ee619b38cef4057518c8b5",
+          "bc6f9d80fe5a4f9a40dbed225cdd5d25efa4294cdfd775bc533371ed4a9de6c2"
+        ],
+        "b": [
+          "7d81827ee5df0b4ac37d9354d5b08f0778b7d7e1ef8b99900bc9c5bdced11883",
+          "7aa8bcf124ef82c8d5cee8b2778ec2af4f6982d7bdcc463ac334c719705daafc"
+        ],
+        "candidate": [
+          "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+          "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0"
+        ],
+        "qaCandidate": [
+          "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+          "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0"
+        ],
+        "repeat": [
+          "3a038a9f306f1a387543c0d439959bd573baa8beb4820b5de2b49d486122a1d7",
+          "8cb02a94454f64019bdb557207b94287bfa9a6956480e25e180bed7757a478a0"
+        ],
+        "restore": [
+          "f6bafb93f378ba1ab50576c4ac5ef4323f235d1b04d4e86527ac448e1d17c756",
+          "1d8b1221fcba5f9a111d484e76a28e73b4c5e4aa7138418aa6d3e7883e4d174d"
+        ]
+      },
+      "radiusM": [
+        925.8213640764118,
+        1719.1566521935345
+      ],
+      "slantM": [
+        1168.4093860471744,
+        2319.5495145998525
+      ],
+      "inheritedCoverM": [
+        -254.0,
+        -159.66911408136627
+      ],
+      "oldBilinearCenterJustOutwardOfGain": 17,
+      "ACESPaletteComputed": [
+        [
+          247,
+          40,
+          228
+        ],
+        [
+          147,
+          228,
+          89
+        ]
+      ],
+      "unquantizedR187EndpointCodes": [
+        [
+          247.40295798407988,
+          40.266304601010724,
+          227.85701966881066
+        ],
+        [
+          147.36604694679025,
+          227.84242368943475,
+          88.8015728142612
+        ]
+      ],
+      "coverageCountsQuarterToFullWithinOneCode": [
+        7,
+        27,
+        10,
+        17030
+      ],
+      "intermediateMarkerUnknownUnder2": 0,
+      "uncertifiedIntermediatePixelXY": [],
+      "maxOutsideRawMarker": 1,
+      "exactPreregisteredOpticalMeasure": {
+        "projectedPlaneSpacingM": 2.0,
+        "uniquePlanarSamples": 82946,
+        "measure": {
+          "east86": {
+            "pairs": 27391,
+            "old": 0.4981482489438815,
+            "new": 0.09069327591015398,
+            "meaningfulReduction": true
+          },
+          "south86": {
+            "pairs": 29360,
+            "old": 0.49326241258984516,
+            "new": 0.10436318401572181,
+            "meaningfulReduction": true
+          }
+        },
+        "contrastRatio": 1.0723584097733636,
+        "pass_": true
+      },
+      "allPureGridVsOriginalSamplingPixels": 3310,
+      "inRole": 17074,
+      "fullySigned": 17030,
+      "strongFullySigned": 1660,
+      "strongAny": 1660,
+      "RGBOutsideUnsignedRole": 14,
+      "RGBOutsideMargin": 0,
+      "metricPlanarSamples": 85022,
+      "repeatMeasure": {
+        "east86": {
+          "pairs": 28336,
+          "old": 0.507940871807063,
+          "new": 0.05905966002377952,
+          "meaningfulReduction": true
+        },
+        "south86": {
+          "pairs": 31105,
+          "old": 0.5489545158371634,
+          "new": 0.13911974592232382,
+          "meaningfulReduction": true
+        }
+      },
+      "sampledContrastRatio": 1.0535184136457743,
+      "unchangedOpticalPass": true,
+      "exactPreregisteredOriginalMatchesSaved": true
+    },
+    {
+      "route": "dalvay-lake-coastal-pass",
+      "time": 5.077777777777762,
+      "nativeJSONsha256": "8a037ee923413a7b1daf2c751fc151fa1d6078c91d7ec546898f8d0ad920c464",
+      "readbackHashes": {
+        "old": [
+          "6c28292b33f8955317ca812b7f19db4a39a4d9a3f6acc04e0fc440fcaa2ccf44",
+          "81fd429003f8fca9b6e31c88c9e7cf1dbabd1e4995cfd5c5b9a28f0cba067b1f"
+        ],
+        "off": [
+          "6c28292b33f8955317ca812b7f19db4a39a4d9a3f6acc04e0fc440fcaa2ccf44",
+          "81fd429003f8fca9b6e31c88c9e7cf1dbabd1e4995cfd5c5b9a28f0cba067b1f"
+        ],
+        "a": [
+          "52b122dc4445b22bb5fb24bf84773a3143af650215b617162fca3f487bfba136",
+          "7d99ad07e6735f5f029152d4dd464ecb00feb7cbf225526bd5bc1042cf781915"
+        ],
+        "b": [
+          "dd5ba318908056a26b9d1266bb4a68215e84443fef42b8d46cd7135ff4149ba2",
+          "4be67736b18053c1fe92198ad992a7b3fb4984dff82f7b100a7603250c3e41b4"
+        ],
+        "candidate": [
+          "1d0c876afc1e329e7d0cc2290e44bc474d9558cdc9e0ab3d4af742b72f5e41fa",
+          "6fe093d2dca3dfa526e7112853986778e6e4dedb6f6ef6a46a94b130cc9d9b6b"
+        ],
+        "qaCandidate": [
+          "1d0c876afc1e329e7d0cc2290e44bc474d9558cdc9e0ab3d4af742b72f5e41fa",
+          "6fe093d2dca3dfa526e7112853986778e6e4dedb6f6ef6a46a94b130cc9d9b6b"
+        ],
+        "repeat": [
+          "1d0c876afc1e329e7d0cc2290e44bc474d9558cdc9e0ab3d4af742b72f5e41fa",
+          "6fe093d2dca3dfa526e7112853986778e6e4dedb6f6ef6a46a94b130cc9d9b6b"
+        ],
+        "restore": [
+          "6c28292b33f8955317ca812b7f19db4a39a4d9a3f6acc04e0fc440fcaa2ccf44",
+          "81fd429003f8fca9b6e31c88c9e7cf1dbabd1e4995cfd5c5b9a28f0cba067b1f"
+        ]
+      },
+      "radiusM": [
+        264.840401259542,
+        1026.8667308136446
+      ],
+      "slantM": [
+        215.48714198221174,
+        973.1741491997424
+      ],
+      "inheritedCoverM": [
+        -254.0,
+        -160.03331759923458
+      ],
+      "oldBilinearCenterJustOutwardOfGain": 0,
+      "ACESPaletteComputed": [
+        [
+          247,
+          40,
+          228
+        ],
+        [
+          147,
+          228,
+          89
+        ]
+      ],
+      "unquantizedR187EndpointCodes": [
+        [
+          247.40295798407988,
+          40.266304601010724,
+          227.85701966881066
+        ],
+        [
+          147.36604694679025,
+          227.84242368943475,
+          88.8015728142612
+        ]
+      ],
+      "coverageCountsQuarterToFullWithinOneCode": [
+        172,
+        253,
+        193,
+        392403
+      ],
+      "intermediateMarkerUnknownUnder2": 3,
+      "uncertifiedIntermediatePixelXY": [
+        [
+          622,
+          430
+        ],
+        [
+          622,
+          431
+        ],
+        [
+          622,
+          432
+        ]
+      ],
+      "maxOutsideRawMarker": 1,
+      "exactPreregisteredOpticalMeasure": {
+        "projectedPlaneSpacingM": 2.0,
+        "uniquePlanarSamples": 28012,
+        "measure": {
+          "east86": {
+            "pairs": 8932,
+            "old": 0.6762655667257048,
+            "new": 0.006039329024941658,
+            "meaningfulReduction": true
+          },
+          "south86": {
+            "pairs": 7896,
+            "old": 0.7369763005016629,
+            "new": 0.03856748567946952,
+            "meaningfulReduction": true
+          }
+        },
+        "contrastRatio": 0.9985524814627003,
+        "pass_": true
+      },
+      "allPureGridVsOriginalSamplingPixels": 1194,
+      "inRole": 393024,
+      "fullySigned": 392401,
+      "strongFullySigned": 318669,
+      "strongAny": 318968,
+      "RGBOutsideUnsignedRole": 17,
+      "RGBOutsideMargin": 0,
+      "metricPlanarSamples": 29359,
+      "repeatMeasure": {
+        "east86": {
+          "pairs": 8687,
+          "old": 0.6932910382688311,
+          "new": 0.02766190554465332,
+          "meaningfulReduction": true
+        },
+        "south86": {
+          "pairs": 8352,
+          "old": 0.745403328670335,
+          "new": 0.02571334387573206,
+          "meaningfulReduction": true
+        }
+      },
+      "sampledContrastRatio": 0.9945585739612702,
+      "unchangedOpticalPass": true,
+      "exactPreregisteredOriginalMatchesSaved": true
+    }
+  ],
+  "complete": true,
+  "pass": true
+}
