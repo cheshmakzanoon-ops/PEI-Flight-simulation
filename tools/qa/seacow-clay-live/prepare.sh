@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
-if [ "$#" -ne 1 ]; then printf '%s\n' 'Usage: bash prepare.sh <new-output-directory>' >&2; exit 64; fi
+if [ "$#" -lt 1 ] || [ "$#" -gt 2 ] || { [ "$#" -eq 2 ] && [ "$2" != "--software-timer" ]; }; then
+ printf '%s\n' 'Usage: bash prepare.sh <new-output-directory> [--software-timer]' >&2; exit 64
+fi
 here=$(cd "$(dirname "$0")" && pwd -P)
 repo=$(git -C "$here" rev-parse --show-toplevel)
 (cd "$repo"; sha256sum -c "$here/player.sha256")
@@ -15,7 +17,12 @@ ln -s "$repo/node_modules" "$out/app/node_modules"
 ln -s "$repo/public" "$out/app/public"
 cp "$here/capture.py" "$here/serve.py" "$here/check-optional-optics.py" "$out/qa/"
 cp "$here/build.mjs" "$out/"
-cp "$here/paired-detached.ts" "$out/app/src/render/seacow-clay-preview/"
+if [ "${2-}" = "--software-timer" ]; then
+ cp "$here/software-timer.ts" "$out/app/src/render/seacow-clay-preview/paired-detached.ts"
+ cp "$here/timing.py" "$out/qa/"
+else
+ cp "$here/paired-detached.ts" "$out/app/src/render/seacow-clay-preview/"
+fi
 patch --fuzz 0 -d "$out/app" -p1 < "$here/native.patch"
 (cd "$out/app"; node_modules/.bin/tsc --noEmit -p tsconfig.json)
 (cd "$out"; node build.mjs)

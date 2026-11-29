@@ -48,3 +48,11 @@ source registration, normal route and shader comparison.
 
 The [independent launch review](optional-consent-review.json) rechecked
 all six controls against the same compiled player.
+
+A [separate software queue timing run](optional-software-timer.json)
+returned 24 SwiftShader pairs. Typical full-frame commands took about
+0.9 seconds on that software renderer. Paired per-view medians were
++0.88 ms and −27.28 ms; pooled 90th percentile was +31.84 ms. Both
+views included positive and negative differences. This check found
+no consistent increase and does not establish a speedup, desktop GPU
+cost, or a frame-rate guarantee.

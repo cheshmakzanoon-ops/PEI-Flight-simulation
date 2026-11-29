@@ -25,3 +25,14 @@ archived initial pilot's scorer erratum explains the two different
 luminance cohorts; the prescribed area and brightness limits did not
 change. If the application changes incompatibly, this replay must fail
 rather than silently measure another rollout.
+
+## Software queue timing, not desktop FPS
+
+Add `--software-timer` to the preparation command. Use the same local
+server, then run `PEI_CHROME=/path/to/chromium python3 qa/timing.py 4832`
+in the detached directory instead of the image capture command. It
+alternates old/candidate draws at each established pose, waits for
+asynchronous query availability, and fails closed on a disjoint or
+unavailable timer. The [separate measurement scope](SOFTWARE-TIMING.md)
+defines what the result can and cannot say. No timer code is in the
+ordinary product.
