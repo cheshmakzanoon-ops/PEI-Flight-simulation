@@ -88,6 +88,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [Georgetown woodland airlight](qa/georgetown-woodland-air/): detached native comparison of terrain-matched foliage depth, unchanged close trees, alpha and original draw costs.
 - [Branch depth inside the original woodland silhouette](qa/crown-card-interior/): a synthetic method check with real motion, plus the reasons it does not yet qualify for PEI scenery.
 - [Souris waterfront roof](qa/souris-waterfront-roof/): three original flight views and a 2020 historical gable that failed the independent roof-height gate.
+- [North Souris fitted-wall range](qa/souris-north-wall-range/): only one original shell could reach the stock shader distance, so the four-building window finish was not installed.
 - [Kings low woodland flight](qa/kings-woodland-old-roles/): registered original crowns from four in-flight views, with no new tree material.
 - [Kings woodland ground seam](qa/kings-ground-attribute/): an in-flight original texture and ground comparison; no repair was authorized.
 - [Kings woodland source material](qa/kings-woodland-source-material/): original atlas regeneration and the held branch-replacement feasibility test.

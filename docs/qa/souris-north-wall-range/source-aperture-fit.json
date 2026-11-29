@@ -1,0 +1,649 @@
+{
+  "scope": "Independent old/qualified wall UV source math only. Generic visual aperture spans inside virtual old walls, not cadastral window truth, lighting or actual visibility.",
+  "oldGeometrySHA256": "9417c5cfc1a22260ab8a180702e48bba6b1b6258b12745a05abf493904a985f7",
+  "candidateMetricSourceSHA256": "69098b15e001d979e7186d75423db645a26594608879de13b86d56be7bd6b826",
+  "data": [
+    {
+      "id": 28,
+      "faces": 6,
+      "priorPlainWallUVApertureTouchesRimFaceCounts": [
+        5,
+        6
+      ],
+      "minFittedStockEaveGlassMarginM": 1.7136800000000019,
+      "faceMetric": [
+        {
+          "vertexStart": 1587,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            13.79378890991211,
+            7.244452953338623,
+            7.467509746551514
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.4167265319824214,
+          "fittedLogicalColumnsRows": [
+            4,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        },
+        {
+          "vertexStart": 1593,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            7.851489067077637,
+            7.467509746551514,
+            7.711063385009766
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.639783325195312,
+          "fittedLogicalColumnsRows": [
+            2,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        },
+        {
+          "vertexStart": 1599,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            7.1949567794799805,
+            7.524234771728516,
+            7.711063385009766
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.6965088272094722,
+          "fittedLogicalColumnsRows": [
+            2,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        },
+        {
+          "vertexStart": 1605,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            3.5402820110321045,
+            7.524234771728516,
+            7.6668500900268555
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.6965088272094722,
+          "fittedLogicalColumnsRows": [
+            1,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        },
+        {
+          "vertexStart": 1611,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            6.829532623291016,
+            7.570451736450195,
+            7.6668500900268555
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.7427257919311518,
+          "fittedLogicalColumnsRows": [
+            2,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        },
+        {
+          "vertexStart": 1617,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            11.34383773803711,
+            7.244452953338623,
+            7.570451736450195
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            10.94,
+            17.76
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.4167265319824214,
+          "fittedLogicalColumnsRows": [
+            4,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 1.7136800000000019
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "faces": 8,
+      "priorPlainWallUVApertureTouchesRimFaceCounts": [
+        6,
+        3
+      ],
+      "minFittedStockEaveGlassMarginM": 2.5136799999999995,
+      "faceMetric": [
+        {
+          "vertexStart": 2511,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            11.42963981628418,
+            5.17642879486084,
+            5.735839366912842
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.38782985687255866,
+          "fittedLogicalColumnsRows": [
+            4,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2517,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            1.8410390615463257,
+            5.735839366912842,
+            5.809360504150391
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.9472399520874024,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2523,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            3.0405099391937256,
+            5.809360504150391,
+            5.9598493576049805
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 1.0207615661621094,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2529,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            4.380871772766113,
+            5.9598493576049805,
+            6.1312079429626465
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 1.1712504196166993,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2535,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            2.637768268585205,
+            5.996413707733154,
+            6.1312079429626465
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 1.207814292907715,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2541,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            3.6296885013580322,
+            5.996413707733154,
+            6.125342845916748
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 1.207814292907715,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2547,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            11.85688304901123,
+            5.565328598022461,
+            6.125342845916748
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.7767296600341798,
+          "fittedLogicalColumnsRows": [
+            4,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        },
+        {
+          "vertexStart": 2553,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            9.662981033325195,
+            5.17642879486084,
+            5.565328598022461
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            9.83,
+            14.61
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.38782985687255866,
+          "fittedLogicalColumnsRows": [
+            3,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.5136799999999995
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "faces": 6,
+      "priorPlainWallUVApertureTouchesRimFaceCounts": [
+        4,
+        3
+      ],
+      "minFittedStockEaveGlassMarginM": 0.923680000000001,
+      "faceMetric": [
+        {
+          "vertexStart": 5232,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            16.449743270874023,
+            6.461149215698242,
+            6.686405658721924
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.42884273529052663,
+          "fittedLogicalColumnsRows": [
+            5,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 0.923680000000001
+        },
+        {
+          "vertexStart": 5238,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            1.3306599855422974,
+            6.651105880737305,
+            6.686405658721924
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.6187994003295891,
+          "fittedLogicalColumnsRows": [
+            1,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": true,
+          "fittedTopWholeApertureMarginM": null
+        },
+        {
+          "vertexStart": 5244,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            12.357573509216309,
+            6.651105880737305,
+            6.897324562072754
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.6187994003295891,
+          "fittedLogicalColumnsRows": [
+            4,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 0.923680000000001
+        },
+        {
+          "vertexStart": 5250,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            4.945659637451172,
+            6.897324562072754,
+            7.010051250457764
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.8650180816650384,
+          "fittedLogicalColumnsRows": [
+            1,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 0.923680000000001
+        },
+        {
+          "vertexStart": 5256,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            true
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            28.83941078186035,
+            6.593395233154297,
+            7.010051250457764
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.5610887527465813,
+          "fittedLogicalColumnsRows": [
+            10,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 0.923680000000001
+        },
+        {
+          "vertexStart": 5262,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            4.569028854370117,
+            6.461149215698242,
+            6.593395233154297
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.95,
+            17.98
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.42884273529052663,
+          "fittedLogicalColumnsRows": [
+            1,
+            2
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 0.923680000000001
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "faces": 6,
+      "priorPlainWallUVApertureTouchesRimFaceCounts": [
+        3,
+        0
+      ],
+      "minFittedStockEaveGlassMarginM": 2.873679999999999,
+      "faceMetric": [
+        {
+          "vertexStart": 7821,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            5.4111480712890625,
+            5.703091621398926,
+            5.737950801849365
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.5602026748657227,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        },
+        {
+          "vertexStart": 7827,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            3.3511435985565186,
+            5.640767574310303,
+            5.737950801849365
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.4978781509399415,
+          "fittedLogicalColumnsRows": [
+            1,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        },
+        {
+          "vertexStart": 7833,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            7.677713394165039,
+            5.640767574310303,
+            5.695257186889648
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.4978781509399415,
+          "fittedLogicalColumnsRows": [
+            2,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        },
+        {
+          "vertexStart": 7839,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            12.466641426086426,
+            5.695257186889648,
+            6.055408477783203
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.5523682403564454,
+          "fittedLogicalColumnsRows": [
+            4,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        },
+        {
+          "vertexStart": 7845,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            false,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            12.818192481994629,
+            5.96752405166626,
+            6.055408477783203
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.8246346282958985,
+          "fittedLogicalColumnsRows": [
+            4,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        },
+        {
+          "vertexStart": 7851,
+          "oldGenericApertureIntervalTouchesRightOrTop": [
+            true,
+            false
+          ],
+          "oldWidthAndWallUVTopYRangeM": [
+            9.102070808410645,
+            5.703091621398926,
+            5.96752405166626
+          ],
+          "fixedOpticalFloorElevationAndEaveM": [
+            11.33,
+            16.47
+          ],
+          "positiveGradeAboveEveryOldFootM": 0.5602026748657227,
+          "fittedLogicalColumnsRows": [
+            3,
+            1
+          ],
+          "fittedSuppressNarrowCompletely": false,
+          "fittedTopWholeApertureMarginM": 2.873679999999999
+        }
+      ]
+    }
+  ]
+}

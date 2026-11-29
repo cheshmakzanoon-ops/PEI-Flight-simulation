@@ -1,0 +1,327 @@
+{
+  "status": "HOLD before renderer: fewer than two possible named walls in the first mandatory interval",
+  "method": "Ordinary neutral fixed-step replay, anchored at three actual old-browser checkpoints; convex camera interpolation or exact snap, rectangular lower bound to every original triangle, over cover of all ticks from departure through each interval. Ground clamps only raise eye Y; a hypothetical contact at >47 m/s stops and cannot improve X/Z. One over-rounded source tick; conservative independent .1m relative-coordinate reserve per axis. Lower bound does not imply the remaining original wall actually renders.",
+  "sourceFiles": {
+    "src/main.ts": "34e5e64d08c50cfab7a11ac4ff6df4187b084a980f08ce02a205b57b26bbc94c",
+    "src/sim/flight.ts": "fa0dd1e10f7fc567e70887f7543258aacbaa76ba29c49f1bf528954fc952ac87",
+    "src/sim/geo.ts": "615dfa83789123f718109e32faf74334dc510139baa99639a62766ff9dfb4106",
+    "src/sim/places.ts": "a16b82256cfd3b9c4c228d5e802f6f693064cdfb1070a0c95fde89ff282c97d3",
+    "src/render/town-wall-optics.ts": "ab60f12df9a233ffda3922e7a6b6cf9854a7a094b94792cd8ca560c11a1172e1"
+  },
+  "input": {
+    "originalNative": "9694208c2f6a2e77f7bd78dccc32a3a6d5146f4d12b80bb34748ddb2fa0722b7",
+    "originalSignedFaces": "9417c5cfc1a22260ab8a180702e48bba6b1b6258b12745a05abf493904a985f7",
+    "unchangedProspective": "6d2b42f67de00c1501c69443587f20734208ff6a9fee851acecf156185a29d5e"
+  },
+  "site": "souris-waterfront-pass",
+  "cutoffM": 255,
+  "clearanceReservePerAxisM": 0.1,
+  "nominalSpeedMps": [
+    52.00038636331785,
+    52.15400693422476
+  ],
+  "sampledMax3DTranslationMps": 51.58204834235646,
+  "corroboration": [
+    {
+      "t": 18.088888888889162,
+      "i": 1628,
+      "aircraft": [
+        72546.96805209831,
+        104.34458739992313,
+        15847.26373893379
+      ],
+      "actualEye": [
+        72549.75856621382,
+        108.50811857699826,
+        15868.968934174305
+      ],
+      "numericalFlightMaximumMOrRadians": 0,
+      "eyeInSourceAABB": true
+    },
+    {
+      "t": 22.02222222222311,
+      "i": 1982,
+      "aircraft": [
+        72526.61258333824,
+        105.80337459645594,
+        15645.485195905061
+      ],
+      "actualEye": [
+        72529.40317206137,
+        109.96669569733443,
+        15667.190682348546
+      ],
+      "numericalFlightMaximumMOrRadians": 0,
+      "eyeInSourceAABB": true
+    },
+    {
+      "t": 26.0777777777793,
+      "i": 2347,
+      "aircraft": [
+        72505.61831187841,
+        107.31502605580937,
+        15437.390793652352
+      ],
+      "actualEye": [
+        72508.41220681905,
+        111.47796199743536,
+        15459.12868878012
+      ],
+      "numericalFlightMaximumMOrRadians": 0,
+      "eyeInSourceAABB": true
+    }
+  ],
+  "until": [
+    {
+      "interval": [
+        26,
+        26.16
+      ],
+      "maxTick": 2355,
+      "endpointExtraSeconds": 0.006666666668202481,
+      "unclampedChaseTargetsAABB": [
+        [
+          72507.43812462584,
+          72642.72194517581
+        ],
+        [
+          102.145,
+          111.54822459699407
+        ],
+        [
+          15449.473942848042,
+          16790.852102181394
+        ]
+      ],
+      "maxPossiblyEligible": 1,
+      "bounds": [
+        {
+          "ordinal": 28,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72317.50169760245,
+              72334.31267172354
+            ],
+            [
+              10.056662559509277,
+              17.76772689819336
+            ],
+            [
+              15189.383977979294,
+              15205.280004590622
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            173.025452902299,
+            84.27727310180664,
+            244.0939382574201
+          ],
+          "minimumPossibleSlantM": 310.8413048607592,
+          "definitelyIneligible": true
+        },
+        {
+          "ordinal": 39,
+          "triangles": 16,
+          "stockWorldBounds": [
+            [
+              72413.99229818839,
+              72428.0398445751
+            ],
+            [
+              8.487391471862793,
+              14.618598937988281
+            ],
+            [
+              15260.527074903122,
+              15276.20078095781
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            79.29828005073651,
+            87.42640106201172,
+            173.1731618902326
+          ],
+          "minimumPossibleSlantM": 209.57227111600778,
+          "definitelyIneligible": false
+        },
+        {
+          "ordinal": 82,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72333.16124350089,
+              72352.19841391104
+            ],
+            [
+              10.97225570678711,
+              17.98230743408203
+            ],
+            [
+              15151.811513990036,
+              15178.82365998613
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            155.139710714799,
+            84.06269256591797,
+            270.55028286191225
+          ],
+          "minimumPossibleSlantM": 323.00514187666477,
+          "definitelyIneligible": true
+        },
+        {
+          "ordinal": 123,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72301.91887289542,
+              72319.3439827587
+            ],
+            [
+              10.41748046875,
+              16.472888946533203
+            ],
+            [
+              15160.037435620896,
+              15175.822317212693
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            187.99414186714276,
+            85.5721110534668,
+            273.55162563534975
+          ],
+          "minimumPossibleSlantM": 342.77525502033075,
+          "definitelyIneligible": true
+        }
+      ]
+    },
+    {
+      "interval": [
+        28,
+        28.16
+      ],
+      "maxTick": 2535,
+      "endpointExtraSeconds": 0.00666666666851512,
+      "unclampedChaseTargetsAABB": [
+        [
+          72497.08281984611,
+          72642.72194517581
+        ],
+        [
+          102.145,
+          112.29580565695525
+        ],
+        [
+          15346.837697860456,
+          16790.852102181394
+        ]
+      ],
+      "maxPossiblyEligible": 3,
+      "bounds": [
+        {
+          "ordinal": 28,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72317.50169760245,
+              72334.31267172354
+            ],
+            [
+              10.056662559509277,
+              17.76772689819336
+            ],
+            [
+              15189.383977979294,
+              15205.280004590622
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            162.67014812256676,
+            84.27727310180664,
+            141.4576932698332
+          ],
+          "minimumPossibleSlantM": 231.4616919425686,
+          "definitelyIneligible": false
+        },
+        {
+          "ordinal": 39,
+          "triangles": 16,
+          "stockWorldBounds": [
+            [
+              72413.99229818839,
+              72428.0398445751
+            ],
+            [
+              8.487391471862793,
+              14.618598937988281
+            ],
+            [
+              15260.527074903122,
+              15276.20078095781
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            68.94297527100426,
+            87.42640106201172,
+            70.53691690264569
+          ],
+          "minimumPossibleSlantM": 131.8027544780638,
+          "definitelyIneligible": false
+        },
+        {
+          "ordinal": 82,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72333.16124350089,
+              72352.19841391104
+            ],
+            [
+              10.97225570678711,
+              17.98230743408203
+            ],
+            [
+              15151.811513990036,
+              15178.82365998613
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            144.78440593506676,
+            84.06269256591797,
+            167.91403787432537
+          ],
+          "minimumPossibleSlantM": 237.1163946222669,
+          "definitelyIneligible": false
+        },
+        {
+          "ordinal": 123,
+          "triangles": 12,
+          "stockWorldBounds": [
+            [
+              72301.91887289542,
+              72319.3439827587
+            ],
+            [
+              10.41748046875,
+              16.472888946533203
+            ],
+            [
+              15160.037435620896,
+              15175.822317212693
+            ]
+          ],
+          "minimumComponentSeparationM": [
+            177.6388370874105,
+            85.5721110534668,
+            170.91538064776287
+          ],
+          "minimumPossibleSlantM": 260.94100860900363,
+          "definitelyIneligible": true
+        }
+      ]
+    }
+  ],
+  "policy": "First interval alone is sufficient. No optical render, no scene edits, no roof or alternate time/asset/radius claims."
+}
