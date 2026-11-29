@@ -1,0 +1,95 @@
+{
+  "scope": "Same-frame comparison of original vs optional material on just five inherited unmeasured Elmira art-studio dormer closure triangles. No in-flight or asset photograph.",
+  "rows": [
+    {
+      "pose": "track",
+      "viewer": {
+        "w": 1044,
+        "h": 336,
+        "ms": 4
+      },
+      "arms": [
+        {
+          "variant": 0.9,
+          "nativeSignedAny": 1526,
+          "nativeSignedPure": 1385,
+          "changed": 1210,
+          "strongFullyCovered": 405,
+          "nativeOutsidePurePhysical": 0,
+          "changedOutsideOldMask": 0,
+          "changedOutsidePhysical": 0,
+          "maximumRGBCodeStep": 43,
+          "pass": true
+        },
+        {
+          "variant": 1.5,
+          "nativeSignedAny": 1526,
+          "nativeSignedPure": 1366,
+          "changed": 1187,
+          "strongFullyCovered": 406,
+          "nativeOutsidePurePhysical": 0,
+          "changedOutsideOldMask": 0,
+          "changedOutsidePhysical": 0,
+          "maximumRGBCodeStep": 43,
+          "pass": true
+        }
+      ],
+      "bufferSHA256s": {
+        "old": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617",
+        "next": "7fb88d6fe412ea020970b6117532a00777c64699f9ab9d2895419a60d40efc9b",
+        "A": "d6923c739426a1b9612b885b3268dc8eb8fe6160c053df6714ca1af52807d859",
+        "B": "1d2deb770697989935fc8c45d348a85252a8fe517dcdce7f5e3875b16d292eec",
+        "off": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617",
+        "restore": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617"
+      },
+      "exactOriginalAndRestored": true,
+      "fullAlphaUnchanged": true
+    },
+    {
+      "pose": "joinery",
+      "viewer": {
+        "w": 1044,
+        "h": 336,
+        "ms": 4
+      },
+      "arms": [
+        {
+          "variant": 0.9,
+          "nativeSignedAny": 9696,
+          "nativeSignedPure": 9326,
+          "changed": 9144,
+          "strongFullyCovered": 3260,
+          "nativeOutsidePurePhysical": 0,
+          "changedOutsideOldMask": 0,
+          "changedOutsidePhysical": 0,
+          "maximumRGBCodeStep": 34,
+          "pass": true
+        },
+        {
+          "variant": 1.5,
+          "nativeSignedAny": 9696,
+          "nativeSignedPure": 9232,
+          "changed": 9153,
+          "strongFullyCovered": 3251,
+          "nativeOutsidePurePhysical": 0,
+          "changedOutsideOldMask": 0,
+          "changedOutsidePhysical": 0,
+          "maximumRGBCodeStep": 34,
+          "pass": true
+        }
+      ],
+      "bufferSHA256s": {
+        "old": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2",
+        "next": "278cddb54f0caa61204edfb4a599fbf9c3df8a80d94b872331fe267091e5023f",
+        "A": "38a8db9e2c19786d7b377fec004082976fb796daf8c4646d384570ad8c65ee96",
+        "B": "ec4e80439d8d54b4536fa52e8ee8fe67bc6244e11d9424fae05a38f549c5af5e",
+        "off": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2",
+        "restore": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2"
+      },
+      "exactOriginalAndRestored": true,
+      "fullAlphaUnchanged": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

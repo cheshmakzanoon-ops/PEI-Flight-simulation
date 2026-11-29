@@ -28,3 +28,5 @@ sha256sum -c NATIVE-BUILD.sha256
 For native rendering, serve the generated `site-dist` on a loopback port and use Python with Playwright, Pillow and NumPy: `PEI_CHROME=/path/to/chromium python3 qa-studio.py PORT NEW_OUTPUT`. A raw viewer capture first refused an off-by-one screenshot crop. The published version reads the native canvas itself, verifies its exact buffer size, and keeps the matched camera across both panels.
 
 Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada) for the original 2020 roof source. The modelling and textures of the hypothetical walls are original.
+
+For a separately tested optical treatment of the blank dormer, open the [optional finish studio](monitor-study/). It leaves the original two models above exactly as shown.

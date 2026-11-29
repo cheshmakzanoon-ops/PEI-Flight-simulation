@@ -1,0 +1,144 @@
+{
+  "sourceNativeReceiptSHA256": "6f277657baffe40baf1d2007480412dc2bf3714d792366ff270167891066e82e",
+  "shaderSHA256": "4b3484c6ff97f032e9a8635906f9247f0cc07d9c7b953b9614724737fc4b71fa",
+  "upperOriginalMeasuredP_SHA256": "abb80bf7b5f804055a70677930ea91d4c073bcd15539915b578d8ee32c16ddba",
+  "closureP_SHA256": "45ba406f64f8312a33eb5ab0348b25585b47173eeebf52414c9bb492cb596464",
+  "rows": [
+    {
+      "pose": "track",
+      "studioV1PngExact": true,
+      "shotBufferPngSHA256": {
+        "old": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617",
+        "next": "7fb88d6fe412ea020970b6117532a00777c64699f9ab9d2895419a60d40efc9b",
+        "A": "d6923c739426a1b9612b885b3268dc8eb8fe6160c053df6714ca1af52807d859",
+        "B": "1d2deb770697989935fc8c45d348a85252a8fe517dcdce7f5e3875b16d292eec",
+        "off": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617",
+        "restore": "7789bf2e1147f100284d8078fd173e12b86e18e36e90eb7854f3143ad9b48617"
+      },
+      "scissorHalfSize": [
+        522,
+        336
+      ],
+      "allOriginalAlphaExact": true,
+      "arms": [
+        {
+          "nativeSignedAny": 1526,
+          "nativeSignedPure": 1385,
+          "changed": 1210,
+          "strongFullyCovered": 405,
+          "maximumRGBCodeStep": 43,
+          "independentClosedPixels": 1567,
+          "perPhysicalTriangleClosedPixels": [
+            336,
+            503,
+            474,
+            99,
+            308
+          ],
+          "signedOutsideClosed": 0,
+          "changedOutsideSigned": 0,
+          "changedOutsideClosed": 0,
+          "fullyChangedBoxXYXY": [
+            249,
+            130,
+            285,
+            144
+          ]
+        },
+        {
+          "nativeSignedAny": 1526,
+          "nativeSignedPure": 1366,
+          "changed": 1187,
+          "strongFullyCovered": 406,
+          "maximumRGBCodeStep": 43,
+          "independentClosedPixels": 1567,
+          "perPhysicalTriangleClosedPixels": [
+            336,
+            503,
+            474,
+            99,
+            308
+          ],
+          "signedOutsideClosed": 0,
+          "changedOutsideSigned": 0,
+          "changedOutsideClosed": 0,
+          "fullyChangedBoxXYXY": [
+            249,
+            130,
+            285,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "pose": "joinery",
+      "studioV1PngExact": true,
+      "shotBufferPngSHA256": {
+        "old": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2",
+        "next": "278cddb54f0caa61204edfb4a599fbf9c3df8a80d94b872331fe267091e5023f",
+        "A": "38a8db9e2c19786d7b377fec004082976fb796daf8c4646d384570ad8c65ee96",
+        "B": "ec4e80439d8d54b4536fa52e8ee8fe67bc6244e11d9424fae05a38f549c5af5e",
+        "off": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2",
+        "restore": "eb263956349e6ce855895effcaeb2eab1f38d54d5d07db7433da68ddf023a4c2"
+      },
+      "scissorHalfSize": [
+        522,
+        336
+      ],
+      "allOriginalAlphaExact": true,
+      "arms": [
+        {
+          "nativeSignedAny": 9696,
+          "nativeSignedPure": 9326,
+          "changed": 9144,
+          "strongFullyCovered": 3260,
+          "maximumRGBCodeStep": 34,
+          "independentClosedPixels": 9805,
+          "perPhysicalTriangleClosedPixels": [
+            1778,
+            3052,
+            2886,
+            554,
+            1913
+          ],
+          "signedOutsideClosed": 0,
+          "changedOutsideSigned": 0,
+          "changedOutsideClosed": 0,
+          "fullyChangedBoxXYXY": [
+            197,
+            18,
+            411,
+            84
+          ]
+        },
+        {
+          "nativeSignedAny": 9696,
+          "nativeSignedPure": 9232,
+          "changed": 9153,
+          "strongFullyCovered": 3251,
+          "maximumRGBCodeStep": 34,
+          "independentClosedPixels": 9805,
+          "perPhysicalTriangleClosedPixels": [
+            1778,
+            3052,
+            2886,
+            554,
+            1913
+          ],
+          "signedOutsideClosed": 0,
+          "changedOutsideSigned": 0,
+          "changedOutsideClosed": 0,
+          "fullyChangedBoxXYXY": [
+            197,
+            18,
+            416,
+            87
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Exact source five inherited unindexed vertical closure faces 1..5 of six, tracked against both original body arms. No native images other than fixed 1120\u00d7700 CSS / DPR1; actual output canvas 1044\u00d7336, 4\u00d7. No gameplay.",
+  "pass": true
+}
