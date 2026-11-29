@@ -24,7 +24,7 @@ export function rootedLight(n:Pt,albedo:Pt,foliage:number,dist:number,viewDot:nu
 type Local=(u:number,v:number,w:number)=>T.Vector3;
 export type Span={key:string;root:Root;from:number;to:number;indexFrom:number;indexTo:number;triangles:number;bounds:readonly number[];vertical:readonly number[]};
 export type CrownLayer={geometry:T.BufferGeometry;spans:readonly Span[]};
-const mix=(a:number,b:number,t:number)=>a+(b-a)*t;
+
 const v=(x:number,y:number,z:number)=>new T.Vector3(x,y,z);
 const PI=Math.PI*2;
 
@@ -33,6 +33,7 @@ const PI=Math.PI*2;
 export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLayer{
  const p:number[]=[],normal:number[]=[],color:number[]=[],leaf:number[]=[],ids:number[]=[],indices:number[]=[];
  const spans:Span[]=[];
+ const isAuthored:number[]=[];
  for(const root of roots){
   const row=root.row,[x,y,z,H,W,kind,tone]=row,hi=kind>=2,detail=art&&root.eligible;
   const r=rng(rootSeed(row)),phase=r()*PI,at0=p.length/3,i0=indices.length,originX=x-origin[0],originY=y-origin[1],originZ=z-origin[2];
@@ -46,7 +47,7 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
    const i=p.length/3;p.push(a,b,c);normal.push(n.x,n.y,n.z);
    if(skin>0)color.push(base[0]*shade,base[1]*shade,base[2]*shade);
    else color.push(.069*shade,.049*shade,.032*shade);
-   leaf.push(skin);ids.push(root.eligible?spans.length+1:0);return i;
+   leaf.push(skin);ids.push(root.eligible?spans.length+1:0);isAuthored.push(detail?1:0);return i;
   };
   const xyz=(i:number)=>v(p[i*3],p[i*3+1],p[i*3+2]);
   const tri=(a:number,b:number,d:number,out:T.Vector3)=>{
@@ -73,7 +74,7 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
   };
   // An irregular convex/star-shaped lobe shell. Closed poles and shared
   // longitude geometry: no camera-facing quad, alphatest, card or copied atlas.
-  const lobe=(center:T.Vector3,lx:number,ly:number,lz:number,yaw:number,detail:number,K:number,R:number,thin:number,tint:number)=>{
+  const lobe=(center:T.Vector3,lx:number,ly:number,lz:number,yaw:number,detail:number,K:number,R:number,thin:number,tint:number,bend=0)=>{
    ly=Math.min(ly,H*.9998-center.y);
    if(ly<=0)throw Error("Empty authored lobe");
    const q=r()*PI,t=r()*PI,Sin=Math.sin(yaw),Cos=Math.cos(yaw);
@@ -84,8 +85,9 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
     for(let i=0;i<K;i++){
      const Az=PI*i/K,a=h*Math.cos(Az),c=h*Math.sin(Az);
      const off=1+detail*(.62*Math.sin(3*Az+q)*h+.38*Math.sin(5*Az+t+ang*2.3)*h);
-     const pos=spin(a*lx*off,b*ly,c*lz*off).add(center);
-     const n=spin(a/lx,b/ly,c/lz).normalize();
+     const L=a*off,fold=bend*L*(.34-.59*L);
+     const pos=spin(L*lx,(b+fold)*ly,c*lz*off).add(center);
+     const n=spin((a-b*bend*(.34-1.18*L))/lx,b/ly,c/lz).normalize();
      const shade=tint*(.88+.11*ease(-.56,.7,b)+.055*Math.sin(Az+q)*h);
      ring.push(vertex(pos,n,thin,shade));
     }rings.push(ring);
@@ -103,7 +105,22 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
     }
    }
   };
-  const lean=(r()-.5)*.085,lean2=(r()-.5)*.072;
+  let lean=(r()-.5)*.085,lean2=(r()-.5)*.072;
+  let freeX=0,freeZ=0,competition=0;
+  if(detail){
+   for(const q of roots){if(q===root)continue;
+    const dx=q.row[0]-x,dz=q.row[2]-z,d=Math.hypot(dx,dz);
+    if(d>.001&&d<33){
+     const load=(1-d/33)**2*Math.min(1.6,q.row[3]/H);
+     freeX-=dx/d*load;freeZ-=dz/d*load;competition+=load;
+    }
+   }
+   const f=Math.hypot(freeX,freeZ);
+   if(f>1e-9){freeX/=f;freeZ/=f;}
+   lean+=freeX*.024;lean2+=freeZ*.024;
+  }
+  const open=(a:number)=>Math.cos(a)*freeX+Math.sin(a)*freeZ;
+
   if(!detail){
    tube(local(0,0,0),local(lean,.76,lean2),W*.022,W*.009,4);
    if(hi){
@@ -113,42 +130,57 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
     lobe(local(lean,.71,lean2),W*(.365+.036*r()),H*.266,W*.367,phase,.055,7,3,1,.98);
    }
   }else if(!hi){
-   // Broadleaf: eccentric crown with a visible lower crotch and tied
-   // anatomical branch tips. The 4 medium boughs avoid an ornamental
-   // equidistant "standard tree". Crown leaves obscure joints naturally.
-   const t0=local(0,0,0),t1=local(lean*.42,.415,lean2*.45),t2=local(lean,.839,lean2);
-   tube(t0,t1,W*.024,W*.019);tube(t1.clone().multiplyScalar(.90),t2,W*.020,W*.006);
-   lobe(local(lean*.82,.793,lean2*.74),W*.200,H*.191,W*.196,phase,.185,8,3,1,.95+.14*r());
-   const N=kind===0?6:5;
+   // Relatively thick inner mid-crown of an older open-grown tree, not
+   // a bouquet of visually floating leaves. Heights are construction.
+   const foot=local(0,0,0),crotch=.30+.09*r()+.025*ease(0,2,competition);
+   const t1=local(lean*.35,crotch,lean2*.40),t2=local(lean,.878,lean2);
+   tube(foot,t1,W*.027,W*.020);tube(t1.clone().multiplyScalar(.90),t2,W*.021,W*.006);
+   // Soft joined core gives shade/density to avoid an exaggerated lace silhouette.
+   const coreY=.695+.047*r();
+   lobe(local(lean*.62,coreY,lean2*.64),W*(.242+.019*r()),H*(.22+.014*r()),W*.259,phase,.233,9,3,1,.89+.16*r());
+   const N=kind===0?6:5,base=.46+.075*r();
+   let primary=phase+(r()-.5)*.6;
    for(let j=0;j<N;j++){
-    const a=phase+j*PI/N+(r()-.5)*.75,d=(.158+.071*r())*(kind===0?1.065:1.);
-    const top=.596+.244*r(),depth=.116+.051*r(),dx=Math.cos(a),dz=Math.sin(a);
-    const start=local(lean*.61,.38+.17*r(),lean2*.61),tip=local(dx*d+lean*.35,top,dz*d+lean2*.35);
-    tube(start,tip,W*(.008+.005*r()),W*.0033,4);
-    lobe(tip,W*(.137+.025*r()),H*(depth*(kind===0?.91:1.06)),W*(.123+.047*r()),a,.18,8,3,1,.81+.20*r());
-    // The upper sprig leans away from its twig and keeps overlaps local.
-    const A=a+.11+.34*r(),dd=d+.046,plus=local(Math.cos(A)*dd+lean*.31,top+.041,Math.sin(A)*dd+lean2*.31);
-    lobe(plus,W*(.084+.028*r()),H*(.045+.046*r()),W*(.069+.024*r()),A,.172,7,2,1,.84+.21*r());
+    const a=primary+j*2.39996+(r()-.5)*.52,cast=open(a);
+    const spread=(.162+.061*r()+.024*cast)*(kind===0?1.028:1.);
+    const branchY=base+.05*(j%3)+.255*r()-.018*cast,depth=.132+.046*r();
+    const dx=Math.cos(a),dz=Math.sin(a);
+    const k=crotch+.12+.13*r(),bar=t1.clone().lerp(t2,(k-crotch)/(.878-crotch));
+    const tip=local(dx*spread+lean*.44,branchY,dz*spread+lean2*.44);
+    tube(bar,tip,W*(.011+.005*r()),W*.0037,4);
+    lobe(tip,W*(.147+.035*r()),H*depth,W*(.123+.050*r()),a,.20,8,3,1,.85+.20*r());
+    const B=a+.18+.40*r(),sd=spread+(.019+.031*r());
+    const textureLevel=(j%3===0?-.044:.066)+(r()-.5)*.067;
+    const budding=local(Math.cos(B)*sd+lean*.39,branchY+textureLevel,Math.sin(B)*sd+lean2*.39);
+    lobe(budding,W*(.090+.028*r()),H*(.073+.043*r()),W*(.075+.037*r()),B,.22,7,2,1,.84+.24*r());
    }
   }else{
-   // Conifer: progressively shorter and differently phased boughs on a
-   // single terminal leader; radially tapered whorls with real gaps.
-   const t=local(lean,.963,lean2);
-   tube(local(0,0,0),t,W*.018,W*.003);
-   const N=6;
+   // Mixed apparent age. Uneven bough stations, fewer summit branches,
+   // asymmetric open-edge reach and bent fan leaf sheaths, not disks.
+   const t=local(lean,.965,lean2);
+   tube(local(0,0,0),t,W*.019,W*.003);
+   const N=5+(r()>.45?1:0),low=.20+.16*r()+.046*ease(.6,2.5,competition);
+   const w0=(kind===2?.412:.363)*(.94+.065*r());
+   const coreY=.62+(r()-.5)*.09;
+   lobe(local(lean*.59,coreY,lean2*.59),W*.11,H*.25,W*.120,phase,.19,7,2,.68,.84);
    for(let k=0;k<N;k++){
-    const Ht=.29+k*.108, length=(kind===2?.391:.346)*(1-.123*k),phase2=phase+k*2.3999632+.41*r();
-    for(let j=0;j<4;j++){
-     const a=phase2+j*PI/4+(r()-.5)*.42,R=length*(.82+.19*r()),ux=Math.cos(a),uz=Math.sin(a),shoulder=Ht+(r()-.5)*.034;
-     const c=local(ux*R*.54+lean*Ht,shoulder-.020,uz*R*.54+lean2*Ht);
-     lobe(c,W*R*.51,H*(.037+.014*r()),W*(.062+.019*r())*(1-k*.074),a,.16,7,2,.55,.87+.18*r());
-     // Every lobe has an actual load path to the trunk. The twig runs
-     // to the exact ellipsoid centre and starts along the leader line.
-     tube(local(lean*(shoulder/.963),shoulder,lean2*(shoulder/.963)),c,W*.0049,W*.0018,4);
+    const v0=k/(N-1),Hv=low+(.831-low)*Math.pow(v0,.84)+(r()-.5)*.040;
+    const reach=w0*Math.pow(1-v0*.79,.86);
+    const swirl=phase+k*2.39996+(r()-.5)*1.17;
+    const jN=k===N-1?3:(k===0?4:3+(r()>.31?1:0)+(r()>.86?1:0));
+    for(let j=0;j<jN;j++){
+     const a=swirl+j*PI/jN+(r()-.5)*.55;
+     const R=reach*(.77+.17*r()+.10*open(a)),ux=Math.cos(a),uz=Math.sin(a);
+     const shoulder=Hv+(r()-.5)*.058;
+     const yaw=a+(r()-.5)*.30,soilT=.051+.018*r();
+     const c=local(ux*R*.55+lean*Hv,shoulder-.02,uz*R*.55+lean2*Hv);
+     lobe(c,W*R*.49,H*soilT,W*(.066+.026*r())*(1-v0*.52),yaw,.21,7,2,.68,.88+.19*r(), .66+.36*r());
+     tube(local(lean*(shoulder/.965),shoulder,lean2*(shoulder/.965)),c,W*.0054,W*.0021,4);
     }
    }
-   lobe(local(lean*.96,.93,lean2*.93),W*.063,H*.068,W*.064,phase,.14,7,2,.55,.99);
+   lobe(local(lean*.94,.913,lean2*.94),W*.064,H*.086,W*.072,phase,.20,7,2,.61,.98);
   }
+
   spans.push({root,key:root.key,from:at0,to:p.length/3,indexFrom:i0,indexTo:indices.length,triangles:(indices.length-i0)/3,bounds:[...lo,...mx],vertical:[lo[1],mx[1]]});
  }
  const geometry=new T.BufferGeometry();
@@ -157,6 +189,8 @@ export function makeCrowns(roots:readonly Root[],origin:Pt,art:boolean):CrownLay
  geometry.setAttribute('paint',new T.Float32BufferAttribute(color,3));
  geometry.setAttribute('foliage',new T.Float32BufferAttribute(leaf,1));
  geometry.setAttribute('owner',new T.Float32BufferAttribute(ids,1));
+ geometry.setAttribute('authoredShape',new T.Float32BufferAttribute(isAuthored,1));
+ geometry.setAttribute('lightOcclusion',new T.Float32BufferAttribute(new Float32Array(ids.length),1));
  geometry.setIndex(new T.Uint32BufferAttribute(indices,1));
  geometry.computeBoundingSphere();
  return {geometry,spans};
@@ -166,14 +200,14 @@ export function crownMaterial(){
  return new T.ShaderMaterial({
   uniforms:{woodSun:{value:SUN}},side:T.DoubleSide,depthWrite:true,depthTest:true,transparent:false,
   vertexShader:`
-   attribute vec3 paint;attribute float foliage;
-   varying vec3 vSurface,vN,vM;varying float vThin;
+   attribute vec3 paint;attribute float foliage,authoredShape,lightOcclusion;
+   varying vec3 vSurface,vN,vM;varying float vThin,vAuthored,vBlock;
    void main(){
-    vSurface=(modelMatrix*vec4(position,1.)).xyz;vN=normal;vM=paint;vThin=foliage;
+    vSurface=(modelMatrix*vec4(position,1.)).xyz;vN=normal;vM=paint;vThin=foliage;vAuthored=authoredShape;vBlock=lightOcclusion;
     gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
    }`,
   fragmentShader:`
-   uniform vec3 woodSun;varying vec3 vSurface,vN,vM;varying float vThin;
+   uniform vec3 woodSun;varying vec3 vSurface,vN,vM;varying float vThin,vAuthored,vBlock;
    void main(){
     vec3 n=normalize(vN),ray=cameraPosition-vSurface;
     float d=dot(n,woodSun), diffuse=max(0.,d);
@@ -181,6 +215,17 @@ export function crownMaterial(){
     float bounced=.17*(1.-clamp(n.y+.45,0.,1.));
     float through = vThin*(.13+.14*smoothstep(.1,.84,dot(normalize(ray),-woodSun)))*smoothstep(.10,.94,-d);
     vec3 lit=vM*(sky+bounced+.53*diffuse)+vM*vec3(1.21,1.14,.53)*through;
+    if(vAuthored>.5){
+     float blocked=clamp(vBlock,0.,1.),visibility=1.-blocked*.87;
+     // Bounded broad summer sun and warm-green thin foliage transmission.
+     // Forward light comes from an actual fixed-direction polygon occluder chart.
+     float glareDot=dot(normalize(ray),-woodSun);
+     float thin=vThin*(.19+.34*smoothstep(.07,.88,glareDot))*smoothstep(.09,.98,-d);
+     float diffuseNew=diffuse*.81*visibility;
+     float amb=(.44+.32*clamp(.43+.57*n.y,0.,1.)+.18*(1.-clamp(n.y+.2,0.,1.)))*(1.-.19*blocked);
+     lit=vM*vec3(amb*.95,amb,amb*1.08)+vM*vec3(1.14,1.107,.84)*diffuseNew+
+       vM*vec3(1.42,1.24,.49)*thin*(.43+visibility*.57);
+    }
     float air=.06*smoothstep(340.,1200.,length(ray));
     gl_FragColor=vec4(mix(lit,vec3(.20,.26,.27),air),1.);
     #include <colorspace_fragment>

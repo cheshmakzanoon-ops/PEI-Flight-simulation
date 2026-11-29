@@ -1,0 +1,50 @@
+{
+  "300": {
+    "scope": "Visual review only: crops, not native old scope or quality threshold",
+    "bounds": [
+      602,
+      425,
+      852,
+      540
+    ],
+    "score": {
+      "sculpture": {
+        "pixels": 28750,
+        "changedRGB": 5530,
+        "rgbDifferenceAtLeast4": 4298,
+        "rgbDifferenceAtLeast12": 1298
+      },
+      "receiver_finish": {
+        "pixels": 28750,
+        "changedRGB": 4020,
+        "rgbDifferenceAtLeast4": 3608,
+        "rgbDifferenceAtLeast12": 2326
+      }
+    },
+    "plateSHA256": "e59e9cc65c3776d128baa54c41732fecec0d5ef7cbbcc69cc6ce6aee210fcdf1"
+  },
+  "650": {
+    "scope": "Visual review only: crops, not native old scope or quality threshold",
+    "bounds": [
+      682,
+      541,
+      1080,
+      700
+    ],
+    "score": {
+      "sculpture": {
+        "pixels": 63282,
+        "changedRGB": 17223,
+        "rgbDifferenceAtLeast4": 14303,
+        "rgbDifferenceAtLeast12": 5868
+      },
+      "receiver_finish": {
+        "pixels": 63282,
+        "changedRGB": 19287,
+        "rgbDifferenceAtLeast4": 17965,
+        "rgbDifferenceAtLeast12": 13269
+      }
+    },
+    "plateSHA256": "e0a498fe7954475b89b2525973dd56fd2884e72568ec03b20fc9b73799f5b4fb"
+  }
+}

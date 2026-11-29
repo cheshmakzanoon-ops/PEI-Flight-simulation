@@ -95,8 +95,8 @@ function shadowField(crowns:CrownLayer,{minX,minY,W,H}:ReturnType<typeof solarGr
    }
   }
  }
- function hits(x:number,y:number,z:number){
-  const p:Pt=[x,y,z],u=Math.floor((dot(p,U)-minX)/shadowPitch),v=Math.floor((dot(p,V)-minY)/shadowPitch),q=dot(p,SUN)+.09;
+ function hits(x:number,y:number,z:number,bias=.09){
+  const p:Pt=[x,y,z],u=Math.floor((dot(p,U)-minX)/shadowPitch),v=Math.floor((dot(p,V)-minY)/shadowPitch),q=dot(p,SUN)+bias;
   let n=0;
   for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++)if(u+i>=0&&u+i<W&&v+j>=0&&v+j<H&&d[(v+j)*W+u+i]>q)n++;
   return n/9;
@@ -113,6 +113,30 @@ export type GroundMap={rgba:Uint8Array;width:number;height:number;box:readonly n
  * bytes. Artwork modifies colour/direct-light, never geometry or depth. */
 export function makeGround(source:GroundSource,reference:CrownLayer,crown:CrownLayer){
  const surf=oldSurface(source),solar=solarGrid([reference,crown]),a=shadowField(reference,solar),b=shadowField(crown,solar);
+ // The same exact light chart tests direct blockers on the actual float
+ // crown surfaces. An explicit 0.61m sunward clearance plus a normal
+ // offset is a conservative same-bough bias for the .64m chart, not a
+ // claim of measured or every-lamina shadow.
+ const pC=crown.geometry.getAttribute('position'),nC=crown.geometry.getAttribute('normal');
+ const material=crown.geometry.getAttribute('lightOcclusion');let shadedCanopyVertices=0,weightedCanopyAttenuation=0;
+ for(const k of crown.spans){if(!k.root.eligible)continue;
+  for(let i=k.from;i<k.to;i++){
+   const x=pC.getX(i)+.12*nC.getX(i),y=pC.getY(i)+.12*nC.getY(i),z=pC.getZ(i)+.12*nC.getZ(i);
+   const shade=b.hits(x,y,z,.61);material.setX(i,shade);
+   if(shade!==0)shadedCanopyVertices++;
+   weightedCanopyAttenuation+=shade;
+  }
+ }
+ // Original stems only. A bounded local kernel makes the ground material
+ // foreground read as rooted understorey, not arbitrarily uniform noise.
+ const seats=new Map<string,ReadonlyArray<readonly [number,number,number]>>();
+ for(const k of crown.spans){
+  const [x,,z,,w]=k.root.row,px=x-source.origin[0],pz=z-source.origin[2],K=(q:number)=>Math.floor(q/20);
+  const a=[px,pz,w] as const;
+  for(let j=K(pz-1.2*w);j<=K(pz+1.2*w);j++)for(let i=K(px-1.2*w);i<=K(px+1.2*w);i++){
+   const id=i+':'+j;const before=seats.get(id);seats.set(id,before?[...before,a]:[a]);
+  }
+ }
  const [x0,z0,x1,z1]=surf.bb.map((v,i)=>i<2?Math.floor(v):Math.ceil(v));
  const pitch=1.0,W=Math.ceil((x1-x0)/pitch),H=Math.ceil((z1-z0)/pitch);
  if(W*H>440_000)throw Error('Detached terrain texture exceeded cap');
@@ -133,17 +157,31 @@ export function makeGround(source:GroundSource,reference:CrownLayer,crown:CrownL
   const block=light0+(light1-light0)*qual;
   if(qual>0){supported++;margin=Math.min(margin,safe);}
   if(block!==light0)shadowDelta++;
-  const warp=(noise(x*.099+43.72,z*.101-6.34)-.5)*3.8;
-  const fine=noise((x+warp)*.165+1.8,(z+warp)*.151-22.1);
-  const patch=noise((x+warp)*.061+13,(z+warp)*.065-8);
-  const damp=ease(.27,.72,.75*patch+.25*fine);
-  // Sunlit soft litter/mineral variation, more subdued under canopy shade.
-  const active=qual*(1-block*.47)*(.54+.18*ease(.36,.71,fine));
-  const soil:Pt=[basal[0]*(1.14-.19*damp),basal[1]*(.95+.16*damp),basal[2]*(.89+.10*damp)];
-  const oldLight=.62+normal*.55*(1-.63*light0),newLight=.62+normal*.55*(1-.63*block);
+  if(qual===0){for(let j=0;j<3;j++)old[p+j]=out[p+j]=round(basal[j]*(.62+normal*.55*(1-.63*light0)));old[p+3]=out[p+3]=255;continue;}
+  const warp=(noise(x*.103+43.72,z*.101-6.34)-.5)*5.7,grain=(noise(x*.29-3.8,z*.24-15.1)-.5);
+  const shift=(noise(x*.078-2.91,z*.076+31.2)-.5)*6.1;
+  const fine=noise((x+warp)*.164+1.8,(z+shift)*.153-22.1);
+  const patch=noise((x+warp)*.066+13,(z+shift)*.064-8);
+  let near=0;
+  for(const q of seats.get(Math.floor(x/20)+':'+Math.floor(z/20))??[]){
+   near+=(1-ease(.30,1.2,Math.hypot(x-q[0],z-q[1])/q[2]))*.72;
+  }
+  const openness=1-ease(.2,2.9,near),damp=ease(.26,.76,.64*patch+.21*fine+.15*(.5+.5*block));
+  const wet=ease(.34,.88,.59*damp+.23*block+.18*(1-openness)),clump=ease(.27,.68,.64*patch+.23*fine+.13*openness);
+  // Litter and matte grass/moss share the same old source owner. Relief is
+  // encoded as shared slow radiance variation only, never false ground grade.
+  const mineral:Pt=[.131,.092,.046],moss:Pt=[.064,.108,.036];
+  const thickness=.85+.22*clump+.12*(fine-.5)+.075*grain;
+  const soil:Pt=[
+   (mineral[0]*(1-wet)+moss[0]*wet)*thickness,
+   (mineral[1]*(1-wet)+moss[1]*wet)*thickness,
+   (mineral[2]*(1-wet)+moss[2]*wet)*thickness];
+  const groundShade=.51+normal*.80*(1-.69*block);
+  const oldLight=.62+normal*.55*(1-.63*light0);
+  const active=qual*(.49+.25*openness);  // smoother edge, unchanged outside this role
   for(let j=0;j<3;j++){
    old[p+j]=round(basal[j]*oldLight);
-   out[p+j]=round((basal[j]+(soil[j]-basal[j])*active)*newLight);
+   out[p+j]=round((1-active)*basal[j]*oldLight+active*soil[j]*groundShade);
    if(qual===0&&old[p+j]!==out[p+j])throw Error('Studio receiver escaped exact signed role');
   }
   old[p+3]=out[p+3]=255;
@@ -158,7 +196,7 @@ export function makeGround(source:GroundSource,reference:CrownLayer,crown:CrownL
  const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(source.terrain.position,3));
  const uv=[];for(let i=0;i<source.terrain.position.length;i+=3)uv.push((source.terrain.position[i]-x0)/(x1-x0),(source.terrain.position[i+2]-z0)/(z1-z0));
  geo.setAttribute('uv',new T.Float32BufferAttribute(uv,2));geo.computeVertexNormals();
- return {geometry:geo,old:make(old),finish:make(out),stats:{sourceFaces:source.terrain.triangleOrdinals.length,changed,supported,shadowDelta,noValue,chart:[W,H],shadowSize:[[a.width,a.height],[b.width,b.height]],shadowSharedSolarGrid:{...solar,pitch:shadowPitch},smallestPositiveClassGapM:margin}};
+ return {geometry:geo,old:make(old),finish:make(out),stats:{sourceFaces:source.terrain.triangleOrdinals.length,changed,supported,shadowDelta,noValue,chart:[W,H],shadowSize:[[a.width,a.height],[b.width,b.height]],shadowSharedSolarGrid:{...solar,pitch:shadowPitch},shadedCanopyVertices,weightedCanopyAttenuation,smallestPositiveClassGapM:margin}};
 }
 export function groundMaterial(map:T.DataTexture){
  return new T.ShaderMaterial({side:T.DoubleSide,depthTest:true,depthWrite:true,transparent:false,uniforms:{forestInk:{value:map}},

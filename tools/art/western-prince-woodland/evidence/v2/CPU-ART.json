@@ -1,0 +1,54 @@
+{
+  "scope": "Detached V2 CPU custody versus immutable actual-array V1. No raster or native V2 claim.",
+  "source": "53025bae2a822f26e4fa5c6bc45d7232943eba1bc324adfd90b94c91ff3c6a2c",
+  "v1Seal": "dbe8d5e93114f281d9bf1b861b4055000e74eb01dad60ce4aaebab81d7a852e6",
+  "geometry": {
+    "position": "ea46ff27d05f1c6d07d492c5df1f70e6dd6728ec5b8be52daee65f249c6e9043",
+    "normal": "62a8bf95b4fb432afd92c314ba4319a6a33d06102fad166eb671332a8243de01",
+    "paint": "37ae69187764918b1f2d2957f870d8c83cd6ece19c9765e23ce2e36a8d9b6eed",
+    "foliage": "b25ac1b2704b7017be7af6e3c92b8bfdefae92f3525cd701537509761e730831",
+    "owner": "e070561c6a26dd7242e0f21147f181056db00d8aa3212d797989e71459590df4"
+  },
+  "stats": {
+    "sourceTriangles": 74846,
+    "artTriangles": 202386,
+    "ground": {
+      "sourceFaces": 264,
+      "changed": 30543,
+      "supported": 31110,
+      "shadowDelta": 9190,
+      "noValue": 0,
+      "chart": [
+        653,
+        576
+      ],
+      "shadowSize": [
+        [
+          1119,
+          656
+        ],
+        [
+          1119,
+          656
+        ]
+      ],
+      "shadowSharedSolarGrid": {
+        "minX": -364.16,
+        "minY": -275.84000000000003,
+        "W": 1119,
+        "H": 656,
+        "pitch": 0.64
+      },
+      "shadedCanopyVertices": 70853,
+      "weightedCanopyAttenuation": 47878.777777779665,
+      "smallestPositiveClassGapM": 2.000316491853532
+    },
+    "eligible": 191,
+    "allRoots": 1247
+  },
+  "sameReferenceRGBA": "95d25833831de2c5bbbb0a78e1cfc2414d9d1ccfa91aba643290f00a4a8abdc6",
+  "sameCrownIndex": "67f6fe7ce3b4c8e659862303d6a96ff5628a14763c9c1644903af11b1d623c87",
+  "artCrownP": "c25564945d31a0f119aab3a4f2a312ee95be1580b8a8903f8245591e26fbe184",
+  "artCrownE": "4eb68351fbb266004cf9b7519ea2ee56fa47b8e90c9e1d7b593963a02d7b0a4e",
+  "canopyOccluder": "1ab41a3a4945c309a64fe8a648ab91ccd4f784c5cbde4e470dbd28b1919e5707"
+}

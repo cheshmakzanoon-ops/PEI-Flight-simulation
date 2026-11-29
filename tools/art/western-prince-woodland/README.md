@@ -32,6 +32,22 @@ In the detached model the reference submitted 75,110 triangles, the two
 new arms 211,162, with two draws in each. This is selected study anatomy,
 not a frame-rate prediction, a province cost, or a change in the game.
 
+### V2: irregular boughs, separately tested ground
+
+V2 preserves the same roots, grade, cameras and control render. Larger
+asymmetrical broadleaf masses and variable conifer whorls reduce the
+repeated rows in the nearer view. The farther result is mostly a texture
+change. The added ochre floor reads as a patch and remains rejected, not a
+new scenic reference. Neither version earns a live or photoreal claim.
+
+![Unscaled V1 and V2 crown-only views in the same recorded game camera](evidence/v2/650-crown-only.png)
+
+Both current render arms submit 202,650 triangles instead of 211,162,
+a reduction of 8,512 in the detached comparison, with the same two
+draws. The two common proxy reference renders match V1 byte-for-byte.
+See the [independent visual observations](evidence/v2/OBSERVATION.md),
+[technical prelock](V2-PRELOCK.md) and [raw-image checksums](evidence/v2/native-receipt.json).
+
 ### Reopen the study
 
 Install the locked dependencies at the repository root with `npm ci`.
