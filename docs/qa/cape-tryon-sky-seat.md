@@ -1,5 +1,7 @@
 # Cape Tryon cliff-seat preview
 
+For the narrower, now-qualified Standard Chase flight setting, see the [ordinary Cape Tryon flight evidence](cape-tryon-sky-seat-standard.md). This page documents the original explicit study.
+
 This is an **opt-in visual repair** for documented north, grazing, and east coastal
 views. Open the web build with
 `?departure=cape-tryon-coast&capeTryonSkySeatReview` and begin flight.

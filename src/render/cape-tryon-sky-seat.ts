@@ -113,6 +113,9 @@ export class CapeTryonSkySeat{
   this.mesh?.removeFromParent();this.m?.dispose();this.g?.dispose();
   this.g=this.m=this.mesh=undefined;this.ticket=undefined;
  }
+ releaseView(){
+  if(this.ticket){this.clear();this.phase='pending';}
+ }
  begin(c:T.PerspectiveCamera){
   if(!this.near(c)||!this.rendererEligible()||!c.isPerspectiveCamera){
    if(this.ticket){this.clear();this.phase='pending';}

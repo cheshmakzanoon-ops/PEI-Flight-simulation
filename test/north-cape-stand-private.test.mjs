@@ -77,6 +77,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   // exactly as a plain page, or as a ready lighthouse page for the opt-in case.
   // This frame fixture has no explicit Hangar 9 Dispatch selection.
   scope.hangar9Apron=undefined;
+  scope.reviewCapeSky=false;scope.standardCapeSky=false; // none of these frame fixtures selects the Cape Tryon pass
   // A source-sliced frame omits Dispatch setup. This flight is not the
   // Kings departure, so it has no warmed terrain lease or readiness grant.
   scope.kingsShoulder=undefined;scope.dispatch=false;scope.fieldRoute=false;

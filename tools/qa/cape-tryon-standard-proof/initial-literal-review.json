@@ -1,0 +1,60 @@
+{
+  "scope": "Verify only RGB/alpha and witness data of saved beauty pair. Actual canvas, sky role and P/V were not archived by this fixture, so those verdicts are in-process only. Canonical source spawn is independently reconstructed. No change to old in-process threshold or retake.",
+  "producerRawMovingReceiptSHA256": "eafe0fa292ca98f555487278bfba677cf220ac9156c2d767c56252985105d54d",
+  "rows": [
+    {
+      "nominalFixtureDistanceM": 160,
+      "actualDistanceFromFirstAfterBeginPaintM": 163.93115213830092,
+      "actualDistanceFromCanonicalDepartureSpawnM": 168.4988872748559,
+      "inCanonicalSpawnWindow": false,
+      "nativeRGBA_PNG_SHA256s": [
+        "ef02ece190a380f368e9643cbb0b42435211f29ea32b6002012d366f6b1773e9",
+        "0e7f296b7fe1fa9158fc0f6386537fd5dd6d93277033bf209b6921c6d62ff6aa"
+      ],
+      "changedNativePixels": 52,
+      "changedStrongMinimum10": 52,
+      "absoluteMaxChannelStep": 159,
+      "changedAlphaPixels": 0,
+      "oldNewChangedBoundsXYXY": [
+        360,
+        297,
+        490,
+        347
+      ],
+      "sizeOfLargest8ConnectedRGBChange": [
+        44,
+        5,
+        2,
+        1
+      ],
+      "candidateDrawStatsSameAsReportedActualPaint": true
+    },
+    {
+      "nominalFixtureDistanceM": 320,
+      "actualDistanceFromFirstAfterBeginPaintM": 323.3726615147656,
+      "actualDistanceFromCanonicalDepartureSpawnM": 327.9403966505998,
+      "inCanonicalSpawnWindow": false,
+      "nativeRGBA_PNG_SHA256s": [
+        "85dd07bbe2dbc0038384e2663564920b9a964f46a760c7a3e0ae0b8a8c4785c8",
+        "f27ad3957ca06164c52408ab6fb380de5a07e9688da254c3952583524ff3e8d0"
+      ],
+      "changedNativePixels": 156,
+      "changedStrongMinimum10": 156,
+      "absoluteMaxChannelStep": 162,
+      "changedAlphaPixels": 0,
+      "oldNewChangedBoundsXYXY": [
+        341,
+        324,
+        534,
+        425
+      ],
+      "sizeOfLargest8ConnectedRGBChange": [
+        98,
+        48,
+        9,
+        1
+      ],
+      "candidateDrawStatsSameAsReportedActualPaint": true
+    }
+  ]
+}

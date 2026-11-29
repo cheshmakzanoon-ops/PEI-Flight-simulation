@@ -1,0 +1,77 @@
+{
+  "scope": "Verify the original before/after beauty in six negative native check rows. Actual/role/restore are in-process only. Wet query is inhibited, not an independent wet-active source assertion; foreign state does not directly prove no compilation.",
+  "rows": [
+    {
+      "case": "stock",
+      "nomination": 160,
+      "actualMovingM": 162.2171480651354,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        190,
+        275586
+      ],
+      "pngHashBoth": "e63539b2427708aa0eb78bbc0f3e41b6ea03f0a4dc2edaa94137f3214f3a55d2",
+      "reportedActualCaseState": "stock"
+    },
+    {
+      "case": "stock",
+      "nomination": 320,
+      "actualMovingM": 320.51463580710634,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        190,
+        276634
+      ],
+      "pngHashBoth": "d750c3090e21c9054a8a2ac55ae1f03f6a112133f56a953af673f7bf67b866e9",
+      "reportedActualCaseState": "stock"
+    },
+    {
+      "case": "wet",
+      "nomination": 160,
+      "actualMovingM": 162.2171480651354,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        191,
+        275630
+      ],
+      "pngHashBoth": "b62d8e19296721d8c0feb59dd274c93de8ff8333ed87d4c9743aec066248bcb6",
+      "reportedActualCaseState": "stock"
+    },
+    {
+      "case": "wet",
+      "nomination": 320,
+      "actualMovingM": 320.51463580710634,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        191,
+        276662
+      ],
+      "pngHashBoth": "c0d5555b450b97fa181539dc3dd93e2c2a1af2c15820a0a680b2568db7fa8f0a",
+      "reportedActualCaseState": "stock"
+    },
+    {
+      "case": "cold",
+      "nomination": 160,
+      "actualMovingM": 164.93008888193935,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        228,
+        494675
+      ],
+      "pngHashBoth": "56d2c2c743490e56f70f0c0764fe7ce6b20b0b0a813e3001847f18711aea5f4d",
+      "reportedActualCaseState": "pending"
+    },
+    {
+      "case": "cold",
+      "nomination": 320,
+      "actualMovingM": 320.55141683635486,
+      "sameStartAndAfterPNGExactly": true,
+      "caseOriginalRetainedSceneDrawState": [
+        230,
+        530150
+      ],
+      "pngHashBoth": "f90d9295fe88ec90834c3a26da034503eae731e6e671aeb15e833f5b8814e0e1",
+      "reportedActualCaseState": "pending"
+    }
+  ]
+}

@@ -40,13 +40,33 @@ export function capeTryonRockRequested(q:URLSearchParams){
     q.has(CAPE_TRYON_ROCK_STOCK)||!standardOpenCoastRequested(q))return false;
  return q.has(CAPE_TRYON_ROCK_FLAG)||(!q.has('qa')&&standardComparisonQuery(q));
 }
-/** Opt-in while moving admission and co-owner controls are qualified. */
+export const CAPE_TRYON_SKY_SEAT_STOCK='stockCapeTryonSkySeat';
+/** Remove only our stock tag. Do not reserialize other exact study tokens. */
+export function withoutCapeTryonSkySeatStock(search:string){
+ if(!new URLSearchParams(search).has(CAPE_TRYON_SKY_SEAT_STOCK))return search;
+ const lead=search.startsWith('?'),body=lead?search.slice(1):search;
+ const kept=body.split('&').filter(k=>!new URLSearchParams('&'+k).has(CAPE_TRYON_SKY_SEAT_STOCK)).join('&');
+ return lead&&kept?'?'+kept:kept;
+}
+/** The older direct comparison keeps its exact scenery contract. */
 export function capeTryonSkySeatRequested(q:URLSearchParams){
  const comparison=new URLSearchParams(q);comparison.delete('qa');
  const profiles=q.getAll('scenery');
  return q.getAll('capeTryonSkySeatReview').length===1&&profiles.length<=1&&
   profiles.every(v=>!v||v==='standard')&&standardComparisonQuery(comparison)&&
-  standardOpenCoastRequested(q)&&!q.has('capeTryonWaterReview');
+  standardOpenCoastRequested(q)&&!q.has('capeTryonWaterReview')&&!q.has(CAPE_TRYON_SKY_SEAT_STOCK);
+}
+/** Standard constructs the optional repair only in known settings, but may
+ * make its station available to a manual Dispatch change without reloading. */
+export function capeTryonSkySeatStandardQuery(q:URLSearchParams){
+ const profiles=q.getAll('scenery');
+ return profiles.length<=1&&profiles.every(v=>!v||v==='standard')&&q.getAll('departure').length<=1&&
+  q.getAll('diagnostics').length<=1&&standardOpenCoastRequested(q)&&
+  q.getAll(CAPE_TRYON_ROCK_FLAG).length+q.getAll(CAPE_TRYON_ROCK_STOCK).length<=1&&
+  [...q.keys()].every(k=>k==='departure'||k==='scenery'||k==='diagnostics'||k===CAPE_TRYON_ROCK_FLAG||k===CAPE_TRYON_ROCK_STOCK);
+}
+export function capeTryonSkySeatStandardDraw(site:string,view:number,mode:string){
+ return site===CAPE_TRYON_DEPARTURE&&view===0&&(mode==='flight'||mode==='paused');
 }
 export function capeTryonRockState(search:string){
  const q=sceneryOptions(search),selected=capeTryonRockRequested(q);
@@ -341,7 +361,7 @@ export function standardDuneGrassRequested(q:URLSearchParams){
 // Comparison switches exempt only their owning feature. The flag itself
 // cannot move another Standard layer onto its historical reference path.
 const STANDARD_COMPARISON_KEYS=new Set(['stockKingsFieldShoulder','departure','scenery','diagnostics','qa','quartermasterQuayStudy',
- 'stockSpinnakersDeck','stockStationExterior','stockCanopyLight','stockRegionalCanopy','stockOpenRipples','stockForestFloor','stockTracadieOrtho','stockCountyOrtho','stockInlandOrtho','stockConfederationTrail','stockCoastalMarsh','stockPrinceSurveyRoof','stockPrinceRoofContact','stockSourisShoreline','stockRegionalWind','stockEastPointPhaseII','stockRegionalWindLight','stockRegionalWindRotorLight','stockWoodlandVolumeCull','basilicaExteriorStudy','stockBasilicaExterior','basilicaYardSun','stockBasilicaSun','seacowExteriorStudy','stockSeacowExterior','sourisKnightExterior','stockSourisKnight','dalvayWaterOptics','stockDalvayWaterOptics','dalvayExteriorStudy','stockDalvayExterior','dalvayGlazingStudy','stockDalvayGlazing','olearyExteriorStudy','stockOlearyExterior','stockOlearyIndustrial','stockOlearyStation','olearyWarehouseStudy','stockOlearyWarehouse','summersideTerminalWallPreview','stockSummersideTerminalWalls','stockRusticoHarbourRoof','stockRusticoLighthouse','stockRusticoNeighbourRoof','stockGreenGablesHouse','stockFoundersWestWall','olearyAccessRoofReview','stockOlearyAccessRoof','sourisWestWallReview','stockSourisWestFacing','stockGeorgetownSchoolWalls','capeTryonRockReview','stockCapeTryonRock','capeTryonWaterReview','capeTryonSkySeatReview','runway03PavementReview','stockRunway03Pavement','stockSummersideRunwayPavement','stockAircraftRunwayCast','stockBordenCoast','stockIndianRiver','stockCavendishWater','stockKingsRidge','stockKingsFieldPass','stockQueensFieldPass','stockPrinceFieldPass','stockKingsDunesFieldPass','stockPrinceLowFieldPass',STOCK_PRINCE_LANDSCAPE,'stockDispatchWoodland','stockQuartermasterSeawardRoof']);
+ 'stockSpinnakersDeck','stockStationExterior','stockCanopyLight','stockRegionalCanopy','stockOpenRipples','stockForestFloor','stockTracadieOrtho','stockCountyOrtho','stockInlandOrtho','stockConfederationTrail','stockCoastalMarsh','stockPrinceSurveyRoof','stockPrinceRoofContact','stockSourisShoreline','stockRegionalWind','stockEastPointPhaseII','stockRegionalWindLight','stockRegionalWindRotorLight','stockWoodlandVolumeCull','basilicaExteriorStudy','stockBasilicaExterior','basilicaYardSun','stockBasilicaSun','seacowExteriorStudy','stockSeacowExterior','sourisKnightExterior','stockSourisKnight','dalvayWaterOptics','stockDalvayWaterOptics','dalvayExteriorStudy','stockDalvayExterior','dalvayGlazingStudy','stockDalvayGlazing','olearyExteriorStudy','stockOlearyExterior','stockOlearyIndustrial','stockOlearyStation','olearyWarehouseStudy','stockOlearyWarehouse','summersideTerminalWallPreview','stockSummersideTerminalWalls','stockRusticoHarbourRoof','stockRusticoLighthouse','stockRusticoNeighbourRoof','stockGreenGablesHouse','stockFoundersWestWall','olearyAccessRoofReview','stockOlearyAccessRoof','sourisWestWallReview','stockSourisWestFacing','stockGeorgetownSchoolWalls','capeTryonRockReview','stockCapeTryonRock','capeTryonWaterReview','capeTryonSkySeatReview',CAPE_TRYON_SKY_SEAT_STOCK,'runway03PavementReview','stockRunway03Pavement','stockSummersideRunwayPavement','stockAircraftRunwayCast','stockBordenCoast','stockIndianRiver','stockCavendishWater','stockKingsRidge','stockKingsFieldPass','stockQueensFieldPass','stockPrinceFieldPass','stockKingsDunesFieldPass','stockPrinceLowFieldPass',STOCK_PRINCE_LANDSCAPE,'stockDispatchWoodland','stockQuartermasterSeawardRoof']);
 /** New admission for a manually selected route; preserve legacy, Detail,
  * separate scene comparisons and all unknown/mixed configurations. */
 export function standardDispatchWoodlandRequested(q:URLSearchParams){

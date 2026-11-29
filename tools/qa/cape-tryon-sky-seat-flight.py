@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Exercise compiled opt-in motion, cold scopes and deliberate native program refusal."""
+"""Exercise compiled Standard and opt-in motion, cold scopes and deliberate native program refusal."""
 import argparse,functools,http.server,json,threading
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 p=argparse.ArgumentParser();p.add_argument('--dist',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
-p.add_argument('--chromium',required=True);p.add_argument('--cases',default='active,unrequested,wet,stock-coast,cold,borden,decline')
+p.add_argument('--chromium',required=True);p.add_argument('--cases',default='standard,standard-veto,active,wet,stock-coast,cold,borden,decline')
 a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
 class Handler(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*_):pass
-cases={'active':('cape-tryon-coast','&capeTryonSkySeatReview'),'unrequested':('cape-tryon-coast',''),
+cases={'standard':('cape-tryon-coast',''),'standard-veto':('cape-tryon-coast','&stockCapeTryonSkySeat'),
+       'active':('cape-tryon-coast','&capeTryonSkySeatReview'),
        'wet':('cape-tryon-coast','&capeTryonSkySeatReview&capeTryonWaterReview'),
        'stock-coast':('cape-tryon-coast','&capeTryonSkySeatReview&stockOpenCoast'),
        'cold':('harbour-low','&capeTryonSkySeatReview'),
@@ -44,7 +45,7 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,d
    page.get_by_role('button',name='Begin flight').click()
    data=[]
    start=page.evaluate('window.islandAirDiagnostics')
-   for m in ((35,95,160,230,320,430) if case=='active' else (35,95,160,230)):
+   for m in ((35,95,160,230,320,430) if case in ('active','standard') else (35,95,160,230)):
     page.wait_for_function('([x,z,m])=>window.islandAirDiagnostics?.mode==="flight"&&Math.hypot(x-window.islandAirDiagnostics.x,z-window.islandAirDiagnostics.z)>=m',
       arg=[start['x'],start['z'],m],timeout=90000)
     s=page.evaluate('window.islandAirDiagnostics')
@@ -55,7 +56,14 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,d
    scans=page.evaluate('()=>[window.seatSources,window.seatRefusals]')
    row=r[case]={'dispatch':first.get('capeTryonSkySeat'),'frames':data,'sourceSubmits':scans,'errors':errors}
    print(case,row,flush=True);(a.out/'moving.json').write_text(json.dumps(r,indent=2)+'\n')
-   if case=='active':assert scans==[1,0] and any(f['state']=='mounted' for f in data) and not errors,row
+   if case in ('active','standard'):
+    assert scans==[1,0] and any(f['state']=='mounted' for f in data) and not errors,row
+    if case=='standard':
+     assert first.get('capeTryonSkySeat')=='pending',first
+     page.keyboard.press('v')
+     page.wait_for_function("window.islandAirDiagnostics?.camera==='Cockpit'&&window.islandAirDiagnostics?.capeTryonSkySeat!=='mounted'",timeout=15000)
+     row['outsideChase']=page.evaluate('()=>({camera:window.islandAirDiagnostics.camera,state:window.islandAirDiagnostics.capeTryonSkySeat})')
+     (a.out/'moving.json').write_text(json.dumps(r,indent=2)+'\n')
    elif case=='decline':assert scans==[1,1] and any(f['state']=='stock-shader' for f in data) and all(f['state'] in ('pending','checking','stock-shader') for f in data),row
    else:assert scans==[0,0] and all(f['state'] in (None,'pending','ready') for f in data) and not errors,row
    page.close()

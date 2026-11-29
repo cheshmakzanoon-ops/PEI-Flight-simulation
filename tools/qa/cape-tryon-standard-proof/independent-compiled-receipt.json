@@ -1,0 +1,109 @@
+{
+  "scope": "Read-only verification of full raw same-RAF 860x580 4x standard/control arms. Physical support rebuilt exactly from the signed 55 candidate faces, posed P/V and actual Three model origin with no crop padding. Scene draw/program counts are recorder witnesses, not inferred from shaders or stills. Independent signed-sample diagnostics separately labelled; no unsupported claim of explicit per-sample repair ID without arm.",
+  "rows": [
+    {
+      "case": "standard",
+      "nominationM": 160,
+      "actualDistanceFromFirstCompletedPaintM": 161.0744837856506,
+      "actualCasePlaneXYZ": [
+        -23248.43954447209,
+        82.97688396108018,
+        -4193.012216306423
+      ],
+      "firstCompletedChaseXZ": [
+        -23172.892688060045,
+        -4335.2713524385945
+      ],
+      "originalMovingJsonSHA256": "557079a89d4587aa61fefc7f682e968914fc61a978f94d49ee1d7bf1bb31ad15",
+      "archivedArmPNGSha256": {
+        "actual": "bd0f27aa4abbbee69414d15c4921655bcba0f128a204b5ad992c0a3abde35e62",
+        "before-beauty": "8f87b1461dc544bc9725765c6e8e3ee8918c0d4c26265cfe45bf66e11ed008e3",
+        "before-skyA": "2d9eacf3f99281a60097a9d88117f3f07f4a3cab0b26ee2b8a5b9c60107bfc7b",
+        "before-skyB": "5e87520bf0953af8c0d3eb4aafb0fa208c665dcb127b56579c322c29bf7b4776",
+        "after-beauty": "bd0f27aa4abbbee69414d15c4921655bcba0f128a204b5ad992c0a3abde35e62",
+        "after-skyA": "2082c6b73c5516746a8dc07149e82a9d3f865c831db68dd120a76f059aacdabb",
+        "after-skyB": "dc8b0225b2cfe21deb40e12205f9a9c08a1905679fa985b0cf4d936d32c78dd3",
+        "rollback-beauty": "8f87b1461dc544bc9725765c6e8e3ee8918c0d4c26265cfe45bf66e11ed008e3",
+        "rollback-skyA": "2d9eacf3f99281a60097a9d88117f3f07f4a3cab0b26ee2b8a5b9c60107bfc7b",
+        "rollback-skyB": "5e87520bf0953af8c0d3eb4aafb0fa208c665dcb127b56579c322c29bf7b4776"
+      },
+      "equalActualBeforeAfterControls": true,
+      "rgbaAllRestoresMatch": true,
+      "allNamedControlsSameSize": true,
+      "originalOpaqueForegroundPixelLeak": 0,
+      "rawFullFrameAlphaChanges": 0,
+      "rawActualPaintEqPairedRGBA": true,
+      "actualRenderedAliveAddition": [
+        1,
+        55
+      ],
+      "changedRGBPixels": 55,
+      "strongRGBMin10": 55,
+      "oldLockedPureMin247Removed": 25,
+      "independentExactPure255Removed": 25,
+      "oldLockedMaxChannelIncreaseOverOne": 0,
+      "unclassifiableCoverageWhereRGBChanged": 0,
+      "independentExactFourSampleSkyIncrease": 0,
+      "independentFourSampleSkyLossSamples": 139,
+      "RGBChangedWithoutIndependentSignedSkyLoss": 0,
+      "unexpandedClosedProjectedPhysicalPixels": 311,
+      "RGBOutsideProjectedExactPhysicalPixels": 0,
+      "RGBOutsideProjectedRoundedGPUFloatAssociations": 0,
+      "signedSkyChangesOutsideExactCandidateProjection": 0,
+      "changedRGBWithChangedAlphaAnyArm": false,
+      "scopeControlWasOriginallyWet": "stock"
+    },
+    {
+      "case": "standard",
+      "nominationM": 320,
+      "actualDistanceFromFirstCompletedPaintM": 325.087487687841,
+      "actualCasePlaneXYZ": [
+        -23325.36720484108,
+        84.13855774883675,
+        -4048.1591855358633
+      ],
+      "firstCompletedChaseXZ": [
+        -23172.892688060045,
+        -4335.2713524385945
+      ],
+      "originalMovingJsonSHA256": "557079a89d4587aa61fefc7f682e968914fc61a978f94d49ee1d7bf1bb31ad15",
+      "archivedArmPNGSha256": {
+        "actual": "81b0e0992b1d7224da194330e2ab26ab5e5b0fa4af91acd83e4734a061880432",
+        "before-beauty": "b79f5d02bb95620189c9703718737e9acd477f73cf789ff08d06d3b14fb3eb8e",
+        "before-skyA": "9ae3f0ab6c4aec6d3170734f61496ae390536ef4a65fe4dcc3a888ce0813f980",
+        "before-skyB": "1817e5a8ab2e07c1e28b030ea68503fcdf844717257ddff6694bf6fe6d1b9b92",
+        "after-beauty": "81b0e0992b1d7224da194330e2ab26ab5e5b0fa4af91acd83e4734a061880432",
+        "after-skyA": "6fd2090e6c05938c4dc702f7e404f2695548aa72b25839c1cb81e0333a00e8d6",
+        "after-skyB": "2058a93858071c7981ba013287099b0dd15e0ce7ff0f12887223e649f9caebc3",
+        "rollback-beauty": "b79f5d02bb95620189c9703718737e9acd477f73cf789ff08d06d3b14fb3eb8e",
+        "rollback-skyA": "9ae3f0ab6c4aec6d3170734f61496ae390536ef4a65fe4dcc3a888ce0813f980",
+        "rollback-skyB": "1817e5a8ab2e07c1e28b030ea68503fcdf844717257ddff6694bf6fe6d1b9b92"
+      },
+      "equalActualBeforeAfterControls": true,
+      "rgbaAllRestoresMatch": true,
+      "allNamedControlsSameSize": true,
+      "originalOpaqueForegroundPixelLeak": 0,
+      "rawFullFrameAlphaChanges": 0,
+      "rawActualPaintEqPairedRGBA": true,
+      "actualRenderedAliveAddition": [
+        1,
+        55
+      ],
+      "changedRGBPixels": 160,
+      "strongRGBMin10": 160,
+      "oldLockedPureMin247Removed": 97,
+      "independentExactPure255Removed": 97,
+      "oldLockedMaxChannelIncreaseOverOne": 0,
+      "unclassifiableCoverageWhereRGBChanged": 0,
+      "independentExactFourSampleSkyIncrease": 0,
+      "independentFourSampleSkyLossSamples": 470,
+      "RGBChangedWithoutIndependentSignedSkyLoss": 0,
+      "unexpandedClosedProjectedPhysicalPixels": 570,
+      "RGBOutsideProjectedExactPhysicalPixels": 0,
+      "RGBOutsideProjectedRoundedGPUFloatAssociations": 0,
+      "signedSkyChangesOutsideExactCandidateProjection": 0,
+      "changedRGBWithChangedAlphaAnyArm": false,
+      "scopeControlWasOriginallyWet": "stock"
+    }
+  ]
+}

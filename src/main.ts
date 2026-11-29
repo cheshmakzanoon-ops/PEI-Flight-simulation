@@ -164,7 +164,7 @@ import {verifyDecodedCover} from './sim/cover-proof.ts';
 import {MappedFieldPass,QUEENS_MAPPED_PASS,PRINCE_MAPPED_PASS,KINGS_DUNES_MAPPED_PASS} from './render/kings-field-pass.ts';
 import {kingsFieldPassRequested,queensFieldPassRequested,princeFieldPassRequested,standardPrinceLowFieldRequested} from './app/scenery-profile.ts';
 import {SourisWetCurtain} from './render/souris-wet-curtain.ts';
-import {standardRegionalWind,standardSourisShoreline,runway03PavementRequested,summersideRunwayPavementRequested,aircraftRunwayCastRequested,bordenCoastRequested,capeTryonRockRequested,capeTryonSkySeatRequested} from './app/scenery-profile.ts';
+import {standardRegionalWind,standardSourisShoreline,runway03PavementRequested,summersideRunwayPavementRequested,aircraftRunwayCastRequested,bordenCoastRequested,capeTryonRockRequested,capeTryonSkySeatRequested,capeTryonSkySeatStandardQuery,capeTryonSkySeatStandardDraw,withoutCapeTryonSkySeatStock,CAPE_TRYON_SKY_SEAT_STOCK} from './app/scenery-profile.ts';
 import {RegionalWindStream} from './render/regional-wind-stream.ts';
 import {RusticoStandardFlight,RUSTICO_LIGHT_ROUTE,standardRusticoLayers} from './render/north-rustico/flight.ts';
 import {standardRusticoLighthouseRequested} from './app/scenery-profile.ts';
@@ -174,11 +174,13 @@ import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
- const forestAir=georgetownAirOption(location.search),forestBase=forestAir.requested?forestAir.stockSearch:location.search;
+ const originalSearch=location.search,seatQuery=new URLSearchParams(originalSearch);
+ const seatStock=seatQuery.has(CAPE_TRYON_SKY_SEAT_STOCK),peerSearch=withoutCapeTryonSkySeatStock(originalSearch);
+ const forestAir=georgetownAirOption(peerSearch),forestBase=forestAir.requested?forestAir.stockSearch:peerSearch;
  const seacowClaySearch=forestBase,seacowClayOption=seacowClayOptions(seacowClaySearch);
  const woodDryOption=woodDryGradeOption(seacowClayOption.requested?seacowClayOption.stockSearch:forestBase);
  const woodShoreOption=woodShorePreviewOption(woodDryOption.stockSearch);
- const roofToneVeto=new URLSearchParams(location.search).has(NEW_GLASGOW_ROOF_STOCK);
+ const roofToneVeto=new URLSearchParams(peerSearch).has(NEW_GLASGOW_ROOF_STOCK);
  const rawScenerySearch=withoutNewGlasgowRoofStock(woodShoreOption.stockSearch);
  const eastWallOption=eastPointWallOption(rawScenerySearch),lightOption=northCapeLightOption(rawScenerySearch),
   basinFinishAsked=basinCanneryFinishConsent(rawScenerySearch);
@@ -186,20 +188,23 @@ async function run(){
  // projection is passed through the owner-specific removals.
  const eastRimAsked=eastRimConsent(rawScenerySearch);
  const railShingleAsked=railShingleConsent(rawScenerySearch);
- const hangar9Asked=hangar9Consent(location.search);
+ const hangar9Asked=hangar9Consent(peerSearch);
  const standardSearch=hangar9StockSearch(railShingleStockSearch(eastRimStockSearch(withoutBasinCanneryToken(northCapeLightOption(eastWallOption.stockSearch).standardSearch))));
- const standardURL=new URL(location.href);
+ const standardURL=new URL(location.href),landmarkURL=new URL(location.href);
  if(standardSearch!==location.search)standardURL.search=standardSearch;
  if(roofToneVeto)standardURL.searchParams.set(NEW_GLASGOW_ROOF_STOCK,'');
+ if(seatStock){standardURL.searchParams.set(CAPE_TRYON_SKY_SEAT_STOCK,'');landmarkURL.search=peerSearch;}
  const datedCapeStand=northCapeStandOption(standardSearch);
  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
+ const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+  standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
  // Keep the same Point Prim approach in Standard and in its stock comparison.
  const pointPrimSites=pointPrimDepartureAvailable(options)?[...STOCK_SITES,POINT_PRIM_DEPARTURE]:STOCK_SITES;
  const SITES=[...pointPrimSites,...REGIONAL_CANOPY_DEPARTURES,KINGS_MAPPED_FARMLAND_DEPARTURE,PRINCE_MAPPED_FARMLAND_DEPARTURE,WOOD_ISLANDS_HARBOUR_DEPARTURE];
  const wantsPointPrim=pointPrimRequested(options);
  let woodSkyAddon:Readonly<{runtime:typeof import('./render/wood-sky-optional-runtime.ts');
   bounds:import('./render/wood-stock-shadow-bounds.ts').WoodStockShadowBounds}>|undefined;
- if(woodShoreOption.allowed&&!new URLSearchParams(location.search).has('woodIslandsDryGrade'))void import('./render/wood-sky-optional-runtime.ts').then(runtime=>{
+ if(woodShoreOption.allowed&&!new URLSearchParams(peerSearch).has('woodIslandsDryGrade'))void import('./render/wood-sky-optional-runtime.ts').then(runtime=>{
   woodSkyAddon={runtime,bounds:new runtime.WoodStockShadowBounds()};
  }).catch(()=>{/** The optional route always remains flyable with stock scenery. */});
 
@@ -464,7 +469,7 @@ async function run(){
   new AircraftRunwayDepth(renderer,aircraft.root,aircraft.runwayCasters):undefined;
  const world=new World(scene,terrain,img,renderer,cover,sky,bench,southLake,sourisLighting,
    showBuildingShadows,floor,useBasinBank,basinSand??basinSandStandard?.uniforms,bankGround,options.has('montagueReachOptics'),options.has('legacyShoreArcs'),cover.wharfToe&&!options.has('noBasinWharf'),standardBreakers,!!CapeArt,bowley,options.has('meadowTexture'),options.has('cropRowsReview')&&!fieldStudy?cropFields:undefined,fieldStudy,dunelands?[dunelands]:[],groundCohorts.length?groundCohorts:undefined,useGravel,fairway,useTrail,rusticoSoil,grass,churchCohort?.groundSun,hog,hogGround?.optics,duneSand,grassCoast,daylight,orbyClosureRequested(options),ortho,shoreToneRequested(options),tryNearshoreFoam,standardMeadow?.tiles,!!nearshoreStandard,standardOpenCoastRequested(options),pastureEligible,openRipples,marsh,capeTryonRockRequested(options)?terrainSha:undefined,options.has('capeTryonWaterReview')?terrainSha:undefined,runway03PavementRequested(options),bowleyDefaultCore,
-   standardLandAtlasMatches(terrain,terrainSha,cover)?terrainSha:undefined,summersideRunwayPavementRequested(options),aircraftDepth,bordenCoastRequested(options),capeTryonSkySeatRequested(options)?terrainSha:undefined,useCyyg10Blocks);
+   standardLandAtlasMatches(terrain,terrainSha,cover)?terrainSha:undefined,summersideRunwayPavementRequested(options),aircraftDepth,bordenCoastRequested(options),(reviewCapeSky||standardCapeSky)?terrainSha:undefined,useCyyg10Blocks);
  const dalvayAllowed=dalvayWaterRequested(options)&&standardLandAtlasMatches(terrain,terrainSha,cover)&&renderer.capabilities.maxTextures>=16;
  const standardLake=standardDalvayWaterRequested(new URLSearchParams(standardSearch))&&standardLandAtlasMatches(terrain,terrainSha,cover)&&
   renderer.capabilities.maxTextures>=16&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
@@ -723,7 +728,7 @@ async function run(){
  let eastWallPreview:ReturnType<typeof makeEastPointWallPreview<THREE.Mesh>>|undefined;
  let woodDry:import('./render/wood-dry-grade-runtime.ts').WoodDryGradeRuntime|undefined;
  let kingsShoulder:import('./render/kings-field-shoulder/controller.ts').KingsFieldShoulder|undefined;
- const shoulderAllowed=standardKingsFieldShoulder(new URLSearchParams(location.search))&&standardLandAtlasMatches(terrain,terrainSha,cover);
+ const shoulderAllowed=standardKingsFieldShoulder(new URLSearchParams(peerSearch))&&standardLandAtlasMatches(terrain,terrainSha,cover);
  let shoulderLoading=false,shoulderUnable=false,shoulderLabel=false,shoulderReadyDisplayed=false;
  const clearShoulderDispatch=()=>{shoulderReadyDisplayed=false;kingsShoulder?.reset();if(shoulderLabel){
   ui.setLocalScenery('Surveyed Kings field shoulder','other',true);shoulderLabel=false;
@@ -863,7 +868,7 @@ async function run(){
      reposition(activeSite);
    }
   }},SITES,
-  {search:standardSearch,url:standardURL.href,landmarkURL:location.href,reloadFallback:lightOption.route?{'northcape-light-low':'northcape-wind-low'}:undefined});
+  {search:standardSearch,url:standardURL.href,landmarkURL:landmarkURL.href,reloadFallback:lightOption.route?{'northcape-light-low':'northcape-wind-low'}:undefined});
  if(seacowClayOption.requested){
   const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
   const caps=renderer.capabilities,attr=g.getContextAttributes(),
@@ -1071,7 +1076,7 @@ async function run(){
  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
-  if(eastRoofChoice(location.search)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
+  if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
   if(hangar9Apron){
    const read=v.observeHangar9Owner();
@@ -1190,7 +1195,7 @@ async function run(){
   if(nearWharf)v.enableStandardWharf(nearWharf);
   return buildings=v;
  }).catch(e=>{warn('Building',e);});
- if(mappedCrossingsRequested(new URLSearchParams(location.search))&&standardLandAtlasMatches(terrain,terrainSha,cover)){
+ if(mappedCrossingsRequested(new URLSearchParams(peerSearch))&&standardLandAtlasMatches(terrain,terrainSha,cover)){
   void Promise.all([roadReady,buildingReady,mappedSidewalks,mappedParking]).then(async([r,b,s,p])=>{
    const pins=CANOPY_FENCE.pins;
    if(r&&s&&p&&r.sourceGeometrySha256===pins.road&&b?.sourceAtlasSha256===pins.buildings&&
@@ -1939,7 +1944,10 @@ async function run(){
    if(activeRiver&&!endRiver)standardRiverSeat?.closeFlight();
    endPrince=world.beginPrinceLandscapeDraw();
    if(princeBefore&&princeMeasuredFlight===f&&!endPrince&&!princeFallback())return;
-   endCapeSky=world.capeTryonSkySeat?.begin(camera);
+   if(reviewCapeSky||standardCapeSky&&capeTryonSkySeatStandardDraw(SITES[activeSite].id,view,ui.mode))
+    endCapeSky=world.capeTryonSkySeat?.begin(camera);
+   else world.capeTryonSkySeat?.releaseView();
+
    if(standardLakeSeat)endLake=standardLakeSeat.beginDraw(f,dalvayDefaultFlight(SITES[activeSite].id,ui.mode,ui.previous)&&lakeFrame());
    if(datedStandReview){
    let end:undefined|(()=>void);
