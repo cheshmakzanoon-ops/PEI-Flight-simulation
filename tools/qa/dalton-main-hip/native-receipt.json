@@ -1,0 +1,163 @@
+{
+  "detachedDiagnostic": true,
+  "scope": "Detached native validation of the main-hip geometry, not authored exterior or flight physics.",
+  "source": "q1200031/112",
+  "attestedFrames": [
+    {
+      "distance": 205.04053871940798,
+      "simTime": 3.8111111111111,
+      "fullStockBodyRoles": {
+        "cap": {
+          "pure": 86,
+          "support": 164,
+          "unpadPhysical": 233
+        },
+        "wall": {
+          "pure": 1225,
+          "support": 1417,
+          "unpadPhysical": 3062
+        }
+      },
+      "protectedAircraftPixels": 1689,
+      "geometryEffect": {
+        "rgbChange": 1147,
+        "outside": 0,
+        "hull": 0
+      },
+      "drawsAndTriangles": {
+        "old": [
+          258,
+          537592
+        ],
+        "variant": [
+          258,
+          537644
+        ],
+        "restore": [
+          258,
+          537592
+        ]
+      },
+      "rawHashes": {
+        "old": {
+          "pixels": "a0c89c71b70aae61dd1ba5b1cd11fe3b1fcb7d41488457efc58c8e49b97318f4",
+          "png": "a7da857701e1169f04b666264d91223f361cc3f0428811112f4789d0c02f352a"
+        },
+        "capA": {
+          "pixels": "4c5ef7bb011550019e29a405fdebaed01f856f3086dab6d698e27ca9c5ef6ded",
+          "png": "83bed73e54e163e3b27dfc0e7bf0b5520399b2835b994aa1d05be162a2f9a7ff"
+        },
+        "capB": {
+          "pixels": "a8992e223d7b42035866ee26ed2af3eeef9d9411a83b2be9acde0166ec1c3436",
+          "png": "82e3d78c1d14f8f7e37e956397b7318cda5bb122ef25739a0a4ae8eefc9bfad2"
+        },
+        "wallA": {
+          "pixels": "043db157acbc98544026d6f03266bf78ac44b3cb239bb8fb3736401f839e12b7",
+          "png": "ce80134e7eb965cdf1214c0154645985de7c2d8e718148730a77af1c814dc3b4"
+        },
+        "wallB": {
+          "pixels": "b3a5dd9daed33df3df1713f693467f960619f2bc51c3c81f17d9d4d5a077b2ae",
+          "png": "f1546ae13070a7b86bfe3640a56b3733a70a8d4f661f291b202ab0bf230fbfbc"
+        },
+        "hullA": {
+          "pixels": "8cccdba22813c1d75106c5dea96b75cd24ade7d07721fd100bb869aa61feadeb",
+          "png": "364cdf710f6a4bab506925402a3496452d8c3f327c5df85c47f1b71859929c5c"
+        },
+        "hullB": {
+          "pixels": "4153479a062742b49d4c02abdf8e1b9a50a3e5012f5999876734fbcfd84e75c1",
+          "png": "6db265bbb23da61ecdd33e11afd69da9b57d37974ee8cf55aaba7c19fcd8a9e6"
+        },
+        "variant": {
+          "pixels": "2f653900a3789a62ec52dc13b3ff66b50ecea3331e2499bd407c9c821cb00637",
+          "png": "2af639f8ffc04330bebc076e4fddd0d894ac81e9b016ac7a541eb7275bcd6028"
+        },
+        "restore": {
+          "pixels": "a0c89c71b70aae61dd1ba5b1cd11fe3b1fcb7d41488457efc58c8e49b97318f4",
+          "png": "a7da857701e1169f04b666264d91223f361cc3f0428811112f4789d0c02f352a"
+        }
+      }
+    },
+    {
+      "distance": 323.4538191290287,
+      "simTime": 6.011111111111092,
+      "fullStockBodyRoles": {
+        "cap": {
+          "pure": 401,
+          "support": 554,
+          "unpadPhysical": 643
+        },
+        "wall": {
+          "pure": 4017,
+          "support": 4327,
+          "unpadPhysical": 7116
+        }
+      },
+      "protectedAircraftPixels": 1679,
+      "geometryEffect": {
+        "rgbChange": 3106,
+        "outside": 0,
+        "hull": 0
+      },
+      "drawsAndTriangles": {
+        "old": [
+          260,
+          539548
+        ],
+        "variant": [
+          260,
+          539600
+        ],
+        "restore": [
+          260,
+          539548
+        ]
+      },
+      "rawHashes": {
+        "old": {
+          "pixels": "2708430b6cbe8049d1de3866807d2598a6ee95caf65c8ee84a7535869dade187",
+          "png": "2a398c353d5bfa849ebb86d14d01e7aa20d58c77789056351acbbea13a53d80c"
+        },
+        "capA": {
+          "pixels": "54fa4cef67869a3a667039d601c17f9ba1b814bbe78826d05d0a17e3239f7174",
+          "png": "346a30425eeb3ef133facacfe1eaac453ce892e20f9a544712488233db3547b0"
+        },
+        "capB": {
+          "pixels": "940862388fe31236a7c20fa203e182dc2695fdb5b558b590a831e62d689a55f1",
+          "png": "a2fc26997850771a5b620ad47fa9e9561687d1a53376913c8778a556197e2203"
+        },
+        "wallA": {
+          "pixels": "c47f4503dc16f9c2f93139c02f86447ba16226948969162f7e52dfc31371ac01",
+          "png": "01b0d59a1071b18d26e5f6e4d06bb235a04f3e26ab82dd1fc868d621cdea5636"
+        },
+        "wallB": {
+          "pixels": "c606b7dd63b343d14b8c2eca7c47e01eb33ad0c80a84399b430920ea57a4fea4",
+          "png": "dafb2864115587992aafe4cb864b405a9166212e879dd5d2612cf423899d3731"
+        },
+        "hullA": {
+          "pixels": "3f3afa5fd5dfe490b7311b5777fdfac64b43f5ede6a64cd93d807c3c96a3d4f0",
+          "png": "e3ce381578f4a0bc91824bee0a63bf81a6108d4dc6641b8965e2fe7534a69a89"
+        },
+        "hullB": {
+          "pixels": "ed5e458c010afce74e4156248ab99b0657b6a15694ba30d81290acce06a67061",
+          "png": "d4fbf86d8d76260b3f74be62ff740d0c64ee94c15fb6751b1e0395d940977bdd"
+        },
+        "variant": {
+          "pixels": "4ad04ef0546e72862ff580a0e004cb5518b69f6361f1b2967f8d0a7333073060",
+          "png": "754ed3713e0c2ff74abc2de9acdaba2cdee1642adee8f7ae03dde56c25582d31"
+        },
+        "restore": {
+          "pixels": "2708430b6cbe8049d1de3866807d2598a6ee95caf65c8ee84a7535869dade187",
+          "png": "2a398c353d5bfa849ebb86d14d01e7aa20d58c77789056351acbbea13a53d80c"
+        }
+      }
+    }
+  ],
+  "receiptSha256": "378c0c213c1fd3ddb750d151857e3ac2ea07b3a6aaa97da1db0520a49bced9a3",
+  "independentScoreSha256": "3148726fa99d455297cb85c8bd75893587341ebdb13b36fc59c520a907fa8db2",
+  "nativeInputsManifestSha256": "c928ea39bf59a79764b18446d5bea0686112832c1da2949dbf84dd8a6ea581cc",
+  "heldRenderArgumentMethod": {
+    "outsideOwner": 29389,
+    "status": "HOLD, renderer alternate was not uploaded; not a product test",
+    "receiptSha256": "e94c7115aa3c49d176df99c3533951eeb76a0e7edcfdb7db048cd324ccbebf61"
+  }
+}

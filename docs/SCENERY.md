@@ -173,3 +173,7 @@ not a courtyard reconstruction.
 ### Detached architectural studies
 
 [Dalton Hall, Charlottetown](../tools/art/dalton-hall/README.md) includes a measured main roof, an original study of the Heritage Quad façade, and repeatable native studio views. It is not installed in Standard scenery.
+
+### Optional Dalton Hall roof pass
+
+In your running simulator, open `?departure=dalton-studio-campus`, leave scenery on Standard, and choose **Begin flight** in **Chase** after the roof preview shows **Ready**. This [measured main-hip preview](qa/dalton-campus-roof-preview.md) changes only the roof silhouette and its upper wall join. It does not install the detached exterior or alter the default departure catalogue.

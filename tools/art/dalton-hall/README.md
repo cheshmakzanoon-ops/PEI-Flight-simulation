@@ -1,6 +1,6 @@
 # Dalton Hall · detached exterior study
 
-An original Three.js architectural study of Dalton Hall at the University of Prince Edward Island. This is a production art source, not a finished full-perimeter building or a playable simulator change. The in-game campus remains on its existing geometry. The study contains no downloaded imagery or photo textures.
+An original Three.js architectural study of Dalton Hall at the University of Prince Edward Island. This is a production art source, not a finished full-perimeter building or a playable simulator change. Normal departures retain the existing geometry. A separate [optional campus pass](../../../docs/qa/dalton-campus-roof-preview.md) contains only the measured main roof, not the exterior shown here. The study contains no downloaded imagery or photo textures.
 
 ![Study of the Heritage Quad facade](quad-daylight.webp)
 

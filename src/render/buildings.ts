@@ -1,4 +1,6 @@
 import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
+import {DALTON_MAIN_HIP} from './dalton-main-hip.ts';
+import {prepareDaltonRoofSeat} from './dalton-campus-roof-seat.ts';
 import {elmiraTile} from './elmira-station/site.ts';
 import {CAPITAL_ROOF_COLLECTION} from './charlottetown-roof-cohort.ts';
 import {roofRowLocks,seatRegisteredRoof,signedRoofTile} from './registered-roof-envelope.ts';
@@ -250,6 +252,23 @@ export class Buildings {
  private rusticoHarbourRoof=false;
  private capitalSourceRoof=false;
  enableCapitalSourceRoof(){this.capitalSourceRoof=true;}
+ private daltonCampusRoof=false;
+ private daltonSeat:ReturnType<typeof prepareDaltonRoofSeat>;
+ enableDaltonCampusRoof(){
+  this.daltonCampusRoof=!this.shadowedBuildings&&!!globalThis.crypto?.subtle&&
+   this.tiles.some(tile=>signedRoofTile(DALTON_MAIN_HIP,this.atlasHash,tile));
+ }
+ get daltonCampusRoofState(){
+  if(this.daltonSeat?.active)return 'active';
+  if(this.daltonSeat?.ready())return 'ready';
+  return this.daltonCampusRoof&&!this.meshes.has(DALTON_MAIN_HIP.id)&&!this.failed.has(DALTON_MAIN_HIP.id)?'waiting':'stock';
+ }
+ beginDaltonCampusRoof(eligible:boolean){return this.daltonSeat?.begin(eligible)===true;}
+ checkDaltonCampusFrame(eligible:boolean){this.daltonSeat?.frame(eligible);}
+ releaseDaltonCampusRoof(){this.daltonSeat?.release();}
+ daltonCampusStockPaint(items:Parameters<NonNullable<typeof this.daltonSeat>['matchesStockDraw']>[0]){
+  return this.daltonSeat?.matchesStockDraw(items)===true;
+ }
  private standardEastRoofs=false;
  private readonly eastRoofLeases=new WeakMap<THREE.Mesh,()=>void>();
  enableStandardEastRoofs(){if(!this.shadowedBuildings&&!this.eastWallOptics)this.standardEastRoofs=true;}
@@ -903,6 +922,7 @@ export class Buildings {
      this.scene.remove(this.greenGables.group);this.greenGables.dispose(this.greenGables.group);this.greenGables=undefined;
     }
     if(id===TERMINAL_WIRE.id){this.terminalWall?.dispose();this.terminalWall=undefined;}
+    if(this.daltonSeat?.owner===m){this.daltonSeat.dispose();this.daltonSeat=undefined;}
     if(this.chunkObserver?.id===id){this.chunkObserver.content=undefined;this.chunkObserver.mesh=undefined;}
     if(this.opticalOwnerObserver?.id===id){this.opticalOwnerObserver.content=undefined;this.opticalOwnerObserver.mesh=undefined;}
     if(this.eastVillageObserver?.id===id){this.eastVillageObserver.content=undefined;this.eastVillageObserver.mesh=undefined;}
@@ -1132,6 +1152,7 @@ export class Buildings {
     tile.id==='q01322'&&tile.count===470&&tile.offset===55165&&tile.bytes===21721&&!!globalThis.crypto?.subtle;
    const rusticoCandidate=this.rusticoRoof&&tile.id===RUSTICO_MASSING_TILE&&!!globalThis.crypto?.subtle;
    const capitalCandidate=this.capitalSourceRoof&&signedRoofTile(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
+   const daltonCandidate=this.daltonCampusRoof&&!this.shadowedBuildings&&signedRoofTile(DALTON_MAIN_HIP,this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const elmiraCandidate=this.elmiraStation&&!this.shadowedBuildings&&elmiraTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const tignishCandidate=this.tignishRoof&&tignishTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const newGlasgowRoofCandidate=this.newGlasgowRoofTone&&newGlasgowRoofAtlasAllows(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
@@ -1178,7 +1199,7 @@ export class Buildings {
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(ordinaryEast||vicVacant||candidate||capitalCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
@@ -1204,7 +1225,7 @@ export class Buildings {
     if(tryStation&&railOwnerAllows(features))stationBytes=raw;
     if(tryStDavids&&stDavidsOwnerAllows(features))stDavidsBytes=raw;
     // Bounded appearances share a single digest of the already-read chunk.
-    if(vicVacant||capitalCandidate||tignishCandidate||elmiraCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
+    if(vicVacant||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
      const digest=await crypto.subtle.digest('SHA-256',raw);
      massingChunk=Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
     }catch{/** A crypto failure is stock geometry, not a missing streamed tile. */}
@@ -1239,6 +1260,17 @@ export class Buildings {
    if(seawardRoofBytes&&this.residentProofIndex&&this.atlasHash)
     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};
    this.meshes.set(tile.id,mesh);this.scene.add(mesh);if(wharf)this.scene.add(wharf);
+   if(daltonCandidate&&massingChunk===DALTON_MAIN_HIP.digest&&features.length===DALTON_MAIN_HIP.count&&
+      mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
+    // Publish normal stock first. Preparation cannot withhold the owner.
+    let hip:typeof mesh|undefined;
+    try{
+     hip=this.generate(features,tile,false,undefined,false,massingChunk,false,false,false,false,true);
+     if(hip.userData.daltonMainHip===true)
+      this.daltonSeat=prepareDaltonRoofSeat(mesh,hip,this.scene,()=>this.wanted.has(tile.id)?this.meshes.get(tile.id):undefined,this.mat);
+    }catch{/** Keep the original tile on optional generation/seat failure. */}
+    if(hip&&!this.daltonSeat)hip.geometry.dispose();
+   }
    // Publish all stock neighbours and release this streaming slot first. A slow, absent or rejected optional asset cannot hold the tile.
    if(eastRoofsWire&&features.length===222&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
     const pin=this.pinAuthoredOwner(mesh),wire=eastRoofsWire,mat=this.mat,version=mat.version;
@@ -1553,7 +1585,7 @@ export class Buildings {
    this.syncCavendish();
   }catch{/** Never withhold q72, q101, or their existing neighbours. */}
  }
- private generate(features:Bldg[],tile:BoundTile,replaceSpinnakers=false,exteriorOrdinal?:number,markBarn=false,massingChunk?:string,downtownVerified=false,trackWharf=false,trackOlearyIndustrial=false,trackWarehouse=false){
+ private generate(features:Bldg[],tile:BoundTile,replaceSpinnakers=false,exteriorOrdinal?:number,markBarn=false,massingChunk?:string,downtownVerified=false,trackWharf=false,trackOlearyIndustrial=false,trackWarehouse=false,includeDalton=false){
   const wharfSpans=trackWharf?new Map<number,WharfSpan>():undefined;
   let warehouseStart=-1,warehouseEnd=-1;
   let industrialStart=-1,industrialEnd=-1,beaconStart=-1,beaconEnd=-1,barnStart=-1,barnEnd=-1,actualRustico=false,actualPrince=false;
@@ -1563,7 +1595,8 @@ export class Buildings {
   const townSpans=tileWall&&townTileRegion(tile.x1,tile.z1,tile.x2,tile.z2,tileWall.areas)?[] as number[]:undefined;
   let facade=0,measuredDowntownRoofs=0,measuredWaterRoof=false,paintedHarbourRoof=false,paintedOlearyAccessRoof=false,paintedNewGlasgowRoof=false;
   const capital=this.capitalSourceRoof?roofRowLocks(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile,massingChunk,features):undefined;
-  let usedCapital=false;
+  const dalton=includeDalton&&this.daltonCampusRoof?roofRowLocks(DALTON_MAIN_HIP,this.atlasHash,tile,massingChunk,features):undefined;
+  let usedCapital=false,usedDalton=false;
   const tignish=this.tignishRoof&&tignishOwner(this.atlasHash,tile,massingChunk,features);
   let usedTignish=false;
   const westWall=this.sourisWestLink?sourisFacingAdmittedEdge(this.atlasHash,tile,massingChunk,features):undefined;
@@ -1701,8 +1734,12 @@ export class Buildings {
    const capitalPin=capital?.get(i);
    const nearCapital=capitalPin&&facade===0&&rings.length===1&&!synthGable&&!fit&&!neutralSource?
     seatRegisteredRoof(capitalPin,center,ring,base,(x,z)=>this.t.meshElevation(x,z)):undefined;
+   const daltonPin=dalton?.get(i);
+   const nearDalton=daltonPin&&facade===0&&rings.length===1&&!synthGable&&!fit&&!neutralSource?
+    seatRegisteredRoof(daltonPin,center,ring,base,(x,z)=>this.t.meshElevation(x,z)):undefined;
+   if(nearDalton)usedDalton=true;
    if(nearCapital)usedCapital=true;
-   const neutral=nearCapital??nearTignish??(neutralSource&&Math.abs(neutralSource.datum-base)<=.8?neutralSource:undefined);
+   const neutral=nearCapital??nearTignish??nearDalton??(neutralSource&&Math.abs(neutralSource.datum-base)<=.8?neutralSource:undefined);
    if(nearTignish)usedTignish=true;
    const compoundSource=!fit&&!neutral&&rings.length===1&&facade===0&&
     this.olearyCompoundRoofs&&!this.olearySeat&&massingChunk===OLEARY.chunk&&olearyAtlasOwner(this.atlasHash,tile)?
@@ -1712,7 +1749,7 @@ export class Buildings {
     measuredDowntownRoofs++;
     if(tile.id==='q032001'&&i===383)measuredWaterRoof=true;
    }
-   const preserveRoofFoot=!!nearCapital||!!nearTignish||!!compound||(neutral?.downtown&&!(tile.id==='q032001'&&i===383));
+   const preserveRoofFoot=!!nearCapital||!!nearTignish||!!nearDalton||!!compound||(neutral?.downtown&&!(tile.id==='q032001'&&i===383));
    const eave=base+(synthGable?low:h);
    const rim=(p:Pt)=>fit?base+roofHeight(p,fit):neutral?neutral.datum+neutralRoofHeight(p,center,neutral.planes):
     compound?compound.datum+compoundHeight(p,center,compound.parts):eave;
@@ -1801,6 +1838,7 @@ export class Buildings {
   }
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.setAttribute('topFlag',new THREE.Float32BufferAttribute(R,1));g.setAttribute('facadeStyle',new THREE.Uint8BufferAttribute(F,1));g.computeVertexNormals();g.computeBoundingSphere();
   const mesh=new THREE.Mesh(g,actualPrince?this.sourceNeutralMaterial():actualRustico&&this.rusticoNeutralMat?this.rusticoNeutralMat:tile.id===SOURIS_ROOF.sourceTileId&&this.sourisMat?this.sourisMat:tile.id===WATER_STREET_TILE&&this.waterStreetMat?this.waterStreetMat:tile.id===VICTORIA_TILE&&this.victoriaMat?this.victoriaMat:tile.id===MONTAGUE_HALL_TILE&&this.montagueMat?this.montagueMat:tile.id===MCLEAN_TILE&&this.sourisMcleanMat?this.sourisMcleanMat:this.mat);mesh.position.set(ox,0,oz);
+  if(usedDalton)mesh.userData.daltonMainHip=true;
   if(westSpan&&mesh.material===this.mat&&!townSpans?.length){
    const token={atlas:this.atlasHash??'',tile:tile.id,wire:massingChunk??'',row:SRS_WEST_WALL.row,ordinal:SRS_WEST_WALL.ordinal};
    const attrs=detachedSchoolWestMark(g,token,westSpan);

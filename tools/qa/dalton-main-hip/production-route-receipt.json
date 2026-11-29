@@ -1,0 +1,816 @@
+{
+  "scope": "Exact production compiled app, genuine user actions; no added renderer/camera or scene overrides",
+  "observations": [
+    [
+      "ordinary-Dispatch-and-Stock-draw-admission",
+      {
+        "mode": "dispatch",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4176.5304363603045,
+        "z": 27073.057348314615,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "ready",
+          "readyPainted": true,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 2,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 0
+          }
+        }
+      }
+    ],
+    [
+      "trusted-Begin-in-original-Chase",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4198.143716061025,
+        "z": 27068.391752124004,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "active",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 21,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 5,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "ordinary-movement-200",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4373.447289027209,
+        "z": 27030.548565212583,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "active",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 21,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 44,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "ordinary-movement-320",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4496.7937947622995,
+        "z": 27003.920725638753,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "active",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 21,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 68,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "last-active-draw-counters",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4502.055890808914,
+        "z": 27002.784739999257,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "active",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 21,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 69,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "actual-camera-change-stock-fallback",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Cockpit",
+        "x": 4519.011993435446,
+        "z": 26999.124235672116,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "ready",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 24,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 70,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "return-to-Chase-keeps-stock-draw-and-does-not-resurrect-preview",
+      {
+        "mode": "flight",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4524.859086340222,
+        "z": 26997.86195563908,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "ready",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 26,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 70,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "genuine-Atlas-opens-without-preview",
+      {
+        "mode": "map",
+        "site": "dalton-studio-campus",
+        "camera": "Chase",
+        "x": 4524.859086340222,
+        "z": 26997.86195563908,
+        "dalton": {
+          "route": "dalton-studio-campus",
+          "phase": "ready",
+          "readyPainted": false,
+          "retired": false
+        },
+        "native": {
+          "stock": {
+            "draws": 27,
+            "attributes": {
+              "position": {
+                "sha256": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "2f2ae5f6fe3c5d5c6f5109a3efc42db8d814bc33acfb073b4c8069a3fce3548f",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "1c9f978488aac3193243cf5ee7004eb65d8574a921ce58f39c59d9ef233e8b58",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "29c74c943b737bdcffb9182776696af219cfad199cb3e76af4700450a10f8679",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "ffab9d31cec971e16e1d3bf43999eed3055e7cec04acbb74bb60f7a652547950",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "ee23074e8c55700923988a4777681316c0d588f2a8c1ccfb04d0ed2109bef010",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24762
+          },
+          "alt": {
+            "draws": 70,
+            "attributes": {
+              "position": {
+                "sha256": "2ad2adf9e4968307061621297d2dc2660af3f0e936e75d2cc1f95d24ff12a42c",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "uv": {
+                "sha256": "1e4b0337b37f93653295fde896b7dc58fc011a8a305b6fdf10633ccad9473107",
+                "size": 2,
+                "type": 5126,
+                "stride": 8
+              },
+              "color": {
+                "sha256": "a37da61aedd81734d8e34c05d8b7ae6e3d7369ab79b03eaba545d34684df2d14",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              },
+              "topFlag": {
+                "sha256": "2917e17e1beddb33afba4af5b1ec0c615e4a8b0a89c934e9e56da1cbd875e90d",
+                "size": 1,
+                "type": 5126,
+                "stride": 4
+              },
+              "facadeStyle": {
+                "sha256": "e102c753980cef4647653910b3e6d4cf8b9ca004dd83a556bfca3b17e0aa17b4",
+                "size": 1,
+                "type": 5121,
+                "stride": 1
+              },
+              "normal": {
+                "sha256": "744f1cd89326a4e96637e72c2c8bdd42edb4006fecd20d59f509e914111ff230",
+                "size": 3,
+                "type": 5126,
+                "stride": 12
+              }
+            },
+            "vertices": 24918
+          }
+        }
+      }
+    ],
+    [
+      "conflicting-URL-loads-ordinary-Stock",
+      {
+        "mode": "dispatch",
+        "site": "cavendish",
+        "camera": "Chase",
+        "x": -17118.058278509514,
+        "z": 1445.0940888003156,
+        "dalton": null,
+        "native": null
+      }
+    ]
+  ],
+  "consoleErrors": [],
+  "pass": true,
+  "actualTransport": [
+    [
+      "/world/buildings/index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      56569
+    ],
+    [
+      "/world/buildings/index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      56569
+    ],
+    [
+      "/world/buildings/tiles.pack",
+      200,
+      "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+      3844984
+    ]
+  ]
+}
