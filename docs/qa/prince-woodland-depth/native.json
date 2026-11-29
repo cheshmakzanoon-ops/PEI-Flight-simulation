@@ -1,0 +1,1518 @@
+{
+  "scope": "True neutral movement, existing Prince root optical ID only; no new art or survey. All visible original canopy alpha/shadow/aircraft/depth retained.",
+  "authoritySHA256": "efbfe0a9529e03e42f0d09878dbcd3f1d799bbdf0c2a38ba37976b1ffdafa0fd",
+  "frames": [
+    {
+      "distanceM": 124.18150696881509,
+      "f": {
+        "x": -79463.75019671189,
+        "z": -19383.161350954055,
+        "y": 50.28853342348534,
+        "heading": 4.71238898038469,
+        "pitch": 0.040102265167998884,
+        "bank": 0,
+        "gamma": 0.007383790050201594,
+        "speed": 52.027714534416084,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 2.477777777777771,
+        "vertical": 0.38415823015120026,
+        "alpha": 0.05671790262314658,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "origin": {
+        "x": -79339.57171790552,
+        "z": -19384.028573176183
+      },
+      "pose": [
+        -79442.00566707838,
+        54.45061847417184,
+        -19383.195876138187
+      ],
+      "matrixP": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "matrixV": [
+        -0.000531633979323001,
+        -0.10546510732146154,
+        0.9944228620174542,
+        0,
+        8.436448154652831e-18,
+        0.9944230025466817,
+        0.10546512222551356,
+        0,
+        -0.999999858682646,
+        5.60688426085371e-05,
+        -0.0005286690579740938,
+        0,
+        -19425.42720655442,
+        -8431.419807665357,
+        78982.9567028259,
+        1
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "metric": {
+        "position": [
+          -0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          -0.5,
+          -0.5,
+          0,
+          0.5,
+          -0.5,
+          0
+        ],
+        "uv": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "index": [
+          0,
+          2,
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "original": 26415,
+      "total": 27021,
+      "revision": 3,
+      "atlas": [
+        1024,
+        512
+      ],
+      "versions": [
+        1,
+        1
+      ],
+      "sun": [
+        -0.5988930707832083,
+        0.7386347872992903,
+        -0.3094280865713243
+      ],
+      "near": 45,
+      "far": 26104,
+      "reg": [
+        {
+          "id": 1,
+          "uid": "b19ee249682e0b8051fd5e79",
+          "tuple": [
+            -79624.8671875,
+            22.005586624145508,
+            -19357.87109375,
+            17.647024154663086,
+            20.45554542541504,
+            0,
+            1.1721020936965942
+          ],
+          "expected": false,
+          "slot": 9937,
+          "liveSlant": 185.83470754298506,
+          "admitted": false
+        },
+        {
+          "id": 2,
+          "uid": "bfd8581fa20e4059608a1d68",
+          "tuple": [
+            -79506.515625,
+            21.50023651123047,
+            -19355.619140625,
+            16.561330795288086,
+            17.630619049072266,
+            1,
+            0.9320718050003052
+          ],
+          "expected": true,
+          "slot": 9963,
+          "liveSlant": 73.68184819374471,
+          "admitted": true
+        },
+        {
+          "id": 3,
+          "uid": "0d89590296738ff0832250fd",
+          "tuple": [
+            -79514.4921875,
+            21.749225616455078,
+            -19406.650390625,
+            19.65597915649414,
+            18.681453704833984,
+            0,
+            0.8862218856811523
+          ],
+          "expected": true,
+          "slot": 7162,
+          "liveSlant": 78.84945235292271,
+          "admitted": true
+        },
+        {
+          "id": 4,
+          "uid": "4ae3c9931cb261be84e8a729",
+          "tuple": [
+            -79621.8828125,
+            22.84568214416504,
+            -19409.865234375,
+            18.995683670043945,
+            21.537038803100586,
+            2,
+            0.8849583268165588
+          ],
+          "expected": false,
+          "slot": 7153,
+          "liveSlant": 182.90073710064698,
+          "admitted": false
+        },
+        {
+          "id": 5,
+          "uid": "8a4ad0ef9f3ad321ce527d0b",
+          "tuple": [
+            -79511.5859375,
+            21.68826675415039,
+            -19379.49609375,
+            19.892812728881836,
+            21.503250122070312,
+            2,
+            1.1758099794387817
+          ],
+          "expected": true,
+          "slot": 9931,
+          "liveSlant": 72.55584369556583,
+          "admitted": true
+        },
+        {
+          "id": 6,
+          "uid": "49c755796f6726dd98f51838",
+          "tuple": [
+            -79507.796875,
+            21.608627319335938,
+            -19422.69140625,
+            15.725281715393066,
+            13.823566436767578,
+            1,
+            1.1378041505813599
+          ],
+          "expected": true,
+          "slot": 7147,
+          "liveSlant": 80.08993122943465,
+          "admitted": true
+        },
+        {
+          "id": 7,
+          "uid": "ca6f3a54b2ccb4b82882bb81",
+          "tuple": [
+            -79627.21875,
+            22.5109806060791,
+            -19386.65234375,
+            16.369577407836914,
+            17.001604080200195,
+            1,
+            1.232764482498169
+          ],
+          "expected": false,
+          "slot": 9905,
+          "liveSlant": 186.5034903408287,
+          "admitted": false
+        },
+        {
+          "id": 8,
+          "uid": "c3c211d0990eb8ec4098fe42",
+          "tuple": [
+            -79521.9921875,
+            21.89279556274414,
+            -19398.251953125,
+            18.598678588867188,
+            19.234188079833984,
+            1,
+            1.0747648477554321
+          ],
+          "expected": true,
+          "slot": 7178,
+          "liveSlant": 84.0170329213713,
+          "admitted": true
+        },
+        {
+          "id": 9,
+          "uid": "1c01d5e98080b53adf918ba4",
+          "tuple": [
+            -79641.4765625,
+            22.517641067504883,
+            -19372.11328125,
+            18.984773635864258,
+            20.869335174560547,
+            1,
+            1.0615381002426147
+          ],
+          "expected": false,
+          "slot": 9920,
+          "liveSlant": 200.7744146618409,
+          "admitted": false
+        },
+        {
+          "id": 10,
+          "uid": "fd924e10225f912d9cd6cc57",
+          "tuple": [
+            -79518.0078125,
+            21.823095321655273,
+            -19369.984375,
+            18.619054794311523,
+            20.14881706237793,
+            1,
+            1.0450202226638794
+          ],
+          "expected": true,
+          "slot": 9930,
+          "liveSlant": 79.9223132547609,
+          "admitted": true
+        },
+        {
+          "id": 11,
+          "uid": "57d8097620ef06f68b01b6b6",
+          "tuple": [
+            -79636.09375,
+            21.854406356811523,
+            -19339.521484375,
+            15.877887725830078,
+            17.25543785095215,
+            1,
+            1.0871080160140991
+          ],
+          "expected": false,
+          "slot": 9968,
+          "liveSlant": 200.2200952250243,
+          "admitted": false
+        },
+        {
+          "id": 12,
+          "uid": "0b2fa6fd08f2121eba67f3f2",
+          "tuple": [
+            -79635.1328125,
+            22.836339950561523,
+            -19407.923828125,
+            19.373075485229492,
+            22.189680099487305,
+            2,
+            1.1349036693572998
+          ],
+          "expected": false,
+          "slot": 7152,
+          "liveSlant": 195.66881341469755,
+          "admitted": false
+        },
+        {
+          "id": 13,
+          "uid": "bdf496da6250068ea86c1e30",
+          "tuple": [
+            -79643.5390625,
+            22.697717666625977,
+            -19390.474609375,
+            16.52652931213379,
+            16.642807006835938,
+            3,
+            1.1578035354614258
+          ],
+          "expected": false,
+          "slot": 9904,
+          "liveSlant": 202.7908669166799,
+          "admitted": false
+        }
+      ],
+      "seal": [
+        "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443",
+        "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+        "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+        "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952",
+        "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189",
+        "978120345c77fbc99e8ebcfad7d9bf82009c4ca4592e2d3fb98affdc0f5d759f",
+        "a861144eb3925e3c4b7438191f089da8fcd3eb3e38c681c1a9a779deab8b36b7",
+        "94e772188ce07eb6e8c5ccc8e8d8d202f61a26bdf431de55679a493f3e186be9",
+        "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+        "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293"
+      ],
+      "native": {
+        "old": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "3197df2e8bcd1cf2cfc1f5a0155f148bcc59914d431d1a49bb393d6877b4138e",
+          "RGBA": "f68c964cb9e6db697965901781feacfb19be6389a6292bcf3ee17e692d2b4669"
+        },
+        "off": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "3197df2e8bcd1cf2cfc1f5a0155f148bcc59914d431d1a49bb393d6877b4138e",
+          "RGBA": "f68c964cb9e6db697965901781feacfb19be6389a6292bcf3ee17e692d2b4669"
+        },
+        "unionA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "3a4653ae66694ba64ce1c7c57e7f87e09be12b68d4048ce47ea4602a1960d648",
+          "RGBA": "10df20facba69d389f7185c01c8eb175104b1549fe20c6ad9ea1b2eda06e84ae"
+        },
+        "unionB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "134d5d092839f2c72d4526f709f2b3a567e170f420d5db367ddc9e66b0e0afc0",
+          "RGBA": "4a0f958a02d07067e0965c36b850d59beda8a28a64079131ad2b043c616ba7ad"
+        },
+        "id0A": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "17617f9aed5859d52397ffd28c75f825f22e627b2f744e63ea09b616cffa5def",
+          "RGBA": "8429572c8b6a96fbbd72b480e073176a888f448c85c4b0bd77996d2340a72242"
+        },
+        "id0B": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "a8e5ca7a00ce4c00338ff02fe8af1a5df3baa27f3cbee05ae9a8282661579e31",
+          "RGBA": "fedb1d5c20e2f1450e38cdd7ba2288f3f53f6349532969814b01898d04fd7ff4"
+        },
+        "id1A": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "b21ed2852f86276854264b89caff159c06d9a3313d06b1bbc54ead3fbbe64893",
+          "RGBA": "6c2457408fcf76bc2adb47303a452af7aea9ae3cce361c89b9d99dd92f9c4e28"
+        },
+        "id1B": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "4ce5ff8ab8ad22c4719f67ecc3416605a7c6b8e772c48e62ed78abeb84d4e983",
+          "RGBA": "3a1ecb638b11a55a354940f525a4c006753f71b4a13fb04f50061ee795601d9c"
+        },
+        "nearA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "5283d40f44735ad320054d46b1347fd976188dfe3ec92731b858e38761f1d035",
+          "RGBA": "d394d0574e809d56aebc8ff19684bf7ecb495402f8db873b0df4d86b5f25f5d9"
+        },
+        "nearB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "1094c4bf5bb5a6a5560aaf20828af11c8dc086011cbd241ad6fb7039864d58c9",
+          "RGBA": "f74fecd131951dfe1d4478c1d909a03d2a5f8a045fae1665905f65a0d446056a"
+        },
+        "farA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "752b19d1d0c695b21df68dbefd3d789889ba1c5c3cffd64754ef7bfb7e9b9882",
+          "RGBA": "56568b00a000a8816e44cf15f34b37629615873bb4900488a90f05ee6f2f42d6"
+        },
+        "farB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "f7139835fabcffcae010a8a9b56a1b1fe6daa9df72e450baafc864a99ee31dbf",
+          "RGBA": "5b07f4d3663b17a323b3b0d108813b587b0d2271d0db5887e75606a99167e988"
+        },
+        "aircraftA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "f2d3f56aede7112bcee7baba2ce8cb57ed120c198509ae5b4449d5d48402d371",
+          "RGBA": "92eebe40fea9f54c476327f88a80b4a3cdd774b65aa3cbd891ef53f588938473"
+        },
+        "aircraftB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "40f4894551033f2b05b24bae844ef508a19c40390033ecaa23a606614fcd2db5",
+          "RGBA": "0462fad2c65f19421a3ba072aba03795ecd2e945cd0ac8927f494ea1071153b9"
+        },
+        "restored": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 370213,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "3197df2e8bcd1cf2cfc1f5a0155f148bcc59914d431d1a49bb393d6877b4138e",
+          "RGBA": "f68c964cb9e6db697965901781feacfb19be6389a6292bcf3ee17e692d2b4669"
+        }
+      },
+      "scored": {
+        "unionAny": 48066,
+        "unionFull": 45267,
+        "pureRoleTotal": 45227,
+        "allSignedChangesOutsideOriginalCardUnion": 0,
+        "unionOutsideOriginalCardUnion": 0,
+        "protectedPureAndSignedIntersections": {
+          "near": [
+            142473,
+            0
+          ],
+          "far": [
+            126589,
+            0
+          ],
+          "aircraft": [
+            12508,
+            0
+          ]
+        },
+        "legibleCount": 6,
+        "roles": [
+          {
+            "role": 1,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 2,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 5105,
+            "largest8Connected": 5029,
+            "extent": [
+              170,
+              87
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 3,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 5991,
+            "largest8Connected": 5935,
+            "extent": [
+              161,
+              83
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 4,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 5,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 11912,
+            "largest8Connected": 11122,
+            "extent": [
+              128,
+              202
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 6,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 6185,
+            "largest8Connected": 6134,
+            "extent": [
+              143,
+              82
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 7,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 8,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 6684,
+            "largest8Connected": 6638,
+            "extent": [
+              128,
+              125
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 9,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 10,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 9350,
+            "largest8Connected": 9227,
+            "extent": [
+              174,
+              181
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 11,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 12,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 13,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          }
+        ],
+        "pass": true
+      }
+    },
+    {
+      "distanceM": 241.16542248619209,
+      "f": {
+        "x": -79580.7312616129,
+        "z": -19382.344684287476,
+        "y": 51.1789545251005,
+        "heading": 4.71238898038469,
+        "pitch": 0.04000621875127039,
+        "bank": 0,
+        "gamma": 0.007315135253175413,
+        "speed": 52.04448720865395,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 4.811111111111097,
+        "vertical": 0.3807090677255139,
+        "alpha": 0.056691166366888014,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "origin": {
+        "x": -79339.57171790552,
+        "z": -19384.028573176183
+      },
+      "pose": [
+        -79558.98507073082,
+        55.34140409707321,
+        -19382.3792095154
+      ],
+      "matrixP": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "matrixV": [
+        -0.0005316219556120546,
+        -0.10548519256381998,
+        0.9944207316462534,
+        0,
+        -8.971772977317548e-18,
+        0.9944208721688234,
+        0.1054852074700361,
+        0,
+        -0.9999998586890381,
+        5.60782522833636e-05,
+        -0.0005286559687639636,
+        0,
+        -19424.67177380256,
+        -8446.240577746217,
+        79099.01983311868,
+        1
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "metric": {
+        "position": [
+          -0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          -0.5,
+          -0.5,
+          0,
+          0.5,
+          -0.5,
+          0
+        ],
+        "uv": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "index": [
+          0,
+          2,
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "original": 25514,
+      "total": 26180,
+      "revision": 4,
+      "atlas": [
+        1024,
+        512
+      ],
+      "versions": [
+        1,
+        1
+      ],
+      "sun": [
+        -0.5988930707832083,
+        0.7386347872992903,
+        -0.3094280865713243
+      ],
+      "near": 44,
+      "far": 25213,
+      "reg": [
+        {
+          "id": 1,
+          "uid": "b19ee249682e0b8051fd5e79",
+          "tuple": [
+            -79624.8671875,
+            22.005586624145508,
+            -19357.87109375,
+            17.647024154663086,
+            20.45554542541504,
+            0,
+            1.1721020936965942
+          ],
+          "expected": true,
+          "slot": 9439,
+          "liveSlant": 73.7207509149206,
+          "admitted": true
+        },
+        {
+          "id": 2,
+          "uid": "bfd8581fa20e4059608a1d68",
+          "tuple": [
+            -79506.515625,
+            21.50023651123047,
+            -19355.619140625,
+            16.561330795288086,
+            17.630619049072266,
+            1,
+            0.9320718050003052
+          ],
+          "expected": false,
+          "slot": 9465,
+          "liveSlant": 63.38025279893009,
+          "admitted": false
+        },
+        {
+          "id": 3,
+          "uid": "0d89590296738ff0832250fd",
+          "tuple": [
+            -79514.4921875,
+            21.749225616455078,
+            -19406.650390625,
+            19.65597915649414,
+            18.681453704833984,
+            0,
+            0.8862218856811523
+          ],
+          "expected": false,
+          "slot": 6739,
+          "liveSlant": 54.94110321438181,
+          "admitted": false
+        },
+        {
+          "id": 4,
+          "uid": "4ae3c9931cb261be84e8a729",
+          "tuple": [
+            -79621.8828125,
+            22.84568214416504,
+            -19409.865234375,
+            18.995683670043945,
+            21.537038803100586,
+            2,
+            0.8849583268165588
+          ],
+          "expected": true,
+          "slot": 6730,
+          "liveSlant": 71.64512811085672,
+          "admitted": true
+        },
+        {
+          "id": 5,
+          "uid": "8a4ad0ef9f3ad321ce527d0b",
+          "tuple": [
+            -79511.5859375,
+            21.68826675415039,
+            -19379.49609375,
+            19.892812728881836,
+            21.503250122070312,
+            2,
+            1.1758099794387817
+          ],
+          "expected": false,
+          "slot": 9433,
+          "liveSlant": 51.97184517858442,
+          "admitted": false
+        },
+        {
+          "id": 6,
+          "uid": "49c755796f6726dd98f51838",
+          "tuple": [
+            -79507.796875,
+            21.608627319335938,
+            -19422.69140625,
+            15.725281715393066,
+            13.823566436767578,
+            1,
+            1.1378041505813599
+          ],
+          "expected": false,
+          "slot": 6724,
+          "liveSlant": 69.37561302411204,
+          "admitted": false
+        },
+        {
+          "id": 7,
+          "uid": "ca6f3a54b2ccb4b82882bb81",
+          "tuple": [
+            -79627.21875,
+            22.5109806060791,
+            -19386.65234375,
+            16.369577407836914,
+            17.001604080200195,
+            1,
+            1.232764482498169
+          ],
+          "expected": true,
+          "slot": 9407,
+          "liveSlant": 71.98011190444899,
+          "admitted": true
+        },
+        {
+          "id": 8,
+          "uid": "c3c211d0990eb8ec4098fe42",
+          "tuple": [
+            -79521.9921875,
+            21.89279556274414,
+            -19398.251953125,
+            18.598678588867188,
+            19.234188079833984,
+            1,
+            1.0747648477554321
+          ],
+          "expected": false,
+          "slot": 6755,
+          "liveSlant": 45.74574218849618,
+          "admitted": false
+        },
+        {
+          "id": 9,
+          "uid": "1c01d5e98080b53adf918ba4",
+          "tuple": [
+            -79641.4765625,
+            22.517641067504883,
+            -19372.11328125,
+            18.984773635864258,
+            20.869335174560547,
+            1,
+            1.0615381002426147
+          ],
+          "expected": true,
+          "slot": 9422,
+          "liveSlant": 85.7059805729627,
+          "admitted": true
+        },
+        {
+          "id": 10,
+          "uid": "fd924e10225f912d9cd6cc57",
+          "tuple": [
+            -79518.0078125,
+            21.823095321655273,
+            -19369.984375,
+            18.619054794311523,
+            20.14881706237793,
+            1,
+            1.0450202226638794
+          ],
+          "expected": false,
+          "slot": 9432,
+          "liveSlant": 48.036421776481895,
+          "admitted": false
+        },
+        {
+          "id": 11,
+          "uid": "57d8097620ef06f68b01b6b6",
+          "tuple": [
+            -79636.09375,
+            21.854406356811523,
+            -19339.521484375,
+            15.877887725830078,
+            17.25543785095215,
+            1,
+            1.0871080160140991
+          ],
+          "expected": true,
+          "slot": 9470,
+          "liveSlant": 91.29089724266842,
+          "admitted": false
+        },
+        {
+          "id": 12,
+          "uid": "0b2fa6fd08f2121eba67f3f2",
+          "tuple": [
+            -79635.1328125,
+            22.836339950561523,
+            -19407.923828125,
+            19.373075485229492,
+            22.189680099487305,
+            2,
+            1.1349036693572998
+          ],
+          "expected": true,
+          "slot": 6729,
+          "liveSlant": 82.84381205644375,
+          "admitted": true
+        },
+        {
+          "id": 13,
+          "uid": "bdf496da6250068ea86c1e30",
+          "tuple": [
+            -79643.5390625,
+            22.697717666625977,
+            -19390.474609375,
+            16.52652931213379,
+            16.642807006835938,
+            3,
+            1.1578035354614258
+          ],
+          "expected": true,
+          "slot": 9406,
+          "liveSlant": 87.80190000707509,
+          "admitted": true
+        }
+      ],
+      "seal": [
+        "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443",
+        "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+        "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+        "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952",
+        "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189",
+        "4d1a57e952a6595ac97ee7eff7c3fc96c48c1262b71bf163cfa0b9343af1e2f4",
+        "6b574d84f0968c58bd61b54f5ddccb9c605776f5439e6763bcae4dae5ea9d514",
+        "63951d2df09e14f7ba1450b359e61b50ba8a6d12083b7f1c20caa13ad6c50206",
+        "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+        "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293"
+      ],
+      "native": {
+        "old": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "2f49d7f474b2f1a354de0a07982e95268cf06c47ed267d75980441f3165db401",
+          "RGBA": "f865930e1d982a495d483fac69de81715ddae2117fa549c930a675593ced098b"
+        },
+        "off": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "2f49d7f474b2f1a354de0a07982e95268cf06c47ed267d75980441f3165db401",
+          "RGBA": "f865930e1d982a495d483fac69de81715ddae2117fa549c930a675593ced098b"
+        },
+        "unionA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "3a394d51dd8cfb75b2689c3bce326a2890d64aa6da77ed2e83dd8bd2cc14cc83",
+          "RGBA": "b3aabe9502ec2a8ba973b511a88c2275f02a5405c7e24a61854a6d53680cf577"
+        },
+        "unionB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "eb9424cc37453d3e0dd7c8ad4e59222c2daea1ce68fd07bc31cb27c6bc47d832",
+          "RGBA": "660dbc733ca98c9b6503c113d9b4bb0d00118a7f91051625cadf0ae793b096ea"
+        },
+        "id0A": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "bdfe6845fff8b347833280aa84c6e0dbfd32a01c64569fc0d803f85ac5b9ae73",
+          "RGBA": "c438bb5b3950dcf52c5b7bc4a867c0ac9d226cf4726f6f8d8f4e87baabee4864"
+        },
+        "id0B": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "05ae59231db85d90e96737e1bcdeda45c0e3a0b1de1c0f6558c0971321b87685",
+          "RGBA": "67cfdcf0e294165f955df101f8cccf0a4e2935c71d3a9a0a719a0d617e035538"
+        },
+        "id1A": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "bff96bdb54e175670962d66f10efab44bd0500f0ed5bcad9ce0a2f84a070bf22",
+          "RGBA": "3b6ce564f7ced379a922f00575df0826d7cdda7018200089aa3978462c5a6b6e"
+        },
+        "id1B": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "575a0a0d9657458eca11451889bb5f755e8d0e0086ba9acc41a80f03192eff29",
+          "RGBA": "2ffc016b602300895ac07c21401daff4296a33c7670050762cc4d74a14e9c855"
+        },
+        "nearA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "17b6bad2390f8d2f64b63886f371eec0abce4b840738a6849551d7fdb330bd10",
+          "RGBA": "f9a6991a2f2e759a98bdf0f0bc1fa72d29654ed072872f7b12f46742d47b6c87"
+        },
+        "nearB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "5dfebbd528a530eff5a009c95e0939c297e8596d7c71259abfcbd6c8dad63de8",
+          "RGBA": "7209d5ff38a770614582d85d8a7d5cc9da8260020320b29a0b160063905f2122"
+        },
+        "farA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "69ae211f5b666c84efb6ff92369031bd55870f8791584f628d5db3eaf4217d9f",
+          "RGBA": "9cb7de18f9099d838027ece7acc6fe6919e36651ba665434d593a4bd5d99d43c"
+        },
+        "farB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "89ec95ddff3253ee431a6dde856c54c77df130c965316ff3880ae504808c904e",
+          "RGBA": "54609c503c377a292f22fa018f5a88486089c18f6e17c81328e5f87c6212422c"
+        },
+        "aircraftA": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "5ac02b3f405cf1922b9ce2bdc229860dfd9499cda682a09b3480a9f26a694646",
+          "RGBA": "7745cf24a9069f2cb1820114113f9ae089277364be3a9c832212be35f1b4d6f6"
+        },
+        "aircraftB": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "f7d4963d214bcc48a16abe1975c538d57da505ffe4dc25bd472aa279f1117282",
+          "RGBA": "88df23e7a658f5f625b0cd9227bcf0686d9c49a0e1efbb1a7ee4b81d66c9e675"
+        },
+        "restored": {
+          "queue": "4e9f4935681baedddc6464f8bd2320aa0103faf902273c70eabfbad4ef3b35ef",
+          "calls": 151,
+          "triangles": 367589,
+          "crown": 1,
+          "shade": 1,
+          "planeDraws": 119,
+          "planeRefs": 117,
+          "planeRoster": "13b245e5197a1945148eaf449d5e4553da2e036f68d6e38e6d31b4d722c20e8b",
+          "png": "2f49d7f474b2f1a354de0a07982e95268cf06c47ed267d75980441f3165db401",
+          "RGBA": "f865930e1d982a495d483fac69de81715ddae2117fa549c930a675593ced098b"
+        }
+      },
+      "scored": {
+        "unionAny": 32379,
+        "unionFull": 29591,
+        "pureRoleTotal": 29556,
+        "allSignedChangesOutsideOriginalCardUnion": 0,
+        "unionOutsideOriginalCardUnion": 0,
+        "protectedPureAndSignedIntersections": {
+          "near": [
+            96544,
+            0
+          ],
+          "far": [
+            118031,
+            0
+          ],
+          "aircraft": [
+            12498,
+            0
+          ]
+        },
+        "legibleCount": 6,
+        "roles": [
+          {
+            "role": 1,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 8116,
+            "largest8Connected": 7377,
+            "extent": [
+              182,
+              206
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 2,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 3,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 4,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 7532,
+            "largest8Connected": 3567,
+            "extent": [
+              186,
+              204
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 5,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 6,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 7,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 7139,
+            "largest8Connected": 7065,
+            "extent": [
+              145,
+              91
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 8,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 9,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 4679,
+            "largest8Connected": 3786,
+            "extent": [
+              163,
+              94
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 10,
+            "expected": false,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 11,
+            "expected": true,
+            "admitted": false,
+            "purePixels": 0,
+            "largest8Connected": 0,
+            "extent": [
+              0,
+              0
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": false
+          },
+          {
+            "role": 12,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 1625,
+            "largest8Connected": 888,
+            "extent": [
+              121,
+              178
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          },
+          {
+            "role": 13,
+            "expected": true,
+            "admitted": true,
+            "purePixels": 465,
+            "largest8Connected": 409,
+            "extent": [
+              50,
+              123
+            ],
+            "outsideOwnClosedCard": 0,
+            "legible": true
+          }
+        ],
+        "pass": true
+      }
+    }
+  ],
+  "pass": true,
+  "errors": [],
+  "dispatch": {
+    "departure": "prince-woodland-view",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "d": 0,
+    "begin": null,
+    "available": true,
+    "fault": "",
+    "frames": 0
+  },
+  "localNote": "",
+  "begin": {
+    "id": "start",
+    "trusted": true
+  }
+}

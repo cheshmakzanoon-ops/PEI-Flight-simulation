@@ -1,0 +1,10 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -0,0 +1 @@
++import {recordPrinceWoodlandStock} from './render/prince-low-woodland-stock-frame-witness.ts';
+@@ -1304 +1305,4 @@
+-    else renderer.render(scene,camera);
++    else{
++     const ordinary=()=>renderer.render(scene,camera);
++     if(!recordPrinceWoodlandStock(renderer,scene,camera,vegetation,SITES[activeSite].id,ui.mode,view,f,aircraft.root,ordinary))ordinary();
++    }

@@ -1,0 +1,205 @@
+{
+  "scope": "Independent old-only stock optical guard. No candidate, date/current survey or geometry publication.",
+  "sourceFrozenManifestSHA256": "5baaf6b0f46930241f6c82eb872f132ed91952ce5a1a59bf0d30b3636dab84e4",
+  "approved13SourceSHA256": "efbfe0a9529e03e42f0d09878dbcd3f1d799bbdf0c2a38ba37976b1ffdafa0fd",
+  "rawReceiptSHA256": "f6b5faa41bb15a5dacccdecd06fdf9c7af1f6e1a565837c711c34c3a0b60ebfa",
+  "complete": true,
+  "errors": [],
+  "passReview": true,
+  "rows": [
+    {
+      "scope": "Actual original 4x opposed full-coverage subject IDs and analytic original cards; no branch and no player visibility claim beyond these frames.",
+      "fullFrameStockNeutralAndRestore": true,
+      "unionRolePixels": 48066,
+      "fullUnionPixels": 45267,
+      "pureUnambiguous": 45227,
+      "mixedOrPartialNeverDecoded": 2839,
+      "unionClosedUnpaddedSpill": 0,
+      "rootRoles": {
+        "2": {
+          "fullPurePixels": 5105,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 5029,
+          "pixelExtentWH": [
+            170,
+            87
+          ],
+          "readable": true
+        },
+        "3": {
+          "fullPurePixels": 5991,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 5935,
+          "pixelExtentWH": [
+            161,
+            83
+          ],
+          "readable": true
+        },
+        "5": {
+          "fullPurePixels": 11912,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 11122,
+          "pixelExtentWH": [
+            128,
+            202
+          ],
+          "readable": true
+        },
+        "6": {
+          "fullPurePixels": 6185,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 6134,
+          "pixelExtentWH": [
+            143,
+            82
+          ],
+          "readable": true
+        },
+        "8": {
+          "fullPurePixels": 6684,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 6638,
+          "pixelExtentWH": [
+            128,
+            125
+          ],
+          "readable": true
+        },
+        "10": {
+          "fullPurePixels": 9350,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 9227,
+          "pixelExtentWH": [
+            174,
+            181
+          ],
+          "readable": true
+        }
+      },
+      "nominatedVisiblePurePass": true,
+      "controls": {
+        "near": {
+          "certifiedPure": 142473,
+          "intersectionsWithAnyOldRole": 0
+        },
+        "far": {
+          "certifiedPure": 126589,
+          "intersectionsWithAnyOldRole": 0
+        },
+        "aircraft": {
+          "certifiedPure": 12508,
+          "intersectionsWithAnyOldRole": 0
+        }
+      },
+      "allOriginalMarkerChangedOutsideOriginalCards": 0,
+      "nativeTime": 2.477777777777771,
+      "actualMovementM": 124.18150696881509,
+      "nativeRegisteredExpectedAdmitted": 6,
+      "allRoleIndependentExactLensScope": true,
+      "nativeDrawCallsTriangles": [
+        151,
+        370213
+      ],
+      "originalProducerRevision": 3,
+      "passReview": true
+    },
+    {
+      "scope": "Actual original 4x opposed full-coverage subject IDs and analytic original cards; no branch and no player visibility claim beyond these frames.",
+      "fullFrameStockNeutralAndRestore": true,
+      "unionRolePixels": 32379,
+      "fullUnionPixels": 29591,
+      "pureUnambiguous": 29556,
+      "mixedOrPartialNeverDecoded": 2823,
+      "unionClosedUnpaddedSpill": 0,
+      "rootRoles": {
+        "1": {
+          "fullPurePixels": 8116,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 7377,
+          "pixelExtentWH": [
+            182,
+            206
+          ],
+          "readable": true
+        },
+        "4": {
+          "fullPurePixels": 7532,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 3567,
+          "pixelExtentWH": [
+            186,
+            204
+          ],
+          "readable": true
+        },
+        "7": {
+          "fullPurePixels": 7139,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 7065,
+          "pixelExtentWH": [
+            145,
+            91
+          ],
+          "readable": true
+        },
+        "9": {
+          "fullPurePixels": 4679,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 3786,
+          "pixelExtentWH": [
+            163,
+            94
+          ],
+          "readable": true
+        },
+        "12": {
+          "fullPurePixels": 1625,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 888,
+          "pixelExtentWH": [
+            121,
+            178
+          ],
+          "readable": true
+        },
+        "13": {
+          "fullPurePixels": 465,
+          "perRoleClosedUnpaddedSpill": 0,
+          "largest8ComponentPx": 409,
+          "pixelExtentWH": [
+            50,
+            123
+          ],
+          "readable": true
+        }
+      },
+      "nominatedVisiblePurePass": true,
+      "controls": {
+        "near": {
+          "certifiedPure": 96544,
+          "intersectionsWithAnyOldRole": 0
+        },
+        "far": {
+          "certifiedPure": 118031,
+          "intersectionsWithAnyOldRole": 0
+        },
+        "aircraft": {
+          "certifiedPure": 12498,
+          "intersectionsWithAnyOldRole": 0
+        }
+      },
+      "allOriginalMarkerChangedOutsideOriginalCards": 0,
+      "nativeTime": 4.811111111111097,
+      "actualMovementM": 241.16542248619209,
+      "nativeRegisteredExpectedAdmitted": 6,
+      "allRoleIndependentExactLensScope": true,
+      "nativeDrawCallsTriangles": [
+        151,
+        367589
+      ],
+      "originalProducerRevision": 4,
+      "passReview": true
+    }
+  ]
+}
