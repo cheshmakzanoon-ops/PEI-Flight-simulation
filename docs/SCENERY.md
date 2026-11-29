@@ -4,6 +4,19 @@
 
 ## Fly the province
 
+**Borden-Carleton, Prince County:** choose **Confederation Bridge** for the
+crossing toward New Brunswick. The [deck-marking comparison](qa/confederation-deck-paint.md)
+shows both regular flight and a closer inspection. The separate [local
+shoreline repair](qa/borden-shoreline.md) leaves Standard scenery in place
+whenever the renderer cannot verify the underlying draw state.
+
+**Victoria and Paul’s Bluff, Queens County:** use **Victoria-by-the-Sea ·
+seaport light** to see the [museum tower](qa/victoria-seaport.md), [west timber
+approach](qa/victoria-timber-approach.md) and [east-side grove](qa/victoria-east-grove.md).
+**Paul’s Bluff · Wrights Front Range** is a different location. It starts over
+the water, with the [short, seaward-facing tower](qa/wrights-front-bluff.md)
+to the right. Both are Standard departures.
+
 **Tignish, Prince County:** choose **Tignish · neighbourhood pass** to compare the low town skyline with a [2020 LiDAR-supported roof](qa/tignish-neighbour-roof.md) north of the church.
 
 **Charlottetown, Queens County:** on **Charlottetown · northern rooftops**, look left of the nose for a [surveyed pitched roof among the trees](qa/charlottetown-north-roof.md).
