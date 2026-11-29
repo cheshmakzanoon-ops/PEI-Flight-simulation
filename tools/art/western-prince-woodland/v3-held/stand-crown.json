@@ -1,0 +1,1419 @@
+{
+  "scope": "Existing published EFI2020 stand base-to-live-crown ratio sampled using ordinary crown streamer; no individual tree survey, optical visibility, new design or field inference. A positive ratio is interpolation through same dated 20 m dominant/co-dominant stand estimates. Applied to virtual row width/height only for shape planning.",
+  "sha": "54e8689b87a9dc0009ca79e92635460afb459813100d95f634af4be8cf86655a",
+  "tile": "79efbae308ef7e00a0417ab530b7225942ce229cc563bfd5ec2604858592e126",
+  "all": {
+    "total": 191,
+    "supported": 189,
+    "ratioMinP10MedianP90Max": [
+      0.2581,
+      0.3392,
+      0.389,
+      0.4469,
+      0.4939
+    ],
+    "heightMMinP10MedianP90Max": [
+      6.5447,
+      8.5177,
+      10.7126,
+      12.9034,
+      15.84
+    ],
+    "nativeEstimateScaledBaseMMinP10MedianP90Max": [
+      1.6891,
+      2.9828,
+      4.1124,
+      5.5707,
+      7.4499
+    ]
+  },
+  "broadleafLike": {
+    "total": 124,
+    "supported": 122,
+    "ratioMinP10MedianP90Max": [
+      0.2581,
+      0.3361,
+      0.3932,
+      0.4494,
+      0.4939
+    ],
+    "heightMMinP10MedianP90Max": [
+      6.5447,
+      8.4699,
+      10.5033,
+      13.0238,
+      15.84
+    ],
+    "nativeEstimateScaledBaseMMinP10MedianP90Max": [
+      1.6891,
+      2.9526,
+      4.0665,
+      5.7485,
+      7.4499
+    ]
+  },
+  "coniferLike": {
+    "total": 67,
+    "supported": 67,
+    "ratioMinP10MedianP90Max": [
+      0.2827,
+      0.3401,
+      0.3838,
+      0.4347,
+      0.4664
+    ],
+    "heightMMinP10MedianP90Max": [
+      7.3353,
+      8.9535,
+      10.7961,
+      12.2538,
+      13.1357
+    ],
+    "nativeEstimateScaledBaseMMinP10MedianP90Max": [
+      2.4784,
+      3.08,
+      4.196,
+      5.0688,
+      5.8287
+    ]
+  },
+  "samples": [
+    {
+      "key": "-4470:-1371",
+      "category": "conifer-like",
+      "height": 9.874133110046387,
+      "ratio": 0.42867635366587287,
+      "standBase": 4.23280737722615
+    },
+    {
+      "key": "-4469:-1371",
+      "category": "conifer-like",
+      "height": 10.979634284973145,
+      "ratio": 0.44774439103401686,
+      "standBase": 4.916069666701514
+    },
+    {
+      "key": "-4477:-1370",
+      "category": "broadleaf-like",
+      "height": 11.483369827270508,
+      "ratio": null,
+      "standBase": null
+    },
+    {
+      "key": "-4476:-1370",
+      "category": "broadleaf-like",
+      "height": 13.466241836547852,
+      "ratio": null,
+      "standBase": null
+    },
+    {
+      "key": "-4475:-1370",
+      "category": "conifer-like",
+      "height": 13.135714530944824,
+      "ratio": 0.4437270292804334,
+      "standBase": 5.828671586291969
+    },
+    {
+      "key": "-4474:-1370",
+      "category": "broadleaf-like",
+      "height": 12.903369903564453,
+      "ratio": 0.4536634129472307,
+      "standBase": 5.8537868289716295
+    },
+    {
+      "key": "-4473:-1370",
+      "category": "broadleaf-like",
+      "height": 12.810505867004395,
+      "ratio": 0.4261753510874541,
+      "standBase": 5.459521835478488
+    },
+    {
+      "key": "-4472:-1370",
+      "category": "broadleaf-like",
+      "height": 10.966432571411133,
+      "ratio": 0.416925852318343,
+      "standBase": 4.572189246727224
+    },
+    {
+      "key": "-4470:-1370",
+      "category": "conifer-like",
+      "height": 10.644912719726562,
+      "ratio": 0.4664286088146836,
+      "standBase": 4.9650918308157905
+    },
+    {
+      "key": "-4469:-1370",
+      "category": "broadleaf-like",
+      "height": 11.739888191223145,
+      "ratio": 0.46466048633629464,
+      "standBase": 5.455062156467469
+    },
+    {
+      "key": "-4467:-1370",
+      "category": "broadleaf-like",
+      "height": 11.105812072753906,
+      "ratio": 0.453936852747688,
+      "standBase": 5.041337379513186
+    },
+    {
+      "key": "-4465:-1370",
+      "category": "broadleaf-like",
+      "height": 12.818124771118164,
+      "ratio": 0.4263312857565732,
+      "standBase": 5.464767614658987
+    },
+    {
+      "key": "-4478:-1369",
+      "category": "broadleaf-like",
+      "height": 12.79240608215332,
+      "ratio": 0.43097612816672504,
+      "standBase": 5.513221643222902
+    },
+    {
+      "key": "-4477:-1369",
+      "category": "broadleaf-like",
+      "height": 13.639656066894531,
+      "ratio": 0.43231936112558966,
+      "standBase": 5.8966873968126166
+    },
+    {
+      "key": "-4476:-1369",
+      "category": "broadleaf-like",
+      "height": 13.58998966217041,
+      "ratio": 0.42348625880566826,
+      "standBase": 5.755173879240254
+    },
+    {
+      "key": "-4475:-1369",
+      "category": "broadleaf-like",
+      "height": 14.03841495513916,
+      "ratio": 0.4267944406280987,
+      "standBase": 5.991517458083753
+    },
+    {
+      "key": "-4474:-1369",
+      "category": "broadleaf-like",
+      "height": 15.83996868133545,
+      "ratio": 0.4703226573900604,
+      "standBase": 7.44989616318102
+    },
+    {
+      "key": "-4473:-1369",
+      "category": "broadleaf-like",
+      "height": 13.02384090423584,
+      "ratio": 0.42600960134710875,
+      "standBase": 5.548281271621678
+    },
+    {
+      "key": "-4472:-1369",
+      "category": "broadleaf-like",
+      "height": 10.433988571166992,
+      "ratio": 0.4238880681583719,
+      "standBase": 4.422843258618507
+    },
+    {
+      "key": "-4471:-1369",
+      "category": "conifer-like",
+      "height": 10.457052230834961,
+      "ratio": 0.4061843603320205,
+      "standBase": 4.247491071340226
+    },
+    {
+      "key": "-4470:-1369",
+      "category": "broadleaf-like",
+      "height": 10.94336986541748,
+      "ratio": 0.41765499668398315,
+      "standBase": 4.5705531048525385
+    },
+    {
+      "key": "-4469:-1369",
+      "category": "broadleaf-like",
+      "height": 11.45848560333252,
+      "ratio": 0.47694118046835166,
+      "standBase": 5.465023650033024
+    },
+    {
+      "key": "-4468:-1369",
+      "category": "conifer-like",
+      "height": 12.514969825744629,
+      "ratio": 0.4571853815223661,
+      "standBase": 5.721661254523958
+    },
+    {
+      "key": "-4467:-1369",
+      "category": "broadleaf-like",
+      "height": 11.56557846069336,
+      "ratio": 0.44937377006261814,
+      "standBase": 5.197267595836787
+    },
+    {
+      "key": "-4466:-1369",
+      "category": "broadleaf-like",
+      "height": 12.966197967529297,
+      "ratio": 0.4489171462199493,
+      "standBase": 5.820748588906159
+    },
+    {
+      "key": "-4465:-1369",
+      "category": "broadleaf-like",
+      "height": 12.995275497436523,
+      "ratio": 0.428674476153028,
+      "standBase": 5.570742916327882
+    },
+    {
+      "key": "-4478:-1368",
+      "category": "conifer-like",
+      "height": 12.34997844696045,
+      "ratio": 0.4154427390874564,
+      "standBase": 5.1307088736763
+    },
+    {
+      "key": "-4477:-1368",
+      "category": "broadleaf-like",
+      "height": 13.007129669189453,
+      "ratio": 0.4484418315343392,
+      "standBase": 5.832941051855962
+    },
+    {
+      "key": "-4476:-1368",
+      "category": "broadleaf-like",
+      "height": 13.036519050598145,
+      "ratio": 0.4278735799240007,
+      "standBase": 5.5779820759268635
+    },
+    {
+      "key": "-4475:-1368",
+      "category": "broadleaf-like",
+      "height": 14.4690523147583,
+      "ratio": 0.4548008473639478,
+      "standBase": 6.580537253305366
+    },
+    {
+      "key": "-4474:-1368",
+      "category": "broadleaf-like",
+      "height": 13.932209968566895,
+      "ratio": 0.49388093221523743,
+      "standBase": 6.880852847094242
+    },
+    {
+      "key": "-4473:-1368",
+      "category": "conifer-like",
+      "height": 11.361895561218262,
+      "ratio": 0.3905156052804995,
+      "standBase": 4.43699752222297
+    },
+    {
+      "key": "-4472:-1368",
+      "category": "broadleaf-like",
+      "height": 8.715526580810547,
+      "ratio": 0.361226570742342,
+      "standBase": 3.148279778999923
+    },
+    {
+      "key": "-4471:-1368",
+      "category": "conifer-like",
+      "height": 11.105583190917969,
+      "ratio": 0.39183817428598766,
+      "standBase": 4.35159144191045
+    },
+    {
+      "key": "-4470:-1368",
+      "category": "broadleaf-like",
+      "height": 9.391311645507812,
+      "ratio": 0.38424161500029896,
+      "standBase": 3.608532753641037
+    },
+    {
+      "key": "-4469:-1368",
+      "category": "broadleaf-like",
+      "height": 12.195706367492676,
+      "ratio": 0.4469407799453517,
+      "standBase": 5.4507585158716685
+    },
+    {
+      "key": "-4468:-1368",
+      "category": "conifer-like",
+      "height": 11.054597854614258,
+      "ratio": 0.43909149446996804,
+      "standBase": 4.853979892747077
+    },
+    {
+      "key": "-4467:-1368",
+      "category": "broadleaf-like",
+      "height": 11.613885879516602,
+      "ratio": 0.4526836635848931,
+      "standBase": 5.257416408396433
+    },
+    {
+      "key": "-4466:-1368",
+      "category": "conifer-like",
+      "height": 11.716869354248047,
+      "ratio": 0.4306785511176938,
+      "standBase": 5.046204317122857
+    },
+    {
+      "key": "-4465:-1368",
+      "category": "broadleaf-like",
+      "height": 10.649064064025879,
+      "ratio": 0.40737471202441167,
+      "standBase": 4.338159406412053
+    },
+    {
+      "key": "-4478:-1367",
+      "category": "conifer-like",
+      "height": 10.872099876403809,
+      "ratio": 0.37825050055573783,
+      "standBase": 4.112377220341716
+    },
+    {
+      "key": "-4477:-1367",
+      "category": "conifer-like",
+      "height": 12.593677520751953,
+      "ratio": 0.3778095580096213,
+      "standBase": 4.758011737830999
+    },
+    {
+      "key": "-4476:-1367",
+      "category": "broadleaf-like",
+      "height": 13.075553894042969,
+      "ratio": 0.44769377466648697,
+      "standBase": 5.853844078679179
+    },
+    {
+      "key": "-4475:-1367",
+      "category": "broadleaf-like",
+      "height": 13.669928550720215,
+      "ratio": 0.45393340339174604,
+      "standBase": 6.205237191150426
+    },
+    {
+      "key": "-4474:-1367",
+      "category": "broadleaf-like",
+      "height": 13.988178253173828,
+      "ratio": 0.46033666016835995,
+      "standBase": 6.439271258905723
+    },
+    {
+      "key": "-4473:-1367",
+      "category": "broadleaf-like",
+      "height": 9.325122833251953,
+      "ratio": 0.357075392771265,
+      "standBase": 3.3297718983237323
+    },
+    {
+      "key": "-4472:-1367",
+      "category": "conifer-like",
+      "height": 8.312484741210938,
+      "ratio": 0.3560617072589799,
+      "standBase": 2.959757508519786
+    },
+    {
+      "key": "-4471:-1367",
+      "category": "broadleaf-like",
+      "height": 9.950580596923828,
+      "ratio": 0.3510201864397954,
+      "standBase": 3.4928546563164127
+    },
+    {
+      "key": "-4470:-1367",
+      "category": "broadleaf-like",
+      "height": 9.788528442382812,
+      "ratio": 0.4042947164711219,
+      "standBase": 3.9574503312826717
+    },
+    {
+      "key": "-4469:-1367",
+      "category": "broadleaf-like",
+      "height": 8.977547645568848,
+      "ratio": 0.3822459140403468,
+      "standBase": 3.4316309056212275
+    },
+    {
+      "key": "-4468:-1367",
+      "category": "broadleaf-like",
+      "height": 11.133973121643066,
+      "ratio": 0.3982687859099736,
+      "standBase": 4.434313957511063
+    },
+    {
+      "key": "-4467:-1367",
+      "category": "conifer-like",
+      "height": 12.349447250366211,
+      "ratio": 0.4089595622770106,
+      "standBase": 5.050424541872798
+    },
+    {
+      "key": "-4466:-1367",
+      "category": "broadleaf-like",
+      "height": 12.417180061340332,
+      "ratio": 0.3997281246148952,
+      "standBase": 4.963496098925041
+    },
+    {
+      "key": "-4465:-1367",
+      "category": "broadleaf-like",
+      "height": 10.869976997375488,
+      "ratio": 0.39377524844752215,
+      "standBase": 4.280327892760384
+    },
+    {
+      "key": "-4478:-1366",
+      "category": "conifer-like",
+      "height": 10.538532257080078,
+      "ratio": 0.3330855998731692,
+      "standBase": 3.5102333386322617
+    },
+    {
+      "key": "-4477:-1366",
+      "category": "broadleaf-like",
+      "height": 11.456690788269043,
+      "ratio": 0.3522445392366093,
+      "standBase": 4.035556767890135
+    },
+    {
+      "key": "-4476:-1366",
+      "category": "broadleaf-like",
+      "height": 11.046510696411133,
+      "ratio": 0.41240271319122085,
+      "standBase": 4.555610982495794
+    },
+    {
+      "key": "-4475:-1366",
+      "category": "broadleaf-like",
+      "height": 11.099883079528809,
+      "ratio": 0.4394989661667352,
+      "standBase": 4.878387138024548
+    },
+    {
+      "key": "-4474:-1366",
+      "category": "broadleaf-like",
+      "height": 11.709856033325195,
+      "ratio": 0.4283470832061502,
+      "standBase": 5.015882676638788
+    },
+    {
+      "key": "-4473:-1366",
+      "category": "conifer-like",
+      "height": 8.179081916809082,
+      "ratio": 0.36212682014422204,
+      "standBase": 2.961864926233181
+    },
+    {
+      "key": "-4472:-1366",
+      "category": "conifer-like",
+      "height": 9.18075180053711,
+      "ratio": 0.38381097185349544,
+      "standBase": 3.523673270909876
+    },
+    {
+      "key": "-4471:-1366",
+      "category": "broadleaf-like",
+      "height": 9.354598045349121,
+      "ratio": 0.38922428288960487,
+      "standBase": 3.641036715921511
+    },
+    {
+      "key": "-4470:-1366",
+      "category": "broadleaf-like",
+      "height": 8.729455947875977,
+      "ratio": 0.3867530107777725,
+      "standBase": 3.376143370292968
+    },
+    {
+      "key": "-4469:-1366",
+      "category": "broadleaf-like",
+      "height": 10.620634078979492,
+      "ratio": 0.38288672064323337,
+      "standBase": 4.066499753652225
+    },
+    {
+      "key": "-4468:-1366",
+      "category": "conifer-like",
+      "height": 10.962902069091797,
+      "ratio": 0.37993611360746543,
+      "standBase": 4.165202405989978
+    },
+    {
+      "key": "-4467:-1366",
+      "category": "conifer-like",
+      "height": 11.11142349243164,
+      "ratio": 0.37601344726256025,
+      "standBase": 4.178044651383418
+    },
+    {
+      "key": "-4466:-1366",
+      "category": "conifer-like",
+      "height": 11.807066917419434,
+      "ratio": 0.40206785413112495,
+      "standBase": 4.7472420590694275
+    },
+    {
+      "key": "-4465:-1366",
+      "category": "conifer-like",
+      "height": 8.676233291625977,
+      "ratio": 0.34644799643198637,
+      "standBase": 3.005863640460318
+    },
+    {
+      "key": "-4478:-1365",
+      "category": "broadleaf-like",
+      "height": 8.063756942749023,
+      "ratio": 0.32768373771072024,
+      "standBase": 2.6423620149907703
+    },
+    {
+      "key": "-4477:-1365",
+      "category": "conifer-like",
+      "height": 10.686012268066406,
+      "ratio": 0.3622901680304509,
+      "standBase": 3.871437180173238
+    },
+    {
+      "key": "-4476:-1365",
+      "category": "broadleaf-like",
+      "height": 9.784930229187012,
+      "ratio": 0.37349162430129035,
+      "standBase": 3.654589484973854
+    },
+    {
+      "key": "-4475:-1365",
+      "category": "broadleaf-like",
+      "height": 10.102272987365723,
+      "ratio": 0.40555106188969064,
+      "standBase": 4.096987537525706
+    },
+    {
+      "key": "-4474:-1365",
+      "category": "conifer-like",
+      "height": 12.013589859008789,
+      "ratio": 0.4273690759066,
+      "standBase": 5.134236796365487
+    },
+    {
+      "key": "-4473:-1365",
+      "category": "broadleaf-like",
+      "height": 12.249943733215332,
+      "ratio": 0.41921542716093524,
+      "standBase": 5.1353653948172875
+    },
+    {
+      "key": "-4472:-1365",
+      "category": "conifer-like",
+      "height": 9.797036170959473,
+      "ratio": 0.4282890436883108,
+      "standBase": 4.195963252640023
+    },
+    {
+      "key": "-4471:-1365",
+      "category": "conifer-like",
+      "height": 11.163451194763184,
+      "ratio": 0.4198916716552373,
+      "standBase": 4.687440183610769
+    },
+    {
+      "key": "-4470:-1365",
+      "category": "conifer-like",
+      "height": 11.454574584960938,
+      "ratio": 0.39146223127520124,
+      "standBase": 4.484033325337021
+    },
+    {
+      "key": "-4469:-1365",
+      "category": "broadleaf-like",
+      "height": 9.846508026123047,
+      "ratio": 0.3932367277899209,
+      "standBase": 3.87200859634982
+    },
+    {
+      "key": "-4468:-1365",
+      "category": "conifer-like",
+      "height": 12.253828048706055,
+      "ratio": 0.3831895057646973,
+      "standBase": 4.695538313709258
+    },
+    {
+      "key": "-4467:-1365",
+      "category": "conifer-like",
+      "height": 10.876331329345703,
+      "ratio": 0.3553232654868922,
+      "standBase": 3.864613564460506
+    },
+    {
+      "key": "-4466:-1365",
+      "category": "broadleaf-like",
+      "height": 7.867514610290527,
+      "ratio": 0.347707396993017,
+      "standBase": 2.73559302594865
+    },
+    {
+      "key": "-4477:-1364",
+      "category": "broadleaf-like",
+      "height": 8.517681121826172,
+      "ratio": 0.3339871168741996,
+      "standBase": 2.844795760332521
+    },
+    {
+      "key": "-4475:-1364",
+      "category": "broadleaf-like",
+      "height": 10.818648338317871,
+      "ratio": 0.41102467272598747,
+      "standBase": 4.446731392594651
+    },
+    {
+      "key": "-4474:-1364",
+      "category": "conifer-like",
+      "height": 10.7125825881958,
+      "ratio": 0.424452139596608,
+      "standBase": 4.546978600165076
+    },
+    {
+      "key": "-4473:-1364",
+      "category": "conifer-like",
+      "height": 9.503175735473633,
+      "ratio": 0.4169432122090385,
+      "standBase": 3.9622846173353685
+    },
+    {
+      "key": "-4472:-1364",
+      "category": "broadleaf-like",
+      "height": 9.020651817321777,
+      "ratio": 0.41629055994181835,
+      "standBase": 3.755212196073064
+    },
+    {
+      "key": "-4471:-1364",
+      "category": "conifer-like",
+      "height": 10.814873695373535,
+      "ratio": 0.4007271512394127,
+      "standBase": 4.333813526961097
+    },
+    {
+      "key": "-4470:-1364",
+      "category": "broadleaf-like",
+      "height": 11.618719100952148,
+      "ratio": 0.38067236323651793,
+      "standBase": 4.422925257940725
+    },
+    {
+      "key": "-4469:-1364",
+      "category": "broadleaf-like",
+      "height": 10.957722663879395,
+      "ratio": 0.37005442255036824,
+      "standBase": 4.054953732848972
+    },
+    {
+      "key": "-4468:-1364",
+      "category": "conifer-like",
+      "height": 11.697206497192383,
+      "ratio": 0.3506526839061558,
+      "standBase": 4.101656852445032
+    },
+    {
+      "key": "-4467:-1364",
+      "category": "conifer-like",
+      "height": 10.730388641357422,
+      "ratio": 0.35935354083259013,
+      "standBase": 3.8560031527815957
+    },
+    {
+      "key": "-4466:-1364",
+      "category": "broadleaf-like",
+      "height": 7.69068717956543,
+      "ratio": 0.3424651898457345,
+      "standBase": 2.633792644994031
+    },
+    {
+      "key": "-4465:-1364",
+      "category": "conifer-like",
+      "height": 7.335261821746826,
+      "ratio": 0.3524032774895783,
+      "standBase": 2.5849703072277563
+    },
+    {
+      "key": "-4474:-1363",
+      "category": "broadleaf-like",
+      "height": 9.84146499633789,
+      "ratio": 0.4156601675417969,
+      "standBase": 4.0907049892345375
+    },
+    {
+      "key": "-4473:-1363",
+      "category": "broadleaf-like",
+      "height": 10.836779594421387,
+      "ratio": 0.4013030916120468,
+      "standBase": 4.348833154359645
+    },
+    {
+      "key": "-4472:-1363",
+      "category": "conifer-like",
+      "height": 10.653851509094238,
+      "ratio": 0.36791702034550433,
+      "standBase": 3.9197333024294068
+    },
+    {
+      "key": "-4471:-1363",
+      "category": "broadleaf-like",
+      "height": 9.607686996459961,
+      "ratio": 0.3404758344678015,
+      "standBase": 3.2711852474251506
+    },
+    {
+      "key": "-4470:-1363",
+      "category": "broadleaf-like",
+      "height": 7.819321155548096,
+      "ratio": 0.3482029494279329,
+      "standBase": 2.7227106888860795
+    },
+    {
+      "key": "-4469:-1363",
+      "category": "conifer-like",
+      "height": 9.722216606140137,
+      "ratio": 0.33933781962825216,
+      "standBase": 3.2991157850811796
+    },
+    {
+      "key": "-4468:-1363",
+      "category": "broadleaf-like",
+      "height": 11.082530975341797,
+      "ratio": 0.3360520499769438,
+      "standBase": 3.7243072531965895
+    },
+    {
+      "key": "-4467:-1363",
+      "category": "conifer-like",
+      "height": 9.746638298034668,
+      "ratio": 0.3400082348723219,
+      "standBase": 3.3139372836537393
+    },
+    {
+      "key": "-4466:-1363",
+      "category": "conifer-like",
+      "height": 9.124849319458008,
+      "ratio": 0.35118198485071694,
+      "standBase": 3.204482695470977
+    },
+    {
+      "key": "-4465:-1363",
+      "category": "broadleaf-like",
+      "height": 8.46989631652832,
+      "ratio": 0.3521635773818514,
+      "standBase": 2.982788986881979
+    },
+    {
+      "key": "-4474:-1362",
+      "category": "conifer-like",
+      "height": 11.026369094848633,
+      "ratio": 0.4053530687589322,
+      "standBase": 4.469572549865543
+    },
+    {
+      "key": "-4473:-1362",
+      "category": "broadleaf-like",
+      "height": 10.503250122070312,
+      "ratio": 0.4028364862843936,
+      "standBase": 4.231092373740933
+    },
+    {
+      "key": "-4472:-1362",
+      "category": "conifer-like",
+      "height": 10.504073143005371,
+      "ratio": 0.3801399063766589,
+      "standBase": 3.993017381155639
+    },
+    {
+      "key": "-4471:-1362",
+      "category": "broadleaf-like",
+      "height": 8.719249725341797,
+      "ratio": 0.31640725273187414,
+      "standBase": 2.758833851478546
+    },
+    {
+      "key": "-4470:-1362",
+      "category": "broadleaf-like",
+      "height": 8.731772422790527,
+      "ratio": 0.3717692833533194,
+      "standBase": 3.246204776025112
+    },
+    {
+      "key": "-4469:-1362",
+      "category": "broadleaf-like",
+      "height": 9.727424621582031,
+      "ratio": 0.371695912932299,
+      "standBase": 3.615643975199056
+    },
+    {
+      "key": "-4468:-1362",
+      "category": "broadleaf-like",
+      "height": 9.756172180175781,
+      "ratio": 0.3552246662826469,
+      "standBase": 3.4656330068989853
+    },
+    {
+      "key": "-4467:-1362",
+      "category": "broadleaf-like",
+      "height": 10.352810859680176,
+      "ratio": 0.33598560493132096,
+      "standBase": 3.4783954194291926
+    },
+    {
+      "key": "-4466:-1362",
+      "category": "broadleaf-like",
+      "height": 8.00519847869873,
+      "ratio": 0.34093307463004047,
+      "standBase": 2.7292369303664805
+    },
+    {
+      "key": "-4465:-1362",
+      "category": "broadleaf-like",
+      "height": 9.64643383026123,
+      "ratio": 0.34662942611564823,
+      "standBase": 3.3437378226460246
+    },
+    {
+      "key": "-4474:-1361",
+      "category": "conifer-like",
+      "height": 10.765093803405762,
+      "ratio": 0.4104979067069001,
+      "standBase": 4.419048471801487
+    },
+    {
+      "key": "-4473:-1361",
+      "category": "broadleaf-like",
+      "height": 10.032220840454102,
+      "ratio": 0.3941546317675213,
+      "standBase": 3.9542463111796393
+    },
+    {
+      "key": "-4472:-1361",
+      "category": "broadleaf-like",
+      "height": 8.551369667053223,
+      "ratio": 0.35578237457496,
+      "standBase": 3.0424266060124805
+    },
+    {
+      "key": "-4471:-1361",
+      "category": "conifer-like",
+      "height": 9.600132942199707,
+      "ratio": 0.33852240878943834,
+      "standBase": 3.2498601282922825
+    },
+    {
+      "key": "-4470:-1361",
+      "category": "conifer-like",
+      "height": 10.796067237854004,
+      "ratio": 0.3754861774414899,
+      "standBase": 4.053774018543104
+    },
+    {
+      "key": "-4469:-1361",
+      "category": "broadleaf-like",
+      "height": 10.44621467590332,
+      "ratio": 0.384595441985943,
+      "standBase": 4.017566550359081
+    },
+    {
+      "key": "-4468:-1361",
+      "category": "conifer-like",
+      "height": 9.742546081542969,
+      "ratio": 0.3549995729358299,
+      "standBase": 3.458599698255397
+    },
+    {
+      "key": "-4467:-1361",
+      "category": "conifer-like",
+      "height": 8.30828857421875,
+      "ratio": 0.3517741025961089,
+      "standBase": 2.922640757305306
+    },
+    {
+      "key": "-4466:-1361",
+      "category": "broadleaf-like",
+      "height": 8.323001861572266,
+      "ratio": 0.35902405051745456,
+      "standBase": 2.9881578408059895
+    },
+    {
+      "key": "-4465:-1361",
+      "category": "conifer-like",
+      "height": 9.780988693237305,
+      "ratio": 0.34522784876575496,
+      "standBase": 3.3766696853684874
+    },
+    {
+      "key": "-4464:-1370",
+      "category": "conifer-like",
+      "height": 12.011507987976074,
+      "ratio": 0.42199554108840176,
+      "standBase": 5.068802812673623
+    },
+    {
+      "key": "-4462:-1370",
+      "category": "conifer-like",
+      "height": 11.384749412536621,
+      "ratio": 0.43227799057860794,
+      "standBase": 4.9213765992923175
+    },
+    {
+      "key": "-4464:-1369",
+      "category": "broadleaf-like",
+      "height": 10.458727836608887,
+      "ratio": 0.42061496874268,
+      "standBase": 4.3990974820834445
+    },
+    {
+      "key": "-4463:-1369",
+      "category": "broadleaf-like",
+      "height": 12.206563949584961,
+      "ratio": 0.42789584718882767,
+      "standBase": 5.223138022472259
+    },
+    {
+      "key": "-4462:-1369",
+      "category": "broadleaf-like",
+      "height": 11.703716278076172,
+      "ratio": 0.43633095531528365,
+      "standBase": 5.106693704352012
+    },
+    {
+      "key": "-4461:-1369",
+      "category": "broadleaf-like",
+      "height": 10.721528053283691,
+      "ratio": 0.4399290569640203,
+      "standBase": 4.716711725694383
+    },
+    {
+      "key": "-4464:-1368",
+      "category": "conifer-like",
+      "height": 12.001592636108398,
+      "ratio": 0.431166215486515,
+      "standBase": 5.174681276721685
+    },
+    {
+      "key": "-4463:-1368",
+      "category": "broadleaf-like",
+      "height": 11.640449523925781,
+      "ratio": 0.4507585785835492,
+      "standBase": 5.247032481478337
+    },
+    {
+      "key": "-4462:-1368",
+      "category": "broadleaf-like",
+      "height": 12.696074485778809,
+      "ratio": 0.4527748708093697,
+      "standBase": 5.748463485084635
+    },
+    {
+      "key": "-4464:-1367",
+      "category": "broadleaf-like",
+      "height": 10.07597541809082,
+      "ratio": 0.3878038644183206,
+      "standBase": 3.9075022049196235
+    },
+    {
+      "key": "-4463:-1367",
+      "category": "conifer-like",
+      "height": 11.158957481384277,
+      "ratio": 0.44390235179140697,
+      "standBase": 4.953487469526796
+    },
+    {
+      "key": "-4462:-1367",
+      "category": "conifer-like",
+      "height": 13.012024879455566,
+      "ratio": 0.4347081166806741,
+      "standBase": 5.656432829550205
+    },
+    {
+      "key": "-4461:-1367",
+      "category": "conifer-like",
+      "height": 13.1309814453125,
+      "ratio": 0.43721596672069074,
+      "standBase": 5.741074746603758
+    },
+    {
+      "key": "-4464:-1366",
+      "category": "broadleaf-like",
+      "height": 10.238579750061035,
+      "ratio": 0.3624924724157361,
+      "standBase": 3.711408087625314
+    },
+    {
+      "key": "-4463:-1366",
+      "category": "broadleaf-like",
+      "height": 11.506287574768066,
+      "ratio": 0.40683913802503546,
+      "standBase": 4.681208118786816
+    },
+    {
+      "key": "-4462:-1366",
+      "category": "conifer-like",
+      "height": 11.08348560333252,
+      "ratio": 0.4199863373591277,
+      "standBase": 4.654912523716247
+    },
+    {
+      "key": "-4463:-1365",
+      "category": "broadleaf-like",
+      "height": 9.604677200317383,
+      "ratio": 0.36294865013183863,
+      "standBase": 3.4860046248072414
+    },
+    {
+      "key": "-4462:-1365",
+      "category": "conifer-like",
+      "height": 10.633689880371094,
+      "ratio": 0.40568566533734063,
+      "standBase": 4.313935554109293
+    },
+    {
+      "key": "-4464:-1364",
+      "category": "conifer-like",
+      "height": 9.133772850036621,
+      "ratio": 0.3401620945392705,
+      "standBase": 3.1069633037143793
+    },
+    {
+      "key": "-4463:-1364",
+      "category": "broadleaf-like",
+      "height": 9.35721492767334,
+      "ratio": 0.3773190060583018,
+      "standBase": 3.5306550359836093
+    },
+    {
+      "key": "-4462:-1364",
+      "category": "broadleaf-like",
+      "height": 10.908171653747559,
+      "ratio": 0.4295937647584411,
+      "standBase": 4.686082527364724
+    },
+    {
+      "key": "-4464:-1363",
+      "category": "broadleaf-like",
+      "height": 7.472504615783691,
+      "ratio": 0.34854925022887584,
+      "standBase": 2.6045358811632195
+    },
+    {
+      "key": "-4463:-1363",
+      "category": "broadleaf-like",
+      "height": 7.9536871910095215,
+      "ratio": 0.32445229826670874,
+      "standBase": 2.580592088817522
+    },
+    {
+      "key": "-4462:-1363",
+      "category": "conifer-like",
+      "height": 11.036964416503906,
+      "ratio": 0.41425541752161915,
+      "standBase": 4.5721223025300795
+    },
+    {
+      "key": "-4464:-1362",
+      "category": "conifer-like",
+      "height": 8.953548431396484,
+      "ratio": 0.3469296035274825,
+      "standBase": 3.106251007468495
+    },
+    {
+      "key": "-4463:-1362",
+      "category": "broadleaf-like",
+      "height": 9.515968322753906,
+      "ratio": 0.31964243071800386,
+      "standBase": 3.041707245320585
+    },
+    {
+      "key": "-4462:-1362",
+      "category": "conifer-like",
+      "height": 10.890679359436035,
+      "ratio": 0.3657676550118815,
+      "standBase": 3.9834582507872187
+    },
+    {
+      "key": "-4464:-1361",
+      "category": "broadleaf-like",
+      "height": 9.443604469299316,
+      "ratio": 0.35049469040845366,
+      "standBase": 3.309933224806953
+    },
+    {
+      "key": "-4463:-1361",
+      "category": "broadleaf-like",
+      "height": 11.759661674499512,
+      "ratio": 0.3828124804558085,
+      "standBase": 4.501745254936265
+    },
+    {
+      "key": "-4462:-1361",
+      "category": "broadleaf-like",
+      "height": 10.024576187133789,
+      "ratio": 0.38651084153008797,
+      "standBase": 3.8746073780715613
+    },
+    {
+      "key": "-4474:-1360",
+      "category": "broadleaf-like",
+      "height": 10.492119789123535,
+      "ratio": 0.4087332753733439,
+      "standBase": 4.288478487017941
+    },
+    {
+      "key": "-4473:-1360",
+      "category": "broadleaf-like",
+      "height": 10.794971466064453,
+      "ratio": 0.3343354510443834,
+      "standBase": 3.6091416541179075
+    },
+    {
+      "key": "-4472:-1360",
+      "category": "broadleaf-like",
+      "height": 8.860522270202637,
+      "ratio": 0.33323363110872306,
+      "standBase": 2.952624009619331
+    },
+    {
+      "key": "-4471:-1360",
+      "category": "broadleaf-like",
+      "height": 9.620715141296387,
+      "ratio": 0.3382810505049217,
+      "standBase": 3.254505624606348
+    },
+    {
+      "key": "-4470:-1360",
+      "category": "broadleaf-like",
+      "height": 11.54449462890625,
+      "ratio": 0.3873021320600425,
+      "standBase": 4.4712073833311
+    },
+    {
+      "key": "-4469:-1360",
+      "category": "broadleaf-like",
+      "height": 11.06941032409668,
+      "ratio": 0.4043082366741597,
+      "standBase": 4.475453769158268
+    },
+    {
+      "key": "-4468:-1360",
+      "category": "conifer-like",
+      "height": 10.541248321533203,
+      "ratio": 0.3625276648275628,
+      "standBase": 3.8214941383728984
+    },
+    {
+      "key": "-4467:-1360",
+      "category": "broadleaf-like",
+      "height": 8.340861320495605,
+      "ratio": 0.35835007622261505,
+      "standBase": 2.988948289961862
+    },
+    {
+      "key": "-4466:-1360",
+      "category": "broadleaf-like",
+      "height": 9.647614479064941,
+      "ratio": 0.3598518221681317,
+      "standBase": 3.47171164986717
+    },
+    {
+      "key": "-4465:-1360",
+      "category": "broadleaf-like",
+      "height": 9.555269241333008,
+      "ratio": 0.3391955382200411,
+      "standBase": 3.2411046931513536
+    },
+    {
+      "key": "-4474:-1359",
+      "category": "broadleaf-like",
+      "height": 9.614212036132812,
+      "ratio": 0.3419546579049097,
+      "standBase": 3.2876245878410613
+    },
+    {
+      "key": "-4473:-1359",
+      "category": "broadleaf-like",
+      "height": 7.3319878578186035,
+      "ratio": 0.2858865944615365,
+      "standBase": 2.096117039305097
+    },
+    {
+      "key": "-4472:-1359",
+      "category": "broadleaf-like",
+      "height": 8.598077774047852,
+      "ratio": 0.2964417819316528,
+      "standBase": 2.548829496525684
+    },
+    {
+      "key": "-4471:-1359",
+      "category": "conifer-like",
+      "height": 7.907406330108643,
+      "ratio": 0.31342302654202925,
+      "standBase": 2.478363224080251
+    },
+    {
+      "key": "-4470:-1359",
+      "category": "broadleaf-like",
+      "height": 10.47910213470459,
+      "ratio": 0.3973374077861579,
+      "standBase": 4.163739278129915
+    },
+    {
+      "key": "-4469:-1359",
+      "category": "conifer-like",
+      "height": 11.744989395141602,
+      "ratio": 0.38470816712098355,
+      "standBase": 4.518393343060315
+    },
+    {
+      "key": "-4468:-1359",
+      "category": "broadleaf-like",
+      "height": 10.014542579650879,
+      "ratio": 0.3562825245239005,
+      "standBase": 3.5680065122301103
+    },
+    {
+      "key": "-4467:-1359",
+      "category": "broadleaf-like",
+      "height": 8.495433807373047,
+      "ratio": 0.36004258365970276,
+      "standBase": 3.0587179373165774
+    },
+    {
+      "key": "-4466:-1359",
+      "category": "broadleaf-like",
+      "height": 8.796463012695312,
+      "ratio": 0.37467411812293916,
+      "standBase": 3.295807021882669
+    },
+    {
+      "key": "-4465:-1359",
+      "category": "conifer-like",
+      "height": 9.174489974975586,
+      "ratio": 0.33571272520119505,
+      "standBase": 3.0799930318300976
+    },
+    {
+      "key": "-4475:-1358",
+      "category": "broadleaf-like",
+      "height": 9.886162757873535,
+      "ratio": 0.3174815847022394,
+      "standBase": 3.1386746189939516
+    },
+    {
+      "key": "-4474:-1358",
+      "category": "conifer-like",
+      "height": 8.862296104431152,
+      "ratio": 0.28267907228916744,
+      "standBase": 2.505185641152501
+    },
+    {
+      "key": "-4473:-1358",
+      "category": "broadleaf-like",
+      "height": 6.544681072235107,
+      "ratio": 0.25808110891076774,
+      "standBase": 1.689058548589749
+    },
+    {
+      "key": "-4470:-1358",
+      "category": "conifer-like",
+      "height": 9.142268180847168,
+      "ratio": 0.3539428035914012,
+      "standBase": 3.2358400311135056
+    },
+    {
+      "key": "-4469:-1358",
+      "category": "broadleaf-like",
+      "height": 10.007574081420898,
+      "ratio": 0.37243884844764064,
+      "standBase": 3.7272093666388546
+    },
+    {
+      "key": "-4468:-1358",
+      "category": "broadleaf-like",
+      "height": 9.931180000305176,
+      "ratio": 0.3524140404719637,
+      "standBase": 3.4998872705619046
+    },
+    {
+      "key": "-4467:-1358",
+      "category": "broadleaf-like",
+      "height": 11.000089645385742,
+      "ratio": 0.3601927753706686,
+      "standBase": 3.9621528186976445
+    },
+    {
+      "key": "-4466:-1358",
+      "category": "broadleaf-like",
+      "height": 8.371150016784668,
+      "ratio": 0.35946343801303154,
+      "standBase": 3.0091223651562635
+    },
+    {
+      "key": "-4465:-1358",
+      "category": "conifer-like",
+      "height": 10.041708946228027,
+      "ratio": 0.3400769267027282,
+      "standBase": 3.414953517276519
+    },
+    {
+      "key": "-4464:-1360",
+      "category": "broadleaf-like",
+      "height": 10.128856658935547,
+      "ratio": 0.3889962842258958,
+      "standBase": 3.9400876037826498
+    },
+    {
+      "key": "-4463:-1360",
+      "category": "broadleaf-like",
+      "height": 11.886860847473145,
+      "ratio": 0.43263925535460146,
+      "standBase": 5.142722625554548
+    },
+    {
+      "key": "-4462:-1360",
+      "category": "broadleaf-like",
+      "height": 12.384261131286621,
+      "ratio": 0.4235099667715563,
+      "standBase": 5.244858020201473
+    },
+    {
+      "key": "-4464:-1359",
+      "category": "broadleaf-like",
+      "height": 12.134037017822266,
+      "ratio": 0.40562324649136716,
+      "standBase": 4.921847488215494
+    },
+    {
+      "key": "-4463:-1359",
+      "category": "broadleaf-like",
+      "height": 13.046880722045898,
+      "ratio": 0.4330078825596111,
+      "standBase": 5.649402195460905
+    },
+    {
+      "key": "-4462:-1359",
+      "category": "broadleaf-like",
+      "height": 11.627141952514648,
+      "ratio": 0.42902984898115104,
+      "standBase": 4.9883909559697655
+    },
+    {
+      "key": "-4464:-1358",
+      "category": "broadleaf-like",
+      "height": 9.651505470275879,
+      "ratio": 0.3850875454516845,
+      "standBase": 3.7166745514620443
+    },
+    {
+      "key": "-4463:-1358",
+      "category": "conifer-like",
+      "height": 10.849769592285156,
+      "ratio": 0.4326048873093956,
+      "standBase": 4.693663351803427
+    },
+    {
+      "key": "-4462:-1358",
+      "category": "broadleaf-like",
+      "height": 11.689676284790039,
+      "ratio": 0.4434699372680037,
+      "standBase": 5.184020008699109
+    }
+  ]
+}

@@ -52,6 +52,14 @@ draws. The two common proxy reference renders match V1 byte-for-byte.
 See the [independent visual observations](evidence/v2/OBSERVATION.md),
 [technical prelock](V2-PRELOCK.md) and [raw-image checksums](evidence/v2/native-receipt.json).
 
+### V3: use the inventory to place the living crown
+
+The [detached V3 test](v3-held/OUTCOME.md) used the actual 2020 stand
+crown-base estimates without moving the roots or increasing triangles.
+It raised lower conifer tiers visibly in the nearer view, but exposed
+thin stems and did not make the woodland more convincing. V2 remains
+the normal workbench selection; no version is mounted in the simulator.
+
 ### Reopen the study
 
 Install the locked dependencies at the repository root with `npm ci`.
