@@ -1092,6 +1092,7 @@ export class Buildings {
  /** Exact original streamed building leases. The original mesh keeps its stock place in the draw order. */
  observeEastRimOwner(){return this.observeExactOpticalOwner('q1333',3260377,9073);}
  observeHangar9Owner(){return this.observeExactOpticalOwner('q0322',1073076,15510);}
+ observeNorthCapeVisitorOwner(){return this.observeExactOpticalOwner('q2232',3842247,787);}
  private observeExactOpticalOwner(id:string,offset:number,size:number){
   const q=this.opticalOwnerObserver={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
   return ()=>{

@@ -27,6 +27,7 @@ export class UI {
  private riverState='';
  private lakeState='';
  private localSceneryState='';
+ private localSceneryExtra='';
  constructor(t:Terrain,input:Input,private actions:{start:(i:number,trustedBegin?:boolean)=>void;resume:()=>void;view:()=>void;sound:()=>void;pause:()=>void;restart:()=>void;engineState:()=>{out:boolean;airborne:boolean};practiceFailure:(out:boolean)=>void;chooseDeparture?:(i:number)=>void;modeChanged?:(from:Mode,to:Mode)=>void;},private readonly sites:readonly Site[]=SITES,
   private readonly scenerySource:{search:string;url:string;landmarkURL?:string;reloadFallback?:Readonly<Record<string,string>>}
     ={search:location.search,url:location.href}) {
@@ -186,8 +187,9 @@ export class UI {
  }
  /** This status never requests scenery; only an explicitly scoped caller may show it. */
  isLocalSceneryReady(label:string){return this.mode==='dispatch'&&this.localSceneryState===label+'|ready'&&!$('local-scenery').hidden;}
- setLocalScenery(label:string,state:'waiting'|'ready'|'stock'|'other',terrainContact=false){
-  const key=label+'|'+state;if(this.localSceneryState===key)return;this.localSceneryState=key;
+ setLocalScenery(label:string,state:'waiting'|'ready'|'stock'|'other',terrainContact=false,extra=''){
+  const key=label+'|'+state;if(this.localSceneryState===key&&this.localSceneryExtra===extra)return;
+  this.localSceneryState=key;this.localSceneryExtra=extra;
   const note=$('local-scenery');note.hidden=state==='other';
   if(terrainContact){note.textContent=state==='ready'?label+': historical terrain and aircraft ground contact ready.':
    state==='waiting'?'Checking the surveyed ground. Begin now to keep the original terrain and contact.':
@@ -195,6 +197,7 @@ export class UI {
   note.textContent=state==='ready'?label+' preview ready.':state==='waiting'?
    'Checking '+label+'. You can begin now with the original appearance.':
    state==='stock'?'This flight will use the original appearance.':'';
+  if(extra&&state!=='other')note.textContent+=' '+extra;
  }
  departure(i:number){this.siteNow=this.selected=i;this.showSite();this.set('flight');}
  setCamera(v:string){this.camera=v;$('telemetry').classList.toggle('cockpit-telemetry',v==='Cockpit');$('view').innerHTML=v+' <kbd>V</kbd>';}

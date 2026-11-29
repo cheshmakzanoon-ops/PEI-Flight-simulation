@@ -1,0 +1,356 @@
+{
+  "healthy": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "ready",
+        "profile": "lon-scale-plus-one-ULP",
+        "shown": true,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "northcape-light-low",
+      "x": -60928.79277196151,
+      "z": -61906.99835148476,
+      "light": {
+        "phase": "active",
+        "mounted": true,
+        "y": 5.209488561540124,
+        "solidDraws": 1,
+        "paneDraws": 1,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "active",
+        "profile": "lon-scale-plus-one-ULP",
+        "shown": false,
+        "draw": {
+          "substitutions": 1,
+          "matches": 1,
+          "condition": "ready"
+        }
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "roofModuleRequests": [
+      "/assets/visitor-steel-C8uiXCzM.js"
+    ],
+    "errors": []
+  },
+  "stock": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": null,
+      "cue": "North Cape lighthouse preview ready."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "northcape-light-low",
+      "x": -60768.348052231726,
+      "z": -61908.11835148464,
+      "light": {
+        "phase": "active",
+        "mounted": true,
+        "y": 5.209488561540124,
+        "solidDraws": 1,
+        "paneDraws": 1,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": null,
+      "cue": "North Cape lighthouse preview ready."
+    },
+    "roofModuleRequests": [],
+    "errors": []
+  },
+  "unsupported": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "idle",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. The visitor centre will keep its original roof finish."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "northcape-light-low",
+      "x": -60767.7910846595,
+      "z": -61908.12224037353,
+      "light": {
+        "phase": "active",
+        "mounted": true,
+        "y": 5.209488561540124,
+        "solidDraws": 1,
+        "paneDraws": 1,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "held",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. The visitor centre will keep its original roof finish."
+    },
+    "roofModuleRequests": [],
+    "errors": []
+  },
+  "early": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "preparing",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Checking the visitor centre roof finish."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "northcape-light-low",
+      "x": -60771.13290358201,
+      "z": -61908.0989070402,
+      "light": {
+        "phase": "active",
+        "mounted": true,
+        "y": 5.209488561540124,
+        "solidDraws": 1,
+        "paneDraws": 1,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "held",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Checking the visitor centre roof finish."
+    },
+    "roofModuleRequests": [
+      "/assets/visitor-steel-C8uiXCzM.js"
+    ],
+    "errors": []
+  },
+  "resize": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "ready",
+        "profile": "lon-scale-plus-one-ULP",
+        "shown": true,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "northcape-light-low",
+      "x": -61021.86135613939,
+      "z": -61906.34890704039,
+      "light": {
+        "phase": "active",
+        "mounted": true,
+        "y": 5.209488561540124,
+        "solidDraws": 1,
+        "paneDraws": 1,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "held",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "roofModuleRequests": [
+      "/assets/visitor-steel-C8uiXCzM.js"
+    ],
+    "errors": []
+  },
+  "foreign": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "ready",
+        "profile": "lon-scale-plus-one-ULP",
+        "shown": true,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "cavendish",
+      "x": -17108.057103031766,
+      "z": 1447.0344705593627,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "held",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": ""
+    },
+    "roofModuleRequests": [
+      "/assets/visitor-steel-C8uiXCzM.js"
+    ],
+    "errors": []
+  },
+  "foreignAtlas": {
+    "first": {
+      "mode": "dispatch",
+      "site": "northcape-light-low",
+      "x": -60641.941248259536,
+      "z": -61909.001129262324,
+      "light": {
+        "phase": "ready",
+        "mounted": false,
+        "y": 5.209488561540124,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": 83.83196226951168,
+        "exactSeatAvailable": true,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "ready",
+        "profile": "lon-scale-plus-one-ULP",
+        "shown": true,
+        "draw": null
+      },
+      "cue": "North Cape lighthouse preview ready. Visitor centre roof finish ready."
+    },
+    "last": {
+      "mode": "flight",
+      "site": "cavendish",
+      "x": -17101.585273217115,
+      "z": 1448.2901051898543,
+      "light": {
+        "phase": "idle",
+        "mounted": false,
+        "y": null,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": null,
+        "exactSeatAvailable": false,
+        "authorityReady": true
+      },
+      "roof": {
+        "phase": "held",
+        "profile": null,
+        "shown": false,
+        "draw": null
+      },
+      "cue": ""
+    },
+    "roofModuleRequests": [
+      "/assets/visitor-steel-C8uiXCzM.js"
+    ],
+    "errors": []
+  }
+}

@@ -36,6 +36,8 @@ import {QUEENS_DISPATCH_STAND,queensDispatchStandProfile} from './render/queens-
 import {standardDispatchWoodlandRequested} from './app/scenery-profile.ts';
 import {verifiedPrinceOverview} from './render/prince-grassland/source.ts';
 import {northCapeStandOption} from './app/north-cape-stand-option.ts';
+import {northCapeVisitorOption} from './app/north-cape-visitor-option.ts';
+import {supportedVisitorViewport} from './render/north-cape-visitor-steel/viewport.ts';
 import type {NorthCapeStandReview} from './render/north-cape-stand/review.ts';
 import {olearyLinkPrograms} from './render/oleary-railway/program-gate.ts';
 import {olearyIndustrialDry} from './render/oleary-railway/industrial-seat.ts';
@@ -175,7 +177,8 @@ import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
- const originalSearch=location.search,basinCoastOption=basinStandardCoastOption(originalSearch);
+ const originalSearch=location.search,capeVisitorOption=northCapeVisitorOption(originalSearch),
+  basinCoastOption=basinStandardCoastOption(capeVisitorOption.peerSearch);
  const tryonSearch=withoutNorthCapeLightStock(basinCoastOption.peerSearch),seatQuery=new URLSearchParams(tryonSearch);
  const seatStock=seatQuery.has(CAPE_TRYON_SKY_SEAT_STOCK),peerSearch=withoutCapeTryonSkySeatStock(tryonSearch);
  const forestAir=georgetownAirOption(peerSearch),forestBase=forestAir.requested?forestAir.stockSearch:peerSearch;
@@ -193,7 +196,7 @@ async function run(){
  const hangar9Asked=hangar9Consent(peerSearch);
  const standardSearch=hangar9StockSearch(railShingleStockSearch(eastRimStockSearch(withoutBasinCanneryToken(withoutNorthCapeLightTokens(eastWallOption.stockSearch)))));
  const standardURL=new URL(location.href),landmarkURL=new URL(location.href);
- if(basinCoastOption.selected)landmarkURL.search=basinCoastOption.peerSearch;
+ if(basinCoastOption.selected||capeVisitorOption.requested)landmarkURL.search=basinCoastOption.peerSearch;
  if(standardSearch!==location.search)standardURL.search=standardSearch;
  if(roofToneVeto)standardURL.searchParams.set(NEW_GLASGOW_ROOF_STOCK,'');
  if(seatStock)standardURL.searchParams.set(CAPE_TRYON_SKY_SEAT_STOCK,'');
@@ -718,12 +721,54 @@ async function run(){
  };
  const capeLightSupported=(expected=capeNative)=>view===0&&capeLightRaster(expected)&&!!mainland&&
   roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&buildings?.sourceAtlasSha256===CANOPY_FENCE.pins.buildings;
+ type VisitorModule=typeof import('./render/north-cape-visitor-steel/visitor-steel.ts');
+ type VisitorSteel=NonNullable<Awaited<ReturnType<VisitorModule['prepareNorthCapeVisitorSteel']>>>;
+ let visitorRead:ReturnType<Buildings['observeNorthCapeVisitorOwner']>|undefined,visitorSteel:VisitorSteel|undefined;
+ let visitorAbort:AbortController|undefined,visitorLinked:(()=>boolean)|undefined;
+ let visitorPhase:'idle'|'preparing'|'ready'|'active'|'held'='idle',visitorShown=false;
+ let visitorDraw:ReturnType<VisitorSteel['draw']>|undefined;
+ const resetVisitor=(hold=false)=>{
+  visitorAbort?.abort();visitorAbort=undefined;visitorSteel?.dispose();visitorSteel=undefined;
+  visitorLinked=undefined;visitorDraw=undefined;visitorShown=false;visitorPhase=hold?'held':'idle';
+ };
+ const visitorPixels=()=>supportedVisitorViewport(capeGL.drawingBufferWidth,capeGL.drawingBufferHeight,renderer.getPixelRatio(),camera.aspect);
+ const visitorReady=()=>!!visitorSteel?.current()&&visitorLinked?.()===true&&visitorPixels();
+ const requestVisitor=()=>{
+  if(!capeVisitorOption.requested||visitorPhase!=='idle'||!visitorPixels()||!capeLightSupported()||!capeLightDispatch())return;
+  const owner=visitorRead?.(),atlas=buildings?.sourceAtlasSha256;if(!owner||!atlas)return;
+  const control=visitorAbort=new AbortController();
+  visitorPhase='preparing';
+  const current=()=>visitorAbort===control&&!control.signal.aborted&&owner.current();
+  void (async()=>{
+   const m=await import('./render/north-cape-visitor-steel/visitor-steel.ts');
+   if(!current()||!capeLightDispatch())return;
+   const finish=await m.prepareNorthCapeVisitorSteel({...owner,atlas,scene,enabled:true,tile:'q2232',offset:3842247,rows:16,signal:control.signal});
+   if(!finish)return;
+   if(!current()||!capeLightDispatch()){finish.dispose();return;}
+   visitorSteel=finish;
+   const probe=finish.makeLinkProbe();if(!probe)return;
+   const clone=new THREE.Mesh(owner.mesh.geometry,finish.stock);clone.position.copy(owner.mesh.position);probe.add(clone);
+   const linked=await olearyLinkPrograms(renderer,camera,scene,2,false,6300)(probe,control.signal);
+   if(!linked||!current()||!capeLightDispatch()||!capeLightSupported()||!visitorPixels()||!finish.current())return;
+   visitorLinked=linked;visitorPhase='ready';
+  })().catch(()=>{}).finally(()=>{if(visitorAbort===control&&visitorPhase==='preparing')resetVisitor(true);});
+ };
+ const paintCapeWorld=()=>{
+  const paint=()=>renderer.render(scene,camera);
+  if(visitorPhase==='active'&&visitorSteel){
+   // The outer lighthouse can refuse its own inputs between update and
+   // this callback. It must not fall through to a roof-only candidate.
+   if(capeLightPreview?.phase!=='active'){resetVisitor(true);paint();return;}
+   visitorDraw=visitorSteel.draw({ready:visitorReady,mode:'coat',route:SITES[activeSite].id,chase:view===0,renderer,scene,camera},paint);
+   if(visitorDraw.condition==='delegate-replaced'||visitorDraw.condition==='duplicate-after-submit')resetVisitor(true);
+  }else paint();
+ };
  const clearCapeLightDispatch=()=>{
   capeLightEpoch++;capeLightLoading=false;capeLightReadyDisplayed=false;
-  capeLightPreview?.freshDispatch();
+  capeLightPreview?.freshDispatch();resetVisitor();
   if(capeLightLabel){ui.setLocalScenery(NORTH_CAPE_LIGHT_LABEL,'other');capeLightLabel=false;}
  };
- const stopCapeLight=()=>{capeLightEpoch++;capeLightReadyDisplayed=false;capeLightPreview?.dispose();};
+ const stopCapeLight=()=>{capeLightEpoch++;capeLightReadyDisplayed=false;capeLightPreview?.dispose();resetVisitor(true);};
  const requestCapeLight=()=>{
   if(!lightOption.visible||!capeLightDispatch()||!capeLightSupported()||capeLightPreview||capeLightLoading||capeLightUnavailable)return;
   const epoch=capeLightEpoch;capeLightLoading=true;
@@ -871,6 +916,10 @@ async function run(){
     ui.isLocalSceneryReady(NORTH_CAPE_LIGHT_LABEL);
    capeLightEpoch++;capeLightLoading=false;capeLightReadyDisplayed=false;
    capeLightPreview?.begin(wanted,seen,wanted&&capeLightSupported());
+   if(capeVisitorOption.requested){
+    if(wanted&&seen&&capeLightPreview?.phase==='active'&&visitorShown&&visitorPhase==='ready'&&visitorReady())visitorPhase='active';
+    else resetVisitor(true);
+   }
   }
   eastWallPreview?.begin(SITES[i]?.id??'',ui.mode==='dispatch'&&i===activeSite&&i===ui.selected,eastWallRenderer());
   forestStream.clearDispatchHeightRecovery();
@@ -1190,6 +1239,7 @@ async function run(){
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
+  if(capeVisitorOption.requested)visitorRead=v.observeNorthCapeVisitorOwner();
   if(hangar9Apron){
    const read=v.observeHangar9Owner();
    hangar9Apron.setReader(read,()=>v.princeSurveyRoofActive&&v.princeRoofContactActive);
@@ -1489,7 +1539,7 @@ async function run(){
     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
-    else if(capeLightPreview)capeLightPreview.render(renderer,camera,()=>renderer.render(scene,camera));
+    else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
     else renderer.render(scene,camera);
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
@@ -2062,17 +2112,21 @@ async function run(){
    SITES[activeSite].id==='cysu'&&(ui.mode==='flight'||ui.mode==='paused'||((ui.previous==='flight'||ui.previous==='paused')&&
     (ui.mode==='map'||ui.mode==='help'||ui.mode==='credits'))));
   if(dispatch&&capeLightDispatch()){
-   requestCapeLight();
+   requestCapeLight();requestVisitor();
    capeLightPreview?.dispatch(true,capeLightSupported());
    const phase=capeLightPreview?.phase;
    ui.setLocalScenery(NORTH_CAPE_LIGHT_LABEL,phase==='ready'?'ready':
-    !lightOption.visible||capeLightUnavailable||phase==='held'||!capeLightRaster()?'stock':'waiting');
+    !lightOption.visible||capeLightUnavailable||phase==='held'||!capeLightRaster()?'stock':'waiting',false,
+    !capeVisitorOption.requested?'':visitorPhase==='ready'&&visitorReady()?'Visitor centre roof finish ready.':
+     !visitorPixels()||visitorPhase==='held'?'The visitor centre will keep its original roof finish.':'Checking the visitor centre roof finish.');
    capeLightLabel=true;
   }else if(!dispatch&&capeLightPreview){
    const retained=playing||ui.mode==='paused'||((ui.mode==='map'||ui.mode==='help'||ui.mode==='credits')&&
     (ui.previous==='flight'||ui.previous==='paused'));
    const wantsCapeDraw=retained&&capeLightRoute(activeSite)&&ui.selected===activeSite&&f.status==='flying';
    capeLightPreview.update(wantsCapeDraw,wantsCapeDraw&&capeLightPreview.phase==='active'&&capeLightSupported());
+   if(visitorPhase==='active'&&(!wantsCapeDraw||capeLightPreview.phase!=='active'||!capeLightSupported()||!visitorReady()))
+    resetVisitor(true);
   }
   if(basinBefore&&!checkBasinFrame())return;
   if(basinStop)ui.stop(basinStop);
@@ -2168,6 +2222,9 @@ async function run(){
    mode:woodMode,measured:woodDry.usesMeasured,denied:woodDenied}});
   capeLightReadyDisplayed=!!(dispatch&&capeLightDispatch()&&capeLightPreview?.phase==='ready'&&
    ui.isLocalSceneryReady(NORTH_CAPE_LIGHT_LABEL));
+  visitorShown=capeLightReadyDisplayed&&visitorPhase==='ready'&&visitorReady();
+  if(diagnostic&&capeVisitorOption.requested)Object.assign(window,{islandAirNorthCapeVisitorSteel:{
+   phase:visitorPhase,profile:visitorSteel?.profile??null,shown:visitorShown,draw:visitorDraw??null}});
   if(diagnostic&&capeLightRoute(activeSite))Object.assign(window,{islandAirNorthCapeLightPreview:{
    ...(capeLightPreview?.state??{phase:!dispatch||!lightOption.visible||capeLightUnavailable?'held':'waiting',mounted:false,solidDraws:0,paneDraws:0}),
    authorityReady:lightOption.visible&&capeLightSupported()}});

@@ -1,0 +1,141 @@
+{
+  "revision": "187",
+  "authority": {
+    "tile": "q2232",
+    "ordinal": 2,
+    "range": [
+      3842247,
+      787
+    ],
+    "rows": 16,
+    "indexSHA": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "packSHA": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "wireSHA": "546d40a7045ce55492e065c543ce72bdac489416e2c992a52a57fddfac77c899",
+    "terrainSHA": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "recordSHA": "ffb5aadae6677eb129aa0d2ffb53307da95a977b2db56b0cbcc3b44188d2e1dc"
+  },
+  "shaders": {
+    "vertex": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "fragment": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d",
+    "defines": [],
+    "uniforms": [],
+    "fragmentBytes": 11556
+  },
+  "scope": {
+    "span": [
+      96,
+      216
+    ],
+    "wall": [
+      96,
+      180
+    ],
+    "roof": [
+      180,
+      216
+    ],
+    "vertices": 858,
+    "flats": [
+      13.526140213012695,
+      13.526140213012695
+    ],
+    "localRoofBox": [
+      711.1670532226562,
+      13.526140213012695,
+      -1601.0531005859375,
+      743.7911376953125,
+      13.526140213012695,
+      -1567.482421875
+    ],
+    "shaderShape": {
+      "position": [
+        "Float32Array",
+        3,
+        false
+      ],
+      "normal": [
+        "Float32Array",
+        3,
+        false
+      ],
+      "color": [
+        "Float32Array",
+        3,
+        false
+      ],
+      "uv": [
+        "Float32Array",
+        2,
+        false
+      ],
+      "topFlag": [
+        "Float32Array",
+        1,
+        false
+      ],
+      "facadeStyle": [
+        "Uint8Array",
+        1,
+        false
+      ]
+    }
+  },
+  "profile": {
+    "name": "lon-scale-plus-one-ULP",
+    "origin": [
+      -61823.70977507359,
+      0,
+      -60371.58458673564
+    ],
+    "centren": [
+      -61094.05391171222,
+      -61950.92156432356
+    ],
+    "sphere": [
+      -0.03839111328125,
+      11.711820006370544,
+      0,
+      1823.9902469488122
+    ],
+    "whole": {
+      "position": "86e5b07e56ec8ff2a167878be7e49fccc993cf3edffbd1d698052dcb6cb94ca5",
+      "normal": "1bd117b8db99f59071dadd2fb6da941d7d432a3be7a42199ca57fa30d312c10d",
+      "color": "8bdc41d3fe8b2b8cab17f7aeae7f00bc803555ac9cd8c3fa100a7fb7c90d8a34",
+      "uv": "b6d93618dd272ac2be0963bcea1dbc97a889860a3c6fdef779e75f466259eb31",
+      "topFlag": "fa5dc3bb9627dc2634547131bf062a63c3bfe06710043131c0e08d1bc21d6d75",
+      "facadeStyle": "cfbd7cc19b2dc0d2fd650c717efef8fc56c9b72510b4c6d8fd1fa530e1f7d05c"
+    },
+    "originalWall": {
+      "position": "b806ace9e2e619aed3dd51a5bd4ed1120326ba9bea363ce8ca4b55809d5f55db",
+      "normal": "31931245f2ca5514b988b58f9555e69980c26268b87eed52c44cc460e4680c9f",
+      "color": "a0cc0210ed4e58362d94e70db0b90344d061dfdcfc343ee7b0696f647929a349",
+      "uv": "212e015a24eb03074193b03db243668e4dfc58cc6bbbce88c4a2d4e501e70f6a",
+      "topFlag": "52a3e0804d93dc525ec3c67ef8ac5b01756ecf0513e36f3c19435e4c82cb5d29",
+      "facadeStyle": "4fea5e6a3ec5f5474a26d858bc77b6d7bd3ab864ea02d988683fdc648602b248"
+    },
+    "originalRoof": {
+      "position": "cf9070c7178e85fee13eab7ad3c51d5eb5957b80b7bea4320fd8608eec428954",
+      "normal": "7b8d9d89a01bbf31f657f2d40dca05df660a71c07b01cb97cae35d0ce3bce7cf",
+      "color": "e92e2465c4b2cf35af472540d083d730303665432076e9634a1f9add818cb071",
+      "uv": "4cf8ec60d156415db02969940df1a97d222a2bed846ba81313ea5a9b4dd25dfc",
+      "topFlag": "a7942a89cf64580e599b37094919a9f0379c99dece7f1be35fdf2ac8bc58993e",
+      "facadeStyle": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e"
+    },
+    "before": {
+      "position": "4802ca753e04a3284781f7514e63f8f4229b9d68114643a6c2269a568f22a0d5",
+      "normal": "026fef6c2dbe65c7174f41a0e45e29587af4e19acdaa6eff0f9a19f64056c02d",
+      "color": "7609049ee8cc17f99bb1d081b2c8be673df5524d05acb4151e8b8d2af3b8f96d",
+      "uv": "1e9721c6db820910e44b88384b96e01f476c18adbf92f0b8f4184159ed87b737",
+      "topFlag": "7e38c0004f6295da28642574a275522e797713c6ae335fbe34fd80ca99154070",
+      "facadeStyle": "10b2a66888c58a54b277fe2e68fb6e87150c3cd2c537b7f6a2d84559017438c7"
+    },
+    "after": {
+      "position": "4c41c07f1bdc4783cae5d1b6c5041c4f47f403d03645d46213bc175f8445f7f2",
+      "normal": "22cd57ac7b53a8b5914c3c8316037a394c437c4c0008fe81a534eb60132a5434",
+      "color": "31fdb8157eb79c3c7297165b6f302c7040ea0c6d771e1301efe4a66bb5fa14f2",
+      "uv": "6532cb9764e914e73530ba4d512fb87fc2ffa5568628f3c60ab6cdd16764456b",
+      "topFlag": "705bb723e6f8586cd28b319450c1dce697b0596f9f1f782092efc4f612a20974",
+      "facadeStyle": "e94ac27227c8a25c3f8ede219fd80ace01e7176a12111125b31ae1dcddd487ae"
+    }
+  }
+}

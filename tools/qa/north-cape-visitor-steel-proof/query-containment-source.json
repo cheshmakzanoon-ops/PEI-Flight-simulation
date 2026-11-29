@@ -1,0 +1,29 @@
+{
+  "schema": "north-cape-owner-fault-app-branch-equivalence-1",
+  "diff": [
+    {
+      "file": "src/app/north-cape-visitor-option.ts",
+      "previous": "f1b10d5def54a2770b1e866ffada880d39e7367b914d0f36b4780fc95ee15fd9",
+      "current": "9cbd0d09c072468203ee020d558f3ac5b2598f5913aa5f2e01c0dc9ed1996a90"
+    }
+  ],
+  "originalMain": "acf31c2b295863131aad50c274ed1192150a0532c05c8e4cd25c338f24459928",
+  "healthy": {
+    "requested": true,
+    "peerSearch": "?departure=northcape-light-low&diagnostics"
+  },
+  "positiveURLs": [
+    "?departure=northcape-light-low&northCapeVisitorSteel&diagnostics",
+    "?departure=northcape-light-low&diagnostics&northCapeVisitorSteel",
+    "?departure=northcape-light-low&northCapeVisitorSteel&scenery=standard"
+  ],
+  "negativePreservedPeer": [
+    "?departure=kings-sand-dunes&northCapeVisitorSteel",
+    "?departure=cavendish-dunelands-low&northCapeVisitorSteel",
+    "?departure=prince-grassland&northCapeVisitorSteel",
+    "?departure=northcape-light-low&northCapeVisitorSteel=1",
+    "?departure=northcape-light-low&northCapeVisitorSteel=",
+    "?departure=northcape-light-low&northCapeVisitorSteel&northCapeVisitorSteel"
+  ],
+  "limitations": "CPU strict query-only equivalence on declared positive literal URLs and byte identity of all other compiled source. Native fixture is separately from earlier parse bytes; not latest bundled-byte optical comparison."
+}

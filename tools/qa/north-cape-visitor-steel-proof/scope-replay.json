@@ -1,0 +1,644 @@
+{
+  "cases": {
+    "native-envelope-1080x700-1": {
+      "rawPhaseSHA256": "1248eabdb9bb18e9f8c020ffa4d6a687ca41073c49a6c4af76bb055df504e423",
+      "windows": {
+        "286": {
+          "d": 286.85851524572035,
+          "viewport": [
+            1080,
+            700,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 2129,
+            "strong": 2129,
+            "pureRoofStrong": 1981,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 2129,
+            "roofPure": 1981,
+            "wallAny": 4342,
+            "wallPure": 4130,
+            "solid": 905,
+            "glazing": 46,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "345": {
+          "d": 348.16015998484494,
+          "viewport": [
+            1080,
+            700,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 6718,
+            "strong": 6718,
+            "pureRoofStrong": 6456,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 6718,
+            "roofPure": 6456,
+            "wallAny": 9383,
+            "wallPure": 9030,
+            "solid": 1563,
+            "glazing": 79,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "610": {
+          "d": 610.7423544330555,
+          "viewport": [
+            1080,
+            700,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 0,
+            "strong": 0,
+            "pureRoofStrong": 0,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 0,
+            "roofPure": 0,
+            "wallAny": 0,
+            "wallPure": 0,
+            "solid": 0,
+            "glazing": 0,
+            "swapped": 0,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 0,
+            "matches": 0,
+            "condition": "stock"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        }
+      }
+    },
+    "native-envelope-1184x720-1.5": {
+      "rawPhaseSHA256": "8c879b1cd14b4eda6ad0ae51549fc7bef8f903826cc94a9f6a67ae8c34f2eb7e",
+      "windows": {
+        "286": {
+          "d": 287.4157576556312,
+          "viewport": [
+            1776,
+            1080,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 5097,
+            "strong": 5097,
+            "pureRoofStrong": 4853,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 5097,
+            "roofPure": 4853,
+            "wallAny": 10311,
+            "wallPure": 9992,
+            "solid": 2132,
+            "glazing": 105,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "345": {
+          "d": 348.16015998484494,
+          "viewport": [
+            1776,
+            1080,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 15951,
+            "strong": 15951,
+            "pureRoofStrong": 15546,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 15951,
+            "roofPure": 15546,
+            "wallAny": 22170,
+            "wallPure": 21635,
+            "solid": 3665,
+            "glazing": 178,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "610": {
+          "d": 611.8576533630552,
+          "viewport": [
+            1776,
+            1080,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 0,
+            "strong": 0,
+            "pureRoofStrong": 0,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 0,
+            "roofPure": 0,
+            "wallAny": 0,
+            "wallPure": 0,
+            "solid": 0,
+            "glazing": 0,
+            "swapped": 0,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 0,
+            "matches": 0,
+            "condition": "stock"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        }
+      }
+    },
+    "native-envelope-1280x800-1.5": {
+      "rawPhaseSHA256": "8a18e34cbb20fcbf8a96c30e2b51f3bb8bd963f90a9323f5fd6be939e8c8718e",
+      "windows": {
+        "286": {
+          "d": 286.85851524572035,
+          "viewport": [
+            1920,
+            1200,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 6229,
+            "strong": 6229,
+            "pureRoofStrong": 5964,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 6229,
+            "roofPure": 5964,
+            "wallAny": 12635,
+            "wallPure": 12265,
+            "solid": 2596,
+            "glazing": 129,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "345": {
+          "d": 347.0454970548943,
+          "viewport": [
+            1920,
+            1200,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 19112,
+            "strong": 19112,
+            "pureRoofStrong": 18672,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 19112,
+            "roofPure": 18672,
+            "wallAny": 26810,
+            "wallPure": 26222,
+            "solid": 4448,
+            "glazing": 211,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "610": {
+          "d": 612.415303676953,
+          "viewport": [
+            1920,
+            1200,
+            1.5
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 0,
+            "strong": 0,
+            "pureRoofStrong": 0,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 0,
+            "roofPure": 0,
+            "wallAny": 0,
+            "wallPure": 0,
+            "solid": 0,
+            "glazing": 0,
+            "swapped": 0,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 0,
+            "matches": 0,
+            "condition": "stock"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        }
+      }
+    },
+    "native-envelope-1366x768-1": {
+      "rawPhaseSHA256": "1bb41aaa1393619780bdd885dd24909d3c351392a4eaa34bc7a885c06a8851f2",
+      "windows": {
+        "286": {
+          "d": 289.0874899864936,
+          "viewport": [
+            1366,
+            768,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 2666,
+            "strong": 2666,
+            "pureRoofStrong": 2485,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 2666,
+            "roofPure": 2485,
+            "wallAny": 5343,
+            "wallPure": 5116,
+            "solid": 1110,
+            "glazing": 56,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "345": {
+          "d": 349.83216030478087,
+          "viewport": [
+            1366,
+            768,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 8400,
+            "strong": 8400,
+            "pureRoofStrong": 8104,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 8400,
+            "roofPure": 8104,
+            "wallAny": 11563,
+            "wallPure": 11174,
+            "solid": 1911,
+            "glazing": 98,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "610": {
+          "d": 614.645910582596,
+          "viewport": [
+            1366,
+            768,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 0,
+            "strong": 0,
+            "pureRoofStrong": 0,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 0,
+            "roofPure": 0,
+            "wallAny": 0,
+            "wallPure": 0,
+            "solid": 0,
+            "glazing": 0,
+            "swapped": 0,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 0,
+            "matches": 0,
+            "condition": "stock"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        }
+      }
+    },
+    "native-envelope-960x550-1": {
+      "rawPhaseSHA256": "929cdfc084964c316338146272edf17ee3e47798fadd2827de3a85738c9d571c",
+      "windows": {
+        "286": {
+          "d": 288.5302450265672,
+          "viewport": [
+            960,
+            550,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 1365,
+            "strong": 1365,
+            "pureRoofStrong": 1247,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 1365,
+            "roofPure": 1247,
+            "wallAny": 2762,
+            "wallPure": 2590,
+            "solid": 573,
+            "glazing": 30,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "345": {
+          "d": 346.4881667765697,
+          "viewport": [
+            960,
+            550,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 4006,
+            "strong": 4006,
+            "pureRoofStrong": 3817,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 4006,
+            "roofPure": 3817,
+            "wallAny": 5681,
+            "wallPure": 5423,
+            "solid": 958,
+            "glazing": 54,
+            "swapped": 1,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 1,
+            "matches": 1,
+            "condition": "ready"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        },
+        "610": {
+          "d": 612.9729545562519,
+          "viewport": [
+            960,
+            550,
+            1
+          ],
+          "coverage": 4,
+          "err": 0,
+          "score": {
+            "changed": 0,
+            "strong": 0,
+            "pureRoofStrong": 0,
+            "outsideRoof": 0,
+            "pureWallsChanged": 0,
+            "lightChanged": 0,
+            "roofAny": 0,
+            "roofPure": 0,
+            "wallAny": 0,
+            "wallPure": 0,
+            "solid": 0,
+            "glazing": 0,
+            "swapped": 0,
+            "holds": {
+              "actual": true,
+              "repeat": true,
+              "zero": true,
+              "stockRestore": true,
+              "finalRestore": true,
+              "equalAlpha": true,
+              "exactDrawOrderAndPeers": true,
+              "stats": true
+            }
+          },
+          "visitorDraw": {
+            "substitutions": 0,
+            "matches": 0,
+            "condition": "stock"
+          },
+          "visitorProfile": "lon-scale-plus-one-ULP"
+        }
+      }
+    }
+  }
+}
