@@ -1,3 +1,4 @@
+import {VICTORIA_LIGHT_SITE,victoriaAtlas,victoriaMuseum,victoriaStandard} from './render/victoria-light/mount.ts';
 import {woodDryGradeOption} from './app/wood-dry-grade-option.ts';
 import {tignishRoofRequested} from './render/tignish-neighbour-roofs.ts';
 import {HANGAR9_ROUTE,hangar9Consent,hangar9StockSearch} from './app/hangar9-preview-option.ts';
@@ -334,8 +335,10 @@ async function run(){
  const capeLightAtlas=!!capeLightModule&&lightOption.route&&
   northCapeAtlas({...terrain.spec,sha:terrainSha},cover)&&
   await verifyDecodedCover(cover).catch(()=>undefined)===NORTH_CAPE_COVER_DECODED_SHA;
+ const useVictoria=victoriaStandard(options)&&victoriaAtlas({terrain,cover},terrainSha,await verifyDecodedCover(cover));
  if(capeLightAtlas&&capeLightModule)SITES.push(capeLightModule.NORTH_CAPE_LIGHT_PREVIEW);
  SITES.push(NEW_GLASGOW_FIELD_EDGE_DEPARTURE,NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, CAPITAL_NORTH_ROOFS_DEPARTURE);
+ if(useVictoria)SITES.push(VICTORIA_LIGHT_SITE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -538,6 +541,7 @@ async function run(){
  }
  if(basilicaExterior==='stock')addBasilica(scene,terrain);
  addLighthouseScenery(scene,terrain);
+ const victoria=useVictoria?victoriaMuseum(scene,world,()=>import('./render/victoria-light/exterior.ts').then(m=>m.buildVictoriaExterior)):undefined;
  const spinnakers=spinnakersJob?.then(pack=>{
   if(!pack)return;
   const seat=spinnakersDeckSurface(pack),deck=buildSpinnakersDeck(pack,cover,terrain,seat);
@@ -932,6 +936,7 @@ async function run(){
   if(olearyCompoundRoofsRequested(options)&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4)
    v.enableOlearyCompoundRoofs();
   if(schoolFinishRequested)v.enableGeorgetownSchoolWalls(olearyLinkPrograms(renderer,camera,scene,1,false,7400));
+  if(useVictoria)v.enableVictoriaVacancy();
   if(tignishRoofRequested(options)){v.enableTignishRoof();v.enableCapitalSourceRoof();}
   if(foundersWestRequested(options)){
    const [x,z]=FOUNDERS_WEST.xz;
@@ -1459,6 +1464,7 @@ async function run(){
   }
   snap=false;camera.up.copy(up);camera.lookAt(aim);camera.updateMatrixWorld();
   groundY.copy(aircraft.root.position);world.update(camera.position,time);
+  victoria?.update(camera.position,(ui.mode==='flight'||ui.mode==='paused')&&buildings?.victoriaVacancyReady===true);
   for(const fields of routeFields){
    const selected=SITES[activeSite]?.id===fields.route.id&&ui.mode!=='crash'&&
     !(ui.mode!=='flight'&&ui.mode!=='paused'&&ui.mode!=='dispatch'&&ui.previous==='crash');

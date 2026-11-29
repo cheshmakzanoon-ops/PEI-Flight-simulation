@@ -1096,6 +1096,12 @@ export class Buildings {
   const o=this.chunkObserver={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
   return ()=>o.mesh&&o.mesh.parent===this.scene&&o.mesh.visible&&this.meshes.get(id)===o.mesh&&this.wanted.has(id)?o.content:undefined;
  }
+ private victoriaVacancyWatch=false;
+ enableVictoriaVacancy(){this.victoriaVacancyWatch=true;}
+ get victoriaVacancyReady(){
+  const m=this.meshes.get('q01322');
+  return !!m&&m.parent===this.scene&&m.visible&&this.wanted.has('q01322')&&m.userData.victoriaVacancy===true;
+ }
  get sourceAtlasSha256(){return this.atlasHash;}
  diagnostics(){
   let failed=0;
@@ -1111,6 +1117,8 @@ export class Buildings {
    const pinned=spec??barnSpec;
    const candidate=pinned&&this.atlasHash===pinned.pack&&tile.offset===pinned.offset&&
     tile.bytes===pinned.bytes&&!!globalThis.crypto?.subtle;
+   const vicVacant=this.victoriaVacancyWatch&&this.atlasHash==='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'&&
+    tile.id==='q01322'&&tile.count===470&&tile.offset===55165&&tile.bytes===21721&&!!globalThis.crypto?.subtle;
    const rusticoCandidate=this.rusticoRoof&&tile.id===RUSTICO_MASSING_TILE&&!!globalThis.crypto?.subtle;
    const capitalCandidate=this.capitalSourceRoof&&signedRoofTile(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const tignishCandidate=this.tignishRoof&&tignishTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
@@ -1154,7 +1162,7 @@ export class Buildings {
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(candidate||capitalCandidate||tignishCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(vicVacant||candidate||capitalCandidate||tignishCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
@@ -1179,7 +1187,7 @@ export class Buildings {
     if(tryStation&&railOwnerAllows(features))stationBytes=raw;
     if(tryStDavids&&stDavidsOwnerAllows(features))stDavidsBytes=raw;
     // Bounded appearances share a single digest of the already-read chunk.
-    if(capitalCandidate||tignishCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
+    if(vicVacant||capitalCandidate||tignishCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
      const digest=await crypto.subtle.digest('SHA-256',raw);
      massingChunk=Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
     }catch{/** A crypto failure is stock geometry, not a missing streamed tile. */}
@@ -1206,6 +1214,8 @@ export class Buildings {
    const trackWharf=!!this.standardWharf&&downtownVerified&&downtown?.id===SPINNAKERS_TILE&&downtown.sha256===SPINNAKERS_SHELLS.recordBytesHash&&
     matchesSpinnakersShells(this.atlasHash,tile.id,features);
    const mesh=this.generate(features,tile,!!wharf,church||nativeChurch?CHURCH.ordinal:ownerBytes?spec?.ordinal:stationBytes?RAIL.ordinal:stDavidsBytes?ST_DAVID.ordinal:eastBytes?SOURIS_EAST.ordinal:primBytes?POINT_PRIM.ordinal:seacowBytes?SEACOW.ordinal:knightBytes?KNIGHT_SEAT.ordinal:dalvayBytes?DALVAY.ordinal:olearyBytes&&(!olearyStudy||olearyStudy.station)?OLEARY.ordinal:undefined,!!barnBytes,massingChunk,downtownVerified,trackWharf,!!olearyStudy||!!standardIndustrial,!!olearyStudy?.warehouse);
+   if(vicVacant&&massingChunk==='fb1dcda7c3fb09cb548e6418db7556023105bd966b11748b2909df48734c7a7e'&&features.length===470)
+    mesh.userData.victoriaVacancy=true;
    if(tapped&&observer){observer.content=observed;observer.mesh=mesh;}
    if(rimTap&&rim){rim.content=observed;rim.mesh=mesh;}
    if(eastVillageTap&&eye){eye.content=observed;eye.mesh=mesh;}

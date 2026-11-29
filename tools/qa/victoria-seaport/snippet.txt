@@ -1,0 +1,25 @@
+  (window as any).__victoriaReady=()=>({profile:useVictoria,state:victoria?.state,vacancy:buildings?.victoriaVacancyReady,active:ui.mode,site:SITES[activeSite]?.id,
+    interested:(world as any).rollingCanopyOwner([-22173.05,31770.93,-22165.31,31778.67])?.key,
+    stock:world.visualGroundHeight(-22169.18,31774.80),x:f.x,z:f.z,eye:camera.position.toArray()});
+  (window as any).__victoriaFrame=()=>{
+   const root=victoria?.object;
+   if(ui.mode!=='flight'||!root||root.parent!==scene)throw Error('actual tower not in ordinary flight');
+   const mask=new THREE.MeshBasicMaterial({color:0xff00ff,toneMapped:false});const green=new THREE.MeshBasicMaterial({color:0x00ff00,toneMapped:false}),native=renderer.renderBufferDirect,frames:any={};
+   const order=root.children[0] as THREE.Mesh;const ch=root.children.slice(0,2);
+   const draw=(key:string,mode:string)=>{
+    const queue:string[]=[],actual:any[]=[];
+    renderer.renderBufferDirect=function(...a){const [cam,sc,g,m,o]=a;
+     if(cam!==camera||sc!==scene)throw Error('guard against alternate scene');queue.push(o.uuid+':'+m.uuid+':'+g.uuid);
+     if(ch.includes(o)){
+      if((o as THREE.Mesh).geometry!==g||(o as THREE.Mesh).material!==m)throw Error('unexpected real owner');actual.push({name:o.name,triangles:g.attributes.position.count/3,visible:o.visible,registeredGeometry:g.uuid,material:m.uuid});
+      if(mode==='stock')return;if(mode==='mask')a[3]=mask;if(mode==='green')a[3]=green;
+     }return native.apply(this,a);
+    };
+    try{renderer.render(scene,camera);frames[key]={image:renderer.domElement.toDataURL('image/png'),queue,actual,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}finally{renderer.renderBufferDirect=native;}
+   };
+   const proj=(x:number,y:number,z:number)=>{const p=new THREE.Vector3(x,y,z).applyMatrix4(root.matrixWorld).project(camera);return [(p.x+1)*.5*renderer.domElement.width,(-p.y+1)*.5*renderer.domElement.height,p.z];};
+   const hull=[];for(const x of [-2.85,2.85])for(const z of [-2.85,2.85])for(const y of [-.31,11.18])hull.push(proj(x,y,z));
+   try{draw('ordinary','ordinary');draw('stock','stock');draw('mask','mask');draw('green','green');draw('restore','ordinary');}
+   finally{renderer.renderBufferDirect=native;mask.dispose();green.dispose();}
+   return {pose:{site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,eye:camera.position.toArray(),viewMatrix:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),size:[renderer.domElement.width,renderer.domElement.height]},base:victoria?.state,hull,frames};
+  };

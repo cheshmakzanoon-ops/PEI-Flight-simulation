@@ -1,0 +1,59 @@
+{
+  "case": "victoria-seaport",
+  "poses": [
+    {
+      "pixels": 805,
+      "guard": 805,
+      "bbox": [
+        745,
+        464,
+        770,
+        508
+      ],
+      "altOfEye": 60.23403253854767,
+      "ground": 2.008754400970386,
+      "flightSeconds": 0.38888888888888895,
+      "calls": 263,
+      "sourceTriangles": 2026,
+      "cropMetered": true
+    },
+    {
+      "pixels": 1960,
+      "guard": 1960,
+      "bbox": [
+        824,
+        554,
+        864,
+        622
+      ],
+      "altOfEye": 60.595571502560965,
+      "ground": 2.008754400970386,
+      "flightSeconds": 1.544444444444441,
+      "calls": 263,
+      "sourceTriangles": 2026,
+      "cropMetered": true
+    },
+    {
+      "pixels": 139,
+      "guard": 139,
+      "bbox": [
+        972,
+        713,
+        1012,
+        720
+      ],
+      "altOfEye": 60.92702610052291,
+      "ground": 2.008754400970386,
+      "flightSeconds": 2.422222222222216,
+      "calls": 263,
+      "sourceTriangles": 2026,
+      "cropMetered": true
+    }
+  ],
+  "travelFromOpeningM": [
+    0.0,
+    61.847526076892095,
+    108.8344638809461
+  ],
+  "scope": "Single signed negative AEB location, gallery and upper cap from 2020. No present surveyed grounds or navigation."
+}
