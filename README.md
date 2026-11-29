@@ -56,6 +56,7 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | **Cape Egmont · coastal pass** | Begin offshore and fly east toward the lighthouse on [the original Prince County coast](docs/qa/cape-egmont-coastal-pass.md). This route uses the original atlas scenery. |
 | **Tignish · neighbourhood pass** | See a [LiDAR-fitted roof](docs/qa/tignish-neighbour-roof.md) north of the church. |
 | **Charlottetown · northern rooftops** | See the [measured roofline](docs/qa/charlottetown-north-roof.md) above the existing fitted façade. Low passes here and in Summerside also reveal [mapped pedestrian-crossing paint](docs/qa/mapped-crossings.md). |
+| **Charlottetown · Dalton Hall roof preview** | On a local build, open the simulator with `?departure=dalton-studio-campus`. Choose Standard and Chase, wait for Ready, then select **Begin flight**. Only the [survey-checked roof and upper joins](docs/qa/dalton-campus-roof-preview.md) change; the [Heritage Quad art study](tools/art/dalton-hall/quad/) is separate. |
 | **Elmira · passenger station** | Fly past the station’s [LiDAR-fitted hipped roof and dormer](docs/qa/elmira-station-flight.md). The lower façade is still approximate. |
 | **Charlottetown · runway 10** | Roll east along the crosswind strip to see its [paired white blocks from the 2020 survey](docs/qa/cyyg10-white-blocks.md). |
 | **Eastern Kings · turbine skyline** | Approach the eastern end of the island from the sea. Standard includes [both generations of the Eastern Kings turbines](docs/qa/east-point-phase-ii.md). |
