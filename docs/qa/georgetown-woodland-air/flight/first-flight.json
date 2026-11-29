@@ -1,0 +1,56 @@
+{
+  "cases": {
+    "plain": {
+      "controller": null,
+      "card": "Preview Georgetown distant woodland"
+    },
+    "conflict": {
+      "controller": null,
+      "card": "Preview Georgetown distant woodland"
+    },
+    "genuineDispatch": {
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0,
+        "activeRoots": 208,
+        "scans": 1
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "atlasRequests": [
+        [
+          "/art/canopy.webp",
+          200,
+          "image"
+        ],
+        [
+          "/art/canopy.webp",
+          200,
+          "fetch"
+        ]
+      ]
+    },
+    "trueBegin": {
+      "phase": "ready",
+      "admitted": true,
+      "draws": 4,
+      "activeRoots": 208,
+      "scans": 2
+    },
+    "paused": {
+      "phase": "ready",
+      "admitted": true,
+      "draws": 5,
+      "activeRoots": 208,
+      "scans": 2
+    },
+    "cameraRetired": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    }
+  },
+  "userAgent": "real local Chromium, public product code without QA hooks",
+  "errors": [],
+  "pass": true
+}

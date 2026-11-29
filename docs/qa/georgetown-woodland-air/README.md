@@ -1,5 +1,7 @@
 # Georgetown woodland: restoring distance to the tree belt
 
+This was the original detached comparison. A separately tested [explicit Georgetown Chase flight option](flight/README.md) is now available; plain Standard still uses the original leaves.
+
 ![Two Georgetown views, stock on the left, matched woodland lighting on the right](ordinary-comparison.webp)
 
 Look at the woodland beyond the aircraft, not the trees nearest its wings. In the original **Georgetown harbour** Chase views, those distant leaves kept their saturated local colour while the adjoining ground softened into the air. This rendering study gives the leaves the same small, distance-dependent contribution from the sky already used by the terrain. The near trees remain untouched. Both panels show original pixels at 1:1 scale; no exposure change or contrast enhancement was used.

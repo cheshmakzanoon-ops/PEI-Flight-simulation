@@ -1,0 +1,161 @@
+{
+  "scope": "Actual uninstrumented product. The cold case delays only the separate same-origin verification fetch after it gets a native Response. The original IMG and uploaded atlas stay untouched. No weather/physics mutation.",
+  "cases": {
+    "cardOpenedRealOption": {
+      "mode": "dispatch",
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0,
+        "activeRoots": 208,
+        "scans": 1
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "readyShown": true,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "cardClosedRestoredPlainURL": {
+      "mode": "dispatch",
+      "state": null,
+      "note": "",
+      "readyShown": false,
+      "flight": "0",
+      "option": "?diagnostics&departure=georgetown-low"
+    },
+    "syntheticBeginUsesStock": {
+      "mode": "flight",
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "sameDepartureAfterFreshReady": {
+      "mode": "flight",
+      "state": {
+        "phase": "ready",
+        "admitted": true,
+        "draws": 3,
+        "activeRoots": 256,
+        "scans": 1
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "actualFlightAtlasClosesLease": {
+      "mode": "map",
+      "state": {
+        "phase": "other",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "closingAtlasCannotLateArm": {
+      "mode": "flight",
+      "state": {
+        "phase": "other",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "helpCloseNoLateArm": {
+      "mode": "flight",
+      "state": {
+        "phase": "other",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "resizeRetiresRealFlight": {
+      "mode": "flight",
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "restoreViewportCannotArmCurrentFlight": {
+      "mode": "flight",
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "Georgetown woodland airlight preview ready.",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "unsupportedDispatchExplicitStock": {
+      "mode": "dispatch",
+      "state": {
+        "phase": "stock",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "This flight will use the original appearance.",
+      "readyShown": true,
+      "flight": "101",
+      "option": "?diagnostics&departure=georgetown-low&georgetownWoodlandAir=1"
+    },
+    "coldActualWaiting": {
+      "mode": "dispatch",
+      "state": {
+        "phase": "waiting",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "Checking Georgetown woodland airlight. You can begin now with the original appearance.",
+      "readyShown": true,
+      "flight": "101",
+      "option": "?departure=georgetown-low&diagnostics&georgetownWoodlandAir=1"
+    },
+    "lateProperResponseAfterTrustedColdBegin": {
+      "mode": "flight",
+      "state": {
+        "phase": "waiting",
+        "admitted": false,
+        "draws": 0
+      },
+      "note": "Checking Georgetown woodland airlight. You can begin now with the original appearance.",
+      "readyShown": false,
+      "flight": "101",
+      "option": "?departure=georgetown-low&diagnostics&georgetownWoodlandAir=1",
+      "canopyRequests": [
+        {
+          "resource": "image",
+          "http": 200
+        },
+        {
+          "resource": "fetch",
+          "http": 200
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "pass": true
+}

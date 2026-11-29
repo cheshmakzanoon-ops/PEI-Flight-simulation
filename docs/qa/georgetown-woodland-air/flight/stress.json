@@ -1,0 +1,440 @@
+{
+  "scope": "Separate controlled geometry and lifecycle replay. Only original route for trusted Begin; 2,049m boundary uses a temporary camera offset, not a flown path. Times are asynchronous software draw-query observations, not consumer GPU/flight FPS.",
+  "pass": true,
+  "cases": {
+    "nativeProfile": {
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "samples": 4,
+      "size": [
+        1200,
+        760
+      ]
+    },
+    "samePoseAsyncCrownDrawSamples": {
+      "seq": 1,
+      "cmd": "timing",
+      "initial": {
+        "time": 0.38888888888888895,
+        "aircraft": [
+          51631.65555261733,
+          60.994617053560056,
+          35712.86245967943
+        ],
+        "camera": [
+          51648.242321412814,
+          65.1789981173338,
+          35726.403113115724
+        ],
+        "mode": "flight",
+        "view": 0,
+        "draws": 6,
+        "stats": {
+          "programs": 81,
+          "geometries": 359,
+          "textures": 26,
+          "index": 0,
+          "stem": 4,
+          "shape": 4,
+          "texture": 1,
+          "source": 1
+        },
+        "revision": 4
+      },
+      "old": 337,
+      "queries": 16,
+      "extension": true,
+      "cases": [
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 7,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 8,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 9,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 9,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 9,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 10,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 11,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 11,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 11,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 12,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 13,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 13,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 13,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 14,
+          "scans": 4
+        },
+        {
+          "k": "actual",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 15,
+          "scans": 4
+        },
+        {
+          "k": "original",
+          "calls": 337,
+          "triangles": 331068,
+          "draws": 15,
+          "scans": 4
+        }
+      ],
+      "end": {
+        "programs": 81,
+        "geometries": 359,
+        "textures": 26,
+        "index": 0,
+        "stem": 4,
+        "shape": 4,
+        "texture": 1,
+        "source": 1
+      },
+      "timingStart": {
+        "programs": 81,
+        "geometries": 359,
+        "textures": 26,
+        "index": 0,
+        "stem": 4,
+        "shape": 4,
+        "texture": 1,
+        "source": 1
+      },
+      "gpu": {
+        "seq": 1,
+        "gpuDisjoint": false,
+        "timings": [
+          {
+            "k": "original",
+            "ns": 59046471
+          },
+          {
+            "k": "actual",
+            "ns": 60137340
+          },
+          {
+            "k": "actual",
+            "ns": 89904162
+          },
+          {
+            "k": "original",
+            "ns": 55068666
+          },
+          {
+            "k": "original",
+            "ns": 61809985
+          },
+          {
+            "k": "actual",
+            "ns": 69470684
+          },
+          {
+            "k": "actual",
+            "ns": 72459072
+          },
+          {
+            "k": "original",
+            "ns": 57048846
+          },
+          {
+            "k": "original",
+            "ns": 62757661
+          },
+          {
+            "k": "actual",
+            "ns": 59170031
+          },
+          {
+            "k": "actual",
+            "ns": 60657908
+          },
+          {
+            "k": "original",
+            "ns": 65411787
+          },
+          {
+            "k": "original",
+            "ns": 71484040
+          },
+          {
+            "k": "actual",
+            "ns": 96418023
+          },
+          {
+            "k": "actual",
+            "ns": 71770600
+          },
+          {
+            "k": "original",
+            "ns": 60752980
+          }
+        ],
+        "medianMillis": {
+          "actual": 70.620642,
+          "original": 61.2814825
+        }
+      }
+    },
+    "controlled2049mWholeViewportStock": {
+      "seq": 2,
+      "cmd": "beyond",
+      "initial": {
+        "time": 2.0888888888888837,
+        "aircraft": [
+          51566.16221777719,
+          61.579639288977525,
+          35657.80640041794
+        ],
+        "camera": [
+          51583.018984382434,
+          65.74236255968299,
+          35671.57398813388
+        ],
+        "mode": "flight",
+        "view": 0,
+        "draws": 33,
+        "stats": {
+          "programs": 81,
+          "geometries": 359,
+          "textures": 31,
+          "index": 0,
+          "stem": 4,
+          "shape": 4,
+          "texture": 1,
+          "source": 1
+        },
+        "revision": 4
+      },
+      "controlledEye": [
+        48063,
+        65.74236255968299,
+        34656
+      ],
+      "range": 2049,
+      "domInFlight": true,
+      "calls": 206,
+      "triangles": 261463,
+      "draws": 33,
+      "stock": {
+        "png": "6526498fd3b21a23264c7ed2dd793c6dbad5c7e495333f4387cd739cfbb71a09",
+        "RGBA": "a06beff02ca3da3c9fbcd7a448140bd77831dae578e022e32ef26d2bc79faf13"
+      },
+      "selected": {
+        "png": "6526498fd3b21a23264c7ed2dd793c6dbad5c7e495333f4387cd739cfbb71a09",
+        "RGBA": "a06beff02ca3da3c9fbcd7a448140bd77831dae578e022e32ef26d2bc79faf13"
+      }
+    },
+    "unchangedBytesStaleUploadEpochStaysStock": {
+      "seq": 3,
+      "cmd": "stale",
+      "initial": {
+        "time": 2.477777777777771,
+        "aircraft": [
+          51551.17774304464,
+          61.726813650133906,
+          35645.209982720284
+        ],
+        "camera": [
+          51569.33707728463,
+          65.87671062034629,
+          35660.07254226614
+        ],
+        "mode": "flight",
+        "view": 0,
+        "draws": 50,
+        "stats": {
+          "programs": 81,
+          "geometries": 359,
+          "textures": 31,
+          "index": 0,
+          "stem": 4,
+          "shape": 4,
+          "texture": 1,
+          "source": 1
+        },
+        "revision": 4
+      },
+      "revision": 4,
+      "oldVersion": 4,
+      "newVersion": 5,
+      "state": {
+        "phase": "ready",
+        "admitted": false,
+        "draws": 0
+      },
+      "calls": 336,
+      "triangles": 327128,
+      "stock": {
+        "png": "bb4d059140d8ca684f036b8c0978630a6ff21564702dde242bd1b491dae0a31a",
+        "RGBA": "fb2554596e91d4c78cbc6df050cd20e185582e2481b42534a21ac3b23a8f4566"
+      },
+      "selected": {
+        "png": "bb4d059140d8ca684f036b8c0978630a6ff21564702dde242bd1b491dae0a31a",
+        "RGBA": "fb2554596e91d4c78cbc6df050cd20e185582e2481b42534a21ac3b23a8f4566"
+      }
+    },
+    "actualWebGLContextLossAndRestoreNoRearm": {
+      "seq": 1,
+      "cmd": "context",
+      "initial": {
+        "time": 0.2555555555555554,
+        "aircraft": [
+          51636.79130697696,
+          60.96856084609976,
+          35717.17979018002
+        ],
+        "camera": [
+          51653.10532286367,
+          65.1589753335964,
+          35730.49116091461
+        ],
+        "mode": "flight",
+        "view": 0,
+        "draws": 5,
+        "stats": {
+          "programs": 85,
+          "geometries": 372,
+          "textures": 29,
+          "index": 0,
+          "stem": 2,
+          "shape": 2,
+          "texture": 1,
+          "source": 1
+        },
+        "revision": 2
+      },
+      "before": {
+        "phase": "ready",
+        "admitted": true,
+        "draws": 6,
+        "activeRoots": 208,
+        "scans": 2
+      },
+      "events": [
+        {
+          "kind": "lost",
+          "seq": 1,
+          "isLost": true,
+          "state": {
+            "phase": "other",
+            "admitted": false,
+            "draws": 0
+          }
+        },
+        {
+          "kind": "restored",
+          "seq": 1,
+          "isLost": false,
+          "state": {
+            "phase": "other",
+            "admitted": false,
+            "draws": 0
+          }
+        }
+      ]
+    },
+    "unboundedLengthOversizeActualResponseRefuses": {
+      "note": "This flight will use the original appearance.",
+      "responses": [
+        {
+          "resource": "image",
+          "http": 200,
+          "headers": {
+            "content-length": "142788"
+          }
+        },
+        {
+          "resource": "fetch",
+          "http": 200,
+          "headers": {
+            "transfer-encoding": "chunked"
+          }
+        }
+      ],
+      "state": {
+        "phase": "stock",
+        "admitted": false,
+        "draws": 0
+      }
+    }
+  },
+  "errors": []
+}

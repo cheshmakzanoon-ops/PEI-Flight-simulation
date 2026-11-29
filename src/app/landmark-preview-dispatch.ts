@@ -1,3 +1,4 @@
+import {GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_TOKEN,georgetownAirOption} from '../render/georgetown-woodland-air/option.ts';
 import {SEACOW_CLAY_ROUTE,SEACOW_CLAY_TOKEN,seacowClayOptions} from '../render/seacow-clay-preview/option.ts';
 import {woodDryGradeOption} from './wood-dry-grade-option.ts';
 import {HANGAR9_OPTION,HANGAR9_ROUTE,hangar9Consent} from './hangar9-preview-option.ts';
@@ -5,6 +6,9 @@ import {EAST_RIM_OPTION,EAST_RIM_ROUTE,EAST_RIM_STOCK,eastRimConsent,eastRoofCho
 import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-shingle-option.ts';
 
 const CARDS=[
+ {route:GEORGETOWN_AIR_ROUTE,flag:GEORGETOWN_AIR_TOKEN,accept:(raw:string)=>georgetownAirOption(raw).requested,
+  title:'Georgetown distant woodland',description:'See how the air softens distant trees. This Chase preview needs a 1,200 × 760 game canvas at 1× pixel ratio. Nearby trees and flying stay the same.',
+  selectedDescription:'Wait for Georgetown woodland airlight to be ready, then begin in Chase. Other game sizes, pixel ratios, cameras or unavailable assets use the original trees.'},
  {route:SEACOW_CLAY_ROUTE,flag:SEACOW_CLAY_TOKEN,accept:(raw:string)=>seacowClayOptions(raw).requested,
   title:'Seacow Head clay material',
   description:'Try a local clay finish in Chase view. The cliff shape, water and flight controls stay the same.',

@@ -1,0 +1,45 @@
+{
+  "scope": "Controlled fault probing and asynchronous software draw elapsed samples. Not ordinary residence flight or hardware speed.",
+  "rawReceiptSHA256": "03c36737ef9f6c694577731b6a91e8e6fb54f6d217ecc9ed3da36d374f3a8822",
+  "passReview": true,
+  "actualRGBArechecked": [
+    {
+      "case": "controlled2049mWholeViewportStock",
+      "fullScreenRestoredRGBA": "a06beff02ca3da3c9fbcd7a448140bd77831dae578e022e32ef26d2bc79faf13",
+      "draws": 206,
+      "triangles": 261463
+    },
+    {
+      "case": "unchangedBytesStaleUploadEpochStaysStock",
+      "fullScreenRestoredRGBA": "fb2554596e91d4c78cbc6df050cd20e185582e2481b42534a21ac3b23a8f4566",
+      "draws": 336,
+      "triangles": 327128
+    }
+  ],
+  "actualContextEventsTriggerNoAdmission": true,
+  "independentImageVsChunkedFencesHold": true,
+  "softwareDrawTiming": {
+    "pairs": 8,
+    "allPositive": false,
+    "pairedMillis": [
+      1.090869000000005,
+      34.835496,
+      7.660699000000008,
+      15.410226000000009,
+      -3.587629999999997,
+      -4.753879000000005,
+      24.933983000000012,
+      11.01762
+    ],
+    "medianMillis": 9.339159500000004,
+    "rangeMillis": [
+      -4.753879000000005,
+      34.835496
+    ],
+    "perModeMedianMillis": {
+      "actual": 70.620642,
+      "original": 61.2814825
+    },
+    "noResourceOrUploadCounterGrowthAtHeldFrame": true
+  }
+}

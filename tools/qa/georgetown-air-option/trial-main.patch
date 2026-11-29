@@ -1,0 +1,140 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,5 @@
++import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
++import type {GeorgetownWoodlandAir} from './render/georgetown-woodland-air/controller.ts';
+ import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
+ import type {SeacowClayPreview} from './render/seacow-clay-preview/controller.ts';
+ import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
+@@ -170,8 +172,9 @@
+ import './app/style.css';
+ bootUI();
+ async function run(){
+- const seacowClaySearch=location.search,seacowClayOption=seacowClayOptions(seacowClaySearch);
+- const woodDryOption=woodDryGradeOption(seacowClayOption.requested?seacowClayOption.stockSearch:location.search);
++ const forestAir=georgetownAirOption(location.search),forestBase=forestAir.requested?forestAir.stockSearch:location.search;
++ const seacowClaySearch=forestBase,seacowClayOption=seacowClayOptions(seacowClaySearch);
++ const woodDryOption=woodDryGradeOption(seacowClayOption.requested?seacowClayOption.stockSearch:forestBase);
+  const woodShoreOption=woodShorePreviewOption(woodDryOption.stockSearch);
+  const roofToneVeto=new URLSearchParams(location.search).has(NEW_GLASGOW_ROOF_STOCK);
+  const rawScenerySearch=withoutNewGlasgowRoofStock(woodShoreOption.stockSearch);
+@@ -586,8 +589,8 @@
+  let activeSite=0,f=spawn(SITES[0],sceneSurface),acc=0,view=0,time=0,last=performance.now(),snap=true;
+  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
+  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
+- let seacowClay:SeacowClayPreview|undefined;
+- const cameraCycle=()=>{seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
++ let seacowClay:SeacowClayPreview|undefined,forestPreview:GeorgetownWoodlandAir|undefined;
++ const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+  const input=new Input(code=>{if(!ui)return;
+   if(code==='Escape'){
+    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
+@@ -735,6 +738,7 @@
+   },()=>{shoulderUnable=true;}).finally(()=>{shoulderLoading=false;});
+  };
+  const start=(i:number,trustedBegin=false)=>{
++  forestPreview?.begin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===GEORGETOWN_AIR_ROUTE);
+   seacowClay?.begin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===SEACOW_CLAY_ROUTE);
+   const shoulderRoute=SITES[i]?.id==='kings-fields',shoulderFromDispatch=shoulderRoute&&trustedBegin&&ui.mode==='dispatch'&&
+    i===ui.selected&&i===activeSite&&kingsShoulder?.stage==='ready'&&shoulderReadyDisplayed&&f.time===0&&
+@@ -798,7 +802,7 @@
+   practiceFailure:(out:boolean)=>setEngineOut(f,out),
+   chooseDeparture:(i:number)=>{
+    if(ui.mode!=='dispatch')return;
+-   if(i!==activeSite)seacowClay?.reset();
++   if(i!==activeSite){seacowClay?.reset();forestPreview?.reset();}
+    if(i!==activeSite&&(shoulderLabel||kingsShoulder))clearShoulderDispatch();
+    if(i!==activeSite){
+     hangar9Apron?.dispatch(false);
+@@ -813,7 +817,8 @@
+    }
+   },
+   modeChanged:(before,after)=>{
+-   if(after==='dispatch'||after!=='flight'&&after!=='paused')seacowClay?.reset();
++   if(after==='dispatch'||after!=='flight'&&after!=='paused'){seacowClay?.reset();forestPreview?.reset();}
++   if(forestAir.requested&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===GEORGETOWN_AIR_ROUTE&&f.time>0)reposition(activeSite);
+    if(seacowClayOption.requested&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===SEACOW_CLAY_ROUTE&&f.time>0)
+     reposition(activeSite);
+    if(after==='dispatch'||before==='dispatch'&&after!=='flight'){
+@@ -879,6 +884,48 @@
+    if(!ended&&eligible()==='dispatch')ui.setLocalScenery(SEACOW_CLAY_LABEL,'stock');
+   });
+  }
++ if(forestAir.requested){
++  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
++  const caps=renderer.capabilities,attr=g.getContextAttributes(),
++   originalSamplePath=!!attr?.depth&&attr.antialias&&g.getParameter(g.SAMPLES)===4&&caps.isWebGL2&&
++    caps.logarithmicDepthBuffer&&!caps.reversedDepthBuffer;
++  const atlas=standardLandAtlasMatches(terrain,terrainSha,cover);
++  const cw=new THREE.Vector2(),viewport=new THREE.Vector4();
++  const eligible=()=>{
++   if(location.href!==cleanURL||view!==0||ui.selected!==activeSite||SITES[activeSite]?.id!==GEORGETOWN_AIR_ROUTE||f.status!=='flying')return 'other' as const;
++   if(ui.mode==='dispatch'&&f.time===0)return 'dispatch' as const;
++   if(ui.mode==='flight'||ui.mode==='paused')return 'retained' as const;
++   return 'other' as const;
++  };
++  const qualified=(insideOwnWrapper=false)=>{
++   if(!atlas||!originalSamplePath||(!insideOwnWrapper&&renderer.renderBufferDirect!==native)||renderer.getContext()!==g||g.isContextLost())return false;
++   const {x:w,y:h}=renderer.getDrawingBufferSize(cw),q=renderer.getViewport(viewport);
++   return renderer.getRenderTarget()===null&&renderer.sortObjects&&renderer.autoClear&&renderer.autoClearColor&&renderer.autoClearDepth&&
++    !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&!renderer.shadowMap.enabled&&!renderer.xr.enabled&&
++    !renderer.xr.isPresenting&&!renderer.getScissorTest()&&!scene.overrideMaterial&&!scene.fog&&
++    renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&renderer.outputColorSpace===THREE.SRGBColorSpace&&
++    w===1200&&h===760&&renderer.getPixelRatio()===1&&q.x===0&&q.y===0&&
++    Math.floor(q.z*renderer.getPixelRatio())===w&&Math.floor(q.w*renderer.getPixelRatio())===h&&
++    camera.parent===null&&camera.layers.mask===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
++    camera.far===350000&&camera.zoom===1&&camera.aspect===q.z/q.w&&camera.view===null&&camera.filmOffset===0;
++  };
++  let ended=false;
++  const stop=()=>{ended=true;forestPreview?.dispose();};
++  renderer.domElement.addEventListener('webglcontextlost',stop,{once:true});
++  window.addEventListener('pagehide',stop,{once:true});
++  window.addEventListener('popstate',stop,{once:true});
++  if(eligible()==='dispatch')ui.setLocalScenery(GEORGETOWN_AIR_LABEL,'waiting');
++  void Promise.all([import('./render/georgetown-woodland-air/controller.ts'),verifyDecodedCover(cover)]).then(([{GeorgetownWoodlandAir},signed])=>{
++   if(ended)return;
++   if(!signed||signed!=='e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9'){
++    if(eligible()==='dispatch')ui.setLocalScenery(GEORGETOWN_AIR_LABEL,'stock');return;
++   }
++   forestPreview=new GeorgetownWoodlandAir(renderer,scene,camera,vegetation,eligible,qualified,
++    state=>ui.setLocalScenery(GEORGETOWN_AIR_LABEL,state),()=>ui.isLocalSceneryReady(GEORGETOWN_AIR_LABEL));
++  }).catch(()=>{
++   if(!ended&&eligible()==='dispatch')ui.setLocalScenery(GEORGETOWN_AIR_LABEL,'stock');
++  });
++ }
+  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
+  const resize=()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
+@@ -1301,6 +1348,7 @@
+     else if(basinFinish)basinFinish.render(basinFrame(),()=>renderer.render(scene,camera));
+     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
++    else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else renderer.render(scene,camera);
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+@@ -1917,6 +1965,7 @@
+   // Do not consume a promise surfacing between a click and a later frame: require one completed ready Dispatch paint.
+   shoulderReadyDisplayed=!!(dispatch&&fieldRoute&&kingsShoulder?.stage==='ready'&&ui.isLocalSceneryReady('Surveyed Kings field shoulder'));
+   if(seacowClay&&diagnostic)Object.assign(window,{islandAirSeacowClay:seacowClay.state});
++  if(forestPreview&&diagnostic)Object.assign(window,{islandAirGeorgetownWoodland:forestPreview.state});
+   if(diagnostic&&woodDry)Object.assign(window,{islandAirWoodDry:{stage:woodDry.dispatchState,
+    mode:woodMode,measured:woodDry.usesMeasured,denied:woodDenied}});
+   if(diagnostic&&capeLightPreview)Object.assign(window,{islandAirNorthCapeLightPreview:{...capeLightPreview.state,authorityReady:capeLightSupported()}});
+--- a/src/app/landmark-preview-dispatch.ts
++++ b/src/app/landmark-preview-dispatch.ts
+@@ -1,3 +1,4 @@
++import {GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_TOKEN,georgetownAirOption} from '../render/georgetown-woodland-air/option.ts';
+ import {SEACOW_CLAY_ROUTE,SEACOW_CLAY_TOKEN,seacowClayOptions} from '../render/seacow-clay-preview/option.ts';
+ import {woodDryGradeOption} from './wood-dry-grade-option.ts';
+ import {HANGAR9_OPTION,HANGAR9_ROUTE,hangar9Consent} from './hangar9-preview-option.ts';
+@@ -5,6 +6,9 @@
+ import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-shingle-option.ts';
+ 
+ const CARDS=[
++ {route:GEORGETOWN_AIR_ROUTE,flag:GEORGETOWN_AIR_TOKEN,accept:(raw:string)=>georgetownAirOption(raw).requested,
++  title:'Georgetown distant woodland',description:'See how the air softens a distant belt of trees. Nearby trees, terrain and flying stay the same.',
++  selectedDescription:'Wait for Georgetown woodland airlight to be ready, then begin in Chase. Another camera or an unavailable asset uses the original trees.'},
+  {route:SEACOW_CLAY_ROUTE,flag:SEACOW_CLAY_TOKEN,accept:(raw:string)=>seacowClayOptions(raw).requested,
+   title:'Seacow Head clay material',
+   description:'Try a local clay finish in Chase view. The cliff shape, water and flight controls stay the same.',
