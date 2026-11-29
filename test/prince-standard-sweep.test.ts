@@ -23,6 +23,8 @@ test('ordinary readiness is independently opt-out and never composes legacy or m
  assert(standardPrinceLandscapeRequested(''));
  const route='?departure='+PRINCE_LANDSCAPE_ROUTE+'&scenery=standard&diagnostics';
  assert(standardPrinceLandscapeRequested(route));
+ for(const other of ['northCapeStandReview','stockNorthCapeStandReview','northCapeStandReview&stockNorthCapeStandReview'])
+  assert(standardPrinceLandscapeRequested(route+'&'+other),other);
  for(const block of ['qa','surveyRelief','inlandRelief','sourceGrassStudy','kingsDryCrownStudy','departure=summerside',
   'scenery=detail','unrecognizedOption',STOCK_PRINCE_LANDSCAPE,PRINCE_LANDSCAPE_LENS])
   assert.equal(standardPrinceLandscapeRequested(route+'&'+block),false,block);

@@ -81,6 +81,10 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   // Kings departure, so it has no warmed terrain lease or readiness grant.
   scope.kingsShoulder=undefined;scope.dispatch=false;scope.fieldRoute=false;
   scope.shoulderReadyDisplayed=false;
+  // This render slice begins after the Prince safety gate and never enters
+  // the Prince departure. There is no live/failing measured-field frame.
+  scope.standardPrince=false;scope.princeReadyDisplayed=false;scope.princeBefore=undefined;
+  scope.princeMeasuredFlight=undefined;scope.princeFallback=()=>assert.fail('a foreign flight checked the Prince terrain transaction');
   // The source-sliced VM has no page bootstrap or asynchronous import.
   // Model an unconsented/cold page, a settled Wood module, and that module
   // being present while an unrelated departure renders.

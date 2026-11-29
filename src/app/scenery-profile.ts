@@ -469,6 +469,8 @@ export function kingsRidgeAirState(route:string,mode:string,previous:string){
 /** Only the old grassland departure may request and arm this in Dispatch. */
 export function standardPrinceLandscapeRequested(search:string){
  const q=new URLSearchParams(search),modes=q.getAll('scenery');
+ // The North Cape stand controls are local to that separate route.
+ q.delete(NORTH_CAPE_STAND_ACTIVATE);q.delete(NORTH_CAPE_STAND_VETO);
  return modes.length<=1&&modes.every(v=>v===''||v==='standard')&&q.getAll('departure').length<=1&&
   !q.has('qa')&&!q.has(STOCK_PRINCE_LANDSCAPE)&&standardComparisonQuery(q);
 }
