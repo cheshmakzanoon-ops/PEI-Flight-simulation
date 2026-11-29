@@ -43,3 +43,15 @@ CONTACT=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$CONTACT" --contact-probe
 PEI_CHROME=/path/to/chromium python "$CONTACT/qa/capture_contact.py" "$CONTACT" 4731
 ```
+
+## One-frame all-owner rehearsal
+
+The [atomic fixture](recorded-atomic.json) checks an integrated native frame, not just separate numerical replies. The ground, existing woodland stems, shade, original tower substitute, and contact interface have to pass one shared preflight. A deliberate partial-write failure restores the full ordinary framebuffer and old contact. A subsequent successful attempt makes the same visible result as the signed visual trial, applies the trial contact, and then restores both exactly. The real test aircraft state is never stepped or replaced by this transaction.
+
+The fixture cannot prove a durable active scene across frame or streaming boundaries. In particular, the prepared shadow and woodland owners must still be validated when the stock terrain or forest changes. The simulator does not ship the Cape preview or a Cape contact change.
+
+```sh
+ATOMIC=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$ATOMIC" --atomic-probe
+PEI_CHROME=/path/to/chromium python "$ATOMIC/qa/capture_atomic.py" "$ATOMIC" 4732
+```

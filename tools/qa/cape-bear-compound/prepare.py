@@ -8,7 +8,9 @@ from pathlib import Path
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('work',type=Path)
 p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, synchronous World.surface test.')
+p.add_argument('--atomic-probe',action='store_true',help='Prepare a one-frame all-owner commit and rollback test.')
 a=p.parse_args()
+if a.atomic_probe:a.contact_probe=True
 tool=Path(__file__).resolve().parent
 repo=tool.parents[2]
 d=a.work.resolve(); d.mkdir(parents=True,exist_ok=True)
@@ -55,10 +57,19 @@ if a.contact_probe:
     anchor=" const snapshot=()=>({ready:!!assets"
     if instrument.count(anchor)!=1:raise SystemExit('Unknown Cape contact test site.')
     instrument=instrument.replace(anchor,(tool/'contact-probe.txt').read_text()+anchor)
+    if a.atomic_probe:
+        shutil.copy2(tool/'scene-lease.ts',app/'src/qa-cape-scene-lease.ts')
+        imports="import {CapeSceneLease as QAMount,capeClearToSwitch as qaSafe} from './qa-cape-scene-lease.ts';\n"+imports
+        instrument=instrument.replace(anchor,(tool/'atomic-read-stamp.txt').read_text()+anchor)
+        commit="     const gl=renderer.getContext(),glError=gl.getError();"
+        if instrument.count(commit)!=1:raise SystemExit('Unknown Cape phase boundary.')
+        instrument=instrument.replace(commit,(tool/'atomic-probe.txt').read_text()+commit)
+        instrument=instrument.replace("const ready={before,glError,","const ready={before,glError,atomic,")
 main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
+if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')
 entry=d/'build.mjs'
 entry.write_text("import {build} from './app/node_modules/vite/dist/node/index.js';await build({root:'./app',build:{outDir:'../build',emptyOutDir:true,copyPublicDir:false}});\n")

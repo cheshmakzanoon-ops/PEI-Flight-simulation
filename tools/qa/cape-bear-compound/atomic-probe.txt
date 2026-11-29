@@ -1,0 +1,75 @@
+     let atomic:any;
+     if(Reflect.get(window,'__capeAtomicQA')===true){
+      if(!atomicContact)throw Error('No sealed contact bytes');
+      const field=new QAContact(terrain,A.grade,atomicContact,(x,z)=>terrain.atlasElevation(x,z));
+      const nativeSurface=world.surface;
+      const nativeAt=(x:number,z:number)=>nativeSurface.call(world,x,z);
+      if(Object.prototype.hasOwnProperty.call(world,'surface'))throw Error('Foreign physical owner');
+      const newAt=(x:number,z:number)=>{
+       const old=nativeAt(x,z),h=field.height(x,z,old.height,old.land,old.runway);
+       return Object.is(h,old.height)?old:{...old,height:h};
+      };
+      const point={x:56969.05147606667,z:55172.691860650775},
+       old=sceneSurface(point.x,point.z).height,
+       reserved=[field.grid.x0,field.grid.z0,field.grid.x1,field.grid.z1] as const;
+      const checkSwitch=()=>{
+       const near=nativeAt(f.x,f.z),height=newAt(f.x,f.z).height;
+       return qaSafe({x:f.x,y:f.y,z:f.z,speed:f.speed,airborne:f.status==='flying'},
+        reserved,near.height,height,near.height===height);
+      };
+      const pin={id:'cape-bear-canonical-qa',geometryFrame:cell.seams+':'+g.uuid+':'+stock!.uuid,receiver:'cape'};
+      const lease=new QAMount(pin); let trip=true,calls=0,faultReached=0;
+      const prepared=()=>actual.parent===scene&&building.parent===scene&&originalCrown.parent===scene&&shade.parent===scene&&
+       scene.overrideMaterial===null&&renderer.getRenderTarget()===null&&cell.lod===112&&cell.seams==='112:56,112,112,56';
+      const wrap:typeof submit=function(this:THREE.WebGLRenderer,...a){
+       const original=submit.apply(this,a);
+       if(this===renderer&&a[0]===camera&&a[1]===scene&&a[4]===shade&&a[3]===discard&&a[2]===tagged&&!calls){
+        wet!.material=actualV;
+        wet!.modelViewMatrix.multiplyMatrices(camera.matrixWorldInverse,wet!.matrixWorld);
+        wet!.normalMatrix.getNormalMatrix(wet!.modelViewMatrix);
+        submit.call(this,camera,scene,baked!,actualV,wet!,a[5]);calls++;
+       }
+       return original;
+      };
+      const port=(role:import('./qa-cape-scene-lease.ts').CapeViewRole,install:()=>void,restoreStock:()=>void,inStock:()=>boolean,ownPreview:()=>boolean)=>
+       ({role,pin:{...pin,receiver:role},preparedOnStock:prepared,install,restoreStock,inStock,ownPreview});
+      const ports=[
+       port('ground',()=>{actual.geometry=newGrade!;},()=>{actual.geometry=stock!;},()=>actual.geometry===stock,()=>actual.geometry===newGrade),
+       port('woodland',()=>{originalCrown.geometry=movedCrown!;},()=>{originalCrown.geometry=crownStock;},
+        ()=>originalCrown.geometry===crownStock,()=>originalCrown.geometry===movedCrown),
+       port('shade',()=>{shade.geometry=tagged!;shade.material=discard;renderer.renderBufferDirect=wrap;},
+        ()=>{shade.geometry=g;shade.material=m;renderer.renderBufferDirect=submit;},
+        ()=>shade.geometry===g&&shade.material===m&&renderer.renderBufferDirect===submit,
+        ()=>shade.geometry===tagged&&shade.material===discard&&renderer.renderBufferDirect===wrap),
+       port('tower',()=>{
+        building.geometry=withoutOwner!;tower!.mesh.geometry=groundSeal!;scene.add(tower!.mesh);
+        if(trip){faultReached++;throw Error('deliberate partial commit fault');}
+       },()=>{
+        building.geometry=stockBuilding;
+        if(tower!.mesh.parent===scene)scene.remove(tower!.mesh);
+       },()=>building.geometry===stockBuilding&&tower!.mesh.parent===null,()=>building.geometry===withoutOwner&&tower!.mesh.parent===scene),
+       port('contact',()=>{Object.defineProperty(world,'surface',{value:newAt,configurable:true});},()=>{
+        if(world.surface===newAt)Reflect.deleteProperty(world,'surface');
+        if(world.surface!==nativeSurface)throw Error('foreign contact could not be restored');
+       },()=>world.surface===nativeSurface&&!Object.prototype.hasOwnProperty.call(world,'surface'),()=>world.surface===newAt)
+      ];
+      const planeBefore=JSON.stringify(f);
+      function currentImage(kind:string){normal.call(renderer,scene,camera);
+       records[kind]={png:renderer.domElement.toDataURL('image/png'),order:[],calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}
+      try{
+       if(!lease.prepare(ports)||lease.start(checkSwitch())||faultReached!==1||lease.state!=='stock'||sceneSurface(point.x,point.z).height!==old)
+        throw Error('Atomic simulated-fault rollback');
+       currentImage('atomicFaultRestore');
+       trip=false;
+       if(!lease.prepare(ports)||!lease.start(checkSwitch()))throw Error('Atomic set would not stage');
+       const applied=sceneSurface(point.x,point.z).height;
+       currentImage('atomicCombined');
+       if(calls!==1||!lease.restore(checkSwitch())||lease.state!=='stock')throw Error('Atomic visual or contact rollback');
+       currentImage('atomicRollback');
+       atomic={old,applied,stockAgain:sceneSurface(point.x,point.z).height,stablePilot:planeBefore===JSON.stringify(f),
+        scopedShadeDraws:calls,faultReached,ports:ports.map(x=>x.role)};
+      }finally{
+       if(lease.state==='preview')lease.restore(true);
+       if(world.surface===newAt)Reflect.deleteProperty(world,'surface');
+      }
+     }

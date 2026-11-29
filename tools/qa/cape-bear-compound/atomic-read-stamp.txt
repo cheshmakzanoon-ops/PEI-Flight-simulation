@@ -1,0 +1,3 @@
+ let atomicContact: ArrayBuffer|undefined;
+ void readQAContact.then(b=>{atomicContact=b;}).catch(e=>{Reflect.set(window,'__capeAtomicError',String(e));});
+ (window as any).__capeAtomicReady=()=>!!atomicContact&&!!assets;
