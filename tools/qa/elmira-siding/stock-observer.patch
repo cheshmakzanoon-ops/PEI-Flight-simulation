@@ -1,0 +1,12 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -0,0 +1 @@
++import {installElmiraStockPilot} from './elmira-stock-pilot.ts';
+@@ -1397,0 +1399,5 @@
++ let elmiraPilotNeutral=false;
++ installElmiraStockPilot(renderer,scene,camera,()=>({
++  mesh:(buildings as unknown as {meshes?:Map<string,THREE.Mesh>}|undefined)?.meshes?.get('q1331'),mode:ui.mode,view,site:SITES[activeSite].id,
++  plane:{time:f.time,x:f.x,y:f.y,z:f.z,status:f.status},neutral:elmiraPilotNeutral,
++ }));
+@@ -1400,0 +1407 @@
++  elmiraPilotNeutral=u.pitch===0&&u.roll===0&&u.yaw===0&&u.power===0&&!u.brake;

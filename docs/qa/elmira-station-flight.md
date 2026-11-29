@@ -27,3 +27,5 @@ The unaltered camera frame and its restoration matched exactly. All alpha was pr
 The new shape costs **one draw and 72 net triangles** while this station is visible. Two original 256px texture maps use 63,854 compressed bytes, downloaded only for the authenticated tile. The game draws the original 284-building tile without waiting for either finish download. If the source, optional finish, or registered geometry fails verification, the existing gable remains. No extra terrain, flight or contact data are loaded.
 
 [Original-source and geometry replay](../../tools/geodata/elmira-station/README.md) · [Native flight replay and limitations](../../tools/qa/elmira-station/README.md) · [Frame hashes and alpha/geometry controls](../../tools/qa/elmira-station/native-receipt.json)
+
+The later [lower track-facing wall baseline](elmira-siding/) isolates the current three flat wall faces without changing the visible shell.
