@@ -1,0 +1,141 @@
+{
+  "artifactIntent": "Read-only, no acquisition, no stage. Historical candidate lengths and exact graph in the signed original reduced source; no exact current traffic evidence.",
+  "authority": {
+    "archiveSHA256": "a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7",
+    "areaPrelockSHA256": "17754fd9969d7403330c1aae9b6a6dabca33dc908e29b95aff54f5c4c4e7a56a",
+    "noRawSourceFetch": true,
+    "strictMaxEastLongitude": -63.078256800000005,
+    "strictOriginalRows": 462
+  },
+  "kingsTownReadout": [
+    {
+      "declaredSupportedWayDetails": [],
+      "explicitStyleNodeJoiningRoles": {},
+      "explicitStyleNodes": 0,
+      "inWindowStrictQualified": 0,
+      "nodeStyles": {},
+      "simpleFootwayStyles": {},
+      "wayFrozenDropReasons": {},
+      "window": {
+        "center": [
+          -62.53321509,
+          46.184092727
+        ],
+        "id": "gt-courthouse-350",
+        "name": "Georgetown",
+        "provenance": "repo tools/art/georgetown-courthouse-study/reproduce.mjs virtual legacy landmark origin; 350m matches earlier one-town radius scale",
+        "radiusM": 350
+      }
+    },
+    {
+      "declaredSupportedWayDetails": [],
+      "explicitStyleNodeJoiningRoles": {},
+      "explicitStyleNodes": 0,
+      "inWindowStrictQualified": 0,
+      "nodeStyles": {},
+      "simpleFootwayStyles": {},
+      "wayFrozenDropReasons": {},
+      "window": {
+        "center": [
+          -62.25688,
+          46.35259
+        ],
+        "id": "souris-main-375",
+        "name": "Souris",
+        "provenance": "repo src/render/town-wall-optics.ts literal Souris Main region",
+        "radiusM": 375
+      }
+    },
+    {
+      "declaredSupportedWayDetails": [],
+      "explicitStyleNodeJoiningRoles": {
+        "no declared footway/crossing way uses node ID": 1
+      },
+      "explicitStyleNodes": 1,
+      "inWindowStrictQualified": 0,
+      "nodeStyles": {
+        "yes": 1,
+        "zebra": 1
+      },
+      "simpleFootwayStyles": {},
+      "wayFrozenDropReasons": {},
+      "window": {
+        "center": [
+          -62.647026,
+          46.163527
+        ],
+        "id": "montague-hall-350",
+        "name": "Montague",
+        "provenance": "repo docs/qa/montague-hall-render-gate.json first signed landmark control; 350m separate discovery only",
+        "radiusM": 350
+      }
+    }
+  ],
+  "otherSourceDiscoveryOnly": [
+    {
+      "afterOldHoldsNoWidthAndWhiteSupportCount": 70,
+      "approxFullChordTileCapacityOnly": [
+        {
+          "combinedIndicative": 79,
+          "existingAuthoritativeUsedSlots": 9,
+          "newRows": 70,
+          "predictedNativePanelClaims": 70,
+          "sameUnmodifiedLimit": 12,
+          "tile": [
+            1,
+            5
+          ]
+        }
+      ],
+      "candidateSourceStylesOnly": {
+        "lines": 60,
+        "zebra": 10
+      },
+      "needsActualFiveHundredMetreTileMembership": "Counts use original unsplit chord geographic owner only, not a CPU or actual shader admission. Must rerun real nrn-panels with original guards.",
+      "oldFullRegionStrictQualified": 70,
+      "priorPublishedRowsOverlap": 0,
+      "window": {
+        "center": [
+          -63.125295,
+          46.233718
+        ],
+        "id": "capital-basilica-350",
+        "name": "Charlottetown downtown",
+        "provenance": "repo src/render/basilica.ts literal landmark from existing harbour-low route. Exclude all prior published or historical hold IDs, original predicates and capacity retained before candidate plan.",
+        "radiusM": 350
+      }
+    },
+    {
+      "afterOldHoldsNoWidthAndWhiteSupportCount": 6,
+      "approxFullChordTileCapacityOnly": [
+        {
+          "combinedIndicative": 15,
+          "existingAuthoritativeUsedSlots": 9,
+          "newRows": 6,
+          "predictedNativePanelClaims": 6,
+          "sameUnmodifiedLimit": 12,
+          "tile": [
+            -10,
+            2
+          ]
+        }
+      ],
+      "candidateSourceStylesOnly": {
+        "lines": 6
+      },
+      "needsActualFiveHundredMetreTileMembership": "Counts use original unsplit chord geographic owner only, not a CPU or actual shader admission. Must rerun real nrn-panels with original guards.",
+      "oldFullRegionStrictQualified": 15,
+      "priorPublishedRowsOverlap": 9,
+      "window": {
+        "center": [
+          -63.7901,
+          46.39349
+        ],
+        "id": "summerside-centre-390",
+        "name": "Summerside inland centre",
+        "provenance": "repo src/render/town-wall-optics.ts literal existing optical centre; exclude old 350m waterfront nomination and prior IDs. Discovery only, no mixing scenes.",
+        "radiusM": 390
+      }
+    }
+  ]
+}

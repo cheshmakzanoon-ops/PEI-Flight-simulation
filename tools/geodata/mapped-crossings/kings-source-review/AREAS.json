@@ -1,0 +1,14 @@
+{
+ "scope":"Coordinate-only preregistration before investigator opens local raw crossing rows. Kings geography diagnoses exact selected archive, no eligibility change, renderer or hold-out case. Alternate discovery uses original published landmarks and candidate-free counts only, not a selected new cohort.",
+ "projection":"Original shipped PEI local x/z: WGS84 about -63.2 longitude and 46.5 latitude; original WGS84 ellipsoid metres per degree.",
+ "windowCounts":"Nodes: fixed closed metre circle. Ways: any original segment touching same circle. True way membership and entire original pipeline provenance retained across whole province, not scoped to subset.",
+ "kings":[
+  {"id":"gt-courthouse-350","name":"Georgetown","center":[-62.53321509,46.184092727],"radiusM":350,"provenance":"repo tools/art/georgetown-courthouse-study/reproduce.mjs virtual legacy landmark origin; 350m matches earlier one-town radius scale"},
+  {"id":"souris-main-375","name":"Souris","center":[-62.25688,46.35259],"radiusM":375,"provenance":"repo src/render/town-wall-optics.ts literal Souris Main region"},
+  {"id":"montague-hall-350","name":"Montague","center":[-62.647026,46.163527],"radiusM":350,"provenance":"repo docs/qa/montague-hall-render-gate.json first signed landmark control; 350m separate discovery only"}
+ ],
+ "nonKingsAlternateDiscovery":[
+  {"id":"capital-basilica-350","name":"Charlottetown downtown","center":[-63.125295,46.233718],"radiusM":350,"provenance":"repo src/render/basilica.ts literal landmark from existing harbour-low route. Exclude all prior published or historical hold IDs, original predicates and capacity retained before candidate plan."},
+  {"id":"summerside-centre-390","name":"Summerside inland centre","center":[-63.7901,46.39349],"radiusM":390,"provenance":"repo src/render/town-wall-optics.ts literal existing optical centre; exclude old 350m waterfront nomination and prior IDs. Discovery only, no mixing scenes."}
+ ]
+}

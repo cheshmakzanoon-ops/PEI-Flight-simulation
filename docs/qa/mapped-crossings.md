@@ -31,3 +31,5 @@ Six 1080 × 640 frames were taken during three ordinary, moving Chase flights. T
 The two Summerside ladders visible in the older aerial reference each had pixels attributable to that crossing alone: 36 / 40 in the first frame, and 74 / 85 in the second. These pixels sit outside every other mapped crossing’s projected bounds.
 
 The two diagnostic colours test the depth-tested paint itself. A second scorer independently rebuilds the selected panels in the four road meshes from their registered vertices and projects each crossing into the real camera: no ordinary or diagnostic change fell outside the conservative projected screen bounds. [Captured matrices and frame hashes](../../tools/qa/mapped-crossings/native-receipt.json) · [Replay the native comparison](../../tools/qa/mapped-crossings/README.md) · [Geographic and memory registration](../../tools/qa/mapped-crossings/geometry.json).
+
+The later [Kings County source check](kings-crossing-source/) did not find a qualifying node and footway pair in the three fixed town areas. No crossings were inferred from roads alone.
