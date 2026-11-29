@@ -80,6 +80,7 @@ import {emitSourisMclean,sourisMcleanModel,MCLEAN_TILE,MCLEAN_ATLAS} from './sou
 import {macdonaldMaterialGLSL} from './montague-macdonald-material.ts';
 import {montagueMacdonaldModel,emitMacdonaldShell} from './montague-macdonald.ts';
 import {emitMontagueHall,montagueHallModel,MONTAGUE_HALL_TILE,MONTAGUE_HALL_ATLAS} from './montague-hall.ts';
+import {MONTAGUE_CIVIC_WIRE,montagueCivicDigest} from '../app/montague-civic-option.ts';
 import {victoriaMaterialGLSL} from './victoria-material.ts';
 import {emitVictoriaRow,victoriaRowModel,VICTORIA_TILE,VICTORIA_ATLAS} from './victoria-row.ts';
 import {waterStreetMaterialGLSL} from './water-street-material.ts';
@@ -92,7 +93,7 @@ import { PackedBytes } from '../sim/packed-bytes.ts';
 import { roofHeight,splitRoofEdge,splitRoofTriangle,type Triangle } from '../sim/roof-ridge.ts';
 import { lookupRoofFit,supportedRoofAtlas } from '../sim/fitted-roofs.ts';
 type Ring=[number,number][];
-type PreparedAtlas={atlas:Tile[];pack:PackedBytes;atlasHash?:string;spinnakers?:Bldg[];indianRiver?:Bldg[];kingsCrown?:Bldg[];residentProofIndex?:ArrayBuffer};
+type PreparedAtlas={atlas:Tile[];pack:PackedBytes;atlasHash?:string;spinnakers?:Bldg[];indianRiver?:Bldg[];kingsCrown?:Bldg[];montagueCivic?:Bldg[];residentProofIndex?:ArrayBuffer};
 interface Bldg {footprint:Ring;holes?:Ring[];height:number;minHeight?:number;}
 type ExteriorRecord={ordinal:number;footprint:readonly (readonly [number,number])[];height:number;minHeight:number};
 function matchesExterior(rows:Bldg[],spec:ExteriorRecord){
@@ -232,6 +233,21 @@ export type PointPrimVerifiedOwner=Readonly<{source:PointPrimStock;present:()=>b
  mount:(group:THREE.Group)=>PointPrimDrawLease|undefined}>;
 
 export class Buildings {
+ private pinnedMontagueCivic?:Bldg[];
+ private civicPainted?:Readonly<{
+  mesh:THREE.Mesh;geometry:THREE.BufferGeometry;material:THREE.Material;sky:THREE.Texture;
+ }>;
+ private montagueCivicWhole(g:THREE.BufferGeometry){
+  return g.index===null&&g.getIndirect()===null&&g.groups.length===0&&g.drawRange.start===0&&g.drawRange.count===Infinity&&
+   ['position','normal','uv','color','topFlag','facadeStyle'].every(name=>g.getAttribute(name)?.count===41529);
+ }
+ clearMontagueCivicPaint(){this.civicPainted=undefined;}
+ get montagueCivicPainted(){
+  const p=this.civicPainted;
+  return !!p&&this.wanted.has(MONTAGUE_HALL_TILE)&&this.meshes.get(MONTAGUE_HALL_TILE)===p.mesh&&
+   p.mesh.parent===this.scene&&p.mesh.visible&&p.mesh.geometry===p.geometry&&this.montagueCivicWhole(p.geometry)&&p.mesh.material===p.material&&
+   p.material===this.montagueMat&&p.material.visible&&this.scene.environment===p.sky&&this.montagueMat.uniforms.montagueSky.value===p.sky;
+ }
  private tiles:BoundTile[]=[];private pack:PackedBytes;private t:Terrain;private scene:THREE.Scene;
  private meshes=new Map<string,THREE.Mesh>();private loading=new Set<string>();private wanted=new Set<string>();private work:BoundTile[]=[];private failed=new Set<string>();
  private readonly fitted:boolean;private readonly farms:boolean;private readonly homes:boolean;private readonly atlasHash:string|undefined;
@@ -623,6 +639,23 @@ export class Buildings {
   finally{clearTimeout(timer);}
  }
  /** No visual, grade, or stock omission without the exact whole readable owner. */
+ // The literal north pass uses the same exact signed row bytes for the
+ // capability check and the later built tile. No second owner read.
+ static async prepareMontagueCivic():Promise<PreparedAtlas|undefined>{
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),3200),pin=MONTAGUE_CIVIC_WIRE;
+  try{
+   const a=await Buildings.openAtlas(c.signal,true);
+   const tile=a.atlas.find(t=>t.id===pin.tile),index=a.residentProofIndex;
+   if(c.signal.aborted||!index||a.atlasHash!==pin.atlas||!tile||tile.offset!==pin.offset||tile.bytes!==pin.bytes||tile.count!==pin.count||
+    !await montagueCivicDigest(index,pin.index))return;
+   const part=await a.pack.read(tile.offset,tile.bytes);
+   if(c.signal.aborted||!await montagueCivicDigest(part,pin.chunk))return;
+   const rows=await Buildings.decodeChunk(part),hall=rows[232];
+   if(c.signal.aborted||rows.length!==pin.count||!hall||!montagueHallModel(a.atlasHash,tile.id,232,hall.footprint,hall.holes))return;
+   return {...a,montagueCivic:rows};
+  }catch{return undefined;}
+  finally{clearTimeout(timer);}
+ }
  static async prepareIndianRiver(){
   const c=new AbortController(),timer=setTimeout(()=>c.abort(),2600);
   try{
@@ -647,7 +680,8 @@ export class Buildings {
  }
  static async create(scene:THREE.Scene,terrain:Terrain,sourisLight?:SourisLighting,casts?:BuildingShadows,spinnakers?:Promise<SpinnakersScene|undefined>,verified?:Promise<PreparedAtlas|undefined>,tryBeaconsfield=false,greenGablesGate?:()=>boolean,barnGate?:()=>boolean,rusticoRoof=false,churchArt?:ChurchArt,tryStation?:RailwayReview,tryStDavids?:LocalExteriorReview,townWallOptics?:TownWallOptics,keepLocalProofIndex=false,eastWallOptics?:TownWallOptics){
   const ready=(verified?await verified:undefined)??await Buildings.openAtlas(undefined,keepLocalProofIndex);
-  return new Buildings(scene,terrain,ready.atlas,ready.pack,ready.atlasHash,sourisLight,casts,spinnakers?await spinnakers:undefined,ready.spinnakers,tryBeaconsfield,greenGablesGate,barnGate,rusticoRoof,churchArt,ready.indianRiver,tryStation,tryStDavids,ready.kingsCrown,townWallOptics,ready.residentProofIndex,eastWallOptics);
+  const buildings=new Buildings(scene,terrain,ready.atlas,ready.pack,ready.atlasHash,sourisLight,casts,spinnakers?await spinnakers:undefined,ready.spinnakers,tryBeaconsfield,greenGablesGate,barnGate,rusticoRoof,churchArt,ready.indianRiver,tryStation,tryStDavids,ready.kingsCrown,townWallOptics,ready.residentProofIndex,eastWallOptics);
+  buildings.pinnedMontagueCivic=ready.montagueCivic;return buildings;
  }
  get townWallReview(){return this.townWallOptics!==undefined&&this.townWallOptics.mode!=='core';}
  get townWallProfile(){return this.townWallOptics===undefined?undefined:this.townWallOptics.mode??'expanded';}
@@ -1230,7 +1264,8 @@ export class Buildings {
      massingChunk=Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
     }catch{/** A crypto failure is stock geometry, not a missing streamed tile. */}
 
-   }else if(tile.id===KINGS_CROWN_BUILDINGS.tile&&this.pinnedKingsCrown)features=this.pinnedKingsCrown;
+   }else if(tile.id===MONTAGUE_HALL_TILE&&this.pinnedMontagueCivic)features=this.pinnedMontagueCivic;
+   else if(tile.id===KINGS_CROWN_BUILDINGS.tile&&this.pinnedKingsCrown)features=this.pinnedKingsCrown;
    else if(tile.id===CHURCH.tile&&this.pinnedChurch)features=this.pinnedChurch;
    else features=tile.id===SPINNAKERS_TILE&&this.pinnedSpinnakers?this.pinnedSpinnakers:await Buildings.decode(tile,this.pack);
    if(!this.wanted.has(tile.id))return;
@@ -1838,6 +1873,16 @@ export class Buildings {
   }
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.setAttribute('topFlag',new THREE.Float32BufferAttribute(R,1));g.setAttribute('facadeStyle',new THREE.Uint8BufferAttribute(F,1));g.computeVertexNormals();g.computeBoundingSphere();
   const mesh=new THREE.Mesh(g,actualPrince?this.sourceNeutralMaterial():actualRustico&&this.rusticoNeutralMat?this.rusticoNeutralMat:tile.id===SOURIS_ROOF.sourceTileId&&this.sourisMat?this.sourisMat:tile.id===WATER_STREET_TILE&&this.waterStreetMat?this.waterStreetMat:tile.id===VICTORIA_TILE&&this.victoriaMat?this.victoriaMat:tile.id===MONTAGUE_HALL_TILE&&this.montagueMat?this.montagueMat:tile.id===MCLEAN_TILE&&this.sourisMcleanMat?this.sourisMcleanMat:this.mat);mesh.position.set(ox,0,oz);
+  if(tile.id===MONTAGUE_HALL_TILE&&features===this.pinnedMontagueCivic&&mesh.material===this.montagueMat){
+   const stockMaterial=this.montagueMat,sky=this.scene.environment;
+   if(sky&&stockMaterial&&g.index===null&&P.length===41529*3){
+    mesh.onAfterRender=(_r,scene,camera,geometry,material)=>{
+     if(scene===this.scene&&camera instanceof THREE.PerspectiveCamera&&this.wanted.has(tile.id)&&this.meshes.get(tile.id)===mesh&&
+      mesh.parent===this.scene&&mesh.geometry===g&&geometry===g&&this.montagueCivicWhole(g)&&material===stockMaterial&&
+      this.scene.environment===sky&&stockMaterial.uniforms.montagueSky.value===sky)this.civicPainted={mesh,geometry:g,material,sky};
+    };
+   }
+  }
   if(usedDalton)mesh.userData.daltonMainHip=true;
   if(westSpan&&mesh.material===this.mat&&!townSpans?.length){
    const token={atlas:this.atlasHash??'',tile:tile.id,wire:massingChunk??'',row:SRS_WEST_WALL.row,ordinal:SRS_WEST_WALL.ordinal};

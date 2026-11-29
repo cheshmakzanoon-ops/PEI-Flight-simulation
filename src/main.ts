@@ -177,12 +177,13 @@ import {standardRusticoLighthouseRequested} from './app/scenery-profile.ts';
 import {standardGreenGablesHouseRequested} from './app/scenery-profile.ts';
 import {bowleyCoreRequested} from './app/scenery-profile.ts';
 import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
+import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_LABEL,montagueCivicRequested,montagueCivicSiteAdmitted} from './app/montague-civic-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
  const originalSearch=location.search,capeVisitorOption=northCapeVisitorOption(originalSearch),
   basinCoastOption=basinStandardCoastOption(capeVisitorOption.peerSearch);
- const daltonAsked=daltonCampusRequested(originalSearch);
+ const daltonAsked=daltonCampusRequested(originalSearch),civicAsked=montagueCivicRequested(originalSearch);
  const tryonSearch=withoutNorthCapeLightStock(basinCoastOption.peerSearch),seatQuery=new URLSearchParams(tryonSearch);
  const seatStock=seatQuery.has(CAPE_TRYON_SKY_SEAT_STOCK),peerSearch=withoutCapeTryonSkySeatStock(tryonSearch);
  const forestAir=georgetownAirOption(peerSearch),forestBase=forestAir.requested?forestAir.stockSearch:peerSearch;
@@ -269,7 +270,7 @@ async function run(){
  const startPoint=projectSite(SITES[0].lon,SITES[0].lat);
  // Do not warm the explicit approach using unverified terrain. The left
  // branch stays exactly the old bookmark behavior on every ordinary load.
- const warmForest=daltonAsked?undefined:forestStream.warm(warmPoint?.x??startPoint.x,warmPoint?.z??startPoint.z);
+ const warmForest=daltonAsked||civicAsked?undefined:forestStream.warm(warmPoint?.x??startPoint.x,warmPoint?.z??startPoint.z);
  const crownStream=crownAsked?new ForestStream(import.meta.env.BASE_URL,fetch,'crown'):undefined;
  if(crownStream){const p=warmPoint??startPoint;void crownStream.warm(p.x,p.z);}
  let crownX=Infinity,crownZ=Infinity;
@@ -321,8 +322,9 @@ async function run(){
  const preRoadJob=useMontague||useBaywalk||churchAsked||hogGroundAsked||duneReliefAsked||crownGradeWanted?Roads.prepareMontague():undefined;
  const montagueRoadJob=useMontague?preRoadJob:undefined;
  const spinnakersJob=options.has('spinnakersPreview')?loadSpinnakersDeck(worldBase):undefined;
- const preBuildingJob=useBaywalk?Buildings.prepareBaywalk():churchAsked?Buildings.prepareIndianRiver():
-  crownGradeJob?.then(([make,hedges])=>make&&hedges?Buildings.prepareKingsDryCrown(fetch,ridgePreview?3300:1450):undefined);
+ const civicBuildingJob=civicAsked?Buildings.prepareMontagueCivic():undefined;
+ const preBuildingJob=civicBuildingJob??(useBaywalk?Buildings.prepareBaywalk():churchAsked?Buildings.prepareIndianRiver():
+  crownGradeJob?.then(([make,hedges])=>make&&hedges?Buildings.prepareKingsDryCrown(fetch,ridgePreview?3300:1450):undefined));
  const baywalkJob=useBaywalk?Promise.all([loadBaywalkCourt(worldBase),spinnakersJob,preRoadJob,preBuildingJob])
   .then(([court,deck,road,buildings])=>court&&deck&&buildings&&road?.digest===BAYWALK_ROAD_SHA&&road.roads[BAYWALK_ROAD_ORDINAL]?.flags===BAYWALK_ROAD_FLAGS?
    {court,deck,road:road.roads[BAYWALK_ROAD_ORDINAL].points}:undefined):undefined;
@@ -393,6 +395,12 @@ async function run(){
   terrain.meshElevation(daltonStart.x,daltonStart.z))&&
   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
  if(daltonSite)SITES.push(DALTON_CAMPUS_ROUTE);
+ const civicStart=civicAsked?projectSite(MONTAGUE_CIVIC_SITE.lon,MONTAGUE_CIVIC_SITE.lat):undefined;
+ const civicSite=!!civicStart&&!cover.montague&&montagueCivicSiteAdmitted({terrainAndCover:standardLandAtlasMatches(terrain,terrainSha,cover)&&
+  await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded,
+  startOnLand:terrain.isLand(civicStart.x,civicStart.z)&&cover.distance(terrain,civicStart.x,civicStart.z)>0,
+  ...civicStart,y:terrain.contactHeight(civicStart.x,civicStart.z,true)})&&!!await civicBuildingJob;
+ if(civicSite)SITES.push(MONTAGUE_CIVIC_SITE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -414,7 +422,10 @@ async function run(){
  const context=renderer.getContext(),canTuft=!!rusticoSoil&&!options.has('noRusticoTufts')&&context.getParameter(context.SAMPLES)>=2;
  const dunelands=dunelandsJob&&cavendishAtlasMatches(DUNELANDS,terrainSha,cover.sourceSha,cover.sourceDecodedSha)?await dunelandsJob:undefined;
  const forestHeights=await woodland;
- if(daltonAsked){
+ if(civicAsked){
+  const p=civicSite&&civicStart?civicStart:(warmPoint??startPoint);
+  await forestStream.warm(p.x,p.z);
+ }else if(daltonAsked){
   const p=daltonSite&&daltonStart?daltonStart:(warmPoint??startPoint);
   await forestStream.warm(p.x,p.z);
  }else await warmForest;
@@ -907,8 +918,36 @@ async function run(){
   camera.parent===null&&camera.layers.mask===1&&!camera.reversedDepth&&camera.fov===53&&camera.zoom===1&&
   camera.near===.08&&camera.far===350000&&gl.getContextAttributes()?.depth===true&&supportsOpaqueCoverage(gl)&&
   gl.getParameter(gl.SAMPLES)===4;
+ let civicReady=false,civicLabel=false,civicFailed=false;
+ const clearCivicReady=()=>{
+  if(civicReady)buildings?.clearMontagueCivicPaint();
+  civicReady=false;
+  if(civicLabel){ui.setLocalScenery(MONTAGUE_CIVIC_LABEL,'other');civicLabel=false;}
+ };
+ const civicAtOwnSpawn=()=>!!civicStart&&f.status==='flying'&&f.time===0&&f.x===civicStart.x&&f.z===civicStart.z&&
+  f.heading===MONTAGUE_CIVIC_SITE.heading*RAD&&Math.abs(f.y-sceneSurface(f.x,f.z).height-MONTAGUE_CIVIC_SITE.height)<=1e-5;
+ const civicRaster=()=>{
+  const context=gl as WebGL2RenderingContext;
+  if(view!==0||location.search!==originalSearch||devicePixelRatio!==1||
+   renderer.domElement.clientWidth!==1080||renderer.domElement.clientHeight!==700||!supportsOpaqueCoverage(gl)||
+   renderer.getContext()!==gl||gl.isContextLost()||renderer.getRenderTarget()!==null||renderer.xr.isPresenting||
+   scene.overrideMaterial||renderer.getScissorTest()||renderer.clippingPlanes.length||renderer.localClippingEnabled||
+   !renderer.capabilities.isWebGL2||!renderer.capabilities.logarithmicDepthBuffer||renderer.capabilities.reversedDepthBuffer||
+   camera.parent||camera.layers.mask!==1||camera.reversedDepth||camera.fov!==53||camera.zoom!==1||camera.near!==.08||
+   camera.far!==350000||camera.aspect!==1080/700||renderer.getPixelRatio()!==1||gl.drawingBufferWidth!==1080||
+   gl.drawingBufferHeight!==700||gl.getParameter(gl.SAMPLES)!==4||gl.getParameter(gl.DEPTH_BITS)!==24||
+   gl.getParameter(gl.ALPHA_BITS)!==8||context.getParameter(context.DRAW_FRAMEBUFFER_BINDING)!==null||
+   context.getParameter(context.READ_FRAMEBUFFER_BINDING)!==null)return false;
+  const v=gl.getParameter(gl.VIEWPORT) as Int32Array;
+  return v[0]===0&&v[1]===0&&v[2]===1080&&v[3]===700;
+ };
  const start=(i:number,trustedBegin=false)=>{
   capeLightDispatchCamera(i,true);
+  if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
+    !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
+   i=SITES.findIndex(s=>s.id==='montague');ui.selected=i;
+  }
+  if(civicAsked)clearCivicReady();
   if(basinCoast){
    if(basinCoastLeaving)return;
    if(i!==basinCoastSite||basinCoastHeld||ui.mode==='map'||ui.mode==='crash'){leaveBasinCoast(i);return;}
@@ -1007,6 +1046,7 @@ async function run(){
    if(ui.mode!=='dispatch')return;
    if(basinCoast&&SITES[i]?.id!==BASIN_CANNERY_ROUTE){leaveBasinCoast(i);return;}
    if(daltonSite&&i!==activeSite)clearDaltonReady();
+   if(civicAsked&&i!==activeSite)clearCivicReady();
    if(i!==activeSite){seacowClay?.reset();forestPreview?.reset();princeReadyDisplayed=false;}
    if(i!==activeSite&&(capeLightRoute(i)||capeLightRoute(activeSite)||capeLightLabel))clearCapeLightDispatch();
    capeLightDispatchCamera(i);
@@ -1024,6 +1064,11 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(civicAsked){
+    clearCivicReady();
+    if(civicSite&&ui&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]===MONTAGUE_CIVIC_SITE&&!civicAtOwnSpawn())
+     reposition(activeSite);
+   }
    if(daltonSite&&(after==='dispatch'||(after!=='flight'&&after!=='paused'))){
     clearDaltonReady();
     if(after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]===DALTON_CAMPUS_ROUTE&&f.time>0)
@@ -1164,7 +1209,7 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
  window.addEventListener('pagehide',()=>{kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
@@ -1412,7 +1457,7 @@ async function run(){
   const nearWharf=standardWharfRequested(options)?standardWharfLoader(worldBase,cover,terrain,terrainSha):undefined;
   if(nearWharf)v.enableStandardWharf(nearWharf);
   return buildings=v;
- }).catch(e=>{if(daltonSite)daltonBuildingFailed=true;warn('Building',e);});
+ }).catch(e=>{if(daltonSite)daltonBuildingFailed=true;if(civicSite)civicFailed=true;warn('Building',e);});
  if(mappedCrossingsRequested(new URLSearchParams(peerSearch))&&standardLandAtlasMatches(terrain,terrainSha,cover)){
   void Promise.all([roadReady,buildingReady,mappedSidewalks,mappedParking]).then(async([r,b,s,p])=>{
    const pins=CANOPY_FENCE.pins;
@@ -2188,6 +2233,7 @@ async function run(){
    if(visitorPhase==='active'&&(!wantsCapeDraw||capeLightPreview.phase!=='active'||!capeLightSupported()||!visitorReady()))
     resetVisitor(true);
   }
+  if(civicSite)buildings?.clearMontagueCivicPaint();
   if(basinBefore&&!checkBasinFrame())return;
   if(basinStop)ui.stop(basinStop);
   const endRidge=world.beginKingsRidgeDraw(camera);
@@ -2308,6 +2354,21 @@ async function run(){
    if(diagnostic)Object.assign(window,{islandAirDaltonRoof:{
     route:SITES[activeSite].id,phase:daltonRetired||daltonBuildingFailed?'stock':
      buildings?.daltonCampusRoofState??'waiting',readyPainted:daltonReadyPainted,retired:daltonRetired}});
+  }
+  if(civicSite){
+   const local=dispatch&&ui.selected===activeSite&&SITES[activeSite]===MONTAGUE_CIVIC_SITE;
+   const raster=local&&civicRaster()&&civicAtOwnSpawn();
+   civicReady=!!(raster&&buildings?.montagueCivicPainted);
+   if(local){
+    const state=civicReady?'ready':civicFailed||!raster?'stock':'waiting';
+    ui.setLocalScenery(MONTAGUE_CIVIC_LABEL,state,false,civicReady?'Former Town Hall scenery: Ready.':
+     state==='stock'?'The close pass is unavailable in this view. Begin will use Montague River.':
+     'Checking the former Town Hall scenery. Wait for Ready; beginning now will use Montague River.','replace');civicLabel=true;
+   }else if(civicLabel){ui.setLocalScenery(MONTAGUE_CIVIC_LABEL,'other');civicLabel=false;}
+   if(diagnostic)Object.assign(window,{islandAirMontagueCivic:{ready:civicReady,
+    ownerPainted:buildings?.montagueCivicPainted===true,site:SITES[activeSite].id}});
+  }else if(civicAsked&&dispatch&&SITES[ui.selected]?.id==='montague'){
+   ui.setLocalScenery(MONTAGUE_CIVIC_LABEL,'stock',false,'The close pass could not be verified. Begin uses the original Montague River departure.','replace');civicLabel=true;
   }
   if(basinCoastOption.requested&&dispatch&&SITES[ui.selected]?.id===BASIN_CANNERY_ROUTE){
    basinCoastReadyDisplayed=!!basinCoast&&world.basinStandardCoastLOD===112;

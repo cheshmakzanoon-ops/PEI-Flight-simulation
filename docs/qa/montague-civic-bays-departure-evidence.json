@@ -1,0 +1,113 @@
+{
+  "scope": "Optional verified original-render route and player lifecycle; no change to any physical building, material, flight dynamics or village. Not original material aperture authorization.",
+  "stockPlanSHA256": "1664f9284f92e69c32ce5734db218216fe4a1732106310a4ef45206601b117c0",
+  "readOnlyNativeSourceManifestSHA256": "b966b89d4f1874c70579207f15a5c4402cc5e3283e9ae1160b6e855897f0c921",
+  "readOnlyNativeBundleManifestSHA256": "7c1ccf64a2374e6c35e0158eecfe7f61d1bd7dcd1515278b18f4f45ee4aa4ce0",
+  "readOnlyNativeFullReceiptSHA256": "41f533e89f72c8cb8f133890457af570aa59c00785aa42991029fe848628341b",
+  "readOnlyNativeProducerScoreSHA256": "b6437618ef90f9325a6796b16554740a444fa8874ece77c38f19cd19ba14a5e0",
+  "readOnlyNativeIndependentScoreSHA256": "8c4216b03c566bd710010695601056dae97f2600dcda22134f7dbb880ae8b9ab",
+  "nativeComparison": {
+    "cssViewport": [
+      1080,
+      700
+    ],
+    "drawViewport": [
+      1080,
+      700
+    ],
+    "devicePixelRatio": 1,
+    "msaa": 4,
+    "alpha": "RGBA8, full existing alpha exact",
+    "requiredPurePerBay": 40,
+    "requiredCombined": 140,
+    "noExteriorSpill": true,
+    "stockNeutralAndRestoreExact": true,
+    "materialCapacity": false,
+    "frames": [
+      {
+        "actualDistance": 319.84869461597685,
+        "window": [
+          319,
+          327
+        ],
+        "pureNativePerBay": [
+          84,
+          73,
+          72
+        ],
+        "pureNativeCombined": 229,
+        "mixedDiscarded": 161,
+        "mostConnectedPureOldPanePixels": 72,
+        "bottomOriginRGBA": {
+          "old": "114bf44b1d6ac4bacadba5dcf000f2f4af838a66d79d5d0ee233c2dac5e4634f",
+          "neutral": "114bf44b1d6ac4bacadba5dcf000f2f4af838a66d79d5d0ee233c2dac5e4634f",
+          "hallA": "00a7e09092e75da0a6fee552e7e4787decac608dfd5170ac94d3f84758521e6b",
+          "hallB": "679fcaa2c394df08461618b329c7f01da6667f93d67678eb40a19a24af99b9a4",
+          "detailA": "7e20164a3a8591c41ce80286791ea1630e32370d952f5e168265a991e983751e",
+          "detailB": "5ea643d881484d14940ecfc579f6c47922d76f711ec36debbace9559bbd7c6a8",
+          "bayA": "5cb33434df33012f1492bb7d1c7104b369cea4ca47280cb33e131dd35a5d3f58",
+          "bayB": "799cba81406e65ade5ca56848c56454dd7c01a4d37e4dd560d6b3a8f4acb8ea1",
+          "restore": "114bf44b1d6ac4bacadba5dcf000f2f4af838a66d79d5d0ee233c2dac5e4634f"
+        },
+        "frameTopPNG": {
+          "old": "af74f3838486de12c1cb1830392b3c6364f3a795da1b656a85156b903ca38f48",
+          "neutral": "af74f3838486de12c1cb1830392b3c6364f3a795da1b656a85156b903ca38f48",
+          "hallA": "84fd155cd41fb494b32d999d017b2b2e031f8641ec16dc64ed4e317e89d04291",
+          "hallB": "546690a92291ac7cec672a0eb9dff0f97c6fe5ca983570a054d2e74ab307a350",
+          "detailA": "ffbc7bd5c3d290308edd14b157fe0280f37ff64bb2916859a202415cea47b843",
+          "detailB": "820a89b8ef2939d9690aa0d2b18b12ff2a1d0fe286df61aca7e23dc3dc69e6b5",
+          "bayA": "443d29c56292224cc7d1a0710dd6d6c5c5547d3af9f3ad094e92e03b000dafff",
+          "bayB": "bb77ccffedc8c973d6609d7f178a1dc0baad299430aaff685d609e5da49ba017",
+          "restore": "af74f3838486de12c1cb1830392b3c6364f3a795da1b656a85156b903ca38f48"
+        }
+      },
+      {
+        "actualDistance": 378.92036672599335,
+        "window": [
+          376,
+          384
+        ],
+        "pureNativePerBay": [
+          173,
+          152,
+          127
+        ],
+        "pureNativeCombined": 452,
+        "mixedDiscarded": 288,
+        "mostConnectedPureOldPanePixels": 82,
+        "bottomOriginRGBA": {
+          "old": "ee0d75726ae6274c041b02dab783ec6c9f222fbf28d7c66f2dff96abcce1ff4f",
+          "neutral": "ee0d75726ae6274c041b02dab783ec6c9f222fbf28d7c66f2dff96abcce1ff4f",
+          "hallA": "40713519421eccfe633884de124367e3fc97b1d6d22127b88c136db60923a021",
+          "hallB": "22794918448eb0730f75ed8765fdec3fd3d8deb90b9bcb10fa98249a1e5e4a18",
+          "detailA": "ee394e33ed5bf5380fbf113363fbd318ae0b50a8a3a872ab28a296dc8ec5da61",
+          "detailB": "f7d16f06f664a140c2655c3c5701518585b9800fd3384fbf34862db471c843ee",
+          "bayA": "8ef0b93d42280bed32e58c22f5f1ffca4b2ea13ac88b3db22ea6c5379633873c",
+          "bayB": "81fa3e244a322382272a58c4fee824f48646f45912e7a340147ac09d43218968",
+          "restore": "ee0d75726ae6274c041b02dab783ec6c9f222fbf28d7c66f2dff96abcce1ff4f"
+        },
+        "frameTopPNG": {
+          "old": "9c6b6cb2824c345b7614263d478fff5ccda45a6db48abd5c4537bcd96bb01f16",
+          "neutral": "9c6b6cb2824c345b7614263d478fff5ccda45a6db48abd5c4537bcd96bb01f16",
+          "hallA": "968e8739e47ca7dddbb96b721d95aa09eda09ed23b399da6eb178ae06f2c4cf3",
+          "hallB": "5c2f020f802d140f7dbcb1c21d3832287a2a97eb2f451a75db60caced1e8031a",
+          "detailA": "178bf4076307e1db5202b1f68c15fd9cde71b891f8c828edfdd7b46201ccaa7d",
+          "detailB": "302e4cb6641b82df1de7db8818b32f38128cf35420093291c03a55790eff10ed",
+          "bayA": "265bcf4c3151ab39965701fb661ad362296eec60325e3127106ec07cfaf6ab64",
+          "bayB": "a3fb7b681913694cec3be165887ecf576ce0a546fd80ca3c975ac0c76090c71e",
+          "restore": "9c6b6cb2824c345b7614263d478fff5ccda45a6db48abd5c4537bcd96bb01f16"
+        }
+      }
+    ]
+  },
+  "player": {
+    "bundleSHA256": "817d126af44ffbac894fede69fbad3b3d7f58445fe2028acd05b7358a1fdb52b",
+    "lifecycleReceiptSHA256": "f30c9ce2e24bb500845f0dc1f49e87123a778f225f3e46d7974ecc22e6013fd7",
+    "fallbackReceiptSHA256": "4bd6cdf61a7a2e58d4fe8b85c0529b0cc8784425dca6848f77044b688d6301a7",
+    "all1145TestsPassed": true,
+    "trustedActualLaunchAndFreshReadyAfterDispatchReturn": true,
+    "malformedIndexFallbackAndNextSelection": true,
+    "unsupportedViewportFallback": true,
+    "ordinaryAndDetailLegacyRetained": true
+  }
+}

@@ -148,7 +148,7 @@ export function sceneryDeparture(search:string,siteIds:readonly string[]){
  const i=wanted===null?-1:siteIds.indexOf(wanted);
  // Outside the admitted local bridge preview, keep a saved lower-pass
  // link in the same valley rather than sending it across the island.
- return Math.max(0,i<0&&wanted==='montague-bridge-low'?siteIds.indexOf('montague'):i);
+ return Math.max(0,i<0&&(wanted==='montague-bridge-low'||wanted==='montague-civic-bays')?siteIds.indexOf('montague'):i);
 }
 
 /** Standalone art reviews. They are intentionally not in the bundled detail profile. */
