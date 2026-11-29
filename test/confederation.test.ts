@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as THREE from 'three';
 import { addConfederationBridge } from '../src/render/confederation.ts';
-import { BRIDGE_LENGTH, NAV_SPAN, bridgeAt, isConfederationBridge, BRIDGE_SUPPORTS, BRIDGE_DECK_CONTROLS, bridgeGirderDepth } from '../src/sim/confederation.ts';
+import { BRIDGE_LENGTH, NAV_SPAN, bridgeAt, visualBridgeAt, isConfederationBridge, BRIDGE_SUPPORTS, BRIDGE_DECK_CONTROLS, bridgeGirderDepth } from '../src/sim/confederation.ts';
 
 test('joined NRN centreline follows roughly 12.9 km of water and approach spans', ()=>{
   assert.ok(BRIDGE_LENGTH>12800&&BRIDGE_LENGTH<13080);
@@ -42,7 +42,7 @@ test('main supports align with published controls at both approaches and the cha
 
 test('all visible supports have positive shaft length in the approximate deck profile',()=>{
   for(const {station,id,section} of BRIDGE_SUPPORTS){
-    const y=bridgeAt(station).y;
+    const y=visualBridgeAt(station).y;
     assert.ok(y-bridgeGirderDepth(station)>=(section==='main'?3.6:2.1),id);
   }
 });
@@ -52,21 +52,21 @@ test('visual deck meets the published MSL controls without seams or a second cre
   const station=(id:string)=>BRIDGE_SUPPORTS.find(p=>p.id===id)!.station;
   assert.equal(westShoulder,station('P26'));
   assert.equal(eastShoulder,station('P17'));
-  assert.equal(bridgeAt(westShoulder).y,40.8);
-  assert.equal(bridgeAt(eastShoulder).y,40.8);
-  assert.equal(bridgeAt(crest).y,59.06);
-  assert.equal(bridgeAt(station('P33')).y,40.8);
-  assert.equal(bridgeAt(station('P8')).y,40.8);
-  assert.equal(bridgeAt(0).y,9);
-  assert.equal(bridgeAt(BRIDGE_LENGTH).y,9);
+  assert.equal(visualBridgeAt(westShoulder).y,40.8);
+  assert.equal(visualBridgeAt(eastShoulder).y,40.8);
+  assert.equal(visualBridgeAt(crest).y,59.06);
+  assert.equal(visualBridgeAt(station('P33')).y,40.8);
+  assert.equal(visualBridgeAt(station('P8')).y,40.8);
+  assert.equal(visualBridgeAt(0).y,9);
+  assert.equal(visualBridgeAt(BRIDGE_LENGTH).y,9);
   for(const s of [station('W14'),station('P44'),westShoulder,crest,eastShoulder,station('P1'),station('E7')]){
-    const y=bridgeAt(s).y,l=bridgeAt(s-.1).y,r=bridgeAt(s+.1).y;
+    const y=visualBridgeAt(s).y,l=visualBridgeAt(s-.1).y,r=visualBridgeAt(s+.1).y;
     assert.ok(Math.abs((r-y)-(y-l))<1e-5,'a joined station must not kink');
   }
   for(const [lo,hi,direction] of [[westShoulder,crest,1],[crest,eastShoulder,-1]]){
-    let prev=bridgeAt(lo).y;
+    let prev=visualBridgeAt(lo).y;
     for(let i=1;i<=200;i++){
-      const y=bridgeAt(lo+(hi-lo)*i/200).y;
+      const y=visualBridgeAt(lo+(hi-lo)*i/200).y;
       assert.ok(direction*(y-prev)>0);
       assert.ok(Math.abs(y-prev)/((hi-lo)/200)<.025,'the visual ramp must remain smooth');
       prev=y;
@@ -84,7 +84,7 @@ test('Three.js deck and pier mesh meet the vertical controls without changing su
   const ray=new THREE.Raycaster(), direction=new THREE.Vector3(0,-1,0);
   const {westShoulder,crest,eastShoulder}=BRIDGE_DECK_CONTROLS;
   for(const s of [westShoulder,crest,eastShoulder]){
-    const p=bridgeAt(s);
+    const p=visualBridgeAt(s);
     ray.set(new THREE.Vector3(p.x,100,p.z),direction);
     const y=ray.intersectObject(deck,false)[0]?.point.y;
     assert.ok(y!==undefined&&Math.abs(y-p.y)<.003,'matching deck mesh height');
@@ -97,7 +97,7 @@ test('Three.js deck and pier mesh meet the vertical controls without changing su
     const i=44-Number(id.slice(1)),p=BRIDGE_SUPPORTS.filter(q=>q.section==='main')[i].station;
     shafts.getMatrixAt(i,matrix);
     const top=new THREE.Vector3(0,.5,0).applyMatrix4(matrix);
-    const point=bridgeAt(p);
+    const point=visualBridgeAt(p);
     assert.ok(Math.hypot(top.x-point.x,top.z-point.z)<.004,id);
     assert.ok(Math.abs(top.y-(point.y-bridgeGirderDepth(p)+.35))<.003,id);
   }
@@ -111,7 +111,7 @@ test('mirror-image bridge parapets stand 1.10 m above the existing road and have
  const stations=['W13','P31','P22','P3','E6'].map(id=>BRIDGE_SUPPORTS.find(p=>p.id===id)!.station);
  stations.push(BRIDGE_DECK_CONTROLS.crest);
  for (const station of stations) {
-   const p=bridgeAt(station);
+   const p=visualBridgeAt(station);
    function ray(w:number,object:THREE.Mesh){
     cast.set(new THREE.Vector3(p.x-p.dz*w,p.y+3,p.z+p.dx*w),down);
     return cast.intersectObject(object)[0]?.point.y;
@@ -134,7 +134,7 @@ test('bridge asphalt metric coordinates follow the deck and leave the rest of th
  const uv=g.getAttribute('uv'), pos=g.getAttribute('position');
  assert.equal(uv.count,pos.count);
  for(let i=0;i<pos.count;i++){
-  const station=uv.getX(i), w=uv.getY(i), p=bridgeAt(station);
+  const station=uv.getX(i), w=uv.getY(i), p=visualBridgeAt(station);
   assert.ok(station>=0&&station<=BRIDGE_LENGTH+.002);
   assert.ok(Math.abs(w)===5.5);
   assert.ok(Math.abs(pos.getY(i)-p.y)<.003);

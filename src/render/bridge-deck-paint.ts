@@ -1,3 +1,4 @@
+import {bridgePaintRevision} from './bridge-paint-revisions.ts';
 import {Mesh,MeshStandardMaterial,REVISION,ShaderLib} from 'three';
 
 /** Normal two-way pavement appearance, not a surveyed repaint, work-zone map or driving aid. */
@@ -54,6 +55,7 @@ export function attachBridgeDeckPaint(deck:Mesh,legacy:Mesh,revision=REVISION){
  const m=deck.material,p=deck.geometry.getAttribute('position'),uv=deck.geometry.getAttribute('uv');
  if(revision!=='187'||!(m instanceof MeshStandardMaterial)||m.customProgramCacheKey()!==key||
     !(legacy.material instanceof MeshStandardMaterial)||!legacy.visible||!p||!uv||uv.count!==p.count||uv.itemSize!==2||!deck.parent||deck.parent!==legacy.parent)return false;
+ if(deck.parent.children[0]!==deck||deck.parent.children[3]!==legacy||!bridgePaintRevision(deck.parent.children))return false;
  const prev=m.onBeforeCompile,priorKey=m.customProgramCacheKey.bind(m);
  // Preflight this exact installed standard shader and predecessor before disabling
  // a visible batch; future Three releases or changed ownership keep the fallback.

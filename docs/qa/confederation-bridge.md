@@ -1,6 +1,6 @@
 # Confederation Bridge approach and span geometry
 
-[Ordinary flight now shows continuous double-yellow centre and white shoulder markings.](confederation-deck-paint.md) The historical geometry and material development notes follow.
+[Ordinary flight now shows continuous double-yellow centre and white shoulder markings.](confederation-deck-paint.md) [The PEI-side approach now descends along a measured 2020 visual grade.](confederation-east-grade.md) The historical geometry and material development notes follow.
 
 ![Fixed New Brunswick approach before and after, cropped from the simulator](confederation-approach-comparison.webp)
 

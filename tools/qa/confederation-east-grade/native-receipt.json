@@ -1,0 +1,1259 @@
+{
+ "errors": [],
+ "captures": [
+  {
+   "kind": "flight",
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39356.611238608115,
+    "y": 264.9912153969168,
+    "z": 28584.61027830266,
+    "t": 0.4444444444444446,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39341.11119941604,
+     269.17795756550254,
+     28569.43195236228
+    ],
+    "quaternion": [
+     -0.02070468023486968,
+     0.9196398153591865,
+     0.04892898009331652,
+     0.3891527735087093
+    ],
+    "view": [
+     -0.6962628701737015,
+     -0.0761633932330662,
+     0.7137346517780288,
+     0,
+     6.938893903907225e-18,
+     0.994354542246799,
+     0.10610864391348282,
+     0,
+     -0.7177868873262304,
+     0.07387950896144085,
+     -0.6923321475550137,
+     0,
+     -6884.991365763496,
+     -5374.706451232705,
+     47830.08837243304,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "coast": {
+    "gameEndRoadY": 9,
+    "actualGround": 6.762145445991244,
+    "surface": {
+     "height": 6.436689655176105,
+     "land": true,
+     "runway": false
+    },
+    "stockRoadHorizon": 9
+   },
+   "paint": "pei-bridge-asphalt-v1:continuous-paint-v1",
+   "markedPrimitiveOrInstances": [
+    196,
+    1960,
+    196,
+    204,
+    6,
+    0,
+    4,
+    0
+   ],
+   "actualLiveTick": {
+    "png": "173b44e7bb92212233edfea89d8f01adfce5859132fa23274f60709f0a36805a",
+    "rgba": "be4bebdbd1194a025a981ee38baa4bb3a880587138861102592d08e27e706a17"
+   },
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "173b44e7bb92212233edfea89d8f01adfce5859132fa23274f60709f0a36805a",
+     "rgba": "be4bebdbd1194a025a981ee38baa4bb3a880587138861102592d08e27e706a17",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "stock": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "17b53f290264a49f1a774daaeebff1a29db36dcd71051b4c2c1b4a0ba49d4cb5",
+     "rgba": "eef3d75dd7ad8f4345dc719e586d67b474870cef4e5f50f2e389d4e9fe0afc0f",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "589f40b0c813d73e634b3c44c4ccdafcea287d2e5b868fc5baad6ed1d3c1ecef",
+     "rgba": "a6205ab1e33d4add1055f43b0849f51a3f0dc3bdd8afaec8eda0c527df81500f",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "c9b706a3657217ff7eac1ad5b9da323060a06a52e76e9647836f231c195607a9",
+     "rgba": "0512ba5e7c0c816603b0d643668e29d5421e64a551fcab8947ab021f1f0e503d",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "newPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "6f0fd2bdfd01ba586629870f5842374bca8b6a851b501b98d834a80c2a59d7ad",
+     "rgba": "cf7e3046ef00f89983816e0a804d6d844024d228e56ab95729145c1c66bd2424",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "37710a83869fb3f4e95b1d0dd949e1a1a08c44e685d5a600327933f16efdb4d1",
+     "rgba": "bbc1d62b58cf63533d2a61204a7d0aeb3468af43247870a70132ca2fca00b64c",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "restored": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "173b44e7bb92212233edfea89d8f01adfce5859132fa23274f60709f0a36805a",
+     "rgba": "be4bebdbd1194a025a981ee38baa4bb3a880587138861102592d08e27e706a17",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    }
+   },
+   "score": {
+    "changed": 3274,
+    "above2": 1994,
+    "oldOnlySupport": 75,
+    "newOnlySupport": 43,
+    "bothSupport": 4193,
+    "outsideChangedFacesAndShafts": 0,
+    "alphaIdentical": true,
+    "sameSortedOwnerMaterialQueue": true,
+    "sameSubmission": true,
+    "exactRestore": true,
+    "actualOrdinarySamePixels": true,
+    "bbox": [
+     534,
+     413,
+     670,
+     639
+    ]
+   }
+  },
+  {
+   "kind": "flight",
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39406.735582602225,
+    "y": 265.3415025440846,
+    "z": 28636.097802435244,
+    "t": 1.855555555555551,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39390.85535036407,
+     269.51272676056743,
+     28620.5290379797
+    ],
+    "quaternion": [
+     -0.02062769700854727,
+     0.9196668659898073,
+     0.048753221655477,
+     0.38911499212292167
+    ],
+    "view": [
+     -0.6963280420426043,
+     -0.07588243784175194,
+     0.7137009972616721,
+     0,
+     -2.0816681711721676e-17,
+     0.9943952429886709,
+     0.10572653745158762,
+     0,
+     -0.7177236639996709,
+     0.07362035281560808,
+     -0.692425292566781,
+     0,
+     -6887.326213754688,
+     -5364.129751618478,
+     47902.376291684726,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "coast": {
+    "gameEndRoadY": 9,
+    "actualGround": 6.762145445991244,
+    "surface": {
+     "height": 6.436689655176105,
+     "land": true,
+     "runway": false
+    },
+    "stockRoadHorizon": 9
+   },
+   "paint": "pei-bridge-asphalt-v1:continuous-paint-v1",
+   "markedPrimitiveOrInstances": [
+    196,
+    1960,
+    196,
+    204,
+    6,
+    0,
+    4,
+    0
+   ],
+   "actualLiveTick": {
+    "png": "21a30b6a7117641fe22ebe60cb50d44aefec94ecf81d3798e640059ede0d9389",
+    "rgba": "fdbf1fadc890ab5d5123dd281d4cfd2ea2eb74a767bfd49385e8da59a69d661a"
+   },
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "21a30b6a7117641fe22ebe60cb50d44aefec94ecf81d3798e640059ede0d9389",
+     "rgba": "fdbf1fadc890ab5d5123dd281d4cfd2ea2eb74a767bfd49385e8da59a69d661a",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "stock": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "a9677930ada90dd1e6ebe78f5b77b1f55caeec1efe8907692c26dece2041b09e",
+     "rgba": "e14019b189b78d5ab239d01d1e2670f891f28584d25545fd250c3138279e6707",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "0af191dc5851c9b47d1de14dc0f33904c64e9bc038a56248ca242a3e2b220775",
+     "rgba": "6222af0975bbe94178e414ba25aa8fceee4388fde0cdb979ee3c8d769f2cc672",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "08811e892b15c6361b419741e44e871b2737b051954ae705cf95769d8757b5ae",
+     "rgba": "a6ba4adf418bf6255cc5fe85433a2ef5159186ac3f02c0a84f74c328326ee20f",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "newPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "72faf80c7019d948b051f41cd68dcb98925b39bfba24bd14eeb1e1915b60d555",
+     "rgba": "77744a1667f3c165409825a8b1a8210c281620f0ba26679ca3a6e4241d0c7814",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "d45fcb5727e889d8bb48c51506fc0dfd428081a4de042f7e06cfdf08625fa8a2",
+     "rgba": "1b90a75b9643044dbf5ee10e239a857f5ffd5f4038d6a2c34429af67d2e706a5",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    },
+    "restored": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "png": "21a30b6a7117641fe22ebe60cb50d44aefec94ecf81d3798e640059ede0d9389",
+     "rgba": "fdbf1fadc890ab5d5123dd281d4cfd2ea2eb74a767bfd49385e8da59a69d661a",
+     "queue": "cdd2e0471aec16104d3f7eb69710b5eb5fcf8a7b20580ec2cc895d2ae4f75da4"
+    }
+   },
+   "score": {
+    "changed": 2855,
+    "above2": 1514,
+    "oldOnlySupport": 44,
+    "newOnlySupport": 39,
+    "bothSupport": 3801,
+    "outsideChangedFacesAndShafts": 0,
+    "alphaIdentical": true,
+    "sameSortedOwnerMaterialQueue": true,
+    "sameSubmission": true,
+    "exactRestore": true,
+    "actualOrdinarySamePixels": true,
+    "bbox": [
+     528,
+     412,
+     657,
+     639
+    ]
+   }
+  },
+  {
+   "kind": "oblique",
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39433.9768523767,
+    "y": 265.5480807918969,
+    "z": 28664.079410849943,
+    "t": 2.622222222222215,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -38939.18986240694,
+     57,
+     28174.496068649478
+    ],
+    "quaternion": [
+     -0.05321718201975626,
+     0.6290435318349378,
+     0.04323152975932099,
+     0.7743404945043056
+    ],
+    "view": [
+     0.2048705397825929,
+     -0.13390369652804093,
+     0.9695864386352129,
+     -0.0,
+     -2.42861286636753e-17,
+     0.9905979327450902,
+     0.13680546641546842,
+     0,
+     -0.97878907938799,
+     -0.028027409749746407,
+     0.2029443331890072,
+     0,
+     35554.38191506214,
+     -4480.9073987413185,
+     32029.25819285748,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "coast": {
+    "gameEndRoadY": 9,
+    "actualGround": 6.762145445991244,
+    "surface": {
+     "height": 6.436689655176105,
+     "land": true,
+     "runway": false
+    },
+    "stockRoadHorizon": 9
+   },
+   "paint": "pei-bridge-asphalt-v1:continuous-paint-v1",
+   "markedPrimitiveOrInstances": [
+    196,
+    1960,
+    196,
+    204,
+    6,
+    0,
+    4,
+    0
+   ],
+   "actualLiveTick": {
+    "png": "77d97ca5543f53eeb25ec46800ba6480c7da207753dd47956753aee5753dbc3b",
+    "rgba": "38e84c2a809f439361a93fb85bfe8ee315b1d7bc0bd1591799ab856e329899aa"
+   },
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "810eb541ebf29fcdae5cebe11aa1202009c72068894fcaede502074645193d9a",
+     "rgba": "a24454e9d9e8035589fa470717c824ee7e601ddf4688b6c993d77a93ebc6f294",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "stock": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "14403b7098b94bdf78e8ca6507c77ef43b6a2c8fb078bff3dcd79d75a42456cf",
+     "rgba": "348c6ec9af39bdb3b42e4bc17155efeaed697eaf4dd11b48a6ceea01216a4491",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "7ed7d5a3fa21f085c63427c4d6138c52d1073299518b6b24eca0fd01acbfe2be",
+     "rgba": "b3043d8f6f1f936c0e64e07f123fcb2bf03046ada551646430b5c2e77f74ec5c",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "bc44d54de7bb4dead94777bd30a775d98d2e1e768cc3266ed19473f5725b50e5",
+     "rgba": "bde704d2a4c6d7fd8fbd0fd56ce4b3ab087867e4838f5a7c5396ac625e13475c",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "newPink": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "7e431ed936af4719bbb2237c8f1aa380a2313630adfdab63f7a3b5f47b564b8f",
+     "rgba": "8cfd769f673d55547f31b529974b57a7278c4906cbe6f6d87bed605047b15c97",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "ccf75935748e9d8dbf320a3a9aef213289ca1d2b39ab12a67fca6ee8fcb9a526",
+     "rgba": "d29723ac9a179e8bfb517eea0da5754570102facee1d167d3c90ecb0523e40a9",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    },
+    "restored": {
+     "hit": [
+      [
+       0,
+       1308,
+       1
+      ],
+      [
+       1,
+       13080,
+       1
+      ],
+      [
+       2,
+       1308,
+       1
+      ],
+      [
+       4,
+       44,
+       44
+      ],
+      [
+       6,
+       12,
+       21
+      ],
+      [
+       5,
+       48,
+       44
+      ],
+      [
+       7,
+       32,
+       21
+      ]
+     ],
+     "calls": 54,
+     "triangles": 219383,
+     "png": "810eb541ebf29fcdae5cebe11aa1202009c72068894fcaede502074645193d9a",
+     "rgba": "a24454e9d9e8035589fa470717c824ee7e601ddf4688b6c993d77a93ebc6f294",
+     "queue": "716854c99f82e319d3f5e7ff90c6e9a7334f2146fe606a75946af40d1e49c9b5"
+    }
+   },
+   "score": {
+    "changed": 51797,
+    "above2": 51398,
+    "oldOnlySupport": 24857,
+    "newOnlySupport": 23897,
+    "bothSupport": 5324,
+    "outsideChangedFacesAndShafts": 0,
+    "alphaIdentical": true,
+    "sameSortedOwnerMaterialQueue": true,
+    "sameSubmission": true,
+    "exactRestore": true,
+    "actualOrdinarySamePixels": null,
+    "bbox": [
+     0,
+     257,
+     1079,
+     456
+    ]
+   }
+  }
+ ]
+}

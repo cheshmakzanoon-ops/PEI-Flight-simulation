@@ -1,0 +1,41 @@
+(window as any).__eastGradeStatus=()=>({site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,mainland:(window as any).islandAirDiagnostics?.mainland});
+(window as any).__eastGradeCapture=(kind:string)=>{
+ const group=scene.getObjectByName('Confederation Bridge') as THREE.Group;if(group?.parent!==scene||group.children.length!==8)throw Error('unknown bridge');
+ const oldGroup=QAoldBridge(new THREE.Scene());const owners=group.children as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>[],prior=oldGroup.children as typeof owners;
+ const meshes=owners.map((o,i)=>{
+  const old=prior[i],next=o.geometry,prev=old.geometry,np=next.getAttribute('position'),op=prev.getAttribute('position'),nn=next.getAttribute('normal'),on=prev.getAttribute('normal');
+  const ni=o instanceof THREE.InstancedMesh?o:undefined,oi=old instanceof THREE.InstancedMesh?old:undefined;if(!!ni!==!!oi||np.count!==op.count)throw Error('different bridge topology');
+  const mask=new Float32Array(ni?ni.count:np.count);let count=0;
+  if(ni&&oi){const a=new THREE.Matrix4(),b=new THREE.Matrix4();for(let j=0;j<ni.count;j++){ni.getMatrixAt(j,a);oi.getMatrixAt(j,b);if(!a.equals(b)){mask[j]=1;count++;}}}
+  else{for(let j=0;j<np.count;j+=3){let hit=false;for(let q=j*3;q<(j+3)*3;q++)hit||=np.array[q]!==op.array[q]||nn.array[q]!==on.array[q];if(hit){mask[j]=mask[j+1]=mask[j+2]=1;count++;}}}
+  function marked(g:THREE.BufferGeometry){const c=g.clone();c.setAttribute('qaEastFace',ni?new THREE.InstancedBufferAttribute(mask,1):new THREE.Float32BufferAttribute(mask,1));return c;}
+  return {o,ni,old:oi,prev,next,oldMark:count?marked(prev):prev,newMark:count?marked(next):next,oldMatrix:oi?.instanceMatrix,newMatrix:ni?.instanceMatrix,oldSphere:oi?.boundingSphere,newSphere:ni?.boundingSphere,count};
+ });
+ const mats=new Map<string,THREE.MeshStandardMaterial>(),link=renderer.renderBufferDirect,frames:any={};const {x,y,z}=camera.position,rot=camera.quaternion.clone(),up=camera.up.clone();
+ function paint(m:THREE.MeshStandardMaterial,sign:number){const k=m.uuid+sign;let copy=mats.get(k);if(copy)return copy;copy=m.clone();const prev=m.onBeforeCompile;copy.onBeforeCompile=(s,r)=>{prev.call(m,s,r);
+   const cv='#include <common>',bv='#include <begin_vertex>',q='#include <dithering_fragment>';if(s.vertexShader.split(cv).length!==2||s.vertexShader.split(bv).length!==2||s.fragmentShader.split(q).length!==2)throw Error('unexpected provenance');s.vertexShader=s.vertexShader.replace(cv,cv+'\nattribute float qaEastFace; varying float vEastGradeFace;').replace(bv,bv+'\nvEastGradeFace=qaEastFace;');
+   s.fragmentShader=s.fragmentShader.replace(cv,cv+'\nvarying float vEastGradeFace;').replace(q,q+'\nif(vEastGradeFace>.5)gl_FragColor=vec4('+(sign>0?'1.,0.,1.':'0.,1.,0.')+',1.);');};copy.customProgramCacheKey=()=>m.customProgramCacheKey()+':east-grade-diagnostic:'+sign;mats.set(k,copy);return copy;}
+ function mount(previous:boolean,mark=0){for(const s of meshes){s.o.geometry=previous?(mark?s.oldMark:s.prev):(mark?s.newMark:s.next);if(s.ni){s.ni.instanceMatrix=(previous?s.oldMatrix:s.newMatrix)!;s.ni.boundingSphere=(previous?s.oldSphere:s.newSphere)??null;}}}
+ function shot(k:string,previous:boolean,mark=0){mount(previous,mark);const queue:string[]=[],hit:any[]=[];renderer.renderBufferDirect=function(...a){const[cam,sc,g,m,o]=a;if(cam!==camera||sc!==scene)throw Error('wrong scene');const i=owners.indexOf(o as typeof owners[0]);queue.push(o.uuid+':'+m.uuid+':'+(i>=0?'bridge-'+i:g.uuid));if(i>=0){hit.push([i,(g.index?.count??g.getAttribute('position').count)/3,(o as any).count??1]);if(mark&&meshes[i].count)a[3]=paint(m as THREE.MeshStandardMaterial,mark);}return link.apply(this,a);};
+   try{renderer.render(scene,camera);frames[k]={png:renderer.domElement.toDataURL('image/png'),queue,hit,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}finally{renderer.renderBufferDirect=link;}}
+ const pose=(window as any).__eastGradeStatus();
+ try{
+  if(kind==='oblique'){const p=QAnewAt(QAlen-565),aim=QAnewAt(QAlen-606);camera.position.set(p.x-p.dz*195+p.dx*54,57,p.z+p.dx*195+p.dz*54);camera.up.set(0,1,0);camera.lookAt(aim.x,aim.y+2.2,aim.z);camera.updateMatrixWorld();}
+  else if(kind!=='flight')throw Error('unknown diagnostic pose');
+  const actual={position:camera.position.toArray(),quaternion:camera.quaternion.toArray(),view:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),w:renderer.domElement.width,h:renderer.domElement.height};
+  const endpoint=QAnewAt(QAlen),coast={gameEndRoadY:endpoint.y,actualGround:world.visualGroundHeight(endpoint.x,endpoint.z),surface:world.surface(endpoint.x,endpoint.z),stockRoadHorizon:QAoldAt(QAlen).y};
+  const paint=owners[0].material.customProgramCacheKey();if(!paint.endsWith(':continuous-paint-v1')||owners[3].visible)throw Error('lost deck paint');
+  shot('native',false);shot('stock',true);shot('oldPink',true,1);shot('oldGreen',true,-1);shot('newPink',false,1);shot('newGreen',false,-1);shot('restored',false);
+  return {kind,pose,actual,coast,paint,markedPrimitiveOrInstances:meshes.map(s=>s.count),frames};
+ }finally{
+  mount(false);renderer.renderBufferDirect=link;camera.position.set(x,y,z);camera.quaternion.copy(rot);camera.up.copy(up);camera.updateMatrixWorld();for(const s of meshes){if(s.count){s.newMark.dispose();s.oldMark.dispose();}s.prev.dispose();}for(const m of mats.values())m.dispose();for(const m of prior)m.material.dispose();}
+};
+// Capture inside the next existing renderer submission, after its first untouched readback,
+// while its real flight update and installed frame-scoped wrappers still apply.
+(window as any).__eastGradeNext=(kind:string)=>new Promise((resolve,reject)=>{
+ const ordinary=renderer.render;renderer.render=function(s,c){
+  const out=ordinary.call(this,s,c);if(s===scene&&c===camera){
+   renderer.render=ordinary;try{const frame=renderer.domElement.toDataURL('image/png');const res=(window as any).__eastGradeCapture(kind);res.sameNativeTick=frame;resolve(res);}catch(e){reject(e);}
+  }return out;
+ };
+});

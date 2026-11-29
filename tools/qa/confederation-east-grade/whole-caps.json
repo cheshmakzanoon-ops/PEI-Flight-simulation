@@ -1,0 +1,709 @@
+{
+  "source": "Native Three r187 cap×both exact Float32 rendered triangles, continuous piecewise plane extrema",
+  "mains": [
+    {
+      "id": "P44",
+      "originalMinLap": 0.5026039960818807,
+      "minCover": 12.587876577475214,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.587876577475214,
+      "criticalCapOffsetXZ": [
+        5.19255592693662,
+        -2.0160327212142874
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P43",
+      "originalMinLap": 0.46551975254796574,
+      "minCover": 12.590249259829392,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829392,
+      "criticalCapOffsetXZ": [
+        3.6529830471253897,
+        -3.433233063817616
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P42",
+      "originalMinLap": 0.5185979907790781,
+      "minCover": 12.590249259829235,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829235,
+      "criticalCapOffsetXZ": [
+        5.220470937521895,
+        -1.942603388139105
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P41",
+      "originalMinLap": 0.4526065233594032,
+      "minCover": 12.590249259829179,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829179,
+      "criticalCapOffsetXZ": [
+        -5.220470937521895,
+        1.942603388139105
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P40",
+      "originalMinLap": 0.4606635257954572,
+      "minCover": 12.590249259828997,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259828997,
+      "criticalCapOffsetXZ": [
+        1.7127594429184683,
+        -5.300328099423496
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P39",
+      "originalMinLap": 0.5274871514210275,
+      "minCover": 12.590249259829296,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829296,
+      "criticalCapOffsetXZ": [
+        2.368107548950913,
+        -4.666163219101254
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P38",
+      "originalMinLap": 0.4553893212630271,
+      "minCover": 12.590249259829257,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829257,
+      "criticalCapOffsetXZ": [
+        -4.248205637292737,
+        2.846836714282851
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P37",
+      "originalMinLap": 0.457314197486852,
+      "minCover": 12.590249259829307,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829307,
+      "criticalCapOffsetXZ": [
+        1.7375020143808797,
+        -5.292269171812222
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P36",
+      "originalMinLap": 0.52968548936148,
+      "minCover": 12.59024925982937,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59024925982937,
+      "criticalCapOffsetXZ": [
+        -5.249964797752909,
+        1.861423073671176
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P35",
+      "originalMinLap": 0.45935918843069956,
+      "minCover": 12.5902492598292,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.5902492598292,
+      "criticalCapOffsetXZ": [
+        -1.7375020143808797,
+        5.292269171812222
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P34",
+      "originalMinLap": 0.4532783821132327,
+      "minCover": 12.590249259829285,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829285,
+      "criticalCapOffsetXZ": [
+        5.246123925593565,
+        -1.8722198729228694
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P33",
+      "originalMinLap": 0.5213271145981757,
+      "minCover": 12.590249259829278,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829278,
+      "criticalCapOffsetXZ": [
+        -5.246123925593565,
+        1.8722198729228694
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P32",
+      "originalMinLap": 0.4626674904283625,
+      "minCover": 12.59024925982942,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59024925982942,
+      "criticalCapOffsetXZ": [
+        -1.6846061497635674,
+        5.3093432548485
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P31",
+      "originalMinLap": 0.45087407162852955,
+      "minCover": 12.590249259829395,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829395,
+      "criticalCapOffsetXZ": [
+        1.6846061497635674,
+        -5.3093432548485
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P30",
+      "originalMinLap": 0.5118608104865991,
+      "minCover": 12.590249259829466,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829466,
+      "criticalCapOffsetXZ": [
+        -5.23112885656883,
+        1.913717472270946
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P29",
+      "originalMinLap": 0.46563219558782976,
+      "minCover": 12.590249259829257,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829257,
+      "criticalCapOffsetXZ": [
+        -5.218534899337101,
+        1.9477978822105797
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P28",
+      "originalMinLap": 0.4471882412823973,
+      "minCover": 12.5902492598292,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.5902492598292,
+      "criticalCapOffsetXZ": [
+        5.218534899337101,
+        -1.9477978822105797
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P27",
+      "originalMinLap": 0.5018408478368706,
+      "minCover": 12.590249259829246,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829246,
+      "criticalCapOffsetXZ": [
+        -1.6494563138694502,
+        5.320368348118791
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P26",
+      "originalMinLap": 0.4688099897146145,
+      "minCover": 12.590249259829523,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829523,
+      "criticalCapOffsetXZ": [
+        -3.5043193985394914,
+        3.567790667741229
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P25",
+      "originalMinLap": 0.467800229695456,
+      "minCover": 12.404310150409763,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.404310150409763,
+      "criticalCapOffsetXZ": [
+        5.218358346202876,
+        -1.9482714548139484
+      ],
+      "centreMatY": 16.52711296081543,
+      "unraisedScaleY": 25.85422706604004
+    },
+    {
+      "id": "P24",
+      "originalMinLap": 0.7396756950227754,
+      "minCover": 12.127471472088956,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.127471472088956,
+      "criticalCapOffsetXZ": [
+        5.219952314218972,
+        -1.943996864847577
+      ],
+      "centreMatY": 19.182025909423828,
+      "unraisedScaleY": 31.164051055908203
+    },
+    {
+      "id": "P23",
+      "originalMinLap": 0.9804534885216611,
+      "minCover": 11.872394172228319,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 11.872394172228319,
+      "criticalCapOffsetXZ": [
+        1.6538132735877298,
+        -5.319015663571918
+      ],
+      "centreMatY": 22.137596130371094,
+      "unraisedScaleY": 37.075191497802734
+    },
+    {
+      "id": "P22",
+      "originalMinLap": 1.2111490782255885,
+      "minCover": 11.745511379505643,
+      "bottomCoverage": 0.9999999999999997,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 11.745511379505643,
+      "criticalCapOffsetXZ": [
+        1.4105366533185588,
+        -5.388637112275319
+      ],
+      "centreMatY": 24.191682815551758,
+      "unraisedScaleY": 41.18336486816406
+    },
+    {
+      "id": "P21",
+      "originalMinLap": 1.2248194828011236,
+      "minCover": 11.745435726615078,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 11.745435726615078,
+      "criticalCapOffsetXZ": [
+        -1.369044479135482,
+        5.39932806764773
+      ],
+      "centreMatY": 24.192123413085938,
+      "unraisedScaleY": 41.18424987792969
+    },
+    {
+      "id": "P20",
+      "originalMinLap": 0.9793231094482948,
+      "minCover": 11.87233113075785,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 11.87233113075785,
+      "criticalCapOffsetXZ": [
+        -5.078948256006697,
+        2.28720547831108
+      ],
+      "centreMatY": 22.138341903686523,
+      "unraisedScaleY": 37.076683044433594
+    },
+    {
+      "id": "P19",
+      "originalMinLap": 0.7390834436368863,
+      "minCover": 12.127407829318088,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.127407829318088,
+      "criticalCapOffsetXZ": [
+        -5.054352549028408,
+        2.341056675344589
+      ],
+      "centreMatY": 19.182579040527344,
+      "unraisedScaleY": 31.165157318115234
+    },
+    {
+      "id": "P18",
+      "originalMinLap": 0.4711976854041211,
+      "minCover": 12.4042994381226,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.4042994381226,
+      "criticalCapOffsetXZ": [
+        -5.037618527385348,
+        2.376851397955761
+      ],
+      "centreMatY": 16.527307510375977,
+      "unraisedScaleY": 25.8546142578125
+    },
+    {
+      "id": "P17",
+      "originalMinLap": 0.4694306743149852,
+      "minCover": 12.590249259829324,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829324,
+      "criticalCapOffsetXZ": [
+        1.135777530958876,
+        -5.453167396095523
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P16",
+      "originalMinLap": 0.507979302926973,
+      "minCover": 12.59024925982932,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59024925982932,
+      "criticalCapOffsetXZ": [
+        5.01065111283242,
+        -2.4331875426832994
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P15",
+      "originalMinLap": 0.4504829818735594,
+      "minCover": 12.590249259829388,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829388,
+      "criticalCapOffsetXZ": [
+        -5.01065111283242,
+        2.4331875426832994
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P14",
+      "originalMinLap": 0.4633138307990592,
+      "minCover": 12.590249259829136,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000004,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829136,
+      "criticalCapOffsetXZ": [
+        5.008239097289334,
+        -2.438147854871204
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P13",
+      "originalMinLap": 0.526312334958515,
+      "minCover": 12.590249259829353,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829353,
+      "criticalCapOffsetXZ": [
+        5.009847149274719,
+        -2.4348420692549553
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P12",
+      "originalMinLap": 0.45719494221894763,
+      "minCover": 12.590249259829466,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829466,
+      "criticalCapOffsetXZ": [
+        -3.8953035391491504,
+        3.3033872302142284
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P11",
+      "originalMinLap": 0.45639359124992396,
+      "minCover": 12.590249259829285,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829285,
+      "criticalCapOffsetXZ": [
+        1.1369551569005125,
+        -5.452921907795826
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P10",
+      "originalMinLap": 0.5244742737463284,
+      "minCover": 12.590249259829317,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829317,
+      "criticalCapOffsetXZ": [
+        -1.8042429910239512,
+        4.932915679210827
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P9",
+      "originalMinLap": 0.463390394396086,
+      "minCover": 12.59024925982936,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59024925982936,
+      "criticalCapOffsetXZ": [
+        -5.009847149274719,
+        2.4348420692549553
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P8",
+      "originalMinLap": 0.45013788725744774,
+      "minCover": 12.590249259829413,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.590249259829413,
+      "criticalCapOffsetXZ": [
+        1.135130375616427,
+        -5.453301995010406
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P7",
+      "originalMinLap": 0.5066155482725279,
+      "minCover": 12.59024925982937,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59024925982937,
+      "criticalCapOffsetXZ": [
+        -5.009032040841703,
+        2.436518342285126
+      ],
+      "centreMatY": 15.375,
+      "unraisedScaleY": 23.549999237060547
+    },
+    {
+      "id": "P6",
+      "originalMinLap": 0.4596058996535426,
+      "minCover": 12.587955319593743,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.587955319593743,
+      "criticalCapOffsetXZ": [
+        -1.1368476679708692,
+        5.452944214535819
+      ],
+      "centreMatY": 15.329564094543457,
+      "unraisedScaleY": 23.459129333496094
+    },
+    {
+      "id": "P5",
+      "originalMinLap": 0.44141735001495874,
+      "minCover": 12.604647720155025,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999997,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.604647720155025,
+      "criticalCapOffsetXZ": [
+        5.009799070081499,
+        -2.4349407599438564
+      ],
+      "centreMatY": 15.213393211364746,
+      "unraisedScaleY": 23.226787567138672
+    },
+    {
+      "id": "P4",
+      "originalMinLap": 0.43324113045668966,
+      "minCover": 12.59022420452088,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.59022420452088,
+      "criticalCapOffsetXZ": [
+        -1.2937406890588434,
+        5.3319402016742785
+      ],
+      "centreMatY": 15.09006404876709,
+      "unraisedScaleY": 22.98012924194336
+    },
+    {
+      "id": "P3",
+      "originalMinLap": 0.2572028550900818,
+      "minCover": 12.650944084773897,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 12.650944084773897,
+      "criticalCapOffsetXZ": [
+        -1.1375513097373187,
+        5.452797774261853
+      ],
+      "centreMatY": 13.80028247833252,
+      "unraisedScaleY": 20.40056610107422
+    },
+    {
+      "id": "P2",
+      "originalMinLap": 0.09999976233176966,
+      "minCover": 12.797818311843102,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 2.2743371324996245e-7,
+      "capRaiseToPoint10M": 2.3766823034621076e-7,
+      "remainingClearance": 12.797818074174872,
+      "criticalCapOffsetXZ": [
+        -1.1338092306323233,
+        5.4535768806199485
+      ],
+      "centreMatY": 11.314546585083008,
+      "unraisedScaleY": 15.429093360900879
+    },
+    {
+      "id": "P1",
+      "originalMinLap": 0.0999998154893138,
+      "minCover": 12.727360570624688,
+      "bottomCoverage": 0.9999999999999999,
+      "deckCoverage": 0.9999999999999999,
+      "suggestedDeltaY": 1.7656524995402414e-7,
+      "capRaiseToPoint10M": 1.845106862019552e-7,
+      "remainingClearance": 12.727360386114002,
+      "criticalCapOffsetXZ": [
+        -4.71248723418647,
+        2.671905484678479
+      ],
+      "centreMatY": 8.78823471069336,
+      "unraisedScaleY": 10.376470565795898
+    }
+  ]
+}

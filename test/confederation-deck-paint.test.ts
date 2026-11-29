@@ -18,8 +18,8 @@ function digest(m:T.Mesh){
  for(const k of Object.keys(m.geometry.attributes).sort())add(m.geometry.getAttribute(k),k);
  if(m.geometry.index)add(m.geometry.index,'index');if(m instanceof T.InstancedMesh)add(m.instanceMatrix,'instanceMatrix');return h.digest('hex');
 }
-test('stable actual ribbon, dash fallback and every unrelated bridge geometry/instance transform',()=>{
- const b=addConfederationBridge(new T.Scene()),m=b.children.map(o=>o as T.Mesh);
+test('Q544 legacy-grade ribbon, retired dash and all eight original bridge buffers remain replayable',()=>{
+ const b=addConfederationBridge(new T.Scene(),'legacy'),m=b.children.map(o=>o as T.Mesh);
  assert.deepEqual(m.map(digest),oldPins);assert.equal(m.length,8);assert.deepEqual(m.map(a=>a.visible),[true,true,true,false,true,true,true,true]);
  assert.equal(m[0].geometry.getAttribute('position').count,3924);assert.equal(m[3].geometry.getAttribute('position').count,4080);
  assert.equal((m[0].material as T.Material).customProgramCacheKey(),'pei-bridge-asphalt-v1:continuous-paint-v1');

@@ -1,11 +1,13 @@
 import { project, clamp } from './geo.ts';
+import {easternBridgeVisualElevation,matchesEastBridgeRegistration} from './bridge-east-profile.ts';
 
 /**
  * Statistics Canada National Road Network, PEI 22_1 / NB 15_0, OGL-Canada.
  * Centreline geometry selected by STRUNAMEEN=Confederation Bridge from both
  * regional GeoPackages and joined at their shared maritime boundary endpoint.
  * The visual elevation includes source-anchored main-span controls but is not
- * an as-built engineering survey; the abutments retain their inherited profile.
+ * an as-built engineering survey; the abutments retain their inherited profile; a later measured road-surface
+ * envelope improves only the rendered PEI-side approach away from its land tie.
  */
 const COORDS = [
   [-63.8152993, 46.163458],
@@ -59,6 +61,7 @@ for(let i=1;i<POINTS.length;i++) {
   distances.push(distances[i-1]+Math.hypot(b.x-a.x,b.z-a.z));
 }
 export const BRIDGE_LENGTH = distances.at(-1)!;
+const eastVisualRegistered=matchesEastBridgeRegistration(COORDS,POINTS,BRIDGE_LENGTH);
 const channel=project(-63.7521722,46.2099778);
 function closest(x:number,z:number) {
   let nearest=Infinity, along=0;
@@ -79,6 +82,13 @@ export function bridgeAt(s:number) {
   const a=POINTS[i-1],b=POINTS[i],len=distances[i]-distances[i-1];
   const f=(d-distances[i-1])/len,dx=(b.x-a.x)/len,dz=(b.z-a.z)/len;
   return {x:a.x+f*(b.x-a.x),y:deckElevation(d),z:a.z+f*(b.z-a.z),dx,dz};
+}
+/** Scene artwork only. The original bridgeAt() and its historical game heights
+ * stay unchanged for contact, interaction and existing non-visual consumers. */
+export function visualBridgeAt(s:number){
+  const point=bridgeAt(s);
+  if(eastVisualRegistered)point.y=easternBridgeVisualElevation(clamp(s,0,BRIDGE_LENGTH)-BRIDGE_LENGTH,point.y);
+  return point;
 }
 export function isConfederationBridge(x:number,z:number) {
   if(x < POINTS[0].x-50 || x > POINTS.at(-1)!.x+50) return false;

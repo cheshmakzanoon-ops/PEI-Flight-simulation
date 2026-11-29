@@ -1,9 +1,10 @@
 import * as THREE from 'three';
+import {eastShaftSeat} from './bridge-east-shaft-seat.ts';
 import {attachBridgeDeckPaint} from './bridge-deck-paint.ts';
 import {addBridgeAsphalt} from './bridge-asphalt.ts';
 import { addBridgeConcrete } from './bridge-concrete.ts';
 import { mainBridgeShaftGeometry } from './confederation-shaft.ts';
-import { bridgeAt, BRIDGE_LENGTH, BRIDGE_SUPPORTS, BRIDGE_DECK_CONTROLS, bridgeGirderDepth } from '../sim/confederation.ts';
+import { bridgeAt as stockBridgeAt,visualBridgeAt, BRIDGE_LENGTH, BRIDGE_SUPPORTS, BRIDGE_DECK_CONTROLS, bridgeGirderDepth } from '../sim/confederation.ts';
 
 const WIDTH = 11;
 // Moffatt et al. (CSCE 2013), §2: 1.10 m slip-formed barrier.
@@ -15,10 +16,11 @@ const CAP_INSET = .055;
 const KNEE_INSET = .09;
 const TOE_INSET = .26;
 const OUTSIDE = .16;
-type Point = ReturnType<typeof bridgeAt>;
+type Point = ReturnType<typeof stockBridgeAt>;
 
 /** Original visual model, not a survey of the bridge's structural components. */
-export function addConfederationBridge(scene: THREE.Scene) {
+export function addConfederationBridge(scene: THREE.Scene,profile:'measured'|'legacy'='measured'):THREE.Group {
+  const bridgeAt=profile==='legacy'?stockBridgeAt:visualBridgeAt;let seatsValid=true;
   const bridge = new THREE.Group();
   bridge.name = 'Confederation Bridge';
   const deck = new THREE.MeshStandardMaterial({color:0x586063,roughness:.92,side:THREE.DoubleSide});
@@ -68,8 +70,8 @@ export function addConfederationBridge(scene: THREE.Scene) {
     const a=bridgeAt(s),b=bridgeAt(s+8);
     push(stripe,verts(a,-.11,.045),verts(b,-.11,.045),verts(b,.11,.045),verts(a,.11,.045));
   }
-  const surface=paint(asphalt,deck,roadMetric);paint(edges,concrete);paint(under,dark);const oldDash=paint(stripe,line);
-  attachBridgeDeckPaint(surface,oldDash);
+  const surface=paint(asphalt,deck,roadMetric);paint(edges,concrete);const underside=paint(under,dark);const oldDash=paint(stripe,line);
+
   // Original visible shapes. No underwater footing survey or bridge collision.
   const m=new THREE.Matrix4(),q=new THREE.Quaternion(),v=new THREE.Vector3(),scale=new THREE.Vector3();
   const up=new THREE.Vector3(0,1,0);
@@ -82,14 +84,27 @@ export function addConfederationBridge(scene: THREE.Scene) {
     const collars=new THREE.InstancedMesh(shield,shieldConcrete,supports.length);
     shafts.name=section+' bridge shafts';collars.name=section+' bridge shields';
     supports.forEach(({station},i)=>{
-      const p=bridgeAt(station),top=p.y-bridgeGirderDepth(station)+.35;
+      const p=bridgeAt(station);let top=p.y-bridgeGirderDepth(station)+.35;
       const shoulder=main?3.6:2.1;
       q.setFromAxisAngle(up,-Math.atan2(p.dz,p.dx));
+      if(main&&profile==='measured'&&p.y!==stockBridgeAt(station).y){
+        v.set(p.x,0,p.z);scale.set(1,1,1);m.compose(v,q,scale);
+        const seat=eastShaftSeat(shaft,underside.geometry,surface.geometry,m,top,shoulder);
+        if(!seat)seatsValid=false;else top=seat.nominal;
+      }
       v.set(p.x,(top+shoulder)/2,p.z);scale.set(1,top-shoulder,1);m.compose(v,q,scale);shafts.setMatrixAt(i,m);
       v.set(p.x,(shoulder-4)/2,p.z);scale.set(1,shoulder+4,1);m.compose(v,q,scale);collars.setMatrixAt(i,m);
     });
     shafts.computeBoundingSphere();collars.computeBoundingSphere();
     bridge.add(shafts,collars);
   }
+  if(!seatsValid){
+    // No partial co-owner install when a future deck/loft no longer proves contact.
+    const geometries=new Set<THREE.BufferGeometry>(),materials=new Set<THREE.Material>();
+    for(const obj of bridge.children)if(obj instanceof THREE.Mesh){geometries.add(obj.geometry);if(!Array.isArray(obj.material))materials.add(obj.material);if(obj instanceof THREE.InstancedMesh)obj.dispose();}
+    for(const g of geometries)g.dispose();for(const a of materials)a.dispose();
+    return addConfederationBridge(scene,'legacy');
+  }
+  attachBridgeDeckPaint(surface,oldDash);
   scene.add(bridge);return bridge;
 }

@@ -1,0 +1,341 @@
+{
+  "source": "Native Three r187 cap×both exact Float32 rendered triangles, continuous piecewise plane extrema",
+  "mains": [
+    {
+      "id": "W1",
+      "originalMinLap": 0.2961449077999392,
+      "minCover": 2.90098404860818,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.90098404860818,
+      "criticalCapOffsetXZ": [
+        -0.8123464757154579,
+        -2.9841402758611366
+      ],
+      "centreMatY": 4.867404937744141,
+      "unraisedScaleY": 5.534810543060303
+    },
+    {
+      "id": "W2",
+      "originalMinLap": 0.2643366446805473,
+      "minCover": 2.867446275532581,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.867446275532581,
+      "criticalCapOffsetXZ": [
+        -0.7889592375795473,
+        -2.9904084460576996
+      ],
+      "centreMatY": 6.720528602600098,
+      "unraisedScaleY": 9.241057395935059
+    },
+    {
+      "id": "W3",
+      "originalMinLap": 0.24423527076761076,
+      "minCover": 2.845696109572067,
+      "bottomCoverage": 0.9999999999999998,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.845696109572067,
+      "criticalCapOffsetXZ": [
+        -0.5011254297708421,
+        -2.761209462329529
+      ],
+      "centreMatY": 9.271024703979492,
+      "unraisedScaleY": 14.342048645019531
+    },
+    {
+      "id": "W4",
+      "originalMinLap": 0.24036786204969118,
+      "minCover": 2.8400816247960243,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.8400816247960243,
+      "criticalCapOffsetXZ": [
+        3.0717776535457233,
+        0.35941818795981817
+      ],
+      "centreMatY": 12.149687767028809,
+      "unraisedScaleY": 20.099374771118164
+    },
+    {
+      "id": "W5",
+      "originalMinLap": 0.24957349206891166,
+      "minCover": 2.8475839952330233,
+      "bottomCoverage": 0.9999999999999998,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.8475839952330233,
+      "criticalCapOffsetXZ": [
+        -0.7560333549845382,
+        -2.9989020389984944
+      ],
+      "centreMatY": 14.987314224243164,
+      "unraisedScaleY": 25.774627685546875
+    },
+    {
+      "id": "W6",
+      "originalMinLap": 0.27173616693021074,
+      "minCover": 2.868479518281127,
+      "bottomCoverage": 0.9999999999999998,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.868479518281127,
+      "criticalCapOffsetXZ": [
+        -0.7560333549845382,
+        -2.9989020389984944
+      ],
+      "centreMatY": 17.41469955444336,
+      "unraisedScaleY": 30.6294002532959
+    },
+    {
+      "id": "W7",
+      "originalMinLap": 0.312397536513231,
+      "minCover": 2.9022969971686834,
+      "bottomCoverage": 0.9999999999999996,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.9022969971686834,
+      "criticalCapOffsetXZ": [
+        -0.5139361674808107,
+        -2.7855429692762597
+      ],
+      "centreMatY": 19.062641143798828,
+      "unraisedScaleY": 33.9252815246582
+    },
+    {
+      "id": "W8",
+      "originalMinLap": 0.35000038146971235,
+      "minCover": 2.949998855590813,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.949998855590813,
+      "criticalCapOffsetXZ": [
+        -0.6240767708421626,
+        -2.5710161618516763
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W9",
+      "originalMinLap": 0.35000038146970525,
+      "minCover": 2.9499988555908203,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.9499988555908203,
+      "criticalCapOffsetXZ": [
+        0.1222353520949353,
+        2.4606523082536986
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W10",
+      "originalMinLap": 0.35000038146970525,
+      "minCover": 2.949998855590813,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.949998855590813,
+      "criticalCapOffsetXZ": [
+        1.8982009850477504,
+        1.7027426657953089
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W11",
+      "originalMinLap": 0.35000038146970525,
+      "minCover": 2.949998855590813,
+      "bottomCoverage": 1,
+      "deckCoverage": 1.0000000000000004,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.949998855590813,
+      "criticalCapOffsetXZ": [
+        0.6428685154686231,
+        2.648432725648502
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W12",
+      "originalMinLap": 0.35000038146970525,
+      "minCover": 2.949998855590813,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1.0000000000000002,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.949998855590813,
+      "criticalCapOffsetXZ": [
+        -0.6340686822609027,
+        -2.6121799528235856
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W13",
+      "originalMinLap": 0.35000038146971235,
+      "minCover": 2.949998855590813,
+      "bottomCoverage": 1.0000000000000002,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.949998855590813,
+      "criticalCapOffsetXZ": [
+        -1.7279071044433183,
+        -1.8925692993777414
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "W14",
+      "originalMinLap": 0.35000038146971235,
+      "minCover": 2.9499988555908203,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.9499988555908203,
+      "criticalCapOffsetXZ": [
+        -1.8767740956956978,
+        -1.7263312824134776
+      ],
+      "centreMatY": 19.575000762939453,
+      "unraisedScaleY": 34.95000076293945
+    },
+    {
+      "id": "E7",
+      "originalMinLap": 0.3487597291919151,
+      "minCover": 2.912526522397563,
+      "bottomCoverage": 0.9999999999999998,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.912526522397563,
+      "criticalCapOffsetXZ": [
+        -3.0874942283553537,
+        -0.17994275746968924
+      ],
+      "centreMatY": 11.416126251220703,
+      "unraisedScaleY": 18.632253646850586
+    },
+    {
+      "id": "E6",
+      "originalMinLap": 0.312539209673794,
+      "minCover": 2.9125310338224857,
+      "bottomCoverage": 1,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.9125310338224857,
+      "criticalCapOffsetXZ": [
+        0.7810108034080532,
+        2.8157571902117455
+      ],
+      "centreMatY": 10.446406364440918,
+      "unraisedScaleY": 16.692813873291016
+    },
+    {
+      "id": "E5",
+      "originalMinLap": 0.31253332325118777,
+      "minCover": 2.912560593575037,
+      "bottomCoverage": 0.9999999999999998,
+      "deckCoverage": 1,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.912560593575037,
+      "criticalCapOffsetXZ": [
+        0.9470901320601115,
+        2.9441500997963885
+      ],
+      "centreMatY": 9.476686477661133,
+      "unraisedScaleY": 14.753373146057129
+    },
+    {
+      "id": "E4",
+      "originalMinLap": 0.33929033902253636,
+      "minCover": 2.939181202216446,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.939181202216446,
+      "criticalCapOffsetXZ": [
+        -0.22348265381484067,
+        2.0392015605717653
+      ],
+      "centreMatY": 8.696881294250488,
+      "unraisedScaleY": 13.19376277923584
+    },
+    {
+      "id": "E3",
+      "originalMinLap": 0.23994824369716383,
+      "minCover": 2.8437168594095663,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.8437168594095663,
+      "criticalCapOffsetXZ": [
+        0.1750619394790882,
+        2.3430589446748433
+      ],
+      "centreMatY": 7.430484294891357,
+      "unraisedScaleY": 10.660968780517578
+    },
+    {
+      "id": "E2",
+      "originalMinLap": 0.2786480990737843,
+      "minCover": 2.884854542885938,
+      "bottomCoverage": 1,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.884854542885938,
+      "criticalCapOffsetXZ": [
+        0.9474404166321619,
+        2.944037464902067
+      ],
+      "centreMatY": 5.0955657958984375,
+      "unraisedScaleY": 5.99113130569458
+    },
+    {
+      "id": "E1",
+      "originalMinLap": 0.33801846949260117,
+      "minCover": 2.9467473543694442,
+      "bottomCoverage": 0.9999999999999994,
+      "deckCoverage": 0.9999999999999998,
+      "suggestedDeltaY": 0,
+      "capRaiseToPoint10M": 0,
+      "remainingClearance": 2.9467473543694442,
+      "criticalCapOffsetXZ": [
+        0.502286535024262,
+        2.5999816974322316
+      ],
+      "centreMatY": 4.08243465423584,
+      "unraisedScaleY": 3.964869260787964
+    }
+  ]
+}
