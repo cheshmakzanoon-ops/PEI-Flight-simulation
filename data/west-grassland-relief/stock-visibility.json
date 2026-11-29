@@ -1,0 +1,49 @@
+{
+  "scope": "West q7-8 existing Standard stock geometry coverage only; no proposed surface rendered.",
+  "nativeReceipt": "5de5458e57e4a5b38aa2a38879cff448d87f2d3f7960ad56817cfbcb74f1c9b3",
+  "twoStockFrames": [
+    {
+      "time": 3.0111111111111026,
+      "resolvedRolePixels": 6775,
+      "opaqueWithinExactCell": [
+        1174,
+        779,
+        1324,
+        881,
+        585,
+        960,
+        627,
+        441
+      ],
+      "outsideTruePositiveAreaPixelSquares": 0,
+      "allRawHashesVerified": true,
+      "currentOldRGBA": "fc267f9dca849bd3c1ddd51f3fdd19938043c382074df62f4ae3a98887f0ecc8",
+      "oldRestored": true,
+      "callbacks": 251,
+      "triangles": 330392,
+      "receivedRoads": 15
+    },
+    {
+      "time": 4.0111111111110995,
+      "resolvedRolePixels": 9759,
+      "opaqueWithinExactCell": [
+        1756,
+        1122,
+        1964,
+        1276,
+        794,
+        1361,
+        865,
+        619
+      ],
+      "outsideTruePositiveAreaPixelSquares": 0,
+      "allRawHashesVerified": true,
+      "currentOldRGBA": "2cc8d6991616c88c07fa894fb8ad004cf981c0ba2d66de982fae9f0578968201",
+      "oldRestored": true,
+      "callbacks": 251,
+      "triangles": 330392,
+      "receivedRoads": 15
+    }
+  ],
+  "aircraftTravelM": 53.88447710319502
+}
