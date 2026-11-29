@@ -1,0 +1,125 @@
+{
+  "prelock": "4ae8ab1c1d113463c4656b542cb4501174d92ee015cec7be1208ec77c4401d85",
+  "oldTerrain": {
+    "P": "920c97dfac152913ce2074add5b30cf4a6f9e86f4f16497b0d356a0a48ce2b0d",
+    "UV": "5b3a78d0c405710128610029ffed60435870df58bd59dbe8129acf83ef141168",
+    "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "Etype": "Uint16Array",
+    "origin": [
+      -45697.731250785546,
+      0,
+      18291.05105404871
+    ],
+    "tile": {
+      "i": 8,
+      "j": 14,
+      "lod": 112,
+      "x0": -48744.2466675046,
+      "z0": 15360.440664173511,
+      "w": 6093.03083343811,
+      "d": 5861.220779750396
+    },
+    "seam": "112:56,56,112,112"
+  },
+  "oldBank": {
+    "P": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+    "UV": "776f93758e4d09ee470d16c7e774cd84fece93087da6a36fca2c852183ba0abf"
+  },
+  "vector": "b13b932509ccb4828eba54ed2753e3ad487d10c4ac9dd54f6ff188f0edfc1510",
+  "worldOriginXZ": [
+    -46514,
+    20489
+  ],
+  "indices": [
+    [
+      11115,
+      11228,
+      11116
+    ],
+    [
+      11228,
+      11229,
+      11116
+    ]
+  ],
+  "sourceWorldXZ": [
+    [
+      [
+        -46513.762195609765,
+        20489.008817720583
+      ],
+      [
+        -46513.762195609765,
+        20541.34109311121
+      ],
+      [
+        -46459.36009600039,
+        20489.008817720583
+      ]
+    ],
+    [
+      [
+        -46513.762195609765,
+        20541.34109311121
+      ],
+      [
+        -46459.36009600039,
+        20541.34109311121
+      ],
+      [
+        -46459.36009600039,
+        20489.008817720583
+      ]
+    ]
+  ],
+  "sourceFaceY": [
+    [
+      6.421951770782471,
+      5.0485734939575195,
+      4.861937522888184
+    ],
+    [
+      5.0485734939575195,
+      3.119999885559082,
+      4.861937522888184
+    ]
+  ],
+  "indexStartCount": [
+    66102,
+    6
+  ],
+  "primitiveCellXZ": [
+    [
+      -46513.762195609765,
+      20489.008817720583
+    ],
+    [
+      -46459.36009600039,
+      20541.34109311121
+    ]
+  ],
+  "signedPolygonRelativeXZ": [
+    [
+      54.6399040222168,
+      0.008817720226943493
+    ],
+    [
+      0.2378043830394745,
+      0.008817720226943493
+    ],
+    [
+      0.2378043830394745,
+      39.3704719543457
+    ],
+    [
+      54.6399040222168,
+      11.4010591506958
+    ]
+  ],
+  "sourceAreaOutsideOfRasterVetoM2": 1380.5592256698874,
+  "continuousInsetPolygonUpperBoundM2": 1250.2169858331908,
+  "fullCellM2": 2846.9856585860252,
+  "minimumOfVectorOrSiteClosureReserveM": 0.7999999999966451,
+  "maxLocalF32VertexErrorM": 5.585997892802168e-07,
+  "caps": "Only points strictly inside the polygon with Euclidean edge distance >0.80m, original interpolated land-shader coast in [-4,0), actual Y\u22651.05m and original ocean-plane guard may be eligible. No convex fill, no data beyond these actual two triangles. No runtime."
+}

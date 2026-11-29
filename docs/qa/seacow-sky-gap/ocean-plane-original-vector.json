@@ -1,0 +1,506 @@
+{
+  "provenance": {
+    "lock": "d4194742bc3759d9c74ad382d69ad8ebbe60e2879e33e34b95b1701484fa82e0",
+    "twoActualOldFrames": "bcd0cd2967e9e23d2401cf3abeae0afa28dfb4e7f689cf276680c40091669935",
+    "rayCensus": "b8be2794c11bbb9823e64c210c848acc76e237c86237090448d0cdff4d616b29",
+    "originalStatsCan2021PRUID11": "b13b932509ccb4828eba54ed2753e3ad487d10c4ac9dd54f6ff188f0edfc1510",
+    "horizontalCoordinates": "Local WGS84 simulator metric projection, full pixel four corners from inverse native homography to original OCEAN_Y; native plane roundoff below 1e-9m here. Full original polygon, actual 111 components and their enclosed holes; no new acquisition. Nominal game metres, not a physical bank position. Candidate witnesses must clear original cartography, not just its 47m raster."
+  },
+  "geometry": {
+    "twoSubjectSegments": [
+      [
+        -46530.76171875,
+        20532.10546875
+      ],
+      [
+        -46483.16015625,
+        20508.40234375
+      ],
+      [
+        -46435.55859375,
+        20486.853515625
+      ]
+    ],
+    "lengthAlong": 105.4284603828954,
+    "chord": 105.41050361037472,
+    "allFullFootprintsUnionAABB": {
+      "gameXZ": [
+        -46789.94705261923,
+        20444.668486271552,
+        -46385.8760865615,
+        20570.204494763853
+      ],
+      "wgs84LonLat": [
+        -63.809540990162034,
+        46.31495138586174,
+        -63.80427708557865,
+        46.31608070202395
+      ]
+    }
+  },
+  "poses": [
+    {
+      "elapsed": 16.022222222222172,
+      "all": {
+        "n": 80,
+        "centerBounds": {
+          "gameXZ": [
+            -46713.99912997063,
+            20446.700145134644,
+            -46386.119991992746,
+            20531.024529338203
+          ],
+          "wgs84LonLat": [
+            -63.80855160302039,
+            46.315303847029824,
+            -63.80428026297823,
+            46.3160624253142
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46715.910283217694,
+            20444.668486271552,
+            -46385.8760865615,
+            20533.370457084508
+          ],
+          "wgs84LonLat": [
+            -63.808576499954796,
+            46.31528274317165,
+            -63.80427708557865,
+            46.31608070202395
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 21.559133654207187,
+          "median": 29.048859654903122,
+          "max": 39.3764916471696
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 19.55277613659632,
+          "median": 23.133229568760584,
+          "max": 36.22448658127564
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 19.71974064601186,
+          "median": 27.141698065678412,
+          "max": 36.76048575134464
+        },
+        "centerInsideVectorLand": 80,
+        "fullPixelStrictInsideLand": 80,
+        "touchesAnyOriginalLand": 80,
+        "insideTwoSegmentLongitudinalSlab": 65,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1241": 10,
+          "1232": 1,
+          "1236": 32,
+          "1221": 33,
+          "1223": 4
+        }
+      },
+      "twoOldQuadsAll": {
+        "n": 65,
+        "centerBounds": {
+          "gameXZ": [
+            -46505.11946172677,
+            20473.476233203015,
+            -46470.374756599405,
+            20489.317591936775
+          ],
+          "wgs84LonLat": [
+            -63.805830490306526,
+            46.315679040721655,
+            -63.80537786483246,
+            46.31582154885669
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46505.856657188364,
+            20471.376194032848,
+            -46469.79146848884,
+            20491.388797028776
+          ],
+          "wgs84LonLat": [
+            -63.80584009388336,
+            46.31566040825585,
+            -63.80537026623415,
+            46.315840440712535
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 26.61936767562454,
+          "median": 28.871799335783965,
+          "max": 31.83746017832598
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 20.735749312372718,
+          "median": 22.957205482831057,
+          "max": 25.447417353091623
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 24.74310011872581,
+          "median": 26.95801298414774,
+          "max": 29.897350576004836
+        },
+        "centerInsideVectorLand": 65,
+        "fullPixelStrictInsideLand": 65,
+        "touchesAnyOriginalLand": 65,
+        "insideTwoSegmentLongitudinalSlab": 65,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1236": 32,
+          "1221": 33
+        }
+      },
+      "robustAllOldRoles": {
+        "n": 39,
+        "centerBounds": {
+          "gameXZ": [
+            -46707.50738640669,
+            20476.063838687733,
+            -46473.47027133118,
+            20525.597945164973
+          ],
+          "wgs84LonLat": [
+            -63.8084670339185,
+            46.31535266433162,
+            -63.80541819065528,
+            46.315798270876684
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46709.38733980389,
+            20473.973673247467,
+            -46472.87526088113,
+            20527.96970521378
+          ],
+          "wgs84LonLat": [
+            -63.80849152440689,
+            46.31533132808723,
+            -63.805410439347966,
+            46.31581707390891
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 26.61936767562454,
+          "median": 28.0345189209958,
+          "max": 38.32844489358976
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 20.735749312372718,
+          "median": 22.16480919622836,
+          "max": 35.94005082206672
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 24.74310011872581,
+          "median": 26.13853261654109,
+          "max": 35.71742804057804
+        },
+        "centerInsideVectorLand": 39,
+        "fullPixelStrictInsideLand": 39,
+        "touchesAnyOriginalLand": 39,
+        "insideTwoSegmentLongitudinalSlab": 38,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1232": 1,
+          "1236": 18,
+          "1221": 20
+        }
+      },
+      "robustTwoOldQuads": {
+        "n": 38,
+        "centerBounds": {
+          "gameXZ": [
+            -46505.11946172677,
+            20476.063838687733,
+            -46473.47027133118,
+            20489.317591936775
+          ],
+          "wgs84LonLat": [
+            -63.805830490306526,
+            46.315679040721655,
+            -63.80541819065528,
+            46.315798270876684
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46505.856657188364,
+            20473.973673247467,
+            -46472.87526088113,
+            20491.388797028776
+          ],
+          "wgs84LonLat": [
+            -63.80584009388336,
+            46.31566040825585,
+            -63.805410439347966,
+            46.31581707390891
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 26.61936767562454,
+          "median": 27.99137027749512,
+          "max": 30.779783998561275
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 20.735749312372718,
+          "median": 22.15018864421188,
+          "max": 24.523865337948337
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 24.74310011872581,
+          "median": 26.1027272422967,
+          "max": 28.84377280902819
+        },
+        "centerInsideVectorLand": 38,
+        "fullPixelStrictInsideLand": 38,
+        "touchesAnyOriginalLand": 38,
+        "insideTwoSegmentLongitudinalSlab": 38,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1236": 18,
+          "1221": 20
+        }
+      },
+      "eligible": {
+        "n": 0
+      }
+    },
+    {
+      "elapsed": 18.07777777777805,
+      "all": {
+        "n": 141,
+        "centerBounds": {
+          "gameXZ": [
+            -46788.3037249259,
+            20477.261657013336,
+            -46463.30139392576,
+            20568.719438752036
+          ],
+          "wgs84LonLat": [
+            -63.80951958223891,
+            46.314964745357365,
+            -63.80528571887463,
+            46.31578749535808
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46789.94705261923,
+            20475.953499517662,
+            -46463.07055558723,
+            20570.204494763853
+          ],
+          "wgs84LonLat": [
+            -63.809540990162034,
+            46.31495138586174,
+            -63.8052827117024,
+            46.31579926348279
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 0.9923695951895323,
+          "median": 22.897811030862417,
+          "max": 31.40770102800809
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 0.1284128029003,
+          "median": 17.657370917320975,
+          "max": 28.976057430756555
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 0.3856240147192114,
+          "median": 21.790196068326768,
+          "max": 29.758587346512442
+        },
+        "centerInsideVectorLand": 141,
+        "fullPixelStrictInsideLand": 141,
+        "touchesAnyOriginalLand": 141,
+        "insideTwoSegmentLongitudinalSlab": 129,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "None": 2,
+          "1241": 7,
+          "1232": 3,
+          "1236": 62,
+          "1221": 67
+        }
+      },
+      "twoOldQuadsAll": {
+        "n": 129,
+        "centerBounds": {
+          "gameXZ": [
+            -46505.787223383835,
+            20477.261657013336,
+            -46463.30139392576,
+            20495.61945010102
+          ],
+          "wgs84LonLat": [
+            -63.805839189356796,
+            46.31562234949527,
+            -63.80528571887463,
+            46.31578749535808
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46506.15306158794,
+            20475.953499517662,
+            -46463.07055558723,
+            20496.919876866414
+          ],
+          "wgs84LonLat": [
+            -63.805843955196366,
+            46.315610650915865,
+            -63.8052827117024,
+            46.31579926348279
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 20.24491055254028,
+          "median": 22.786192562558345,
+          "max": 25.709015285855198
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 14.871440849626651,
+          "median": 17.528993285222498,
+          "max": 19.952516839369764
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 19.151044698414694,
+          "median": 21.6788946359726,
+          "max": 24.567476515816715
+        },
+        "centerInsideVectorLand": 129,
+        "fullPixelStrictInsideLand": 129,
+        "touchesAnyOriginalLand": 129,
+        "insideTwoSegmentLongitudinalSlab": 129,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1236": 62,
+          "1221": 67
+        }
+      },
+      "robustAllOldRoles": {
+        "n": 94,
+        "centerBounds": {
+          "gameXZ": [
+            -46701.71035500306,
+            20480.762615486048,
+            -46470.3225399875,
+            20530.629580559296
+          ],
+          "wgs84LonLat": [
+            -63.80839151495589,
+            46.315307399970884,
+            -63.80537718459733,
+            46.315756000896585
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46702.926193306135,
+            20479.456956497634,
+            -46470.070686545696,
+            20532.17965386594
+          ],
+          "wgs84LonLat": [
+            -63.80840735389844,
+            46.31529345558267,
+            -63.8053739036576,
+            46.31576774654483
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 20.24491055254028,
+          "median": 22.360534503533017,
+          "max": 30.6571581503758
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 14.871440849626651,
+          "median": 17.02832872861231,
+          "max": 28.783527982482667
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 19.151044698414694,
+          "median": 21.263782370668675,
+          "max": 29.010865328978944
+        },
+        "centerInsideVectorLand": 94,
+        "fullPixelStrictInsideLand": 94,
+        "touchesAnyOriginalLand": 94,
+        "insideTwoSegmentLongitudinalSlab": 93,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1232": 1,
+          "1236": 43,
+          "1221": 50
+        }
+      },
+      "robustTwoOldQuads": {
+        "n": 93,
+        "centerBounds": {
+          "gameXZ": [
+            -46501.490736041684,
+            20480.762615486048,
+            -46470.3225399875,
+            20494.564163465304
+          ],
+          "wgs84LonLat": [
+            -63.80578321824946,
+            46.31563184280534,
+            -63.80537718459733,
+            46.315756000896585
+          ]
+        },
+        "fullClosedPixelBounds": {
+          "gameXZ": [
+            -46501.84196041374,
+            20479.456956497634,
+            -46470.070686545696,
+            20495.860124162486
+          ],
+          "wgs84LonLat": [
+            -63.805787793712035,
+            46.315620184402476,
+            -63.8053739036576,
+            46.31576774654483
+          ]
+        },
+        "gameDistanceToOriginalVectorLandPositive": {
+          "min": 20.24491055254028,
+          "median": 22.353648206099006,
+          "max": 24.68170603412727
+        },
+        "oldSignedRasterGameDistance": {
+          "min": 14.871440849626651,
+          "median": 17.022167900009777,
+          "max": 18.992068971954723
+        },
+        "fullPixelMinDistanceToAppropriateOriginalBoundaryMetres": {
+          "min": 19.151044698414694,
+          "median": 21.253826623550157,
+          "max": 23.549732953717125
+        },
+        "centerInsideVectorLand": 93,
+        "fullPixelStrictInsideLand": 93,
+        "touchesAnyOriginalLand": 93,
+        "insideTwoSegmentLongitudinalSlab": 93,
+        "qualifiesOriginalVectorWetMargin": 0,
+        "firstCrossingHistogram": {
+          "1236": 43,
+          "1221": 50
+        }
+      },
+      "eligible": {
+        "n": 0
+      }
+    }
+  ],
+  "trueIntersectionOfEligibleFrameFootprintUnionsM2": 0,
+  "nomination": false,
+  "researchResult": "HOLD: fixed geometry screen; no physical source opened, no wet claim, no shader/geometry/permission to render."
+}

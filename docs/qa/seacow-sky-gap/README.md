@@ -24,3 +24,8 @@ python tools/qa/seacow-sky-gap/replay.py .
 ```
 
 The checker reconstructs the actual stitched 8-14 mesh, original curtain batch and signed cover, then verifies both decisions. For the complete optical replay, pass `--raw /path/to/original-stock-capture` for the two full old RGB and role pairs whose SHA-256 values are in the [source receipt](source-receipt.json). The small image here is a cropped illustration, not a substitute for the full native optical test. These source files are pinned to original renderer semantics; an incompatible new world implementation should fail instead of silently rebaselining.
+
+## Follow-up tests
+
+- [Why an ocean fill would be wrong](ocean-plane.md): every sampled historical gap footprint is inside the original land polygon.
+- [Restore only existing terrain colour](retained-land/): a detached test partly closes the slit in two real flight frames, without altering the original water. Not shipped.

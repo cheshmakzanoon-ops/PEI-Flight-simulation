@@ -1,0 +1,64 @@
+{
+  "scope": "Detached regular existing N112 ground colour on hardware clear samples only. No land/water classification, geometry, shore or aircraft support change. Not proof of real geography or playable/near contact.",
+  "method": "Independent World-vertex/closed clip and every changed pixel square, plus exact full/ROI PNG+RGBA pins, double-code native MSAA sample resolution and natural/preblend causal controls.",
+  "sourceSHA": "ff8d39a9b590f6b3500fb00f3c73d74718fb85841ed26bac5c392bae9a5ec550",
+  "rawReceiptSHA": "67a92a7f6781ec41331e217dee028b1746f0670557a870427dafd2c4fda4622a",
+  "both": [
+    {
+      "ordinaryModelTime": 16.01111111111106,
+      "nativeReadbacks": 19,
+      "rgbAny": 84,
+      "rgbGt2": 84,
+      "fullOldSkyStrong": 54,
+      "mixedOldSkyStrong": 30,
+      "emittedSamplesInAffected": {
+        "1": 8,
+        "2": 4,
+        "3": 18,
+        "4": 54
+      },
+      "mixedChangesOverOldCurtain": 30,
+      "mixedChangesOverOldWater": 0,
+      "zeroClippedPhysicalReceiverExteriorAndAnyEyeMask": true,
+      "skySamplesConserveExactlyOnAllAffected": true,
+      "rgbaRollbackAndAlphaExact": true,
+      "boundNativeCount": [
+        216,
+        231278
+      ],
+      "addedDrawAndTris": [
+        1,
+        2
+      ],
+      "allActualFollowingBlendPasses": 4
+    },
+    {
+      "ordinaryModelTime": 18.07777777777805,
+      "nativeReadbacks": 19,
+      "rgbAny": 179,
+      "rgbGt2": 179,
+      "fullOldSkyStrong": 124,
+      "mixedOldSkyStrong": 55,
+      "emittedSamplesInAffected": {
+        "1": 17,
+        "2": 16,
+        "3": 22,
+        "4": 124
+      },
+      "mixedChangesOverOldCurtain": 55,
+      "mixedChangesOverOldWater": 0,
+      "zeroClippedPhysicalReceiverExteriorAndAnyEyeMask": true,
+      "skySamplesConserveExactlyOnAllAffected": true,
+      "rgbaRollbackAndAlphaExact": true,
+      "boundNativeCount": [
+        216,
+        231446
+      ],
+      "addedDrawAndTris": [
+        1,
+        2
+      ],
+      "allActualFollowingBlendPasses": 4
+    }
+  ]
+}
