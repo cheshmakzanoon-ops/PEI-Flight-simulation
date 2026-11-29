@@ -177,7 +177,7 @@ import {standardRusticoLighthouseRequested} from './app/scenery-profile.ts';
 import {standardGreenGablesHouseRequested} from './app/scenery-profile.ts';
 import {bowleyCoreRequested} from './app/scenery-profile.ts';
 import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
-import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_LABEL,montagueCivicRequested,montagueCivicSiteAdmitted} from './app/montague-civic-option.ts';
+import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_LABEL,montagueCivicRasterDimensions,montagueCivicRequested,montagueCivicSiteAdmitted} from './app/montague-civic-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
@@ -928,18 +928,19 @@ async function run(){
   f.heading===MONTAGUE_CIVIC_SITE.heading*RAD&&Math.abs(f.y-sceneSurface(f.x,f.z).height-MONTAGUE_CIVIC_SITE.height)<=1e-5;
  const civicRaster=()=>{
   const context=gl as WebGL2RenderingContext;
-  if(view!==0||location.search!==originalSearch||devicePixelRatio!==1||
-   renderer.domElement.clientWidth!==1080||renderer.domElement.clientHeight!==700||!supportsOpaqueCoverage(gl)||
+  const width=gl.drawingBufferWidth,height=gl.drawingBufferHeight;
+  if(view!==0||location.search!==originalSearch||!montagueCivicRasterDimensions({width,height,
+    cssWidth:renderer.domElement.clientWidth,cssHeight:renderer.domElement.clientHeight,
+    deviceRatio:devicePixelRatio,rendererRatio:renderer.getPixelRatio(),cameraAspect:camera.aspect})||!supportsOpaqueCoverage(gl)||
    renderer.getContext()!==gl||gl.isContextLost()||renderer.getRenderTarget()!==null||renderer.xr.isPresenting||
    scene.overrideMaterial||renderer.getScissorTest()||renderer.clippingPlanes.length||renderer.localClippingEnabled||
    !renderer.capabilities.isWebGL2||!renderer.capabilities.logarithmicDepthBuffer||renderer.capabilities.reversedDepthBuffer||
    camera.parent||camera.layers.mask!==1||camera.reversedDepth||camera.fov!==53||camera.zoom!==1||camera.near!==.08||
-   camera.far!==350000||camera.aspect!==1080/700||renderer.getPixelRatio()!==1||gl.drawingBufferWidth!==1080||
-   gl.drawingBufferHeight!==700||gl.getParameter(gl.SAMPLES)!==4||gl.getParameter(gl.DEPTH_BITS)!==24||
+   camera.far!==350000||gl.getParameter(gl.SAMPLES)!==4||gl.getParameter(gl.DEPTH_BITS)!==24||
    gl.getParameter(gl.ALPHA_BITS)!==8||context.getParameter(context.DRAW_FRAMEBUFFER_BINDING)!==null||
    context.getParameter(context.READ_FRAMEBUFFER_BINDING)!==null)return false;
   const v=gl.getParameter(gl.VIEWPORT) as Int32Array;
-  return v[0]===0&&v[1]===0&&v[2]===1080&&v[3]===700;
+  return v[0]===0&&v[1]===0&&v[2]===width&&v[3]===height;
  };
  const start=(i:number,trustedBegin=false)=>{
   capeLightDispatchCamera(i,true);

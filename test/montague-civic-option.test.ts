@@ -4,7 +4,7 @@ import {test} from 'node:test';
 import {project} from '../src/sim/geo.ts';
 import {SITES,MONTAGUE_BRIDGE_DEPARTURE} from '../src/sim/places.ts';
 import {sceneryDeparture} from '../src/app/scenery-profile.ts';
-import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_WIRE,montagueCivicDigest,montagueCivicRequested,montagueCivicSiteAdmitted} from '../src/app/montague-civic-option.ts';
+import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_WIRE,montagueCivicDigest,montagueCivicRasterDimensions,montagueCivicRequested,montagueCivicSiteAdmitted} from '../src/app/montague-civic-option.ts';
 
 test('only the exact bookmark in Standard can offer the northern Hall pass',()=>{
  for(const query of ['?departure=montague-civic-bays','?scenery=standard&diagnostics&departure=montague-civic-bays',
@@ -43,4 +43,15 @@ test('Montague source capability matches only the original exact index and row b
  part[part.length-1]^=1;
  assert.equal(await montagueCivicDigest(part.buffer,pin.chunk),false);
  assert.equal(await montagueCivicDigest(Uint8Array.from([...idx,32]).buffer,pin.index),false);
+});
+
+test('north Montague admits only the two individually verified CSS/native rasters',()=>{
+ const root={width:1280,height:720,cssWidth:1280,cssHeight:720,deviceRatio:1,rendererRatio:1,cameraAspect:1280/720};
+ const size=(width:number,height:number)=>({...root,width,height,cssWidth:width,cssHeight:height,cameraAspect:width/height});
+ assert.equal(montagueCivicRasterDimensions(root),true);
+ assert.equal(montagueCivicRasterDimensions(size(1080,700)),true);
+ for(const bad of [size(1279,720),size(1280,721),size(1440,900),
+  {...root,cssWidth:1024,cssHeight:576,deviceRatio:1.25,rendererRatio:1.25},
+  {...root,deviceRatio:1.25},{...root,rendererRatio:2},{...root,cameraAspect:1080/700},
+  {...root,width:NaN},{...root,height:Infinity}])assert.equal(montagueCivicRasterDimensions(bad),false);
 });

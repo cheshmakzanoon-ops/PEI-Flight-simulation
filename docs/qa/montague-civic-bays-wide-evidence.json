@@ -1,0 +1,254 @@
+{
+  "scope": "Verify old stock readiness and the 1280x720 viewport only. Original class geometry, material, physics, map and previous viewport remain unchanged.",
+  "rendererOriginalRoleCertificate": {
+    "planSHA256": "b72da9d5cd6d2b32971d8d47661dcc0e2faf710534ccc2d460f88aea39cae7c5",
+    "sourceManifestSHA256": "fc2bb7b6bee29ee2a5648775f7e0c5e42175dd630be1c8bdfe25636e8e4df2ea",
+    "buildManifestSHA256": "3af1a3dc8bcd054795d860b88370da74832a1227f347b8f3098f6479eb9cdaa7",
+    "nativeFullReceiptSHA256": "bf4e5924fa11fa3ea7eb12d52bbc3eb223a5cba78c94efb4d7f0564c3d1ea901",
+    "producerResultSHA256": "bd5aeb718627c4c3e39dfec98e530fc707900f839eefefafca43e3ec1648f34f",
+    "independentResultSHA256": "cd16346c0269ff7fd2fa2fc0b5d85c3b8d094180dc4b792a23be2b6d81c5018e",
+    "noAlphaOrExteriorSpill": true,
+    "oldNeutralAndRestoreEqual": true,
+    "oldMaterialScopeAuthorized": false,
+    "pureBayThresholdEach": 40,
+    "pureBayThresholdCombined": 140,
+    "frames": [
+      {
+        "actualTravel": 320.42216307988946,
+        "travelWindow": [
+          319,
+          327
+        ],
+        "purePerBay": [
+          84,
+          89,
+          69
+        ],
+        "computedPureSum": 242,
+        "mixedRejected": 167,
+        "fullOldPiecesLargest8": 75,
+        "nativeRawHashes": {
+          "old": "eed9c36a3d17e1e54255fa80e01f3e557072f38c43be59d4d604987c727a3fd2",
+          "neutral": "eed9c36a3d17e1e54255fa80e01f3e557072f38c43be59d4d604987c727a3fd2",
+          "hallA": "9ff52413123117bc4ae605b0789917ac7d1c6137009019e8c7610e010a7fa033",
+          "hallB": "298020e2075607232e45375e7fe5680975c20539e8eed151e22b3f2b458a582c",
+          "detailA": "171e298d3bb261b2a8268c4ecb6f1559b5fdbf418c0277e29e9029c08d6efa8b",
+          "detailB": "36174c273f3cc2c71ff6ddccf03513331dc2553aab790730aa5856414e806ff3",
+          "bayA": "596d3c63d333c35d158f2abdef2d81636f50a62c4ab0f158c958ab769fac26d5",
+          "bayB": "07635020cb5d0be4d540bd9b69ba9459314bf3917b4171fe06b0293ef89545b2",
+          "restore": "eed9c36a3d17e1e54255fa80e01f3e557072f38c43be59d4d604987c727a3fd2"
+        },
+        "nativeUnmarkedPNG": "33432012d791d6c68ccdddd5110140287afb8340061ca970068fef17d0952c05",
+        "actualFormat": {
+          "contextAlpha": true,
+          "contextDepth": true,
+          "contextAntialias": true,
+          "samples": 4,
+          "redBits": 8,
+          "greenBits": 8,
+          "blueBits": 8,
+          "alphaBits": 8,
+          "depthBits": 24
+        },
+        "actualViewport": {
+          "inner": [
+            1280,
+            720
+          ],
+          "native": [
+            1280,
+            720
+          ],
+          "css": [
+            1280,
+            720
+          ],
+          "rawDPR": 1,
+          "rendererDPR": 1,
+          "viewport": [
+            0,
+            0,
+            1280,
+            720
+          ]
+        },
+        "independentGeometricEdgeMargin": 199
+      },
+      {
+        "actualTravel": 378.3468134197087,
+        "travelWindow": [
+          376,
+          384
+        ],
+        "purePerBay": [
+          173,
+          155,
+          137
+        ],
+        "computedPureSum": 465,
+        "mixedRejected": 310,
+        "fullOldPiecesLargest8": 73,
+        "nativeRawHashes": {
+          "old": "3e4d80d0af84eadd0452d4529ad139b796850f1d436962789e76a928aea4e49c",
+          "neutral": "3e4d80d0af84eadd0452d4529ad139b796850f1d436962789e76a928aea4e49c",
+          "hallA": "35e827839337ab719f5dd452bef14ec35f7081e09f56de8958c0b458f92967e6",
+          "hallB": "ec6e071da9e129d6666c2477b67cd0486d8b68af2f649bd7349ad8d1ab616c9a",
+          "detailA": "2bc938a93efb8eb184f7374232a88bbe218c01650b8440b68f094f76f90b3034",
+          "detailB": "91d628252abb50cf43adecf59398908eb260cd27171eb6098a24790e7dbf0c62",
+          "bayA": "8658ff2e7e09002075a3006ededad1adfe4d4da59337f0c14f171affcecfae95",
+          "bayB": "5dfe00d817b5e610adf92599b6d3ff946eb62900bd46a2ec88d03c5c0caec673",
+          "restore": "3e4d80d0af84eadd0452d4529ad139b796850f1d436962789e76a928aea4e49c"
+        },
+        "nativeUnmarkedPNG": "be40ce1c03f83d98630167a78ea766db63afabaceae58522101d9c45790d8c12",
+        "actualFormat": {
+          "contextAlpha": true,
+          "contextDepth": true,
+          "contextAntialias": true,
+          "samples": 4,
+          "redBits": 8,
+          "greenBits": 8,
+          "blueBits": 8,
+          "alphaBits": 8,
+          "depthBits": 24
+        },
+        "actualViewport": {
+          "inner": [
+            1280,
+            720
+          ],
+          "native": [
+            1280,
+            720
+          ],
+          "css": [
+            1280,
+            720
+          ],
+          "rawDPR": 1,
+          "rendererDPR": 1,
+          "viewport": [
+            0,
+            0,
+            1280,
+            720
+          ]
+        },
+        "independentGeometricEdgeMargin": 97
+      }
+    ]
+  },
+  "compiledPlayer": {
+    "testedBrowserBundle": "index-Bb-q8h9e.js",
+    "bundleSHA256": "f1c7c089997b1240870d0aca150acfa242a050a3b7519726f5acf89c831ec64e",
+    "actualGUIReceiptSHA256": "c756da7cc064e84557a8765c42890b5f8deb2e449fb9343562c9c71c96e757c5",
+    "readinessWindowsAllowedExactly": [
+      [
+        1080,
+        700
+      ],
+      [
+        1280,
+        720
+      ]
+    ],
+    "noHUDOverlap": [
+      {
+        "distance": 323.28951830291,
+        "r": [
+          575,
+          475,
+          675,
+          552
+        ],
+        "boxes": [
+          {
+            "id": "bar",
+            "rect": [
+              40.953125,
+              17,
+              1239.046875,
+              54.03125
+            ]
+          },
+          {
+            "id": "telemetry",
+            "rect": [
+              40.953125,
+              611.421875,
+              397.375,
+              674.640625
+            ]
+          },
+          {
+            "id": "inflight",
+            "rect": [
+              1155.171875,
+              639.453125,
+              1239.046875,
+              674.640625
+            ]
+          },
+          {
+            "id": "FOOTER",
+            "rect": [
+              0,
+              697.8125,
+              1280,
+              720
+            ]
+          }
+        ]
+      },
+      {
+        "distance": 380.6410314563983,
+        "r": [
+          560,
+          565,
+          700,
+          655
+        ],
+        "boxes": [
+          {
+            "id": "bar",
+            "rect": [
+              40.953125,
+              17,
+              1239.046875,
+              54.03125
+            ]
+          },
+          {
+            "id": "telemetry",
+            "rect": [
+              40.953125,
+              611.421875,
+              397.375,
+              674.640625
+            ]
+          },
+          {
+            "id": "inflight",
+            "rect": [
+              1155.171875,
+              639.453125,
+              1239.046875,
+              674.640625
+            ]
+          },
+          {
+            "id": "FOOTER",
+            "rect": [
+              0,
+              697.8125,
+              1280,
+              720
+            ]
+          }
+        ]
+      }
+    ],
+    "bothWidthsTrustedFlightAndFreshReady": true,
+    "realResizeFallbackAndDPRSpoofFallback": true,
+    "unitTestsPassed": 1146
+  }
+}

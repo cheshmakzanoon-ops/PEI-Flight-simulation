@@ -30,6 +30,12 @@ export function montagueCivicRequested(search:string){
 export function montagueCivicSiteAdmitted(q:{terrainAndCover:boolean;startOnLand:boolean;x:number;z:number;y:number}){
  return q.terrainAndCover&&q.startOnLand&&Math.abs(q.x-start.x)<=1e-10&&Math.abs(q.z-start.z)<=1e-10&&Math.abs(q.y-start.y)<=1e-5;
 }
+// These are two independently qualified raster sizes, not a range.
+export function montagueCivicRasterDimensions(q:{width:number;height:number;cssWidth:number;cssHeight:number;
+ deviceRatio:number;rendererRatio:number;cameraAspect:number}){
+ return q.deviceRatio===1&&q.rendererRatio===1&&q.width===q.cssWidth&&q.height===q.cssHeight&&
+  q.cameraAspect===q.width/q.height&&((q.width===1080&&q.height===700)||(q.width===1280&&q.height===720));
+}
 export async function montagueCivicDigest(data:ArrayBuffer,pin:string){
  if(!globalThis.crypto?.subtle)return false;
  const h=await crypto.subtle.digest('SHA-256',data);
