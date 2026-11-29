@@ -436,7 +436,7 @@ async function run(){
  const floorProfile=forestFloorProfile(options);
  const floor=floorProfile==='standard'&&(!standardLandAtlasMatches(terrain,terrainSha,cover)||
   renderer.capabilities.maxTextures<16)?false:floorProfile;
- const aircraft=createAircraft();
+ const aircraft=createAircraft(sky);
  const aircraftDepth=aircraftRunwayCastRequested(options)&&standardLandAtlasMatches(terrain,terrainSha,cover)&&
   gl.getParameter(gl.SAMPLES)===4&&renderer.capabilities.maxTextures>=16?
   new AircraftRunwayDepth(renderer,aircraft.root,aircraft.runwayCasters):undefined;

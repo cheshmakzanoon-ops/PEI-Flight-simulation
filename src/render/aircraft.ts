@@ -1,3 +1,4 @@
+import {makeCockpitDialGlass} from './cockpit-dial-glass.ts';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import {makePropeller} from './propeller.ts';
@@ -9,7 +10,7 @@ import { createCockpitTrim } from './cockpit-trim.ts';
 import { addFlightSurface, deflectionTarget, type SurfaceInput } from './flight-surfaces.ts';
 
 /** Original high-wing survey aircraft. Local +Y up, -Z forward. All dimensions in metres. */
-export function createAircraft() {
+export function createAircraft(dialSky?:THREE.Texture) {
  const runwayCasters:THREE.Mesh[]=[];
  const root=new THREE.Group(); root.name='Island Air • Survey 01';
  const mat=(color:number,roughness=.55,metalness=.2)=>new THREE.MeshStandardMaterial({color,roughness,metalness,side:THREE.DoubleSide});
@@ -239,6 +240,7 @@ export function createAircraft() {
   needles.push(needle);
  };
  for(let i=0;i<DIALS.length;i++)makeGauge(i);
+ if(dialSky)cockpit.add(makeCockpitDialGlass(dialSky));
  for(const x of [-.49,.49])for(const y of [.30,.46]){
   const screw=mesh(new THREE.SphereGeometry(.006,8,5),screwMat,cockpit);
   screw.position.set(x,y,-1.187);screw.scale.z=.45;

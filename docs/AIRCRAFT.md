@@ -40,7 +40,9 @@ Current in-engine display: equivalent airspeed, [three-hand geometric MSL altitu
 throttle percentage and vertical speed. The HUD also shows altitude numerically. The instrument on the right of the altimeter is commanded power, not
 measured engine RPM. These are development gauges, not certified avionics.
 The [pilot-view cowling finish](qa/pilot-cowling/) details the existing engine cover
-without changing the exterior model or flight behaviour.
+without changing the exterior model or flight behaviour. Four [seated glass
+instrument covers](qa/cockpit-dial-glass.md) add a restrained reflection
+from the existing sky texture without replacing any marks, dial or needle.
 
 ## Reference evidence to validate before tuning
 

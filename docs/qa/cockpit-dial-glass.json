@@ -1,0 +1,107 @@
+{
+  "status": "PASS mounted cockpit glazing only",
+  "errors": [],
+  "external": [],
+  "scope": "Native real current camera, same-frame instrument glass-only toggle. No control or geometry change between arms.",
+  "frames": [
+    {
+      "off": {
+        "calls": 251,
+        "triangles": 230852,
+        "sha256": "e6f914d9e6c2b037c40bb6b22f081a4f655adda82458b9a0662e78f5be07835a"
+      },
+      "on": {
+        "calls": 252,
+        "triangles": 231236,
+        "sha256": "44a351df54f8ad2a9e14ccec92c8af591faa46b5e795697638c44c071f0071e5"
+      },
+      "restore": {
+        "calls": 251,
+        "triangles": 230852,
+        "sha256": "e6f914d9e6c2b037c40bb6b22f081a4f655adda82458b9a0662e78f5be07835a"
+      },
+      "contextSamples": 4,
+      "camera": 5.637413483941685,
+      "view": 1,
+      "byDial": [
+        {
+          "rgbPixels": 12866,
+          "brightDetailPixels": 925
+        },
+        {
+          "rgbPixels": 12791,
+          "brightDetailPixels": 1153
+        },
+        {
+          "rgbPixels": 12898,
+          "brightDetailPixels": 779
+        },
+        {
+          "rgbPixels": 12885,
+          "brightDetailPixels": 641
+        }
+      ],
+      "observedOriginalBrightDetail": 3498,
+      "retainedAbove90PercentOfOriginalBrightness": 3498,
+      "difference": {
+        "rgbPixels": 51702,
+        "outside": 0,
+        "alpha": 0,
+        "maxRGBCode": 8
+      }
+    },
+    {
+      "off": {
+        "calls": 255,
+        "triangles": 262342,
+        "sha256": "3cc214386f937491085c403a4da88b4e7f150bc31f7f98737adbf11823b07128"
+      },
+      "on": {
+        "calls": 256,
+        "triangles": 262726,
+        "sha256": "5deaf12dd451e6da59f397ec6f8c80760a61a7ef93849f130789095329a235a4"
+      },
+      "restore": {
+        "calls": 255,
+        "triangles": 262342,
+        "sha256": "3cc214386f937491085c403a4da88b4e7f150bc31f7f98737adbf11823b07128"
+      },
+      "contextSamples": 4,
+      "camera": 5.673214769376781,
+      "view": 1,
+      "byDial": [
+        {
+          "rgbPixels": 12881,
+          "brightDetailPixels": 923
+        },
+        {
+          "rgbPixels": 12799,
+          "brightDetailPixels": 1155
+        },
+        {
+          "rgbPixels": 12902,
+          "brightDetailPixels": 779
+        },
+        {
+          "rgbPixels": 12881,
+          "brightDetailPixels": 643
+        }
+      ],
+      "observedOriginalBrightDetail": 3500,
+      "retainedAbove90PercentOfOriginalBrightness": 3500,
+      "difference": {
+        "rgbPixels": 51725,
+        "outside": 0,
+        "alpha": 0,
+        "maxRGBCode": 8
+      }
+    }
+  ],
+  "nativeROI": [
+    286,
+    600,
+    914,
+    744
+  ],
+  "pairedCropScale": 1
+}
