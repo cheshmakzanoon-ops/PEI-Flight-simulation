@@ -1,0 +1,3877 @@
+{
+  "case": "candidate",
+  "start": [
+    83998.23521005381,
+    14121.90408009384
+  ],
+  "rows": {
+    "160": {
+      "d": 163.80235657113494,
+      "xyz": [
+        83941.75970453667,
+        96.95251425430466,
+        13968.145407834872
+      ],
+      "simulationTime": 3.211111111111102,
+      "mode": "flight",
+      "view": 0,
+      "camera": [
+        83949.80761343063,
+        101.11683284035998,
+        13988.498780160566
+      ],
+      "worldToView": [
+        0.9281201223438281,
+        -0.039182565551933404,
+        0.3702131346363143,
+        0,
+        -6.938893903907228e-18,
+        0.9944457927077859,
+        0.10525001361417152,
+        0,
+        -0.37228085970202296,
+        -0.09768465551227445,
+        0.9229651507922555,
+        0,
+        -72707.85536109918,
+        4555.275315369267,
+        -44000.860862704925,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "raw": 0,
+      "samples": 4,
+      "dimensions": [
+        1080,
+        700,
+        1
+      ],
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": "basin-head-channel-v1",
+      "bank": true,
+      "actors": [
+        true,
+        true,
+        false
+      ],
+      "roles": [
+        {
+          "model": "bridge",
+          "count": 2592,
+          "name": "Survey-profile footbridge deck",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 10728,
+          "name": "Authored open rail and bracing",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 648,
+          "name": "Recessed rail connection plates",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 936,
+          "name": "Shore-seated approach caps",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 204,
+          "name": "Cannery cladding",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1938,
+          "name": "Cannery trim",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 84,
+          "name": "Cannery roof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 12,
+          "name": "Cannery harbourRoof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1908,
+          "name": "Cannery timber",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 30,
+          "name": "Cannery door",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 168,
+          "name": "Cannery glass",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 36,
+          "name": "Cannery gallery",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "original terrain",
+          "count": 124854,
+          "name": "",
+          "mat": "ShaderMaterial",
+          "rawRole": true
+        }
+      ],
+      "totals": [
+        174,
+        284674
+      ],
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "near": 112,
+      "arms": {
+        "normal": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "sand-off": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "bridge:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "bridge:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "cannery:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "cannery:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "wet:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "wet:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        },
+        "restore": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            284674
+          ],
+          "err": 0
+        }
+      },
+      "optical": {
+        "actualMatchesNormal": true,
+        "normalRepeats": true,
+        "normalAlphaRetainedAllArms": true,
+        "signedScopePixels": {
+          "bridge": 0,
+          "cannery": 92,
+          "wet": 3197
+        },
+        "sandRGBOverTwo": 14661,
+        "fullyCoveredNewWetPixels": 2955,
+        "sandChangedOnFullyNewWet": 0
+      },
+      "observedDraws": {
+        "bridge": 4,
+        "cannery": 8,
+        "original terrain": 1
+      }
+    },
+    "318": {
+      "d": 319.18555735235975,
+      "xyz": [
+        83888.18445909556,
+        98.0391662898127,
+        13822.290575331686
+      ],
+      "simulationTime": 6.255555555555536,
+      "mode": "flight",
+      "view": 0,
+      "camera": [
+        83896.2101361305,
+        102.20392841455019,
+        13842.583189125426
+      ],
+      "worldToView": [
+        0.9281012861159561,
+        -0.03925957543418831,
+        0.37025219573506324,
+        0,
+        0,
+        0.9944252877004001,
+        0.10544357345033584,
+        0,
+        -0.372327816191469,
+        -0.09786231613191898,
+        0.922927388460971,
+        0,
+        -72710.20175834141,
+        4546.762671700758,
+        -43849.231916478544,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "raw": 0,
+      "samples": 4,
+      "dimensions": [
+        1080,
+        700,
+        1
+      ],
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": "basin-head-channel-v1",
+      "bank": true,
+      "actors": [
+        true,
+        true,
+        false
+      ],
+      "roles": [
+        {
+          "model": "bridge",
+          "count": 2592,
+          "name": "Survey-profile footbridge deck",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 10728,
+          "name": "Authored open rail and bracing",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 648,
+          "name": "Recessed rail connection plates",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 936,
+          "name": "Shore-seated approach caps",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 204,
+          "name": "Cannery cladding",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1938,
+          "name": "Cannery trim",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 84,
+          "name": "Cannery roof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 12,
+          "name": "Cannery harbourRoof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1908,
+          "name": "Cannery timber",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 30,
+          "name": "Cannery door",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 168,
+          "name": "Cannery glass",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 36,
+          "name": "Cannery gallery",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "original terrain",
+          "count": 124854,
+          "name": "",
+          "mat": "ShaderMaterial",
+          "rawRole": true
+        }
+      ],
+      "totals": [
+        174,
+        287550
+      ],
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "near": 112,
+      "arms": {
+        "normal": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "sand-off": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "bridge:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "bridge:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "cannery:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "cannery:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "wet:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "wet:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "restore": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        }
+      },
+      "optical": {
+        "actualMatchesNormal": true,
+        "normalRepeats": true,
+        "normalAlphaRetainedAllArms": true,
+        "signedScopePixels": {
+          "bridge": 192,
+          "cannery": 968,
+          "wet": 11776
+        },
+        "sandRGBOverTwo": 49206,
+        "fullyCoveredNewWetPixels": 11387,
+        "sandChangedOnFullyNewWet": 0
+      },
+      "observedDraws": {
+        "bridge": 4,
+        "cannery": 8,
+        "original terrain": 1
+      }
+    },
+    "393": {
+      "d": 394.0678111579347,
+      "xyz": [
+        83862.36469963475,
+        98.56613971570813,
+        13752.000519433403
+      ],
+      "simulationTime": 7.7222222222221975,
+      "mode": "flight",
+      "view": 0,
+      "camera": [
+        83870.39575189089,
+        102.73059561598139,
+        13772.30766755126
+      ],
+      "worldToView": [
+        0.928108586553314,
+        -0.039228355156362076,
+        0.3702372046644368,
+        -0.0,
+        -6.938893903907228e-18,
+        0.9944336296563018,
+        0.10536487179602663,
+        0,
+        -0.3723096178800781,
+        -0.0977900422349814,
+        0.922942390441392,
+        0,
+        -72713.27184992164,
+        4534.733461067659,
+        -43773.81163390082,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "raw": 0,
+      "samples": 4,
+      "dimensions": [
+        1080,
+        700,
+        1
+      ],
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": "basin-head-channel-v1",
+      "bank": true,
+      "actors": [
+        true,
+        true,
+        false
+      ],
+      "roles": [
+        {
+          "model": "bridge",
+          "count": 2592,
+          "name": "Survey-profile footbridge deck",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 10728,
+          "name": "Authored open rail and bracing",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 648,
+          "name": "Recessed rail connection plates",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "bridge",
+          "count": 936,
+          "name": "Shore-seated approach caps",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 204,
+          "name": "Cannery cladding",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1938,
+          "name": "Cannery trim",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 84,
+          "name": "Cannery roof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 12,
+          "name": "Cannery harbourRoof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1908,
+          "name": "Cannery timber",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 30,
+          "name": "Cannery door",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 168,
+          "name": "Cannery glass",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 36,
+          "name": "Cannery gallery",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "original terrain",
+          "count": 124854,
+          "name": "",
+          "mat": "ShaderMaterial",
+          "rawRole": true
+        }
+      ],
+      "totals": [
+        174,
+        287550
+      ],
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "near": 112,
+      "arms": {
+        "normal": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "sand-off": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "bridge:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "bridge:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "cannery:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "cannery:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "wet:0": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "wet:1": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        },
+        "restore": {
+          "roles": [
+            {
+              "model": "bridge",
+              "count": 2592,
+              "name": "Survey-profile footbridge deck",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 10728,
+              "name": "Authored open rail and bracing",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 648,
+              "name": "Recessed rail connection plates",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "bridge",
+              "count": 936,
+              "name": "Shore-seated approach caps",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 12,
+              "name": "Cannery harbourRoof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 30,
+              "name": "Cannery door",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 168,
+              "name": "Cannery glass",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 36,
+              "name": "Cannery gallery",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            174,
+            287550
+          ],
+          "err": 0
+        }
+      },
+      "optical": {
+        "actualMatchesNormal": true,
+        "normalRepeats": true,
+        "normalAlphaRetainedAllArms": true,
+        "signedScopePixels": {
+          "bridge": 403,
+          "cannery": 1905,
+          "wet": 21824
+        },
+        "sandRGBOverTwo": 35382,
+        "fullyCoveredNewWetPixels": 21364,
+        "sandChangedOnFullyNewWet": 0
+      },
+      "observedDraws": {
+        "bridge": 4,
+        "cannery": 8,
+        "original terrain": 1
+      }
+    },
+    "490": {
+      "d": 490.52904057483124,
+      "xyz": [
+        83829.1037473752,
+        99.24920843570317,
+        13661.455073167497
+      ],
+      "simulationTime": 9.61111111111108,
+      "mode": "flight",
+      "view": 0,
+      "camera": [
+        83837.21201946703,
+        103.41183337934238,
+        13681.972318048876
+      ],
+      "worldToView": [
+        0.9281240143989619,
+        -0.03916387946120378,
+        0.37020535442035934,
+        -0.0,
+        6.938893903907228e-18,
+        0.9944508137266018,
+        0.10520256212896846,
+        0,
+        -0.37227115641150005,
+        -0.09764102428819443,
+        0.922973681358248,
+        0,
+        -72717.92611869445,
+        4516.474275457759,
+        -43675.96433773878,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "raw": 0,
+      "samples": 4,
+      "dimensions": [
+        1080,
+        700,
+        1
+      ],
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": "basin-head-channel-v1",
+      "bank": true,
+      "actors": [
+        true,
+        true,
+        false
+      ],
+      "roles": [
+        {
+          "model": "cannery",
+          "count": 204,
+          "name": "Cannery cladding",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1938,
+          "name": "Cannery trim",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 84,
+          "name": "Cannery roof",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "cannery",
+          "count": 1908,
+          "name": "Cannery timber",
+          "mat": "MeshStandardMaterial",
+          "rawRole": false
+        },
+        {
+          "model": "original terrain",
+          "count": 124854,
+          "name": "",
+          "mat": "ShaderMaterial",
+          "rawRole": true
+        }
+      ],
+      "totals": [
+        166,
+        291820
+      ],
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "near": 112,
+      "arms": {
+        "normal": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "sand-off": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "bridge:0": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "bridge:1": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "cannery:0": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "cannery:1": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "wet:0": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "wet:1": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        },
+        "restore": {
+          "roles": [
+            {
+              "model": "cannery",
+              "count": 204,
+              "name": "Cannery cladding",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1938,
+              "name": "Cannery trim",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 84,
+              "name": "Cannery roof",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "cannery",
+              "count": 1908,
+              "name": "Cannery timber",
+              "mat": "MeshStandardMaterial",
+              "rawRole": false
+            },
+            {
+              "model": "original terrain",
+              "count": 124854,
+              "name": "",
+              "mat": "ShaderMaterial",
+              "rawRole": true
+            }
+          ],
+          "counts": [
+            166,
+            291820
+          ],
+          "err": 0
+        }
+      },
+      "optical": {
+        "actualMatchesNormal": true,
+        "normalRepeats": true,
+        "normalAlphaRetainedAllArms": true,
+        "signedScopePixels": {
+          "bridge": 0,
+          "cannery": 0,
+          "wet": 35959
+        },
+        "sandRGBOverTwo": 0,
+        "fullyCoveredNewWetPixels": 35647,
+        "sandChangedOnFullyNewWet": 0
+      },
+      "observedDraws": {
+        "bridge": 0,
+        "cannery": 4,
+        "original terrain": 1
+      }
+    }
+  },
+  "requests": [
+    "/world/woodland/v1/efi-dominant-heights.r8.gz",
+    "/world/woodland/stream-v1/index.json",
+    "/world/woodland/hedgerows-v1/index.json",
+    "/world/cover.json",
+    "/world/roads.json",
+    "/world/buildings/index.json",
+    "/world/harbour/odbl/v1/quartermaster-docks.json.gz",
+    "/world/pedestrian/odbl/v1/sidewalks.bin.gz",
+    "/world/ground/odbl/v1/parking-surfaces.bin.gz",
+    "/world/greenwich/v0/bowley-2020-water.r8.gz",
+    "/world/coastal/v2/east-point-cliff.i16.gz",
+    "/world/coastal/v1/east-point.i16.gz",
+    "/world/coastal/v1/west-point.i16.gz",
+    "/world/coastal/v3/east-point-bench.r8.gz",
+    "/world/water/v1/south-lake.r8.gz",
+    "/world/terrain.json",
+    "/world/cover.json",
+    "/world/cover.bin.gz",
+    "/world/harbour/odbl/v1/quartermaster-coast.rg.gz",
+    "/world/color.webp",
+    "/world/woodland/stream-v1/heights-05.pack",
+    "/world/height.bin.gz",
+    "/world/maritime-sky.webp",
+    "/world/woodland/stream-v1/heights-04.pack",
+    "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+    "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz",
+    "/world/woodland/stream-v1/heights-06.pack",
+    "/world/woodland/stream-v1/heights-03.pack",
+    "/world/mainland/context.json",
+    "/world/roads.bin.gz",
+    "/world/buildings/index.json",
+    "/world/color.webp",
+    "/world/detail/index.json",
+    "/world/woodland/hedgerows-v1/hedge-02.pack",
+    "/world/woodland/hedgerows-v1/hedge-02.pack",
+    "/world/mainland/height.bin.gz",
+    "/world/mainland/color.webp",
+    "/world/buildings/tiles.pack",
+    "/world/woodland/hedgerows-v1/hedge-02.pack",
+    "/world/detail/index.json",
+    "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+    "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+    "/world/detail/sentinel-01.pack",
+    "/world/lighting/v1/souris-daylight-fields.gz",
+    "/world/detail/sentinel-02.pack",
+    "/world/detail/sentinel-00.pack",
+    "/world/dune-grass/v1/authority.pack",
+    "/world/dune-grass/v1/sparse-grass-photometric.png",
+    "/world/woodland/stream-v1/heights-02.pack"
+  ],
+  "errors": []
+}

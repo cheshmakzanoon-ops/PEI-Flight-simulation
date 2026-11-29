@@ -1,0 +1,39 @@
+{
+  "schema": "independent-basin-own-source-scope",
+  "scope": "Original same signed Cover with and without mapped inset. Exact march of coastSegments (no separate ordinary renderer refinements). Whole affected raised land parent support ranges; no native or offscreen coverage. New appearance may include old stock geometry changed depth, moving canopy shadows or derivative-only physical borders.",
+  "originalCoastSegments": 48260,
+  "newCoastSegments": 50079,
+  "unchangedExactOldCoast": 48236,
+  "removed": {
+    "count": 24,
+    "bounds": [
+      83576.86629538277,
+      13065.514145631532,
+      83850.57666485362,
+      13681.80427173764
+    ]
+  },
+  "added": {
+    "count": 1843,
+    "bounds": [
+      83576.86629538277,
+      13065.514145631556,
+      83855.78311209903,
+      13681.804271737587
+    ]
+  },
+  "channel": [
+    83517.36404114998,
+    13018.107212854142,
+    83898.17846823989,
+    13729.211204515028
+  ],
+  "replacedN112Parents": 41,
+  "parentXZ": [
+    83561.5657157229,
+    13057.818214985859,
+    83887.97808179994,
+    13685.8061556734
+  ],
+  "gradeSHA": "9af209461de9bbd0919b9d119e34c9ee79cc9ef4a2a9f29924f747b6f3de251d"
+}

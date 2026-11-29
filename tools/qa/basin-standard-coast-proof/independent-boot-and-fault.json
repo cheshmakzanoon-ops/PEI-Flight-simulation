@@ -1,0 +1,67 @@
+{
+  "schema": "independent-basin-compiled-control-and-after-update-rollback-1",
+  "rawSHA256": {
+    "runtime": "49d36f7e35176512d88f50ed4aed1b62ae06dbd9733b6db42469b70d11c198d6",
+    "late": "9b35a345521af8636d3ec3e2225310f4afbb42dee59089d631ca37100f657cd8"
+  },
+  "compiled": {
+    "candidate": {
+      "movedM": 111.64760719910971,
+      "optionalDataRequests": [
+        "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+        "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+      ],
+      "sandEnabled": true
+    },
+    "candidate-sand-off": {
+      "movedM": 111.08075656769884,
+      "optionalDataRequests": [
+        "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+        "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+      ],
+      "sandEnabled": false
+    },
+    "stock": {
+      "movedM": 107.67967434936449,
+      "optionalDataRequests": [],
+      "sandEnabled": true
+    },
+    "legacy": {
+      "movedM": 106.54598847402586,
+      "world": "Basin Head signed old graph",
+      "boundaryFallback": false
+    },
+    "bank404": {
+      "movedM": 107.11283090031685,
+      "world": "complete unchanged Standard",
+      "boundaryFallback": true
+    },
+    "channelCorrupt": {
+      "movedM": 107.11283090031685,
+      "world": "complete unchanged Standard",
+      "boundaryFallback": true
+    },
+    "foreignDispatch": {
+      "destination": "cavendish",
+      "clearBasinWorld": true,
+      "repeatInletRequests": 0
+    },
+    "foreignAtlas": {
+      "destination": "cavendish",
+      "clearBasinWorld": true,
+      "repeatInletRequests": 0
+    }
+  },
+  "controlledAfterWorldUpdate": {
+    "travelBefore": 318.6183286071859,
+    "altitudeBefore": 98.0351857408134,
+    "actualSolverStepsDiscarded": 9,
+    "oldActualGeometryID": 430,
+    "newActualGeometryID": 1944,
+    "clockRestored": true,
+    "accRestored": true,
+    "allPilotFieldsRestored": true,
+    "actualSceneRenderCountBeforeAfterAndLater": 81,
+    "limitations": "No compositor/buffer RGBA observed on held; exact no further ordinary renderer.render calls. Controlled after-update loss about 98 m virtual altitude, not a low-contact crossing, with stricter held-by-identity internal contract identical at any altitude."
+  }
+}

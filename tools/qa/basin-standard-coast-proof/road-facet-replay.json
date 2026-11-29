@@ -1,0 +1,41 @@
+{
+  "schema": "independent-basin-original-road11823-physical-clearance-1",
+  "source": "0e4b26c9e817bf42616a286e6117f7503b21d5f31cc845502d821366d007814b",
+  "scope": "Continuous actual stock road affine surface vs paired exact old and measured F32 terrain facets within signed whole grade envelope. Never called installed road receiver or natural optical proof. No platform widening; area counts overlap if original paved ribbons overlap (not a generic surface coverage measure). Does not check texture wet discard or camera occlusion.",
+  "areas": {
+    "area": 3436.3058384180213,
+    "buriedNewArea": 1578.4099642414717,
+    "buriedPriorArea": 1578.4114125149122,
+    "newClearanceOver2": 0.0,
+    "priorClearanceOver2": 0.0
+  },
+  "ranges": {
+    "heightShift": [
+      -2.324222153315958e-05,
+      2.3166548611897042e-05
+    ],
+    "priorClearance": [
+      -1.072249655067461,
+      0.7239280909338177
+    ],
+    "newClearance": [
+      -1.07224841526555,
+      0.7239219521827049
+    ]
+  },
+  "overlapPolygons": 1223,
+  "mostNegative": [
+    -1.07224841526555,
+    [
+      83753.59987775795,
+      13424.14448328269
+    ]
+  ],
+  "mostPositive": [
+    0.7239219521827049,
+    [
+      83615.9677650866,
+      13173.491690439763
+    ]
+  ]
+}

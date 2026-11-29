@@ -7,18 +7,21 @@ export type NativeBankSource={terrain:MeshSurveySource;weights:Uint8Array};
 const side=(n:number)=>n*BASIN_GROUND.sub+1;
 const count=side(BASIN_GROUND.cellsX)*side(BASIN_GROUND.cellsZ);
 export function loadBasinGround(base:string,fetcher:typeof fetch=fetch,timeoutMs=2000){
- return readCoastalPack(base+BASIN_GROUND.asset,fetcher,timeoutMs,BASIN_GROUND,raw=>{
-  if(raw.byteLength!==count*3)return;
-  const v=new DataView(raw),samples=Int16Array.from({length:count},(_,i)=>v.getInt16(i*2,true));
-  const amount=new Uint8Array(raw,count*2);
-  const nx=side(BASIN_GROUND.cellsX),nz=side(BASIN_GROUND.cellsZ);
-  for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){
-   const k=j*nx+i,w=amount[k];
-   if((i===0||j===0||i===nx-1||j===nz-1)&&(w||samples[k]))return;
-   if(!w&&samples[k])return;
-  }
-  return {terrain:{spec:BASIN_GROUND,samples,renderWeights:amount},weights:amount};
- });
+ return readCoastalPack(base+BASIN_GROUND.asset,fetcher,timeoutMs,BASIN_GROUND,decodeBasinGround);
+}
+/** Parse only the existing payload. The legacy and strict boot transports
+ * sign their respective bodies before using this same terrain constructor. */
+export function decodeBasinGround(raw:ArrayBuffer):NativeBankSource|undefined{
+ if(raw.byteLength!==count*3)return;
+ const v=new DataView(raw),samples=Int16Array.from({length:count},(_,i)=>v.getInt16(i*2,true));
+ const amount=new Uint8Array(raw,count*2);
+ const nx=side(BASIN_GROUND.cellsX),nz=side(BASIN_GROUND.cellsZ);
+ for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){
+  const k=j*nx+i,w=amount[k];
+  if((i===0||j===0||i===nx-1||j===nz-1)&&(w||samples[k]))return;
+  if(!w&&samples[k])return;
+ }
+ return {terrain:{spec:BASIN_GROUND,samples,renderWeights:amount},weights:amount};
 }
 export class NativeBank {
  readonly grid:CoastalGrid;private readonly weights:Uint8Array;

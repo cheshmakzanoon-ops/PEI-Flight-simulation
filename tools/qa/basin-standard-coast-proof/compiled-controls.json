@@ -1,0 +1,615 @@
+{
+  "candidate": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": {
+          "proof": "cold",
+          "requests": 0,
+          "active": false
+        }
+      },
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83959.74183457987,
+      "z": 14017.102132411994,
+      "y": 96.58574188665077,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": {
+          "proof": "ready",
+          "requests": 1,
+          "active": true
+        }
+      },
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/detail/index.json",
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-02.pack",
+      "/world/dune-grass/v1/authority.pack",
+      "/world/dune-grass/v1/sparse-grass-photometric.png",
+      "/world/detail/sentinel-00.pack"
+    ],
+    "errors": []
+  },
+  "candidate-sand-off": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": null
+      },
+      "sand": null,
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83959.93727421811,
+      "z": 14017.634225435952,
+      "y": 96.58174096384272,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": null
+      },
+      "sand": null,
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/detail/index.json",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/dune-grass/v1/authority.pack",
+      "/world/dune-grass/v1/sparse-grass-photometric.png",
+      "/world/detail/sentinel-00.pack"
+    ],
+    "errors": []
+  },
+  "stock": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": null,
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83961.10990396318,
+      "z": 14020.826763569992,
+      "y": 96.55773396586814,
+      "local": null,
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "packRequests": [],
+    "worldRequestsAfterControl": [
+      "/world/mainland/height.bin.gz",
+      "/world/mainland/color.webp",
+      "/world/buildings/tiles.pack",
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/detail/index.json",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/dune-grass/v1/authority.pack",
+      "/world/dune-grass/v1/sparse-grass-photometric.png",
+      "/world/detail/sentinel-00.pack"
+    ],
+    "errors": []
+  },
+  "legacy": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": null,
+      "sand": null,
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83961.5007774725,
+      "z": 14021.890935343583,
+      "y": 96.54973150097055,
+      "local": null,
+      "sand": null,
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz",
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/mainland/height.bin.gz",
+      "/world/mainland/color.webp",
+      "/world/buildings/tiles.pack",
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/detail/index.json",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/detail/sentinel-00.pack"
+    ],
+    "errors": []
+  },
+  "bank404": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "stock",
+        "inlet": false,
+        "groundSafe": false,
+        "lod": null,
+        "sand": {
+          "proof": "cold",
+          "requests": 0,
+          "active": false
+        }
+      },
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83961.3053409095,
+      "z": 14021.358849931172,
+      "y": 96.55373271952216,
+      "local": {
+        "phase": "stock",
+        "inlet": false,
+        "groundSafe": false,
+        "lod": null,
+        "sand": {
+          "proof": "ready",
+          "requests": 1,
+          "active": true
+        }
+      },
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/index.json",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/detail/sentinel-00.pack",
+      "/world/dune-grass/v1/authority.pack",
+      "/world/dune-grass/v1/sparse-grass-photometric.png"
+    ],
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "channelCorrupt": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "stock",
+        "inlet": false,
+        "groundSafe": false,
+        "lod": null,
+        "sand": {
+          "proof": "cold",
+          "requests": 0,
+          "active": false
+        }
+      },
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "flight",
+      "site": "basin-head-low",
+      "x": 83961.3053409095,
+      "z": 14021.358849931172,
+      "y": 96.55373271952216,
+      "local": {
+        "phase": "stock",
+        "inlet": false,
+        "groundSafe": false,
+        "lod": null,
+        "sand": {
+          "proof": "ready",
+          "requests": 1,
+          "active": true
+        }
+      },
+      "sand": {
+        "proof": "ready",
+        "requests": 1,
+        "active": true
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/index.json",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/dune-grass/v1/authority.pack",
+      "/world/dune-grass/v1/sparse-grass-photometric.png",
+      "/world/detail/sentinel-00.pack"
+    ],
+    "errors": []
+  },
+  "foreignDispatch": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": {
+          "proof": "cold",
+          "requests": 0,
+          "active": false
+        }
+      },
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "dispatch",
+      "site": "cavendish",
+      "x": -17118.058278509514,
+      "z": 1445.0940888003156,
+      "y": 443.9861010046086,
+      "local": null,
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/detail/index.json",
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/woodland/v1/efi-dominant-heights.r8.gz",
+      "/world/woodland/stream-v1/index.json",
+      "/world/woodland/hedgerows-v1/index.json",
+      "/world/cover.json",
+      "/world/roads.json",
+      "/world/buildings/index.json",
+      "/world/harbour/odbl/v1/quartermaster-docks.json.gz",
+      "/world/pedestrian/odbl/v1/sidewalks.bin.gz",
+      "/world/ground/odbl/v1/parking-surfaces.bin.gz",
+      "/world/greenwich/v0/bowley-2020-water.r8.gz",
+      "/world/coastal/v2/east-point-cliff.i16.gz",
+      "/world/coastal/v1/east-point.i16.gz",
+      "/world/coastal/v1/west-point.i16.gz",
+      "/world/coastal/v3/east-point-bench.r8.gz",
+      "/world/water/v1/south-lake.r8.gz",
+      "/world/terrain.json",
+      "/world/color.webp",
+      "/world/cover.json",
+      "/world/cover.bin.gz",
+      "/world/harbour/odbl/v1/quartermaster-coast.rg.gz",
+      "/world/maritime-sky.webp",
+      "/world/woodland/stream-v1/heights-02.pack",
+      "/world/height.bin.gz",
+      "/world/woodland/stream-v1/heights-03.pack",
+      "/world/woodland/stream-v1/heights-03.pack",
+      "/world/mainland/context.json",
+      "/world/roads.bin.gz",
+      "/world/buildings/index.json",
+      "/world/color.webp",
+      "/world/detail/index.json",
+      "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "/world/woodland/hedgerows-v1/hedge-01.pack"
+    ],
+    "errors": []
+  },
+  "foreignAtlas": {
+    "initial": {
+      "mode": "dispatch",
+      "site": "basin-head-low",
+      "x": 83998.23521005381,
+      "z": 14121.90408009384,
+      "y": 95.945,
+      "local": {
+        "phase": "ready",
+        "inlet": true,
+        "groundSafe": true,
+        "lod": 112,
+        "foundationProbes": 1466,
+        "bridgeTriangles": 4968,
+        "canneryTriangles": 1460,
+        "nearTriangles": 41618,
+        "sand": {
+          "proof": "cold",
+          "requests": 0,
+          "active": false
+        }
+      },
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": "basin-head-channel-v1",
+      "actors": [
+        true,
+        null,
+        null
+      ]
+    },
+    "last": {
+      "mode": "dispatch",
+      "site": "cavendish",
+      "x": -17118.058278509514,
+      "z": 1445.0940888003156,
+      "y": 443.9861010046086,
+      "local": null,
+      "sand": {
+        "proof": "cold",
+        "requests": 0,
+        "active": false
+      },
+      "shore": null,
+      "actors": [
+        false,
+        null,
+        null
+      ]
+    },
+    "packRequests": [
+      "/world/harbour/odbl/v1/basin-head-channel.rg.gz",
+      "/world/harbour/odbl/v1/basin-bank-terrain-v2.cm.gz"
+    ],
+    "worldRequestsAfterControl": [
+      "/world/woodland/hedgerows-v1/hedge-02.pack",
+      "/world/detail/index.json",
+      "/world/ground/basin-head/v1/basin-head-seaward.rg.gz",
+      "/world/ground/basin-head/v1/basin-sand-scan.rgba.gz",
+      "/world/lighting/v1/souris-daylight-fields.gz",
+      "/world/detail/sentinel-01.pack",
+      "/world/detail/sentinel-02.pack",
+      "/world/detail/sentinel-00.pack",
+      "/world/woodland/v1/efi-dominant-heights.r8.gz",
+      "/world/woodland/stream-v1/index.json",
+      "/world/woodland/hedgerows-v1/index.json",
+      "/world/cover.json",
+      "/world/roads.json",
+      "/world/buildings/index.json",
+      "/world/harbour/odbl/v1/quartermaster-docks.json.gz",
+      "/world/pedestrian/odbl/v1/sidewalks.bin.gz",
+      "/world/ground/odbl/v1/parking-surfaces.bin.gz",
+      "/world/greenwich/v0/bowley-2020-water.r8.gz",
+      "/world/coastal/v2/east-point-cliff.i16.gz",
+      "/world/coastal/v1/east-point.i16.gz",
+      "/world/coastal/v1/west-point.i16.gz",
+      "/world/coastal/v3/east-point-bench.r8.gz",
+      "/world/water/v1/south-lake.r8.gz",
+      "/world/terrain.json",
+      "/world/color.webp",
+      "/world/cover.json",
+      "/world/cover.bin.gz",
+      "/world/harbour/odbl/v1/quartermaster-coast.rg.gz",
+      "/world/maritime-sky.webp",
+      "/world/woodland/stream-v1/heights-02.pack",
+      "/world/height.bin.gz",
+      "/world/woodland/stream-v1/heights-03.pack",
+      "/world/woodland/stream-v1/heights-03.pack",
+      "/world/mainland/context.json",
+      "/world/roads.bin.gz",
+      "/world/buildings/index.json",
+      "/world/color.webp",
+      "/world/detail/index.json",
+      "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "/world/woodland/hedgerows-v1/hedge-01.pack"
+    ],
+    "errors": []
+  }
+}

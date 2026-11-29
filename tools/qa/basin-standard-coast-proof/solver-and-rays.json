@@ -1,0 +1,373 @@
+{
+  "scope": "CPU regression fixture with actual game point-mass solver and World.surface/Three N112 ground ray, initial positions overridden deliberately. Does not claim a piloted approach, multiple gear probes, in-game candidate install or actual runway/survey accuracy.",
+  "scalarGearOffsetM": 1.4,
+  "classes": [
+    "old water",
+    "new water",
+    "full dry authority",
+    "unchanged dry",
+    "collar dry"
+  ],
+  "rows": [
+    {
+      "class": "old water",
+      "start": [
+        83460.53331669906,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83460.55442781017,
+        12960.4384939841,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": -0.055,
+      "originalLand": false,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    },
+    {
+      "class": "old water",
+      "start": [
+        83468.30503970089,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83468.326150812,
+        12960.4384939841,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": -0.055,
+      "originalLand": false,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    },
+    {
+      "class": "old water",
+      "start": [
+        83476.07676270274,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83476.09787381385,
+        12960.4384939841,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": -0.055,
+      "originalLand": false,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    },
+    {
+      "class": "unchanged dry",
+      "start": [
+        83740.3153447651,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83740.33645587621,
+        12960.438493983771,
+        {
+          "height": 0.12,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 0.12,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 0.36519540409520346,
+      "solverCentreY": 1.52,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "unchanged dry",
+      "start": [
+        83748.08706776693,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83748.10817887804,
+        12960.438493983771,
+        {
+          "height": 0.12,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 0.12,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 0.4366238748221747,
+      "solverCentreY": 1.52,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "unchanged dry",
+      "start": [
+        83755.85879076876,
+        12960.629605117549
+      ],
+      "onePhysicalSample": [
+        83755.87990187987,
+        12960.438493983751,
+        {
+          "height": 0.130647575567873,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 0.130647575567873,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 0.5080523455489185,
+      "solverCentreY": 1.530647575567873,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "collar dry",
+      "start": [
+        83569.33743872475,
+        13080.2463557247
+      ],
+      "onePhysicalSample": [
+        83569.35854983586,
+        13080.05524458734,
+        {
+          "height": 2.0124093079212213,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 2.0123619700167983,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 2.2985715751721045,
+      "solverCentreY": 3.412409307921221,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "collar dry",
+      "start": [
+        83577.10916172658,
+        13080.2463557247
+      ],
+      "onePhysicalSample": [
+        83577.13027283769,
+        13080.055244587456,
+        {
+          "height": 1.9525990907499002,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.952531238883394,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 2.1355900252893036,
+      "solverCentreY": 3.3525990907499,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "collar dry",
+      "start": [
+        83584.88088472841,
+        13080.2463557247
+      ],
+      "onePhysicalSample": [
+        83584.90199583952,
+        13080.055244587646,
+        {
+          "height": 1.8546741051381443,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.873614884542142,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 1.9536201565707074,
+      "solverCentreY": 3.254674105138144,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "full dry authority",
+      "start": [
+        83608.19605373392,
+        13102.67449646354
+      ],
+      "onePhysicalSample": [
+        83608.21716484503,
+        13102.483385328425,
+        {
+          "height": 0.8112510168326991,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.3872828965833919,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 0.8112590988915258,
+      "solverCentreY": 2.211251016832699,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "full dry authority",
+      "start": [
+        83608.19605373392,
+        13110.150543376487
+      ],
+      "onePhysicalSample": [
+        83608.21716484503,
+        13109.959432240294,
+        {
+          "height": 1.3901500939983555,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.3925200588931048,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 1.390180611992605,
+      "solverCentreY": 2.7901500939983555,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "full dry authority",
+      "start": [
+        83615.96777673575,
+        13110.150543376487
+      ],
+      "onePhysicalSample": [
+        83615.98888784686,
+        13109.959432242671,
+        {
+          "height": 0.13992696209079591,
+          "land": true,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.12,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": 0.13992696755656198,
+      "solverCentreY": 1.5399269620907958,
+      "flightState": "stopped",
+      "notice": "Terrain contact"
+    },
+    {
+      "class": "new water",
+      "start": [
+        83623.73949973758,
+        13117.626590289434
+      ],
+      "onePhysicalSample": [
+        83623.7606108487,
+        13117.435479155985,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.4056797824235856,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    },
+    {
+      "class": "new water",
+      "start": [
+        83623.73949973758,
+        13125.10263720238
+      ],
+      "onePhysicalSample": [
+        83623.7606108487,
+        13124.911526068932,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": 1.8787781126635492,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    },
+    {
+      "class": "new water",
+      "start": [
+        83623.73949973758,
+        13132.578684115328
+      ],
+      "onePhysicalSample": [
+        83623.7606108487,
+        13132.38757298188,
+        {
+          "height": -0.055,
+          "land": false,
+          "runway": false
+        }
+      ],
+      "originalContact": 2.351876442905559,
+      "originalLand": true,
+      "oldWaterPlane": -0.055,
+      "actualOriginalGearOffset": 1.4,
+      "renderedDryRayY": null,
+      "solverCentreY": 1.345,
+      "flightState": "stopped",
+      "notice": "Water contact"
+    }
+  ]
+}

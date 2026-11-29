@@ -1,0 +1,15 @@
+{
+  "schema": "independent-basin-road-original-wet-mask-invariant-1",
+  "road": "0e4b26c9e817bf42616a286e6117f7503b21d5f31cc845502d821366d007814b",
+  "continuousScope": "Exact original emitted F32 road 16,2 triangles within the closed mapped Basin box. Each polygon square envelope was bounded by the original unresampled signed texture fields and monotonic arithmetic; only ambiguous areas subdivided up to 8 fixed times. This is a CPU authority proof, not an optical visibility assertion.",
+  "areas": {
+    "roadRestrictedArea": 2961.1728024482727,
+    "definitelyRetainedDry": 2961.1728024482727,
+    "alreadyWet": 0.0,
+    "literalZeroInsetWeight": 0.0,
+    "nonCertifiedArea": 0.0
+  },
+  "boxesVisited": 82,
+  "strictRetainedDryMinimum": 0.14792967992927686,
+  "lowestOriginalSignedBound": 16.094582776201094
+}

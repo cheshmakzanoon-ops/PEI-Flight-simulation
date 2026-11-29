@@ -1,0 +1,188 @@
+{
+  "schema": "reviewer-basin-continuous-f64-sand-authority-1",
+  "baseCover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+  "inset": "5fb177952ea7ef0b0dcd9e50a0f11fdb64f5939a7122f1ea775af7e0cd99f142",
+  "sand": "c403b38725691a6b21622fced2a96f432ba8b98a549e5ebc647d0b61f2738a05",
+  "method": "Partition every original nonzero sand cell by both signed raster native bilinear breaks then use four-corner bilinear extrema and monotonicity of merged signed distance in old/delta/alpha; ambiguous near-zero boxes split a fixed 3 times. Bundled source F64 continuous enclosure only (not GPU), no new source. Unaffected dry scalar exact by actual Cover/land branch, no full-cell material replacement.",
+  "stockPositiveSandCells": 2379,
+  "positiveSandCellsIntersectInsetBounds": 176,
+  "certifiedSomeNewWet": 19,
+  "possibleSomeNewWet": 19,
+  "areaLowerUpperM2": [
+    481.90802018105404,
+    498.1757250800584
+  ],
+  "cells": [
+    {
+      "i": 116,
+      "j": 207,
+      "strength": 188,
+      "areaLowerUpper": [
+        11.47380471984291,
+        12.408684611061203
+      ]
+    },
+    {
+      "i": 117,
+      "j": 207,
+      "strength": 226,
+      "areaLowerUpper": [
+        56.93705988741557,
+        57.32422138911589
+      ]
+    },
+    {
+      "i": 118,
+      "j": 207,
+      "strength": 241,
+      "areaLowerUpper": [
+        24.853898302767785,
+        26.180256468231
+      ]
+    },
+    {
+      "i": 117,
+      "j": 208,
+      "strength": 255,
+      "areaLowerUpper": [
+        20.118504314954652,
+        21.37905861761478
+      ]
+    },
+    {
+      "i": 118,
+      "j": 208,
+      "strength": 255,
+      "areaLowerUpper": [
+        57.30847970480433,
+        57.750750241877746
+      ]
+    },
+    {
+      "i": 119,
+      "j": 208,
+      "strength": 255,
+      "areaLowerUpper": [
+        11.037539144021592,
+        11.973181946009012
+      ]
+    },
+    {
+      "i": 118,
+      "j": 209,
+      "strength": 255,
+      "areaLowerUpper": [
+        30.781327303740728,
+        32.156840444779824
+      ]
+    },
+    {
+      "i": 119,
+      "j": 209,
+      "strength": 255,
+      "areaLowerUpper": [
+        49.9071167181565,
+        50.752873324045325
+      ]
+    },
+    {
+      "i": 120,
+      "j": 209,
+      "strength": 255,
+      "areaLowerUpper": [
+        2.5468908146935507,
+        2.9913139465905143
+      ]
+    },
+    {
+      "i": 118,
+      "j": 210,
+      "strength": 255,
+      "areaLowerUpper": [
+        0.445398741680387,
+        0.6096600164437797
+      ]
+    },
+    {
+      "i": 119,
+      "j": 210,
+      "strength": 255,
+      "areaLowerUpper": [
+        41.00768651040636,
+        42.18011323849416
+      ]
+    },
+    {
+      "i": 120,
+      "j": 210,
+      "strength": 255,
+      "areaLowerUpper": [
+        37.06535296278611,
+        38.408412579869825
+      ]
+    },
+    {
+      "i": 119,
+      "j": 211,
+      "strength": 255,
+      "areaLowerUpper": [
+        3.147853087027864,
+        3.641504067912025
+      ]
+    },
+    {
+      "i": 120,
+      "j": 211,
+      "strength": 255,
+      "areaLowerUpper": [
+        48.348629484615465,
+        49.24559029808395
+      ]
+    },
+    {
+      "i": 121,
+      "j": 211,
+      "strength": 255,
+      "areaLowerUpper": [
+        42.51324171429675,
+        43.532968112959246
+      ]
+    },
+    {
+      "i": 122,
+      "j": 211,
+      "strength": 255,
+      "areaLowerUpper": [
+        10.497158473782447,
+        11.538344751688038
+      ]
+    },
+    {
+      "i": 120,
+      "j": 212,
+      "strength": 255,
+      "areaLowerUpper": [
+        5.823231837808703,
+        6.487411461882814
+      ]
+    },
+    {
+      "i": 121,
+      "j": 212,
+      "strength": 255,
+      "areaLowerUpper": [
+        27.664389351693295,
+        29.027313789006538
+      ]
+    },
+    {
+      "i": 122,
+      "j": 212,
+      "strength": 255,
+      "areaLowerUpper": [
+        0.43045710655909936,
+        0.5872257743926491
+      ]
+    }
+  ]
+}

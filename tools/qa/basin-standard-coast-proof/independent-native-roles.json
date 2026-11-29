@@ -1,0 +1,285 @@
+{
+  "case": "candidate",
+  "native": "5303d3ff4a61ea2b7459dd73650d5ffcb961bbc2e76f1affe41408b7e1bde5e4",
+  "geometry": "7887798ff1a3976314b4a6375c191b400e46dfb5bac2e59ead9e8fd98bddb00c",
+  "scope": "Native raw RGBA, exact own opaque old actors clipped per actual view; independent F64 and renderer-style F32 closed screen squares. Water physically intersects original -0.055 plane and signed Map, with range bounds of original/narrow mapped bilinear nodes per unpadded four-corner pixel footprint AABB. This is a support test, not an exclusive original foreground/depth assertion or a boat/tide claim; native tiny nonzero samples may differ from nominal along a source sign due to filtering precision.",
+  "rows": {
+    "160": {
+      "distance": 163.80235657113494,
+      "time": 3.211111111111102,
+      "rawDraws": [
+        174,
+        284674
+      ],
+      "roles": {
+        "bridge": {
+          "any": 0,
+          "full255": 0,
+          "mixed": 0,
+          "bboxHalfOpen": null,
+          "insideDouble": 0,
+          "insideFloat": 0,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "cannery": {
+          "any": 92,
+          "full255": 64,
+          "mixed": 28,
+          "bboxHalfOpen": [
+            512,
+            418,
+            526,
+            430
+          ],
+          "insideDouble": 92,
+          "insideFloat": 92,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "wet": {
+          "any": 3197,
+          "full255": 2952,
+          "mixed": 245,
+          "bboxHalfOpen": [
+            547,
+            350,
+            690,
+            467
+          ],
+          "intersectsExactSourceBox": 3197,
+          "compatibleNominalContinuousSignedBounds": 3197,
+          "knownNominalEntirePixelBoxOldDryNewWet": 2681,
+          "impossibleNativeNominalSource": 0,
+          "onlyRoundingAtProposedSign": 0,
+          "worstOldDryNegative": null,
+          "worstNewWetPositive": null,
+          "sandOnActualFullWet": 0
+        }
+      },
+      "sha": {
+        "normal": "d5ee804a12f9803e6b31c743f5665154aa2e41c990b47d8535e03acb40e2dcf1",
+        "restore": "d5ee804a12f9803e6b31c743f5665154aa2e41c990b47d8535e03acb40e2dcf1",
+        "sand-off": "36770946c59074b286b7f18e8fcf0526a69b92450641de6a637148a33ed66b3e",
+        "bridge-0": "d5ee804a12f9803e6b31c743f5665154aa2e41c990b47d8535e03acb40e2dcf1",
+        "bridge-1": "d5ee804a12f9803e6b31c743f5665154aa2e41c990b47d8535e03acb40e2dcf1",
+        "cannery-0": "7e3c8a5b2dd0eac579e1b3bfb644267f8c8a0c7a4e9b4b60a93e292a4a8e5db4",
+        "cannery-1": "d43ae31d8ac79d72356ee057f341426b2797f0297de6369174ce8ad9e97e2dc8",
+        "wet-0": "e4586d4c42a7883ffa36047b27c04315e61af724b76f4ddf4c5a638004d5c1b3",
+        "wet-1": "60d466930fd341d93e7fd20ae9ac607ce5596ecdf84611840ba48b47c550a419",
+        "stock-or-live": "d5ee804a12f9803e6b31c743f5665154aa2e41c990b47d8535e03acb40e2dcf1"
+      }
+    },
+    "318": {
+      "distance": 319.18555735235975,
+      "time": 6.255555555555536,
+      "rawDraws": [
+        174,
+        287550
+      ],
+      "roles": {
+        "bridge": {
+          "any": 192,
+          "full255": 73,
+          "mixed": 119,
+          "bboxHalfOpen": [
+            560,
+            542,
+            594,
+            552
+          ],
+          "insideDouble": 192,
+          "insideFloat": 192,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "cannery": {
+          "any": 968,
+          "full255": 865,
+          "mixed": 103,
+          "bboxHalfOpen": [
+            487,
+            480,
+            534,
+            511
+          ],
+          "insideDouble": 968,
+          "insideFloat": 968,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "wet": {
+          "any": 11776,
+          "full255": 11376,
+          "mixed": 400,
+          "bboxHalfOpen": [
+            533,
+            377,
+            740,
+            605
+          ],
+          "intersectsExactSourceBox": 11776,
+          "compatibleNominalContinuousSignedBounds": 11776,
+          "knownNominalEntirePixelBoxOldDryNewWet": 10777,
+          "impossibleNativeNominalSource": 0,
+          "onlyRoundingAtProposedSign": 0,
+          "worstOldDryNegative": null,
+          "worstNewWetPositive": null,
+          "sandOnActualFullWet": 0
+        }
+      },
+      "sha": {
+        "normal": "05118df2d77f608f9b1c99b65866a89d56f81244b6a788f3015d17b5d13c73b3",
+        "restore": "05118df2d77f608f9b1c99b65866a89d56f81244b6a788f3015d17b5d13c73b3",
+        "sand-off": "81640b020aad59bc2b71f3cde67fed692df9e02af9fcc4d366b6afef14909862",
+        "bridge-0": "171bff03e10a6b0559a926ce056f25fa513380aba332fd7bf48ceafcadd02a5b",
+        "bridge-1": "864936f33863a8634fcb207642c3b5c03d0cb7418bf1c92bcefd8a05d9fb4ad2",
+        "cannery-0": "76f83659238fc0a4f0c36666c1e6f47fc144d4eb7c905ae29ee40f6788faa63a",
+        "cannery-1": "97304da4e36c914dd79e94ad2b3a66c23a39767aefe64b1c2e47e443c1a380b3",
+        "wet-0": "ebb248ff9753ef30bab17d7d65bfbdaed2cc3da712152e71bde93773dc909944",
+        "wet-1": "36dfdfb8b059c5a165561292d3b3fcc389513b127e4cbc402bf273f58ba60367",
+        "stock-or-live": "05118df2d77f608f9b1c99b65866a89d56f81244b6a788f3015d17b5d13c73b3"
+      }
+    },
+    "393": {
+      "distance": 394.0678111579347,
+      "time": 7.7222222222221975,
+      "rawDraws": [
+        174,
+        287550
+      ],
+      "roles": {
+        "bridge": {
+          "any": 403,
+          "full255": 227,
+          "mixed": 176,
+          "bboxHalfOpen": [
+            560,
+            651,
+            607,
+            665
+          ],
+          "insideDouble": 403,
+          "insideFloat": 403,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "cannery": {
+          "any": 1905,
+          "full255": 1765,
+          "mixed": 140,
+          "bboxHalfOpen": [
+            462,
+            543,
+            525,
+            590
+          ],
+          "insideDouble": 1905,
+          "insideFloat": 1905,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "wet": {
+          "any": 21824,
+          "full255": 21345,
+          "mixed": 479,
+          "bboxHalfOpen": [
+            523,
+            386,
+            780,
+            700
+          ],
+          "intersectsExactSourceBox": 21824,
+          "compatibleNominalContinuousSignedBounds": 21824,
+          "knownNominalEntirePixelBoxOldDryNewWet": 20635,
+          "impossibleNativeNominalSource": 0,
+          "onlyRoundingAtProposedSign": 0,
+          "worstOldDryNegative": null,
+          "worstNewWetPositive": null,
+          "sandOnActualFullWet": 0
+        }
+      },
+      "sha": {
+        "normal": "e55385ace7dc48b09d01c7f60dee2226b42fa92d66ba76fedabe8b446f2fe7f7",
+        "restore": "e55385ace7dc48b09d01c7f60dee2226b42fa92d66ba76fedabe8b446f2fe7f7",
+        "sand-off": "465f175bdcdeee4b9d98d10c952abf2f759da22c2051db0f88985f4d944cea15",
+        "bridge-0": "9fcc8bf53106301fb8d1f2c634fdc7410bd120346bc12177166c6d5e641d303e",
+        "bridge-1": "9469725d20a219786a96264f99bef87f8a1629a2dd70a7de39c64f6d41a564fc",
+        "cannery-0": "99d52441649e7d68988c839c007619a4ded0f53c7e8679a4a2ca091bff12228e",
+        "cannery-1": "52aa7bf2561a318593b3ddde3302f9719af612e2c1b04425292fb294388f88b3",
+        "wet-0": "bfd3982914945fa92147dbff8ecdba4d9156efb1c4e29db815937facf26cf405",
+        "wet-1": "adce7737a6fb23e4b246c9848e50742946196fcf8de7240a7e98b859e07dee9b",
+        "stock-or-live": "e55385ace7dc48b09d01c7f60dee2226b42fa92d66ba76fedabe8b446f2fe7f7"
+      }
+    },
+    "490": {
+      "distance": 490.52904057483124,
+      "time": 9.61111111111108,
+      "rawDraws": [
+        166,
+        291820
+      ],
+      "roles": {
+        "bridge": {
+          "any": 0,
+          "full255": 0,
+          "mixed": 0,
+          "bboxHalfOpen": null,
+          "insideDouble": 0,
+          "insideFloat": 0,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "cannery": {
+          "any": 0,
+          "full255": 0,
+          "mixed": 0,
+          "bboxHalfOpen": null,
+          "insideDouble": 0,
+          "insideFloat": 0,
+          "unclaimedDouble": 0,
+          "unclaimedFloat": 0,
+          "fullUnclaimed": 0
+        },
+        "wet": {
+          "any": 35959,
+          "full255": 35612,
+          "mixed": 347,
+          "bboxHalfOpen": [
+            528,
+            405,
+            869,
+            700
+          ],
+          "intersectsExactSourceBox": 35959,
+          "compatibleNominalContinuousSignedBounds": 35959,
+          "knownNominalEntirePixelBoxOldDryNewWet": 34809,
+          "impossibleNativeNominalSource": 0,
+          "onlyRoundingAtProposedSign": 0,
+          "worstOldDryNegative": null,
+          "worstNewWetPositive": null,
+          "sandOnActualFullWet": 0
+        }
+      },
+      "sha": {
+        "normal": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "restore": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "sand-off": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "bridge-0": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "bridge-1": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "cannery-0": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "cannery-1": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f",
+        "wet-0": "dcb36fd0c17b7b0bd60a7ad11d878ffa5fbf978faa3898e929f22eedcdd0a72e",
+        "wet-1": "0b4c1ed35c5c966faec501390dac7e4af369662d3f4215e3fb5f04427178b142",
+        "stock-or-live": "4afac358d52e2b9d45b91c2cb31ff42dd03ed078218f98dcf9fc863a85ac0b7f"
+      }
+    }
+  }
+}

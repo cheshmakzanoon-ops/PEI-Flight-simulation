@@ -1,0 +1,107 @@
+{
+  "scope": "CPU-only, exact private integrated World real P/UV/E materials/direct scene graph and fixed 90Hz step; TextureLoader/Canvas/runway atlas observers do not instantiate graphics or exercise roads, forest, browser compositor or async detail. No stock optical claim.",
+  "pins": {
+    "world": "cb3e45fedddd45a71d28c127cb9de0418f5a056c687d5950eacc91f608b46371",
+    "channel": "5fb177952ea7ef0b0dcd9e50a0f11fdb64f5939a7122f1ea775af7e0cd99f142",
+    "bank": "9af209461de9bbd0919b9d119e34c9ee79cc9ef4a2a9f29924f747b6f3de251d"
+  },
+  "probes": {
+    "foundationProbes": 1466,
+    "bridgeTriangles": 4968,
+    "canneryTriangles": 1460,
+    "nearTriangles": 41618
+  },
+  "select": [
+    {
+      "distance": 2428.742291370674,
+      "lod": 112,
+      "canStepInside": true,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 6150,
+      "lod": 112,
+      "canStepInside": true,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 6250,
+      "lod": 56,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 11000,
+      "lod": 56,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 11900,
+      "lod": 8,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 10600,
+      "lod": 8,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 10100,
+      "lod": 56,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 5490,
+      "lod": 56,
+      "canStepInside": false,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    },
+    {
+      "distance": 2428.742291370674,
+      "lod": 112,
+      "canStepInside": true,
+      "canStepAtOldSpawn": true,
+      "sameOriginalRegularSelector": true
+    }
+  ],
+  "refusedWhileReversible": [
+    "real equal-buffer fine geometry clone",
+    "real fine index drawn slice",
+    "actual atlas sampler filter change",
+    "actual Bridge groups reorder",
+    "actual close curtain depth suppressed",
+    "actual ocean moved"
+  ],
+  "additionalFaults": [
+    {
+      "name": "normal ABI in-place normalized bit changed (no revision)",
+      "refused": true
+    },
+    {
+      "name": "emitted position in-place byte changed (no needsUpdate)",
+      "refused": false
+    },
+    {
+      "name": "morph list present (no revision)",
+      "refused": true
+    },
+    {
+      "name": "floor depth function changed (no revision)",
+      "refused": true
+    }
+  ],
+  "versionRefusal": true,
+  "neutralTrajectoryFrames": 876
+}

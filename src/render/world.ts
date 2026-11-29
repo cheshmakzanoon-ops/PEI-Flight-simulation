@@ -56,6 +56,7 @@ import {marshSurfaceGLSL} from './marsh-surface.ts';
 import type {MarshStream} from './marsh-stream.ts';
 import {ForestFloor,forestFloorGLSL} from './forest-floor.ts';
 import {nativeBankMesh} from './native-bank-mesh.ts';
+import type {BasinCoastBoot} from './basin-standard-coast-boot.ts';
 import {adaptiveGround} from './adaptive-ground.ts';
 import type {ReliefPacks} from '../sim/relief-pack.ts';
 import type {ReliefSeed} from '../sim/relief-seed.ts';
@@ -777,6 +778,23 @@ export class World {
  }
  get capeWetState(){const s=this.capeWetStage;return s?.mesh.visible?'live':s?.phase??'stock';}
  private readonly bankGround?:NativeBank;
+ private basinBootMesh?:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>;
+ private basinBootGuard?:()=>boolean;
+ private basinBootPositionVersion?:number;
+ private basinBootOwnerLost=false;
+ /** A complete cached cohort is not the actual submitted contact owner.
+  * Only require the latter if the next step can reach either signed box. */
+ basinStandardCoastReady(sweep?:{x:number;z:number;reserve:number}){
+  try{
+   if(this.basinBootOwnerLost||this.basinBootGuard?.()!==true)return false;
+   if(!sweep)return true;
+   const {x,z,reserve:r}=sweep,inset=this.cover.basin,bank=this.bankGround?.grid;
+   if(!Number.isFinite(x)||!Number.isFinite(z)||!Number.isFinite(r)||r<0||!inset||!bank)return false;
+   const touches=inset.intersects(x-r,z-r,x+r,z+r)||x+r>=bank.x0&&x-r<=bank.x1&&z+r>=bank.z0&&z-r<=bank.z1;
+   return !touches||this.basinStandardCoastLOD===112;
+  }catch{return false;}
+ }
+ get basinStandardCoastLOD(){return this.basinBootMesh?this.byId.get(BANK_TILE)?.lod:undefined;}
  private bank?:{material?:THREE.ShaderMaterial;batches:{mesh:THREE.Mesh;full:THREE.BufferGeometry;near:THREE.BufferGeometry}[];
    close?:THREE.Mesh;segments:ShoreSegment[];joins:ReturnType<typeof basinBankJoins>};private tiles:Patch[]=[];private byId=new Map<string,Patch>();private mat:THREE.ShaderMaterial;private sky:THREE.Mesh;
  /** Install a small, signed local light receiver without replacing terrain or its masks. */
@@ -1043,7 +1061,7 @@ export class World {
  /** The actual physical directional light that also supplies regular opaque streets. */
  readonly basilicaDaylight:THREE.DirectionalLight;
  readonly sun=new THREE.Vector3(-.60,.74,-.31).normalize();
- constructor(readonly scene:THREE.Scene,readonly terrain:Terrain, img:THREE.Texture,readonly renderer:THREE.WebGLRenderer,readonly cover:Cover,sky:THREE.Texture,bench?:EastBenchMask,southLake?:SouthLakeMask,sourisLighting?:SourisLighting,castBuildings=false,showFloor:false|true|'standard'=false,showBasinBank=false,basinSand?:BasinSand,bankGround?:NativeBankSource,montagueOptics=false,legacyShore=false,wharfFacade=false,foamDetail=false,northCapeWind=false,bowley?:BowleyPond,meadow=false,readonly fieldPilot?:FieldPilot,readonly provinceFields?:ProvinceFieldStudy,additionalPonds:readonly BowleyPond[]=[],localGrade?:BoundedGrade|readonly BoundedGrade[],gablesGravel=false,fairway?:GablesFairway,trail=false,rusticoSoil?:BoundedGrade,grassStudy?:ProvinceGrassStudy,churchGroundSun?:ChurchGroundSun,readonly hogPhoto?:HogPhoto,readonly westDuneOptics?:WestDuneOptics,duneSand?:DuneSand,grassCoast?:DuneGrassSurface,aerial?:AerialWorldOptics,orbyClosure=false,readonly orthoSeams?:OrthophotoSeams,shoreTone=false,nearshoreFoam=false,standardMeadow?:ReadonlySet<string>,standardNearshore=false,closeOpenCoast=false,pastureEligible=false,openRipples=false,readonly marsh?:MarshStream,tryonRockTerrainSha?:string,capeWetTerrainSha?:string,runway03Pavement=false,bowleyDefaultCore=false,regularNorthRimTerrainSha?:string,summersideRunwayPavement=false,readonly aircraftDepth?:AircraftRunwayDepth,bordenCoast=false,tryonSkySeatTerrainSha?:string,datedCyyg10Blocks=false){
+ constructor(readonly scene:THREE.Scene,readonly terrain:Terrain, img:THREE.Texture,readonly renderer:THREE.WebGLRenderer,readonly cover:Cover,sky:THREE.Texture,bench?:EastBenchMask,southLake?:SouthLakeMask,sourisLighting?:SourisLighting,castBuildings=false,showFloor:false|true|'standard'=false,showBasinBank=false,basinSand?:BasinSand,bankGround?:NativeBankSource,montagueOptics=false,legacyShore=false,wharfFacade=false,foamDetail=false,northCapeWind=false,bowley?:BowleyPond,meadow=false,readonly fieldPilot?:FieldPilot,readonly provinceFields?:ProvinceFieldStudy,additionalPonds:readonly BowleyPond[]=[],localGrade?:BoundedGrade|readonly BoundedGrade[],gablesGravel=false,fairway?:GablesFairway,trail=false,rusticoSoil?:BoundedGrade,grassStudy?:ProvinceGrassStudy,churchGroundSun?:ChurchGroundSun,readonly hogPhoto?:HogPhoto,readonly westDuneOptics?:WestDuneOptics,duneSand?:DuneSand,grassCoast?:DuneGrassSurface,aerial?:AerialWorldOptics,orbyClosure=false,readonly orthoSeams?:OrthophotoSeams,shoreTone=false,nearshoreFoam=false,standardMeadow?:ReadonlySet<string>,standardNearshore=false,closeOpenCoast=false,pastureEligible=false,openRipples=false,readonly marsh?:MarshStream,tryonRockTerrainSha?:string,capeWetTerrainSha?:string,runway03Pavement=false,bowleyDefaultCore=false,regularNorthRimTerrainSha?:string,summersideRunwayPavement=false,readonly aircraftDepth?:AircraftRunwayDepth,bordenCoast=false,tryonSkySeatTerrainSha?:string,datedCyyg10Blocks=false,basinBoot?:BasinCoastBoot){
   this.details=new DetailImagery(pastureEligible?(id,sha,texture)=>{
    orthoSeams?.verifiedDetail(id,sha,texture);
    const image=texture.image as ImageBitmap|undefined;
@@ -1061,7 +1079,10 @@ export class World {
   const king=this.grades?.get(KINGS_CROWN_TILE);
   if(king?.grid.spec===KINGS_DRY_CROWN)this.kingsGrade=king;
   this.capeShadow=northCapeWind?new NorthCapeShadow():undefined;
-   if(bankGround&&cover.basin)this.bankGround=new NativeBank(terrain,bankGround);
+   if(basinBoot&&(basinBoot.terrain!==terrain||basinBoot.cover!==cover||basinBoot.source!==bankGround||
+      basinBoot.actors.parent||basinBoot.actors.children[0]!==basinBoot.bridge||basinBoot.actors.children[1]!==basinBoot.cannery))
+    throw Error('Unpaired Basin Head boot cohort');
+   if(bankGround&&cover.basin)this.bankGround=basinBoot?.bank??new NativeBank(terrain,bankGround);
    if(showFloor)this.floor=new ForestFloor(import.meta.env.BASE_URL,showFloor==='standard'?this.cover:undefined);
    if(castBuildings)this.buildingShadows=new BuildingShadows(renderer,this.sun);
    const T=terrain,east=T.coastalGrids.find(g=>g.cliff);
@@ -1314,6 +1335,12 @@ export class World {
     coarse.material=montagueGround?.spec.tileX===i&&montagueGround.spec.tileZ===j?
       sceneShader({uniforms:local.uniforms,vertexShader:vertex,fragmentShader:local.fragmentShader}):local;
     scene.add(coarse);const tile:Patch={id:i+'-'+j,i,j,lod:8,local,status:'idle',coarse,x0,z0,w,d};this.tiles.push(tile);this.byId.set(tile.id,tile);
+    if(basinBoot&&tile.id===BANK_TILE){
+     const m=this.basinBootMesh=new THREE.Mesh(basinBoot.near,local);
+     m.position.set(x0+w/2,0,z0+d/2);m.userData.subdiv=112;m.userData.coastalSurvey=basinBoot.source.terrain.spec.id;
+     m.visible=false;
+     m.geometry.addEventListener('dispose',()=>{this.basinBootOwnerLost=true;});
+    }
    }
    // Capture the already-bound original materials, including ortho fragments.
    // No shader or geometry change takes place during world construction.
@@ -1347,6 +1374,89 @@ export class World {
    const light=this.basilicaDaylight=new THREE.DirectionalLight(0xffedda,2.2);light.position.copy(this.sun).multiplyScalar(40000);scene.add(light);
    const env=sky.clone();env.mapping=THREE.EquirectangularReflectionMapping;env.needsUpdate=true;scene.environment=env;scene.environmentIntensity=.77;
    scene.environmentRotation.y=-.512*Math.PI*2;
+   if(basinBoot){
+    const mesh=this.basinBootMesh,tile=this.byId.get(BANK_TILE),bank=this.bank,inset=cover.basin;
+    if(!mesh||!tile||!bank?.material||!inset)throw Error('Unpaired Basin Head bank draw');
+    // Build the actual seated curtain from the cached fine triangles once,
+    // before any animation. Restore the original initially-coarse selector.
+    tile.fine=mesh;tile.lod=112;this.refreshBasinBankDraw();
+    tile.fine=undefined;tile.lod=8;this.refreshBasinBankDraw();
+    const close=bank.close;if(!close)throw Error('Unpaired Basin Head close curtain');
+    const [g,land,sea]=[mesh.geometry,tile.local,oceanMaterial],curtain=bank.material;
+    const closeGeom=close.geometry,seaGeom=ocean.geometry,coverBytes=inset.bytes;
+    const mask=basinUniforms.basinChannelMask,box=basinUniforms.basinChannelBounds,size=basinUniforms.basinChannelSize;
+    const tex=mask.value as THREE.DataTexture,bounds=box.value as THREE.Vector4,dimensions=size.value as THREE.Vector2;
+    const texSource=tex.source,texVersion=tex.version,sourceVersion=texSource.version;
+    const floor=isLockedMesh(mesh),coast=isLockedMesh(close),water=isLockedMesh(ocean),cohort=isLockedMesh(basinBoot.actors),
+     goodScene=isLockedMesh(scene);
+    const raster=(m:THREE.Material)=>{
+     const {depthFunc,side,blending,alphaToCoverage,alphaTest,polygonOffset,stencilWrite,version}=m;
+     return ()=>m.visible&&m.colorWrite&&m.depthWrite&&m.depthTest&&!m.transparent&&m.depthFunc===depthFunc&&m.side===side&&
+      m.blending===blending&&m.alphaToCoverage===alphaToCoverage&&m.alphaTest===alphaTest&&
+      m.polygonOffset===polygonOffset&&m.stencilWrite===stencilWrite&&m.version===version;
+    };
+    const groundMaterials=[land,sea,curtain].map(m=>{
+     const {vertexShader:v,fragmentShader:f}=m,valid=raster(m);
+     return ()=>valid()&&m.vertexShader===v&&m.fragmentShader===f&&m.uniforms.basinChannelMask===mask&&
+      m.uniforms.basinChannelBounds===box&&m.uniforms.basinChannelSize===size;
+    });
+    const validGeometry=(a:THREE.BufferGeometry,pos=false)=>{
+     const attribute=(v:THREE.BufferAttribute|THREE.InterleavedBufferAttribute,mutablePosition=false)=>{
+      if(!(v instanceof THREE.BufferAttribute))return ()=>false;
+      const {array,version,itemSize,normalized,count,gpuType}=v;
+      return ()=>v.array===array&&v.version===(mutablePosition?this.basinBootPositionVersion:version)&&
+       v.itemSize===itemSize&&v.normalized===normalized&&v.count===count&&v.gpuType===gpuType;
+     };
+     const attrs=Object.entries(a.attributes).map(([k,v])=>[k,v,attribute(v,pos&&k==='position')] as const);
+     const e=a.getIndex(),check=e?attribute(e):()=>true;
+     return ()=>a.index===e&&check()&&!a.indirect&&!a.groups.length&&!Object.keys(a.morphAttributes).length&&
+      a.drawRange.start===0&&a.drawRange.count===Infinity&&Object.keys(a.attributes).length===attrs.length&&
+      attrs.every(([k,v,same])=>a.getAttribute(k)===v&&same());
+    };
+    function isLockedMesh(m:THREE.Object3D){
+     const {position:p,quaternion:q,scale:t}=m,order=m.renderOrder,frustum=m.frustumCulled;
+     const [x,y,z,rx,ry,rz,rw,sx,sy,sz]=[p.x,p.y,p.z,q.x,q.y,q.z,q.w,t.x,t.y,t.z];
+     return ()=>p.x===x&&p.y===y&&p.z===z&&q.x===rx&&q.y===ry&&q.z===rz&&q.w===rw&&t.x===sx&&t.y===sy&&t.z===sz&&
+      m.matrixAutoUpdate&&m.matrixWorldAutoUpdate&&m.layers.mask===1&&m.renderOrder===order&&m.frustumCulled===frustum;
+    }
+    const fences=[basinBoot.bridge,basinBoot.cannery].map(group=>({
+     group,still:isLockedMesh(group),children:group.children.map(o=>{
+      const m=o as THREE.Mesh,geometry=m.geometry,material=m.material as THREE.MeshStandardMaterial;
+      return {m,geometry,material,shade:raster(material),still:isLockedMesh(m),valid:validGeometry(geometry)};
+     }),
+    }));
+    const prior=bank.batches.map(b=>({b,mat:b.mesh.material,still:isLockedMesh(b.mesh),
+     full:validGeometry(b.full),near:validGeometry(b.near)}));
+    const checkFine=validGeometry(g,true),checkClose=validGeometry(closeGeom),checkWater=validGeometry(seaGeom);
+    const position=g.getAttribute('position');if(!(position instanceof THREE.BufferAttribute))throw Error('Unpaired Basin Head draw attributes');
+    this.basinBootPositionVersion=position.version;
+    scene.add(basinBoot.actors);
+    this.basinBootGuard=()=>{
+     const deployed=tile.lod===112,mid=tile.lod===56;
+     return (deployed?tile.fine===mesh&&mesh.parent===scene&&mesh.visible&&!tile.coarse.visible:
+       mesh.parent===null&&!mesh.visible&&tile.coarse.visible===!mid&&(mid?
+        !!tile.fine&&tile.fine!==mesh&&tile.fine.parent===scene&&tile.fine.visible&&tile.fine.userData.subdiv===56&&tile.fine.material===land:
+        tile.lod===8&&(!tile.fine||tile.fine!==mesh&&!tile.fine.visible)))&&
+      mesh.geometry===g&&mesh.material===land&&tile.local===land&&!tile.relief&&!this.grades.has(tile.id)&&
+      mesh.userData.subdiv===112&&floor()&&checkFine()&&goodScene()&&scene.visible&&!scene.overrideMaterial&&
+      cover.basin===inset&&inset.bytes===coverBytes&&mask.value===tex&&tex.source===texSource&&tex.version===texVersion&&
+      texSource.version===sourceVersion&&tex.image.data===coverBytes&&tex.image.width===inset.plan.width&&tex.image.height===inset.plan.height&&
+      tex.format===THREE.RGFormat&&tex.type===THREE.UnsignedByteType&&tex.magFilter===THREE.LinearFilter&&tex.minFilter===THREE.LinearFilter&&
+      tex.wrapS===THREE.ClampToEdgeWrapping&&tex.wrapT===THREE.ClampToEdgeWrapping&&!tex.flipY&&!tex.generateMipmaps&&tex.colorSpace===THREE.NoColorSpace&&
+      box.value===bounds&&size.value===dimensions&&dimensions.x===inset.plan.width&&dimensions.y===inset.plan.height&&
+      bounds.x===inset.plan.boundsXZ[0]&&bounds.y===inset.plan.boundsXZ[1]&&bounds.z===inset.plan.boundsXZ[2]&&bounds.w===inset.plan.boundsXZ[3]&&
+      groundMaterials.every(same=>same())&&
+      ocean.parent===scene&&ocean.visible&&ocean.geometry===seaGeom&&ocean.material===sea&&water()&&checkWater()&&
+      this.bank===bank&&bank.close===close&&close.parent===scene&&close.visible===deployed&&close.geometry===closeGeom&&
+      close.material===curtain&&coast()&&checkClose()&&prior.length===bank.batches.length&&
+      prior.every(({b,mat,still,full,near},i)=>bank.batches[i]===b&&b.mesh.parent===scene&&b.mesh.material===mat&&
+       b.mesh.geometry===(deployed?b.near:b.full)&&still()&&full()&&near())&&
+      basinBoot.actors.parent===scene&&basinBoot.actors.visible&&cohort()&&basinBoot.actors.children.length===2&&
+      fences.every(({group,still,children},i)=>basinBoot.actors.children[i]===group&&group.parent===basinBoot.actors&&
+       still()&&group.children.length===children.length&&children.every(({m,geometry,material,shade,still,valid},j)=>
+        group.children[j]===m&&m.parent===group&&m.visible&&m.geometry===geometry&&m.material===material&&shade()&&still()&&valid()));
+    };
+   }
    
  }
  private addShoreFaces(material:THREE.ShaderMaterial,eastMaterial?:THREE.ShaderMaterial,showBank=false,inletBank?:THREE.ShaderMaterial,legacyShore=false,northBank?:THREE.ShaderMaterial,orbyClosure=false,closeOpenCoast=false,tryonRock?:readonly THREE.ShaderMaterial[]) {
@@ -2374,6 +2484,22 @@ export class World {
   const land=this.cover.distance(this.terrain,x,z)>=0;
   return {height:this.groundHeight(x,z,land),land,runway:!!runwayAt(x,z)};
  }
+ private refreshBasinBankDraw(){
+  const bank=this.bank;
+  if(bank){
+   const near=this.byId.get(BANK_TILE)?.lod===112;
+   if(near&&!bank.close){
+    const p=basinBankGeometry(this.cover,this.terrain,bank.segments,(x,z)=>this.visualGroundHeight(x,z),bank.joins);
+    const g=new THREE.BufferGeometry();
+    g.setAttribute('position',new THREE.BufferAttribute(p,3));
+    g.setAttribute('uv',new THREE.BufferAttribute(new Float32Array(p.length/3*2),2));
+    g.computeBoundingSphere();const m=new THREE.Mesh(g,bank.material??bank.batches[0].mesh.material);
+    m.name='seated Basin Head shore';bank.close=m;this.scene.add(m);
+   }
+   if(bank.close)bank.close.visible=near;
+   for(const b of bank.batches)b.mesh.geometry=near?b.near:b.full;
+  }
+ }
  update(pos:THREE.Vector3,clock:number){
   this.syncTryonRock(pos);this.syncCapeWet(pos);
   this.t.value=clock;this.detailClock.value=clock;this.lastX=pos.x;this.lastZ=pos.z;
@@ -2430,6 +2556,7 @@ export class World {
   for(const tile of this.tiles){
    const dx=pos.x-(tile.x0+tile.w/2),dz=pos.z-(tile.z0+tile.d/2);
    const d2=dx*dx+dz*dz,old=tile.lod;
+   const cachedBank=tile.id===BANK_TILE?this.basinBootMesh:undefined;
    const proposedLOD=d2<(old===112?6200:5300)**2?112:d2<(old>=56?11700:10500)**2?56:8;
    const measuredKings=!!this.kingsGrade&&tile.id===KINGS_CROWN_TILE;
    if(proposedLOD!==112&&this.kingsStage?.owner===tile)this.dropKingsCrown();
@@ -2440,7 +2567,22 @@ export class World {
    tile.lod=proposedLOD;
    if(tile.lod!==old){changedGround=true;if(tile.lod<112)this.withdrawAdaptive(tile);}
    const fine=tile.lod>8;
+   if(cachedBank&&proposedLOD!==old){
+    // A camera can retire the draw without disposing (or re-seating) its
+    // boot owner. All other LODs and regular neighbour stitching stay old.
+    if(old===112&&tile.fine!==cachedBank){this.basinBootOwnerLost=true;continue;}
+    if(tile.fine===cachedBank){
+     this.scene.remove(cachedBank);cachedBank.visible=false;tile.fine=undefined;tile.seams=undefined;
+    }
+    if(proposedLOD===112){
+     if(cachedBank.parent){this.basinBootOwnerLost=true;continue;}
+     if(tile.fine){this.scene.remove(tile.fine);tile.fine.geometry.dispose();}
+     tile.fine=cachedBank;this.scene.add(cachedBank);tile.seams=undefined;
+    }
+   }
+   if(cachedBank&&proposedLOD===112&&tile.fine!==cachedBank){this.basinBootOwnerLost=true;continue;}
    if(fine&&tile.fine?.userData.subdiv!==tile.lod){
+     if(cachedBank&&proposedLOD===112){this.basinBootOwnerLost=true;continue;}
      if(tile.fine){this.scene.remove(tile.fine);tile.fine.geometry.dispose();}
      tile.fine=this.patch(tile.x0,tile.z0,tile.w,tile.d,tile.lod,undefined,measuredKings);
      tile.fine.material=tile.local;this.scene.add(tile.fine);tile.seams=undefined;
@@ -2456,7 +2598,10 @@ export class World {
   for(const tile of this.tiles)if(tile.lod>8&&tile.fine){
     const n=tile.lod,levels=[[0,-1],[1,0],[0,1],[-1,0]].map(([ox,oz])=>Math.min(n,this.byId.get((tile.i+ox)+'-'+(tile.j+oz))?.lod??n));
     const key=n+':'+levels.join(',');if(tile.seams===key)continue;tile.seams=key;changedGround=true;
-    const pos=tile.fine.geometry.getAttribute('position');
+    const pos=tile.fine.geometry.getAttribute('position'),signedBank=tile.fine===this.basinBootMesh;
+    if(signedBank&&(!(pos instanceof THREE.BufferAttribute)||pos.version!==this.basinBootPositionVersion)){
+     this.basinBootOwnerLost=true;continue;
+    }
     for(let side=0;side<4;side++){
       const m=levels[side],ratio=n/m;let a=0,b=0;
       const height=(t:number)=>this.terrain.atlasElevation(tile.x0+tile.w*(side%2===0?t:side===1?1:0),tile.z0+tile.d*(side%2===1?t:side===2?1:0))+.12;
@@ -2469,22 +2614,10 @@ export class World {
     }
     if(this.kingsStage?.measured===tile.fine&&pos instanceof THREE.BufferAttribute)pos.clearUpdateRanges();
     pos.needsUpdate=true;
+    if(signedBank&&pos instanceof THREE.BufferAttribute)this.basinBootPositionVersion=pos.version;
     if(tile.relief)tile.relief.base.getAttribute('position').needsUpdate=true;
   }
-  const bank=this.bank;
-  if(bank){
-   const near=this.byId.get(BANK_TILE)?.lod===112;
-   if(near&&!bank.close){
-    const p=basinBankGeometry(this.cover,this.terrain,bank.segments,(x,z)=>this.visualGroundHeight(x,z),bank.joins);
-    const g=new THREE.BufferGeometry();
-    g.setAttribute('position',new THREE.BufferAttribute(p,3));
-    g.setAttribute('uv',new THREE.BufferAttribute(new Float32Array(p.length/3*2),2));
-    g.computeBoundingSphere();const m=new THREE.Mesh(g,bank.material??bank.batches[0].mesh.material);
-    m.name='seated Basin Head shore';bank.close=m;this.scene.add(m);
-   }
-   if(bank.close)bank.close.visible=near;
-   for(const b of bank.batches)b.mesh.geometry=near?b.near:b.full;
-  }
+  this.refreshBasinBankDraw();
   this.refreshMontagueReviewShore();
   if(this.northCourt)this.refreshNorthCourt();
   for(const m of this.pondMeshes)m.update(pos.x,pos.z,b=>this.visualGroundSignature(b),(a,c)=>this.provinceVisualGroundHeight(a,c));

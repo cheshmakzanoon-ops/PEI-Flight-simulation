@@ -1,0 +1,128 @@
+{
+  "schema": "independent-basin-positive-stock-sand-texel-closed-projection-1",
+  "scope": "No screen padding. Exact raw source mask, original 29-13 measured and regular interior 30-13 independently generated N112 meshes; every 3D face continuously clipped to positive native mip 0 source cells and shader y<=10.2 against actual P/V with Float64 plus both Float32 associations. Full source profile 4x nominal only; only necessary support (conservative omits slope, coast, other depths, filter attenuation). Off/normal and original whole new-wet screen exact alpha.",
+  "geometry": "f1d7e439c4da809816128c535049f2a4f45ee23cc07f79d69791142b3befba94",
+  "raw": "5303d3ff4a61ea2b7459dd73650d5ffcb961bbc2e76f1affe41408b7e1bde5e4",
+  "clipPolygons": {
+    "30-13": 1188,
+    "29-13": 4766
+  },
+  "frames": {
+    "160": {
+      "sandAny": 15232,
+      "sandStrong": 14661,
+      "changedOnNewWetFull": 0,
+      "geometryF64": {
+        "visibleSupportUpper": 20075,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Products": {
+        "visibleSupportUpper": 20078,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Separate": {
+        "visibleSupportUpper": 20078,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "union": {
+        "visibleSupportUpper": 20080,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      }
+    },
+    "318": {
+      "sandAny": 51006,
+      "sandStrong": 49206,
+      "changedOnNewWetFull": 0,
+      "geometryF64": {
+        "visibleSupportUpper": 65703,
+        "anyOutside": 1,
+        "strongOutside": 1,
+        "maxOutside": 5
+      },
+      "shaderF32Products": {
+        "visibleSupportUpper": 65709,
+        "anyOutside": 1,
+        "strongOutside": 1,
+        "maxOutside": 5
+      },
+      "shaderF32Separate": {
+        "visibleSupportUpper": 65707,
+        "anyOutside": 1,
+        "strongOutside": 1,
+        "maxOutside": 5
+      },
+      "union": {
+        "visibleSupportUpper": 65715,
+        "anyOutside": 1,
+        "strongOutside": 1,
+        "maxOutside": 5
+      }
+    },
+    "393": {
+      "sandAny": 36610,
+      "sandStrong": 35382,
+      "changedOnNewWetFull": 0,
+      "geometryF64": {
+        "visibleSupportUpper": 40028,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Products": {
+        "visibleSupportUpper": 40028,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Separate": {
+        "visibleSupportUpper": 40031,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "union": {
+        "visibleSupportUpper": 40033,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      }
+    },
+    "490": {
+      "sandAny": 0,
+      "sandStrong": 0,
+      "changedOnNewWetFull": 0,
+      "geometryF64": {
+        "visibleSupportUpper": 0,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Products": {
+        "visibleSupportUpper": 0,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "shaderF32Separate": {
+        "visibleSupportUpper": 0,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      },
+      "union": {
+        "visibleSupportUpper": 0,
+        "anyOutside": 0,
+        "strongOutside": 0,
+        "maxOutside": 0
+      }
+    }
+  }
+}
