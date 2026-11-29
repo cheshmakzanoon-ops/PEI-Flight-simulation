@@ -19,3 +19,5 @@ The local building tile is checked against its exact already-fetched bytes. A ch
 ### What was tested
 
 On the [ordinary three-pose capture](../../tools/qa/victoria-seaport/), the full tower accounted for **805 pixels on departure and 1,960 pixels after 61.85 m of actual aircraft movement**. The later 108.83 m pose caught just 139 pixels of it leaving the bottom of the screen; that is not a third full-building view. Two separately coloured object markers and a projected bounding volume found no changed exterior pixels. The frame returned byte-for-byte to the original after each comparison, with unchanged alpha and the same ordered source draw queue. These are native flight pixels and a bounded improvement at Victoria, not a claim that the whole coast now looks like a photograph.
+
+See also the independently checked [timber approach](victoria-timber-approach.md).

@@ -1,0 +1,449 @@
+{
+  "errors": [],
+  "poses": [
+    {
+      "pose": {
+        "site": "victoria-seaport",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22335.699928831913,
+        "y": 56.055085862409285,
+        "z": 31807.576799340193,
+        "t": 0.4111111111111112,
+        "eye": [
+          -22354.983088140565,
+          60.236970317106454,
+          31818.129727673368
+        ],
+        "viewMatrix": [
+          0.4835347494314964,
+          0.09372165445659877,
+          -0.8702932825077634,
+          0,
+          -1.3877787807814454e-17,
+          0.9942514123804774,
+          0.10707067282606211,
+          -0.0,
+          0.8753251659196254,
+          -0.051772390956411674,
+          0.48075510755730555,
+          0,
+          -17041.798537058465,
+          3682.555959317445,
+          -34758.56960462416,
+          1
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "loaded": true,
+        "mounted": true,
+        "failed": false,
+        "base": 2.008754400970386
+      },
+      "hull": [
+        [
+          762.7853174295664,
+          516.47283243607,
+          0.999115568983957
+        ],
+        [
+          762.8141410352434,
+          515.5420494842402,
+          0.9991154432072604
+        ],
+        [
+          769.3239074914861,
+          516.5563182404318,
+          0.9991152535863035
+        ],
+        [
+          769.3536710889756,
+          515.625215356438,
+          0.9991151277199242
+        ],
+        [
+          757.6628446826471,
+          509.56589507364583,
+          0.9991416624240853
+        ],
+        [
+          757.6901115975794,
+          508.66160989798414,
+          0.9991415439562842
+        ],
+        [
+          764.0067872260076,
+          509.64452901316275,
+          0.9991413653560961
+        ],
+        [
+          764.034939002198,
+          508.7399418416571,
+          0.9991412468063163
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "loaded": true,
+          "mounted": true,
+          "failed": false,
+          "base": 2.008754400970386
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "victoria-seaport",
+        "interested": "12-16",
+        "stock": 2.0087669669066446,
+        "x": -22335.699928831913,
+        "z": 31807.576799340193,
+        "eye": [
+          -22354.983088140565,
+          60.236970317106454,
+          31818.129727673368
+        ]
+      },
+      "score": {
+        "pixels": 51,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 51,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          758,
+          509,
+          769,
+          516
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 263,
+          "triangles": 301201,
+          "queueSHA256": "e722c0aef57268194d8725ba0a9f03d91bd8477590cba8abb5a840510f39b3ae",
+          "pngSHA256": "44409d9d3304becf8fe9c3ed212a7c67060acc9d859fddb46767da0edc6b3025",
+          "rgbaSHA256": "5fd11439ddd3a6497fd6daefbd4921e0625734064322613bb70b730b1e67e7b7"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 262,
+          "triangles": 300781,
+          "queueSHA256": "e722c0aef57268194d8725ba0a9f03d91bd8477590cba8abb5a840510f39b3ae",
+          "pngSHA256": "010e0d80febc09d0e4eff63dcf1675bc1b877735b9a12bc1a0e5e48732ec97aa",
+          "rgbaSHA256": "2419c81905814aecb9752294a9b2034ce620332b03e128c3c48560be7bbb5b42"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 263,
+          "triangles": 301201,
+          "queueSHA256": "e722c0aef57268194d8725ba0a9f03d91bd8477590cba8abb5a840510f39b3ae",
+          "pngSHA256": "50e9424f880ad2e8bdf00200421e24562e8a4cfc17a55c0d92d9f6d79a1a1c1a",
+          "rgbaSHA256": "41d6e708a0ba80b1ed4f1e349f028f02b22c446e565020c35b21eb9975ce0ada"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 263,
+          "triangles": 301201,
+          "queueSHA256": "e722c0aef57268194d8725ba0a9f03d91bd8477590cba8abb5a840510f39b3ae",
+          "pngSHA256": "e7140ef8644519e774b74b7baf9a5d4a02c7e48f71b8fb159988f7a02116b39c",
+          "rgbaSHA256": "669c928c1b2eb129b048a3b13accd7d5516a193168f27e731450134531dc428c"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 263,
+          "triangles": 301201,
+          "queueSHA256": "e722c0aef57268194d8725ba0a9f03d91bd8477590cba8abb5a840510f39b3ae",
+          "pngSHA256": "44409d9d3304becf8fe9c3ed212a7c67060acc9d859fddb46767da0edc6b3025",
+          "rgbaSHA256": "5fd11439ddd3a6497fd6daefbd4921e0625734064322613bb70b730b1e67e7b7"
+        }
+      }
+    },
+    {
+      "pose": {
+        "site": "victoria-seaport",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22281.986632382042,
+        "y": 56.43224296044411,
+        "z": 31779.39331175881,
+        "t": 1.544444444444441,
+        "eye": [
+          -22301.40655764453,
+          60.59528265582764,
+          31790.01802965567
+        ],
+        "viewMatrix": [
+          0.48315585362868674,
+          0.09169810219931991,
+          -0.8707191735326486,
+          0,
+          1.387778780781446e-17,
+          0.994500284800692,
+          0.10473387002943634,
+          -0.0,
+          0.8755343631773315,
+          -0.05060278237790826,
+          0.48049863403685034,
+          0,
+          -17058.198068511323,
+          3593.3979959971184,
+          -34699.6689042023,
+          1.0000000000000002
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "loaded": true,
+        "mounted": true,
+        "failed": false,
+        "base": 2.008754400970386
+      },
+      "hull": [
+        [
+          855.8999810810859,
+          637.1387992585271,
+          0.998674008816537
+        ],
+        [
+          855.9616553620863,
+          635.7675271715447,
+          0.998673732345594
+        ],
+        [
+          865.7512777765453,
+          637.3255361901661,
+          0.9986733074830829
+        ],
+        [
+          865.8150390599853,
+          635.9535778609186,
+          0.998673030719675
+        ],
+        [
+          844.2595336620368,
+          621.74987814066,
+          0.9987318054457791
+        ],
+        [
+          844.3161996312601,
+          620.4352999575536,
+          0.9987315525452799
+        ],
+        [
+          853.675481623418,
+          621.9206924898325,
+          0.9987311639132421
+        ],
+        [
+          853.7340542331142,
+          620.6054834858362,
+          0.9987309107568786
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "loaded": true,
+          "mounted": true,
+          "failed": false,
+          "base": 2.008754400970386
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "victoria-seaport",
+        "interested": "12-16",
+        "stock": 2.0087669669066446,
+        "x": -22281.986632382042,
+        "z": 31779.39331175881,
+        "eye": [
+          -22301.40655764453,
+          60.59528265582764,
+          31790.01802965567
+        ]
+      },
+      "score": {
+        "pixels": 156,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 156,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          844,
+          620,
+          865,
+          636
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 264,
+          "triangles": 304408,
+          "queueSHA256": "f61e48c126eadbc48cb468936abc0e4dd96ef9dc148582e0dbed325f56f3ec8b",
+          "pngSHA256": "ab37fde86c1fc96b3b562ef9ca530a172ce04274dad1c2c75831020118e8c344",
+          "rgbaSHA256": "a8c0dcc8ed8585903d2d55f4cdc969525b8ea008d16aa6a3d41eca4d0fdf4504"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 263,
+          "triangles": 303988,
+          "queueSHA256": "f61e48c126eadbc48cb468936abc0e4dd96ef9dc148582e0dbed325f56f3ec8b",
+          "pngSHA256": "d325adf55a57ce9f1e002c3a75da6a8e791b7607b6cf20db3fca998d6f9229b9",
+          "rgbaSHA256": "18b6f9807e89ad5589126896fc7618acdd4aabd015b5d4a3af7b41b7bfa6dbfd"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 264,
+          "triangles": 304408,
+          "queueSHA256": "f61e48c126eadbc48cb468936abc0e4dd96ef9dc148582e0dbed325f56f3ec8b",
+          "pngSHA256": "bd434ab9653ed888523d0bd32905582545a52a7587ce39b3bc53437a12af6e97",
+          "rgbaSHA256": "53ac4ccc27bb685f082ba3da75df93410ca30666d2e5db6c6742ed28c825fe76"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 264,
+          "triangles": 304408,
+          "queueSHA256": "f61e48c126eadbc48cb468936abc0e4dd96ef9dc148582e0dbed325f56f3ec8b",
+          "pngSHA256": "ba90468ce4a01701e11e87f551d62401f008148a3406604cb6dae64acd7cd190",
+          "rgbaSHA256": "1b5c56da54b82ed2856b4167be1ff629d9890692191566d759b35b02bd1a574d"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Victoria Seaport Museum \u00b7 timber approach",
+              "triangles": 420,
+              "visible": true,
+              "registeredGeometry": "65df6acc-86a3-4082-b6c4-7005154eefc3",
+              "material": "f0fbe8a2-23d8-4dd5-aaca-442a932dc125"
+            }
+          ],
+          "calls": 264,
+          "triangles": 304408,
+          "queueSHA256": "f61e48c126eadbc48cb468936abc0e4dd96ef9dc148582e0dbed325f56f3ec8b",
+          "pngSHA256": "ab37fde86c1fc96b3b562ef9ca530a172ce04274dad1c2c75831020118e8c344",
+          "rgbaSHA256": "a8c0dcc8ed8585903d2d55f4cdc969525b8ea008d16aa6a3d41eca4d0fdf4504"
+        }
+      }
+    }
+  ]
+}
