@@ -1,0 +1,72 @@
+{
+  "scope": "Independent actual raw same-frame grading with exact authenticated R187 source buffers and stock/candidate world face projections. Never infers live scenery or flight collision, no renderer itself invoked here.",
+  "nativeReceiptSHA256": "c422867e651649f97fa58307d16c23838e828b11af99cbb2050737dfee9ee4e7",
+  "geometryManifest": "24d1fcb1c2835fb79378d66ab60a5e59c53f7a763514e182519983d3879fb500",
+  "nativePass": true,
+  "frames": [
+    {
+      "time": 3.988888888888877,
+      "changedRGB": 7131,
+      "strongRGB": 1640,
+      "affectedBoundsPx": [
+        [
+          23,
+          331
+        ],
+        [
+          430,
+          396
+        ]
+      ],
+      "alphaDeltaPixels": 0,
+      "nativeMarkerPixels": 8982,
+      "RGBOutOfDirectMarker": 0,
+      "outOfIndependentNoPaddingWorldProjectionAll": 0,
+      "outOfIndependentNoPaddingProjectionMarker": 0,
+      "rgbaA": "62309e1f730abf67c567c02c3854fcfd8445caf67e7cc402757c00fcb735bdc0",
+      "rgbaB": "3549d33809e9376f05e7e378c6d3d2b5a75ae98027fbc08926760134d2757b83",
+      "allThreeColourFramesSeparatelyArchived": true,
+      "reportedNativeExactRollback": true,
+      "actualWorldMatrixInFrameReceipt": true,
+      "stockP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+      "candidateP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+      "candidateIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+      "renderQueueLength": 144,
+      "draws": 144,
+      "netTris": 5542,
+      "shadowClearanceM": 28.606234390259488
+    },
+    {
+      "time": 6.977777777777756,
+      "changedRGB": 14813,
+      "strongRGB": 3590,
+      "affectedBoundsPx": [
+        [
+          0,
+          363
+        ],
+        [
+          378,
+          453
+        ]
+      ],
+      "alphaDeltaPixels": 0,
+      "nativeMarkerPixels": 18339,
+      "RGBOutOfDirectMarker": 0,
+      "outOfIndependentNoPaddingWorldProjectionAll": 0,
+      "outOfIndependentNoPaddingProjectionMarker": 0,
+      "rgbaA": "4d5c2cbd243cad805c797cf1b21c5554f2780ffb9a021dcbcbe65533cf8e46ed",
+      "rgbaB": "0ea1d6b33a6757b835c56c04623f639fc0013da3376dd9973e1529decc055619",
+      "allThreeColourFramesSeparatelyArchived": true,
+      "reportedNativeExactRollback": true,
+      "actualWorldMatrixInFrameReceipt": true,
+      "stockP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+      "candidateP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+      "candidateIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+      "renderQueueLength": 144,
+      "draws": 144,
+      "netTris": 5542,
+      "shadowClearanceM": 28.606234390259488
+    }
+  ]
+}

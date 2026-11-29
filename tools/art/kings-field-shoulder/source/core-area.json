@@ -1,0 +1,16 @@
+{
+  "scope": "Author geometry only across all original EPSG3979 1m centres; proxy cell areas, not blind laser validation, no re-fit.",
+  "coveredNativeMetreCells": 26271,
+  "fullWeightCore": 16453,
+  "positiveAbove0p6InCore": 13928,
+  "largestFourConnectedAreaM2": 13923,
+  "connectedRegions": 5,
+  "fullCoreDeltaP0P25P50P75P100M": [
+    0.032319543828094766,
+    0.6929964104761659,
+    0.9025432626378596,
+    1.146398389637632,
+    2.024684131271748
+  ],
+  "heldLidarRead": false
+}

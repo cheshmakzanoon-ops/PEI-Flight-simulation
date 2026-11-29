@@ -1,0 +1,27 @@
+{
+  "scope": "Unchanged Standard ordinary flight old vs independently admitted sourced terrain, no source photo, no QA query/clock/camera override.",
+  "route": "/?departure=kings-fields",
+  "genuineNeutralChaseTimes": [
+    4.0,
+    7.0
+  ],
+  "toleranceSeconds": 0.2,
+  "minimumStrongEach": 500,
+  "maximumOutsideChangedRGB": 0,
+  "renderer": "Three r187 native WebGL2",
+  "expectedNineOldFacesToCandidate": {
+    "old": 18,
+    "new": 5560,
+    "delta": 5542
+  },
+  "heldCandidateSHA256": "24d1fcb1c2835fb79378d66ab60a5e59c53f7a763514e182519983d3879fb500",
+  "testOnlyOptics": "Original stock lighting and albedo untouched, same-q actual native sorted submission; two opposing marker colours only after normal fragment logic, not used to produce the candidate picture",
+  "inputHashes": {
+    "app/src/render/qa-field.ts": "acf6f1d7ed4f02385fb25c6fdb8b6510449efd107e82dfb08cc0ca86b223cb0b",
+    "app/src/render/qa-field.packet.ts": "ccbe57b040fda4763d2642984d575b299cc506db0b37af9cd3aa3522eb5c3775",
+    "qa/snippet.txt": "f7937e33881df03c8c7c9635a86c717a6adfcea95814dfa2e42cdeefccd5b463",
+    "qa/capture.py": "4d2624516abe0df524b1d8054007c570f9761e8a4d9828fa50de8f0d26973953",
+    "build/index.html": "c5e02d56f5a621e6e7e1a90daac1cd32af7262ff8902e20f3835dfee3168196a"
+  },
+  "rawFileRetention": "Keep observed complete PNG bytes for actual ordinary, both comparisons and markers, both restores; hard-link files only when byte-array equality verified."
+}

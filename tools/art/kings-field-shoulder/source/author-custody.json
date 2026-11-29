@@ -1,0 +1,119 @@
+{
+  "scope": "Authenticated official COG conditional ranges; original selected AUTHOR rows only. Native compressed 512px blocks unavoidable; binned author export has no held or moat values, no raw source persisted. No COPC read.",
+  "publisher": "Natural Resources Canada CanElevation PEI-2020 project DTM",
+  "projectRecord": "https://open.canada.ca/data/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+  "license": "https://open.canada.ca/en/open-government-licence-canada",
+  "original": {
+    "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+    "ETag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+    "bytes": 34973844421,
+    "shape": [
+      108635,
+      197442
+    ],
+    "tiepoint": [
+      2261621.0,
+      371370.0
+    ],
+    "pixelIsArea": true,
+    "1m": true,
+    "horizontalEPSG": 3979,
+    "verticalClaim": "CGVD2013 metres as declared in original project/product metadata; GeoTIFF tags independently pin horizontal only",
+    "tiffDocumentDateTag": "2020:09:15 12:00:00; not per-return time",
+    "nodata": -32767
+  },
+  "ranges": [
+    {
+      "start": 0,
+      "length": 8192,
+      "role": "signed original BigTIFF metadata",
+      "sha256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5"
+    },
+    {
+      "start": 188152,
+      "length": 8,
+      "role": "23103 tile address",
+      "sha256": "e430d96199675b13963a7e3df0245ab44fa801ff18ddaac94e19b26cd6f820bf"
+    },
+    {
+      "start": 753484,
+      "length": 4,
+      "role": "23103 tile length",
+      "sha256": "82409c183184a28b7329bcd8e5b4a9958f86906d75874763425f1b4f9c493ea5"
+    },
+    {
+      "start": 11354660229,
+      "length": 1108295,
+      "role": "23103 original LZW-linked block",
+      "sha256": "bd4a2c821f65919b55c278725b5ce2d7dcc01e240ae1e539c04aecad88709c4f"
+    },
+    {
+      "start": 188160,
+      "length": 8,
+      "role": "23104 tile address",
+      "sha256": "852162c6606403a4a124d8a5476de68ee468c80f6f38d77ddf2917aa5f36fa53"
+    },
+    {
+      "start": 753488,
+      "length": 4,
+      "role": "23104 tile length",
+      "sha256": "a6b67005f272c494d6d8fb9b2b7564da699e4adb1cef2f8e6218131dbd1c1567"
+    },
+    {
+      "start": 11355768532,
+      "length": 1121254,
+      "role": "23104 original LZW-linked block",
+      "sha256": "62357b610148afee11be1141ae8ae82c6858b846c6097e2f90856f8ef2afcec9"
+    },
+    {
+      "start": 191240,
+      "length": 8,
+      "role": "23489 tile address",
+      "sha256": "e0285f1047e207d9e69d63dccc3961ca6ea3929537b72813ddf2da5349a959dd"
+    },
+    {
+      "start": 755028,
+      "length": 4,
+      "role": "23489 tile length",
+      "sha256": "5964703a37bf40cc676adc94c24e7a592989246570ff1d21b90f5d2bbe3e552b"
+    },
+    {
+      "start": 11434553011,
+      "length": 1121392,
+      "role": "23489 original LZW-linked block",
+      "sha256": "5efe1180029703dd99b650e242e1cce527a1c460c219fb4bf088afe88b1d645d"
+    },
+    {
+      "start": 191248,
+      "length": 8,
+      "role": "23490 tile address",
+      "sha256": "67846d8ddbe25d034e00603a4873f24a35a3fcebf761b47647d14300459567f2"
+    },
+    {
+      "start": 755032,
+      "length": 4,
+      "role": "23490 tile length",
+      "sha256": "81c444a5d06a8d5e3752108104c86aedb5f9647cdea15a10a3c809adf29bdfad"
+    },
+    {
+      "start": 11435674411,
+      "length": 1139205,
+      "role": "23490 original LZW-linked block",
+      "sha256": "adda0e760fa6d4a18aee132312f69d26d2e1ec1203fad0bcf21e1d8dea86c238"
+    }
+  ],
+  "wireBytes": 4498386,
+  "countsByOriginal512Block": {
+    "23103": 528,
+    "23104": 47,
+    "23489": 621,
+    "23490": 261
+  },
+  "includedAuthorRows": 1457,
+  "noDataAuthorRows": 0,
+  "holdRectCount": 15,
+  "sourceRosterSHA256": "b54dc7623cbab0d2a2258450e52c4341c6da0622fb6d6fd61765e1080a8edd79",
+  "prelockSHA256": "5fcf1107c866e89c48ef1445164a8f78f373882369323f05a8444f0edf030f8d",
+  "originalSelectedValuesF32SHA256": "2ed80d7fb24857ac7c864ef4bb30520ed80ad39bd3ad8c2ec698016443506eb2",
+  "authorRowsJSONSHA256": "ba1f8e5a87ee1719b5fbeb66591e2c5d1134fe95d46e089f81f5798b34dfaa02"
+}

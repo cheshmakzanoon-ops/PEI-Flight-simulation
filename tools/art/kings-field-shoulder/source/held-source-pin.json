@@ -1,0 +1,44 @@
+{
+  "scope": "Before unblinding metadata-only custody. Fixed original NRCan study point object, exact ranges only. No source elevations examined.",
+  "sourceURL": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_449000_699000.copc.laz",
+  "sourceETag": "\"8a326cd9d4667ce41174b69e1b0ef873-6\"",
+  "sourceBytes": 43138574,
+  "sourceLastModified": "Wed, 15 Oct 2025 13:14:47 GMT",
+  "prelockSHA256": "5fcf1107c866e89c48ef1445164a8f78f373882369323f05a8444f0edf030f8d",
+  "headerBLA": "LAS 1.4 COPC PDRF6",
+  "horizontalEPSG": 2961,
+  "pointDataOffset": 1377,
+  "vlrs": [
+    [
+      "copc",
+      1
+    ],
+    [
+      "laszip encoded",
+      22204
+    ],
+    [
+      "LASF_Projection",
+      2112
+    ]
+  ],
+  "scaleXYZ": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "offsetXYZ": [
+    549481.7312813903,
+    5132478.237586904,
+    0.0
+  ],
+  "headerAndVlrSHA256": "002f340211ce99be9e65b6ce956c6971db38212583818f2c08d283de7d4518c7",
+  "metadataPinReadSHA256": "9928baf3efbd77404e2f87ab1b1bcdf3dad8a65619aa0edaa500476211b3be93",
+  "reportedCreationDayYear": [
+    118,
+    2021
+  ],
+  "projectRecord": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+  "publisherVerticalProof": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/CanElevation-LiDARPointClouds_products_specs_EN.pdf",
+  "verticalClaim": "Publisher declares all CanElevation point cloud data CGVD2013 orthometric metres EPSG:6647; this particular LAS WKT certifies horizontal EPSG:2961 only. Do not infer vertical datum from residual agreement."
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "Author-only exact standalone 9-cell correction before blind point read. World=tile.origin+little-endian Float32 XYZ. Index uint16 triples relative to these local vertices; row in parents.bin = logical [ix,iz,oldTriangle] for corresponding face. Actual analytic .12m game lift included in both old/new.",
+  "origin": [
+    63976.82375110042,
+    0.0,
+    18291.05105404871
+  ],
+  "continuousClosedOriginalRimGuard": {
+    "guardClearanceWorldM": 2.012,
+    "fixedExtraNormalizedStations": [
+      0.040125,
+      0.959875
+    ],
+    "facesInLiteralGuard": 296,
+    "vertsPinnedToOriginalPlane": 296,
+    "previouslyMovingNowStockVertices": 280,
+    "farthestSuchKnotFromFiniteRimM": 3.0289274664672754,
+    "maximumAdjustedYMetres": 0.03967475891113281,
+    "trueBoundOnAllGuardFaceAbsoluteYErrorM": 9.44605304198376e-07
+  },
+  "sourceSampleCount": 1457,
+  "sourceDTMHeightM": [
+    10.415807723999023,
+    18.361677169799805
+  ],
+  "sourceHeightsClampedOrRefit": false,
+  "rimEdges": 16,
+  "localVertices": 2789,
+  "localTriangles": 5560,
+  "oldVerticesSharedAtRim": 16,
+  "stockTargetTriangles": 18,
+  "triangleDelta": 5542,
+  "stockRimSigned": "cfdd1d89904b32af93ef003492de8887263a5eff402485861d7490199bef027d",
+  "sourceDigest": "ba1f8e5a87ee1719b5fbeb66591e2c5d1134fe95d46e089f81f5798b34dfaa02",
+  "sourceRanging": "e440e39a0a1d2f33a82cdc704104eeb7a50f3cd4e1443c345cef2de81b24a770",
+  "sourceFitSHA": "6eecf3d36c10901208c31350a8e6f0d244358d613d878982b0f3300d7f824434",
+  "authorDisplacementQuantilesMetres": [
+    -0.08456493607081228,
+    0.1753351607766298,
+    0.7017631052306665,
+    1.058231461070669,
+    2.032961658859387
+  ],
+  "worstNativeFaceSlopeDegrees": 14.906217682732406,
+  "nominalAreaWorldSquareMetres": 25622.876729073003,
+  "sha256": {
+    "position": "42d820db529c4a0c0e736061e9bcae3d6b1416778f15433cb0ae2d76c6276951",
+    "normal": "acf016e4eafe1ace8d0f2049dd25d0131cb8bec7058903111bd9e81e4b2a1676",
+    "uv": "d6a74966bd3c466b70e406b25ece211973ef1b58c0f002fee2584735ca008c6c",
+    "faces": "abdf449e46cafd81998076a70eee569d18529cfea5cf179c010e465612667b1b",
+    "parents": "14fb47a62c009222264436e165937dc05f758332694cddbb1fcc1833db7ee4c1",
+    "rim-addresses": "b993081db0bea30321a97782133d9e8a19fa1773c31b11c5ff469b57d10fb3e5",
+    "weight": "0fc2e851026dc5f9d2526feaa38f480d466e0c6f4e8366735e3df4bc233126e1"
+  },
+  "boundsAfter": [
+    [
+      217.60824584960938,
+      10.516103744506836,
+      -994.314208984375
+    ],
+    [
+      435.21649169921875,
+      18.47263526916504,
+      -784.9849243164062
+    ]
+  ]
+}

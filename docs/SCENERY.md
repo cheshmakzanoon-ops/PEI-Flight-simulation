@@ -146,6 +146,8 @@ For a low offshore approach in Kings County, choose [Souris · waterfront pass](
 
 ## Detached art and material fixtures
 
+The [Kings County field shoulder](qa/kings-field-shoulder.md) compares two ordinary Chase frames with a measured 2.56 ha terrain replacement. This is a detached visual comparison, not new default scenery.
+
 The [Charlottetown Flight Service Station exterior study](../tools/art/charlottetown-fss-exterior/) shows the dark canted cab, pale shaft shoulders and stepped lower annex at both close and flight size. It is not a surveyed replacement and is not mounted in the simulator.
 
 Original Three.js exterior studies for [Province House](qa/province-house-study.md),

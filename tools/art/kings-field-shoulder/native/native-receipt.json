@@ -1,0 +1,633 @@
+{
+ "route": "http://127.0.0.1:4801/?departure=kings-fields",
+ "scopes": [
+  {
+   "pose": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 3.988888888888877,
+    "x": 63871.95164637447,
+    "y": 82.59060763485327,
+    "z": 17231.939575537646,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "detail": 1,
+    "geometry": 12769,
+    "material": "",
+    "wind": false
+   },
+   "source": {
+    "exactOrigin": [
+     63976.82375110042,
+     0,
+     18291.05105404871
+    ],
+    "exactWorld": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     63976.82375110042,
+     0,
+     18291.05105404871,
+     1
+    ],
+    "base": {
+     "position": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+     "uv": "3c00666dd06b7b604b9b0d59dd28763b254ad589682890c781a8828eb8c81cde",
+     "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+     "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    },
+    "liveP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+    "nextP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+    "nextIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+    "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "fragment": "73cab7e333f8ac218b2f12b826ec06f10fcba6a8ed0ceaa827aa2108ddbbfce0",
+    "seam": "112:112,56,56,56",
+    "draw": "",
+    "sourceCount": 12769,
+    "candidateCount": 15542,
+    "plusTriangles": 5542
+   },
+   "worldModel": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    63976.82375110042,
+    0,
+    18291.05105404871,
+    1
+   ],
+   "exactOrigin": [
+    63976.82375110042,
+    0,
+    18291.05105404871
+   ],
+   "receivers": {
+    "original": 13584,
+    "total": 14840,
+    "revision": 4,
+    "nearest": 75.9984062500007,
+    "clearConservativeShadow": 28.606234390259488,
+    "root": 0,
+    "shapes": 0
+   },
+   "assetStamps": [
+    [
+     "rippleMap",
+     "c1e4de56-66d3-4ecd-8b3e-4c1640c021b8",
+     1,
+     1
+    ],
+    [
+     "imageMap",
+     "37cf6ee7-44f8-4f32-9c1a-d3276a377a91",
+     1,
+     1
+    ],
+    [
+     "skyMap",
+     "387b865f-342f-4e1f-883b-4c220a990299",
+     1,
+     3
+    ],
+    [
+     "coverMap",
+     "b397a773-649e-42bb-8e4b-2a6d5b0451e4",
+     1,
+     1
+    ],
+    [
+     "detailMap",
+     "ecdc16c3-99e8-4176-988d-fe2aba64e700",
+     1,
+     1
+    ],
+    [
+     "paintMap",
+     "b69859d2-4a43-4171-829e-2e4b3e82563e",
+     1,
+     1
+    ],
+    [
+     "duneTuftGroundPhoto",
+     "21242eb8-8621-4848-bd42-2ba12b97f799",
+     1,
+     1
+    ],
+    [
+     "duneTuftGroundMask",
+     "21242eb8-8621-4848-bd42-2ba12b97f799",
+     1,
+     1
+    ]
+   ],
+   "eye": [
+    63857.744454714455,
+    86.75468102408175,
+    17215.037335610465
+   ],
+   "V": [
+    -0.7678460197595167,
+    0.06725022067328301,
+    -0.637094889132586,
+    0,
+    1.387778780781445e-17,
+    0.9944749237225181,
+    0.10497440681943294,
+    -0.0,
+    0.6406344432977886,
+    0.08060418045291785,
+    -0.7636036119309844,
+    0,
+    38004.36905052339,
+    -5768.32673697492,
+    53819.80029145291,
+    1
+   ],
+   "P": [
+    1.1885568641534934,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "size": [
+    1080,
+    640
+   ],
+   "samples": 4,
+   "error": 0,
+   "nativeOrdinary": {
+    "png": "025c70a8cc0b6bee2c66c2b5bcf72e21493e7dcfe7227e7b57d6e485ff21b366",
+    "rgba": "62309e1f730abf67c567c02c3854fcfd8445caf67e7cc402757c00fcb735bdc0"
+   },
+   "realTravel": 213.49327902344422,
+   "frames": {
+    "old": {
+     "pngSHA": "025c70a8cc0b6bee2c66c2b5bcf72e21493e7dcfe7227e7b57d6e485ff21b366",
+     "rgbaSHA": "62309e1f730abf67c567c02c3854fcfd8445caf67e7cc402757c00fcb735bdc0",
+     "submitted": 1,
+     "tri": 248217,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "new": {
+     "pngSHA": "f9caec8c07f966f8e73d95b82437c0f7d554658c6df92b9bff0d67be04fcf68c",
+     "rgbaSHA": "3549d33809e9376f05e7e378c6d3d2b5a75ae98027fbc08926760134d2757b83",
+     "submitted": 1,
+     "tri": 253759,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldMarkA": {
+     "pngSHA": "39cc5a341d3334061051f498852f4624435f83f4733e3431bc293bc2f308a295",
+     "rgbaSHA": "3b2df16f6f39c0afd63c8afbdf66822a2fa8d7e50b600b88ad8b72c0b1b3957e",
+     "submitted": 1,
+     "tri": 248217,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldMarkB": {
+     "pngSHA": "e3c67848a6865feab28a2dc0fc5d9f9b139a893d924e62841501134821df4e87",
+     "rgbaSHA": "dfec9dc2977efd6926e34802e11531abc4ae9fb7a1b599873d9d3243a3f0d93c",
+     "submitted": 1,
+     "tri": 248217,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newMarkA": {
+     "pngSHA": "99f97e959f620f948dd37073a4a190f9e39a9747234bd1180a41b081052e8f9a",
+     "rgbaSHA": "5c5f1db4ea756793a9d707b0d478537d5cabd97fe3882938211849a4ef869ce8",
+     "submitted": 1,
+     "tri": 253759,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newMarkB": {
+     "pngSHA": "4e5d8cb7a148ae77771867a8d1e3acf28344483a764a21b1c23cd7dc279f3f65",
+     "rgbaSHA": "2b0139ef46fc260b7b72266b51bca45f2034468d9efd7da8216bdb5f5470ce00",
+     "submitted": 1,
+     "tri": 253759,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newAgain": {
+     "pngSHA": "f9caec8c07f966f8e73d95b82437c0f7d554658c6df92b9bff0d67be04fcf68c",
+     "rgbaSHA": "3549d33809e9376f05e7e378c6d3d2b5a75ae98027fbc08926760134d2757b83",
+     "submitted": 1,
+     "tri": 253759,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldRestore": {
+     "pngSHA": "025c70a8cc0b6bee2c66c2b5bcf72e21493e7dcfe7227e7b57d6e485ff21b366",
+     "rgbaSHA": "62309e1f730abf67c567c02c3854fcfd8445caf67e7cc402757c00fcb735bdc0",
+     "submitted": 1,
+     "tri": 248217,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    }
+   },
+   "score": {
+    "rgbChanged": 7131,
+    "rgbAboveTwo": 1640,
+    "maxRGB": 7,
+    "observedOldNewRegion": 8982,
+    "changedOutsideRegion": 0,
+    "alphaChanged": 0,
+    "allAlphaSame": true,
+    "oldWasReal": true,
+    "oldRestored": true,
+    "newRepeated": true,
+    "allQueuesSame": true,
+    "allDrawsSame": true,
+    "allSubmitOnce": true,
+    "triangleDeltaMatches": true
+   }
+  },
+  {
+   "pose": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 6.977777777777756,
+    "x": 63977.07614431131,
+    "y": 83.68153378897082,
+    "z": 17352.632471651374,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "detail": 1,
+    "geometry": 12769,
+    "material": "",
+    "wind": false
+   },
+   "source": {
+    "exactOrigin": [
+     63976.82375110042,
+     0,
+     18291.05105404871
+    ],
+    "exactWorld": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     63976.82375110042,
+     0,
+     18291.05105404871,
+     1
+    ],
+    "base": {
+     "position": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+     "uv": "3c00666dd06b7b604b9b0d59dd28763b254ad589682890c781a8828eb8c81cde",
+     "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+     "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    },
+    "liveP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+    "nextP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+    "nextIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+    "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "fragment": "73cab7e333f8ac218b2f12b826ec06f10fcba6a8ed0ceaa827aa2108ddbbfce0",
+    "seam": "112:112,56,56,56",
+    "draw": "",
+    "sourceCount": 12769,
+    "candidateCount": 15542,
+    "plusTriangles": 5542
+   },
+   "worldModel": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    63976.82375110042,
+    0,
+    18291.05105404871,
+    1
+   ],
+   "exactOrigin": [
+    63976.82375110042,
+    0,
+    18291.05105404871
+   ],
+   "receivers": {
+    "original": 12753,
+    "total": 13997,
+    "revision": 5,
+    "nearest": 75.9984062500007,
+    "clearConservativeShadow": 28.606234390259488,
+    "root": 0,
+    "shapes": 0
+   },
+   "assetStamps": [
+    [
+     "rippleMap",
+     "c1e4de56-66d3-4ecd-8b3e-4c1640c021b8",
+     1,
+     1
+    ],
+    [
+     "imageMap",
+     "37cf6ee7-44f8-4f32-9c1a-d3276a377a91",
+     1,
+     1
+    ],
+    [
+     "skyMap",
+     "387b865f-342f-4e1f-883b-4c220a990299",
+     1,
+     3
+    ],
+    [
+     "coverMap",
+     "b397a773-649e-42bb-8e4b-2a6d5b0451e4",
+     1,
+     1
+    ],
+    [
+     "detailMap",
+     "ecdc16c3-99e8-4176-988d-fe2aba64e700",
+     1,
+     1
+    ],
+    [
+     "paintMap",
+     "b69859d2-4a43-4171-829e-2e4b3e82563e",
+     1,
+     1
+    ],
+    [
+     "duneTuftGroundPhoto",
+     "21242eb8-8621-4848-bd42-2ba12b97f799",
+     1,
+     1
+    ],
+    [
+     "duneTuftGroundMask",
+     "21242eb8-8621-4848-bd42-2ba12b97f799",
+     1,
+     1
+    ]
+   ],
+   "eye": [
+    63962.867532973396,
+    87.84537899157239,
+    17335.72852216502
+   ],
+   "V": [
+    -0.7678460813436468,
+    0.06724778676871893,
+    -0.6370950718220278,
+    0,
+    -6.93889390390723e-18,
+    0.9944753234740855,
+    0.10497061970433816,
+    -0.0,
+    0.6406343694848144,
+    0.08060127899619025,
+    -0.7636039801225324,
+    0,
+    38007.7736753393,
+    -5786.003229878793,
+    53978.837798840555,
+    1
+   ],
+   "P": [
+    1.1885568641534934,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "size": [
+    1080,
+    640
+   ],
+   "samples": 4,
+   "error": 0,
+   "nativeOrdinary": {
+    "png": "c483edaf0bcb1d7360209d20d92936fdfefe120b5103c1501586dacba1aa6e62",
+    "rgba": "4d5c2cbd243cad805c797cf1b21c5554f2780ffb9a021dcbcbe65533cf8e46ed"
+   },
+   "realTravel": 373.5493168245686,
+   "frames": {
+    "old": {
+     "pngSHA": "c483edaf0bcb1d7360209d20d92936fdfefe120b5103c1501586dacba1aa6e62",
+     "rgbaSHA": "4d5c2cbd243cad805c797cf1b21c5554f2780ffb9a021dcbcbe65533cf8e46ed",
+     "submitted": 1,
+     "tri": 244845,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "new": {
+     "pngSHA": "b7100d53738c1fb692025c82ceb85eb4ff2d89227a101c0a257d71f14ede3105",
+     "rgbaSHA": "0ea1d6b33a6757b835c56c04623f639fc0013da3376dd9973e1529decc055619",
+     "submitted": 1,
+     "tri": 250387,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldMarkA": {
+     "pngSHA": "3314addf81d1783bd0e678e63ec8bffbd0c3d3c9c8594920cc3ee9c135811106",
+     "rgbaSHA": "a85a40d282224e6a70b2ff914ae167d9eeed04cc0c35bfc72296561bbe75fd73",
+     "submitted": 1,
+     "tri": 244845,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldMarkB": {
+     "pngSHA": "4b6c770e8febbe208caaac66063089bd357b5a917f94ed8a92bf63de2156042b",
+     "rgbaSHA": "a0a09660dd2f83b940a2bb05a0408e0f0c5e44493104e6ba2e07b081ad46dd00",
+     "submitted": 1,
+     "tri": 244845,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newMarkA": {
+     "pngSHA": "3314addf81d1783bd0e678e63ec8bffbd0c3d3c9c8594920cc3ee9c135811106",
+     "rgbaSHA": "a85a40d282224e6a70b2ff914ae167d9eeed04cc0c35bfc72296561bbe75fd73",
+     "submitted": 1,
+     "tri": 250387,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newMarkB": {
+     "pngSHA": "4b6c770e8febbe208caaac66063089bd357b5a917f94ed8a92bf63de2156042b",
+     "rgbaSHA": "a0a09660dd2f83b940a2bb05a0408e0f0c5e44493104e6ba2e07b081ad46dd00",
+     "submitted": 1,
+     "tri": 250387,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "newAgain": {
+     "pngSHA": "b7100d53738c1fb692025c82ceb85eb4ff2d89227a101c0a257d71f14ede3105",
+     "rgbaSHA": "0ea1d6b33a6757b835c56c04623f639fc0013da3376dd9973e1529decc055619",
+     "submitted": 1,
+     "tri": 250387,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    },
+    "oldRestore": {
+     "pngSHA": "c483edaf0bcb1d7360209d20d92936fdfefe120b5103c1501586dacba1aa6e62",
+     "rgbaSHA": "4d5c2cbd243cad805c797cf1b21c5554f2780ffb9a021dcbcbe65533cf8e46ed",
+     "submitted": 1,
+     "tri": 244845,
+     "draws": 144,
+     "nQueue": 144,
+     "orderedQueueSHA": "b90d2676e341dd336e749a74a70ca0bc662cb1887b49594c6b29b5a43437b062"
+    }
+   },
+   "score": {
+    "rgbChanged": 14813,
+    "rgbAboveTwo": 3590,
+    "maxRGB": 7,
+    "observedOldNewRegion": 18339,
+    "changedOutsideRegion": 0,
+    "alphaChanged": 0,
+    "allAlphaSame": true,
+    "oldWasReal": true,
+    "oldRestored": true,
+    "newRepeated": true,
+    "allQueuesSame": true,
+    "allDrawsSame": true,
+    "allSubmitOnce": true,
+    "triangleDeltaMatches": true
+   }
+  }
+ ],
+ "errors": [],
+ "originalState": {
+  "mode": "dispatch",
+  "site": "kings-fields",
+  "t": 0,
+  "x": 63731.7276997188,
+  "y": 81.27830646539712,
+  "z": 17070.953163152968,
+  "view": "Chase",
+  "status": "flying",
+  "owner": true,
+  "subdivision": 112,
+  "seams": "112:112,56,56,56",
+  "detail": 0,
+  "geometry": 12769,
+  "material": "",
+  "wind": false
+ },
+ "admitted": {
+  "exactOrigin": [
+   63976.82375110042,
+   0,
+   18291.05105404871
+  ],
+  "exactWorld": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   63976.82375110042,
+   0,
+   18291.05105404871,
+   1
+  ],
+  "base": {
+   "position": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+   "uv": "3c00666dd06b7b604b9b0d59dd28763b254ad589682890c781a8828eb8c81cde",
+   "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+   "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+  },
+  "liveP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+  "nextP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+  "nextIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+  "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+  "fragment": "73cab7e333f8ac218b2f12b826ec06f10fcba6a8ed0ceaa827aa2108ddbbfce0",
+  "seam": "112:112,56,56,56",
+  "draw": "",
+  "sourceCount": 12769,
+  "candidateCount": 15542,
+  "plusTriangles": 5542
+ },
+ "bothMeasurable": true
+}

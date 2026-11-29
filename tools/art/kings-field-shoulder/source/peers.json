@@ -1,0 +1,91 @@
+{
+  "scope": "Exact deterministic current stock coarse eligibility roots, canonical signed hedgerow positions and conservative distance to private nine-cell geometry. Not actual current draw slots/shake/projection or new official geodata. Require real stock canopy, shadow and material custody next.",
+  "bounds": [
+    64194.43199695003,
+    17296.736845064333,
+    64412.04024279964,
+    17506.066129732302
+  ],
+  "searchM": 250,
+  "seededCanopy": {
+    "total": 615,
+    "nearest": [
+      [
+        64118.43359375,
+        17473.556640625,
+        75.9984032000284
+      ],
+      [
+        64116.9296875,
+        17454.724609375,
+        77.5023094500284
+      ],
+      [
+        64116.3046875,
+        17465.94921875,
+        78.1273094500284
+      ],
+      [
+        64118.68359375,
+        17529.134765625,
+        79.18322138751326
+      ]
+    ],
+    "under65": 0,
+    "inside": 0
+  },
+  "hedgerow": {
+    "catalogueSHA": "601cb33036c694028dc1c04f0107263108d9d786218f69ace58fdb2798f09f2a",
+    "exactPackets": [
+      [
+        "26-14",
+        "fa4946cfa410afbdb62479e1615bb079a514293ae029f843b6e9b1e74145a891",
+        2611
+      ]
+    ],
+    "total": 34,
+    "nearest": [
+      [
+        64461.18359375,
+        17362.31640625,
+        103.5454200421591,
+        2.5,
+        1
+      ],
+      [
+        64462.05859375,
+        17348.94140625,
+        104.42049814427763,
+        4.5,
+        3
+      ],
+      [
+        64467.68359375,
+        17350.44140625,
+        110.0454200421591,
+        6.25,
+        3
+      ],
+      [
+        64467.93359375,
+        17331.06640625,
+        111.75498826012968,
+        2.5,
+        1
+      ]
+    ],
+    "under65": 0,
+    "inside": 0
+  },
+  "heights": {
+    "heightPacket": {
+      "id": "26-14",
+      "offset": 247139,
+      "bytes": 25794,
+      "decodedBytes": 104976,
+      "positive": 34950,
+      "sha256": "42a2a3063fbe5c00acd146d49e34bd4c9b9bcf55618e8441b5332f9801a4430b",
+      "pack": 6
+    }
+  }
+}

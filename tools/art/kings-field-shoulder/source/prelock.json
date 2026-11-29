@@ -1,0 +1,287 @@
+{
+  "scope": "Coordinate-only prelock; no newly dated DTM, DSM, COPC elevation, intensity or imagery read.",
+  "EPSG": 3979,
+  "vertical": {
+    "name": "CGVD2013 orthometric metres",
+    "registry": "EPSG:6647 (declared DTM product metadata); reject point header/independently authoritative project manifest mismatch (do not infer datum from matching elevations)"
+  },
+  "DTMProject": {
+    "record": "https://open.canada.ca/data/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+    "license": "https://open.canada.ca/en/open-government-licence-canada",
+    "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+    "etag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+    "expectedBytes": 34973844421,
+    "expectedFirst8192ByteSHA256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5",
+    "maximumRawRasterBoxWestNorthEastSouth": [
+      2430303,
+      340866,
+      2430724,
+      340448
+    ]
+  },
+  "originalPointSource": {
+    "record": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+    "root": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/",
+    "filenameTileNamingSRS": 2954,
+    "pointSRS": 2961,
+    "aabbFiles": [
+      "pei_2020_448000_699000.copc.laz",
+      "pei_2020_449000_699000.copc.laz"
+    ],
+    "requiredActualHoldFiles": [
+      "pei_2020_449000_699000.copc.laz"
+    ],
+    "bindHeadersRangesContentSHAAndMetadataBeforeUnblinding": true,
+    "longitudeLatitudeAlwaysXY": true
+  },
+  "stockWorldToProduct": {
+    "xy": {
+      "origin": {
+        "lon": -63.2,
+        "lat": 46.5
+      },
+      "lonM": 76762.59317717304,
+      "latM": 111161.08375388647
+    },
+    "3979UnitJacobianToWorldXZAtCropCentre": [
+      [
+        0.8591504069148312,
+        0.48410054581966233
+      ],
+      [
+        0.4855014078944352,
+        -0.8616365672237773
+      ]
+    ],
+    "stockGroundRenderLiftSeparatedMetres": 0.12,
+    "stockComparison": "exact stock N112 indexed triangle per acquisition point, sample measured after remove original 0.12m render lift; no best-fit vertical shift"
+  },
+  "partition": {
+    "nativePitch": 26,
+    "holdSideM": 12,
+    "holdOffsetM": 0,
+    "select": "west=26i,south=26j; all four corners in one fixed actual r187 parent and >=10m from actual union boundary",
+    "excludeAuthorDTMCentresIfInsideChebyshevExpandedHoldBoxesByM": 6,
+    "cornersMinimumDistanceToClosedOuterRimM": 10,
+    "maximumSourceCellCentresInBlind": 2160,
+    "bounds3979ExactCapture": [
+      [
+        2430413.4725664696,
+        340510.477278861
+      ],
+      [
+        2430661.5600074437,
+        340749.0380578957
+      ]
+    ],
+    "fullWindowCountsByParent": {
+      "60,40": 1,
+      "61,37": 1,
+      "61,38": 2,
+      "61,39": 2,
+      "61,40": 2,
+      "62,38": 2,
+      "62,39": 2,
+      "62,40": 2,
+      "63,40": 1
+    },
+    "rectangles": [
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430480,
+          340548,
+          2430492,
+          340560
+        ],
+        "parentCell": [
+          60,
+          40
+        ],
+        "nearestRimMetres": 15.016721
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430506,
+          340574,
+          2430518,
+          340586
+        ],
+        "parentCell": [
+          61,
+          40
+        ],
+        "nearestRimMetres": 14.602499
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430532,
+          340574,
+          2430544,
+          340586
+        ],
+        "parentCell": [
+          61,
+          40
+        ],
+        "nearestRimMetres": 18.677679
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430506,
+          340600,
+          2430518,
+          340612
+        ],
+        "parentCell": [
+          61,
+          39
+        ],
+        "nearestRimMetres": 20.744048
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430558,
+          340600,
+          2430570,
+          340612
+        ],
+        "parentCell": [
+          62,
+          40
+        ],
+        "nearestRimMetres": 28.565883
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430584,
+          340600,
+          2430596,
+          340612
+        ],
+        "parentCell": [
+          62,
+          40
+        ],
+        "nearestRimMetres": 15.802376
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430506,
+          340626,
+          2430518,
+          340638
+        ],
+        "parentCell": [
+          61,
+          39
+        ],
+        "nearestRimMetres": 33.507177
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430532,
+          340626,
+          2430544,
+          340638
+        ],
+        "parentCell": [
+          62,
+          39
+        ],
+        "nearestRimMetres": 37.828578
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430610,
+          340626,
+          2430622,
+          340638
+        ],
+        "parentCell": [
+          63,
+          40
+        ],
+        "nearestRimMetres": 10.878717
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430480,
+          340652,
+          2430492,
+          340664
+        ],
+        "parentCell": [
+          61,
+          38
+        ],
+        "nearestRimMetres": 23.618538
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430532,
+          340652,
+          2430544,
+          340664
+        ],
+        "parentCell": [
+          62,
+          39
+        ],
+        "nearestRimMetres": 25.064945
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430480,
+          340678,
+          2430492,
+          340690
+        ],
+        "parentCell": [
+          61,
+          38
+        ],
+        "nearestRimMetres": 12.938558
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430506,
+          340678,
+          2430518,
+          340690
+        ],
+        "parentCell": [
+          62,
+          38
+        ],
+        "nearestRimMetres": 20.34971
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430532,
+          340678,
+          2430544,
+          340690
+        ],
+        "parentCell": [
+          62,
+          38
+        ],
+        "nearestRimMetres": 12.301312
+      },
+      {
+        "nativeBoxWestSouthEastNorth": [
+          2430454,
+          340704,
+          2430466,
+          340716
+        ],
+        "parentCell": [
+          61,
+          37
+        ],
+        "nearestRimMetres": 12.326867
+      }
+    ]
+  },
+  "blindFold": "Half-open 12x12 box; class2, return=1,totalReturns=1, !withheld, !synthetic, !overlap. Deduplicate (source raw EPSG2961 scaled integer XYZ, GPS pulse ID or time, returnIndex); if validity flags or XY/VCRS source proof missing, HOLD. For each EPSG3979 1m half-open cell floor(E),floor(N), use median residual of predictions at actual point XY, no centre/median height approximating tilted slopes or intensity gating. Equal weight per 1m cell; all finite effective receipts, nodata count explicit. Non-overlapping training area by private author grid masking; related survey only, not independently dated capture."
+}

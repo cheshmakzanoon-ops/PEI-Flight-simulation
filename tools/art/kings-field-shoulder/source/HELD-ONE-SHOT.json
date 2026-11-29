@@ -1,0 +1,1169 @@
+{
+  "scope": "Only 15 predeclared half-open EPSG:3979 rectangles, full-resolution NRCan 2020 original class-2 single-return bare earth, per-cell median residual of exact old/new triangle heights at actual held point XY. Author raster masked before read; same 2020 regional survey may feed both products. No raw elevations/coordinates in this receipt.",
+  "decision": "PASS numerical and geometry custody only; normal optics, route and contact not tested",
+  "candidateManifestSHA256": "24d1fcb1c2835fb79378d66ab60a5e59c53f7a763514e182519983d3879fb500",
+  "independentStockPositionSHA256": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+  "candidateMeshSHA256": "065f7eb7f56d261f6bd1793623cf1a64939d4a854c0a4fd4aa7f406cdfdf225e",
+  "heldSourcePinSHA256": "8d238a631138edd7e72a00e31a730691bb1fb1c3ddf1c0c568937b0b2880f4ff",
+  "prelockSHA256": "5fcf1107c866e89c48ef1445164a8f78f373882369323f05a8444f0edf030f8d",
+  "actualWireRanges": [
+    [
+      0,
+      1377,
+      "002f340211ce99be9e65b6ce956c6971db38212583818f2c08d283de7d4518c7",
+      "revalidate metadata only"
+    ],
+    [
+      851968,
+      65536,
+      "7442eceb4a6bd0ae322fcfc1e450625e5603805644938381c09c08234301dab0",
+      "exact COPC stream range"
+    ],
+    [
+      917504,
+      65536,
+      "f3d85986071a6e8ee2f4cdb455aece89cb0ed2c93246488061b41d9f5506eb03",
+      "exact COPC stream range"
+    ],
+    [
+      983040,
+      65536,
+      "9810d2fc9d4483d1b874dfb6c62b77e0d24636f9e8c448573a106485b8c5ede8",
+      "exact COPC stream range"
+    ],
+    [
+      1048576,
+      65536,
+      "1b59e83f0fde4fc4be1c740f6b45db5ace7567501746a0045000fb8d266eeb58",
+      "exact COPC stream range"
+    ],
+    [
+      1114112,
+      65536,
+      "e39241c818f217479187df993d3a7830510f9c85361ab75c44e867fa2ffa183e",
+      "exact COPC stream range"
+    ],
+    [
+      1179648,
+      65536,
+      "fd67847b03105cb6dfe9a3bd84e926579f5e9b1b8607ba6190bc76eeeb3067f7",
+      "exact COPC stream range"
+    ],
+    [
+      1245184,
+      65536,
+      "04d1a2d9e1f725e58acda1de8885f61e2f375cb80708916260ee0b6c602f6372",
+      "exact COPC stream range"
+    ],
+    [
+      1310720,
+      65536,
+      "fbd4a9a3321ed55caf68861b3a5a8cf773e6f413c55d0a04c998079d141519b4",
+      "exact COPC stream range"
+    ],
+    [
+      1376256,
+      65536,
+      "e5a2b89ec045bc842445233ced8012cd4c5d1ea2346283aef753b5c9d1b0c935",
+      "exact COPC stream range"
+    ],
+    [
+      1441792,
+      65536,
+      "401e7ed071d2774fc3d3bafbfe19409f44ba20ca80a77d8ce35bbe42eb4b5fe8",
+      "exact COPC stream range"
+    ],
+    [
+      1507328,
+      65536,
+      "98e3727ce5f36a23fb4245fa1a42843f53848bea837702b2fc783a472157f4bc",
+      "exact COPC stream range"
+    ],
+    [
+      1572864,
+      65536,
+      "159560af1732e233607783a15ac6274c4b35c07f218c9bebfd3b0383f0453840",
+      "exact COPC stream range"
+    ],
+    [
+      1638400,
+      65536,
+      "ca247a0d31d7c50692033efed139b41a4b0b48a5b8b96f254d83124077385d0f",
+      "exact COPC stream range"
+    ],
+    [
+      1703936,
+      65536,
+      "25f35d779684de08d957d565abc76e11e67247948bd21088c48cf1595695ff70",
+      "exact COPC stream range"
+    ],
+    [
+      1769472,
+      65536,
+      "4d70d675c86bd70710e89f124ada74cb9589bb150aa22c1777430477b11872bc",
+      "exact COPC stream range"
+    ],
+    [
+      1835008,
+      65536,
+      "4f57751fdd823dd3812ed78287c75a6545deeb27166bc9c41cd2a08903f16df5",
+      "exact COPC stream range"
+    ],
+    [
+      1900544,
+      65536,
+      "aa81acbfd44731410f47c94de0615b6888c1e35a20d31834bc049f7ad1756bd5",
+      "exact COPC stream range"
+    ],
+    [
+      3866624,
+      65536,
+      "45822f014fff2511ea2bcdb3b412c6869223bd8e744abe7e8b1297c0543acee4",
+      "exact COPC stream range"
+    ],
+    [
+      3932160,
+      65536,
+      "9b9035b8a526c564c47893a0d3602c2d989271cd36af730a853afb8a37c84f09",
+      "exact COPC stream range"
+    ],
+    [
+      3997696,
+      65536,
+      "a967440a58694bc3150bc60a041c46ee186ecceb1d3e0787bb944073fc9ccc38",
+      "exact COPC stream range"
+    ],
+    [
+      4063232,
+      65536,
+      "e8a3080373cc685b347c4e937e6d0a225a73504d6267e9aa3fe6436f895e3c2e",
+      "exact COPC stream range"
+    ],
+    [
+      4128768,
+      65536,
+      "ece4df3a08fbadc86fb3e23c5aa9fe957366180aed974a4214c567341e68c13c",
+      "exact COPC stream range"
+    ],
+    [
+      4194304,
+      65536,
+      "a71a4e9808000a6ebc95c2d8742fa6b21df93d87386cb2dbd21e4d860a08ca9c",
+      "exact COPC stream range"
+    ],
+    [
+      4259840,
+      65536,
+      "103503c54bca742f01f38db041aafcb10ae6ad0d5fff2b6ac767bf2cddb1daa6",
+      "exact COPC stream range"
+    ],
+    [
+      4325376,
+      65536,
+      "061ac0c2a9fa6381f76032b2fc88b5de371ad1347d6d240f0de50847bcad0172",
+      "exact COPC stream range"
+    ],
+    [
+      22675456,
+      65536,
+      "5b17f7adad917b38c1b8c5af8ed16f346f3a6166be2656221b39693bb10671bf",
+      "exact COPC stream range"
+    ],
+    [
+      22740992,
+      65536,
+      "ae6a472741fc8e9a532029a532b5f02ef902908559c2bd25c756834904afbdea",
+      "exact COPC stream range"
+    ],
+    [
+      22806528,
+      65536,
+      "26ff5784b1a4e8af2aa943c3fdd3fe3562948d014e29e8ba1e6fe1665e33c66a",
+      "exact COPC stream range"
+    ],
+    [
+      22872064,
+      65536,
+      "cb45643c2467d7a0d50e807d96fe2908938303605074d6dcb1c670c08a03c314",
+      "exact COPC stream range"
+    ],
+    [
+      22937600,
+      65536,
+      "0f449b7d5121535adf76fa2fb57397095aea3a4b0101a40cf2c83fcf8c084f35",
+      "exact COPC stream range"
+    ],
+    [
+      23003136,
+      65536,
+      "92d1e6585ff82cf33b0b473a39cfe383153557ea6f1ef7dab665985b49fd1c99",
+      "exact COPC stream range"
+    ],
+    [
+      23068672,
+      65536,
+      "4a1fdce460dba695e880591e12a981cd5a54401f35bafb9781ea328a14aacc98",
+      "exact COPC stream range"
+    ],
+    [
+      23134208,
+      65536,
+      "64c16fc8f12bc87d948b36b1c8db15cc5d0bf315f5332cce6c29fd3ec37e81e1",
+      "exact COPC stream range"
+    ],
+    [
+      23199744,
+      65536,
+      "f0b208a96a307e33e154d25b37a39ced8f53b0086ccd4ebf4f6d2128f64f73fa",
+      "exact COPC stream range"
+    ],
+    [
+      23265280,
+      65536,
+      "581890675c5e4d7229879ece24fe1b57a39222c23fa8f3358f05f43c9ae04999",
+      "exact COPC stream range"
+    ],
+    [
+      23330816,
+      65536,
+      "a22378ebd89224fc0482bc9a7848df8f31ed96ee07cf30ab2b1290990df1acc0",
+      "exact COPC stream range"
+    ],
+    [
+      23396352,
+      65536,
+      "a4d672dfe5e3416bc7fe472884fd53b31c66e96647c3b42a5eb9f7973534b9a2",
+      "exact COPC stream range"
+    ],
+    [
+      23461888,
+      65536,
+      "d6ba867f618441addeaa55e21c703882a513a242be2e20e6abfed0995c59d8f2",
+      "exact COPC stream range"
+    ],
+    [
+      23527424,
+      65536,
+      "54f631ca83ab08de70e108c5fd15803672923373e28f8ac864d5dabce860633d",
+      "exact COPC stream range"
+    ],
+    [
+      23592960,
+      65536,
+      "1d1a5995909d4f48ea57f2eb253392e7ec117bb2e5a2db02191207d1a50590ee",
+      "exact COPC stream range"
+    ],
+    [
+      23658496,
+      65536,
+      "5bb09e7b8f36227cad2510c46f8ee9abd3892924af255496e63d6070d6287af3",
+      "exact COPC stream range"
+    ],
+    [
+      23724032,
+      65536,
+      "2bab86f57348cca1d1fed08dc950b46d9091669adab34647a01ce9ecf41b00fa",
+      "exact COPC stream range"
+    ],
+    [
+      23789568,
+      65536,
+      "b14a9af4a96091c579b6414dce559f6affc7d335e0a63473c94d330c1f443b09",
+      "exact COPC stream range"
+    ],
+    [
+      23855104,
+      65536,
+      "826e24e60e225c40d50768bd5660217162f942cc53b8d35910e31358fd945fe8",
+      "exact COPC stream range"
+    ],
+    [
+      35979264,
+      65536,
+      "6283f034f39b133e7733696bf9f6e32d031d3e6e7766f74368b0cd6f6ca2c55f",
+      "exact COPC stream range"
+    ],
+    [
+      36044800,
+      65536,
+      "ae630a398af210fc4091b1017907807318136e2841601ab2f7be544a7c67b5ac",
+      "exact COPC stream range"
+    ],
+    [
+      36110336,
+      65536,
+      "d1b526da7e25690898755a1bf66c856ed6f68d08864ddfe27366149d77da65e5",
+      "exact COPC stream range"
+    ],
+    [
+      36175872,
+      65536,
+      "cf65db044461fd7e36ff2a3e8a729f42ac696cf9992e738fdecaf39f793ac276",
+      "exact COPC stream range"
+    ],
+    [
+      36241408,
+      65536,
+      "f19ada271bf9bf28f33abcbe68043712e48b36eb41b336d73787ebdb52758bab",
+      "exact COPC stream range"
+    ],
+    [
+      36306944,
+      65536,
+      "5599614a2787d63b969eb7cb54851b031842d569ede7057d5571716f72465a77",
+      "exact COPC stream range"
+    ],
+    [
+      36372480,
+      65536,
+      "821ee358a0f80cc775516bbb50f70c0b5064112d36da1ba4a65e4394922d7e64",
+      "exact COPC stream range"
+    ],
+    [
+      36700160,
+      65536,
+      "bada144946b83629992a0afecdeff4de36fb90e561c6e769887c15b4efd1c629",
+      "exact COPC stream range"
+    ],
+    [
+      36765696,
+      65536,
+      "0fae967c48eef6b499b2da5fd565e659490bc2a28b9fcba77485b2794aa5a1fb",
+      "exact COPC stream range"
+    ],
+    [
+      36831232,
+      65536,
+      "8b032c5d84acd534104c6778f16c599d9a6d7e2361496a4a3688520a7742e446",
+      "exact COPC stream range"
+    ],
+    [
+      36896768,
+      65536,
+      "886b7c2f444574a53fd941805e5f2d3ea7f9918fa6841d6cc06d49664922e287",
+      "exact COPC stream range"
+    ],
+    [
+      36962304,
+      65536,
+      "05643fde7cd1183250d1d74156a378c1f33a13f82e7c9fc3105708e7c40dd9a5",
+      "exact COPC stream range"
+    ],
+    [
+      37027840,
+      65536,
+      "07499c7b7a61b4faab25e6bd97c21268d5a71864c57f6beb844cc4375ce566ca",
+      "exact COPC stream range"
+    ],
+    [
+      40697856,
+      65536,
+      "574e4e17326a9e2945623b0601b9a506da6169e42ea9688e85edca949f850216",
+      "exact COPC stream range"
+    ],
+    [
+      40763392,
+      65536,
+      "5f8e79e6cd0207b95bebfde7748498f9447350032e3da7ebff1a39f79cd48571",
+      "exact COPC stream range"
+    ],
+    [
+      40828928,
+      65536,
+      "a1d498d5721ff6e0ae5b03b41a8b7bb5fb2227c5d215a02f6e3d084d62e9652f",
+      "exact COPC stream range"
+    ],
+    [
+      40894464,
+      65536,
+      "0161c456445db576ff5988c6209d6fe5401b1981ae0443e8e6998f9e4e7e78b1",
+      "exact COPC stream range"
+    ],
+    [
+      40960000,
+      65536,
+      "b96066a703296dbc59206409b54d54756c86149e0af4eb734bec842fc474cf78",
+      "exact COPC stream range"
+    ],
+    [
+      41025536,
+      65536,
+      "b4e04bfe7636a35427afb3e749293f3c7083755743948818e357d981bedc62a6",
+      "exact COPC stream range"
+    ],
+    [
+      41091072,
+      65536,
+      "7e0d7063c81ef3ba63c6b2436071b6b2b008de51b8233d7b0e9c1f57d4882818",
+      "exact COPC stream range"
+    ],
+    [
+      41156608,
+      65536,
+      "003996a3797fd1d4c18d66cf84f8ed89027e191d32bb1cf5c2d8ad7a72134381",
+      "exact COPC stream range"
+    ],
+    [
+      41222144,
+      65536,
+      "50b02b914a3f1b13191cda234ba3169bba9fd800623b60c30992559ca7299d6f",
+      "exact COPC stream range"
+    ],
+    [
+      41287680,
+      65536,
+      "d02d3ef40a2c73227c42f5b571b412a3af5062da837612bf950e771627026aaa",
+      "exact COPC stream range"
+    ],
+    [
+      41943040,
+      65536,
+      "ecffebd6b34c236c34b249ee48ea3f0c372fd9c325c51767088dfc99fa7fa737",
+      "exact COPC stream range"
+    ],
+    [
+      42008576,
+      65536,
+      "ca657cd2d94a59b0d5f8e4bfc2bbe93d089ba043dfc2e997dd07b4558214591d",
+      "exact COPC stream range"
+    ],
+    [
+      42074112,
+      65536,
+      "4d34a9e4bc1998f4e6a1f99e0c2302b1606c2c9ff5cd55304a2545d3686f3de6",
+      "exact COPC stream range"
+    ],
+    [
+      42139648,
+      65536,
+      "bb76dc5ada341ae53e3b5b6000a77eeda0b16c2eb3551dd58f1222d10aace3ea",
+      "exact COPC stream range"
+    ],
+    [
+      42205184,
+      65536,
+      "7fba5517411f903526e067d042119adf7e7facd3bc8103ea0b0efac7245d5464",
+      "exact COPC stream range"
+    ],
+    [
+      42270720,
+      65536,
+      "6668ecfd9784434266d0aab0fac298c59c1ce0bded576eacf67f3a7647eefde3",
+      "exact COPC stream range"
+    ],
+    [
+      42336256,
+      65536,
+      "4db8c26a203922515adf67116b9fd2056bb65331b0e8dcd8d76870f06ac1f803",
+      "exact COPC stream range"
+    ],
+    [
+      42401792,
+      65536,
+      "7be01963a961eae8dd8055de0a2f86a484c28d15cacdec34a920ed7005b33985",
+      "exact COPC stream range"
+    ],
+    [
+      42467328,
+      65536,
+      "afde26ab70e1c4b18d015d1ae02e72efb37ee97a13a4f16d0bd0fe966937d6fb",
+      "exact COPC stream range"
+    ],
+    [
+      42795008,
+      65536,
+      "20c45340f99c7940e22e6a5a49dd04465344fa6700cc80711624db4ae5e341c9",
+      "exact COPC stream range"
+    ],
+    [
+      42860544,
+      65536,
+      "5ef272ce22613998d0767a21009b8908b59a739b9bcc2bcc597b713d1db8999c",
+      "exact COPC stream range"
+    ],
+    [
+      42926080,
+      65536,
+      "87878a76d1bf11bdae6db0ee31226ecaf3c77ebc88b10e1b55556a780bc6cc95",
+      "exact COPC stream range"
+    ],
+    [
+      42991616,
+      65536,
+      "48ca971c3cc6b023cbc19deeffdeead389ff76954ee3957f2bb2d1b99430a5f8",
+      "exact COPC stream range"
+    ],
+    [
+      43057152,
+      65536,
+      "d8cf78e7c0b47c42970557b89559f0835360fa42f84bc2ed2d2b899945ad31b1",
+      "exact COPC stream range"
+    ],
+    [
+      43122688,
+      15886,
+      "7a7430422b4a7e82c576087773c1f00ea38e8e146d5741076db57f0e6b8294c8",
+      "exact COPC stream range"
+    ]
+  ],
+  "actualWireBytes": 5325679,
+  "objects": [
+    "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_449000_699000.copc.laz"
+  ],
+  "geo": {
+    "rimExact": true,
+    "oldOuterEdges": 16,
+    "deltaTriangles": 5542,
+    "maxParentHalfBarycentricExcursion": 8.636313219757041e-07,
+    "minimumGenuinelyChangedTriangleReachFromActualRimM": 2.099853515625,
+    "bandTestGeometricRoundingBoundMetres": 2e-06,
+    "maxVertexDeviationAmongAllFacesThatIntersect2mStripMetres": 9.44605304198376e-07,
+    "changedFaceCountTouching2mStrip": 0,
+    "worstWholeFaceNormalAngleAmongFacesIntersecting2mStripDegrees": 0.00027965876761225014,
+    "nativePixelCaveat": "An exact unsplit border does not validate unchanged near-edge rendering; retain native source old look, derivatives, and no external change."
+  },
+  "area": {
+    "resolutionM": 1,
+    "coreNative3979Cells": 15411,
+    "sourceSupportedUpwardAbove.60M2": 13263,
+    "positive4WayComponentCount": 5,
+    "largestCoherentSquareMetres": 13258,
+    "lockedAreaThresholdM2": 4000,
+    "pass": true
+  },
+  "heldPointsQualifiedDistinct": 3405,
+  "heldUnique1mCells": 1850,
+  "parentsWith32OrMoreMedians": 9,
+  "allHeldCellCountsByParent": {
+    "60,40": 123,
+    "61,37": 132,
+    "61,38": 248,
+    "61,39": 235,
+    "61,40": 264,
+    "62,38": 241,
+    "62,39": 231,
+    "62,40": 255,
+    "63,40": 121
+  },
+  "heldRawStreamIntegerXYZGpsSHA256": "7c4b828f776703152124bc41c65e3a246e025633fa6faf6fc0da295183cda6b0",
+  "stock": {
+    "abs": {
+      "P0": 0.351204635108596,
+      "P50": 1.0027523302399617,
+      "P90": 1.3479182097483122,
+      "P95": 1.7643368738368939,
+      "P100": 2.098172811817566
+    },
+    "signedMedianM": -1.0027523302399617
+  },
+  "candidate": {
+    "abs": {
+      "P0": 9.360851814577131e-05,
+      "P50": 0.09375697784655301,
+      "P90": 0.2757231643745551,
+      "P95": 0.3290644845020049,
+      "P100": 0.5738223601288155
+    },
+    "signedMedianM": -0.05332852254842724
+  },
+  "thresholds": {
+    "gte1000Unique": true,
+    "gte6OriginalParentsWith32Each": true,
+    "oldP90Gte1m": true,
+    "newP90Lte30cm": true,
+    "contiguousCorrectedAreaAtLeast4000m2": true,
+    "exactOldRimAndContinuous2mStockCollar": true
+  },
+  "perWindow": [
+    {
+      "window": 0,
+      "parentCell": [
+        60,
+        40
+      ],
+      "envelopePointCount": 1795,
+      "insideOriginal12mRect": 966,
+      "insideClassesBeforeFlags": {
+        "1": 748,
+        "2": 218
+      },
+      "qualifyingGroundAfterDedup": 218,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 123,
+      "stock": {
+        "abs": {
+          "P0": 0.4299466865065833,
+          "P50": 0.650568296252322,
+          "P90": 0.7763701795296597,
+          "P95": 0.8009552879175253,
+          "P100": 0.9155743063256949
+        },
+        "signedMedianM": -0.650568296252322
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0005977794114357948,
+          "P50": 0.07856149932636747,
+          "P90": 0.1821703137235012,
+          "P95": 0.20298195191132762,
+          "P100": 0.25061448392782104
+        },
+        "signedMedianM": 0.07775013560321398
+      }
+    },
+    {
+      "window": 1,
+      "parentCell": [
+        61,
+        40
+      ],
+      "envelopePointCount": 1734,
+      "insideOriginal12mRect": 933,
+      "insideClassesBeforeFlags": {
+        "1": 695,
+        "2": 238
+      },
+      "qualifyingGroundAfterDedup": 238,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 128,
+      "stock": {
+        "abs": {
+          "P0": 0.968526654688814,
+          "P50": 1.2699026058624518,
+          "P90": 1.4142888668873983,
+          "P95": 1.4582429837968136,
+          "P100": 1.5522259589562584
+        },
+        "signedMedianM": -1.2699026058624518
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0035048525429246524,
+          "P50": 0.27330954605619784,
+          "P90": 0.43204522787561517,
+          "P95": 0.47387567072148107,
+          "P100": 0.5738223601288155
+        },
+        "signedMedianM": -0.27330954605619784
+      }
+    },
+    {
+      "window": 2,
+      "parentCell": [
+        61,
+        40
+      ],
+      "envelopePointCount": 1740,
+      "insideOriginal12mRect": 946,
+      "insideClassesBeforeFlags": {
+        "1": 695,
+        "2": 251
+      },
+      "qualifyingGroundAfterDedup": 251,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 136,
+      "stock": {
+        "abs": {
+          "P0": 0.351204635108596,
+          "P50": 0.823971288665339,
+          "P90": 1.1717835091736095,
+          "P95": 1.2203372720869057,
+          "P100": 1.3053348273603582
+        },
+        "signedMedianM": -0.823971288665339
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0003512173611133207,
+          "P50": 0.10581893256275077,
+          "P90": 0.2549120879873601,
+          "P95": 0.3186253590390695,
+          "P100": 0.41094558126259173
+        },
+        "signedMedianM": -0.07940141877112916
+      }
+    },
+    {
+      "window": 3,
+      "parentCell": [
+        61,
+        39
+      ],
+      "envelopePointCount": 1688,
+      "insideOriginal12mRect": 908,
+      "insideClassesBeforeFlags": {
+        "1": 709,
+        "2": 199
+      },
+      "qualifyingGroundAfterDedup": 199,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 118,
+      "stock": {
+        "abs": {
+          "P0": 1.031896906746871,
+          "P50": 1.1818381092214651,
+          "P90": 1.2657871390068294,
+          "P95": 1.2973052143339687,
+          "P100": 1.3571955474794262
+        },
+        "signedMedianM": -1.1818381092214651
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.002277576110042645,
+          "P50": 0.05129120608985538,
+          "P90": 0.11704790990302918,
+          "P95": 0.13599359466012287,
+          "P100": 0.19373881162787754
+        },
+        "signedMedianM": -0.0067990418140837505
+      }
+    },
+    {
+      "window": 4,
+      "parentCell": [
+        62,
+        40
+      ],
+      "envelopePointCount": 1677,
+      "insideOriginal12mRect": 908,
+      "insideClassesBeforeFlags": {
+        "1": 686,
+        "2": 222
+      },
+      "qualifyingGroundAfterDedup": 222,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 126,
+      "stock": {
+        "abs": {
+          "P0": 0.9991238367297122,
+          "P50": 1.1215092181061674,
+          "P90": 1.2851320039039873,
+          "P95": 1.330174270249636,
+          "P100": 1.375146452446911
+        },
+        "signedMedianM": -1.1215092181061674
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.03844374396078187,
+          "P50": 0.2067530539570983,
+          "P90": 0.3001904837294669,
+          "P95": 0.3282783058946326,
+          "P100": 0.41277501908771175
+        },
+        "signedMedianM": -0.2067530539570983
+      }
+    },
+    {
+      "window": 5,
+      "parentCell": [
+        62,
+        40
+      ],
+      "envelopePointCount": 1704,
+      "insideOriginal12mRect": 917,
+      "insideClassesBeforeFlags": {
+        "1": 669,
+        "2": 248
+      },
+      "qualifyingGroundAfterDedup": 248,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 129,
+      "stock": {
+        "abs": {
+          "P0": 0.48560652812222127,
+          "P50": 0.9760600013227325,
+          "P90": 1.1178603479625484,
+          "P95": 1.1440716696054707,
+          "P100": 1.2313072807922252
+        },
+        "signedMedianM": -0.9760600013227325
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.023897297759111424,
+          "P50": 0.2224440979838942,
+          "P90": 0.32179237936552985,
+          "P95": 0.335773254651534,
+          "P100": 0.4065243169953323
+        },
+        "signedMedianM": -0.2224440979838942
+      }
+    },
+    {
+      "window": 6,
+      "parentCell": [
+        61,
+        39
+      ],
+      "envelopePointCount": 1692,
+      "insideOriginal12mRect": 919,
+      "insideClassesBeforeFlags": {
+        "1": 702,
+        "2": 217
+      },
+      "qualifyingGroundAfterDedup": 217,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 117,
+      "stock": {
+        "abs": {
+          "P0": 0.9563552413678647,
+          "P50": 1.1045838307587523,
+          "P90": 1.215839574463089,
+          "P95": 1.2361414686179464,
+          "P100": 1.2867305189486018
+        },
+        "signedMedianM": -1.1045838307587523
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.00038701153217601814,
+          "P50": 0.062047381843566285,
+          "P90": 0.1521745300663408,
+          "P95": 0.16493946417316283,
+          "P100": 0.22588358316859924
+        },
+        "signedMedianM": -0.0609695472468097
+      }
+    },
+    {
+      "window": 7,
+      "parentCell": [
+        62,
+        39
+      ],
+      "envelopePointCount": 1649,
+      "insideOriginal12mRect": 882,
+      "insideClassesBeforeFlags": {
+        "1": 693,
+        "2": 189
+      },
+      "qualifyingGroundAfterDedup": 189,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 111,
+      "stock": {
+        "abs": {
+          "P0": 0.9705762831212219,
+          "P50": 1.2241855094803338,
+          "P90": 1.3539827692157296,
+          "P95": 1.383193434938982,
+          "P100": 1.4673825390453779
+        },
+        "signedMedianM": -1.2241855094803338
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.002769166275754742,
+          "P50": 0.04632896170094902,
+          "P90": 0.12429421924836248,
+          "P95": 0.1463824953975834,
+          "P100": 0.17510416297256626
+        },
+        "signedMedianM": 0.0057288688307330915
+      }
+    },
+    {
+      "window": 8,
+      "parentCell": [
+        63,
+        40
+      ],
+      "envelopePointCount": 1783,
+      "insideOriginal12mRect": 961,
+      "insideClassesBeforeFlags": {
+        "1": 758,
+        "2": 203
+      },
+      "qualifyingGroundAfterDedup": 203,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 121,
+      "stock": {
+        "abs": {
+          "P0": 1.5597354361718772,
+          "P50": 1.8323235285712887,
+          "P90": 1.9701992727777844,
+          "P95": 2.0248769654357153,
+          "P100": 2.098172811817566
+        },
+        "signedMedianM": -1.8323235285712887
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.001316939634776304,
+          "P50": 0.27323082584343084,
+          "P90": 0.3841307131569476,
+          "P95": 0.4015860449426292,
+          "P100": 0.508384739017611
+        },
+        "signedMedianM": -0.27323082584343084
+      }
+    },
+    {
+      "window": 9,
+      "parentCell": [
+        61,
+        38
+      ],
+      "envelopePointCount": 3149,
+      "insideOriginal12mRect": 1735,
+      "insideClassesBeforeFlags": {
+        "1": 1476,
+        "2": 259
+      },
+      "qualifyingGroundAfterDedup": 259,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511,
+        60611
+      ],
+      "distinct1mBlindedResidualMedians": 127,
+      "stock": {
+        "abs": {
+          "P0": 0.7147725868712236,
+          "P50": 0.9101227965450303,
+          "P90": 1.0262165890819896,
+          "P95": 1.0385997288585689,
+          "P100": 1.0946231609786672
+        },
+        "signedMedianM": -0.9101227965450303
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.00034958862567080473,
+          "P50": 0.0648038381509437,
+          "P90": 0.13982085391450103,
+          "P95": 0.1612689418909507,
+          "P100": 0.2027357116684989
+        },
+        "signedMedianM": 0.02313470683771257
+      }
+    },
+    {
+      "window": 10,
+      "parentCell": [
+        62,
+        39
+      ],
+      "envelopePointCount": 1663,
+      "insideOriginal12mRect": 896,
+      "insideClassesBeforeFlags": {
+        "1": 688,
+        "2": 208
+      },
+      "qualifyingGroundAfterDedup": 208,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511
+      ],
+      "distinct1mBlindedResidualMedians": 120,
+      "stock": {
+        "abs": {
+          "P0": 0.8776512944988646,
+          "P50": 1.2152859614811131,
+          "P90": 1.3753314811586457,
+          "P95": 1.4513489908324122,
+          "P100": 1.5156040046263648
+        },
+        "signedMedianM": -1.2152859614811131
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0004832621980632723,
+          "P50": 0.06159220917479846,
+          "P90": 0.12624762832710543,
+          "P95": 0.13405632436674572,
+          "P100": 0.19752284369729622
+        },
+        "signedMedianM": -0.037620630227474194
+      }
+    },
+    {
+      "window": 11,
+      "parentCell": [
+        61,
+        38
+      ],
+      "envelopePointCount": 3741,
+      "insideOriginal12mRect": 2017,
+      "insideClassesBeforeFlags": {
+        "1": 1772,
+        "2": 245
+      },
+      "qualifyingGroundAfterDedup": 245,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511,
+        60611
+      ],
+      "distinct1mBlindedResidualMedians": 121,
+      "stock": {
+        "abs": {
+          "P0": 0.45707414457494977,
+          "P50": 0.686011565794221,
+          "P90": 0.7866067544467956,
+          "P95": 0.826178816534954,
+          "P100": 0.8833972643154162
+        },
+        "signedMedianM": -0.686011565794221
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0005685620848705497,
+          "P50": 0.06821659080222275,
+          "P90": 0.14371497694589053,
+          "P95": 0.16732695061667968,
+          "P100": 0.24562545654917756
+        },
+        "signedMedianM": -0.04688906933388104
+      }
+    },
+    {
+      "window": 12,
+      "parentCell": [
+        62,
+        38
+      ],
+      "envelopePointCount": 3681,
+      "insideOriginal12mRect": 1988,
+      "insideClassesBeforeFlags": {
+        "1": 1757,
+        "2": 231
+      },
+      "qualifyingGroundAfterDedup": 231,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511,
+        60611
+      ],
+      "distinct1mBlindedResidualMedians": 122,
+      "stock": {
+        "abs": {
+          "P0": 0.46758910211602256,
+          "P50": 0.7415359340678966,
+          "P90": 0.8362419435459814,
+          "P95": 0.8737829628440364,
+          "P100": 0.9618169506905225
+        },
+        "signedMedianM": -0.7415359340678966
+      },
+      "candidate": {
+        "abs": {
+          "P0": 9.360851814577131e-05,
+          "P50": 0.06441293750596522,
+          "P90": 0.1374012172896775,
+          "P95": 0.16161715416526562,
+          "P100": 0.27917128814560144
+        },
+        "signedMedianM": -0.006657281242727464
+      }
+    },
+    {
+      "window": 13,
+      "parentCell": [
+        62,
+        38
+      ],
+      "envelopePointCount": 2716,
+      "insideOriginal12mRect": 1488,
+      "insideClassesBeforeFlags": {
+        "1": 1271,
+        "2": 217
+      },
+      "qualifyingGroundAfterDedup": 217,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511,
+        60611
+      ],
+      "distinct1mBlindedResidualMedians": 119,
+      "stock": {
+        "abs": {
+          "P0": 0.42813735108328643,
+          "P50": 0.6215620117969642,
+          "P90": 0.7286892169674477,
+          "P95": 0.7559597441414847,
+          "P100": 0.8024379193262714
+        },
+        "signedMedianM": -0.6215620117969642
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0014682569749098207,
+          "P50": 0.06993692720594957,
+          "P90": 0.15735028442523388,
+          "P95": 0.17412452538915682,
+          "P100": 0.23463597574821904
+        },
+        "signedMedianM": 0.06163905549176185
+      }
+    },
+    {
+      "window": 14,
+      "parentCell": [
+        61,
+        37
+      ],
+      "envelopePointCount": 3722,
+      "insideOriginal12mRect": 2012,
+      "insideClassesBeforeFlags": {
+        "1": 1752,
+        "2": 260
+      },
+      "qualifyingGroundAfterDedup": 260,
+      "discardDuplicates": 0,
+      "pointSourceIdsOfAdmitted": [
+        60511,
+        60611
+      ],
+      "distinct1mBlindedResidualMedians": 132,
+      "stock": {
+        "abs": {
+          "P0": 0.4826071854765388,
+          "P50": 0.6535826980395356,
+          "P90": 0.7666929442596692,
+          "P95": 0.7860071234171093,
+          "P100": 0.9143222000562155
+        },
+        "signedMedianM": -0.6535826980395356
+      },
+      "candidate": {
+        "abs": {
+          "P0": 0.0013991273813651617,
+          "P50": 0.05116706214286726,
+          "P90": 0.11801190793978496,
+          "P95": 0.14017671133954823,
+          "P100": 0.17468135868492496
+        },
+        "signedMedianM": -0.0006197578876037113
+      }
+    }
+  ]
+}

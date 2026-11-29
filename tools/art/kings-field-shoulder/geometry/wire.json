@@ -1,0 +1,58 @@
+{
+  "sourceMeshSHA256": "065f7eb7f56d261f6bd1793623cf1a64939d4a854c0a4fd4aa7f406cdfdf225e",
+  "runtimeWireSHA256": "53fab1405dd628470c5fa12689787de077745911b01f2a78011805095c6aa996",
+  "compressedSHA256": "eb19bd79ace4d910eeafb9fc7edd260674768628fc104485e43b5ca9351c0092",
+  "compressedBytes": 68699,
+  "bytes": 145100,
+  "sections": [
+    {
+      "name": "header",
+      "offset": 0,
+      "bytes": 36,
+      "sha256": "6fead42c1e8d1b6a7e48083f6548606ab5b2d6059dbdefd0925c72035647817a"
+    },
+    {
+      "name": "rows",
+      "offset": 36,
+      "bytes": 144,
+      "sha256": "15b06ce59d8d5fc0cd9385c9139494552d9d1b76a3f4cf2974a222ac57c514b5"
+    },
+    {
+      "name": "position",
+      "offset": 180,
+      "bytes": 33468,
+      "sha256": "42d820db529c4a0c0e736061e9bcae3d6b1416778f15433cb0ae2d76c6276951"
+    },
+    {
+      "name": "uv",
+      "offset": 33648,
+      "bytes": 22312,
+      "sha256": "d6a74966bd3c466b70e406b25ece211973ef1b58c0f002fee2584735ca008c6c"
+    },
+    {
+      "name": "normal",
+      "offset": 55960,
+      "bytes": 33468,
+      "sha256": "acf016e4eafe1ace8d0f2049dd25d0131cb8bec7058903111bd9e81e4b2a1676"
+    },
+    {
+      "name": "weight",
+      "offset": 89428,
+      "bytes": 11156,
+      "sha256": "0fc2e851026dc5f9d2526feaa38f480d466e0c6f4e8366735e3df4bc233126e1"
+    },
+    {
+      "name": "rimOriginalI32",
+      "offset": 100584,
+      "bytes": 11156,
+      "sha256": "b993081db0bea30321a97782133d9e8a19fa1773c31b11c5ff469b57d10fb3e5"
+    },
+    {
+      "name": "faces",
+      "offset": 111740,
+      "bytes": 33360,
+      "sha256": "abdf449e46cafd81998076a70eee569d18529cfea5cf179c010e465612667b1b"
+    }
+  ],
+  "singleton": true
+}

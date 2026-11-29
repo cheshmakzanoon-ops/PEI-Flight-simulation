@@ -1,0 +1,26 @@
+{
+  "scope": "Geometry-only exact current stock and candidate source; no original held elevations accessed. Edge overlap tested on actual triangle/segment closed geometry.",
+  "manifestSHA256": "24d1fcb1c2835fb79378d66ab60a5e59c53f7a763514e182519983d3879fb500",
+  "geometry": {
+    "rimExact": true,
+    "oldOuterEdges": 16,
+    "deltaTriangles": 5542,
+    "maxParentHalfBarycentricExcursion": 8.636313219757041e-07,
+    "minimumGenuinelyChangedTriangleReachFromActualRimM": 2.099853515625,
+    "bandTestGeometricRoundingBoundMetres": 2e-06,
+    "maxVertexDeviationAmongAllFacesThatIntersect2mStripMetres": 9.44605304198376e-07,
+    "changedFaceCountTouching2mStrip": 0,
+    "worstWholeFaceNormalAngleAmongFacesIntersecting2mStripDegrees": 0.00027965876761225014,
+    "nativePixelCaveat": "An exact unsplit border does not validate unchanged near-edge rendering; retain native source old look, derivatives, and no external change."
+  },
+  "continuousTwoMetreStripPass": true,
+  "geography": {
+    "resolutionM": 1,
+    "coreNative3979Cells": 15411,
+    "sourceSupportedUpwardAbove.60M2": 13263,
+    "positive4WayComponentCount": 5,
+    "largestCoherentSquareMetres": 13258,
+    "lockedAreaThresholdM2": 4000,
+    "pass": true
+  }
+}

@@ -1,0 +1,28 @@
+ const KQ=window as any,kw=world as any,kt=()=>kw.byId.get('26-14'),ks=()=>{const t=kt(),m=t?.fine;return {mode:ui.mode,site:SITES[activeSite]?.id,t:f.time,x:f.x,y:f.y,z:f.z,view:names[view],status:f.status,owner:!!m?.visible,subdivision:t?.lod,seams:t?.seams,detail:t?.local?.uniforms.hasDetail.value,geometry:m?.geometry.attributes.position.count,material:m?.material.name,wind:!!m?.material.fragmentShader?.includes('regionalStaticDepth')};};
+ KQ.__farmState=ks;KQ.__farmFrames=[];KQ.__farmErrors=[];
+ KQ.__farmPrep=async()=>{const {farmPair}=await import('./render/qa-field.ts'),h=await farmPair(world,scene),{t,o,old,next,og,ng,markers,mat,seal}=h;
+ // All three comparison geometries are legitimately uploaded in traversal, preserving the fixed opaque sort in the actual measurements.
+ try{for(const g of [next,og,ng]){o.geometry=g;renderer.render(scene,camera);}}finally{o.geometry=old;renderer.render(scene,camera);}
+ const rr=renderer.render,direct=renderer.renderBufferDirect;
+ const snap=(a:THREE.BufferAttribute)=>new Uint8Array(a.array.buffer,a.array.byteOffset,a.array.byteLength).slice();
+ const eq=(a:Uint8Array,b:Uint8Array)=>a.length===b.length&&a.every((v,i)=>v===b[i]);
+ const fingerprint=()=>{const v=vegetation as any;return [v.stems,v.shapes,v.hedgeGround].map((g:THREE.BufferAttribute)=>({data:snap(g),g,rev:g.version}));};
+ const rects=[[64248.834,17296.737,64303.236,17349.069],[64248.834,17349.069,64303.236,17401.402],[64303.236,17349.069,64357.638,17401.402],[64248.834,17401.402,64303.236,17453.734],[64303.236,17401.402,64357.638,17453.734],[64194.432,17453.734,64248.834,17506.066],[64248.834,17453.734,64303.236,17506.066],[64303.236,17453.734,64357.638,17506.066],[64357.638,17453.734,64412.040,17506.066]];
+ const receivers=()=>{const v=vegetation as any,r=v.ordinarySceneryCrownRoster();let nearest=Infinity,hull=Infinity,root=0,shapes=0;for(let k=0;k<r.total;k++){const x=v.stems.getX(k),z=v.stems.getZ(k),h=v.shapes.getX(k),w=v.shapes.getY(k);for(const[l,f,r,b]of rects){const dist=Math.hypot(Math.max(0,l-x,x-r),Math.max(0,f-z,z-b));nearest=Math.min(nearest,dist);hull=Math.min(hull,dist-h*2-w*.6);if(dist===0)root++;if(dist<=h*2+w*.6)shapes++;}}return {original:r.original,total:r.total,revision:r.revision,nearest,clearConservativeShadow:hull,root,shapes};};
+ const stamp=(m:THREE.ShaderMaterial)=>Object.entries(m.uniforms).filter(([,a])=>a.value?.isTexture).map(([k,a])=>[k,a.value.uuid,a.value.version,a.value.source.version]);
+ let nextSlot=0,recursing=false;
+ renderer.render=function(s,c){const result=rr.call(this,s,c);if(recursing||s!==scene||c!==camera||nextSlot>=2||ui.mode!=='flight')return result;const target=nextSlot===0?4:7;if(f.time<target-.04)return result;let pose=ks();try{
+  if(Math.abs(f.time-target)>.2||pose.site!=='kings-fields'||pose.view!=='Chase'||!h.still()||o.material!==mat||scene.overrideMaterial||renderer.getRenderTarget()||renderer.domElement.width!==1080||renderer.domElement.height!==640)throw Error('unexpected ordinary frame '+JSON.stringify(pose));
+  const stock=renderer.domElement.toDataURL('image/png'),frames:any={},forest=fingerprint(),assets=JSON.stringify(stamp(mat)),rs=receivers(),realDirect=renderer.renderBufferDirect,oldP=old.getAttribute('position');
+  if(!rs.total||rs.root||rs.shapes||rs.clearConservativeShadow<0)throw Error('overlapping tree/shadow '+JSON.stringify(rs));recursing=true;
+  for(const tag of ['old','new','oldMarkA','oldMarkB','newMarkA','newMarkB','newAgain','oldRestore']){
+   const was=tag.startsWith('old'),mark=tag.includes('Mark'),geometry=mark?(was?og:ng):(was?old:next),material=mark?markers[tag.endsWith('A')?0:1]:mat,q:any[]=[];let submits=0;
+   renderer.renderBufferDirect=function(...a){
+    if(a[0]!==camera||a[1]!==scene)throw Error('unexpected camera during frozen comparison');
+    if(a[4]===o){if(a[2]!==old||a[3]!==mat)throw Error('real owner drift');submits++;a[2]=geometry;a[3]=material;}
+    q.push(a[4]===o?['26-14']: [a[4].uuid,a[2].uuid,a[3].uuid,a[5]?.start??0]);return realDirect.apply(this,a);};
+   try{rr.call(this,scene,camera);frames[tag]={png:renderer.domElement.toDataURL('image/png'),submitted:submits,queue:q,tri:renderer.info.render.triangles,draws:renderer.info.render.calls};}finally{renderer.renderBufferDirect=realDirect;}
+  }
+  if(forest.some(a=>a.g.version!==a.rev||!eq(a.data,snap(a.g)))||assets!==JSON.stringify(stamp(mat))||o.geometry!==old||oldP!==old.getAttribute('position'))throw Error('peer data/scene stock changed');
+  KQ.__farmFrames.push({pose,frames,ordinary:stock,source:seal,worldModel:o.matrixWorld.elements.slice(),exactOrigin:o.position.toArray(),receivers:rs,assetStamps:JSON.parse(assets),eye:camera.position.toArray(),V:camera.matrixWorldInverse.elements.slice(),P:camera.projectionMatrix.elements.slice(),size:[renderer.domElement.width,renderer.domElement.height],samples:gl.getParameter(gl.SAMPLES),error:gl.getError()});nextSlot++;
+ }catch(e){KQ.__farmErrors.push(String(e));nextSlot=2;}finally{recursing=false;}return result;};return seal;};
