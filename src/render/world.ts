@@ -74,6 +74,7 @@ import {COASTAL_SPECS} from '../sim/coastal-surveys.generated.ts';
 import {LegacyShoreCurtains,appendStockCurtain,stockShoreKey,stockShoreSphere} from './legacy-shore-curtains.ts';
 import {montagueShoreReview,seatedMontagueCurtain,type ReviewBounds} from './montague-shore.ts';
 import { Terrain, OCEAN_Y, type TerrainSpec } from '../sim/terrain.ts';
+import {bridgeSunNear,bridgeSunStandardWater,createConfederationSun,loadConfederationSun} from './bridge-water-sun.ts';
 import {unpackGzip} from '../sim/compression.ts';
 import {loadBasinGround,NativeBank,type NativeBankSource} from '../sim/basin-bank-relief.ts';
 import {BASIN_GROUND} from '../sim/basin-bank-relief.generated.ts';
@@ -858,7 +859,25 @@ export class World {
   this.bordenNearFlight=dX*dX+dZ*dZ<=8200**2;
   if(!this.bordenNearFlight&&this.bordenTicket)this.clearBordenShoreArc();
  }
- registerBordenBridge(bridge:THREE.Group){this.bordenOpaque?.registerBridge(bridge);}
+ private bridgeVisual?:THREE.Group;
+ private bridgeSun?:NonNullable<ReturnType<typeof createConfederationSun>>;
+ private bridgeSunAsked=false;
+ registerBordenBridge(bridge:THREE.Group){this.bridgeVisual=bridge;this.bordenOpaque?.registerBridge(bridge);}
+ beginBridgeSun(camera:THREE.PerspectiveCamera,reserved:boolean){
+  if(reserved||!bridgeSunNear(camera.position))return;
+  if(this.bridgeSun)return this.bridgeSun.begin(camera);
+  const ocean=this.woodOldOcean,bridge=this.bridgeVisual,renderer=this.renderer;
+  if(this.bridgeSunAsked||!bridge||!ocean||!(ocean.geometry instanceof THREE.PlaneGeometry)||
+     !(ocean.material instanceof THREE.ShaderMaterial)||renderer.capabilities.maxTextureSize<8192||
+     !renderer.capabilities.logarithmicDepthBuffer||!globalThis.crypto?.subtle)return;
+  this.bridgeSunAsked=true;
+  const stockMaterial=ocean.material;
+  void Promise.all([loadConfederationSun(),bridgeSunStandardWater(stockMaterial)]).then(([mask,water])=>{
+   if(!mask||!water||this.bridgeVisual!==bridge||this.woodOldOcean!==ocean||ocean.material!==stockMaterial)return;
+   this.bridgeSun=createConfederationSun(this.scene,renderer,
+    ocean as THREE.Mesh<THREE.PlaneGeometry,THREE.ShaderMaterial>,bridge,this.sun,mask);
+  }).catch(()=>{/* Unavailable detail never changes the native ocean. */});
+ }
  registerBordenAircraft(aircraft:THREE.Object3D){this.bordenOpaque?.registerAircraft(aircraft);}
  registerBordenRoads(roads:typeof this.bordenRoads){
   if(!this.bordenOpaque||!roads||this.bordenRoads)return;

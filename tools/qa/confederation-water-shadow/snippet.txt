@@ -1,0 +1,110 @@
+if(Reflect.get(window,'__qaBridgeSunFlight')===true){
+ const seat=()=>Reflect.get(world,'bridgeSun')?.mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+ const ocean=()=>Reflect.get(world,'woodOldOcean') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>;
+ const scissorProof=new Map<string,{afterWater:number[];next?:number[];enabled:boolean;nextEnabled?:boolean}>();
+ const clip=new THREE.Vector4();
+ let measure:{view:string;queue:string[];dispose:THREE.Material[];forced?:THREE.Mesh}|undefined;
+ const submit=renderer.renderBufferDirect;
+ function marker(m:THREE.ShaderMaterial,replace:string,value:string){
+  if(m.fragmentShader.split(replace).length!==2)throw Error('unsupported QA shader');
+  const fragmentShader=m.fragmentShader.replace(replace,replace+'gl_FragColor=vec4('+value+',1.);return;');
+  const candidate=new THREE.ShaderMaterial({vertexShader:m.vertexShader,fragmentShader,uniforms:m.uniforms,defines:{...m.defines},
+   depthTest:m.depthTest,depthWrite:m.depthWrite,depthFunc:m.depthFunc,side:m.side,toneMapped:m.toneMapped});
+  measure?.dispose.push(candidate);return candidate;
+ }
+ renderer.renderBufferDirect=function(...a){
+  if(measure){
+   const [,,g,m,o]=a;const state=measure.view,water=ocean(),shadow=seat();
+   const probe=scissorProof.get(state);
+   if(o===shadow){
+    scissorProof.set(state,{afterWater:renderer.getScissor(clip).toArray(),enabled:renderer.getScissorTest()});
+   }else if(probe&&!probe.next){probe.next=renderer.getScissor(clip).toArray();probe.nextEnabled=renderer.getScissorTest();}
+   measure.queue.push((o===water?'OCEAN':o===shadow?'SHADOW':o===measure.forced?'OCCLUDER':o.uuid)+':'+g.uuid+':'+m.uuid);
+   if(o===shadow){
+    if(state==='stock'||state==='waterPink'||state==='waterGreen'||state==='occludedStock'||state==='forcePink'||state==='forceGreen'||state==='earlyStock'||state==='translucentStock')return;
+    if(state==='pink'||state==='green')a[3]=marker(m as THREE.ShaderMaterial,'if(measuredBridgeLight<=0.)discard;',state==='pink'?'1.,0.,1.':'0.,1.,0.');
+   }
+   if(o===water&&(state==='waterPink'||state==='waterGreen'))a[3]=marker(m as THREE.ShaderMaterial,' c=mix(c,vec3(.49,.58,.56),foam);',state==='waterPink'?'1.,0.,1.':'0.,1.,0.');
+   if(o===measure.forced&&(state==='forcePink'||state==='forceGreen'))a[3]=marker(m as THREE.ShaderMaterial,'if(length(p.xz-forceCentre)>170.)discard;',state==='forcePink'?'1.,0.,1.':'0.,1.,0.');
+  }
+  const outcome=submit.apply(this,a);
+  if(measure?.view==='faultNative'&&a[4]===seat())throw Error('QA fault after the shadow actually wrote');
+  return outcome;
+ };
+ (window as any).__shadowStatus=()=>({site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,mainland:(window as any).islandAirDiagnostics?.mainland,ready:(Reflect.get(world,'bridgeSun')?.submissions??0)>0});
+ (window as any).__shadowNext=(kind:string)=>new Promise((resolve,reject)=>{
+  const ordinary=renderer.render;renderer.render=function(s,c){
+   const out=ordinary.call(this,s,c);if(s===scene&&c===camera){
+    renderer.render=ordinary;
+    const target=seat(),where=camera.position.clone(),rot=camera.quaternion.clone(),up=camera.up.clone();
+    let forced:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+    let pane:THREE.ShaderMaterial|undefined,opaqueFixture:THREE.ShaderMaterial|undefined;
+    try{
+     if(!target||(Reflect.get(world,'bridgeSun')?.submissions??0)<1)throw Error('no ordinary water submission');
+     const sameNativeTick=renderer.domElement.toDataURL('image/png');
+     if(kind==='oblique'){
+      const a=QAsunAt(QAsunLen-565),b=QAsunAt(QAsunLen-606);
+      camera.position.set(a.x-a.dz*195+a.dx*54,57,a.z+a.dx*195+a.dz*54);
+      camera.up.set(0,1,0);camera.lookAt(b.x,b.y+2.2,b.z);camera.updateMatrixWorld();
+      const water=ocean();
+      const fence=new THREE.ShaderMaterial({vertexShader:water.material.vertexShader,fragmentShader:`
+       precision highp float;
+       varying vec3 p;uniform vec2 forceCentre;
+       #include <common>
+       #include <logdepthbuf_pars_fragment>
+       void main(){
+        #include <logdepthbuf_fragment>
+        if(length(p.xz-forceCentre)>170.)discard;
+        gl_FragColor=vec4(.84,.21,.31,1.);
+       }`,uniforms:{forceCentre:{value:new THREE.Vector2(b.x,b.z)}},
+       depthTest:true,depthWrite:true,depthFunc:THREE.LessEqualDepth});
+      opaqueFixture=fence;pane=fence.clone();pane.uniforms=fence.uniforms;pane.transparent=true;pane.depthWrite=false;pane.needsUpdate=true;
+      pane.fragmentShader=pane.fragmentShader.replace('gl_FragColor=vec4(.84,.21,.31,1.);',
+       'gl_FragColor=vec4(.84,.21,.31,length(p.xz-forceCentre)<80.?1.:.42);');
+      forced=new THREE.Mesh(target.geometry,fence);
+      forced.position.copy(water.position);forced.quaternion.copy(water.quaternion);forced.scale.copy(water.scale);
+      forced.renderOrder=900;
+     }
+     const frames:any={};
+     const variants=['native','uncropped','stock','pink','green','waterPink','waterGreen','restore',...(forced?['occluded','occludedStock','forcePink','forceGreen','early','earlyStock','translucent','translucentStock']:[])];
+     for(const k of variants){
+      if(forced&&k==='occluded')scene.add(forced);
+      if(forced&&k==='early')forced.renderOrder=-5;
+      if(forced&&pane&&k==='translucent'){forced.renderOrder=900;forced.material=pane;}
+      const queue:string[]=[],dispose:THREE.Material[]=[];
+      Reflect.set(window,'__qaNoShadeCrop',k==='uncropped');
+      measure={view:k,queue,dispose,forced};
+      try{ordinary.call(this,scene,camera);frames[k]={png:renderer.domElement.toDataURL('image/png'),queue,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}
+      finally{measure=undefined;for(const m of dispose)m.dispose();}
+     }
+     Reflect.set(window,'__qaNoShadeCrop',false);
+     const scissorAdmission=Object.fromEntries(scissorProof);
+     const gl=renderer.getContext(),bench:Record<string,number[]>={stock:[],native:[],uncropped:[]};
+     if(forced)scene.remove(forced);
+     for(let n=0;n<(Reflect.get(window,'__qaShadeBench')===true?14:0);n++){
+      for(const k of n%2?['native','stock','uncropped']:['uncropped','stock','native']){
+       Reflect.set(window,'__qaNoShadeCrop',k==='uncropped');
+       measure={view:k,queue:[],dispose:[]};
+       gl.finish();const start=performance.now();
+       try{ordinary.call(this,scene,camera);gl.finish();if(n>=3)bench[k].push(performance.now()-start);}
+       finally{measure=undefined;}
+      }
+     }
+     Reflect.set(window,'__qaNoShadeCrop',false);
+     if(kind==='oblique'){
+      const queue:string[]=[],dispose:THREE.Material[]=[];
+      measure={view:'faultNative',queue,dispose};
+      try{ordinary.call(this,scene,camera);frames.faultNative={png:renderer.domElement.toDataURL('image/png'),queue,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}
+      finally{measure=undefined;for(const m of dispose)m.dispose();}
+     }
+     resolve({scissorAdmission,bench,kind,pose:(window as any).__shadowStatus(),sameNativeTick,frames,
+      oceanBody:ocean().material.fragmentShader,oceanVertex:ocean().material.vertexShader,originalDefines:ocean().material.defines});
+    }catch(e){reject(e);}finally{
+     if(forced)scene.remove(forced);
+     opaqueFixture?.dispose();pane?.dispose();
+     camera.position.copy(where);camera.quaternion.copy(rot);camera.up.copy(up);camera.updateMatrixWorld();
+    }
+   }return out;
+  };
+ });
+}

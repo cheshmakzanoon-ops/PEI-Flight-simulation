@@ -1,3 +1,4 @@
+import {BORDEN_COAST_CELL_BOX} from './borden-coast-cell.ts';
 import * as T from 'three';
 import type {Cover} from '../sim/cover.ts';
 import {OCEAN_Y,type Terrain} from '../sim/terrain.ts';
@@ -22,7 +23,6 @@ const PINS=Object.freeze({
  aerialCliff:'0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66',
 });
 const territory=[-64.47,45.94,-61.93,47.10] as const;
-const expectedBox=[-38866.87246486078,27761.663306623333,-38819.27066147455,27809.070239400728] as const;
 // ±1.5 cm on the measured render-plane ends only. Does not move or enlarge the XY authority.
 const overlap=.015,EPS=1e-8;
 const rows=[68,72,11,15] as const; // x vertex min/max, z vertex min/max, 25 guard vertices.
@@ -90,7 +90,7 @@ function cell(c:Cover,t:Terrain,terrainSha:string):Cell|undefined{
  const [i,j]=BORDEN_CELL,w=(t.right-t.left)/W,d=(t.bottom-t.top)/H;
  const x=t.left+(i+.5)*w,z=t.top+(j+.5)*d;
  const box:Box=Object.freeze([x,z,x+w,z+d]);
- if(!box.every((n,k)=>close(n,expectedBox[k]))||w<=0||d<=0||t.surveyGrids.some(g=>g.spec.tileX===9&&g.spec.tileZ===16)
+ if(!box.every((n,k)=>close(n,BORDEN_COAST_CELL_BOX[k]))||w<=0||d<=0||t.surveyGrids.some(g=>g.spec.tileX===9&&g.spec.tileZ===16)
     ||c.waterInsets.some(p=>p.intersects(...box))||c.baywalk?.intersects(...box))return;
  const k=(j*W+i)*2+1,b=c.bytes;
  const q:Quad=[b[k]-128,b[k+2]-128,b[k+2*W+2]-128,b[k+2*W]-128];

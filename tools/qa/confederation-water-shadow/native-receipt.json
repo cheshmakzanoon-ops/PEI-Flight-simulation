@@ -1,0 +1,1167 @@
+{
+  "baselineProduction": "9a55fb43cc2cb6b29fbf24cc21466ba19b95e983",
+  "scope": "Same normal Three.js r187 Standard waterfront scene, with the tested local shader and geometry overlays. The crossing overlays do not qualify for the bridge departure.",
+  "coverageCompressedSHA256": "0a07827c2cf215072efcdc3670d1215b24f86b0c5f42d545345c79ef0f7e6b48",
+  "coverageDecodedSHA256": "ee8f8abc9a467f4cab316e8ac16f5bb6ae609c365f9f54e4f99582f351f93664",
+  "viewport": "1080x640 CSS pixels; first two ordinary and close ratios 1, additional first flight ratio 1.5",
+  "notes": [
+    "Independent original water sign and adjoint sign were verified on saved bitmasks; PNG and RGBA digests are replay inputs, not downloads.",
+    "The isolated lower camera, coplanar opaque and translucent fixtures and forced failure are diagnostics only, not normal flight.",
+    "Timings at static camera are local SwiftShader and may vary. No speedup or platform-wide performance is claimed."
+  ],
+  "captures": {
+    "ordinary1080": {
+      "nativeRunSHA256": "519e2027f0020fc0828b6677a12dd705956ef94b09ec87d3df8acded2f22cb0d",
+      "views": [
+        {
+          "kind": "flight",
+          "pose": {
+            "site": "bridge",
+            "mode": "flight",
+            "view": "Chase",
+            "x": -39368.0551262518,
+            "y": 265.058228541785,
+            "z": 28596.36550604578,
+            "t": 0.7666666666666659,
+            "mainland": true,
+            "ready": true
+          },
+          "actualLiveTick": {
+            "png": "655c000f07f35a00960d1916d0d2356103bdf9e79b679bce761a7e4f1d5dd7ba",
+            "rgba": "934e99dee6d28d3b3f50a4702ebfd0ac1a6ff5f6d4fe1d1261537a1c048418e5"
+          },
+          "originalSea": {
+            "body": "80f33170de0baf3fc548e494c3138387a84b47830ec84bf046d148b42df3c1a5",
+            "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+            "defines": {}
+          },
+          "frames": {
+            "native": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "655c000f07f35a00960d1916d0d2356103bdf9e79b679bce761a7e4f1d5dd7ba",
+              "rgba": "934e99dee6d28d3b3f50a4702ebfd0ac1a6ff5f6d4fe1d1261537a1c048418e5",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "uncropped": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "655c000f07f35a00960d1916d0d2356103bdf9e79b679bce761a7e4f1d5dd7ba",
+              "rgba": "934e99dee6d28d3b3f50a4702ebfd0ac1a6ff5f6d4fe1d1261537a1c048418e5",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "stock": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "5b271882873f9f1f89a7afef95896fc1b0b56b92f9bf13a3930ba4d184ffa01e",
+              "rgba": "12fbb2e200ccd96240bb2ac786620bba925ed53787ac4c0e185e1c8807673cd6",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "pink": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "a9a562b05320525609a1fd304b1a74843f2d9fb95a00ffdb9769327127feb3a0",
+              "rgba": "12c2872aa8e24ac10aeb200123ab3442b650c5e2122a728a4d59c0b62b53d5aa",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "green": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "929aae3e7f9ed20a8fb20fb4d8708ed1f92d09116deeb2785caf5e8014626f38",
+              "rgba": "a0e45b05243afa16cf339eac9e45aca42ce0c34543d74f4c85b0483da722cc64",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "waterPink": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "e5b08c13c9f48ff546b33d703e61b2e325df1ae75f0b53edb0d56ab40f2bce19",
+              "rgba": "d38e802aaadbc915f141891d5a23edba586828453b12359cece23994c11cacd7",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "waterGreen": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "b62cfaaac58694bbddc3c962f1c4bf68933f7aac2f60d3173eb5d2030a6d4b0e",
+              "rgba": "5778cd2cb96041b67c0ecfb54975b83f9d9767c5df37e4e16a80c974b0e25060",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            },
+            "restore": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "655c000f07f35a00960d1916d0d2356103bdf9e79b679bce761a7e4f1d5dd7ba",
+              "rgba": "934e99dee6d28d3b3f50a4702ebfd0ac1a6ff5f6d4fe1d1261537a1c048418e5",
+              "queue": "c386060ec2448004d95442793ee38550bf01fa01cf300ef6814a55ec98984f0c",
+              "originalQueue": "54ba2e81f5db97ca09c058eb5e71f282ff8c68a0bf0afe2d4acb06504ce18e97",
+              "lowLevelAfterWater": true
+            }
+          },
+          "support": {
+            "originalOcean": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "74846a96ceff33eaad4ee93edc2f13bdb513ff22155078e0e64968fe339e9d9e"
+            },
+            "shadow": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "60f6fe7927ddb145608816c6779f3cd5c823092ac4c9aaa831eb757638a03f99"
+            }
+          },
+          "score": {
+            "shadowSupport": 7855,
+            "originalOceanMask": 398383,
+            "rgbChanged": 6031,
+            "outsideShadow": 0,
+            "outsideOriginalOcean": 0,
+            "over3": 4017,
+            "alphaIdentical": true,
+            "sameOriginalQueue": true,
+            "afterOriginalWater": true,
+            "extraDraw": 1,
+            "extraTriangles": 24,
+            "exactRestore": true,
+            "actualOrdinarySamePixels": true,
+            "cropExact": true
+          }
+        },
+        {
+          "kind": "flight",
+          "pose": {
+            "site": "bridge",
+            "mode": "flight",
+            "view": "Chase",
+            "x": -39424.895770402276,
+            "y": 265.4794103609768,
+            "z": 28654.751571930163,
+            "t": 2.3666666666666605,
+            "mainland": true,
+            "ready": true
+          },
+          "actualLiveTick": {
+            "png": "b6c6852d3b23c219aa45caafb35673805f755d4f32b1d9d556438e8b0e52e75c",
+            "rgba": "b4342836ad4aec3f1e14cc06c2bdf835fae77cec0d59ff421d935d4147f26007"
+          },
+          "originalSea": {
+            "body": "80f33170de0baf3fc548e494c3138387a84b47830ec84bf046d148b42df3c1a5",
+            "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+            "defines": {}
+          },
+          "frames": {
+            "native": {
+              "calls": 135,
+              "triangles": 184751,
+              "png": "b6c6852d3b23c219aa45caafb35673805f755d4f32b1d9d556438e8b0e52e75c",
+              "rgba": "b4342836ad4aec3f1e14cc06c2bdf835fae77cec0d59ff421d935d4147f26007",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "uncropped": {
+              "calls": 135,
+              "triangles": 184751,
+              "png": "b6c6852d3b23c219aa45caafb35673805f755d4f32b1d9d556438e8b0e52e75c",
+              "rgba": "b4342836ad4aec3f1e14cc06c2bdf835fae77cec0d59ff421d935d4147f26007",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "stock": {
+              "calls": 134,
+              "triangles": 184727,
+              "png": "24ff5ff62ba78ffe71cba825c19264e2cc26331ce63b3aa7d89f9d92f337f4ef",
+              "rgba": "f020efca281a266e9229d8379323757317280aa97f079381c4ff16c5d381cd04",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "pink": {
+              "calls": 135,
+              "triangles": 184751,
+              "png": "9b012480425058b26b7a46ef70dd4b8517a421ea081132d540cd5cf521afcf24",
+              "rgba": "cb15694eb8181c8c5680eaeadcfd64a5ffbd88884d4f5aea557c5879a908ffe5",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "green": {
+              "calls": 135,
+              "triangles": 184751,
+              "png": "3a87e84d0abd8055528fc46caea5cce12a468125f9829942651737b5c633fb2d",
+              "rgba": "b957558eadb85b62d31a492972c466d158cb078b70eb60cdd7cc00d0a55a2e7d",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "waterPink": {
+              "calls": 134,
+              "triangles": 184727,
+              "png": "fd7de4b54b240e0de73b652742621e205e9f2943c6cead1d835c31b605e4bf18",
+              "rgba": "a6e95d289acb51a091192e16cf735db00b9be236276ab7218116755a8e759328",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "waterGreen": {
+              "calls": 134,
+              "triangles": 184727,
+              "png": "93937998128c5ab154491099202b460644267832652f657bf91f25d17f78ed33",
+              "rgba": "784d167cc5693a9ef96ea0f144a827f54b8f9324f0e13787a91191fbed797f4a",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            },
+            "restore": {
+              "calls": 135,
+              "triangles": 184751,
+              "png": "b6c6852d3b23c219aa45caafb35673805f755d4f32b1d9d556438e8b0e52e75c",
+              "rgba": "b4342836ad4aec3f1e14cc06c2bdf835fae77cec0d59ff421d935d4147f26007",
+              "queue": "3b932179206988bfa01a655bd46798e1f9728cb2df2d263304560664dfc50628",
+              "originalQueue": "23f9443bdae73ce2d71ee90f9baa1a3b1cc675649bcee9e3831fb00cd32ed56c",
+              "lowLevelAfterWater": true
+            }
+          },
+          "support": {
+            "originalOcean": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "11ccd9a62687134f6bc124cb183cd79ca8450963a706899bf5cebb83c5eeefd9"
+            },
+            "shadow": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "07525eab8cbf4b9a97bdcefcb93e23213eb815d061cb700d79f416f5434ce10d"
+            }
+          },
+          "score": {
+            "shadowSupport": 8037,
+            "originalOceanMask": 398440,
+            "rgbChanged": 6265,
+            "outsideShadow": 0,
+            "outsideOriginalOcean": 0,
+            "over3": 4177,
+            "alphaIdentical": true,
+            "sameOriginalQueue": true,
+            "afterOriginalWater": true,
+            "extraDraw": 1,
+            "extraTriangles": 24,
+            "exactRestore": true,
+            "actualOrdinarySamePixels": true,
+            "cropExact": true
+          }
+        }
+      ]
+    },
+    "coldClose1080": {
+      "nativeRunSHA256": "b90ef596d5f8251c856b7dadb3951bb0019a9273a4f4315a374414cd137ab473",
+      "views": [
+        {
+          "scissorAdmission": {
+            "native": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "uncropped": {
+              "afterWater": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "enabled": false,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "stock": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "pink": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "green": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "waterPink": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "waterGreen": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "restore": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "occluded": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "occludedStock": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "forcePink": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "forceGreen": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "early": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "earlyStock": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "translucent": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "translucentStock": {
+              "afterWater": [
+                0,
+                0,
+                1080,
+                341
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            }
+          },
+          "kind": "oblique",
+          "pose": {
+            "site": "bridge",
+            "mode": "flight",
+            "view": "Chase",
+            "x": -39362.92495599744,
+            "y": 265.0260910782654,
+            "z": 28591.095774743426,
+            "t": 0.622222222222222,
+            "mainland": true,
+            "ready": true
+          },
+          "actualLiveTick": {
+            "png": "9d3cb93f16a118382ce776499225232993dd52ea4dcb7094d019bb7b0a8568d9",
+            "rgba": "5d01093da023301dab417d450f52d12f3984cd0a0eb7645fc49cc49f52a87f76"
+          },
+          "originalSea": {
+            "body": "80f33170de0baf3fc548e494c3138387a84b47830ec84bf046d148b42df3c1a5",
+            "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+            "defines": {}
+          },
+          "frames": {
+            "native": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "1f7f97653fa85c81a7eb6d4429626986d9bfe6d0b9b6a00542c775ba3a9b5985",
+              "rgba": "e5c0d40cd102ca2cfdee054ce4a86d5e9df9d63213550403d3cefcbf307907f3",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "uncropped": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "1f7f97653fa85c81a7eb6d4429626986d9bfe6d0b9b6a00542c775ba3a9b5985",
+              "rgba": "e5c0d40cd102ca2cfdee054ce4a86d5e9df9d63213550403d3cefcbf307907f3",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "stock": {
+              "calls": 54,
+              "triangles": 219383,
+              "png": "d3ae8b9365995344558493751d478c0929eae3d78adbd8f2b8b206ecd8573ed9",
+              "rgba": "69c1e436500ef28d3b6b9fdf36544405b54e48b668834a27694a1c6006b4de00",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "pink": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "c1d136088b206f9b77ef2b233b2833d0b797a4ea52b851ab906a7b679cecc37d",
+              "rgba": "4aa31a61e03205f6309c84c9e12445b5c6b727c1ca29900736eef35697b5d75f",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "green": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "57b21610dbaad8a4a52b4208cbebc443a4afbb0525e106e7a1dec1ea244e225c",
+              "rgba": "7e3c22f8397e5fdc7298382c286fe72deb1d9bf7bc2e04f0cf1cf1050fe789bc",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "waterPink": {
+              "calls": 54,
+              "triangles": 219383,
+              "png": "6c7eff8b315187c17d27c86b702b52181ac298cfec3191e51f690164b2c50d4e",
+              "rgba": "618245fb4a5d54d15844c833835714b23f183e3a8aa19651057627e7297af0e3",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "waterGreen": {
+              "calls": 54,
+              "triangles": 219383,
+              "png": "55bee296400d1de65afe553993e61d2a3ace3e90e1d8d786be81e4b38447bbb8",
+              "rgba": "5907d9c6372d0351b03b99c67bafa7cf33787ac29207c1c8771825278f458cda",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "restore": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "1f7f97653fa85c81a7eb6d4429626986d9bfe6d0b9b6a00542c775ba3a9b5985",
+              "rgba": "e5c0d40cd102ca2cfdee054ce4a86d5e9df9d63213550403d3cefcbf307907f3",
+              "queue": "8038209dac88d2d32e65346c8b5c38c4cc821db92fff67a84e498c39b0347203",
+              "originalQueue": "02ad0e6684bf8264448cd7cd0d1ee447b7c4755913bfa13111d65be6ef3724ed",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "occluded": {
+              "calls": 56,
+              "triangles": 219431,
+              "png": "86e07867d5618d165bf131e9ec949200b2bc14b44a0006b4dff82259b71ac2d8",
+              "rgba": "1b9101b4a98131b0aff5b8ab9621b613ea9e1b0798394fc26cd9f22bdf16753a",
+              "queue": "1bbb048c6da7f122d2b5938cdf5e05b024375150c89bacce049c0b0048fe1c87",
+              "originalQueue": "065ee6f2326f3f310c95dc4c923068af818ad349c0d0b442cc8a1807b62c383b",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "occludedStock": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "b81e1f28307292e0d4d1d7f67af0c1adadc95531b95c9cb9b9be6b4036616cf4",
+              "rgba": "b655becd1f5f1bd3c739936d72cc66888fe11dedd98b4ef3ee370295a8495a83",
+              "queue": "1bbb048c6da7f122d2b5938cdf5e05b024375150c89bacce049c0b0048fe1c87",
+              "originalQueue": "065ee6f2326f3f310c95dc4c923068af818ad349c0d0b442cc8a1807b62c383b",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "forcePink": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "5d22a2ca09597e097716e8d30183d867d73155d7e051dd27a3bbc4fd37233271",
+              "rgba": "e6e44dbeed14191862a209d4b3344891e6d886e73a189c9266ca93f50885b4e3",
+              "queue": "1bbb048c6da7f122d2b5938cdf5e05b024375150c89bacce049c0b0048fe1c87",
+              "originalQueue": "065ee6f2326f3f310c95dc4c923068af818ad349c0d0b442cc8a1807b62c383b",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "forceGreen": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "839c10843b3c973fb5c39c5ba6bcdd7b0d111eeff12528874e61c66167785c06",
+              "rgba": "1c44f3a4304534e79f08edaf2cfce4e5fa6d6a5105b5a924ae2c34bd8a8fda62",
+              "queue": "1bbb048c6da7f122d2b5938cdf5e05b024375150c89bacce049c0b0048fe1c87",
+              "originalQueue": "065ee6f2326f3f310c95dc4c923068af818ad349c0d0b442cc8a1807b62c383b",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "early": {
+              "calls": 56,
+              "triangles": 219431,
+              "png": "1f7f97653fa85c81a7eb6d4429626986d9bfe6d0b9b6a00542c775ba3a9b5985",
+              "rgba": "e5c0d40cd102ca2cfdee054ce4a86d5e9df9d63213550403d3cefcbf307907f3",
+              "queue": "ffb75325c20287a2f3e86b2d2e246b45755f42561b5b72d961244492f81a83f9",
+              "originalQueue": "284a89062d94fd7165c2354617335774e044c1c859ad21019f60ae554c1395c7",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCCLUDER",
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "earlyStock": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "d3ae8b9365995344558493751d478c0929eae3d78adbd8f2b8b206ecd8573ed9",
+              "rgba": "69c1e436500ef28d3b6b9fdf36544405b54e48b668834a27694a1c6006b4de00",
+              "queue": "ffb75325c20287a2f3e86b2d2e246b45755f42561b5b72d961244492f81a83f9",
+              "originalQueue": "284a89062d94fd7165c2354617335774e044c1c859ad21019f60ae554c1395c7",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCCLUDER",
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "translucent": {
+              "calls": 56,
+              "triangles": 219431,
+              "png": "6f4dfddac1c22597a3181d2a7d13d0e86248af3e46f0120084648caa1e303640",
+              "rgba": "06902343c7dcc32451f58ce042042e482e57f06831e8ba52d4e7e414f11b219e",
+              "queue": "21cc2e6fd83732a7aae9a5d5110f9dc4652cc4250e3b32e608de800f759e12d7",
+              "originalQueue": "3947ed43b30437a6d86d3fdcf4fc87ac4510a46d25653812170f106b373637f7",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "translucentStock": {
+              "calls": 55,
+              "triangles": 219407,
+              "png": "6be5c1ac5fff5b566e0478f693765a9fc9f9202ab0785e1bafb78eb332f9a426",
+              "rgba": "f47106b98581505943837413b5f677ff782747f30010bc550dc0d7efe1948e33",
+              "queue": "21cc2e6fd83732a7aae9a5d5110f9dc4652cc4250e3b32e608de800f759e12d7",
+              "originalQueue": "3947ed43b30437a6d86d3fdcf4fc87ac4510a46d25653812170f106b373637f7",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCCLUDER"
+              ]
+            },
+            "faultNative": {
+              "calls": 56,
+              "triangles": 270607,
+              "png": "d3ae8b9365995344558493751d478c0929eae3d78adbd8f2b8b206ecd8573ed9",
+              "rgba": "69c1e436500ef28d3b6b9fdf36544405b54e48b668834a27694a1c6006b4de00",
+              "queue": "f0d14d0b421d17747e35a90eb2df93f23b2e07c89110a18edfd7702dd6019147",
+              "originalQueue": "89f594dbc79f70301b54bfc67478f2107ed87a0ebbb70cb4342be52317342c5f",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW",
+                "OCEAN"
+              ]
+            }
+          },
+          "support": {
+            "originalOcean": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "ffb695d1c5d4c01bc41e0e60538bbd384c82d3e30b4dee9e8bc9f0372224cab3"
+            },
+            "shadow": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "a78422e2e366548712d5afbaba627c96e17c6c4378e50b073d976e4961bae10c"
+            },
+            "coplanar": {
+              "shape": [
+                640,
+                1080
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "a0046220ec0b48c389ce19472f6539e4f2e97a23e9a0f12b2f9db8be25c2fe32"
+            }
+          },
+          "score": {
+            "shadowSupport": 20576,
+            "originalOceanMask": 411556,
+            "rgbChanged": 19441,
+            "outsideShadow": 0,
+            "outsideOriginalOcean": 0,
+            "over3": 16041,
+            "alphaIdentical": true,
+            "sameOriginalQueue": true,
+            "afterOriginalWater": true,
+            "extraDraw": 1,
+            "extraTriangles": 24,
+            "exactRestore": true,
+            "actualOrdinarySamePixels": null,
+            "coplanarPixels": 295990,
+            "coplanarVisibleOverlap": 17466,
+            "coplanarChanged": 0,
+            "outsideCoplanarDifferenceFromExpected": 0,
+            "sameOriginalQueueWithCoplanar": true,
+            "earlyOpaqueVisibleShadow": 19441,
+            "earlyOpaqueOutsideWater": 0,
+            "translucentOutsideOriginalWater": 0,
+            "translucentPositiveOverlap": 9257,
+            "translucentAttenuatedOverlap": 8606,
+            "translucentUnexpectedAmplification": 0,
+            "cropExact": true,
+            "faultExactRecovery": true
+          }
+        }
+      ]
+    },
+    "firstOrdinaryDpr1_5": {
+      "nativeRunSHA256": "454cc069939bda27a2c05022fefa09a95353f90462b031a31fb314b91f84b638",
+      "views": [
+        {
+          "scissorAdmission": {
+            "native": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "uncropped": {
+              "afterWater": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "enabled": false,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "stock": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "pink": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "green": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "waterPink": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "waterGreen": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            },
+            "restore": {
+              "afterWater": [
+                248.66666666666666,
+                0,
+                510,
+                377.3333333333333
+              ],
+              "enabled": true,
+              "next": [
+                0,
+                0,
+                300,
+                150
+              ],
+              "nextEnabled": false
+            }
+          },
+          "kind": "flight",
+          "pose": {
+            "site": "bridge",
+            "mode": "flight",
+            "view": "Chase",
+            "x": -39362.13572019288,
+            "y": 265.02141329703386,
+            "z": 28590.285067282457,
+            "t": 0.5999999999999999,
+            "mainland": true,
+            "ready": true
+          },
+          "actualLiveTick": {
+            "png": "49f3bcdc3d01b276de8a7b00d394c95cc6a15e647075152d363aaa0d40211703",
+            "rgba": "3c4b215a6ba9b9d2771a6ea842b93d1f775ba851a9b02f5104a7e69b9bc8f911"
+          },
+          "originalSea": {
+            "body": "80f33170de0baf3fc548e494c3138387a84b47830ec84bf046d148b42df3c1a5",
+            "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+            "defines": {}
+          },
+          "frames": {
+            "native": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "49f3bcdc3d01b276de8a7b00d394c95cc6a15e647075152d363aaa0d40211703",
+              "rgba": "3c4b215a6ba9b9d2771a6ea842b93d1f775ba851a9b02f5104a7e69b9bc8f911",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "uncropped": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "49f3bcdc3d01b276de8a7b00d394c95cc6a15e647075152d363aaa0d40211703",
+              "rgba": "3c4b215a6ba9b9d2771a6ea842b93d1f775ba851a9b02f5104a7e69b9bc8f911",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "stock": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "0895361b5d870dc8972c28d881dc8ed5f43f2cf0ffcc9ec8e6a708ef9d0cb004",
+              "rgba": "c68a8a36aa58be10b30acaf91f352355678d38161c4419376d942eb863251342",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "pink": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "efb26d7ad2225d2e3f23caa8eb50d356585d336bfaaf0b2b62f06139395b2dd9",
+              "rgba": "d9ce6f0de76c9d61bb38a3aba6d88c2056dd5fa2eaa654fcf9b3da602d87fc0a",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "green": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "24791717cc350a5cea615ec7dbde9bfd2261494b46d589b8bc4a5ac87180903d",
+              "rgba": "7affcbc9191040f9a1047083b3bf22906381e9c712b76bc0c0f55340f50b6b62",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "waterPink": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "41dc108165ebe45aad7e8ecbf56d4c36d04dfa7a6742a4cbc3d7b490d81987eb",
+              "rgba": "c0fe53ee5ff5952630442360d2b0aee81206237f356ca6167d023b0a4a2600b3",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "waterGreen": {
+              "calls": 135,
+              "triangles": 187651,
+              "png": "babf2e3cc265fb35665cfc281daed12ad539e81ce03c963f3e718b90d9a9b687",
+              "rgba": "c2aae9a5f04c47729563616dbc429a078e3443c71dacc957c13a318d04732a54",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            },
+            "restore": {
+              "calls": 136,
+              "triangles": 187675,
+              "png": "49f3bcdc3d01b276de8a7b00d394c95cc6a15e647075152d363aaa0d40211703",
+              "rgba": "3c4b215a6ba9b9d2771a6ea842b93d1f775ba851a9b02f5104a7e69b9bc8f911",
+              "queue": "19e67b4c10db71041e6cdad10eef8a3d4af75ae3bc022db638ab684cdb89cf46",
+              "originalQueue": "2cef497ad21113715395f5731a9a9352fd3b36c5e22f449436ccf28b5f5bb9c9",
+              "lowLevelAfterWater": true,
+              "nativeRoles": [
+                "OCEAN",
+                "SHADOW"
+              ]
+            }
+          },
+          "support": {
+            "originalOcean": {
+              "shape": [
+                960,
+                1620
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "18e991fa61d70639723a204b6943ca1f4ce6736db5981cbf40b2f08533d2b6fa"
+            },
+            "shadow": {
+              "shape": [
+                960,
+                1620
+              ],
+              "bitOrder": "little",
+              "bytesSHA256": "9e8c292488c01a07310cc90aedee9a3c9cbaa1d68e77e6ffeb4fa9dddabc99ce"
+            }
+          },
+          "score": {
+            "shadowSupport": 14828,
+            "originalOceanMask": 894654,
+            "rgbChanged": 12370,
+            "outsideShadow": 0,
+            "outsideOriginalOcean": 0,
+            "over3": 9038,
+            "alphaIdentical": true,
+            "sameOriginalQueue": true,
+            "afterOriginalWater": true,
+            "extraDraw": 1,
+            "extraTriangles": 24,
+            "exactRestore": true,
+            "actualOrdinarySamePixels": true,
+            "cropExact": true
+          }
+        }
+      ]
+    }
+  },
+  "separateComposedBordenReplay": {
+    "rawTraceSHA256": "137944e0088dd4991badd9d0e561cd9b6143db65f869e300cf457eec33d04919",
+    "scope": "The staged 22-road runtime and local bridge receiver in the authorized passive Harbour test. No readback, forced flush or added scene render.",
+    "ordinaryChaseFrames": 41,
+    "minimumDistanceReachedM": 185,
+    "earlySamplesThrough45MStayedStock": true,
+    "oldShoreRepairPointFrames": 14,
+    "oldShoreRepairFirstAndLastPositiveM": [
+      66.535,
+      124.552
+    ],
+    "peakOldShoreRepairPoints": 391,
+    "bridgeShadowSubmissions": 0,
+    "executionErrors": 0,
+    "foreignRequests": 0
+  }
+}

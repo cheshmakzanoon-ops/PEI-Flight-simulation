@@ -1771,7 +1771,13 @@ async function run(){
        const endWood=wood&&route===WOOD_ISLANDS_HARBOUR_DEPARTURE.id&&view===0&&
         (playing||ui.mode==='paused')&&f.status==='flying'?world.beginWoodSkyUnderlay(wood.runtime,renderer,camera,
          (row,c,ap)=>vegetation.woodShadowDisjoint(row,c,ap,wood.bounds)):undefined;
-       try{drawWorld();}finally{endWood?.();}
+       // The original Borden and Wood water closures retain exclusive ownership.
+       let endBridgeSun:undefined|(()=>void);
+       try{
+        if(view===0&&(playing||ui.mode==='paused')&&f.status==='flying')
+         endBridgeSun=world.beginBridgeSun(camera,!!endBorden||!!endWood||!!endRim||!!endLake||!!endCapeSky||!!endRiver||!!endPrince||!!endDunelands||!!endRidge||!!endPrinceField||!!endQuay||!!finishFields);
+        drawWorld();
+       }finally{try{endBridgeSun?.();}finally{endWood?.();}}
       }
      }finally{eastWallGain.value=0;}
     }finally{endQuay?.();}

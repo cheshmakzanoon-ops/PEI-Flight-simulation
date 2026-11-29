@@ -194,3 +194,5 @@ advanced about 244 m and switched to Cockpit without a browser error. These
 are image and playback checks, not hardware performance measurements.
 At the cruise fixture the deck was present in the diagnostic pass and the
 normal frame was identical, including the road.
+
+See how the same bridge geometry [casts a shadow on the strait](confederation-water-shadow.md) in Standard Chase flight.
