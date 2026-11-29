@@ -41,7 +41,7 @@ existing terrain.
 
 Prepare Python with NumPy, SciPy, laspy, lazrs, and pyproj. In a separate
 writable directory, acquire the original Open Government Licence source
-and run the checked two-pulse split. No original point cloud or photograph
+and run the checked two-way pulse split. No original point cloud or photograph
 is distributed with the project.
 
 ```sh
@@ -73,3 +73,21 @@ With Python Playwright, Pillow, NumPy and Chromium:
 python tools/qa/wrights-front/replay.py --out /tmp/pei-wrights-check \\
   --chromium /path/to/chromium
 ```
+
+## Grounded lighting
+
+![Matched Chase crops of the tower casting onto the existing bluff](wrights-front-sun-shadow.webp)
+
+The tower casts a small ground shadow in the game’s existing sunlight
+direction. The renderer projects the authored geometry onto the active
+sloping terrain face, takes its conservative convex outline and feathers
+the outer 11 cm. A narrow keep-out at the footing leaves the original
+building paint untouched. The tower stays visible without the cast if the
+terrain owner, slope, coast, or sun cannot be verified.
+
+Two separately loaded ordinary flight views change **65** and **182**
+ground pixels. Both retain every marked tower pixel, including its
+partially covered edges, and restore the original frame byte-for-byte.
+The cast adds one local translucent draw and 24 triangles without changing
+terrain depth, collision, roads, or coast geometry. Add **--shadow** to
+the replay command to reproduce the ground-shadow comparison.

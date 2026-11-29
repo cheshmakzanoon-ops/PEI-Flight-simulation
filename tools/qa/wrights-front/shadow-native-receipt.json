@@ -1,0 +1,617 @@
+{
+  "sourceBase": "3415afe6282946438b15b6c55ad16d3b4bce1a00",
+  "scope": "Separate actual normal Chase flights with same-camera shadow-only toggles and independently marked original tower.",
+  "poses": [
+    {
+      "pose": {
+        "site": "wrights-front-bluff",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22697.394617445356,
+        "y": 41.98844762436713,
+        "z": 32934.458633153445,
+        "t": 0.35555555555555557,
+        "eye": [
+          -22678.577823689688,
+          46.17399702952012,
+          32944.52344531696
+        ],
+        "viewMatrix": [
+          0.470112720945032,
+          -0.09461236759748835,
+          0.8775206718381376,
+          0,
+          6.93889390390723e-18,
+          0.9942378476391001,
+          0.10719655928232906,
+          0,
+          -0.8826063842991727,
+          -0.05039446616016112,
+          0.4674038598201494,
+          0,
+          39738.53464838895,
+          -531.36020513904,
+          4497.5737362912305,
+          1
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "mounted": true,
+        "base": 2.0412647636979617,
+        "failed": false
+      },
+      "hull": [
+        [
+          731.1314802659494,
+          513.8806095486019,
+          0.9988442857826821
+        ],
+        [
+          721.0699017401286,
+          510.5780105923242,
+          0.9988607359188244
+        ],
+        [
+          732.5052459808435,
+          509.1709982346488,
+          0.9988648749826221
+        ],
+        [
+          738.1150817775346,
+          513.2571689902883,
+          0.9988457699949271
+        ],
+        [
+          738.2057177427672,
+          513.3560522955646,
+          0.9988453159009582
+        ],
+        [
+          739.354993330526,
+          518.3364562064719,
+          0.9988230679988863
+        ],
+        [
+          731.4370737281203,
+          519.4749363832369,
+          0.9988194752592131
+        ],
+        [
+          727.5638926826198,
+          516.5034687362605,
+          0.9988333307768634
+        ],
+        [
+          721.1624122517314,
+          510.7671314105585,
+          0.9988598821797395
+        ],
+        [
+          720.425638028673,
+          510.4419614709401,
+          0.9988614555111108
+        ],
+        [
+          732.7742177461339,
+          508.92342789562855,
+          0.9988659213886054
+        ],
+        [
+          738.6641007876506,
+          513.2057572330115,
+          0.9988458973005792
+        ],
+        [
+          738.789428376055,
+          513.3421341334545,
+          0.9988452709600345
+        ],
+        [
+          739.9871435639341,
+          518.4818935640457,
+          0.9988223090758253
+        ],
+        [
+          731.1648891941829,
+          519.7512075586008,
+          0.998818302439887
+        ],
+        [
+          727.0179834553913,
+          516.5636431301641,
+          0.9988331641329082
+        ],
+        [
+          720.5998913262204,
+          510.799865703044,
+          0.9988598399925461
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "mounted": true,
+          "base": 2.0412647636979617,
+          "failed": false
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "wrights-front-bluff",
+        "interested": "12-16",
+        "stock": 2.041264816471915,
+        "x": -22697.394617445356,
+        "z": 32934.458633153445,
+        "eye": [
+          -22678.577823689688,
+          46.17399702952012,
+          32944.52344531696
+        ]
+      },
+      "score": {
+        "pixels": 65,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 79,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          721,
+          511,
+          740,
+          520
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "16ecb5a9b62c1452629d6c841a18ce4c0908489b6e36aa30a6908c222c01cdc4",
+          "rgbaSHA256": "87fe36a617fd00c4e3dc9f8216396804d7399979d732d5e327920849d29fa63d"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "42e1f31090b321c71328fa7fd4423780b74e98ed7db69f423e7dc371f6736111",
+          "rgbaSHA256": "a27289741e7984318d4da2f4f1d84eff2725552e2cdefc5f8b3c477a6f51c7e1"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "ad49c5b02489a62fc1c3b5e8764b75e69222eda7d571f417ac5ce795ef9db94a",
+          "rgbaSHA256": "7093c71e18b7fa74087427e0b5e5b9fad4b374cc88516e1cdec575cba6a0389e"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "147e480aa6c32d291d942a1dd4d66865e8573db8352c0fd4c957a09e0e4bea18",
+          "rgbaSHA256": "b836c7410565f9b722bbaca73959a70a259cdce5bc5914281fa4f9a6e6f82548"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "16ecb5a9b62c1452629d6c841a18ce4c0908489b6e36aa30a6908c222c01cdc4",
+          "rgbaSHA256": "87fe36a617fd00c4e3dc9f8216396804d7399979d732d5e327920849d29fa63d"
+        },
+        "towerBlack": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "b3316b8f74a0368e0a3ddcb0d6514ad685f1166b0976683d2db506d17051b8c8",
+          "rgbaSHA256": "2d6c476ae1e631cf52c6d7af1a9c1efe00ecaf20af7a6a4969d294653bbda4dd"
+        },
+        "towerWhite": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "a928e6a5-bcf4-41bb-a109-a93a3f01921d",
+              "material": "1a50e5cf-8669-4b92-8bac-14d0c46332fa"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "4cbcab671d7352ed835cde55eff23faa6cd31a20ce668a84e9fe5ff96d1c4ccc",
+          "pngSHA256": "2b2bd83e4d47ef6f481f7211ec84542fc5db3119b053331dab9e61d802d5b24a",
+          "rgbaSHA256": "ea05939f2c0d221a194dc1eb2f0acf44a862dde965b0e4b58e30f7d162c73add"
+        }
+      }
+    },
+    {
+      "pose": {
+        "site": "wrights-front-bluff",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22733.593391508533,
+        "y": 42.24675924462767,
+        "z": 32914.66853305735,
+        "t": 1.1777777777777756,
+        "eye": [
+          -22714.411543349743,
+          46.41171424171669,
+          32924.93291110336
+        ],
+        "viewMatrix": [
+          0.47025496158635993,
+          -0.09303854862085521,
+          0.8776127275592214,
+          -0.0,
+          -2.0816681711721685e-17,
+          0.9944275261025001,
+          0.10542246121990176,
+          0,
+          -0.8825306063267218,
+          -0.04957543545130444,
+          0.46763447808775005,
+          0,
+          39738.825733077385,
+          -527.2010826726926,
+          4532.730014359027,
+          1
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "mounted": true,
+        "base": 2.0412647636979617,
+        "failed": false
+      },
+      "hull": [
+        [
+          798.8644472547144,
+          613.2044658740493,
+          0.9983637278952378
+        ],
+        [
+          783.3456308321571,
+          606.5934470225191,
+          0.9983965033658292
+        ],
+        [
+          799.0950273593644,
+          604.130900842087,
+          0.9984046996279907
+        ],
+        [
+          808.621303211941,
+          612.1431823670664,
+          0.9983667068733496
+        ],
+        [
+          808.7888982320305,
+          612.337459589871,
+          0.9983657974649759
+        ],
+        [
+          812.372817489089,
+          622.1283021530584,
+          0.9983208725968241
+        ],
+        [
+          801.3829081727549,
+          624.2027990159197,
+          0.9983135434379626
+        ],
+        [
+          794.7090981142584,
+          618.2539915116137,
+          0.9983416772083571
+        ],
+        [
+          783.5417179865728,
+          606.9596408956378,
+          0.9983948115367071
+        ],
+        [
+          782.3837597841585,
+          606.3179034864404,
+          0.9983979281444104
+        ],
+        [
+          799.3863852082603,
+          603.6617532317503,
+          0.998406765991868
+        ],
+        [
+          809.386975366507,
+          612.0551311297971,
+          0.9983669622034645
+        ],
+        [
+          809.618759557379,
+          612.3230649551891,
+          0.9983657078768206
+        ],
+        [
+          813.3421126678079,
+          622.4300942482123,
+          0.9983193277866509
+        ],
+        [
+          801.0935175270822,
+          624.7445440250511,
+          0.9983111485508763
+        ],
+        [
+          793.9469011777506,
+          618.3600018142363,
+          0.9983413400565899
+        ],
+        [
+          782.7531320102818,
+          607.0107457365937,
+          0.9983947274936271
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "mounted": true,
+          "base": 2.0412647636979617,
+          "failed": false
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "wrights-front-bluff",
+        "interested": "12-16",
+        "stock": 2.041264816471915,
+        "x": -22733.593391508533,
+        "z": 32914.66853305735,
+        "eye": [
+          -22714.411543349743,
+          46.41171424171669,
+          32924.93291110336
+        ]
+      },
+      "score": {
+        "pixels": 182,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 206,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          783,
+          607,
+          813,
+          625
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "f2610d03e55a221dcc71758450ec20dba05981913f398304078bbcc2c4bdf64e",
+          "rgbaSHA256": "286f292e9fd7b6cf335a82e29f65dd8dfec2a3ee364d8e90b0e9086e8322e474"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "efb20dafc97d87937213dcde20534c30244f9460bbbce28ca8b9eeb8748ee5a7",
+          "rgbaSHA256": "ef34a6498e2f6799f9a7040a18ba0921da8c760ee8a0cae0d7522be48228eb2a"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "8ee5f63510c7b56335d37adcdced5f8f05d6a584054feaa51e0160a2265a5ada",
+          "rgbaSHA256": "4bdba82293fd8e0815b0ecc3aa0964462626cb347c5d3541d8e3256dd5040f34"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "bc629c2c28c7634f3ffc4b4bc48f82f102e6800f77499b6f21de3017b262665a",
+          "rgbaSHA256": "74f7021612447bf3e4b5ed0a807d077b283338fc093725c1dd41ecce982909f5"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 243,
+          "triangles": 290622,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "f2610d03e55a221dcc71758450ec20dba05981913f398304078bbcc2c4bdf64e",
+          "rgbaSHA256": "286f292e9fd7b6cf335a82e29f65dd8dfec2a3ee364d8e90b0e9086e8322e474"
+        },
+        "towerBlack": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "02a9f18de089edbbf482728276945148ae06c17319d04183768944835f466495",
+          "rgbaSHA256": "503d70f52381ac47fbb2300797c36b0466f22a6c07f5f6880b2e40ab5119fdd2"
+        },
+        "towerWhite": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 sun cast",
+              "triangles": 24,
+              "visible": true,
+              "registeredGeometry": "c0440cd8-0885-4460-9913-4ae8649d89b3",
+              "material": "c248fdb5-acc4-48d4-a6c0-787c5d4f8c4f"
+            }
+          ],
+          "calls": 242,
+          "triangles": 290598,
+          "queueSHA256": "8e4559b73729840bde844f528ebd0e705845ef09885fdad93feecc2e99b9dde8",
+          "pngSHA256": "6116d5d9c13657a22a57899dda708e3826d50e25f780b8bce8ff58b5ed80ba54",
+          "rgbaSHA256": "9428eda81f2441798cc5810b2568854bb8ebe22985aa4aafb2e875ef4c97fd3b"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "frames": [
+      {
+        "opaqueTower": 238,
+        "partiallyCoveredTower": 41,
+        "changedOnTower": 0,
+        "changedShadowRGB": 65
+      },
+      {
+        "opaqueTower": 537,
+        "partiallyCoveredTower": 51,
+        "changedOnTower": 0,
+        "changedShadowRGB": 182
+      }
+    ],
+    "horizontalSeparationM": 41.25529427225448
+  }
+}

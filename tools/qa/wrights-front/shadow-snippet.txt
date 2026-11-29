@@ -1,0 +1,35 @@
+  (window as any).__victoriaReady=()=>({profile:useVictoria,state:wright?.state,vacancy:buildings?.victoriaVacancyReady,active:ui.mode,site:SITES[activeSite]?.id,
+    interested:(world as any).rollingCanopyOwner([-22784.49,32850.21,-22781.11,32853.61])?.key,
+    stock:world.visualGroundHeight(-22782.80035,32851.90754),x:f.x,z:f.z,eye:camera.position.toArray()});
+  (window as any).__victoriaFrame=()=>{
+   const root=wright?.object;
+   if(ui.mode!=='flight'||!root||root.parent!==scene)throw Error('actual tower not in ordinary flight');
+   const mask=new THREE.MeshBasicMaterial({color:0xff00ff,toneMapped:false});const green=new THREE.MeshBasicMaterial({color:0x00ff00,toneMapped:false}),native=renderer.renderBufferDirect,frames:any={};
+   const cast=scene.getObjectByName('Wrights Front Range · sun cast');
+   if(!(cast instanceof THREE.Mesh)||!cast.visible)throw Error('cast not visible');
+   const ch:readonly THREE.Object3D[]=[cast];
+   const tower=root.children.slice(0,2),black=new THREE.MeshBasicMaterial({color:0,toneMapped:false});
+   const white=new THREE.MeshBasicMaterial({color:0xffffff,toneMapped:false});
+   const draw=(key:string,mode:string)=>{
+    const queue:string[]=[],actual:any[]=[];
+    renderer.renderBufferDirect=function(...a){const [cam,sc,g,m,o]=a;
+     if(cam!==camera||sc!==scene)throw Error('guard against alternate scene');queue.push(o.uuid+':'+m.uuid+':'+g.uuid);
+     if(ch.includes(o)){
+      if((o as THREE.Mesh).geometry!==g||(o as THREE.Mesh).material!==m)throw Error('unexpected real owner');actual.push({name:o.name,triangles:(g.index?.count??g.attributes.position.count)/3,visible:o.visible,registeredGeometry:g.uuid,material:m.uuid});
+      if(mode==='stock'||mode==='towerBlack'||mode==='towerWhite')return;if(mode==='mask')a[3]=mask;if(mode==='green')a[3]=green;
+     }
+     if(tower.includes(o)&&mode==='towerBlack')a[3]=black;
+     if(tower.includes(o)&&mode==='towerWhite')a[3]=white;
+     return native.apply(this,a);
+    };
+    try{renderer.render(scene,camera);frames[key]={image:renderer.domElement.toDataURL('image/png'),queue,actual,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}finally{renderer.renderBufferDirect=native;}
+   };
+   const pa=cast.geometry.getAttribute('position'),point=new THREE.Vector3();
+   const hull=Array.from({length:pa.count},(_,i)=>{
+    point.fromBufferAttribute(pa,i).applyMatrix4(cast.matrixWorld).project(camera);
+    return [(point.x+1)*.5*renderer.domElement.width,(1-point.y)*.5*renderer.domElement.height,point.z];
+   });
+   try{draw('ordinary','ordinary');draw('stock','stock');draw('mask','mask');draw('green','green');draw('restore','ordinary');draw('towerBlack','towerBlack');draw('towerWhite','towerWhite');}
+   finally{renderer.renderBufferDirect=native;mask.dispose();green.dispose();black.dispose();white.dispose();}
+   return {pose:{site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,eye:camera.position.toArray(),viewMatrix:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),size:[renderer.domElement.width,renderer.domElement.height]},base:wright?.state,hull,frames};
+  };
