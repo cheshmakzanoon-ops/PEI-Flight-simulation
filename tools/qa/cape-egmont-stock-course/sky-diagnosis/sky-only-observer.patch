@@ -1,0 +1,378 @@
+--- a/app/src/render/egmont-witness.ts
++++ b/app/src/render/egmont-witness.ts
+@@ -4,13 +4,13 @@
+ 
+ type Obj=T.Mesh<T.BufferGeometry,T.Material>;
+ type Pilot=Readonly<{x:number;y:number;z:number;time:number;heading:number;status:string}>;
+-type BaseWorld={byId:Map<string,{lod:number;fine?:Obj;seams?:string;coarse:Obj}>,woodOldOcean?:Obj;surface:(x:number,z:number)=>unknown};
++type BaseWorld={byId:Map<string,{lod:number;fine?:Obj;seams?:string;coarse:Obj}>,woodOldOcean?:Obj;sky?:Obj;shoreFaces?:Obj[];surface:(x:number,z:number)=>unknown};
+ type LiveBuildings={meshes:Map<string,Obj>;sourceAtlasSha256?:string};
+ type A=T.BufferAttribute|T.InterleavedBufferAttribute;
+ type Lease={o:Obj;m:T.ShaderMaterial;g:T.BufferGeometry;attrs:readonly {name:string;a:T.BufferAttribute;array:T.BufferAttribute['array'];version:number}[];
+  world:number[];key:number;digests:Record<string,string>;pinnedText:[string,string]; materialVersion:number};
+ type Row=[string,number,number,string,number,number];
+-type Arm={key:string;png:string;queue:Row[];calls:number;triangles:number};
++type Arm={key:string;png:string;queue:Row[];calls:number;triangles:number;clear?:{before:number[];during:number[];logical:number[];alpha:number;after:number[]}};
+ type Report={route:string;mode:string;view:number;t:number;x:number;y:number;z:number;distance:number;resident:boolean;ready:boolean;frames:number;error?:string};
+ 
+ const names=['position','normal','uv','color','topFlag','facadeStyle'] as const;
+@@ -22,7 +22,70 @@
+ const snap=new Array<unknown>();
+ const stringHash=(s:string)=>hash(new TextEncoder().encode(s));
+ let state:Report|undefined,firstLease:Lease|undefined,pending:Obj|undefined,error:string|undefined;
++
+ let beginTimestamp=0,sawTrusted=false;
++type ShoreWitness={o:Obj;g:T.BufferGeometry;m:T.ShaderMaterial;p:T.BufferAttribute;uv:T.BufferAttribute;pa:T.BufferAttribute['array'];ua:T.BufferAttribute['array'];v:string;f:string;};
++
++let shoreline:ShoreWitness|undefined,shoreWarming=false;
++type SkyWitness={obj:Obj;m:T.ShaderMaterial;g:T.BufferGeometry;v:string;f:string;version:number;before:typeof T.Object3D.prototype.onBeforeRender;
++ profile:'standardAerial'|'original';sources:readonly string[];
++ texture:T.Texture;source:T.Texture['source'];texVersion:number;sourceVersion:number;image:unknown};
++let liveSky:SkyWitness|undefined,skyWarming=false;
++const signedSkySources={"original":["f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a","53d93c6dab57a30eb3f4b5c5f43091713af41eaab73ce05d009cf82e6643b293","a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496","0310018adbfc058c02372e855ed5b5e36b6aaa7b56aebd268b9cce89a1a0ee4b"],"standardAerial":["f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a","8135647a5a8cc183683f2a217b78bb0419fe2a4ada60967035655ddcf9e06750","a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496","0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"]} as const;
++const activeSky=(q:SkyWitness|undefined,s:T.Scene)=>!!q&&q.obj.parent===s&&q.obj.visible&&q.obj.renderOrder===-10&&s.background===null&&
++ q.obj.geometry===q.g&&q.obj.material===q.m&&q.obj.onBeforeRender===q.before&&q.m.version===q.version&&q.m.vertexShader===q.v&&
++ q.m.fragmentShader===q.f&&!q.m.depthTest&&!q.m.depthWrite&&q.m.colorWrite&&!q.m.transparent&&q.m.uniforms.skyDiagnostic?.value===0&&
++ q.m.uniforms.skyMap?.value===q.texture&&q.texture.source===q.source&&q.texture.version===q.texVersion&&
++ q.source.version===q.sourceVersion&&q.texture.image===q.image&&
++ (q.profile==='standardAerial'?q.m.uniforms.atmosphericLabGain?.value===1:!('atmosphericLabGain'in q.m.uniforms));
++function warmSky(w:BaseWorld,s:T.Scene){
++ const obj=w.sky;if(!obj||skyWarming||liveSky||error||!shoreline)return;
++ if(!(obj.material instanceof T.ShaderMaterial)){error='not the literal World sky material';return;}
++ const m=obj.material,g=obj.geometry,shore=shoreline;
++ const f=m.fragmentShader,v=m.vertexShader,version=m.version,before=obj.onBeforeRender,texture=m.uniforms.skyMap?.value;
++ // Use actual game aerial activation; do not grant admission by toggling it.
++ if('atmosphericLabGain'in m.uniforms&&m.uniforms.atmosphericLabGain.value!==1)return;
++ if(!(texture instanceof T.Texture)){error='missing old sky texture';return;}
++ const source=texture.source,texVersion=texture.version,sourceVersion=source.version,image=texture.image;
++ skyWarming=true;
++ void Promise.all([v,f,shore.v,shore.f].map(stringHash)).then(sources=>{
++  const profile=same(sources,signedSkySources.standardAerial)?'standardAerial':
++   same(sources,signedSkySources.original)?'original':undefined;
++  if(!profile||!g.index||g.index.count!==6||g.getAttribute('position').count!==4)throw Error('unknown official World sky/curtain shader profile');
++  const lease:SkyWitness={obj,m,g,f,v,version,before,profile,sources,texture,source,texVersion,sourceVersion,image};
++  if(!activeSky(lease,s))throw Error('original sky changed while hashing');
++  liveSky=lease;
++ }).catch(e=>{error=String(e);});
++}
++
++const coastPin={P:'61e1c8c199c7b9f86d7567f9218f98df3087c5f6db13d478fb211e87171099c2',UV:'f425da7ef27d7153f0bf7320f395b12402104c38ecab25e3c763ff836e7fbd60',vertices:2976} as const;
++const noPanels=(g:T.BufferGeometry)=>g.index===null&&!g.indirect&&!g.groups.length&&!Object.keys(g.morphAttributes).length&&g.drawRange.start===0&&g.drawRange.count===Infinity;
++const validShore=(q:ShoreWitness,s:T.Scene)=>q.o.parent===s&&q.o.geometry===q.g&&q.o.material===q.m&&q.o.name==='shore-to-sea surface'&&
++ q.o.position.lengthSq()===0&&q.o.quaternion.x===0&&q.o.quaternion.y===0&&q.o.quaternion.z===0&&q.o.quaternion.w===1&&
++ q.o.scale.x===1&&q.o.scale.y===1&&q.o.scale.z===1&&q.o.layers.mask===1&&q.g.getAttribute('position')===q.p&&q.g.getAttribute('uv')===q.uv&&
++ q.p.array===q.pa&&q.uv.array===q.ua&&q.p.version===0&&q.uv.version===0&&q.p.count===coastPin.vertices&&q.uv.count===coastPin.vertices&&
++ q.p.itemSize===3&&q.uv.itemSize===2&&!q.p.normalized&&!q.uv.normalized&&noPanels(q.g)&&q.m.vertexShader===q.v&&q.m.fragmentShader===q.f&&
++ q.m.side===T.DoubleSide&&q.m.depthWrite&&q.m.depthTest&&q.m.colorWrite&&q.m.depthFunc===T.LessEqualDepth&&!q.m.transparent&&q.m.opacity===1;
++function warmShore(w:BaseWorld,s:T.Scene){
++ if(shoreWarming||shoreline||error)return;
++ shoreWarming=true;
++ void (async()=>{
++  const rows=(w.shoreFaces??[]).filter(x=>x.geometry.getAttribute('position')?.count===coastPin.vertices);
++  for(const o of rows){
++   const [g,m]=[o.geometry,o.material],p=g.getAttribute('position'),uv=g.getAttribute('uv');
++   if(!(m instanceof T.ShaderMaterial)||!(p instanceof T.BufferAttribute)||!(uv instanceof T.BufferAttribute)||
++      !(p.array instanceof Float32Array)||!(uv.array instanceof Float32Array))continue;
++   const x:ShoreWitness={o,g,m,p,uv,pa:p.array,ua:uv.array,v:m.vertexShader,f:m.fragmentShader};
++   if(!validShore(x,s))continue;
++   const [pp,uu]=await Promise.all([hash(getBytes(p)),hash(getBytes(uv))]);
++   if(pp!==coastPin.P||uu!==coastPin.UV)continue;
++   if(!validShore(x,s)||shoreline)throw Error('unstable duplicate Egmont shore role');
++   shoreline=x;
++  }
++  if(!shoreline)throw Error('no exact old Egmont shore footprint');
++ })().catch(e=>{error=String(e);});
++}
++
+ const markers=new WeakMap<T.Material,Map<string,T.Material>>();
+ const programID=new WeakMap<object,number>(),vaoID=new WeakMap<object,number>();
+ const id=(map:WeakMap<object,number>,obj:object|null,slot:'P'|'E')=>{
+@@ -93,7 +156,7 @@
+ function variant(m:T.Material,k:number,a:boolean){
+  let by=markers.get(m);if(!by){by=new Map;markers.set(m,by);}
+  const key=k+':'+a,have=by.get(key);if(have)return have;
+- const shade='gl_FragColor.rgb='+channel(k,a)+';';
++ const shade='gl_FragColor.rgb='+channel(k===6?5:k,a)+';';
+  let r:T.Material;
+  if(m instanceof T.ShaderMaterial){
+   const s=new T.ShaderMaterial().copy(Object.create(m,{uniforms:{value:{}}}) as T.ShaderMaterial);
+@@ -116,7 +179,7 @@
+   r.onBeforeCompile=(shader,renderer)=>{m.onBeforeCompile(shader,renderer);shader.fragmentShader=writeRGB(shader.fragmentShader,shade);};
+   r.customProgramCacheKey=()=>m.customProgramCacheKey()+'|cape-egmont-control:'+key;
+  }
+- if(!m.depthWrite||!m.depthTest||m.transparent||m.opacity!==1||!m.colorWrite||
++ if((k!==6&&(!m.depthWrite||!m.depthTest))||(k===6&&(m.depthWrite||m.depthTest))||m.transparent||m.opacity!==1||!m.colorWrite||
+     r.side!==m.side||r.depthFunc!==m.depthFunc||r.depthWrite!==m.depthWrite||r.depthTest!==m.depthTest)
+   throw Error('non-opaque role source');
+  by.set(key,r);return r;
+@@ -135,9 +198,9 @@
+   if(route!==lock.id||location.search!=='?departure='+lock.id)return false;
+   const b=building as LiveBuildings|undefined,w=w0 as BaseWorld,
+    o=b?.meshes.get(lock.stock),q=firstLease,ref=q?lock.world[q.key]:undefined,d0=ref?.origin??lock.world[0].origin,
+-   distance=Math.hypot(f.x-d0[0],f.z-d0[1]),n=snap.length,ready=!!q&&stable(q,s,o)&&!error;
++   distance=Math.hypot(f.x-d0[0],f.z-d0[1]),n=snap.length,ready=!!q&&stable(q,s,o)&&!!shoreline&&validShore(shoreline,s)&&activeSky(liveSky,s)&&!error;
+   state={route,mode,view,t:f.time,x:f.x,y:f.y,z:f.z,distance,resident:!!o,ready,frames:n,error};
+-  if(mode==='dispatch'&&o&&b&&f.time===0)warm(o,s,b);
++  if(mode==='dispatch'&&o&&b&&f.time===0){warm(o,s,b);warmShore(w,s);warmSky(w,s);}
+   if(mode!=='flight'||n>=lock.windows.length||error)return false;
+   const [lo,hi]=lock.windows[n];if(distance<lo)return false;
+   if(distance>=hi||!ready||!ref||!q||!sawTrusted||view!==0||f.status!=='flying'){
+@@ -146,13 +209,19 @@
+   let ordinary=false;
+   const oldRender=r.renderBufferDirect;
+   try{
++   const sky=liveSky?.obj,shore=shoreline;
++   if(!shore||!validShore(shore,s)||!liveSky||!sky||sky!==w.sky||!activeSky(liveSky,s)||
++      sky.geometry.getAttribute('position').count!==4||sky.geometry.index?.count!==6)
++    throw Error('unknown original sky or scene background path');
++   const skyLease=liveSky,oldClear=r.getClearColor(new T.Color()).clone(),oldAlpha=r.getClearAlpha();
+    const gl=r.getContext();
+    if(!(gl instanceof WebGL2RenderingContext)||r.getRenderTarget()||gl.isContextLost()||r.xr.isPresenting||
+     !r.capabilities.logarithmicDepthBuffer||r.capabilities.reversedDepthBuffer||!r.autoClear||!r.autoClearColor||!r.autoClearDepth||
+     !r.sortObjects||r.getScissorTest()||r.shadowMap.enabled||r.localClippingEnabled||r.clippingPlanes.length||s.overrideMaterial||
+     gl.getParameter(gl.SAMPLES)!==4||!gl.getContextAttributes()?.depth||!gl.getContextAttributes()?.antialias||
+     c.fov!==53||c.aspect!==1080/700||c.near!==.08||c.far!==350000||c.zoom!==1||c.parent||c.layers.mask!==1||
+-    c.reversedDepth||c.view||c.filmOffset!==0||r.getPixelRatio()!==1||r.domElement.width!==lock.size[0]||r.domElement.height!==lock.size[1])
++    c.reversedDepth||c.view||c.filmOffset!==0||r.getPixelRatio()!==1||window.devicePixelRatio!==1||innerWidth!==1080||innerHeight!==700||
++    gl.drawingBufferWidth!==1080||gl.drawingBufferHeight!==700||r.domElement.width!==lock.size[0]||r.domElement.height!==lock.size[1])
+     throw Error('invalid actual original raster profile');
+    const land=w.byId.get('4-13'),lm=land?.fine,water=w.woodOldOcean,hull=aircraft.children[0];
+    if(!land||land.lod!==112||!land.seams?.startsWith('112:')||land.coarse.visible||!lm||
+@@ -162,25 +231,32 @@
+     hull.geometry.getAttribute('position').count!==lock.EgmBody||hull.geometry.index?.count!==lock.EgmE)
+     throw Error('missing authentic original support or airframe');
+    const roles=new Map<T.Object3D,{role:string;material:T.Material;geo:T.BufferGeometry;count:number}>();
+-   for(const [obj,role] of [[q.o,'owner'],[lm,'land'],[water,'water'],[hull,'hull']] as const)
++   for(const [obj,role] of [[q.o,'owner'],[lm,'land'],[water,'water'],[hull,'hull'],[sky,'sky'],[shore.o,'curtain']] as const)
+     roles.set(obj,{role,material:obj.material,geo:obj.geometry,count:0});
++   if(water.material.uniforms.skyMap?.value!==skyLease.texture||shore.m.uniforms.skyMap?.value!==skyLease.texture)
++    throw Error('original World sky/ocean/curtain must keep the same source texture');
+    const terrainGeo=lm.geometry,groundP=terrainGeo.getAttribute('position'),
+     landPose=lm.position.toArray(),seams=land.seams,view=matrix(c.matrixWorldInverse),P=matrix(c.projectionMatrix);
+    const landSeal=Promise.all([hash(coreP(terrainGeo)),hash(getBytes(groundP)),
+     hash(getBytes(terrainGeo.getAttribute('normal'))),hash(getBytes(terrainGeo.getAttribute('uv'))),hash(getBytes(terrainGeo.index!))]).then(
+     ([coreP,fullP,N,UV,E])=>({coreP,fullP,N,UV,E,world:landPose,seams,
+      match:coreP===ref.land.coreP&&N===ref.land.attributes.normal&&UV===ref.land.attributes.uv&&E===ref.land.E&&same(landPose,ref.land.world)}));
+-   const shot=(key:string,kind:0|1|2=0,a=true):Arm=>{
++   const shot=(key:string,kind:0|1|2|3|4|5=0,a=true):Arm=>{
+     const queue:Row[]=[];
++    let clear:Arm['clear'];
++    const rawClear=()=>Array.from(gl.getParameter(gl.COLOR_CLEAR_VALUE) as Float32Array);
+     for(const role of roles.values())role.count=0;
+     const ptr:typeof r.renderBufferDirect=(...args)=>{
+      const [cam,sc,g,mat,obj,group]=args,role=roles.get(obj);
+-     if(cam!==c||sc!==s||r.getRenderTarget()||r.renderBufferDirect!==ptr)throw Error('foreign rendering path');
++     if(clear&&clear.during.length===0)clear.during=rawClear();
++     if(cam!==c||sc!==s||r.getRenderTarget()||r.renderBufferDirect!==ptr||gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null)throw Error('foreign rendering path');
+      if(role){
+       if(mat!==role.material||g!==role.geo||group)throw Error('foreign old native draw arguments for '+role.role);
+       role.count++;
+       if(kind===1&&role.role==='owner')args[3]=variant(mat,0,a);
+-      if(kind===2&&role.role!=='owner')args[3]=variant(mat,role.role==='water'?1:role.role==='land'?2:3,a);
++      if(kind===2&&(role.role==='water'||role.role==='land'||role.role==='hull'))args[3]=variant(mat,role.role==='water'?1:role.role==='land'?2:3,a);
++      if(kind===3&&role.role==='sky')args[3]=variant(mat,6,a);
++      if(kind===4&&role.role==='curtain')args[3]=variant(mat,5,a);
+      }
+      oldRender.apply(r,args);
+      const program=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null,vao=gl.getParameter(gl.VERTEX_ARRAY_BINDING) as WebGLVertexArrayObject|null;
+@@ -188,21 +264,34 @@
+      queue.push([role?.role??'',obj.id,g.id,mat.uuid,id(programID,program,'P'),id(vaoID,vao,'E')]);
+     };
+     r.renderBufferDirect=ptr;
+-    try{draw();}finally{
++    try{
++     if(kind===5){
++      const before=rawClear(),color=a?new T.Color(1,0,1):new T.Color(0,1,0);
++      r.setClearColor(color,oldAlpha);
++      clear={before,during:[],logical:r.getClearColor(new T.Color()).toArray(),alpha:r.getClearAlpha(),after:[]};
++     }
++     draw();
++    }finally{
++     if(clear){r.setClearColor(oldClear,oldAlpha);clear.after=rawClear();}
+      if(r.renderBufferDirect!==ptr)throw Error('native pointer stolen');
+      r.renderBufferDirect=oldRender;
+     }
+     if([...roles.values()].some(z=>z.count!==1)||gl.getError()!==gl.NO_ERROR||
++     !validShore(shore,s)||!activeSky(skyLease,s)||!r.getClearColor(new T.Color()).equals(oldClear)||r.getClearAlpha()!==oldAlpha||
+      !same(view,c.matrixWorldInverse.elements)||!same(P,c.projectionMatrix.elements)||!stable(q,s,b?.meshes.get(lock.stock))||
+      terrainGeo!==lm.geometry||groundP!==terrainGeo.getAttribute('position')||gl.isContextLost())
+      throw Error('native draw or camera/owner changed in '+key);
+-    return {key,png:r.domElement.toDataURL('image/png'),queue,calls:r.info.render.calls,triangles:r.info.render.triangles};
++    return {key,png:r.domElement.toDataURL('image/png'),queue,calls:r.info.render.calls,triangles:r.info.render.triangles,clear};
+    };
+    const original=shot('old');ordinary=true;
+    const all=[original,shot('off'),shot('subject-A',1,true),shot('subject-B',1,false),
+-    shot('control-A',2,true),shot('control-B',2,false),shot('restore')];
++    shot('control-A',2,true),shot('control-B',2,false),shot('sky-A',3,true),shot('sky-B',3,false),
++    shot('curtain-A',4,true),shot('curtain-B',4,false),shot('clear-A',5,true),shot('clear-B',5,false),shot('restore')];
+    snap.push({route,mode,view:c.position.toArray(),distance,flight:{...f},surface:w.surface(f.x,f.z),
+-    key:q.key,attr:q.digests,world:q.world,viewMatrix:view,projection:P,landSeal,arms:all});
++    key:q.key,attr:q.digests,world:q.world,viewMatrix:view,projection:P,landSeal,arms:all,
++    skyRole:{vertices:4,index:6,clearAlpha:oldAlpha,clearColor:oldClear.toArray(),sceneBackground:null,
++     sampleCount:gl.getParameter(gl.SAMPLES),colorClearValue:Array.from(gl.getParameter(gl.COLOR_CLEAR_VALUE)),depthClearValue:gl.getParameter(gl.DEPTH_CLEAR_VALUE),
++     curtain:coastPin,profile:skyLease.profile,source:skyLease.sources}});
+    return true;
+   }catch(e){
+    error=String(e);state.error=error;
+--- a/qa/capture.py
++++ b/qa/capture.py
+@@ -10,7 +10,7 @@
+ HERE=Path(__file__).resolve().parent
+ SITE='cape-egmont-coastal-pass'
+ WINDOWS=[(420,426.5),(535,541.5),(820,826.5)]
+-ROSTER=['old','off','subject-A','subject-B','control-A','control-B','restore']
++ROSTER=['old','off','subject-A','subject-B','control-A','control-B','sky-A','sky-B','curtain-A','curtain-B','clear-A','clear-B','restore']
+ H=lambda b:hashlib.sha256(b).hexdigest()
+ CONFIG=[json.loads((HERE/n).read_bytes()) for n in ('cpu-normal.json','cpu-alternate.json')]
+ W,HGT=1080,700
+@@ -71,12 +71,14 @@
+ def scope(arms,f):
+     O=arms[0]['queue']
+     assert all(x['calls']==arms[0]['calls'] and x['triangles']==arms[0]['triangles'] and len(x['queue'])==len(O) for x in arms)
+-    required={'owner','land','water','hull'}
++    required={'owner','land','water','hull','sky','curtain'}
+     assert {k for k in required if len([i for i in O if i[0]==k])==1}==required
+     for entry,x in enumerate(arms):
+         for curr,old in zip(x['queue'],O):
+             assert curr[:4]==old[:4]
+-            authored=old[0]=='owner' if entry in (2,3) else old[0] in required-{'owner'} if entry in (4,5) else False
++            arm=x['key']
++            authored=(old[0]=='owner' and arm.startswith('subject-') or old[0] in {'land','water','hull'} and arm.startswith('control-') or
++                      old[0]=='sky' and arm.startswith('sky-') or old[0]=='curtain' and arm.startswith('curtain-'))
+             if authored:assert curr[4]>=0 and curr[4]!=old[4] and curr[5]>=0
+             else:assert curr==old
+     return {'matched':True,'ownerAndControls':{k:next(r[1:] for r in O if r[0]==k)for k in sorted(required)},'draws':arms[0]['calls'],'tris':arms[0]['triangles'],'queue':H(json.dumps(O,separators=(',',':')).encode())}
+@@ -90,6 +92,25 @@
+     mark=((a!=original).any(2)|(b!=original).any(2))
+     assert not (mark&~rgb).any(),'noncausal overlay'
+     return codes,rgb
++def screen(im):
++ a,b,o=[im[n] for n in ['control-A','control-B','old']]
++ def pure(rgb):
++  r=np.array(rgb,dtype=np.uint8)
++  return (a[:,:,:3]==r).all(2)&(b[:,:,:3]==255-r).all(2)&(o[:,:,3]==255)
++ w,l,h=[pure(c) for c in [(255,0,0),(0,255,0),(255,255,0)]]
++ stable=(o[:,:,:3]==[201,210,216]).all(2)&(np.abs(a[:,:,:3].astype('i')-b[:,:,:3]).max(2)<=2)&(o[:,:,3]==255)&~h
++ selected=[];columns=[]
++ # One bottommost land→water bracket per x, no crop or pixel-position retuning.
++ # If the bottommost land is below all pure water, that column has no near transition of this order.
++ for x in range(W):
++  ys=np.flatnonzero(l[:,x]);ws=np.flatnonzero(w[:,x])
++  if not len(ys) or not len(ws) or ys[-1]>=ws[-1]:continue
++  y=int(ys[-1]);z=int(ws[np.searchsorted(ws,y,side='right')])
++  columns.append((x,y,z))
++  selected.extend((x,int(r)+y+1) for r in np.flatnonzero(stable[y+1:z,x]))
++ return dict(pureWater=int(w.sum()),pureGround=int(l.sum()),pureHull=int(h.sum()),allUnchangedSkyColored=int(stable.sum()),
++             evaluatedColumns=len(columns),rows=selected,firstLastColumn=[columns[0][0],columns[-1][0]] if columns else [])
++
+ def frame(fid,f,out,report):
+     arms=f.pop('arms');raw,assets=unpack(arms,fid,out);f['raw']=assets
+     report['frames'].append(f)
+@@ -98,16 +119,58 @@
+     assert f['flight']['status']=='flying' and f['flight']['time']>0
+     assert f['surface']['land']==(fid==2) and not f['surface']['runway']
+     c=CONFIG[f['key']];fold=f['landSeal']
+-    assert fold['match'] and fold['seams'].startswith('112:') and f['attr']==c['owners']['whole'] and f['world']==c['owners']['objectWorld']
++    assert fold['match'] and fold['fullP']=='010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d' and fold['seams']=='112:112,56,112,112' and f['attr']==c['owners']['whole'] and f['world']==c['owners']['objectWorld']
+     assert len({assets[k]['png']for k in ('old','off','restore')})==1
+-    assert np.array_equal(raw[0],raw[1]) and np.array_equal(raw[0],raw[6])
++    assert np.array_equal(raw[0],raw[1]) and np.array_equal(raw[0],raw[-1])
+     assert np.array_equal(raw[:,:,:,3],np.broadcast_to(raw[0,:,:,3],raw[:,:,:,3].shape))
+     f['scope']=scope(arms,f)
++    # Preserve and publish actual full sorted sequences for independent auditing.
++    f['queues']={x['key']:x['queue'] for x in arms}
++    assert f['skyRole']['sampleCount']==4 and f['skyRole']['sceneBackground'] is None and f['skyRole']['depthClearValue']==1
++    profiles={'original': ['f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a', '53d93c6dab57a30eb3f4b5c5f43091713af41eaab73ce05d009cf82e6643b293', 'a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496', '0310018adbfc058c02372e855ed5b5e36b6aaa7b56aebd268b9cce89a1a0ee4b'], 'standardAerial': ['f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a', '8135647a5a8cc183683f2a217b78bb0419fe2a4ada60967035655ddcf9e06750', 'a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496', '0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66']}
++    assert f['skyRole']['source']==profiles[f['skyRole']['profile']]
++    assert len(f['skyRole']['source'])==4
++    skyA,skyB,bankA,bankB,clearA,clearB=raw[6:12]
++    for a,b in [(skyA,skyB),(bankA,bankB)]:
++        d=a[:,:,:3].astype('i2')-b[:,:,:3].astype('i2')
++        # All palette changes must be separable in this opposed role even
++        # if there are legitimate 4x mixtures with untouched draws.
++        assert not ((d[:,:,0]<0)|(d[:,:,1]>0)|(d[:,:,2]<0)).any()
++    assert np.array_equal(clearA,raw[0]) and np.array_equal(clearB,raw[0]),'clear/background remains visibly involved'
++    for label,a,b in [('sky',skyA,skyB),('curtain',bankA,bankB)]:
++        A,B=a[:,:,:3],b[:,:,:3]
++        full=(A==[255,0,255]).all(2)&(B==[0,255,0]).all(2)
++        any_role=(A!=B).any(2)
++        f[label]={'entireReadbackFull':int(full.sum()),'entireReadbackAny':int(any_role.sum())}
++    assert f['sky']['entireReadbackFull']>=64 and f['curtain']['entireReadbackFull']>=1
++    for j,expected in [(10,[1,0,1]),(11,[0,1,0])]:
++        op=arms[j]['clear']
++        assert op['logical']==expected and op['alpha']==f['skyRole']['clearAlpha']
++        assert len(op['before'])==len(op['after'])==len(op['during'])==4 and op['before']==op['after']
++        assert op['during'][3]==op['before'][3] and np.allclose(op['during'][:3],expected,atol=1e-6,rtol=0)
++    f['clearRoleState']={arms[j]['key']:arms[j]['clear'] for j in (10,11)}
++    f['simpleClearBothByteExact']=True
+     (roles,changes),(controls,_)=decode_exact(*raw[2:4],raw[0]),decode_exact(*raw[4:6],raw[0])
+     counts=[int((roles==i).sum())for i in (1,2,3)];co=[int((controls==i).sum())for i in (1,2,3)]
+     f['counts']={'roofWallsNeighbor':counts,'oceanGroundHull':co,'roofLargest4':largest4(roles==1)}
+     assert all(i>=64 for i in co),f['counts']
+     assert not (changes&(controls!=0)).any()
++    # Fully pure original land/water/hull are physical non-overlap controls.
++    # Their mixed anti-aliased neighboring pixels are allowed and reported.
++    for a in raw[6:12]:
++        assert not ((a!=raw[0]).any(2)&(controls!=0)).any(),'causal arm changed a fully pure old land/water/hull pixel'
++    A,B=skyA[:,:,:3],skyB[:,:,:3]; BA,BB=bankA[:,:,:3],bankB[:,:,:3]
++    pure_sky=(A==[255,0,255]).all(2)&(B==[0,255,0]).all(2)
++    diff_sky=(A!=B).any(2)
++    pure_bank=(BA==[255,0,255]).all(2)&(BB==[0,255,0]).all(2)
++    diff_bank=(BA!=BB).any(2)
++    scanned=screen(dict(zip(ROSTER,raw)))
++    rows=scanned.pop('rows')
++    xi=np.array([p[0] for p in rows],dtype=int);yi=np.array([p[1] for p in rows],dtype=int)
++    f['registeredSlit']={**scanned,'pixels':rows,'n':len(rows),'pureSky':int(pure_sky[yi,xi].sum()),
++       'skyAny':int(diff_sky[yi,xi].sum()),'pureCurtain':int(pure_bank[yi,xi].sum()),
++       'curtainAny':int(diff_bank[yi,xi].sum()),'simpleClearAny':0}
++    f['registeredSlit']['causalMeaning']='Sky supported only in exact pure or partial opposed RGB runs, not an alteration authority.'
+     owner=c['owners']['roles']
+     faces=[[v['local']for v in owner['258']['faces']if v['role']==r]for r in ('roof','wall')]
+     faces.append([v['local']for v in owner['38']['faces']])
+@@ -127,7 +190,7 @@
+     parser=argparse.ArgumentParser();parser.add_argument('--port',required=True,type=int);parser.add_argument('--out',required=True,type=Path)
+     a=parser.parse_args();out=a.out;out.mkdir();final=out/'receipt.json'
+     base='http://127.0.0.1:'+str(a.port);url=base+'/?departure='+SITE
+-    result={'scope':'Original stock Egmont virtual route; native markers only','pass':False,'frames':[],'errors':[]}
++    result={'scope':'Original stock Egmont Course B same-RAF sky versus empty simple clear and curtain; no repair','pass':False,'frames':[],'errors':[]}
+     def save(): final.write_text(json.dumps(result,indent=2)+'\n')
+     selected=[]
+     try:
+@@ -141,6 +204,7 @@
+                 if r.url==base+'/world/buildings/index.json' or \
+                    r.url==base+'/world/buildings/tiles.pack' and r.request.headers.get('range')=='bytes=188124-221212':
+                     selected.append(r)
++                if r.url==base+'/world/maritime-sky.webp':selected.append(r)
+             page.on('response',tap)
+             page.goto(url,wait_until='domcontentloaded')
+             page.wait_for_function('window.__capeEgmontState?.()?.ready === true || !!window.__capeEgmontState?.()?.error',timeout=120000,polling=350)
+@@ -151,6 +215,9 @@
+                 'contentRange':r.headers.get('content-range'),'lengthHeader':r.headers.get('content-length')} for r in selected]
+             stock=CONFIG[0]['source'];i=[r for r in result['stockHTTP']if r['object'].endswith('index.json')]
+             q=[r for r in result['stockHTTP']if r['object'].endswith('tiles.pack')]
++            sky=[r for r in result['stockHTTP']if r['object'].endswith('maritime-sky.webp')]
++            assert sky and all(r['status']==200 and r['body']=='ad8b104c57f5ca62e051c674bb970e248e0fa04e264bf7ad61e5f32d2a1b7e7d'
++                and r['lengthHeader']=='214798' and r['contentRange'] is None for r in sky),sky
+             assert len(i)==2 and all(r['status']==200 and r['body']==stock['index'] and
+                 r['lengthHeader']=='56569' and r['contentRange'] is None for r in i), i
+             assert len(q)==1 and q[0]['status']==206 and q[0]['body']==stock['wire'] and q[0]['lengthHeader']=='33089'
+@@ -168,7 +235,7 @@
+                     if status['frames']>j:break
+                     if time.monotonic()>deadline:raise TimeoutError('unmet immutable aperture')
+                     time.sleep(1.)
+-                f=page.evaluate('async j=>{const f=__capeEgmontFrames[j];return {...f,landSeal:await f.landSeal};}',j)
++                f=page.evaluate('async j=>{const f=__capeEgmontFrames[j];return {...f,landSeal:await f.landSeal,skyRole:{...f.skyRole,source:await f.skyRole.source}};}',j)
+                 try:frame(j,f,out,result)
+                 except AssertionError as e:
+                     # A legitimate numeric failure must not cause retiming of
+@@ -177,6 +244,10 @@
+                 save()
+             b.close()
+         result['pass']=len(result['frames'])==3 and not result['errors']
++        if result['pass']:
++            assert len({f['skyRole']['profile'] for f in result['frames']})==1
++            result['sameSourceAllFrames']=result['frames'][0]['skyRole']['profile']
++            result['diagnosisOnly']=True
+     except Exception as e:
+         result['errors'].append(str(e));raise
+     finally:save()

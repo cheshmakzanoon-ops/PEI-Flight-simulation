@@ -91,3 +91,7 @@ documents the source, true semantics and scope. The [separate dry-ground
 intake](../../tools/qa/cape-egmont-stock-course/terrain-intake/) measures the
 still-unresolved approximately 3.3 m simulated terrain discrepancy near
 the historical light. No new values are applied to the running game.
+
+A [separate shoreline diagnostic](cape-egmont-coast-aperture/) confirms
+where the original sky shows through a small gap in two flight views.
+It does not install a repair or change the coastline.

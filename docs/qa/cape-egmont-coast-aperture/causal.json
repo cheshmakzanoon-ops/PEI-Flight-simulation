@@ -1,0 +1,603 @@
+{
+  "scope": "Only the historical native old contours and actual old pixels, plus same-source original vector support. No future change is justified.",
+  "status": "Verified diagnosis; HOLD replacement",
+  "archivedCausal": {
+    "scope": "Exact archived full native pixels and ideal CPU geometry offers, not actual sky marker/GL blend state, current coastline or closure authority.",
+    "nativeSHA256": "2b7fc776171cf11f1be9456dd08c80947e26ca48f5d3bafe750a95659dd57e4f",
+    "geometrySHA256": "e4652580dfb912a9758f6ea8b87eb81635b5b896a0c225e6102aba42bbd05e6c",
+    "viewport": [
+      1080,
+      700
+    ],
+    "sampleOffsets": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.375,
+        0.125
+      ],
+      [
+        0.875,
+        0.375
+      ],
+      [
+        0.125,
+        0.625
+      ],
+      [
+        0.625,
+        0.875
+      ],
+      [
+        0.375,
+        0.875
+      ],
+      [
+        0.875,
+        0.625
+      ],
+      [
+        0.125,
+        0.375
+      ],
+      [
+        0.625,
+        0.125
+      ]
+    ],
+    "sampleReserveUV": [
+      1.1331826809458777e-06,
+      1.513672651422713e-06
+    ],
+    "windows": [
+      {
+        "nativeWindow": 0,
+        "t": 7.8777777777777525,
+        "distance": 424.9194036692365,
+        "screen": {
+          "pureWater": 291840,
+          "pureGround": 81827,
+          "pureHull": 1695,
+          "allUnchangedSkyColored": 247,
+          "evaluatedColumns": 879,
+          "firstLastColumn": [
+            0,
+            878
+          ],
+          "count": 244
+        },
+        "nativeRolesAndRestoreExact": true,
+        "testedSourceTriangles": {
+          "N112": 242,
+          "curtain": 14
+        },
+        "counts": {
+          "centerIdealEmpty": 208,
+          "all9IdealEmpty": 131,
+          "all9ReserveEmpty": 68,
+          "all9PlusCornersReserveEmpty": 37,
+          "centerOceanRejected": 208,
+          "centerAnyGround": 244,
+          "centerGroundAllRejected": 244,
+          "centerCurtainMiss": 244,
+          "centerCrossesAtLeastOneOldCrestVertical": 244,
+          "centerCrestFrontAndAbove": 0
+        },
+        "firstCrestCounts": {
+          "24:335": 4,
+          "24:336": 19,
+          "24:339": 221
+        },
+        "hazards": {},
+        "centerRange": {
+          "oceanXZ": [
+            [
+              -71795.00104363986,
+              10714.712996648945
+            ],
+            [
+              -71776.51093130143,
+              10909.476673151032
+            ],
+            [
+              -71754.2648247406,
+              10929.571181334348
+            ]
+          ],
+          "oceanD": [
+            -0.12500577495359266,
+            0.35286414834195057,
+            1.4462484216646772
+          ],
+          "groundD": [
+            -1.4747282707830323,
+            -0.5678026233777729,
+            -0.016475063882069207
+          ],
+          "crestAbove": [
+            -3.9891372134486986,
+            -3.1548861015544123,
+            -0.9931074868201506
+          ]
+        },
+        "nineRayRanges": {
+          "oceanD": [
+            -0.501259137566052,
+            0.3586115430099994,
+            1.6092640612246782
+          ],
+          "groundD": [
+            -1.6162595125689165,
+            -0.6005560476184684,
+            0.1628298516839095
+          ],
+          "crestAbove": [
+            -4.133148011516673,
+            -3.151972247101438,
+            -0.8615124809107897
+          ]
+        },
+        "auditableRayRowsSHA256": "fecccb1f6123ad12db61d5a222769a19d639b8a6891a0eabdb4fed20cf9eb6a8"
+      },
+      {
+        "nativeWindow": 1,
+        "t": 9.988888888888857,
+        "distance": 538.8631096556715,
+        "screen": {
+          "pureWater": 75025,
+          "pureGround": 251498,
+          "pureHull": 1693,
+          "allUnchangedSkyColored": 137,
+          "evaluatedColumns": 196,
+          "firstLastColumn": [
+            0,
+            195
+          ],
+          "count": 133
+        },
+        "nativeRolesAndRestoreExact": true,
+        "testedSourceTriangles": {
+          "N112": 229,
+          "curtain": 8
+        },
+        "counts": {
+          "centerIdealEmpty": 116,
+          "all9IdealEmpty": 11,
+          "all9ReserveEmpty": 0,
+          "all9PlusCornersReserveEmpty": 0,
+          "centerOceanRejected": 117,
+          "centerAnyGround": 133,
+          "centerGroundAllRejected": 132,
+          "centerCurtainMiss": 133,
+          "centerCrossesAtLeastOneOldCrestVertical": 133,
+          "centerCrestFrontAndAbove": 0
+        },
+        "firstCrestCounts": {
+          "24:335": 87,
+          "24:336": 46
+        },
+        "hazards": {},
+        "centerRange": {
+          "oceanXZ": [
+            [
+              -71767.35189365208,
+              10714.582317463599
+            ],
+            [
+              -71757.12439370576,
+              10729.35558400636
+            ],
+            [
+              -71754.02400087968,
+              10758.045302736158
+            ]
+          ],
+          "oceanD": [
+            -0.026276705162871394,
+            0.08007178499269685,
+            0.2243731970804106
+          ],
+          "groundD": [
+            -0.26907660645329656,
+            -0.1229093195567259,
+            0.0008085006724058985
+          ],
+          "crestAbove": [
+            -1.3357410310196087,
+            -1.1113278297506923,
+            -0.9495506007021675
+          ]
+        },
+        "nineRayRanges": {
+          "oceanD": [
+            -0.12877597146137987,
+            0.08037121097180489,
+            0.32429100217473206
+          ],
+          "groundD": [
+            -0.3754921585635316,
+            -0.12169809765265427,
+            0.10071206075559758
+          ],
+          "crestAbove": [
+            -1.4141345455988699,
+            -1.110263710475138,
+            -0.8687995768522541
+          ]
+        },
+        "auditableRayRowsSHA256": "944a27bf71467d59dfe31381f8cc2797be36dd9314f03164b03b2b5cfe21df80"
+      },
+      {
+        "nativeWindow": 2,
+        "t": 15.244444444444394,
+        "distance": 822.6214500884265,
+        "screen": {
+          "pureWater": 61314,
+          "pureGround": 51190,
+          "pureHull": 1692,
+          "allUnchangedSkyColored": 4,
+          "evaluatedColumns": 0,
+          "firstLastColumn": [],
+          "count": 0
+        },
+        "nativeRolesAndRestoreExact": true,
+        "testedSourceTriangles": {
+          "N112": 0,
+          "curtain": 0
+        },
+        "counts": {},
+        "firstCrestCounts": {},
+        "hazards": {},
+        "centerRange": {
+          "oceanXZ": [],
+          "oceanD": [],
+          "groundD": [],
+          "crestAbove": []
+        },
+        "nineRayRanges": {
+          "oceanD": [],
+          "groundD": [],
+          "crestAbove": []
+        },
+        "auditableRayRowsSHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      }
+    ]
+  },
+  "actualOldFloor": {
+    "scope": "Exact signed original regular curtain Float32 lower endpoints; positive below-bottom gap means that old curtain cannot touch that ray at its actual forward x/z. Not sky opacity, current ground source or modification permission.",
+    "geometrySHA256": "e4652580dfb912a9758f6ea8b87eb81635b5b896a0c225e6102aba42bbd05e6c",
+    "causalSHA256": "1350e9f7adb428ad74ba04afc44d5e2191fd1940603f8e7e1869e7287ed51a7e",
+    "windows": [
+      {
+        "quads335,336": {
+          "centres": {
+            "samples": 23,
+            "missBelowActualBakedBase": 23,
+            "firstBankBeyondExistingPlane": 23,
+            "belowBottomMetresMinMedianMax": [
+              0.13310745761387466,
+              0.16494324049998,
+              0.229572331848658
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "nine": {
+            "samples": 207,
+            "missBelowActualBakedBase": 207,
+            "firstBankBeyondExistingPlane": 207,
+            "belowBottomMetresMinMedianMax": [
+              0.0015124517045137509,
+              0.1680573014298261,
+              0.3624956180166379
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "corners": {
+            "samples": 92,
+            "missBelowActualBakedBase": 68,
+            "firstBankBeyondExistingPlane": 92,
+            "belowBottomMetresMinMedianMax": [
+              -0.06223790472404289,
+              0.18026149869950814,
+              0.4244573665764477
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          }
+        },
+        "quad339": {
+          "centres": {
+            "samples": 221,
+            "missBelowActualBakedBase": 221,
+            "firstBankBeyondExistingPlane": 221,
+            "belowBottomMetresMinMedianMax": [
+              0.11398449656611831,
+              0.7822258988756232,
+              1.5354376324378336
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "nine": {
+            "samples": 1989,
+            "missBelowActualBakedBase": 1986,
+            "firstBankBeyondExistingPlane": 1989,
+            "belowBottomMetresMinMedianMax": [
+              -0.01875727759762924,
+              0.7857927594469913,
+              1.6761538537408995
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "corners": {
+            "samples": 884,
+            "missBelowActualBakedBase": 871,
+            "firstBankBeyondExistingPlane": 881,
+            "belowBottomMetresMinMedianMax": [
+              -0.10964175409974075,
+              0.7917937873875971,
+              1.7640445049998732
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          }
+        }
+      },
+      {
+        "quads335,336": {
+          "centres": {
+            "samples": 133,
+            "missBelowActualBakedBase": 133,
+            "firstBankBeyondExistingPlane": 133,
+            "belowBottomMetresMinMedianMax": [
+              0.08955057149589152,
+              0.2513278005444164,
+              0.4757410018133328
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "nine": {
+            "samples": 1197,
+            "missBelowActualBakedBase": 1197,
+            "firstBankBeyondExistingPlane": 1197,
+            "belowBottomMetresMinMedianMax": [
+              0.008799547645978095,
+              0.2502636812688621,
+              0.5541345163925939
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          },
+          "corners": {
+            "samples": 532,
+            "missBelowActualBakedBase": 521,
+            "firstBankBeyondExistingPlane": 532,
+            "belowBottomMetresMinMedianMax": [
+              -0.04054269567014046,
+              0.25017836696756035,
+              0.6022268221938276
+            ],
+            "actualBottomY": [
+              -0.140000001
+            ]
+          }
+        },
+        "quad339": {
+          "centres": {
+            "samples": 0
+          },
+          "nine": {
+            "samples": 0
+          },
+          "corners": {
+            "samples": 0
+          }
+        }
+      },
+      {
+        "quads335,336": {
+          "centres": {
+            "samples": 0
+          },
+          "nine": {
+            "samples": 0
+          },
+          "corners": {
+            "samples": 0
+          }
+        },
+        "quad339": {
+          "centres": {
+            "samples": 0
+          },
+          "nine": {
+            "samples": 0
+          },
+          "corners": {
+            "samples": 0
+          }
+        }
+      }
+    ]
+  },
+  "sharedOldVector": {
+    "scope": "Read-only exact original StatsCan polygon from same Cover source. Sign convention positive mapped land, negative mapped water. Not contemporaneous wet/dry or height survey. Whole finite image-pixel envelope is a conservative signed-distance inequality, not native actual samples.",
+    "vectorSHA256": "b13b932509ccb4828eba54ed2753e3ad487d10c4ac9dd54f6ff188f0edfc1510",
+    "causalSHA256": "1350e9f7adb428ad74ba04afc44d5e2191fd1940603f8e7e1869e7287ed51a7e",
+    "views": [
+      {
+        "all": {
+          "n": 244,
+          "counts": {
+            "oceanCenterVectorLand": 231,
+            "oceanCenterVectorWater": 13,
+            "terrainCenterVectorLand": 228,
+            "terrainCenterVectorWater": 16,
+            "terrainCenterOriginalDemValid": 158,
+            "oceanFullClosedPolygonVectorWetReserve075": 4,
+            "oceanFullClosedPolygonVectorDryReserve075": 224,
+            "oldIdealAll9AndWholeOceanVectorWetReserve075": 0,
+            "oldFullEngineeringReserveAndWholeOceanVectorWetReserve075": 0,
+            "all9TerrainVectorDryReserve075SameGroundY1mAndValidSignedDem": 80
+          },
+          "waterPlaneVectorSignedM": [
+            -3.0392371593621985,
+            13.486112812473568,
+            16.454336617463678
+          ],
+          "oldTerrainFirstHitVectorSignedM": [
+            -3.548384933891047,
+            12.186706962947483,
+            15.144785599891566
+          ]
+        },
+        "quads335,336": {
+          "n": 23,
+          "counts": {
+            "oceanCenterVectorLand": 10,
+            "oceanCenterVectorWater": 13,
+            "terrainCenterVectorLand": 7,
+            "terrainCenterVectorWater": 16,
+            "terrainCenterOriginalDemValid": 22,
+            "oceanFullClosedPolygonVectorWetReserve075": 4,
+            "oceanFullClosedPolygonVectorDryReserve075": 3,
+            "oldIdealAll9AndWholeOceanVectorWetReserve075": 0,
+            "oldFullEngineeringReserveAndWholeOceanVectorWetReserve075": 0
+          },
+          "waterPlaneVectorSignedM": [
+            -3.0392371593621985,
+            -0.208673934572936,
+            1.9844643190655664
+          ],
+          "oldTerrainFirstHitVectorSignedM": [
+            -3.548384933891047,
+            -0.7248020390840683,
+            1.510230338052807
+          ]
+        },
+        "quad339": {
+          "n": 221,
+          "counts": {
+            "oceanCenterVectorLand": 221,
+            "oceanCenterVectorWater": 0,
+            "terrainCenterVectorLand": 221,
+            "terrainCenterVectorWater": 0,
+            "terrainCenterOriginalDemValid": 136,
+            "oceanFullClosedPolygonVectorWetReserve075": 0,
+            "oceanFullClosedPolygonVectorDryReserve075": 221,
+            "oldIdealAll9AndWholeOceanVectorWetReserve075": 0,
+            "oldFullEngineeringReserveAndWholeOceanVectorWetReserve075": 0,
+            "all9TerrainVectorDryReserve075SameGroundY1mAndValidSignedDem": 80
+          },
+          "waterPlaneVectorSignedM": [
+            1.7368249964006375,
+            13.842162632192858,
+            16.454336617463678
+          ],
+          "oldTerrainFirstHitVectorSignedM": [
+            1.057965351009996,
+            12.439493821053166,
+            15.144785599891566
+          ]
+        }
+      },
+      {
+        "all": {
+          "n": 133,
+          "counts": {
+            "oceanCenterVectorLand": 97,
+            "oceanCenterVectorWater": 36,
+            "terrainCenterVectorLand": 90,
+            "terrainCenterVectorWater": 43,
+            "terrainCenterOriginalDemValid": 116,
+            "oceanFullClosedPolygonVectorWetReserve075": 1,
+            "oceanFullClosedPolygonVectorDryReserve075": 65,
+            "oldIdealAll9AndWholeOceanVectorWetReserve075": 0,
+            "oldFullEngineeringReserveAndWholeOceanVectorWetReserve075": 0,
+            "all9TerrainVectorDryReserve075SameGroundY1mAndValidSignedDem": 0
+          },
+          "waterPlaneVectorSignedM": [
+            -1.240083578620053,
+            1.0659367830888098,
+            2.7981385348651795
+          ],
+          "oldTerrainFirstHitVectorSignedM": [
+            -1.4405229452983301,
+            0.8598738302897477,
+            2.587851341084567
+          ]
+        },
+        "quads335,336": {
+          "n": 133,
+          "counts": {
+            "oceanCenterVectorLand": 97,
+            "oceanCenterVectorWater": 36,
+            "terrainCenterVectorLand": 90,
+            "terrainCenterVectorWater": 43,
+            "terrainCenterOriginalDemValid": 116,
+            "oceanFullClosedPolygonVectorWetReserve075": 1,
+            "oceanFullClosedPolygonVectorDryReserve075": 65,
+            "oldIdealAll9AndWholeOceanVectorWetReserve075": 0,
+            "oldFullEngineeringReserveAndWholeOceanVectorWetReserve075": 0,
+            "all9TerrainVectorDryReserve075SameGroundY1mAndValidSignedDem": 0
+          },
+          "waterPlaneVectorSignedM": [
+            -1.240083578620053,
+            1.0659367830888098,
+            2.7981385348651795
+          ],
+          "oldTerrainFirstHitVectorSignedM": [
+            -1.4405229452983301,
+            0.8598738302897477,
+            2.587851341084567
+          ]
+        },
+        "quad339": {
+          "n": 0,
+          "counts": {},
+          "waterPlaneVectorSignedM": [],
+          "oldTerrainFirstHitVectorSignedM": []
+        }
+      },
+      {
+        "all": {
+          "n": 0,
+          "counts": {},
+          "waterPlaneVectorSignedM": [],
+          "oldTerrainFirstHitVectorSignedM": []
+        },
+        "quads335,336": {
+          "n": 0,
+          "counts": {},
+          "waterPlaneVectorSignedM": [],
+          "oldTerrainFirstHitVectorSignedM": []
+        },
+        "quad339": {
+          "n": 0,
+          "counts": {},
+          "waterPlaneVectorSignedM": [],
+          "oldTerrainFirstHitVectorSignedM": []
+        }
+      }
+    ]
+  },
+  "sameOldTerrainTriangleSource": {
+    "stockReplayWorldSha256": "cb3e45fedddd45a71d28c127cb9de0418f5a056c687d5950eacc91f608b46371",
+    "actualTerrainFullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+    "actualCurtainTypedP": "61e1c8c199c7b9f86d7567f9218f98df3087c5f6db13d478fb211e87171099c2"
+  }
+}

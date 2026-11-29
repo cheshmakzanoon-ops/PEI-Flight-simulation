@@ -1,0 +1,975 @@
+{
+  "scope": "Exact original sky-only opposed marks at genuine moving Q655 Cape Egmont frames. No renderer/shader/terrain correction.",
+  "baseline": "f8249a3e3b00f672dbb62e57affeee57a63b8618",
+  "nativeFullReceiptSha256": "861e36389e691405d6909b63b9f0716070deda2cb2b31aa2b6b95f1c802c214c",
+  "sourceStageManifestSha256": "06dbe40c9e38a5279e8171385bab06d9ccb572095a518852ddf3806bf753309a",
+  "distManifestSha256": "66aa941ec7355efe3fe0724c7cd19422c6f8be4ac3683d10fda5a6d7983e768a",
+  "actualStrip": {
+    "file": "original-sky-roles.png",
+    "sha256": "cf07303d02714573903d1c780f1eb80fd808ffa642c349c57be5c73f7de99771",
+    "originalPixelRectsHalfOpen": [
+      [
+        774,
+        464,
+        878,
+        524
+      ],
+      [
+        0,
+        635,
+        104,
+        695
+      ]
+    ],
+    "columns": [
+      "true old",
+      "original sky only A",
+      "original sky only B"
+    ],
+    "rows": [
+      "420.122 m",
+      "540.063 m"
+    ],
+    "compositeScale": 1
+  },
+  "stockHTTP": [
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/maritime-sky.webp",
+      "status": 200,
+      "body": "ad8b104c57f5ca62e051c674bb970e248e0fa04e264bf7ad61e5f32d2a1b7e7d",
+      "contentRange": null,
+      "lengthHeader": "214798"
+    },
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/buildings/tiles.pack",
+      "status": 206,
+      "body": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab",
+      "contentRange": "bytes 188124-221212/3844984",
+      "lengthHeader": "33089"
+    }
+  ],
+  "trueTrustedBegin": {
+    "sawTrusted": true,
+    "beginTimestamp": 16672.60000000149
+  },
+  "standardAerialSourceAlways": "standardAerial",
+  "independent": {
+    "viewOnly": true,
+    "scope": "Independent original-pixel sky/curtain/simple-clear attribution. Does not endorse shoreline alteration or authoring based on this color.",
+    "archivedReceiptSHA256": "861e36389e691405d6909b63b9f0716070deda2cb2b31aa2b6b95f1c802c214c",
+    "geometrySHA256": "e4652580dfb912a9758f6ea8b87eb81635b5b896a0c225e6102aba42bbd05e6c",
+    "complete": true,
+    "frames": [
+      {
+        "window": 0,
+        "distance": 420.1223542518497,
+        "t": 7.788888888888864,
+        "profile": "standardAerial",
+        "draws": 340,
+        "readbacks": 13,
+        "unchangedPureLandWaterHull": [
+          78640,
+          296358,
+          1695
+        ],
+        "sameRGBAOffClearAndRestore": true,
+        "nativeCurtainSupport": {
+          "f64": {
+            "projected": 6749,
+            "markerOutside": 0
+          },
+          "f32-sequential": {
+            "projected": 6748,
+            "markerOutside": 0
+          }
+        },
+        "nativeCurtainAny": 3058,
+        "bracketCandidates": 186,
+        "pureOriginalSky": 186,
+        "anyOriginalSky": 186,
+        "anyOriginalCurtain": 0,
+        "anySimpleClear": 0
+      },
+      {
+        "window": 1,
+        "distance": 540.0626512688721,
+        "t": 10.011111111111079,
+        "profile": "standardAerial",
+        "draws": 340,
+        "readbacks": 13,
+        "unchangedPureLandWaterHull": [
+          251465,
+          74231,
+          1693
+        ],
+        "sameRGBAOffClearAndRestore": true,
+        "nativeCurtainSupport": {
+          "f64": {
+            "projected": 8217,
+            "markerOutside": 0
+          },
+          "f32-sequential": {
+            "projected": 8214,
+            "markerOutside": 0
+          }
+        },
+        "nativeCurtainAny": 1544,
+        "bracketCandidates": 88,
+        "pureOriginalSky": 88,
+        "anyOriginalSky": 88,
+        "anyOriginalCurtain": 0,
+        "anySimpleClear": 0
+      },
+      {
+        "window": 2,
+        "distance": 825.0216092335656,
+        "t": 15.288888888888838,
+        "profile": "standardAerial",
+        "draws": 339,
+        "readbacks": 13,
+        "unchangedPureLandWaterHull": [
+          49764,
+          61293,
+          1691
+        ],
+        "sameRGBAOffClearAndRestore": true,
+        "nativeCurtainSupport": {
+          "f64": {
+            "projected": 2220,
+            "markerOutside": 0
+          },
+          "f32-sequential": {
+            "projected": 2220,
+            "markerOutside": 0
+          }
+        },
+        "nativeCurtainAny": 208,
+        "bracketCandidates": 0,
+        "pureOriginalSky": 0,
+        "anyOriginalSky": 0,
+        "anyOriginalCurtain": 0,
+        "anySimpleClear": 0
+      }
+    ]
+  },
+  "raw": [
+    {
+      "distance": 420.1223542518497,
+      "view": [
+        -71999.09938422807,
+        70.8750270425802,
+        10816.047735579103
+      ],
+      "viewMatrix": [
+        -0.0005285517462393527,
+        0.10489067137620812,
+        -0.9944836186138513,
+        0,
+        -7.318364664277155e-18,
+        0.9944837575268074,
+        0.10489068602770459,
+        -0.0,
+        0.999999860316516,
+        5.544015526420375e-05,
+        -0.0005256361266475603,
+        0,
+        -10854.101474463065,
+        7480.950166320091,
+        -71603.6737173368,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "791845317386dde23ab643f061df44c4c97bb0b9ddd90699a7dd672264a390e4",
+          "rgba": "c485888e0a97c715000bbb56effa7f12d24ccda25045e3542e6384d72de49687"
+        },
+        "off": {
+          "png": "791845317386dde23ab643f061df44c4c97bb0b9ddd90699a7dd672264a390e4",
+          "rgba": "c485888e0a97c715000bbb56effa7f12d24ccda25045e3542e6384d72de49687"
+        },
+        "subject-A": {
+          "png": "5536ae19fa26eb2175afd1ad7c646faf80e4c44355351830ca72cba14a5c28fd",
+          "rgba": "4c657fd33d4898a5b1e769df7fbd8dd7a2ec242800ae43e9412255697a11ea19"
+        },
+        "subject-B": {
+          "png": "39dbd3c3d3d09e7756e914c74ff237711bc5cfdbe9f44c6b712b34925161b19c",
+          "rgba": "260b248dfcbbbc7dad3f63a91365589cff65e462f5ad86a6c782ce992025c3f2"
+        },
+        "control-A": {
+          "png": "c31d8072aa38c04465f373d9a0c0ee4053583bc2c17db4ef929a51cf9c9096f1",
+          "rgba": "76e80f1f87ce9740ee106a0a925b680fcd929ef1ec4b15fa69c2346f3892aac5"
+        },
+        "control-B": {
+          "png": "93059f530b288545d19a357a60f6b61fd65c6c44dd8d7dfaf13920abfd0a5dcb",
+          "rgba": "bf5cc0109340f0a26b6a5437aec42952d55b087d5212aac4de3084d44cc1b3ca"
+        },
+        "sky-A": {
+          "png": "fcda2463174cb838aee485858ccfd7e8cbf1ac0123cebd67a559c6e9ede6f669",
+          "rgba": "98b06941ea3bab5a25eb2de6ac120c40539992dae4831d033fa29762914370bc"
+        },
+        "sky-B": {
+          "png": "e0067e8677a3b648d7d11b27cf4a098ffd445d85f60ff9e86ccb50add3ac4c1f",
+          "rgba": "0e8dbef00d673bfe38ebc04e1672de612c19e16d9d6b9e984a64c5a0e1c463a6"
+        },
+        "curtain-A": {
+          "png": "9d4d5196649595e9b650996154647e280e61c918e5a3fee932fe706236b28741",
+          "rgba": "7a8a5bfb71173eceefd549e34ad4a4dd1d1332ca931901ccb81f8f602f507983"
+        },
+        "curtain-B": {
+          "png": "365b9e706ca2a77cebc540b755d738d02f60c5bf1ac7dbb0d29fbc345c74abb5",
+          "rgba": "1905c81f5342dde939c2bbaf9eaa9ba7b04683424c387cb22ba3c87425fa55e5"
+        },
+        "clear-A": {
+          "png": "791845317386dde23ab643f061df44c4c97bb0b9ddd90699a7dd672264a390e4",
+          "rgba": "c485888e0a97c715000bbb56effa7f12d24ccda25045e3542e6384d72de49687"
+        },
+        "clear-B": {
+          "png": "791845317386dde23ab643f061df44c4c97bb0b9ddd90699a7dd672264a390e4",
+          "rgba": "c485888e0a97c715000bbb56effa7f12d24ccda25045e3542e6384d72de49687"
+        },
+        "restore": {
+          "png": "791845317386dde23ab643f061df44c4c97bb0b9ddd90699a7dd672264a390e4",
+          "rgba": "c485888e0a97c715000bbb56effa7f12d24ccda25045e3542e6384d72de49687"
+        }
+      },
+      "skyRole": {
+        "vertices": 4,
+        "index": 6,
+        "clearAlpha": 1,
+        "clearColor": [
+          0,
+          0,
+          0
+        ],
+        "sceneBackground": null,
+        "sampleCount": 4,
+        "colorClearValue": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "depthClearValue": 1,
+        "curtain": {
+          "P": "61e1c8c199c7b9f86d7567f9218f98df3087c5f6db13d478fb211e87171099c2",
+          "UV": "f425da7ef27d7153f0bf7320f395b12402104c38ecab25e3c763ff836e7fbd60",
+          "vertices": 2976
+        },
+        "profile": "standardAerial",
+        "source": [
+          "f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a",
+          "8135647a5a8cc183683f2a217b78bb0419fe2a4ada60967035655ddcf9e06750",
+          "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+          "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+        ]
+      },
+      "clearRoleState": {
+        "clear-A": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "logical": [
+            1,
+            0,
+            1
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "clear-B": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "logical": [
+            0,
+            1,
+            0
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "curtain": [
+            263,
+            289,
+            "b1f183ce-0764-48a7-a02e-0b303e060c84",
+            7,
+            120
+          ],
+          "hull": [
+            10,
+            3,
+            "875bf640-1689-462b-8e5d-570c3c3fc674",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "ca759204-8dce-4923-bd08-2609be0400ad",
+            8,
+            179
+          ],
+          "owner": [
+            624,
+            1489,
+            "2ee27549-23a6-4075-8903-77031014ea5b",
+            68,
+            329
+          ],
+          "sky": [
+            237,
+            263,
+            "27f3b366-7396-4cd8-bc40-a0bd958fc82e",
+            1,
+            1
+          ],
+          "water": [
+            238,
+            264,
+            "bb189a51-41a8-4e3c-9fc4-934c758ddbf0",
+            6,
+            119
+          ]
+        },
+        "draws": 340,
+        "tris": 308705,
+        "queue": "5f1b47e167e1e70eaea2aa680dce98dfd48dc87b8e83177f99b41a41eae6b025"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          11,
+          477,
+          210
+        ],
+        "oceanGroundHull": [
+          296358,
+          78640,
+          1695
+        ],
+        "roofLargest4": 11
+      },
+      "sky": {
+        "entireReadbackFull": 297666,
+        "entireReadbackAny": 299020
+      },
+      "curtain": {
+        "entireReadbackFull": 2005,
+        "entireReadbackAny": 3058
+      }
+    },
+    {
+      "distance": 540.0626512688721,
+      "view": [
+        -71879.16290713227,
+        71.71431242366025,
+        10816.825513272071
+      ],
+      "viewMatrix": [
+        -0.0005285441981016561,
+        0.10488478507314562,
+        -0.994484239443336,
+        0,
+        -7.718164215381183e-18,
+        0.9944843783524111,
+        0.10488479972340144,
+        -0.0,
+        0.9999998603205054,
+        5.543625236285428e-05,
+        -0.0005256289482807976,
+        0,
+        -10854.81531690232,
+        7467.112145073656,
+        -71484.53076020067,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "f499912451a7030602cde819a6ec18208651c89b33f4ae7d4e3588ad9b84f072",
+          "rgba": "1da2c80ec8c2dc4df6c317e8e40829aa9cb884b02c8f6b22f0d5fda7244edf37"
+        },
+        "off": {
+          "png": "f499912451a7030602cde819a6ec18208651c89b33f4ae7d4e3588ad9b84f072",
+          "rgba": "1da2c80ec8c2dc4df6c317e8e40829aa9cb884b02c8f6b22f0d5fda7244edf37"
+        },
+        "subject-A": {
+          "png": "2b1dbe3fa3125ee0c20f6b01a5b8206b8f20c9a3cef61de6aabdaf7d85fa15fc",
+          "rgba": "b1d434123e0aea7621242e7e2af6d9ed1105791a24c67d028d1eb9ae0e6bb355"
+        },
+        "subject-B": {
+          "png": "b62370093f7b06b926925189729e42f5db6b211ae396b5b363bfdd54543aaaee",
+          "rgba": "ab7cdfae4bca69ad8f2b3fb5e9ec485517b0e3405d162de8fbb25eb46865f432"
+        },
+        "control-A": {
+          "png": "52832dd0d215156eb587e72cbca0db48d0d49d3d12829ad128157f61ebcfa42d",
+          "rgba": "f7fc423c13dd0e9b19acc5737f956e884879519b9bd860f5dcf3ab5b5b2e4943"
+        },
+        "control-B": {
+          "png": "14858bb8d4a155119b17aa8896bb432c864c0f18d98a079072145093f19bc8fe",
+          "rgba": "d1265a41b6c342c6ee3c18429e9a27d32f26433c8cff9cf89d5af79113f14fa0"
+        },
+        "sky-A": {
+          "png": "9023336df370db44c15570b15c6023666a2114221a690188a6b099a5b417b0bb",
+          "rgba": "9d352e47e228286960d1197b15989aba89d540caf243c17acf984cf8df1a9661"
+        },
+        "sky-B": {
+          "png": "987631a6fadcbc16ed8a64215c21d801ab27134c4e69c27c459b0ba897098995",
+          "rgba": "a55e3d1686952478c1c49af169694a953b239e0ae77d6d1e735396dcd7ad1520"
+        },
+        "curtain-A": {
+          "png": "96fe1eed8b27edf37f8e0dd45561c091cc8f4f074176f58ec5c8d3efcded673a",
+          "rgba": "19ac72ced5f920248bdb9b395fd809026d2fd5290045b0ec73c2fee825b198cb"
+        },
+        "curtain-B": {
+          "png": "8ec2fdaf2f17df7a285e4c18c84bcf2731856b51831d3c633233c7f5410fa3e8",
+          "rgba": "69268d47af85d7b7c8b9138fd84d5f6fd8aa9e95db32921f2a8a69566233fb51"
+        },
+        "clear-A": {
+          "png": "f499912451a7030602cde819a6ec18208651c89b33f4ae7d4e3588ad9b84f072",
+          "rgba": "1da2c80ec8c2dc4df6c317e8e40829aa9cb884b02c8f6b22f0d5fda7244edf37"
+        },
+        "clear-B": {
+          "png": "f499912451a7030602cde819a6ec18208651c89b33f4ae7d4e3588ad9b84f072",
+          "rgba": "1da2c80ec8c2dc4df6c317e8e40829aa9cb884b02c8f6b22f0d5fda7244edf37"
+        },
+        "restore": {
+          "png": "f499912451a7030602cde819a6ec18208651c89b33f4ae7d4e3588ad9b84f072",
+          "rgba": "1da2c80ec8c2dc4df6c317e8e40829aa9cb884b02c8f6b22f0d5fda7244edf37"
+        }
+      },
+      "skyRole": {
+        "vertices": 4,
+        "index": 6,
+        "clearAlpha": 1,
+        "clearColor": [
+          0,
+          0,
+          0
+        ],
+        "sceneBackground": null,
+        "sampleCount": 4,
+        "colorClearValue": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "depthClearValue": 1,
+        "curtain": {
+          "P": "61e1c8c199c7b9f86d7567f9218f98df3087c5f6db13d478fb211e87171099c2",
+          "UV": "f425da7ef27d7153f0bf7320f395b12402104c38ecab25e3c763ff836e7fbd60",
+          "vertices": 2976
+        },
+        "profile": "standardAerial",
+        "source": [
+          "f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a",
+          "8135647a5a8cc183683f2a217b78bb0419fe2a4ada60967035655ddcf9e06750",
+          "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+          "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+        ]
+      },
+      "clearRoleState": {
+        "clear-A": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "logical": [
+            1,
+            0,
+            1
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "clear-B": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "logical": [
+            0,
+            1,
+            0
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "curtain": [
+            263,
+            289,
+            "b1f183ce-0764-48a7-a02e-0b303e060c84",
+            7,
+            120
+          ],
+          "hull": [
+            10,
+            3,
+            "875bf640-1689-462b-8e5d-570c3c3fc674",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "ca759204-8dce-4923-bd08-2609be0400ad",
+            8,
+            179
+          ],
+          "owner": [
+            624,
+            1489,
+            "2ee27549-23a6-4075-8903-77031014ea5b",
+            68,
+            329
+          ],
+          "sky": [
+            237,
+            263,
+            "27f3b366-7396-4cd8-bc40-a0bd958fc82e",
+            1,
+            1
+          ],
+          "water": [
+            238,
+            264,
+            "bb189a51-41a8-4e3c-9fc4-934c758ddbf0",
+            6,
+            119
+          ]
+        },
+        "draws": 340,
+        "tris": 308705,
+        "queue": "5f1b47e167e1e70eaea2aa680dce98dfd48dc87b8e83177f99b41a41eae6b025"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          82,
+          1403,
+          635
+        ],
+        "oceanGroundHull": [
+          74231,
+          251465,
+          1693
+        ],
+        "roofLargest4": 82
+      },
+      "sky": {
+        "entireReadbackFull": 297584,
+        "entireReadbackAny": 298764
+      },
+      "curtain": {
+        "entireReadbackFull": 957,
+        "entireReadbackAny": 1544
+      }
+    },
+    {
+      "distance": 825.0216092335656,
+      "view": [
+        -71594.21434218412,
+        73.72716329661102,
+        10818.672722580577
+      ],
+      "viewMatrix": [
+        -0.0005288435260437368,
+        0.10486811362614612,
+        -0.994485997422296,
+        0,
+        9.825582188149886e-19,
+        0.9944861364889971,
+        0.10486812829066895,
+        -0.0,
+        0.9999998601622527,
+        5.5458830734840384e-05,
+        -0.0005259275550224831,
+        0,
+        -10856.533346478807,
+        7434.029571890386,
+        -71201.48545127815,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "off": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "subject-A": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "subject-B": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "control-A": {
+          "png": "f20af266cf98610902bbef62912ec6b5410cce4dc4132d642fbc8d72a465f5e4",
+          "rgba": "1cc2043939b1a4322d8def498a135e708d4f57a01a7be5a05fb82a389f74ff7a"
+        },
+        "control-B": {
+          "png": "99d099e4649067b3ed44b0b68871859eaeb860e614c84e0148ea4760b2e0de24",
+          "rgba": "63c02f694d581f0507ccdb8e842c6b87ea96d35679198ab9db7cde0f414f3685"
+        },
+        "sky-A": {
+          "png": "e6dfc8926ecb78422549bdabe8a0f85903682ceaa9ce894f74ca1fca8086580f",
+          "rgba": "e662a6b6971aee3eeb6100694fad17c05035b13823396b195037acefe22b778c"
+        },
+        "sky-B": {
+          "png": "7c892b89476013a703f677264770e862faed35194690ff985583da7016a40544",
+          "rgba": "65eead0962af127ab5257498073a34fbce8aa647b6d63ea844dc1bf085f0708f"
+        },
+        "curtain-A": {
+          "png": "d0a084d721d3b19575729781c366ac216b4dee7479fc4a7aa1e531c61432dead",
+          "rgba": "9d35cc575f79bff11278ce0d9528caa35066188e5c635f3d6742add30a472e1a"
+        },
+        "curtain-B": {
+          "png": "bc9f4885499d8feec2e998cc89e7054ae1bb44d9104014826bcfea6505b45066",
+          "rgba": "801d0acc170dfe8e13fbe2176436c2138125bdb3aed3caf381979894e64efc2d"
+        },
+        "clear-A": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "clear-B": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        },
+        "restore": {
+          "png": "a55b8ad03eb9c1e675b050033b8ebfe6791cce5b50727692107ecaf13ad39f9f",
+          "rgba": "3afc602b63c0bc438a6e107376a28aa43d40f7a0361bf7ff93fc6b0aa532e201"
+        }
+      },
+      "skyRole": {
+        "vertices": 4,
+        "index": 6,
+        "clearAlpha": 1,
+        "clearColor": [
+          0,
+          0,
+          0
+        ],
+        "sceneBackground": null,
+        "sampleCount": 4,
+        "colorClearValue": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "depthClearValue": 1,
+        "curtain": {
+          "P": "61e1c8c199c7b9f86d7567f9218f98df3087c5f6db13d478fb211e87171099c2",
+          "UV": "f425da7ef27d7153f0bf7320f395b12402104c38ecab25e3c763ff836e7fbd60",
+          "vertices": 2976
+        },
+        "profile": "standardAerial",
+        "source": [
+          "f65c08a3dd783f22adb0a2facbe33fd6ea52aaf36a6d2b8422b0b9fe0c83d36a",
+          "8135647a5a8cc183683f2a217b78bb0419fe2a4ada60967035655ddcf9e06750",
+          "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+          "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+        ]
+      },
+      "clearRoleState": {
+        "clear-A": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "logical": [
+            1,
+            0,
+            1
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "clear-B": {
+          "before": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "during": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "logical": [
+            0,
+            1,
+            0
+          ],
+          "alpha": 1,
+          "after": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "curtain": [
+            263,
+            289,
+            "b1f183ce-0764-48a7-a02e-0b303e060c84",
+            7,
+            120
+          ],
+          "hull": [
+            10,
+            3,
+            "875bf640-1689-462b-8e5d-570c3c3fc674",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "ca759204-8dce-4923-bd08-2609be0400ad",
+            8,
+            179
+          ],
+          "owner": [
+            624,
+            1489,
+            "2ee27549-23a6-4075-8903-77031014ea5b",
+            68,
+            329
+          ],
+          "sky": [
+            237,
+            263,
+            "27f3b366-7396-4cd8-bc40-a0bd958fc82e",
+            1,
+            1
+          ],
+          "water": [
+            238,
+            264,
+            "bb189a51-41a8-4e3c-9fc4-934c758ddbf0",
+            6,
+            119
+          ]
+        },
+        "draws": 339,
+        "tris": 318361,
+        "queue": "a518adbf00d0bfca08103ee128b5ec56fd2e0733ad6becb6ad43ae7950a603f3"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          0,
+          0,
+          0
+        ],
+        "oceanGroundHull": [
+          61293,
+          49764,
+          1691
+        ],
+        "roofLargest4": 0
+      },
+      "sky": {
+        "entireReadbackFull": 297536,
+        "entireReadbackAny": 298703
+      },
+      "curtain": {
+        "entireReadbackFull": 18,
+        "entireReadbackAny": 208
+      }
+    }
+  ]
+}
