@@ -1,7 +1,7 @@
 import {landmarkPreviewCard} from './landmark-preview-dispatch.ts';
 import { departureBriefing } from './departure-briefing.ts';
 import {dispatchStandPlan} from '../render/dispatch-stand-height.ts';
-import {PRINCE_LANDSCAPE_ROUTE,princeLandscapeState,switchPrinceLandscape,KINGS_RIDGE_ROUTE,kingsRidgeLensState,standardKingsRidgeRequested,switchStandardKingsRidgeURL,switchKingsRidgeLens,INDIAN_RIVER_ROUTE,STOCK_INDIAN_RIVER,indianRiverLensState,standardIndianRiverRequested,switchStandardIndianRiverURL,switchIndianRiverLens,BASIN_HEAD_DEPARTURE,basinHeadDispatchState,switchBasinHeadDispatchURL,SCENERY_REVIEWS,CAVENDISH_PACKAGE_FLAGS,cavendishPackageState,switchCavendishPackageURL,CAPE_TRYON_DEPARTURE,capeTryonRockState,switchCapeTryonRockURL,applyReviewSceneryURL,isDetailScenery,sceneryReviewBlock,reviewedScenery,sceneryDeparture,sceneryOptions,switchSceneryURL,type ScenicReview} from './scenery-profile.ts';
+import {PRINCE_LANDSCAPE_ROUTE,princeLandscapeState,switchPrinceLandscape,standardPrinceLandscapeRequested,switchStandardPrinceLandscapeURL,STOCK_PRINCE_LANDSCAPE,KINGS_RIDGE_ROUTE,kingsRidgeLensState,standardKingsRidgeRequested,switchStandardKingsRidgeURL,switchKingsRidgeLens,INDIAN_RIVER_ROUTE,STOCK_INDIAN_RIVER,indianRiverLensState,standardIndianRiverRequested,switchStandardIndianRiverURL,switchIndianRiverLens,BASIN_HEAD_DEPARTURE,basinHeadDispatchState,switchBasinHeadDispatchURL,SCENERY_REVIEWS,CAVENDISH_PACKAGE_FLAGS,cavendishPackageState,switchCavendishPackageURL,CAPE_TRYON_DEPARTURE,capeTryonRockState,switchCapeTryonRockURL,applyReviewSceneryURL,isDetailScenery,sceneryReviewBlock,reviewedScenery,sceneryDeparture,sceneryOptions,switchSceneryURL,type ScenicReview} from './scenery-profile.ts';
 import { equivalentAirspeed } from '../sim/aerodynamics.ts';
 import { SITES, type Site } from '../sim/places.ts';
 import { geographic, DEG } from '../sim/geo.ts';
@@ -37,6 +37,8 @@ export class UI {
   const basin=basinHeadDispatchState(this.scenerySource.search),river=indianRiverLensState(this.scenerySource.search);
   const standardRiver=standardIndianRiverRequested(this.scenerySource.search),stockRiver=new URLSearchParams(this.scenerySource.search).has(STOCK_INDIAN_RIVER);
   const ridge=kingsRidgeLensState(this.scenerySource.search),prince=princeLandscapeState(this.scenerySource.search);
+  const normalPrince=standardPrinceLandscapeRequested(this.scenerySource.search),stockPrince=new URLSearchParams(this.scenerySource.search).has(STOCK_PRINCE_LANDSCAPE);
+  const princeTitle=prince.selected?'Close landscape preview':normalPrince?'Use original ground':stockPrince?'Use measured ground':'Open landscape preview';
   const normalRidge=standardKingsRidgeRequested(this.scenerySource.search),stockRidge=new URLSearchParams(this.scenerySource.search).has('stockKingsRidge');
   const ridgeTitle=ridge.selected?'Close ridge preview':normalRidge?'Use original ground':stockRidge?'Use measured ground':'Open ridge preview';
   const selectedReviews=new Set(reviewedScenery(this.scenerySource.search));
@@ -89,16 +91,16 @@ export class UI {
   </section>
   <section class="regional-detail" id="prince-landscape-lens" hidden>
     <div><span class="eyebrow">PRINCE GRASSLAND</span><small id="prince-landscape-info">${prince.active?
-     'Checking the measured land. A flight started before it is ready keeps Standard ground.':!prince.compatible?
+     'Checking the measured land. A flight started before it is ready keeps the original ground.':stockPrince?'Original ground selected for this comparison.':!prince.compatible?
      'Unavailable with the current scenery settings.':'See the surveyed field contours. This changes local ground contact.'}</small></div>
     <button type="button" id="prince-landscape-switch" aria-describedby="prince-landscape-info"
-     ${!prince.compatible&&!prince.selected?'disabled':''}>${prince.selected?'Close landscape preview':'Open landscape preview'}</button>
+     ${!prince.compatible&&!prince.selected&&!stockPrince?'disabled':''}>${princeTitle}</button>
   </section>
   <details class="scenery-reviews"><summary>Optional scenery studies <span id="scenery-review-count">${reviewCount?reviewCount+' selected':''}</span></summary><div class="scenery-review-list">${reviewOptions}
   <p class="review-note">Apply reloads the map and keeps your departure.</p><button type="button" id="apply-scenery-reviews" disabled>Apply studies</button></div></details><div class="brief-meta"><span>Aircraft <b>Survey 01</b></span><span>Conditions <b>Late summer</b></span></div><button class="gold" id="start">Begin flight <span aria-hidden="true">→</span></button></section>
   <div class="location" id="location"><span class="eyebrow"><i></i> ON LOCATION</span><strong id="loc-name"></strong><small id="loc-county"></small></div>
   <section id="telemetry" aria-label="Flight instruments"><div class="flight-strip"><span><small>AIRSPEED</small><b id="kt">0</b><em>KT</em></span><span><small>ALTITUDE</small><b id="ft">0</b><em>FT MSL</em></span><span><small>HEADING</small><b id="hdg">000</b><em>°T</em></span><span><small>THROTTLE</small><b id="pwr">0</b><em>%</em></span></div><div id="annun"></div></section>
-  <div id="inflight" class="flightbtns"><button id="view">Chase <kbd>V</kbd></button><span id="controller"></span><small id="ridge-flight-status" role="status" hidden></small></div>
+  <div id="inflight" class="flightbtns"><button id="view">Chase <kbd>V</kbd></button><span id="controller"></span><small id="ridge-flight-status" role="status" hidden></small><small id="prince-flight-status" role="status" hidden></small></div>
   <div id="modal" class="modal panel" role="dialog" aria-modal="true" aria-label="Flight panel"></div>
   <div id="touch"><div class="pad" id="stick" aria-label="Drag for pitch and roll"><i></i><small>STICK</small></div><div class="touchbuttons"><button id="upPower" aria-label="Increase throttle">PWR +</button><button id="dnPower" aria-label="Reduce throttle">PWR −</button></div></div>
   <footer><span id="layer-alert" hidden role="status"></span><button id="credits">Map credits</button><span>Contains modified Copernicus Sentinel data 2025 · NRCan · Statistics Canada</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a></footer>`;
@@ -128,7 +130,10 @@ export class UI {
     switchStandardKingsRidgeURL(after,!stockRidge||ridge.selected,route):switchKingsRidgeLens(after,true,route));
   };
   $('prince-landscape-switch').onclick=()=>{
-   location.assign(switchPrinceLandscape(this.scenerySource.url,!prince.selected,reopenRoute()));
+   const route=reopenRoute();
+   const after=prince.selected?switchPrinceLandscape(this.scenerySource.url,false,route):this.scenerySource.url;
+   location.assign(prince.selected||normalPrince||stockPrince?
+    switchStandardPrinceLandscapeURL(after,!stockPrince||prince.selected,route):switchPrinceLandscape(after,true,route));
   };
   $('cavendish-package-switch').onclick=()=>location.assign(switchCavendishPackageURL(this.scenerySource.url,!cavePack.selected,reopenRoute()));
   $('cape-rock-switch').onclick=()=>location.assign(switchCapeTryonRockURL(this.scenerySource.url,!capeRock.selected,reopenRoute()));
@@ -161,6 +166,7 @@ export class UI {
   $('kings-ridge-lens').hidden=(!ridge.selected&&ridge.detail)||(s.id!==KINGS_RIDGE_ROUTE&&!ridge.selected);
   const prince=princeLandscapeState(this.scenerySource.search);
   $('prince-landscape-lens').hidden=(!prince.selected&&prince.detail)||(s.id!==PRINCE_LANDSCAPE_ROUTE&&!prince.selected);
+  if(s.id!==PRINCE_LANDSCAPE_ROUTE&&this.princeState)this.setPrinceLandscapeState('different');
  }
  private landmarkCard(){
   return landmarkPreviewCard(this.scenerySource.landmarkURL??this.scenerySource.url,this.sites[this.selected].id);
@@ -193,13 +199,14 @@ export class UI {
  departure(i:number){this.siteNow=this.selected=i;this.showSite();this.set('flight');}
  setCamera(v:string){this.camera=v;$('telemetry').classList.toggle('cockpit-telemetry',v==='Cockpit');$('view').innerHTML=v+' <kbd>V</kbd>';}
  private princeState='';
+ isPrinceLandscapeReady(){return this.mode==='dispatch'&&this.princeState==='ready'&&!$('prince-landscape-lens').hidden;}
  setPrinceLandscapeState(s:'pending'|'ready'|'unavailable'|'playing'|'stock'|'different'){
   if(s===this.princeState)return;this.princeState=s;
   $('prince-landscape-info').textContent=s==='ready'?'Measured terrain is ready. It changes local ground contact.':
    s==='pending'?'Checking measured land. A flight started before it is ready keeps the original ground.':
-   s==='unavailable'?'The original ground will be used because the preview data could not be verified.':
+   s==='unavailable'?'The original ground will be used because the survey could not be verified.':
    s==='different'?'This preview only opens on the Prince County grassland pass.':'The measured field changes local ground contact.';
-  const tip=$('ridge-flight-status');tip.hidden=s!=='stock';tip.textContent=s==='stock'?'Using Standard field ground on this flight.':'';
+  const tip=$('prince-flight-status');tip.hidden=s!=='stock';tip.textContent=s==='stock'?'Using the original field ground on this flight.':'';
  }
  setDalvayWater(state:'waiting'|'ready'|'stock'|'other'){
   if(this.lakeState===state)return;this.lakeState=state;

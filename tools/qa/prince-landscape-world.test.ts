@@ -56,4 +56,9 @@ test('actual 7-8 licensed data install only measured contact and preserve legiti
  assert(!world.princeLandscapeActive);assert.equal(world.beginPrinceLandscapeDraw(),undefined);
  assert.equal(world.groundHeight(...spot),old);assert.equal(mesh.geometry,original);assert.equal(stock.getY(vertex),Math.fround(base+10));
  assert.equal(world.groundHeight(...protectedPoint),outside);
+ assert.equal(world.princeLandscapeOwnerRejected,false);
+ assert.equal(world.preparePrinceLandscape(src),false,'signed stock owner changed underneath the lease');
+ assert.equal(world.princeLandscapeOwnerRejected,true);
+ tile.fine=undefined;
+ assert.equal(world.princeLandscapeOwnerRejected,false,'missing owner is transient, not a terminal data failure');
 });

@@ -1,0 +1,34 @@
+{
+  "scope": "Ordinary existing Prince course at fixed actual natural time. Wrapper only swaps exact held original/issued shape for same-RAF comparison, then restores it; no new visual shape or UI requirements in the app.",
+  "complete": true,
+  "passed": false,
+  "frames": [
+    {
+      "time": 3.18888888888888,
+      "stockPure": 270624,
+      "fieldPure": 270621,
+      "trueStrong": 64956,
+      "anyChanged": 210892,
+      "unconfined": 122,
+      "sameOldNativeDrawQueue": true,
+      "nativeAdditionalTriangles": 624,
+      "fullOldAndNewRestore": true,
+      "allDefaultAlpha": true,
+      "pass": false
+    },
+    {
+      "time": 4.244444444444432,
+      "stockPure": 273152,
+      "fieldPure": 273153,
+      "trueStrong": 51350,
+      "anyChanged": 204545,
+      "unconfined": 87,
+      "sameOldNativeDrawQueue": true,
+      "nativeAdditionalTriangles": 624,
+      "fullOldAndNewRestore": true,
+      "allDefaultAlpha": true,
+      "pass": false
+    }
+  ],
+  "errors": []
+}

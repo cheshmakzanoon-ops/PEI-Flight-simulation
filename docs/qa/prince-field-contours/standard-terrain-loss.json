@@ -1,0 +1,159 @@
+{
+  "scope": "Only synthetic fault placement requests; test real default route/lifecycle, not ordinary pilot behavior.",
+  "cases": [
+    {
+      "stage": "before",
+      "injectedHeightM": 19.1,
+      "expectedHold": true,
+      "observed": {
+        "mode": "crash",
+        "flight": {
+          "x": -54215.153686,
+          "z": -16653.861225,
+          "y": 19.1,
+          "heading": 1.448623279155294,
+          "pitch": -0.4,
+          "bank": 0,
+          "gamma": -0.85,
+          "speed": 145,
+          "throttle": 0.56,
+          "engineOut": false,
+          "time": 0.13333333333333333,
+          "vertical": 0.0929433805949334,
+          "alpha": 0.06404835753122765,
+          "stalled": false,
+          "status": "flying",
+          "notice": ""
+        },
+        "initial": {
+          "flight": {
+            "x": -54215.153686,
+            "z": -16653.861225,
+            "y": 19.1,
+            "heading": 1.448623279155294,
+            "pitch": -0.4,
+            "bank": 0,
+            "gamma": -0.85,
+            "speed": 145,
+            "throttle": 0.56,
+            "engineOut": false,
+            "time": 0.13333333333333333,
+            "vertical": 0.0929433805949334,
+            "alpha": 0.06404835753122765,
+            "stalled": false,
+            "status": "flying",
+            "notice": ""
+          },
+          "expectedPaints": 20,
+          "clock": 0.7667000000000009
+        },
+        "measured": false,
+        "paints": 20,
+        "clock": 0.7667000000000009
+      }
+    },
+    {
+      "stage": "paint",
+      "injectedHeightM": 18,
+      "expectedHold": true,
+      "observed": {
+        "mode": "crash",
+        "flight": {
+          "x": -54215.153686,
+          "z": -16653.861225,
+          "y": 18,
+          "heading": 1.448623279155294,
+          "pitch": -0.4,
+          "bank": 0,
+          "gamma": -0.85,
+          "speed": 145,
+          "throttle": 0.56,
+          "engineOut": false,
+          "time": 0.13333333333333333,
+          "vertical": 0.0929433805949334,
+          "alpha": 0.06404835753122765,
+          "stalled": false,
+          "status": "flying",
+          "notice": ""
+        },
+        "initial": {
+          "flight": {
+            "x": -54215.153686,
+            "z": -16653.861225,
+            "y": 18,
+            "heading": 1.448623279155294,
+            "pitch": -0.4,
+            "bank": 0,
+            "gamma": -0.85,
+            "speed": 145,
+            "throttle": 0.56,
+            "engineOut": false,
+            "time": 0.13333333333333333,
+            "vertical": 0.0929433805949334,
+            "alpha": 0.06404835753122765,
+            "stalled": false,
+            "status": "flying",
+            "notice": ""
+          },
+          "expectedPaints": 19,
+          "clock": 0.6332999999999975
+        },
+        "measured": false,
+        "paints": 19,
+        "clock": 0.6332999999999975
+      }
+    },
+    {
+      "stage": "paint",
+      "injectedHeightM": 55,
+      "expectedHold": false,
+      "observed": {
+        "mode": "flight",
+        "flight": {
+          "x": -54209.66869325341,
+          "z": -16654.502292388963,
+          "y": 49.18492792207768,
+          "heading": 1.448623279155294,
+          "pitch": -0.37162307341391176,
+          "bank": 0,
+          "gamma": -0.8011794799924493,
+          "speed": 141.8834313934772,
+          "throttle": 0.56,
+          "engineOut": false,
+          "time": 0.17777777777777773,
+          "vertical": -101.89746582356311,
+          "alpha": 0.4630939093676626,
+          "stalled": true,
+          "status": "flying",
+          "notice": ""
+        },
+        "initial": {
+          "flight": {
+            "x": -54215.153686,
+            "z": -16653.861225,
+            "y": 55,
+            "heading": 1.448623279155294,
+            "pitch": -0.4,
+            "bank": 0,
+            "gamma": -0.85,
+            "speed": 145,
+            "throttle": 0.56,
+            "engineOut": false,
+            "time": 0.12222222222222223,
+            "vertical": 0.08611475298053632,
+            "alpha": 0.06420551692887784,
+            "stalled": false,
+            "status": "flying",
+            "notice": ""
+          },
+          "expectedPaints": 17,
+          "clock": 0.5831999999999972
+        },
+        "measured": false,
+        "paints": 20,
+        "clock": 0.6331999999999972
+      }
+    }
+  ],
+  "complete": true
+}

@@ -58,6 +58,7 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | **Elmira · passenger station** | Fly past the station’s [LiDAR-fitted hipped roof and dormer](docs/qa/elmira-station-flight.md). The lower façade is still approximate. |
 | **Charlottetown · runway 10** | Roll east along the crosswind strip to see its [paired white blocks from the 2020 survey](docs/qa/cyyg10-white-blocks.md). |
 | **Eastern Kings · turbine skyline** | Approach the eastern end of the island from the sea. Standard includes [both generations of the Eastern Kings turbines](docs/qa/east-point-phase-ii.md). |
+| **Prince County · grassland pass** | Wait for **Measured terrain is ready** for [surveyed field contours and corresponding ground contact](docs/qa/prince-field-contours/). Choose **Use original ground** to compare. |
 | **New Glasgow · field-edge pass** | Start 42 metres above the terrain and fly southwest across mapped farm hedges. See the [route guide](docs/qa/new-glasgow-field-edge.md). |
 | **New Glasgow · River Clyde pass** | Cross the river with the Mill site on your right. Use the [River Clyde route guide](docs/qa/new-glasgow-river-clyde.md). |
 | **Prince County · mapped farmland pass** | Start in the air over an inland field. The [Standard farmland departures](docs/qa/province-fields.md) show close furrows in Prince, Queens and Kings. |

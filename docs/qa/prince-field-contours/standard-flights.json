@@ -1,0 +1,211 @@
+{
+  "scope": "Existing signed q7-8 terrain recovery; no camera or flight control override. Genuine Standard flight cases.",
+  "cases": [
+    {
+      "name": "ready",
+      "first": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        false,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "before": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        true,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "after": [
+        "prince-grassland",
+        "flight",
+        true,
+        true,
+        -54386.69292070041,
+        -16577.012964528956,
+        84.27548740145603,
+        "Chase",
+        []
+      ],
+      "paused": [
+        "prince-grassland",
+        "paused",
+        true,
+        true,
+        -54386.69292070041,
+        -16577.012964528956,
+        84.27548740145603,
+        "Chase",
+        []
+      ],
+      "signedRequests": [
+        "/world/terrain-adaptive/v1/index.json",
+        "/world/terrain-adaptive/v1/relief-03.pack"
+      ],
+      "pageErrors": []
+    },
+    {
+      "name": "stock",
+      "first": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        false,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "before": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        false,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "after": [
+        "prince-grassland",
+        "flight",
+        false,
+        false,
+        -54384.31293297302,
+        -16577.27926624743,
+        84.2916423699305,
+        "Chase",
+        []
+      ],
+      "paused": [
+        "prince-grassland",
+        "paused",
+        false,
+        false,
+        -54384.31293297302,
+        -16577.27926624743,
+        84.2916423699305,
+        "Chase",
+        []
+      ],
+      "signedRequests": [],
+      "pageErrors": []
+    },
+    {
+      "name": "early",
+      "first": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        false,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "before": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        false,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "after": [
+        "prince-grassland",
+        "flight",
+        false,
+        false,
+        -54385.502928871094,
+        -16577.146115138403,
+        84.28356522961523,
+        "Chase",
+        []
+      ],
+      "paused": [
+        "prince-grassland",
+        "paused",
+        false,
+        false,
+        -54385.502928871094,
+        -16577.146115138403,
+        84.28356522961523,
+        "Chase",
+        []
+      ],
+      "signedRequests": [
+        "/world/terrain-adaptive/v1/index.json",
+        "/world/terrain-adaptive/v1/relief-03.pack"
+      ],
+      "pageErrors": []
+    },
+    {
+      "name": "change-route",
+      "first": [
+        "cavendish",
+        "dispatch",
+        false,
+        false,
+        -17118.058278509514,
+        1445.0940888003156,
+        443.9861010046086,
+        "Chase",
+        []
+      ],
+      "before": [
+        "prince-grassland",
+        "dispatch",
+        false,
+        true,
+        -54577.63294693291,
+        -16555.64888062358,
+        83.12,
+        "Chase",
+        []
+      ],
+      "after": [
+        "prince-grassland",
+        "flight",
+        true,
+        true,
+        -54382.527931499404,
+        -16577.478993847388,
+        84.30375684898087,
+        "Chase",
+        []
+      ],
+      "paused": [
+        "prince-grassland",
+        "paused",
+        true,
+        true,
+        -54382.527931499404,
+        -16577.478993847388,
+        84.30375684898087,
+        "Chase",
+        []
+      ],
+      "signedRequests": [
+        "/world/terrain-adaptive/v1/index.json",
+        "/world/terrain-adaptive/v1/relief-03.pack"
+      ],
+      "pageErrors": []
+    }
+  ],
+  "complete": true
+}

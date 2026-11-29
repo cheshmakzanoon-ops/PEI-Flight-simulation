@@ -1,4 +1,4 @@
-import { regionalCanopyRequested, standardRegionalCanopyRequested, explicitDuneGrassRequested, sceneryOptions, standardBasinSandRequested, standardDuneGrassRequested, queensFieldPassRequested, princeFieldPassRequested, seacowExteriorRequested, princeLandscapeState, PRINCE_LANDSCAPE_ROUTE, kingsRidgeLensState, KINGS_RIDGE_ROUTE, indianRiverLensState, INDIAN_RIVER_ROUTE, standardSeacowExteriorRequested, SEACOW_ROUTE, dalvayWaterRequested, standardDalvayWaterRequested, olearyExteriorRequested } from './scenery-profile.ts';
+import { regionalCanopyRequested, standardRegionalCanopyRequested, explicitDuneGrassRequested, sceneryOptions, standardBasinSandRequested, standardDuneGrassRequested, queensFieldPassRequested, princeFieldPassRequested, seacowExteriorRequested, princeLandscapeState, standardPrinceLandscapeRequested, PRINCE_LANDSCAPE_ROUTE, kingsRidgeLensState, KINGS_RIDGE_ROUTE, indianRiverLensState, INDIAN_RIVER_ROUTE, standardSeacowExteriorRequested, SEACOW_ROUTE, dalvayWaterRequested, standardDalvayWaterRequested, olearyExteriorRequested } from './scenery-profile.ts';
 import { pointPrimRequested } from '../render/point-prim/admit.ts';
 import type { Site } from '../sim/places.ts';
 
@@ -26,8 +26,8 @@ export function departureBriefing(site: Site, search: string): string {
       ' Lake reflections can appear on this flight after verification.' :
       ' The lake reflection preview is off in these scenery settings.');
   }
-  if(site.id===PRINCE_LANDSCAPE_ROUTE&&princeLandscapeState(search).active)
-    return 'Fly over the selected Prince County grassland. The separate measured field changes local ground contact.';
+  if(site.id===PRINCE_LANDSCAPE_ROUTE&&(princeLandscapeState(search).active||standardPrinceLandscapeRequested(search)))
+    return 'Fly over the selected Prince County grassland. If the measured field is ready before Begin, it changes the local ground surface and contact.';
   if(site.id===KINGS_RIDGE_ROUTE&&kingsRidgeLensState(search).active){
     return 'Start offshore at 126 metres. The separate preview changes the shape and local ground contact of the measured dry ridge.';
   }

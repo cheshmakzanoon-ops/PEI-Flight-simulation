@@ -1,3 +1,4 @@
+import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
 import {forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
 import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
 import type {GeorgetownWoodlandAir} from './render/georgetown-woodland-air/controller.ts';
@@ -133,7 +134,7 @@ import { addBasilica } from './render/basilica.ts';
 import { basilicaSiteSupports, mountBasilicaStudy } from './render/basilica-study-seat.ts';
 import {DALVAY,DALVAY_STANDARD_RANGE,dalvaySiteSupports} from './render/dalvay-exterior-seat.ts';
 import {SEACOW,seacowSiteSupports} from './render/seacow-exterior-seat.ts';
-import {seacowDefaultFlight,standardSeacowExteriorRequested,foundersWestRequested,FOUNDERS_WEST_ROUTE,indianRiverLensState,indianRiverLensFlight,indianRiverCanCommit,standardIndianRiverRequested,INDIAN_RIVER_ROUTE,kingsRidgeLensState,kingsRidgeAirState,standardKingsRidgeRequested,KINGS_RIDGE_ROUTE,princeLandscapeState,PRINCE_LANDSCAPE_ROUTE} from './app/scenery-profile.ts';
+import {seacowDefaultFlight,standardSeacowExteriorRequested,foundersWestRequested,FOUNDERS_WEST_ROUTE,indianRiverLensState,indianRiverLensFlight,indianRiverCanCommit,standardIndianRiverRequested,INDIAN_RIVER_ROUTE,kingsRidgeLensState,kingsRidgeAirState,standardKingsRidgeRequested,KINGS_RIDGE_ROUTE,princeLandscapeState,standardPrinceLandscapeRequested,PRINCE_LANDSCAPE_ROUTE} from './app/scenery-profile.ts';
 import {FOUNDERS_WEST} from './render/founders-west/authority.ts';
 import {KNIGHT_SEAT,KNIGHT_STANDARD_ROUTE,knightGroundSupports} from './render/souris-knight-seat.ts';
 import {olearyExteriorRequested,olearyIndustrialStudyRequested,olearyIndustrialStandardRequested,olearyStationStandardRequested,OLEARY_STANDARD_INDUSTRIAL_ROUTE,olearyWarehouseRequested,terminalWallPreviewRequested,dalvayWaterRequested,standardDalvayWaterRequested,DALVAY_STANDARD_ROUTE,dalvayExteriorRequested,dalvayGlazingRequested,standardDalvayExteriorRequested,dalvayDefaultFlight,sourisKnightRequested,seacowExteriorRequested,basilicaExteriorRequested,basilicaYardSunRequested} from './app/scenery-profile.ts';
@@ -280,6 +281,7 @@ async function run(){
  const standardIndustrial=olearyIndustrialStandardRequested(new URLSearchParams(standardSearch))&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
  const standardOlearyStation=standardIndustrial&&olearyStationStandardRequested(new URLSearchParams(standardSearch));
  const princePreview=princeLandscapeState(standardSearch).active;
+ const standardPrince=standardPrinceLandscapeRequested(standardSearch)&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
  const legacyKingsCrown=kingsDryCrownRequested(options);
  const crownGradeWanted=legacyKingsCrown||ridgePreview;
  const checkedGroundIndex=hogGroundAsked||duneReliefAsked?pinnedHogBuildingIndex(worldBase):undefined;
@@ -601,7 +603,7 @@ async function run(){
   if(code==='KeyV'&&ui.mode==='flight')cameraCycle();
   if(code==='KeyR'&&ui.mode==='crash')start(activeSite);
  });
- const reposition=(i:number)=>{vegetation.clearDispatchStand();world.clearKingsRidge();pointPrim?.clear();regionalCanopy?.clear();stdRustico?.clear();activeSite=clamp(i,0,SITES.length-1);f=spawn(SITES[activeSite],sceneSurface);acc=0;snap=true;};
+ const reposition=(i:number)=>{if(standardPrince&&world.princeLandscapeActive)world.clearPrinceLandscape();vegetation.clearDispatchStand();world.clearKingsRidge();pointPrim?.clear();regionalCanopy?.clear();stdRustico?.clear();activeSite=clamp(i,0,SITES.length-1);f=spawn(SITES[activeSite],sceneSurface);acc=0;snap=true;};
  let standardRidgeGround:typeof crownGround,clearedRidgeGround:typeof crownGround;
  const standardRiverSeat=standardRiver?new IndianRiverDeparture<typeof f,LiveIndianRiverCohort>(
   ()=>ui.mode==='dispatch'&&SITES[activeSite].id===INDIAN_RIVER_ROUTE):undefined;
@@ -738,7 +740,13 @@ async function run(){
     clear(vegetation.ordinarySceneryCrownRoster()),g=>world.setKingsShoulderGround(g),()=>verifyDecodedCover(cover));
   },()=>{shoulderUnable=true;}).finally(()=>{shoulderLoading=false;});
  };
+ let princeDispatchClearance:typeof f|undefined,princeMeasuredFlight:typeof f|undefined,princeHeldFlight:typeof f|undefined;
+ let princeReadyDisplayed=false;
  const start=(i:number,trustedBegin=false)=>{
+  const princeReadyAtClick=standardPrince&&trustedBegin&&i===activeSite&&i===ui.selected&&
+   ui.mode==='dispatch'&&SITES[i]?.id===PRINCE_LANDSCAPE_ROUTE&&f.time===0&&princeReadyDisplayed&&
+   world.princeLandscapeReady&&ui.isPrinceLandscapeReady();
+  princeReadyDisplayed=false;
   forestPreview?.begin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===GEORGETOWN_AIR_ROUTE);
   seacowClay?.begin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===SEACOW_CLAY_ROUTE);
   const shoulderRoute=SITES[i]?.id==='kings-fields',shoulderFromDispatch=shoulderRoute&&trustedBegin&&ui.mode==='dispatch'&&
@@ -783,6 +791,8 @@ async function run(){
   const quayFromDispatch=i===activeSite&&quayDispatch();
   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
   reposition(i);
+  princeDispatchClearance=princeReadyAtClick?f:undefined;
+  princeMeasuredFlight=undefined;princeHeldFlight=undefined;
   if(shoulderRoute&&kingsShoulder)kingsShoulder.begin(f,shoulderFromDispatch,world.groundHeight(f.x,f.z));
   woodDry?.beginFlight(f,woodFromDispatch);
   basinFinish?.begin(basinFrame(),basinFromDispatch);
@@ -803,7 +813,7 @@ async function run(){
   practiceFailure:(out:boolean)=>setEngineOut(f,out),
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
-   if(i!==activeSite){seacowClay?.reset();forestPreview?.reset();}
+   if(i!==activeSite){seacowClay?.reset();forestPreview?.reset();princeReadyDisplayed=false;}
    if(i!==activeSite&&(shoulderLabel||kingsShoulder))clearShoulderDispatch();
    if(i!==activeSite){
     hangar9Apron?.dispatch(false);
@@ -1493,7 +1503,7 @@ async function run(){
   world.trackBordenFrame(f.x,f.z);
   world.prepareAdaptiveTerrain(f.x,f.z,f.y,performance.now());
   // Commit verified near geometry before the fixed-step contact sampler.
-  if(princePreview){
+  if(princePreview||standardPrince&&(SITES[activeSite].id===PRINCE_LANDSCAPE_ROUTE||world.princeLandscapeReady||!!princeRequest)){
    const route=SITES[activeSite].id===PRINCE_LANDSCAPE_ROUTE,begin=route&&playing;
    if(route&&ui.mode==='dispatch')preparePrinceSource();
    if(!route&&princeRequest){princeRequest.abort();princeRequest=undefined;}
@@ -1507,11 +1517,29 @@ async function run(){
    }
    if(begin&&f!==princeDeparture){
     princeDeparture=f;
-    if(world.princeLandscapeReady&&f.status==='flying'&&f.y-world.groundHeight(f.x,f.z)>=30)world.armPrinceLandscape();
+    if((princePreview||princeDispatchClearance===f)&&world.princeLandscapeReady&&f.status==='flying'&&f.y-world.groundHeight(f.x,f.z)>=30){
+     world.armPrinceLandscape();
+     if(!princePreview&&world.princeLandscapeActive)princeMeasuredFlight=f;
+    }
+    if(princeDispatchClearance===f)princeDispatchClearance=undefined;
    }
    ui.setPrinceLandscapeState(!route?'different':retain?(world.princeLandscapeActive?'playing':'stock'):
-     world.princeLandscapeReady?'ready':princeSourceFinished&&!princeSource?'unavailable':'pending');
+     world.princeLandscapeReady?'ready':(standardPrince&&world.princeLandscapeOwnerRejected||princeSourceFinished&&!princeSource)?'unavailable':'pending');
   }
+  // Standard measured contact and painted terrain are one frame transaction.
+  // Once lost, this departure can only retire to stock or hold until restart.
+  if(!dispatch&&princeHeldFlight===f){acc=0;time-=delta;return;}
+  const princeBefore=princeMeasuredFlight===f&&!dispatch?{...f}:undefined;
+  const princeSweep=princeBefore?new PrinceStandardSweep(princeBefore):undefined;
+  const princeFallback=(beforeSolver=false)=>{
+   world.clearPrinceLandscape();princeMeasuredFlight=undefined;princeDispatchClearance=undefined;
+   if(princeSweep?.canRetire(beforeSolver))return true;
+   if(princeBefore)Object.assign(f,princeBefore);
+   princeHeldFlight=f;acc=0;time-=delta;
+   ui.stop('Measured grassland terrain changed. Return to Dispatch to start a new flight.');
+   return false;
+  };
+  if(princeBefore&&!world.princeLandscapeActive&&!princeFallback(true))return;
   const ridgeRoute=SITES[activeSite].id===KINGS_RIDGE_ROUTE;
   if(ridgePreview||standardRidge&&(ridgeRoute||world.kingsRidgeContactActive)){
    const here=SITES[activeSite].id;
@@ -1592,7 +1620,7 @@ async function run(){
   const retainRustico=retainPointPrim;
   stdRustico?.before(rusticoRoute,retainRustico,playing&&f.status==='flying',dispatch,f,camera.position);
   if(playing){
-   acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);acc-=FIXED_STEP;}
+   acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);princeSweep?.include(f);acc-=FIXED_STEP;}
    if(f.status==='stopped'){
     const note=mainland?.isLand(f.x,f.z)?'Mainland scenery boundary':f.notice;
     if(fieldBefore)fieldStop=note;else if(woodBefore)woodStop=note;else ui.stop(note);
@@ -1900,6 +1928,7 @@ async function run(){
    endRiver=activeRiver?.beginDraw();
    if(activeRiver&&!endRiver)standardRiverSeat?.closeFlight();
    endPrince=world.beginPrinceLandscapeDraw();
+   if(princeBefore&&princeMeasuredFlight===f&&!endPrince&&!princeFallback())return;
    endCapeSky=world.capeTryonSkySeat?.begin(camera);
    if(standardLakeSeat)endLake=standardLakeSeat.beginDraw(f,dalvayDefaultFlight(SITES[activeSite].id,ui.mode,ui.previous)&&lakeFrame());
    if(datedStandReview){
@@ -1967,6 +1996,7 @@ async function run(){
   }
   // Do not consume a promise surfacing between a click and a later frame: require one completed ready Dispatch paint.
   shoulderReadyDisplayed=!!(dispatch&&fieldRoute&&kingsShoulder?.stage==='ready'&&ui.isLocalSceneryReady('Surveyed Kings field shoulder'));
+  princeReadyDisplayed=!!(dispatch&&standardPrince&&SITES[activeSite].id===PRINCE_LANDSCAPE_ROUTE&&world.princeLandscapeReady&&ui.isPrinceLandscapeReady());
   if(seacowClay&&diagnostic)Object.assign(window,{islandAirSeacowClay:seacowClay.state});
   if(forestPreview&&diagnostic)Object.assign(window,{islandAirGeorgetownWoodland:forestPreview.state});
   if(diagnostic&&woodDry)Object.assign(window,{islandAirWoodDry:{stage:woodDry.dispatchState,

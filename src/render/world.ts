@@ -964,6 +964,9 @@ export class World {
  private princeLandscape?:{terrain:Patch;mesh:THREE.Mesh;lease:PrinceLandscapeLease;seams?:string};
  private princeRejected?:THREE.BufferGeometry;
  get princeLandscapeReady(){return !!this.princeLandscape;}
+ get princeLandscapeOwnerRejected(){
+  return !!this.princeRejected&&this.byId.get(PRINCE_TERRAIN_SLOT)?.fine?.geometry===this.princeRejected;
+ }
  get princeLandscapeActive(){return this.princeLandscape?.lease.installed===true;}
  preparePrinceLandscape(proof:NonNullable<Awaited<ReturnType<typeof verifiedPrinceOverview>>>){
   this.checkPrinceLandscape();

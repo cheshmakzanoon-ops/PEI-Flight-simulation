@@ -75,6 +75,7 @@ export const WOODLAND_SCENERY_FLAGS=['woodland3D','woodlandCrownBase','woodlandB
 
 export const PRINCE_LANDSCAPE_ROUTE='prince-grassland';
 export const PRINCE_LANDSCAPE_LENS='princeLandscapePreview';
+export const STOCK_PRINCE_LANDSCAPE='stockPrinceLandscape';
 export const KINGS_RIDGE_LENS='kingsRidgeGroundPreview';
 export const KINGS_RIDGE_ROUTE='kings-coastal-ridge';
 export const INDIAN_RIVER_LENS='indianRiverGradeLens';
@@ -340,7 +341,7 @@ export function standardDuneGrassRequested(q:URLSearchParams){
 // Comparison switches exempt only their owning feature. The flag itself
 // cannot move another Standard layer onto its historical reference path.
 const STANDARD_COMPARISON_KEYS=new Set(['stockKingsFieldShoulder','departure','scenery','diagnostics','qa','quartermasterQuayStudy',
- 'stockSpinnakersDeck','stockStationExterior','stockCanopyLight','stockRegionalCanopy','stockOpenRipples','stockForestFloor','stockTracadieOrtho','stockCountyOrtho','stockInlandOrtho','stockConfederationTrail','stockCoastalMarsh','stockPrinceSurveyRoof','stockPrinceRoofContact','stockSourisShoreline','stockRegionalWind','stockEastPointPhaseII','stockRegionalWindLight','stockRegionalWindRotorLight','stockWoodlandVolumeCull','basilicaExteriorStudy','stockBasilicaExterior','basilicaYardSun','stockBasilicaSun','seacowExteriorStudy','stockSeacowExterior','sourisKnightExterior','stockSourisKnight','dalvayWaterOptics','stockDalvayWaterOptics','dalvayExteriorStudy','stockDalvayExterior','dalvayGlazingStudy','stockDalvayGlazing','olearyExteriorStudy','stockOlearyExterior','stockOlearyIndustrial','stockOlearyStation','olearyWarehouseStudy','stockOlearyWarehouse','summersideTerminalWallPreview','stockSummersideTerminalWalls','stockRusticoHarbourRoof','stockRusticoLighthouse','stockRusticoNeighbourRoof','stockGreenGablesHouse','stockFoundersWestWall','olearyAccessRoofReview','stockOlearyAccessRoof','sourisWestWallReview','stockSourisWestFacing','stockGeorgetownSchoolWalls','capeTryonRockReview','stockCapeTryonRock','capeTryonWaterReview','capeTryonSkySeatReview','runway03PavementReview','stockRunway03Pavement','stockSummersideRunwayPavement','stockAircraftRunwayCast','stockBordenCoast','stockIndianRiver','stockCavendishWater','stockKingsRidge','stockKingsFieldPass','stockQueensFieldPass','stockPrinceFieldPass','stockKingsDunesFieldPass','stockPrinceLowFieldPass','stockDispatchWoodland','stockQuartermasterSeawardRoof']);
+ 'stockSpinnakersDeck','stockStationExterior','stockCanopyLight','stockRegionalCanopy','stockOpenRipples','stockForestFloor','stockTracadieOrtho','stockCountyOrtho','stockInlandOrtho','stockConfederationTrail','stockCoastalMarsh','stockPrinceSurveyRoof','stockPrinceRoofContact','stockSourisShoreline','stockRegionalWind','stockEastPointPhaseII','stockRegionalWindLight','stockRegionalWindRotorLight','stockWoodlandVolumeCull','basilicaExteriorStudy','stockBasilicaExterior','basilicaYardSun','stockBasilicaSun','seacowExteriorStudy','stockSeacowExterior','sourisKnightExterior','stockSourisKnight','dalvayWaterOptics','stockDalvayWaterOptics','dalvayExteriorStudy','stockDalvayExterior','dalvayGlazingStudy','stockDalvayGlazing','olearyExteriorStudy','stockOlearyExterior','stockOlearyIndustrial','stockOlearyStation','olearyWarehouseStudy','stockOlearyWarehouse','summersideTerminalWallPreview','stockSummersideTerminalWalls','stockRusticoHarbourRoof','stockRusticoLighthouse','stockRusticoNeighbourRoof','stockGreenGablesHouse','stockFoundersWestWall','olearyAccessRoofReview','stockOlearyAccessRoof','sourisWestWallReview','stockSourisWestFacing','stockGeorgetownSchoolWalls','capeTryonRockReview','stockCapeTryonRock','capeTryonWaterReview','capeTryonSkySeatReview','runway03PavementReview','stockRunway03Pavement','stockSummersideRunwayPavement','stockAircraftRunwayCast','stockBordenCoast','stockIndianRiver','stockCavendishWater','stockKingsRidge','stockKingsFieldPass','stockQueensFieldPass','stockPrinceFieldPass','stockKingsDunesFieldPass','stockPrinceLowFieldPass',STOCK_PRINCE_LANDSCAPE,'stockDispatchWoodland','stockQuartermasterSeawardRoof']);
 /** New admission for a manually selected route; preserve legacy, Detail,
  * separate scene comparisons and all unknown/mixed configurations. */
 export function standardDispatchWoodlandRequested(q:URLSearchParams){
@@ -465,12 +466,26 @@ export function kingsRidgeAirState(route:string,mode:string,previous:string){
  return {initiate,retain:initiate||mode==='paused'||mode==='crash'||
   (mode==='map'||mode==='help'||mode==='credits')&&(previous==='flight'||previous==='paused'||previous==='crash')};
 }
+/** Only the old grassland departure may request and arm this in Dispatch. */
+export function standardPrinceLandscapeRequested(search:string){
+ const q=new URLSearchParams(search),modes=q.getAll('scenery');
+ return modes.length<=1&&modes.every(v=>v===''||v==='standard')&&q.getAll('departure').length<=1&&
+  !q.has('qa')&&!q.has(STOCK_PRINCE_LANDSCAPE)&&standardComparisonQuery(q);
+}
+export function switchStandardPrinceLandscapeURL(source:string,useStock:boolean,route:string){
+ const url=new URL(source);
+ if(route!==PRINCE_LANDSCAPE_ROUTE)return url.href;
+ if(useStock){url.searchParams.delete(PRINCE_LANDSCAPE_LENS);url.searchParams.set(STOCK_PRINCE_LANDSCAPE,'');}
+ else url.searchParams.delete(STOCK_PRINCE_LANDSCAPE);
+ url.searchParams.set('departure',route);
+ return url.href;
+}
 export function princeLandscapeState(search:string){
  const q=new URLSearchParams(search),selected=q.has(PRINCE_LANDSCAPE_LENS),detail=isDetailScenery(search),
   modes=q.getAll('scenery'),departures=q.getAll('departure'),single=q.getAll(PRINCE_LANDSCAPE_LENS).length<=1;
  q.delete(PRINCE_LANDSCAPE_LENS);
  const compatible=!detail&&single&&modes.length<=1&&modes.every(m=>m===''||m==='standard')&&
-  departures.length<=1&&!q.has('qa')&&standardComparisonQuery(q);
+  departures.length<=1&&!q.has('qa')&&!q.has(STOCK_PRINCE_LANDSCAPE)&&standardComparisonQuery(q);
  return {selected,detail,compatible,active:selected&&compatible&&departures[0]===PRINCE_LANDSCAPE_ROUTE};
 }
 export function switchPrinceLandscape(source:string,enable:boolean,route:string){
