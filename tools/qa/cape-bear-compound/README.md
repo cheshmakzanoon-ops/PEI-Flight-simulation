@@ -2,6 +2,19 @@
 
 This is a developer-only replay of the relocated museum lighthouse. It is **not** a new departure, stock scenery change, aircraft contact change, or model of the separate operating light. The replay builds a private copy of the simulator. It follows the [stock sightline](../cape-bear-sightline/README.md) using an ordinary Standard Chase flight and temporarily compares the available art and terrain on the same frame.
 
+## Reproduce the recorded runs
+
+Use the [recorded source revision](https://github.com/cheshmakzanoon-ops/PEI-Flight-simulation/tree/c3d03fcf3903b9fe42ac354f10601d9155508546) for the exact native replays below. The current game now includes a separate playable Kings County terrain owner, so the archived Cape receiver is not inferred from the latest checkout. A fresh detached worktree does not change the branch you are using:
+
+```sh
+ARCHIVE=$(mktemp -d)
+git worktree add --detach "$ARCHIVE/replay" c3d03fcf3903b9fe42ac354f10601d9155508546
+cd "$ARCHIVE/replay"
+npm ci
+```
+
+After that, run the individual commands below. The checks still reject a changed historical source owner rather than updating its signatures. To keep the latest replay scripts, run them from the current branch and use `--source-root "$ARCHIVE/replay"` when preparing the private copy. The recorded application and static sources still come from the detached worktree.
+
 ## What the test checks
 
 - **Source ownership.** A sealed capsule checks the exact index and vertex data of both terrain surfaces, all six full stock building streams and their 42-vertex subject range, and the original canopy and shadow shaders. One independently reproduced JavaScript projection variant changes the building's X origin by two representable position steps and only the *full* UV digest; the subject UV and all five other streams stay exact. The exact transform selects the matching profile, rather than weakening the digest checks.

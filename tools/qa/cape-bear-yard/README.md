@@ -16,7 +16,7 @@ The interpretation and elevation products are both dated 2020, not two epochs. T
 
 Two [ordinary moving Chase views](recorded-native-chase.json) changed **1,644** and **4,392** RGB pixels. A [separate close Scenery view](recorded-native-close.json) changed **22,374**, of which 18,932 exceeded two RGB levels. Both original canopy and shadow materials mark only the four exact live receivers. No change occurred outside their native two-color support; alpha, draw counts, submitted triangle counts and restored stock pixels were identical. The result still shows the stock generic building and underfoot color. The canopy silhouettes or their absence are not a modern photographic reconstruction.
 
-Run from the pinned QA-compatible sources with `npm ci` already complete. The test uses the same ordinary compiled simulator at loopback. The dated tower comparison is compiled but **not activated** by this replay:
+Run from the [recorded pre-Kings source revision](https://github.com/cheshmakzanoon-ops/PEI-Flight-simulation/tree/c3d03fcf3903b9fe42ac354f10601d9155508546) with `npm ci` already complete. The [detached-worktree instructions](../cape-bear-compound/#reproduce-the-recorded-runs) leave the playable checkout unchanged. The test uses the same ordinary compiled simulator at loopback. The dated tower comparison is compiled but **not activated** by this replay:
 
 ```sh
 YARD=$(mktemp -d)

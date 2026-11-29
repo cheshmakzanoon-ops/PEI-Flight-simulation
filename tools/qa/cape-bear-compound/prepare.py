@@ -8,6 +8,7 @@ from pathlib import Path
 
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('work',type=Path)
+p.add_argument('--source-root',type=Path,help='Use a separate checkout of the exact historical application source.')
 p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, synchronous World.surface test.')
 p.add_argument('--atomic-probe',action='store_true',help='Prepare a one-frame all-owner commit and rollback test.')
 p.add_argument('--lifecycle-probe',action='store_true',help='Prepare repeated ordinary frames and a requested stock unload.')
@@ -34,7 +35,12 @@ if a.dated_bearing and (a.contact_probe or a.atomic_probe or a.lifecycle_probe):
 if a.lifecycle_probe:a.atomic_probe=True
 if a.atomic_probe:a.contact_probe=True
 tool=Path(__file__).resolve().parent
-repo=tool.parents[2]
+repo=a.source_root.resolve() if a.source_root else tool.parents[2]
+# These traces are custody-pinned to the original pre-Kings runtime.
+# Fail before creating or copying any work files on an incompatible checkout.
+source_main=repo/'src/main.ts'
+if not source_main.is_file() or hashlib.sha256(source_main.read_bytes()).hexdigest()!='806d0587046651bddc220f7775742df76a7bddd74935eebbdf82f9fbe102668a':
+    raise SystemExit('This historical Cape Bear replay requires checkout c3d03fcf3903b9fe42ac354f10601d9155508546. See the replay README.')
 d=a.work.resolve(); d.mkdir(parents=True,exist_ok=True)
 if any(d.iterdir()) or not (repo/'node_modules/vite').is_dir():
     raise SystemExit('Use an empty work directory and run npm ci in the repository first.')
