@@ -1,0 +1,77 @@
+{
+  "scope": "original dispatch only, not native or a flight",
+  "shape": {
+    "count": 34251,
+    "groups": [],
+    "range": [
+      0,
+      "Infinity"
+    ],
+    "index": null,
+    "attributes": {
+      "position": [
+        34251,
+        3,
+        "Float32Array",
+        false,
+        0
+      ],
+      "uv": [
+        34251,
+        2,
+        "Float32Array",
+        false,
+        0
+      ],
+      "color": [
+        34251,
+        3,
+        "Float32Array",
+        false,
+        0
+      ],
+      "topFlag": [
+        34251,
+        1,
+        "Float32Array",
+        false,
+        0
+      ],
+      "facadeStyle": [
+        34251,
+        1,
+        "Uint8Array",
+        false,
+        0
+      ],
+      "normal": [
+        34251,
+        3,
+        "Float32Array",
+        false,
+        1
+      ],
+      "townWallFit": [
+        34251,
+        3,
+        "Int16Array",
+        false,
+        0
+      ]
+    },
+    "position": [
+      71652.8143997415,
+      0,
+      16878.58779610625
+    ],
+    "render": [
+      "ShaderMaterial",
+      false,
+      true,
+      true
+    ],
+    "userDataKeys": [
+      "beaconTriangles"
+    ]
+  }
+}

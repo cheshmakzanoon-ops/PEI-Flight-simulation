@@ -1,0 +1,9 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -124,0 +125 @@
++import {watchSourisCivic} from './render/qa-souris-civic-stock.ts';
+@@ -2256 +2257,3 @@
+-        drawWorld();
++        if(diagnostic&&route==='souris-waterfront-pass'&&ui.mode==='flight'&&view===0&&options.size===2)
++         watchSourisCivic(drawWorld,renderer,scene,camera,buildings,f);
++        else drawWorld();

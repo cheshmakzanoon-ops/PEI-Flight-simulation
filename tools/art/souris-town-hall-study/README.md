@@ -4,7 +4,9 @@ An original, metre-scale Three.js and TypeScript asset of the Main Street
 frontage at 75 Main Street, Souris. This is a **detached authoring asset**.
 The flight simulator still shows the existing atlas building at this
 location. The tool does not change a streamed mesh, placement, shadows,
-collision or any live choice.
+collision or any live choice. A [separate stock flight check](../../qa/souris-civic-roof-stock/)
+found four unchanged flat cap triangles in the current scene. That
+confirms the original roof draw, not placement of this exterior.
 
 ![Three.js studio renders of the street front and the fitted main roof](proof/front-and-air.webp)
 

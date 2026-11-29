@@ -1,0 +1,34 @@
+{
+  "scope": "Stock-only original Souris Town Hall roof in its actual game owner. Two originally registered Chase views. No candidate or altered viewer.",
+  "routes": {
+    "souris-waterfront-pass": {
+      "errors": [],
+      "frames": {},
+      "start": [
+        72640.44192355892,
+        16774.207538461473,
+        "Chase"
+      ],
+      "transport": [
+        [
+          "index.json",
+          200,
+          "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+        ],
+        [
+          "index.json",
+          200,
+          "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+        ],
+        [
+          "tiles.pack",
+          200,
+          "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+        ]
+      ],
+      "hold": [
+        "Error: expected original nonindexed building packet"
+      ]
+    }
+  }
+}
