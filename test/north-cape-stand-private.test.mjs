@@ -50,15 +50,20 @@ test('all known scenery predicates see exact stock options with editor key, veto
 });
 test('the actual frame submits once, restoring Cape and Wood options with all ordinary terrain leases',()=>{
  const main=R(new URL('../src/main.ts',import.meta.url),'utf8');
+ const capePaint='const paintCapeWorld=';
+ const capeBoundary='const clearCapeLightDispatch=';
  const dispatch='const submitWorld=';
  const frame='const rE=new THREE.Euler';
  const start='const endRidge=world.beginKingsRidgeDraw(camera);';
  const boundary="if(world.tryonRockState==='pending'";
+ assert.equal(main.split(capePaint).length,2);
+ assert.equal(main.split(capeBoundary).length,2);
  assert.equal(main.split(dispatch).length,2);
  assert.equal(main.split(frame).length,2);
  assert.equal(main.split(start).length,2);
  assert.equal(main.split(boundary).length,2);
- const body=main.slice(main.indexOf(dispatch),main.indexOf(frame))+
+ const body=main.slice(main.indexOf(capePaint),main.indexOf(capeBoundary))+
+  main.slice(main.indexOf(dispatch),main.indexOf(frame))+
   '\nbeforeWoodPaint=fixtureWoodPrepaint;\n'+main.slice(main.indexOf(start),main.indexOf(boundary));
  assert(body.length>0);
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
@@ -118,6 +123,11 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   scope.capeLightRoute=i=>scope.SITES[i]?.id==='northcape-light-low';
   scope.lightOption={visible:light};
   scope.capeLightSupported=()=>true;
+  // Keep the actual nested paint helper in the VM. This existing stand
+  // suite represents the stock roof path, not a missing render callback.
+  scope.visitorPhase='idle';
+  scope.visitorShown=false;
+  scope.capeVisitorOption={requested:false};
   // These scopes omit Tryon query bootstrap and intentionally exercise only
   // the original other paint owners, never a live Tryon Standard route.
   scope.reviewCapeSky=false;scope.standardCapeSky=false;
@@ -323,6 +333,24 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   }
   assert.deepEqual(paint(cape,'south21'),[...l,'begin west2','begin south21','end west2',...t]);
   assert.deepEqual(paint(cape,'close south21'),[...l,...submit,...t]);
+ }
+});
+test('actual nested roof callback preserves the original draw when the outer lighthouse holds',()=>{
+ const main=R(new URL('../src/main.ts',import.meta.url),'utf8');
+ const a='const paintCapeWorld=',b='const clearCapeLightDispatch=';
+ assert.equal(main.split(a).length,2);assert.equal(main.split(b).length,2);
+ const script=new Script(ts.transpile('(()=>{'+main.slice(main.indexOf(a),main.indexOf(b))+'paintCapeWorld();})()',
+  {target:ts.ScriptTarget.ES2022}));
+ for(const phase of ['active','held']){
+  const seen=[],scene={},camera={};
+  const renderer={render:(s,c)=>{assert.equal(s,scene);assert.equal(c,camera);seen.push('paint');}};
+  const scope={renderer,camera,scene,capeLightPreview:{phase},visitorPhase:'active',
+   SITES:[{id:'northcape-light-low'}],activeSite:0,view:0,visitorDraw:undefined,visitorReady:()=>true,
+   resetVisitor:hold=>{assert(hold);seen.push('hold');},
+   visitorSteel:{draw:(frame,paint)=>{assert.equal(frame.scene,scene);assert.equal(frame.camera,camera);
+    assert(frame.chase&&frame.ready());assert.equal(frame.mode,'coat');seen.push('borrow');paint();return {condition:'ready'};}}};
+  script.runInNewContext(scope);
+  assert.deepEqual(seen,phase==='active'?['borrow','paint']:['hold','paint']);
  }
 });
 test('angle, distance and lower-lens tapers exactly preserve full passed poses and exact overhead/far/near stock',()=>{
