@@ -1518,11 +1518,11 @@ async function run(){
    const retain=route&&(playing||ui.mode==='paused'||ui.mode==='crash'||
     (ui.mode==='map'||ui.mode==='help'||ui.mode==='credits')&&(ui.previous==='flight'||ui.previous==='paused'||ui.previous==='crash'));
    if(!route||(!retain&&ui.mode!=='dispatch'))world.clearPrinceLandscape();
-   world.checkPrinceLandscape();
    if(route&&ui.mode==='dispatch'&&princeSource){
     if(world.princeLandscapeActive)world.clearPrinceLandscape();
+    // Preparation already runs the complete exact-owner guard.
     world.preparePrinceLandscape(princeSource);
-   }
+   }else world.checkPrinceLandscape();
    if(begin&&f!==princeDeparture){
     princeDeparture=f;
     if((princePreview||princeDispatchClearance===f)&&world.princeLandscapeReady&&f.status==='flying'&&f.y-world.groundHeight(f.x,f.z)>=30){

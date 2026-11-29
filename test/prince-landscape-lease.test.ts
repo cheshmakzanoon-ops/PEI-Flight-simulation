@@ -39,3 +39,24 @@ test('same-token edge movement or changed arrays cannot be mistaken for original
  assert(lens.valid(scene,newRim));
  const rogue=g.clone();mesh.geometry=rogue;lens.close();assert.equal(mesh.geometry,rogue);
 });
+
+test('raw edits fail at every stock or alternate attribute region even without a version change',()=>{
+ const {g,scene,lens,rims}=state();
+ for(const geometry of [g,lens.raised]){
+  for(const key of ['position','normal','uv']){
+   const attr=geometry.getAttribute(key),words=attr.array;
+   const offsets=key==='position'?[0,2,3*114+1,words.length-1]:[0,Math.floor(words.length/2),words.length-1];
+   for(const i of offsets){
+    const saved=words[i],version=(attr as BufferAttribute).version;
+    words[i]=saved+.125;
+    assert(!lens.valid(scene,rims),key+' changed at '+i);
+    assert.equal((attr as BufferAttribute).version,version);
+    words[i]=saved;
+    assert(lens.valid(scene,rims));
+   }
+  }
+  const attr=geometry.index!,words=attr.array,tail=words.length-1,saved=words[tail];
+  words[tail]=0;assert.notEqual(saved,0);assert(!lens.valid(scene,rims));
+  words[tail]=saved;assert(lens.valid(scene,rims));
+ }
+});
