@@ -22,9 +22,10 @@ rectangles, not a measurement of continuously modified terrain.
 
 The geographic imbalance above is in **currently eligible preview data**, not
 in how rugged the real western landscape is or what fraction of each region
-is finished. The western group has not been filmed, the central cell number
-is not today's render count, and the rows establish neither source accuracy
-nor aircraft clearance. Some airport, route, survey and foreground owners
+is finished. A [matched Western Prince flight test](../../tools/qa/western-survey-optics/)
+later isolated the strongest western group and did not find a clearly
+visible upgrade. The central cell number is not a render count, and the
+rows establish neither source accuracy nor aircraft clearance. Some airport, route, survey and foreground owners
 can still supersede a prospect. Water, survey compatibility, native pixels,
 obstacles, physics synchrony and activation must each be checked separately.
 

@@ -1,0 +1,251 @@
+{
+  "rawReceiptSha256": "67b35abc5b849ad7135a2f67d86fe439337e4681fb3d7e6920a07539ac983470",
+  "originalTransport": [
+    [
+      "v1/index.json",
+      200,
+      48378,
+      "b459c10444b85a4b7fa33a7a0ccfbf6fa63162e5db4a6344dd08b9b72831dbf0"
+    ],
+    [
+      "v1/relief-03.pack",
+      200,
+      535813,
+      "b4acdaffe61cc1d0bd60af225535d1209921cb57797d3e6631c12ac36cf2c87d"
+    ]
+  ],
+  "frozenPrelockSha256": "6dccb89f47ccf04241dd8b466bc0e7534511f530731ee51fefbfdf676ad0a3cd",
+  "runStatus": "strict HOLD, the register-projected approximation excluded one changed pixel at the near checkpoint; exact conservative square-intersection supplemental found zero exterior. No release",
+  "captures": {
+    "300": {
+      "distance": 301.424116995745,
+      "geometry": {
+        "old": {
+          "p": {
+            "file": "300-old-p.f32",
+            "bytes": 153228,
+            "sha256": "0bb1ac4226713ee86b7122d5cba7b98c79f73f4d5b319f71274eeefd46d3ce07"
+          },
+          "uv": {
+            "file": "300-old-uv.f32",
+            "bytes": 102152,
+            "sha256": "67b5968eba096c071fe740e0f3014cb34f0f3f86ae14907e376245f09e72d4b5"
+          },
+          "i": {
+            "file": "300-old-i.u16",
+            "bytes": 150528,
+            "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+          },
+          "tri": 25088,
+          "vertices": 12769
+        },
+        "measured": {
+          "p": {
+            "file": "300-measured-p.f32",
+            "bytes": 169176,
+            "sha256": "b73b42ab678770dd4788a2db89a6baba191f8fcb7cfff11126d00478193dc27d"
+          },
+          "uv": {
+            "file": "300-measured-uv.f32",
+            "bytes": 112784,
+            "sha256": "bca28fdf879f3b1f59afbee2fbe97798f48e903344f6d46235adc0a351bff611"
+          },
+          "i": {
+            "file": "300-measured-i.u16",
+            "bytes": 161364,
+            "sha256": "b5cc96f435c02fbb1e6b5c915c67abf0e2a13c27643e2c5e610c4143b3c4c739"
+          },
+          "tri": 26894,
+          "vertices": 14098
+        }
+      },
+      "frames": {
+        "ordinary": {
+          "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2",
+          "stats": [
+            175,
+            289542
+          ],
+          "asset": "300-ordinary.png",
+          "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5"
+        },
+        "stock": {
+          "hash": "3829fe0c8144053a2f84feeba82fc8164f9e7b1141d5c6de6f84a5028270577c",
+          "stats": [
+            175,
+            287736
+          ],
+          "asset": "300-stock.png",
+          "pngSHA256": "c44deea42e5c3cc5ff36cb408e03acb7925a1844e9333b813a155313e5b7a12a"
+        },
+        "repeat": {
+          "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2",
+          "stats": [
+            175,
+            289542
+          ],
+          "asset": "300-repeat.png",
+          "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5"
+        },
+        "restored": {
+          "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2",
+          "stats": [
+            175,
+            289542
+          ],
+          "asset": "300-restored.png",
+          "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5"
+        }
+      },
+      "draw": {
+        "spot": 147,
+        "peers": 174,
+        "active": {
+          "key": "drawElements",
+          "args": [
+            4,
+            80682,
+            5123,
+            0
+          ],
+          "program": 131,
+          "vao": 156,
+          "selected": true
+        },
+        "old": {
+          "key": "drawElements",
+          "args": [
+            4,
+            75264,
+            5123,
+            0
+          ],
+          "program": 131,
+          "vao": 192,
+          "selected": true
+        },
+        "sourceAndGPUExactLanes": [
+          "position:f32x3",
+          "uv:f32x2",
+          "index:u16"
+        ],
+        "surveyLight": false
+      }
+    },
+    "650": {
+      "distance": 654.5981383220143,
+      "geometry": {
+        "old": {
+          "p": {
+            "file": "650-old-p.f32",
+            "bytes": 153228,
+            "sha256": "0bb1ac4226713ee86b7122d5cba7b98c79f73f4d5b319f71274eeefd46d3ce07"
+          },
+          "uv": {
+            "file": "650-old-uv.f32",
+            "bytes": 102152,
+            "sha256": "67b5968eba096c071fe740e0f3014cb34f0f3f86ae14907e376245f09e72d4b5"
+          },
+          "i": {
+            "file": "650-old-i.u16",
+            "bytes": 150528,
+            "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+          },
+          "tri": 25088,
+          "vertices": 12769
+        },
+        "measured": {
+          "p": {
+            "file": "650-measured-p.f32",
+            "bytes": 169176,
+            "sha256": "b73b42ab678770dd4788a2db89a6baba191f8fcb7cfff11126d00478193dc27d"
+          },
+          "uv": {
+            "file": "650-measured-uv.f32",
+            "bytes": 112784,
+            "sha256": "bca28fdf879f3b1f59afbee2fbe97798f48e903344f6d46235adc0a351bff611"
+          },
+          "i": {
+            "file": "650-measured-i.u16",
+            "bytes": 161364,
+            "sha256": "b5cc96f435c02fbb1e6b5c915c67abf0e2a13c27643e2c5e610c4143b3c4c739"
+          },
+          "tri": 26894,
+          "vertices": 14098
+        }
+      },
+      "frames": {
+        "ordinary": {
+          "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b",
+          "stats": [
+            174,
+            296658
+          ],
+          "asset": "650-ordinary.png",
+          "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4"
+        },
+        "stock": {
+          "hash": "81323403b1cdc478d9f3f198941ae5b2b64c7765f23329a61e41b86e61eb6bb4",
+          "stats": [
+            174,
+            294852
+          ],
+          "asset": "650-stock.png",
+          "pngSHA256": "34b3ee55cd77d7aed334669df36d1c7adceede3ed0c7a597b76b83d606cf12f2"
+        },
+        "repeat": {
+          "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b",
+          "stats": [
+            174,
+            296658
+          ],
+          "asset": "650-repeat.png",
+          "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4"
+        },
+        "restored": {
+          "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b",
+          "stats": [
+            174,
+            296658
+          ],
+          "asset": "650-restored.png",
+          "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4"
+        }
+      },
+      "draw": {
+        "spot": 146,
+        "peers": 173,
+        "active": {
+          "key": "drawElements",
+          "args": [
+            4,
+            80682,
+            5123,
+            0
+          ],
+          "program": 131,
+          "vao": 155,
+          "selected": true
+        },
+        "old": {
+          "key": "drawElements",
+          "args": [
+            4,
+            75264,
+            5123,
+            0
+          ],
+          "program": 131,
+          "vao": 191,
+          "selected": true
+        },
+        "sourceAndGPUExactLanes": [
+          "position:f32x3",
+          "uv:f32x2",
+          "index:u16"
+        ],
+        "surveyLight": false
+      }
+    }
+  }
+}

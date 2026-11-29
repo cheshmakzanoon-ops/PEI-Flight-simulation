@@ -1,0 +1,164 @@
+{
+  "scope": "Two independent ordinary flights, not pixel-matched. Raw digest and field frames retained in QA archive.",
+  "stock-live": {
+    "actualReceiptSHA256": "20ac0a6848982e314ed66fed5007462ed6f7475e666b50084b1890b877c39c7f",
+    "start": [
+      -52626.04410985536,
+      -16184.571426749788,
+      "Chase"
+    ],
+    "transport": [],
+    "routeErrors": [],
+    "cut": {
+      "300": {
+        "frames": {
+          "t": 6.066666666666648,
+          "distance": 304.21195624318636,
+          "stats": [
+            175,
+            287772
+          ],
+          "adaptive": null,
+          "hash": "9c1fa3f308b7ac4bd2f68c68ff28259c383a01f0b65d4c85fae73b91d3afa040"
+        },
+        "next": {
+          "t": 6.166666666666647,
+          "distance": 309.23015221083085,
+          "stats": [
+            175,
+            287772
+          ],
+          "adaptive": null,
+          "hash": "3af0bc32b01f79a0e35f688476e175f6e97e262f24eb3e73fc615b2ef4bdceae"
+        }
+      },
+      "650": {
+        "frames": {
+          "t": 12.988888888888846,
+          "distance": 651.8068649660195,
+          "stats": [
+            174,
+            294984
+          ],
+          "adaptive": null,
+          "hash": "0867970bf5e8b13254a1ab07c9fa09cd16a0cfe7f11c9f716bf9501f98ead320"
+        },
+        "next": {
+          "t": 13.088888888888846,
+          "distance": 656.8311725530252,
+          "stats": [
+            174,
+            294984
+          ],
+          "adaptive": null,
+          "hash": "7c913814c9c9cb50686f28bcaaa3f303eb9500941df6b65d65e80488150efe6b"
+        }
+      }
+    }
+  },
+  "optional-west-live": {
+    "actualReceiptSHA256": "4d3294b81de23c608511efa0f29f6345af94def6887a6daab0792f8c79ed54c8",
+    "start": [
+      -52626.04410985536,
+      -16184.571426749788,
+      "Chase"
+    ],
+    "transport": [
+      [
+        "v1/index.json",
+        200,
+        48378,
+        "b459c10444b85a4b7fa33a7a0ccfbf6fa63162e5db4a6344dd08b9b72831dbf0"
+      ],
+      [
+        "v1/relief-03.pack",
+        200,
+        535813,
+        "b4acdaffe61cc1d0bd60af225535d1209921cb57797d3e6631c12ac36cf2c87d"
+      ]
+    ],
+    "routeErrors": [],
+    "cut": {
+      "300": {
+        "frames": {
+          "t": 6.044444444444426,
+          "distance": 303.0968164708961,
+          "stats": [
+            175,
+            289502
+          ],
+          "adaptive": {
+            "active": [
+              "7-8",
+              "7-9"
+            ],
+            "ready": 2,
+            "inflight": 0,
+            "failed": 0,
+            "refined": 91
+          },
+          "hash": "38cb3480d35529f9e3af231e454c87b09cc399748398d60f6264c939698985e8"
+        },
+        "next": {
+          "t": 6.144444444444425,
+          "distance": 308.11498809743875,
+          "stats": [
+            175,
+            289502
+          ],
+          "adaptive": {
+            "active": [
+              "7-8",
+              "7-9"
+            ],
+            "ready": 2,
+            "inflight": 0,
+            "failed": 0,
+            "refined": 91
+          },
+          "hash": "2728b10a87622404b4d4b5b59456153b2d7216427cbd2c28985d1d74a8b4a302"
+        }
+      },
+      "650": {
+        "frames": {
+          "t": 13.02222222222218,
+          "distance": 653.4816263848604,
+          "stats": [
+            174,
+            296686
+          ],
+          "adaptive": {
+            "active": [
+              "7-8",
+              "7-9"
+            ],
+            "ready": 2,
+            "inflight": 0,
+            "failed": 0,
+            "refined": 91
+          },
+          "hash": "4a582c723923cd9f9ec5a8b2efd9c18384fbd25793ac355b1f00f5736c2f1cbc"
+        },
+        "next": {
+          "t": 13.12222222222218,
+          "distance": 658.5059572689095,
+          "stats": [
+            174,
+            296686
+          ],
+          "adaptive": {
+            "active": [
+              "7-8",
+              "7-9"
+            ],
+            "ready": 2,
+            "inflight": 0,
+            "failed": 0,
+            "refined": 91
+          },
+          "hash": "026c9869660ac6e0a682fa86c4cb2640bd5e25c9744a04bf441ae40b935f8009"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "comparison": "same eyes and same instant; only live tile 7-8 base vs active",
+  "strict": false,
+  "opticallyConvincingForTheseViews": false,
+  "checkpoints": {
+    "300": {
+      "distance": 301.424116995745,
+      "targetBoundsXY": [
+        617,
+        406,
+        729,
+        438
+      ],
+      "targetPixels": 2260,
+      "targetAnyRGBChange": 1915,
+      "targetRGBDeltaAtLeast4": 466,
+      "supplementalConservativeTargetCentrePixels": 2130,
+      "supplementalConservativeTargetCentreDeltaAtLeast4": 465,
+      "supplementalChangedOutsideUnpaddedClip": 0,
+      "changedAll": 13730,
+      "trianglesRemoved": 156,
+      "trianglesAdded": 1962,
+      "conservativeSupportPixels": 32523,
+      "unmodifiedActualPeerDraws": 174,
+      "strict": {
+        "sameOptionalRestoredRGBA": true,
+        "sameOptionalRepeatRGBA": true,
+        "changedAlpha": 0,
+        "changedOutsideConservativeSupport": 1
+      },
+      "drawDelta": 0,
+      "triDelta": 1806,
+      "strictPass": false
+    },
+    "650": {
+      "distance": 654.5981383220143,
+      "targetBoundsXY": [
+        656,
+        467,
+        830,
+        541
+      ],
+      "targetPixels": 7815,
+      "targetAnyRGBChange": 6745,
+      "targetRGBDeltaAtLeast4": 1258,
+      "supplementalConservativeTargetCentrePixels": 7633,
+      "supplementalConservativeTargetCentreDeltaAtLeast4": 1253,
+      "supplementalChangedOutsideUnpaddedClip": 0,
+      "changedAll": 27793,
+      "trianglesRemoved": 156,
+      "trianglesAdded": 1962,
+      "conservativeSupportPixels": 64213,
+      "unmodifiedActualPeerDraws": 173,
+      "strict": {
+        "sameOptionalRestoredRGBA": true,
+        "sameOptionalRepeatRGBA": true,
+        "changedAlpha": 0,
+        "changedOutsideConservativeSupport": 0
+      },
+      "drawDelta": 0,
+      "triDelta": 1806,
+      "strictPass": true
+    }
+  },
+  "disposition": "detached evidence only; no client or live scenery change"
+}
