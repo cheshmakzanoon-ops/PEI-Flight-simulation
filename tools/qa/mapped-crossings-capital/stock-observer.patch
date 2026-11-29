@@ -1,0 +1,12 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -0,0 +1 @@
++import {observeCoreRoad} from './road-marking-stock-probe.ts';
+@@ -1399,0 +1401,5 @@
++ let qaRoadNeutral=false;
++ observeCoreRoad(renderer,scene,camera,()=>({
++  site:SITES[activeSite].id,mode:ui.mode,view,plane:{x:f.x,y:f.y,z:f.z,time:f.time,status:f.status},
++  roadHash:roads?.sourceGeometrySha256,roadRoot:(roads as unknown as {root?:THREE.Group})?.root,mesh:(roads as unknown as {visible?:Map<string,THREE.Mesh>})?.visible?.get('1,5'),neutral:qaRoadNeutral,
++ }));
+@@ -1402,0 +1409 @@
++  qaRoadNeutral=u.pitch===0&&u.roll===0&&u.yaw===0&&u.power===0&&!u.brake;

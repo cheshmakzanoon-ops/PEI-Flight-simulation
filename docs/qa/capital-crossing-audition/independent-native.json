@@ -1,0 +1,168 @@
+{
+  "unchangedProductionRoadTableSha256": "de77e7550f61071aaa09c838dfbd4c7064a54928eafefb08feafe457369aa906",
+  "frozenRoadObserverSealSha256": "3c50a6519fd7735bfde3cd1d42a650be2fc012bcf6fad4f3bd5b5eb97db840d5",
+  "exactWholeGeometrySourcePins": {
+    "position": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+    "color": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+    "roadSurface": "6a0c5df4fd78702ef02f7400dd7172bbe85a7bd9a4d9e3e5a08861155d5159d8",
+    "normal": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801"
+  },
+  "exactStockCrossingSlotSha256Offline": "6a7be4b0c97e7826e4d207025268d6c7ff0e8a49dd002ed1b4c1e249d5fe6430",
+  "proposedRoles": [
+    {
+      "way": 257312891,
+      "style": "zebra",
+      "roadVertexStart": 3474,
+      "oldSourceRowSegmentSubstep": [
+        229,
+        0,
+        0,
+        2
+      ],
+      "minMetricRectangleInsideOriginalPanelEdgeM": 0.39200466605416134
+    },
+    {
+      "way": 1558211873,
+      "style": "lines",
+      "roadVertexStart": 16692,
+      "oldSourceRowSegmentSubstep": [
+        1037,
+        0,
+        0,
+        5
+      ],
+      "minMetricRectangleInsideOriginalPanelEdgeM": 0.3919682108684779
+    },
+    {
+      "way": 256356460,
+      "style": "lines",
+      "roadVertexStart": 17100,
+      "oldSourceRowSegmentSubstep": [
+        1070,
+        0,
+        0,
+        5
+      ],
+      "minMetricRectangleInsideOriginalPanelEdgeM": 0.3919191220416394
+    }
+  ],
+  "nativeFrames": [
+    {
+      "lockedT": 18,
+      "actualT": 18.022222222222485,
+      "ordinaryRolePass": false,
+      "pVWorldFullEnvelopeStrict": true,
+      "originalOwnerHistory": [
+        {
+          "time": 0,
+          "owner": "3ce588df-4c5e-494a-8ff4-33491f5e8267",
+          "geometry": "7d5901ac-3e2f-4909-9026-db9b43871333",
+          "base": "56515726-7ec9-43ed-b5c6-2f7c058d4dce",
+          "program": "pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1|mapped-crossings-v1"
+        }
+      ],
+      "pngSHA256s": {
+        "old": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "A0": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "B0": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "A1": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "B1": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "A2": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "B2": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72",
+        "restore": "ff28b64556623b97d8e4e902e39f8cc299c9a679cd4525d250327f3a696d7a72"
+      },
+      "roles": [
+        {
+          "way": 257312891,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 0,
+          "exactClosedEnvelope": 8,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": null
+        },
+        {
+          "way": 1558211873,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 0,
+          "exactClosedEnvelope": 9,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": null
+        },
+        {
+          "way": 256356460,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 0,
+          "exactClosedEnvelope": 6,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": null
+        }
+      ],
+      "exactStockRestoreAlphaQueue": true
+    },
+    {
+      "lockedT": 22,
+      "actualT": 22.011111111111997,
+      "ordinaryRolePass": false,
+      "pVWorldFullEnvelopeStrict": true,
+      "originalOwnerHistory": [
+        {
+          "time": 0,
+          "owner": "3ce588df-4c5e-494a-8ff4-33491f5e8267",
+          "geometry": "7d5901ac-3e2f-4909-9026-db9b43871333",
+          "base": "56515726-7ec9-43ed-b5c6-2f7c058d4dce",
+          "program": "pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1|mapped-crossings-v1"
+        }
+      ],
+      "pngSHA256s": {
+        "old": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7",
+        "A0": "634323025a0483bbd9c8b9b81fb7b07eec0fdd602614002a36f52a91718f4f93",
+        "B0": "ad000b5e79d2fa6358eab2fb9b52c6c9f9995bda0ae1569b05952bfd58ae309b",
+        "A1": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7",
+        "B1": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7",
+        "A2": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7",
+        "B2": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7",
+        "restore": "bff4785984efd2f4a16fb4556ce039250e7f920aae31dfde14e739d8faa754c7"
+      },
+      "roles": [
+        {
+          "way": 257312891,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 1,
+          "exactClosedEnvelope": 10,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": [
+            121,
+            369,
+            122,
+            370
+          ]
+        },
+        {
+          "way": 1558211873,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 0,
+          "exactClosedEnvelope": 13,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": null
+        },
+        {
+          "way": 256356460,
+          "wholeSignedPixels": 0,
+          "actualVisibleAny": 0,
+          "exactClosedEnvelope": 7,
+          "exterior": 0,
+          "opposedSigns": true,
+          "nativeSignedXYXY": null
+        }
+      ],
+      "exactStockRestoreAlphaQueue": true
+    }
+  ],
+  "complete": true,
+  "fixedVisibilityPass": false
+}

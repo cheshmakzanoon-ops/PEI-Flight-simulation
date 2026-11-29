@@ -33,3 +33,5 @@ The two Summerside ladders visible in the older aerial reference each had pixels
 The two diagnostic colours test the depth-tested paint itself. A second scorer independently rebuilds the selected panels in the four road meshes from their registered vertices and projects each crossing into the real camera: no ordinary or diagnostic change fell outside the conservative projected screen bounds. [Captured matrices and frame hashes](../../tools/qa/mapped-crossings/native-receipt.json) · [Replay the native comparison](../../tools/qa/mapped-crossings/README.md) · [Geographic and memory registration](../../tools/qa/mapped-crossings/geometry.json).
 
 The later [Kings County source check](kings-crossing-source/) did not find a qualifying node and footway pair in the three fixed town areas. No crossings were inferred from roads alone.
+
+The separate [Charlottetown historic-core audition](capital-crossing-audition/) matched three new source rows to old road panels but held them when the original road was not reliably visible in the two normal flight views.

@@ -1,0 +1,483 @@
+{
+ "1,5": {
+  "count": 37260,
+  "original": {
+   "position": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+   "color": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+   "roadSurface": "6a0c5df4fd78702ef02f7400dd7172bbe85a7bd9a4d9e3e5a08861155d5159d8",
+   "normal": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801"
+  },
+  "material": "pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1",
+  "mappedPanels": [
+   {
+    "row": 160,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 742705185,
+    "tag": "zebra",
+    "center": [
+     6259.085735134947,
+     28418.517158583476
+    ],
+    "size": [
+     2.3767090692840784,
+     1.2
+    ],
+    "start": 2370
+   },
+   {
+    "row": 229,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 2,
+    "way": 257312891,
+    "tag": "zebra",
+    "center": [
+     5759.971842233451,
+     29550.6872050406
+    ],
+    "size": [
+     2.402732232846113,
+     1.2
+    ],
+    "start": 3474
+   },
+   {
+    "row": 772,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 4,
+    "way": 1561841076,
+    "tag": "zebra",
+    "center": [
+     6288.884772718002,
+     28287.095652484
+    ],
+    "size": [
+     2.4078643674153337,
+     1.2
+    ],
+    "start": 12324
+   },
+   {
+    "row": 808,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 742705187,
+    "tag": "lines",
+    "center": [
+     6248.736809667348,
+     28489.39826783422
+    ],
+    "size": [
+     2.3980974974583122,
+     1.2
+    ],
+    "start": 13014
+   },
+   {
+    "row": 808,
+    "originalSegment": 5,
+    "first": 0,
+    "substep": 7,
+    "way": 742705184,
+    "tag": "lines",
+    "center": [
+     6266.779865690175,
+     28408.410818123106
+    ],
+    "size": [
+     2.391137463523132,
+     1.2
+    ],
+    "start": 13134
+   },
+   {
+    "row": 941,
+    "originalSegment": 5,
+    "first": 0,
+    "substep": 0,
+    "way": 703439771,
+    "tag": "lines",
+    "center": [
+     6212.8385533364435,
+     28561.53272775272
+    ],
+    "size": [
+     2.305966034741103,
+     1.2
+    ],
+    "start": 15156
+   },
+   {
+    "row": 1037,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 5,
+    "way": 1558211873,
+    "tag": "lines",
+    "center": [
+     5790.611180456208,
+     29597.745791557212
+    ],
+    "size": [
+     2.39454937997463,
+     1.2
+    ],
+    "start": 16692
+   },
+   {
+    "row": 1070,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 5,
+    "way": 256356460,
+    "tag": "lines",
+    "center": [
+     5749.793339630857,
+     29553.403948852505
+    ],
+    "size": [
+     2.38678202166392,
+     1.2
+    ],
+    "start": 17100
+   },
+   {
+    "row": 1377,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 5,
+    "way": 703439770,
+    "tag": "lines",
+    "center": [
+     6200.384003166283,
+     28557.297165287793
+    ],
+    "size": [
+     2.2799456699004725,
+     1.2
+    ],
+    "start": 22080
+   },
+   {
+    "row": 1463,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 703439768,
+    "tag": "lines",
+    "center": [
+     6202.507464804163,
+     28546.930965915708
+    ],
+    "size": [
+     2.3803918942851734,
+     1.2
+    ],
+    "start": 23646
+   },
+   {
+    "row": 1538,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1537278199,
+    "tag": "lines",
+    "center": [
+     6252.62862971892,
+     28424.070629189006
+    ],
+    "size": [
+     2.3636848059151583,
+     1.2
+    ],
+    "start": 25194
+   },
+   {
+    "row": 1538,
+    "originalSegment": 1,
+    "first": 0,
+    "substep": 3,
+    "way": 1537465726,
+    "tag": "lines",
+    "center": [
+     6083.220214250592,
+     28368.322137561332
+    ],
+    "size": [
+     2.378772312752414,
+     1.2
+    ],
+    "start": 25236
+   }
+  ],
+  "extraGPUBytes": 37260,
+  "vertexUniformPayloadBytes": 288
+ },
+ "-9,2": {
+  "count": 16086,
+  "original": {
+   "position": "8b6885ff95321a30f0caa02c95c9816950721248714f10df9540901631c66b78",
+   "color": "44e3510f94e802b586e71369f4db87ccfd91efbf844269bcd8ec1ceb8e720aed",
+   "roadSurface": "aff759a5d6f35eb6fca1ea82577080b098b783163928d063d254a7f400707a0a",
+   "normal": "cbc1adbcbc2639715835f6334e6bef73ad82563e41ffa517f409849c3d60736f"
+  },
+  "material": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+  "mappedPanels": [
+   {
+    "row": 2791,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 6,
+    "way": 1569831191,
+    "tag": "ladder",
+    "center": [
+     -44757.77328160195,
+     12184.721759915454
+    ],
+    "size": [
+     2.9976966870591237,
+     1.2
+    ],
+    "start": 7326
+   },
+   {
+    "row": 2910,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 1,
+    "way": 1461955023,
+    "tag": "ladder",
+    "center": [
+     -44899.1788390552,
+     12213.462606404568
+    ],
+    "size": [
+     3.0610085339142166,
+     1.2
+    ],
+    "start": 9114
+   },
+   {
+    "row": 2918,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1222375514,
+    "tag": "lines",
+    "center": [
+     -44910.93621842113,
+     12202.919007030294
+    ],
+    "size": [
+     2.9840512788289497,
+     1.2
+    ],
+    "start": 9174
+   }
+  ],
+  "extraGPUBytes": 16086,
+  "vertexUniformPayloadBytes": 288
+ },
+ "-10,2": {
+  "count": 12990,
+  "original": {
+   "position": "36266d12e25959d58a83742db4ea84f142ed9c09d65cb356c7aca4474e0fbf0a",
+   "color": "2e2690d686665717cbc50f5caf317299280757ec7e563dd3f10ee42193aa2081",
+   "roadSurface": "24f7d14d029611d52600e35efe2231e3e0122366092b21ff124a9117229f2425",
+   "normal": "f45431eee125725870160800a6fc5de24044e5c48f03f9c0b659639212335d4a"
+  },
+  "material": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+  "mappedPanels": [
+   {
+    "row": 2361,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1569831183,
+    "tag": "lines",
+    "center": [
+     -45180.869401982134,
+     12036.08580921657
+    ],
+    "size": [
+     2.4067918595191737,
+     1.2
+    ],
+    "start": 876
+   },
+   {
+    "row": 2361,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 3,
+    "way": 1569831178,
+    "tag": "lines",
+    "center": [
+     -45277.644104096544,
+     12014.21984938162
+    ],
+    "size": [
+     2.405597627465091,
+     1.2
+    ],
+    "start": 894
+   },
+   {
+    "row": 2379,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1569831177,
+    "tag": "lines",
+    "center": [
+     -45289.591097802826,
+     12011.475016763587
+    ],
+    "size": [
+     2.3985702017266575,
+     1.2
+    ],
+    "start": 1032
+   },
+   {
+    "row": 2456,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 7,
+    "way": 1452747397,
+    "tag": "lines",
+    "center": [
+     -45182.653202038244,
+     12099.33520693638
+    ],
+    "size": [
+     3.0838124884685167,
+     1.2
+    ],
+    "start": 2124
+   },
+   {
+    "row": 2599,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1225333095,
+    "tag": "lines",
+    "center": [
+     -45198.94292746816,
+     12094.709881856257
+    ],
+    "size": [
+     3.056867181938477,
+     1.2
+    ],
+    "start": 3804
+   },
+   {
+    "row": 2616,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 1,
+    "way": 1569831179,
+    "tag": "lines",
+    "center": [
+     -45283.334719517836,
+     12018.292022841037
+    ],
+    "size": [
+     2.376077855038743,
+     1.2
+    ],
+    "start": 4176
+   },
+   {
+    "row": 2649,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1569831188,
+    "tag": "lines",
+    "center": [
+     -45186.493593888335,
+     12088.977623719042
+    ],
+    "size": [
+     3.0314799694528283,
+     1.2
+    ],
+    "start": 4596
+   },
+   {
+    "row": 2735,
+    "originalSegment": 1,
+    "first": 0,
+    "substep": 3,
+    "way": 1569831186,
+    "tag": "lines",
+    "center": [
+     -45192.4811153268,
+     12106.196227379765
+    ],
+    "size": [
+     2.280283807692544,
+     1.2
+    ],
+    "start": 5838
+   },
+   {
+    "row": 2884,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1569831176,
+    "tag": "lines",
+    "center": [
+     -45281.25269016787,
+     12008.22552244114
+    ],
+    "size": [
+     2.3791860215083784,
+     1.2
+    ],
+    "start": 7566
+   }
+  ],
+  "extraGPUBytes": 12990,
+  "vertexUniformPayloadBytes": 288
+ },
+ "-3,3": {
+  "count": 4188,
+  "original": {
+   "position": "2a8816f5e715d0cd99e542b11d2eb841d47339f0bfa0a6a5eec729be4cd97e1d",
+   "color": "3be608d07c488d931436338340998645d7fe8bc00d530850a54a0b376361253e",
+   "roadSurface": "c0f5bcfb8a47c397f29dfbfa79092018c9925c2f9539734379ef922600493db5",
+   "normal": "388f5699599b6feca3e0cd6bead3b4e28c878602e0d657a61fae826f2a1ec0b8"
+  },
+  "material": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+  "mappedPanels": [
+   {
+    "row": 10030,
+    "originalSegment": 0,
+    "first": 0,
+    "substep": 0,
+    "way": 1485172941,
+    "tag": "lines",
+    "center": [
+     -11430.553222698232,
+     16104.0761764435
+    ],
+    "size": [
+     2.9653911621663642,
+     1.2
+    ],
+    "start": 2586
+   }
+  ],
+  "extraGPUBytes": 4188,
+  "vertexUniformPayloadBytes": 288
+ }
+}

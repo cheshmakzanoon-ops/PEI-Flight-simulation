@@ -1,0 +1,5 @@
+# Dated candidate crosswalk metadata, not player data
+
+This source-only supplement contains three prospectively bounded records from the same November 1, 2026 public Geofabrik PEI extract as the [original adapted database](../mapped-crossings/). Adapted database © OpenStreetMap contributors under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The separate Statistics Canada National Road Network PE edition 22_1, Natural Resources Canada terrain and the other original project public data retain their original notices. No map photographs or the raw PBF are included. Existing source pairs in those data are not independent observations. The metadata reflects the dated map and proposed artwork, not current road conditions, marking widths or travel guidance.
+
+The archived 25-row byte table is only an offline geometry budget witness, **not** the game’s original generated source. The actual live [stock-only study failed visibility](../../../docs/qa/capital-crossing-audition/); do not copy this packet into the product.
