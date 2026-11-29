@@ -77,6 +77,10 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   // exactly as a plain page, or as a ready lighthouse page for the opt-in case.
   // This frame fixture has no explicit Hangar 9 Dispatch selection.
   scope.hangar9Apron=undefined;
+  // A source-sliced frame omits Dispatch setup. This flight is not the
+  // Kings departure, so it has no warmed terrain lease or readiness grant.
+  scope.kingsShoulder=undefined;scope.dispatch=false;scope.fieldRoute=false;
+  scope.shoulderReadyDisplayed=false;
   // The source-sliced VM has no page bootstrap or asynchronous import.
   // Model an unconsented/cold page, a settled Wood module, and that module
   // being present while an unrelated departure renders.
