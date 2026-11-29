@@ -13,7 +13,8 @@ genuine Begin, had the same four original flat roof faces at virtual
 world elevation **27.3104 m**, from tile `q130331`, source feature 72.
 Their uncropped mathematical projected areas were 939 and 1,317 pixel².
 Those are original triangle projections, not proof of visible rendered
-foreground ownership or a range for real aircraft.
+foreground ownership or a range for real aircraft. A [separate native front-face check](../souris-civic-front-stock/)
+identifies the original Main Street façade pixels without changing the roof.
 
 The earlier attempted recorder assumed that the original building tile
 was always nonindexed, as it is while stationary in Dispatch. It stopped
