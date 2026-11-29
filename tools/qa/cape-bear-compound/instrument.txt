@@ -31,7 +31,7 @@ if(Reflect.get(window,'__capeCohortQA')===true){
     const originalCrown=o?.crown,crownStock=originalCrown?.geometry;
     const building=Reflect.get(buildings??{},'meshes')?.get('q1100') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
     const stockBuilding=building?.geometry;
-    let movedCrown:THREE.InstancedBufferGeometry|undefined,withoutOwner:THREE.BufferGeometry|undefined;
+    let movedCrown:THREE.InstancedBufferGeometry|undefined,markedCrown:THREE.InstancedBufferGeometry|undefined,withoutOwner:THREE.BufferGeometry|undefined;
     let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined;
     let wet:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
     try{
@@ -85,7 +85,7 @@ if(Reflect.get(window,'__capeCohortQA')===true){
      const ta=qaCapeProject(la[0],la[1]),tb=qaCapeProject(lb[0],lb[1]);
      tower.mesh.rotation.y=Math.atan2(ta.z-tb.z,tb.x-ta.x);
      tower.mesh.name='Private Cape Bear reconstruction';
-     const flag=new Float32Array(g.instanceCount);
+     const flag=new Float32Array(g.instanceCount),rootFlag=new Float32Array(g.instanceCount);
      const src=g.getAttribute('stem'),shape=g.getAttribute('shape'),hedge=g.getAttribute('hedgeGround');
      const expected=new Map(j.owners.map((v:number[])=>[v[0]+':'+v[1],v]));
      const wanted=new Set(j.wanted.map((v:number[])=>v.join(':')));
@@ -100,7 +100,7 @@ if(Reflect.get(window,'__capeCohortQA')===true){
         hx+rx>=X-margin&&hx-rx<=U+margin&&hz+rz>=Z-margin&&hz-rz<=V+margin;
       if(!known){if(overlap)throw Error('unknown local owner '+key);continue;}
       if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);
-      if(rootY.has(key)){stem[3*k+1]=rootY.get(key)!;seated++;}
+      if(rootY.has(key)){rootFlag[k]=1;stem[3*k+1]=rootY.get(key)!;seated++;}
       const exact=[x,z,src.getY(k),shape.getX(k),shape.getY(k),shape.getZ(k),shape.getW(k),hedge.getX(k),hedge.getY(k),hedge.getZ(k),hedge.getW(k)];
       if(!exact.every((n,i)=>n===(known as number[])[i]))throw Error('different local roles');
       if(wanted.has(key)){flag[k]=1;live++;}
@@ -114,6 +114,34 @@ if(Reflect.get(window,'__capeCohortQA')===true){
       const a=m!.clone();a.uniforms=m!.uniforms;a.vertexShader=v;a.fragmentShader=f;extra.push(a);return a;
      }
      const oldMain='void main(){';
+     const originalCrownMaterial=originalCrown.material;
+     const crownEnd='#include <colorspace_fragment>';
+     if(originalCrownMaterial.vertexShader.split(oldMain).length!==2||originalCrownMaterial.fragmentShader.split(crownEnd).length!==2)
+       throw Error('Unknown canopy marker shader');
+     const crownKey=new THREE.InstancedBufferAttribute(rootFlag,1);
+     movedCrown.setAttribute('qaRoot',crownKey);
+     markedCrown=g.clone();markedCrown.setAttribute('qaRoot',crownKey);markedCrown.instanceCount=g.instanceCount;
+     function markCrown(sign:string){
+      const a=originalCrownMaterial.clone();extra.push(a);a.uniforms=originalCrownMaterial.uniforms;
+      a.vertexShader='attribute float qaRoot;varying float qaRootV;\n'+originalCrownMaterial.vertexShader.replace(oldMain,oldMain+'qaRootV=qaRoot;');
+      a.fragmentShader='varying float qaRootV;\n'+originalCrownMaterial.fragmentShader.replace(crownEnd,crownEnd+'\n if(qaRootV>.5)gl_FragColor.rgb=vec3('+sign+');');
+      return a;
+     }
+     const cA=markCrown('1.,0.,1.'),cB=markCrown('0.,1.,0.');
+     const ocean=Reflect.get(world,'woodOldOcean') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+     const curtains=new Set<THREE.Object3D>(Reflect.get(world,'shoreFaces') as THREE.Object3D[]);
+     if(!ocean||!ocean.visible||ocean.parent!==scene||!(ocean.geometry instanceof THREE.PlaneGeometry)||
+        ocean.geometry.index?.count!==160*160*6||!(ocean.material instanceof THREE.ShaderMaterial)||
+        ocean.rotation.x!==-Math.PI/2||ocean.position.y!==-.055||!curtains.size)throw Error('Unowned sea floor');
+     const markedWater=new Map<THREE.ShaderMaterial,Map<string,THREE.ShaderMaterial>>();
+     function seaMark(old:THREE.ShaderMaterial,stamp:'0.'|'1.'){
+      let cache=markedWater.get(old);if(!cache)markedWater.set(old,cache=new Map());
+      let found=cache.get(stamp);if(found)return found;
+      if(old.fragmentShader.split(crownEnd).length!==2)throw Error('Unknown active sea/curtain material');
+      found=old.clone();found.uniforms=old.uniforms;extra.push(found);cache.set(stamp,found);
+      found.fragmentShader=old.fragmentShader.replace(crownEnd,crownEnd+'\n gl_FragColor.rgb=vec3('+stamp+');');
+      return found;
+     }
      const overlay=' gl_FragColor=vec4(.015,.021,.012,ramp*(.10+.18*mask));';
      if(m.vertexShader.split(oldMain).length!==2||m.fragmentShader.split(overlay).length!==2||m.fragmentShader.split(oldMain).length!==2)throw Error('unknown original shade');
      const taggedV=m.vertexShader.replace(oldMain,'attribute float qaOwnerCut;varying float qaCapeOwner;'+oldMain+'qaCapeOwner=qaOwnerCut;');
@@ -145,18 +173,26 @@ if(Reflect.get(window,'__capeCohortQA')===true){
      wet.name='private QA Cape raised shadow';actualV.colorWrite=false;scene.add(wet);
      try{normal.call(this,scene,camera);}finally{scene.remove(wet);actualV.colorWrite=true;}
      const records:any={};
-     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'='')=>{
+     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'='',crownMark?:THREE.ShaderMaterial,whitenWater?:'0.'|'1.')=>{
       actual.geometry=terrainChanged?newGrade!:stock!;shade.geometry=originalMat===m?g:tagged!;shade.material=originalMat;
-      originalCrown.geometry=crown?movedCrown!:crownStock;
+      originalCrown.geometry=crown?movedCrown!:crownMark?markedCrown!:crownStock;
       building.geometry=model?withoutOwner!:stockBuilding;
       if(model==='with'||model==='sealed'){
        tower!.mesh.geometry=model==='sealed'?groundSeal!:tower!.correctedGeometry;
        scene.add(tower!.mesh);
       }
-      const order:string[]=[];let count=0;
+      const order:string[]=[];let count=0,sea=0,shores=0;
       renderer.renderBufferDirect=function(...a){
        order.push(a[4]===tower?.mesh?("tower:"+a[5]?.materialIndex):a[4].uuid);
-       const out=submit.apply(this,a);
+       let alternative=crownMark&&a[4]===originalCrown?crownMark:undefined;
+       if(a[4]===ocean||curtains.has(a[4])){
+        if(a[4]===ocean)sea++;else shores++;
+        if(whitenWater){
+         if(a[3]instanceof THREE.ShaderMaterial)alternative=seaMark(a[3],whitenWater);
+         else throw Error('Unknown sea or curtain blending stage');
+        }
+       }
+       const out=alternative?submit.call(this,a[0],a[1],a[2],alternative,a[4],a[5]):submit.apply(this,a);
        if(newMat&&a[4]===shade){
         wet!.material=newMat;
         wet!.modelViewMatrix.multiplyMatrices(camera.matrixWorldInverse,wet!.matrixWorld);
@@ -165,15 +201,23 @@ if(Reflect.get(window,'__capeCohortQA')===true){
        }
        return out;
       };
-      try{normal.call(this,scene,camera);records[k]={png:renderer.domElement.toDataURL('image/png'),order,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,count};}
+      try{normal.call(this,scene,camera);records[k]={png:renderer.domElement.toDataURL('image/png'),order,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,count,sea,shores};}
       finally{renderer.renderBufferDirect=submit;if(tower!.mesh.parent===scene)scene.remove(tower!.mesh);}
      };
      replay('gradeOld',true,m);
      replay('gradeNew',true,discard,actualV);
      replay('roots',true,discard,actualV,true);
+     replay('oldShadeA',true,materials[0]);replay('oldShadeB',true,materials[1]);
+     replay('newShadeA',true,discard,colorA);replay('newShadeB',true,discard,colorB);
+     replay('oldCrownA',true,discard,actualV,false,'',cA);replay('oldCrownB',true,discard,actualV,false,'',cB);
+     replay('newCrownA',true,discard,actualV,true,'',cA);replay('newCrownB',true,discard,actualV,true,'',cB);
      replay('without',true,discard,actualV,true,'without');
      replay('compound',true,discard,actualV,true,'with');
      replay('sealed',true,discard,actualV,true,'sealed');
+     replay('wetOldA',false,m,undefined,false,'',undefined,'0.');
+     replay('wetOldB',false,m,undefined,false,'',undefined,'1.');
+     replay('wetNewA',true,discard,actualV,true,'sealed',undefined,'0.');
+     replay('wetNewB',true,discard,actualV,true,'sealed',undefined,'1.');
      replay('restore',false,m);
      const gl=renderer.getContext(),glError=gl.getError();
      if(glError!==gl.NO_ERROR||gl.isContextLost())throw Error('the full native frame did not pass WebGL '+glError);
@@ -191,7 +235,7 @@ if(Reflect.get(window,'__capeCohortQA')===true){
      if(originalCrown&&crownStock)originalCrown.geometry=crownStock;
      if(building&&stockBuilding)building.geometry=stockBuilding;
      if(tower?.mesh.parent===scene)scene.remove(tower.mesh);
-     tower?.dispose();groundSeal?.dispose();movedCrown?.dispose();withoutOwner?.dispose();
+     tower?.dispose();groundSeal?.dispose();movedCrown?.dispose();markedCrown?.dispose();withoutOwner?.dispose();
      newGrade?.dispose();tagged?.dispose();baked?.dispose();for(const x of extra)x.dispose();
     }
    }

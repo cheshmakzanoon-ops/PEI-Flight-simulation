@@ -36,7 +36,8 @@ route={**route,'note':'Offline visual test only. No real-world flight or navigat
 where=app/'src/sim/places.ts';s=where.read_text()
 hook='export const SITES: Site[] = ['
 if s.count(hook)!=1:raise SystemExit('Unknown departure registry.')
-where.write_text(s.replace(hook,hook+'\n '+json.dumps(route)+','))
+close=json.loads((tool/'close-base-route.json').read_text())
+where.write_text(s.replace(hook,hook+'\n '+json.dumps(route)+',\n '+json.dumps(close)+','))
 main=app/'src/main.ts';s=main.read_text()
 i=s.index('\n',s.index(' const names=options.has('))
 imports="""import {capeGroundSeal as QACapeSeal} from './qa-cape-ground-seal.ts';

@@ -73,3 +73,26 @@ test('detached Cape mount deletes only four hidden cap triangles, leaving every 
   assert.equal(model.mesh.geometry,stock);
  }finally{clone.dispose();model.dispose();}
 });
+
+test('Cape isolation records independently signed water, tree and shade scope plus a visible base',()=>{
+ const r=JSON.parse(load('recorded-isolation.json').toString());
+ assert.equal(r.referenceHead,'f74b1afbf9b9e0f51a5cd2cd899e9ae9af7e7555');
+ const shore=r.ordinaryProtectedWaterAndOwners,base=r.optionalSceneryBase;
+ assert.equal(shore.captures.length,2);assert.equal(base.captures.length,1);
+ assert.deepEqual(shore.errors,[]);assert.deepEqual(shore.outsideRequests,[]);
+ assert.deepEqual(base.errors,[]);assert.deepEqual(base.outsideRequests,[]);
+ for(const f of [...shore.captures,...base.captures]){
+  assert.ok(f.pinExact);assert.equal(f.pins.length,25);assert.equal(f.glError,0);
+  assert.equal(f.pose.mode,'flight');assert.equal(f.pose.alive,'flying');
+  assert.ok(f.score.exactRestore&&f.score.alphaIdentical&&f.score.towerPixelsRGBOver5>=250);
+  assert.equal(f.score.crownExteriorRGB,0);assert.equal(f.score.shadeExteriorRGB,0);
+  assert.ok(f.score.visibleRootSupportPixels>0&&f.score.visibleShadeSupportPixels>0);
+ }
+ for(const f of shore.captures){
+  assert.equal(f.pose.view,'Chase');assert.ok(f.score.alwaysFullyWaterOrCurtainPixels>200000);
+  assert.equal(f.score.changedKnownFullWaterRGB,0);
+ }
+ const close=base.captures[0];
+ assert.equal(close.pose.view,'Scenery');assert.equal(close.score.sealOnlyPixels,44);
+ assert.ok(close.score.towerPixelsRGBOver5>3500);
+});

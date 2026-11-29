@@ -9,7 +9,15 @@ This is a developer-only replay of the relocated museum lighthouse. It is **not*
 - **Tower and lower strip.** The reconstructed exterior is original Three.js geometry; no source pixels are used. The recorded footprint supports location, not compass orientation. A small neutral strip follows the proposed surface with no wider footprint. It retains 2,820 old triangles; four underside triangles are exchanged for 40, with the original eight material groups. This is an inferred model-to-ground seal, **not** a surveyed foundation or claim about hidden contemporary features.
 - **Rendered comparison.** In the [recorded private replay](recorded-native.json), two real Chase samples 52.31 m apart show **320 and 1,111** tower pixels differing by more than 5 RGB levels against the same frame without the tower. Alpha and immediate restoration are exact, with no WebGL errors. The early view mainly shows the red lantern. Both views obscure the bottom of the tower and do not independently qualify the visible seal. The work adds 9 draws and 18,887 submitted triangles in these test frames, not an FPS result.
 
-The same-frame test does not independently certify foreground canopy or water coverage, ordering across different streaming cohorts, present building dimensions, the lower courses' appearance, or live contact. It does not switch the simulator's collision surface. Those are separate gates before any scenery installation.
+## Independent coverage and the lower base
+
+The [additional native isolation replay](recorded-isolation.json) signs the touched canopy stems and original shade roles separately, before and after seating them on the detached ground. Both ordinary Chase samples have zero RGB differences outside the corresponding visible support. An independent black/white pair also marks the unchanged ocean plane and original shore curtains. The complete candidate leaves all **249,477** and **288,823** fully visible stable water/curtain pixels byte-for-byte unchanged. This does not classify mixed antialiased edges as fully water or certify every shoreline angle.
+
+The optional actual **Scenery** camera looks farther down from a second, private departure. It exposes the model's lower courses and compares the same view with and without the inferred lower seal. In that recorded frame, **44** pixels changed when the seal was added, while alpha, all 25 source pins, and the restored viewport remained exact. The seal does not expand the footprint.
+
+![Actual private Scenery camera comparisons, not installed game scenery](base-look-comparison.webp)
+
+Neither replay changes the live contact sampler, streamer, or regular dispatch options. Ordering across unsettled stream cohorts, the real present-day site, and installed collision are separate gates before any scenery installation.
 
 ## Reproduce
 
@@ -19,6 +27,7 @@ With Node and `npm ci` already complete, plus Python Playwright, Pillow, NumPy, 
 WORK=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$WORK"
 PEI_CHROME=/path/to/chromium python "$WORK/qa/capture.py" "$WORK" 4729
+PEI_CHROME=/path/to/chromium python "$WORK/qa/capture.py" "$WORK" 4730 --base-look
 ```
 
-It uses loopback, never requests external imagery, and writes reports and frames to `$WORK/evidence`. The recorded run used PEI Flight Sim commit `f74b1af`. Later changes to the protected owners may require a new reference rather than automatically passing.
+It uses loopback, never requests external imagery, and writes reports and frames to `$WORK/evidence` and `$WORK/evidence-base`. Add `--all-frames` to retain all intermediate marker PNGs. The recorded run used PEI Flight Sim commit `f74b1af`. Later changes to the protected owners may require a new reference rather than automatically passing.
