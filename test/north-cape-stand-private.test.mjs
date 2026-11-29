@@ -133,6 +133,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   }
   scope.SEAWARD_ROUTE=SEAWARD_ROUTE;
   scope.seacowClay=undefined; // foreign-scene optional material is never constructed for these stock branches
+  scope.forestPreview=undefined; // no explicit Georgetown woodland selection in these extracted frames
   const roofFrame={route,mode:'flight'};
   const railFrame={route,mode:'flight'};
   scope.railFrame=()=>railFrame;
