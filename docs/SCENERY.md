@@ -21,6 +21,12 @@ to the right. Both are Standard departures.
 
 **East Point, Kings County:** the existing **East Point · lighthouse pass** includes [one measured village roof](qa/east-point-village-roof.md). Choose **Use original flat roof** in Dispatch for the stock comparison.
 
+**Cape Egmont, Prince County:** choose **Cape Egmont · coastal pass** in Dispatch
+or the Atlas. Fly east from the strait at 64 simulated metres toward the
+headland. This uses the original terrain and atlas buildings, not the
+[detached lighthouse artwork](qa/cape-egmont-cornice-study.md).
+[Course and stock-source checks](qa/cape-egmont-coastal-pass.md).
+
 **Tignish, Prince County:** choose **Tignish · neighbourhood pass** to compare the low town skyline with a [2020 LiDAR-supported roof](qa/tignish-neighbour-roof.md) north of the church.
 
 **Charlottetown, Queens County:** on **Charlottetown · northern rooftops**, look left of the nose for a [surveyed pitched roof among the trees](qa/charlottetown-north-roof.md).

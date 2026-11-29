@@ -1,0 +1,39 @@
+{
+  "scope": "Archive and aggregate read-only. Not a new COPC body/point/decompression/DTM review. No alternate published acquisition claimed outside the repository.",
+  "status": "HOLD: two contributing independent eligible flightlines in same fixed core were required and only one exists in current retained cohort.",
+  "prelock": "5fe0a50ac4e070e3c215bf0aeb1f2f5efb00d305c35198b8c60d1c398d284e59",
+  "retainedAggregate": "abf61db3e9c3c3c88e06723d417b574bd4169ca916c83f81ddd1a318654e72e6",
+  "stockCapture": "6d872c25258ccb580d69c2151271ad08b3be9bb64d0ac15bb3998b4b0189ccf3",
+  "localSourceOnly": {
+    "eligibleLineIDs": [
+      "17175"
+    ],
+    "eligibleMedians": 244,
+    "p90AbsoluteM": 0.021714107454356757,
+    "oneLinePulseUniquenessIsNotCrossLineProof": true
+  },
+  "oldN112": {
+    "signedMedianRenderedMinusRawWithSharedLiftM": -3.3284329485745947,
+    "absoluteP90M": 3.6210912062854765,
+    "notAFreeVerticalOffset": true,
+    "oldTypedPosition": "4c46548efcbc84ec064ce4d99ae1acb962bcfbdc4073621b85a4fe54facd7319"
+  },
+  "publicProjectReferenceInventory": {
+    "stringOccurrences": 80,
+    "namedProjectStems": [
+      "Prince_Edward_Island_2020"
+    ],
+    "notEvidenceOfExternalDatasetAbsence": true
+  },
+  "excluded": {
+    "originalQ190": "same public 10_3 1 m NRCan mosaic",
+    "2020AuthorDTM": "can share source acquired returns; not another line",
+    "national30m": "model/context raster, not registered fine independent ground returns",
+    "aebFootprint": "roof/silhouette identity not footing",
+    "coastGuard": "rounded aid position/focal height not CGVD ground medoids",
+    "coastalFieldAndAerial": "appearance/erosion context, no qualified fixed Egmont georeferenced cohort in checked repo",
+    "NorthRustico": "different already shipped two-line precedent, not transferable"
+  },
+  "datum": "Local point reader verifies horizontal EPSG:2961 string; CGVD2013 per published product specification, not asserted from compound embedded WKT.",
+  "action": "Leave Egmont grade, shoreline, contact, atlas building and placement unmodified. No widened/recentered/refiltered test under this protocol."
+}

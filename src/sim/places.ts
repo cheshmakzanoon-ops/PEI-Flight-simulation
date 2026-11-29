@@ -135,3 +135,10 @@ export const CAPITAL_NORTH_ROOFS_DEPARTURE:Site={
  lon:-63.1182553499,lat:46.2433207323,heading:331,height:52,
  note:'Cross northwest over the northern neighbourhoods. Look just left of the nose for a broad roof whose changing pitch was interpreted from 2020 LiDAR. The façade is illustrative. Virtual sightseeing only.',
 };
+
+/** Airborne shoreline sightseeing on the existing atlas, without a local scenery mount. */
+export const CAPE_EGMONT_COASTAL_DEPARTURE:Site={
+ id:'cape-egmont-coastal-pass',name:'Cape Egmont · coastal pass',region:'Prince County',
+ lon:-64.14312980659052,lat:46.402723545106895,heading:90,height:64,
+ note:'Begin over the Northumberland Strait and fly east toward Cape Egmont in the original scenery. Virtual sightseeing only, not a navigation route.',
+};

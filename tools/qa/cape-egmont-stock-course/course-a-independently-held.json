@@ -1,0 +1,216 @@
+{
+  "scope": "Route-only. Independent raw PNG exact full role decoding and actual closed P/V clipping. Original typed asset/seam/queue producer witnessing tracked separately; no grade, collision change, source model, real-world clearance, or photo claim.",
+  "pass": false,
+  "native": "cfde1c991931b03a51c63de081fdfcd98c9b4de2713315066a2c97c6d0265f7c",
+  "baseExactStockFiles": {
+    "cpu-normal.json": "e2bd2d447ff661d3f3e82839c9adccfa7ed0acd106f722f8158191df7b11cf3b",
+    "cpu-alternate.json": "468920e5b555a113fb9eda578863a80f7daadbac861e3a83b2726d9e068ad81a"
+  },
+  "caseErrors": [],
+  "producerErrors": [
+    {
+      "frame": 0,
+      "type": "score",
+      "detail": "{'roofWallsNeighbor': [11, 437, 0], 'oceanGroundHull': [308642, 71730, 1688], 'roofLargest4': 11}"
+    }
+  ],
+  "rows": [
+    {
+      "window": [
+        420,
+        426.5
+      ],
+      "travelM": 421.3216120040317,
+      "simulationTime": 7.811111111111086,
+      "measuredPureOriginalRoofWallHouse": [
+        11,
+        437,
+        0
+      ],
+      "roofLargest4Connected": 11,
+      "protectedOpaqueOriginalWaterLandHull": [
+        308642,
+        71730,
+        1688
+      ],
+      "closedGeometry": {
+        "original-F64": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            41,
+            569,
+            332
+          ]
+        },
+        "Float32-PxV": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            41,
+            569,
+            332
+          ]
+        },
+        "Float32-sequential": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            41,
+            569,
+            332
+          ]
+        }
+      },
+      "rawRGBAlphaStockRestoreExact": true,
+      "selectedBlendProfile": 1,
+      "fullQueueIndependentlyArchived": false,
+      "oldQueueSHAFromProducer": "9383e82bb46ae78c03f83a474f2edab19fdbaa53dd84d0715d8aa5309871d81f",
+      "problems": [
+        "old roof/wall/house actual visual admission"
+      ]
+    },
+    {
+      "window": [
+        535,
+        541.5
+      ],
+      "travelM": 535.2645008664222,
+      "simulationTime": 9.92222222222219,
+      "measuredPureOriginalRoofWallHouse": [
+        75,
+        1186,
+        518
+      ],
+      "roofLargest4Connected": 75,
+      "protectedOpaqueOriginalWaterLandHull": [
+        132849,
+        208801,
+        1693
+      ],
+      "closedGeometry": {
+        "original-F64": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            126,
+            1469,
+            829
+          ]
+        },
+        "Float32-PxV": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            126,
+            1470,
+            828
+          ]
+        },
+        "Float32-sequential": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            126,
+            1470,
+            828
+          ]
+        }
+      },
+      "rawRGBAlphaStockRestoreExact": true,
+      "selectedBlendProfile": 1,
+      "fullQueueIndependentlyArchived": false,
+      "oldQueueSHAFromProducer": "9383e82bb46ae78c03f83a474f2edab19fdbaa53dd84d0715d8aa5309871d81f",
+      "problems": []
+    },
+    {
+      "window": [
+        820,
+        826.5
+      ],
+      "travelM": 824.4215687299702,
+      "simulationTime": 15.277777777777727,
+      "measuredPureOriginalRoofWallHouse": [
+        0,
+        0,
+        0
+      ],
+      "roofLargest4Connected": 0,
+      "protectedOpaqueOriginalWaterLandHull": [
+        113534,
+        64455,
+        1696
+      ],
+      "closedGeometry": {
+        "original-F64": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            0,
+            0,
+            0
+          ]
+        },
+        "Float32-PxV": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            0,
+            0,
+            0
+          ]
+        },
+        "Float32-sequential": {
+          "exteriorAny": 0,
+          "exteriorPure": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupportedPixels": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "rawRGBAlphaStockRestoreExact": true,
+      "selectedBlendProfile": 1,
+      "fullQueueIndependentlyArchived": false,
+      "oldQueueSHAFromProducer": "5da939623acc7f33331460af6c3344788883b49355e63bdbd5aa2edd63a5dee7",
+      "problems": []
+    }
+  ]
+}

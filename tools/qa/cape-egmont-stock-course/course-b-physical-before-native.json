@@ -1,0 +1,41 @@
+{
+  "projectionProfile": "Node stock geographic projection",
+  "firstDry": 615.0391474058151,
+  "minBodyContact": 62.53088647315903,
+  "origin": [
+    -72397.08965657395,
+    10813.35614965364
+  ],
+  "windows": [
+    {
+      "min": 420,
+      "maxExclusive": 426.5,
+      "steps": 11,
+      "targetSmallestScreenAABBGapPx": 43.74499450163222,
+      "peerSmallestScreenAABBGapPx": 2.907528773418562,
+      "targetGreatestAirframeTriAABBOverlap": 0,
+      "peerGreatestAirframeTriAABBOverlap": 0,
+      "nativeIndependentOccupiedMeshTris": 20638
+    },
+    {
+      "min": 535,
+      "maxExclusive": 541.5,
+      "steps": 11,
+      "targetSmallestScreenAABBGapPx": 179.1816821833886,
+      "peerSmallestScreenAABBGapPx": 87.4350501982747,
+      "targetGreatestAirframeTriAABBOverlap": 0,
+      "peerGreatestAirframeTriAABBOverlap": 0,
+      "nativeIndependentOccupiedMeshTris": 20638
+    },
+    {
+      "min": 820,
+      "maxExclusive": 826.5,
+      "steps": 11,
+      "targetSmallestScreenAABBGapPx": null,
+      "peerSmallestScreenAABBGapPx": null,
+      "targetGreatestAirframeTriAABBOverlap": 0,
+      "peerGreatestAirframeTriAABBOverlap": 0,
+      "nativeIndependentOccupiedMeshTris": 0
+    }
+  ]
+}

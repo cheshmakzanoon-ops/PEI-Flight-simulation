@@ -1,0 +1,45 @@
+{
+  "scope": "Original stock Egmont virtual route; native markers only",
+  "pass": false,
+  "frames": [],
+  "errors": [
+    ""
+  ],
+  "dispatch": {
+    "route": "cape-egmont-coastal-pass",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "x": -72397.08965657397,
+    "y": 63.945,
+    "z": 10868.356149653368,
+    "distance": 0,
+    "resident": true,
+    "ready": true,
+    "frames": 0,
+    "error": null
+  },
+  "stockHTTP": [
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/buildings/tiles.pack",
+      "status": 206,
+      "body": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab",
+      "contentRange": "bytes 188124-221212/3844984",
+      "lengthHeader": "33089"
+    }
+  ]
+}

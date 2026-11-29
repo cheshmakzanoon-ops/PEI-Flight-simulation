@@ -1,9 +1,10 @@
 # Cape Egmont: molded timber beneath the gallery
 
-**Detached comparison only.** Cape Egmont Lighthouse is in Prince County,
-but neither this art nor the separate route described below is installed
-in the simulator. The serious blocker is placement and surveyed shape,
-not lack of a recognizable tower.
+**Detached comparison only.** The authored Cape Egmont tower and its trim are
+not installed in Standard. The [independent coastal pass](cape-egmont-coastal-pass.md)
+uses the original atlas, including its original building. The blocker for
+placing this artwork is the surveyed shape and location, not the lack of a
+recognizable tower.
 
 The [federal heritage statement](https://www.historicplaces.ca/media/15005/1990-110%28e%29lighthouse.pdf)
 identifies a molded cornice, and the
@@ -55,11 +56,11 @@ This is a **HOLD for live placement**.
 
 ## Smallest useful later flight registration
 
-This is a virtual-only test plan, not an existing Dispatch entry or actual
-flight recommendation. The closest initial site in the published stock
-catalogue is Miscouche, 18.066 km away; a local natural view needs its own
-prospective test. Start at the exact offline preset (−64.14312980659052,
-46.40222876763494, heading 90°, 64 virtual metres at spawn), stock
+This records the preregistered virtual test plan for the independent stock
+Dispatch route. It is not an actual flight recommendation or an artwork
+admission. In the older catalogue the closest initial site was Miscouche,
+18.066 km away. The fixed virtual preset is (−64.14312980659052,
+46.40222876763494, heading 90°, 64 virtual metres at spawn). Use stock
 unassisted Chase, 53° at 1080×700/DPR1/actual 4×. Record the first ordinary
 paint at 420 m and 535 m after the original solver start, each at most
 +6.5 m. At 820 m (+6.5), the retained stock tower should exit. No

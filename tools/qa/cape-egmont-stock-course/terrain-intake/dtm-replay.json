@@ -1,0 +1,26 @@
+{
+  "scope": "Bilinear 1m government DTM versus fixed-centre independent first class2 flightlines, local source-only with no offset fit, no geometry/engine terrain replacement.",
+  "retained": 244,
+  "lineMetrics": {
+    "17175": {
+      "independentCells": 244,
+      "signedMedian": -0.0011346980277311403,
+      "medianAbs": 0.006682246234624323,
+      "p90Abs": 0.021714107454356757,
+      "maxAbs": 0.05144567852502924,
+      "pass": true
+    }
+  },
+  "tiles": {
+    "COPC": "d3c446ffbbf20bd27c6f7e20c02d019329f6717095e76829bf7703103229206d",
+    "DTMWindowGeoTIFF": "340383830e77155c26f385e8cd6c3e3c2c00174b3cee12e7401f0e056797ffec"
+  },
+  "nativeZ": {
+    "rawMin": 8.661,
+    "rawMax": 8.902000000000001,
+    "rawMedian": 8.8025,
+    "nativeMin": 8.686724400915496,
+    "nativeMax": 8.888227127242788
+  },
+  "noOverlappingPulsesAcrossLines": true
+}

@@ -1,0 +1,94 @@
+{
+  "verdict": "HOLD: original first-window adjacent role support was not visible; no threshold/pose change.",
+  "proof": "All projected first-window peer pixels show literal zero opposed subject delta, not a pessimistic purity decode. Exact separately signed full fuselage overlaps 232 projected peer pixels and another 30 have mixed hull-like colors. The other 70 are unclassified (no claim of whole-airframe or all-sample ownership). Identical detector sees 518 fully marked peer pixels at the prelocked second window.",
+  "lockedReceipt": "cfde1c991931b03a51c63de081fdfcd98c9b4de2713315066a2c97c6d0265f7c",
+  "cases": [
+    {
+      "distanceM": 421.32161200403164,
+      "projections": {
+        "original-F64": {
+          "nearProjectedClosedPixels": 332,
+          "originalFullHullWithNearProjection": 232,
+          "partialHullLikeQARGBWithNearProjection": 30,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 70,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        },
+        "Float32-PxV": {
+          "nearProjectedClosedPixels": 332,
+          "originalFullHullWithNearProjection": 232,
+          "partialHullLikeQARGBWithNearProjection": 30,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 70,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        },
+        "Float32-sequential": {
+          "nearProjectedClosedPixels": 332,
+          "originalFullHullWithNearProjection": 232,
+          "partialHullLikeQARGBWithNearProjection": 30,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 70,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        }
+      }
+    },
+    {
+      "distanceM": 535.2645008664222,
+      "projections": {
+        "original-F64": {
+          "nearProjectedClosedPixels": 829,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 829,
+          "anySubjectABDeltaInsideNearProjection": 592,
+          "fullDecodedActualPeer": 518
+        },
+        "Float32-PxV": {
+          "nearProjectedClosedPixels": 828,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 828,
+          "anySubjectABDeltaInsideNearProjection": 592,
+          "fullDecodedActualPeer": 518
+        },
+        "Float32-sequential": {
+          "nearProjectedClosedPixels": 828,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 828,
+          "anySubjectABDeltaInsideNearProjection": 592,
+          "fullDecodedActualPeer": 518
+        }
+      }
+    },
+    {
+      "distanceM": 824.4215687299703,
+      "projections": {
+        "original-F64": {
+          "nearProjectedClosedPixels": 0,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 0,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        },
+        "Float32-PxV": {
+          "nearProjectedClosedPixels": 0,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 0,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        },
+        "Float32-sequential": {
+          "nearProjectedClosedPixels": 0,
+          "originalFullHullWithNearProjection": 0,
+          "partialHullLikeQARGBWithNearProjection": 0,
+          "unmarkedOrOtherOriginalControlWithinNearProjection": 0,
+          "anySubjectABDeltaInsideNearProjection": 0,
+          "fullDecodedActualPeer": 0
+        }
+      }
+    }
+  ]
+}

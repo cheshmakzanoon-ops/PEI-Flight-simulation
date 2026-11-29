@@ -1,0 +1,699 @@
+{
+  "scope": "Original stock Egmont virtual route; native markers only",
+  "pass": true,
+  "frames": [
+    {
+      "route": "cape-egmont-coastal-pass",
+      "mode": "flight",
+      "view": [
+        -71994.30250845422,
+        70.90848712176252,
+        10816.078846574837
+      ],
+      "distance": 424.9194036692365,
+      "flight": {
+        "x": -71972.17919854753,
+        "z": 10816.113371875565,
+        "y": 66.74561863794915,
+        "heading": 1.5707963267948966,
+        "pitch": 0.04000015685540679,
+        "bank": 0,
+        "gamma": 0.007232919920014934,
+        "speed": 52.067274258230526,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 7.8777777777777525,
+        "vertical": 0.37659514153919477,
+        "alpha": 0.056767486377004864,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "key": 1,
+      "attr": {
+        "position": "937aedba1d5100e5b57ec8bac897b8e171fc7d75a7f577f595134f138975848d",
+        "normal": "a726bcb2444d295295e2c2a8fbe7f6bd8125859c371bd72f538baa06067c81fe",
+        "uv": "3f179f866dc85c8b41456d53923690e0bedb14762605d1dcaa20868eea11315c",
+        "color": "f467ac703b2baeea7d3acff07bc9383bbb2fdaaacce635b316c461c852072b2a",
+        "topFlag": "69df1ab01ae53d52165d4c488b1a436a5cd83306c16e37b260a6043ef6c2a6b2",
+        "facadeStyle": "2afc74801d4e23e6e2ef1b1e8182ea659e5af88ce1b4da0314646276396ddf07"
+      },
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -66552.59256515982,
+        0,
+        9274.83618408955,
+        1
+      ],
+      "viewMatrix": [
+        -0.0005285551824670346,
+        0.10489035309653771,
+        -0.9944836521817253,
+        0,
+        8.382238046028556e-18,
+        0.9944837910964922,
+        0.10489036774818024,
+        -0.0,
+        0.9999998603146998,
+        5.54403474641534e-05,
+        -0.000525639561663454,
+        0,
+        -10854.13029742656,
+        7480.390822787493,
+        -71598.90915323033,
+        1.0000000000000002
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "eb7f05c9871bdbc07f19d87e6d71dacc0b1679b0c1aadbb8b3df8b540bef2c0e",
+          "rgba": "65191c7c8834a62a91b939427dd2b783935d562178fe09417cf1cec4454cd410"
+        },
+        "off": {
+          "png": "eb7f05c9871bdbc07f19d87e6d71dacc0b1679b0c1aadbb8b3df8b540bef2c0e",
+          "rgba": "65191c7c8834a62a91b939427dd2b783935d562178fe09417cf1cec4454cd410"
+        },
+        "subject-A": {
+          "png": "e8768e03fdcb7c8b84e845010360f6be597472081c7b3b14accaadbf27df7204",
+          "rgba": "448d8fa9a9e93469af36bb216f376cf32cbe32ea3640d28832510485f0944fc1"
+        },
+        "subject-B": {
+          "png": "dde4c95c731446ab877fc716e06403d247c53e960e8061fb58cb5d7f79844703",
+          "rgba": "616f9472b9bbf3aea96c13022ece688195a4eb8350f0dfce59d345157cb8f258"
+        },
+        "control-A": {
+          "png": "b64323ec5301b1fee60cc368aec868609f9334c91b1f76a79bd722e1404c6b8c",
+          "rgba": "6b33d2d0d7cb83c531cead4295e7761a92f85a67b9d3859c04b595e7676c8f77"
+        },
+        "control-B": {
+          "png": "c3395b097241fb47f178324d9b5f0d0dc7928401c9452d16358e5572bef9cfd8",
+          "rgba": "5da28c95ee288f535d8dda7a50747eccd7ec6b3a7de0b6a6ab6763ebe0cf43c4"
+        },
+        "restore": {
+          "png": "eb7f05c9871bdbc07f19d87e6d71dacc0b1679b0c1aadbb8b3df8b540bef2c0e",
+          "rgba": "65191c7c8834a62a91b939427dd2b783935d562178fe09417cf1cec4454cd410"
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "hull": [
+            10,
+            3,
+            "a176ff0c-5ff5-4883-b591-af2556c3f471",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "9fb4eec8-e0f7-41a8-9b1a-fd7d82799dc8",
+            8,
+            179
+          ],
+          "owner": [
+            623,
+            1488,
+            "2025429c-24b6-4022-974b-e1351629f524",
+            68,
+            329
+          ],
+          "water": [
+            238,
+            264,
+            "5288078c-8118-42f6-bf73-a534f63f6c7d",
+            6,
+            119
+          ]
+        },
+        "draws": 340,
+        "tris": 308849,
+        "queue": "d9a87ce8e56c5f48abb62efb2e07720f272695ee02a31642048cd17854e93478"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          13,
+          492,
+          221
+        ],
+        "oceanGroundHull": [
+          291840,
+          81827,
+          1695
+        ],
+        "roofLargest4": 13
+      },
+      "physical": {
+        "64": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            44,
+            628,
+            338
+          ]
+        },
+        "32": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            43,
+            627,
+            338
+          ]
+        }
+      }
+    },
+    {
+      "route": "cape-egmont-coastal-pass",
+      "mode": "flight",
+      "view": [
+        -71880.3624216331,
+        71.70589209143942,
+        10816.817735428976
+      ],
+      "distance": 538.8631096556715,
+      "flight": {
+        "x": -71858.23788831587,
+        "z": 10816.852260764374,
+        "y": 67.54326296251202,
+        "heading": 1.5707963267948966,
+        "pitch": 0.04000001245336755,
+        "bank": 0,
+        "gamma": 0.007277386874714879,
+        "speed": 52.07952678041801,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 9.988888888888857,
+        "vertical": 0.37899951928736,
+        "alpha": 0.056722842898540966,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "surface": {
+        "height": -0.055,
+        "land": false,
+        "runway": false
+      },
+      "key": 1,
+      "attr": {
+        "position": "937aedba1d5100e5b57ec8bac897b8e171fc7d75a7f577f595134f138975848d",
+        "normal": "a726bcb2444d295295e2c2a8fbe7f6bd8125859c371bd72f538baa06067c81fe",
+        "uv": "3f179f866dc85c8b41456d53923690e0bedb14762605d1dcaa20868eea11315c",
+        "color": "f467ac703b2baeea7d3acff07bc9383bbb2fdaaacce635b316c461c852072b2a",
+        "topFlag": "69df1ab01ae53d52165d4c488b1a436a5cd83306c16e37b260a6043ef6c2a6b2",
+        "facadeStyle": "2afc74801d4e23e6e2ef1b1e8182ea659e5af88ce1b4da0314646276396ddf07"
+      },
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -66552.59256515982,
+        0,
+        9274.83618408955,
+        1
+      ],
+      "viewMatrix": [
+        -0.000528546511184127,
+        0.10488479834954292,
+        -0.9944842380418912,
+        0,
+        2.805373121306242e-17,
+        0.9944843769521823,
+        0.10488481299992881,
+        -0.0,
+        0.999999860319283,
+        5.543650198731636e-05,
+        -0.0005256312478652379,
+        0,
+        -10854.808339308725,
+        7467.247281926809,
+        -71485.72265473158,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "2599966be9db9cbeb709ca76f829ed71032f488aa7bcb2f36ca14e4d95f5c692",
+          "rgba": "55876af1a593a361575edc9cfc7ed21d69ce63560e529ef0cd9decede551f485"
+        },
+        "off": {
+          "png": "2599966be9db9cbeb709ca76f829ed71032f488aa7bcb2f36ca14e4d95f5c692",
+          "rgba": "55876af1a593a361575edc9cfc7ed21d69ce63560e529ef0cd9decede551f485"
+        },
+        "subject-A": {
+          "png": "a85d0dca8d2fe26db9eb05571856a9e093e4b41ee9014fceb3dd01eba72ea853",
+          "rgba": "8419b35b70344a8f1a5fbc0f0b981b9ae4107f617ffb0e53fcf3e95fa2f54853"
+        },
+        "subject-B": {
+          "png": "910444adada39e62e5c7a7f5afbaaae9a93253fb34d2085be33525edd6756166",
+          "rgba": "f3797a054c2e4bc3e1938c25a1f6a60b25112a374b0e53b45e0dc9643a57bcbb"
+        },
+        "control-A": {
+          "png": "a49ffbebde30675971c8b8759aab318397c8c4d54ed85ac1603bc9fd59c2ddd7",
+          "rgba": "6d7edcf314be3c5f29ebd8adaa819b016bd3324c2a427983308229bcd5e301cb"
+        },
+        "control-B": {
+          "png": "8b990be046d9d5775e3eff210b17cea6c2c5f1687638cfe02253d15c2fa222c1",
+          "rgba": "eb1094442bc3382ac8c94f4123f78e22c3e7ede4b3241d52e313b81978ea977d"
+        },
+        "restore": {
+          "png": "2599966be9db9cbeb709ca76f829ed71032f488aa7bcb2f36ca14e4d95f5c692",
+          "rgba": "55876af1a593a361575edc9cfc7ed21d69ce63560e529ef0cd9decede551f485"
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "hull": [
+            10,
+            3,
+            "a176ff0c-5ff5-4883-b591-af2556c3f471",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "9fb4eec8-e0f7-41a8-9b1a-fd7d82799dc8",
+            8,
+            179
+          ],
+          "owner": [
+            623,
+            1488,
+            "2025429c-24b6-4022-974b-e1351629f524",
+            68,
+            329
+          ],
+          "water": [
+            238,
+            264,
+            "5288078c-8118-42f6-bf73-a534f63f6c7d",
+            6,
+            119
+          ]
+        },
+        "draws": 340,
+        "tris": 308849,
+        "queue": "d9a87ce8e56c5f48abb62efb2e07720f272695ee02a31642048cd17854e93478"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          79,
+          1378,
+          626
+        ],
+        "oceanGroundHull": [
+          75025,
+          251498,
+          1693
+        ],
+        "roofLargest4": 79
+      },
+      "physical": {
+        "64": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            135,
+            1688,
+            790
+          ]
+        },
+        "32": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            136,
+            1688,
+            790
+          ]
+        }
+      }
+    },
+    {
+      "route": "cape-egmont-coastal-pass",
+      "mode": "flight",
+      "view": [
+        -71596.61421820501,
+        73.7101198715439,
+        10818.657168421803
+      ],
+      "distance": 822.6214500884265,
+      "flight": {
+        "x": -71574.48550998066,
+        "z": 10818.69170520862,
+        "y": 69.54795844288614,
+        "heading": 1.5707963267948966,
+        "pitch": 0.04000000002271623,
+        "bank": 0,
+        "gamma": 0.007361569587321142,
+        "speed": 52.1037506870216,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 15.244444444444394,
+        "vertical": 0.3835619220445749,
+        "alpha": 0.056638573251414095,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "surface": {
+        "height": 6.185827802664456,
+        "land": true,
+        "runway": false
+      },
+      "key": 1,
+      "attr": {
+        "position": "937aedba1d5100e5b57ec8bac897b8e171fc7d75a7f577f595134f138975848d",
+        "normal": "a726bcb2444d295295e2c2a8fbe7f6bd8125859c371bd72f538baa06067c81fe",
+        "uv": "3f179f866dc85c8b41456d53923690e0bedb14762605d1dcaa20868eea11315c",
+        "color": "f467ac703b2baeea7d3acff07bc9383bbb2fdaaacce635b316c461c852072b2a",
+        "topFlag": "69df1ab01ae53d52165d4c488b1a436a5cd83306c16e37b260a6043ef6c2a6b2",
+        "facadeStyle": "2afc74801d4e23e6e2ef1b1e8182ea659e5af88ce1b4da0314646276396ddf07"
+      },
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -66552.59256515982,
+        0,
+        9274.83618408955,
+        1
+      ],
+      "viewMatrix": [
+        -0.0005288797090108511,
+        0.1048675180862129,
+        -0.9944860602022992,
+        0,
+        -2.6291902682773483e-18,
+        0.9944861992880394,
+        0.10486753275265916,
+        -0.0,
+        0.9999998601431169,
+        5.5462310206903396e-05,
+        -0.0005259635716947475,
+        0,
+        -10856.52165185202,
+        7434.255511759207,
+        -71203.8743765312,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "landSeal": {
+        "coreP": "c0192c830a56caf2240bf488b6fa9e72237482bbfef0b9a76f646b0d31d3253d",
+        "fullP": "010885249931472ba71b38e5cc9708b485b212375d148f72f2de401b5bc2579d",
+        "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+        "UV": "a654f417bbc62c09e357d1ffe96e912cc730f6960360488ef04e0470284c0d6e",
+        "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "world": [
+          -70069.854584538,
+          0,
+          12429.830274298314
+        ],
+        "seams": "112:112,56,112,112",
+        "match": true
+      },
+      "raw": {
+        "old": {
+          "png": "41a937fa56045c04c76d8892776c70ff6ac4fd757cd71fb23ed194f9730a1767",
+          "rgba": "24bc7531f559b1c6bf7dd65383898aa5ad93e96b96800a93222ce7afdbb6e05e"
+        },
+        "off": {
+          "png": "41a937fa56045c04c76d8892776c70ff6ac4fd757cd71fb23ed194f9730a1767",
+          "rgba": "24bc7531f559b1c6bf7dd65383898aa5ad93e96b96800a93222ce7afdbb6e05e"
+        },
+        "subject-A": {
+          "png": "41a937fa56045c04c76d8892776c70ff6ac4fd757cd71fb23ed194f9730a1767",
+          "rgba": "24bc7531f559b1c6bf7dd65383898aa5ad93e96b96800a93222ce7afdbb6e05e"
+        },
+        "subject-B": {
+          "png": "41a937fa56045c04c76d8892776c70ff6ac4fd757cd71fb23ed194f9730a1767",
+          "rgba": "24bc7531f559b1c6bf7dd65383898aa5ad93e96b96800a93222ce7afdbb6e05e"
+        },
+        "control-A": {
+          "png": "1553e0ced2fdd9b4b89e79664b9939ae7db4a9fd3ab107432bc98977d8d2ef10",
+          "rgba": "b9caf28539db0156df1f89a7ff27d3788b70a3ebc916d67d86d27fd769310c2c"
+        },
+        "control-B": {
+          "png": "1916b8be3e4736c1ca79bb6da6d91bd051af623150212710449812c850ed4fd9",
+          "rgba": "813737a7d06facd1eeedc7b6d33baa25865399e580056ccc27bd1ddadd5a3449"
+        },
+        "restore": {
+          "png": "41a937fa56045c04c76d8892776c70ff6ac4fd757cd71fb23ed194f9730a1767",
+          "rgba": "24bc7531f559b1c6bf7dd65383898aa5ad93e96b96800a93222ce7afdbb6e05e"
+        }
+      },
+      "scope": {
+        "matched": true,
+        "ownerAndControls": {
+          "hull": [
+            10,
+            3,
+            "a176ff0c-5ff5-4883-b591-af2556c3f471",
+            2,
+            4
+          ],
+          "land": [
+            602,
+            1477,
+            "9fb4eec8-e0f7-41a8-9b1a-fd7d82799dc8",
+            8,
+            179
+          ],
+          "owner": [
+            623,
+            1488,
+            "2025429c-24b6-4022-974b-e1351629f524",
+            68,
+            329
+          ],
+          "water": [
+            238,
+            264,
+            "5288078c-8118-42f6-bf73-a534f63f6c7d",
+            6,
+            119
+          ]
+        },
+        "draws": 339,
+        "tris": 315361,
+        "queue": "a0c2d478cef165267057bba476636fc800b1176d41566d4b646cf67140d9b143"
+      },
+      "counts": {
+        "roofWallsNeighbor": [
+          0,
+          0,
+          0
+        ],
+        "oceanGroundHull": [
+          61314,
+          51190,
+          1692
+        ],
+        "roofLargest4": 0
+      },
+      "physical": {
+        "64": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            0,
+            0,
+            0
+          ]
+        },
+        "32": {
+          "exterior": 0,
+          "roleExterior": [
+            0,
+            0,
+            0
+          ],
+          "unoccludedSupport": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "dispatch": {
+    "route": "cape-egmont-coastal-pass",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "x": -72397.08965657397,
+    "y": 63.945,
+    "z": 10813.35614965364,
+    "distance": 0,
+    "resident": true,
+    "ready": true,
+    "frames": 0,
+    "error": null
+  },
+  "stockHTTP": [
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/buildings/index.json",
+      "status": 200,
+      "body": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "contentRange": null,
+      "lengthHeader": "56569"
+    },
+    {
+      "object": "/world/buildings/tiles.pack",
+      "status": 206,
+      "body": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab",
+      "contentRange": "bytes 188124-221212/3844984",
+      "lengthHeader": "33089"
+    }
+  ],
+  "begin": {
+    "sawTrusted": true,
+    "beginTimestamp": 12537.89999999851
+  }
+}

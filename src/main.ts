@@ -160,6 +160,7 @@ import { UI, bootUI, loadMsg, failUI } from './app/ui.ts';
 import {windmillOmegaRadS} from './sim/windmilling.ts';
 import { spawn, step, setEngineOut, FIXED_STEP } from './sim/flight.ts';
 import { CAPITAL_NORTH_ROOFS_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, KINGS_MAPPED_FARMLAND_DEPARTURE, PRINCE_MAPPED_FARMLAND_DEPARTURE, WOOD_ISLANDS_HARBOUR_DEPARTURE, MONTAGUE_BRIDGE_DEPARTURE, NEW_GLASGOW_FIELD_EDGE_DEPARTURE, NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, RUNWAYS, SITES as STOCK_SITES } from './sim/places.ts';
+import { CAPE_EGMONT_COASTAL_DEPARTURE } from './sim/places.ts';
 import { clamp, RAD, geographic } from './sim/geo.ts';
 import {observerView} from './sim/observer-view.ts';
 import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
@@ -257,7 +258,9 @@ async function run(){
  const regionalStart=REGIONAL_CANOPY_DEPARTURES.find(q=>q.id===options.get('departure'));
  // Seed the existing bounded woodland warm-up at the bookmarked flight
  // rather than Cavendish. Already-submitted crowns remain untouched.
- const directDeparture=SITES.find(q=>q.id===options.get('departure'));
+ const bookmark=options.get('departure');
+ const directDeparture=bookmark===CAPE_EGMONT_COASTAL_DEPARTURE.id?
+  CAPE_EGMONT_COASTAL_DEPARTURE:SITES.find(q=>q.id===bookmark);
  const woodlandStart=crownDeparture?SITES[crownDeparture]:miscoucheStart??regionalStart??directDeparture;
  const warmPoint=woodlandStart?projectSite(woodlandStart.lon,woodlandStart.lat):undefined;
  const startPoint=projectSite(SITES[0].lon,SITES[0].lat),warmForest=forestStream.warm(warmPoint?.x??startPoint.x,warmPoint?.z??startPoint.z);
@@ -375,6 +378,8 @@ async function run(){
  const useCyyg10Blocks=cyyg10BlocksRequested(options)&&cyyg10Registration(RUNWAYS)&&standardLandAtlasMatches(terrain,terrainSha,cover);
  if(useCyyg10Blocks)SITES.push(CYYG10_GROUND_SITE);
  if(capeLightAtlas&&!lightOption.explicit)SITES.push(NORTH_CAPE_LIGHT_SITE);
+ // Last in every stock/optional list; keep all existing departure ordinals.
+ SITES.push(CAPE_EGMONT_COASTAL_DEPARTURE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
