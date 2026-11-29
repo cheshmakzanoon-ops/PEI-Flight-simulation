@@ -89,6 +89,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [Branch depth inside the original woodland silhouette](qa/crown-card-interior/): a synthetic method check with real motion, plus the reasons it does not yet qualify for PEI scenery.
 - [Souris waterfront roof](qa/souris-waterfront-roof/): three original flight views and a 2020 historical gable that failed the independent roof-height gate.
 - [Kings low woodland flight](qa/kings-woodland-old-roles/): registered original crowns from four in-flight views, with no new tree material.
+- [Kings woodland ground seam](qa/kings-ground-attribute/): an in-flight original texture and ground comparison; no repair was authorized.
 - [Regional roof screening](qa/regional-roof-screen/): three-county stock atlas and real Chase evidence; original roofs stay when visibility or independent accuracy gates fail.
 - [Seacow stock window filter](qa/seacow-stock-openings/): detached native material comparison; no change to Standard.
 - [Access PEI O’Leary membrane tone](qa/oleary-access-roof-tone.md): one signed roof color review and ordinary departure proof.

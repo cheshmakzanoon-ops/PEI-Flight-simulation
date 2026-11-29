@@ -1,0 +1,182 @@
+{
+  "purpose": "Exact current released source texture boundary inspection unrelated to crown role nomination. No new data/terrain or proven native shader contribution.",
+  "tileWest": "28-13",
+  "tileWestSHA256": "85b9a68e37f049add0f2060fd64458d13d78ee134a256b36d26a7761af729f96",
+  "tileEast": "29-13",
+  "tileEastSHA256": "2b1de39cd8b60ca2e6381498cde82329ab7a7c03ea293a476028a0bbb6fb197c",
+  "baseDetailPixelSpanZ": 9.158157468359994,
+  "runs": [
+    {
+      "southIndexInterval": [
+        3,
+        14
+      ],
+      "westernMinusEasternRawRGBQuantiles": [
+        [
+          -6.0,
+          -5.0,
+          -8.0
+        ],
+        [
+          -3.0,
+          -5.0,
+          -7.0
+        ],
+        [
+          3.0,
+          -3.0,
+          -4.0
+        ],
+        [
+          12.0,
+          5.0,
+          2.0
+        ],
+        [
+          18.0,
+          12.0,
+          12.0
+        ]
+      ],
+      "westLastTexelMedian": [
+        24.0,
+        43.0,
+        25.0
+      ],
+      "eastFirstTexelMedian": [
+        22.0,
+        43.0,
+        27.0
+      ]
+    },
+    {
+      "southIndexInterval": [
+        5,
+        11
+      ],
+      "westernMinusEasternRawRGBQuantiles": [
+        [
+          -6.0,
+          -5.0,
+          -8.0
+        ],
+        [
+          -4.5,
+          -5.0,
+          -7.5
+        ],
+        [
+          -3.0,
+          -5.0,
+          -7.0
+        ],
+        [
+          6.0,
+          -3.0,
+          -2.5
+        ],
+        [
+          9.0,
+          -2.0,
+          -1.0
+        ]
+      ],
+      "westLastTexelMedian": [
+        19.5,
+        39.0,
+        20.0
+      ],
+      "eastFirstTexelMedian": [
+        22.0,
+        44.0,
+        27.5
+      ]
+    },
+    {
+      "southIndexInterval": [
+        12,
+        25
+      ],
+      "westernMinusEasternRawRGBQuantiles": [
+        [
+          0.0,
+          -2.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0,
+          0.20000000000000018
+        ],
+        [
+          4.0,
+          3.0,
+          2.0
+        ],
+        [
+          6.600000000000001,
+          5.800000000000001,
+          6.600000000000001
+        ],
+        [
+          9.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "westLastTexelMedian": [
+        31.0,
+        52.0,
+        33.0
+      ],
+      "eastFirstTexelMedian": [
+        28.0,
+        49.0,
+        31.0
+      ]
+    },
+    {
+      "southIndexInterval": [
+        0,
+        640
+      ],
+      "westernMinusEasternRawRGBQuantiles": [
+        [
+          -48.0,
+          -48.0,
+          -42.0
+        ],
+        [
+          -7.0,
+          -6.0,
+          -7.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          7.0,
+          6.0,
+          6.0
+        ],
+        [
+          69.0,
+          79.0,
+          81.0
+        ]
+      ],
+      "westLastTexelMedian": [
+        23.0,
+        48.0,
+        25.0
+      ],
+      "eastFirstTexelMedian": [
+        24.0,
+        49.0,
+        26.0
+      ]
+    }
+  ]
+}

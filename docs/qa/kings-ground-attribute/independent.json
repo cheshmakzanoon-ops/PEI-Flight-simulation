@@ -1,0 +1,1515 @@
+{
+  "scope": "Detached strictly original old direct texture/lighting causality evidence. No repair, feature, photo-real, plant, or physical claim.",
+  "sourceManifest": "6f37217abb2a26f4847fd3abf00126a3737dbc8a2e271b3528c37658f083635d",
+  "buildManifest": "c98048317d0b258da7586493283d9d99a3bca840c625751a31e5dca8c1383664",
+  "nativeReceipt": "4b08306896c6c27c507e0f4f9a593e6ff4918d66d5353a877c58b2f4566d7552",
+  "prospective": "ae4fdf89f7bf00c27fd9ff0bc13574512ceedd684d9bcc17041055f21e655d2c",
+  "twoActualOriginalFramesComplete": true,
+  "strongRegisteredDirectDetailBoth": false,
+  "baseOnlyIsolatesTestedOldEffectBoth": false,
+  "rows": [
+    {
+      "qualified": 1,
+      "minimum8": false,
+      "allFixed": true,
+      "signedMedianLumaJOldDetail": [
+        1.5896499999999865,
+        4.719200000000001
+      ],
+      "directionAgreement": 1.0,
+      "directContributes": false,
+      "baseSupportsIsolatedCause": false,
+      "absJMedianOldAndBase": [
+        1.5896499999999865,
+        3.123649999999996
+      ],
+      "explicitScenePixelDifferencesOutsideSignedOriginalSupport": {
+        "texture": 0,
+        "base": 0
+      },
+      "anyOldMaskOutsideExactClosedGroundFocusPixelSquare": {
+        "west": 0,
+        "east": 0
+      },
+      "profiles": [
+        {
+          "number": 1,
+          "fixedSourceRow": 6.5,
+          "station": [
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 2,
+          "fixedSourceRow": 6.886363636363637,
+          "station": [
+            {
+              "oldPixelXY": [
+                436,
+                756
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 3,
+          "fixedSourceRow": 7.2727272727272725,
+          "station": [
+            {
+              "oldPixelXY": [
+                433,
+                728
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                407,
+                732
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                365,
+                738
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                337,
+                741
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  26,
+                  50,
+                  35
+                ],
+                "texture": [
+                  22,
+                  45,
+                  28
+                ],
+                "base": [
+                  29,
+                  48,
+                  31
+                ]
+              }
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 4,
+          "fixedSourceRow": 7.659090909090909,
+          "station": [
+            {
+              "oldPixelXY": [
+                431,
+                704
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  22,
+                  44,
+                  26
+                ],
+                "texture": [
+                  19,
+                  40,
+                  21
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                406,
+                707
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  22,
+                  44,
+                  26
+                ],
+                "texture": [
+                  19,
+                  40,
+                  21
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                367,
+                712
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  26,
+                  48,
+                  33
+                ],
+                "texture": [
+                  22,
+                  45,
+                  28
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                341,
+                715
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  28,
+                  52,
+                  36
+                ],
+                "texture": [
+                  22,
+                  45,
+                  28
+                ],
+                "base": [
+                  30,
+                  49,
+                  32
+                ]
+              }
+            }
+          ],
+          "valid": true,
+          "J": {
+            "old": 1.5896499999999865,
+            "texture": 4.719200000000001,
+            "base": -3.123649999999996
+          }
+        },
+        {
+          "number": 5,
+          "fixedSourceRow": 8.045454545454545,
+          "station": [
+            {
+              "oldPixelXY": [
+                429,
+                682
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  44,
+                  25
+                ],
+                "texture": [
+                  17,
+                  39,
+                  20
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                405,
+                685
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  25
+                ],
+                "texture": [
+                  17,
+                  39,
+                  20
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                369,
+                689
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                344,
+                692
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 6,
+          "fixedSourceRow": 8.431818181818182,
+          "station": [
+            {
+              "oldPixelXY": [
+                428,
+                662
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  19,
+                  44,
+                  25
+                ],
+                "texture": [
+                  16,
+                  38,
+                  19
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                405,
+                665
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  19,
+                  43,
+                  24
+                ],
+                "texture": [
+                  16,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                370,
+                668
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                347,
+                671
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 7,
+          "fixedSourceRow": 8.818181818181818,
+          "station": [
+            {
+              "oldPixelXY": [
+                426,
+                644
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  24
+                ],
+                "texture": [
+                  17,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                405,
+                647
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  25
+                ],
+                "texture": [
+                  17,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                372,
+                650
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                349,
+                652
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  26,
+                  47,
+                  33
+                ],
+                "texture": [
+                  22,
+                  43,
+                  27
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 8,
+          "fixedSourceRow": 9.204545454545455,
+          "station": [
+            {
+              "oldPixelXY": [
+                425,
+                628
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                404,
+                630
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                373,
+                633
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                352,
+                635
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 9,
+          "fixedSourceRow": 9.59090909090909,
+          "station": [
+            {
+              "oldPixelXY": [
+                423,
+                613
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                404,
+                615
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                374,
+                618
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                354,
+                620
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 10,
+          "fixedSourceRow": 9.977272727272727,
+          "station": [
+            {
+              "oldPixelXY": [
+                422,
+                600
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                404,
+                602
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                375,
+                604
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                355,
+                606
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 11,
+          "fixedSourceRow": 10.363636363636363,
+          "station": [
+            {
+              "oldPixelXY": [
+                421,
+                588
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                403,
+                589
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                376,
+                592
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                357,
+                593
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 12,
+          "fixedSourceRow": 10.75,
+          "station": [
+            {
+              "oldPixelXY": [
+                420,
+                576
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                403,
+                578
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                377,
+                580
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                359,
+                581
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        }
+      ],
+      "distanceM": 244.5449200083488,
+      "rawFrameMetaSHA256": "0aa583500c9245d5030632eb4dacca20621f191d41f23a25171b36c2fb770e58",
+      "oldNativeValidation": {
+        "nativeOldActiveGroundDraws": {
+          "28-13": [
+            "28-13",
+            3,
+            4,
+            1,
+            4,
+            2,
+            3,
+            true,
+            true
+          ],
+          "29-13": [
+            "29-13",
+            6,
+            7,
+            5,
+            9,
+            2,
+            8,
+            true,
+            true
+          ]
+        },
+        "eachRoleInjectedSuccessfully": true,
+        "observedCoverageCounts": [
+          {
+            "ordinaryBoundingRole": 15205,
+            "warmNativeQualifiedRole": 15205,
+            "fullyPureWarmNativeRole": 4587
+          },
+          {
+            "ordinaryBoundingRole": 16553,
+            "warmNativeQualifiedRole": 16553,
+            "fullyPureWarmNativeRole": 5673
+          }
+        ],
+        "all13PNGsGLTopBottomAndAlphaVerified": true,
+        "queueSHA256": "232740fbd902658de960c40879f848d4a491936873e2cff9f57564d648c416d6",
+        "actualOrdinaryCallsAndTriangles": [
+          186,
+          430034
+        ]
+      },
+      "actualTime": 4.711111111111097
+    },
+    {
+      "qualified": 2,
+      "minimum8": false,
+      "allFixed": true,
+      "signedMedianLumaJOldDetail": [
+        4.625549999999991,
+        4.9679
+      ],
+      "directionAgreement": 1.0,
+      "directContributes": false,
+      "baseSupportsIsolatedCause": false,
+      "absJMedianOldAndBase": [
+        4.625549999999991,
+        2.6418499999999945
+      ],
+      "explicitScenePixelDifferencesOutsideSignedOriginalSupport": {
+        "texture": 0,
+        "base": 0
+      },
+      "anyOldMaskOutsideExactClosedGroundFocusPixelSquare": {
+        "west": 0,
+        "east": 0
+      },
+      "profiles": [
+        {
+          "number": 1,
+          "fixedSourceRow": 6.5,
+          "station": [
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 2,
+          "fixedSourceRow": 6.886363636363637,
+          "station": [
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 3,
+          "fixedSourceRow": 7.2727272727272725,
+          "station": [
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "west",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            },
+            {
+              "owner": "east",
+              "known": false,
+              "reason": "native old trim missing or projected outside"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 4,
+          "fixedSourceRow": 7.659090909090909,
+          "station": [
+            {
+              "oldPixelXY": [
+                418,
+                743
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  22,
+                  44,
+                  26
+                ],
+                "texture": [
+                  19,
+                  40,
+                  21
+                ],
+                "base": [
+                  28,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                390,
+                747
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  22,
+                  44,
+                  26
+                ],
+                "texture": [
+                  19,
+                  40,
+                  21
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                347,
+                753
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  26,
+                  48,
+                  33
+                ],
+                "texture": [
+                  22,
+                  45,
+                  28
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                318,
+                757
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  28,
+                  52,
+                  36
+                ],
+                "texture": [
+                  22,
+                  45,
+                  28
+                ],
+                "base": [
+                  30,
+                  49,
+                  32
+                ]
+              }
+            }
+          ],
+          "valid": true,
+          "J": {
+            "old": 1.5896499999999865,
+            "texture": 4.719200000000001,
+            "base": -3.660049999999993
+          }
+        },
+        {
+          "number": 5,
+          "fixedSourceRow": 8.045454545454545,
+          "station": [
+            {
+              "oldPixelXY": [
+                416,
+                716
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  21,
+                  44,
+                  25
+                ],
+                "texture": [
+                  17,
+                  39,
+                  20
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                390,
+                720
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  25
+                ],
+                "texture": [
+                  17,
+                  39,
+                  20
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                350,
+                725
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                323,
+                729
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 6,
+          "fixedSourceRow": 8.431818181818182,
+          "station": [
+            {
+              "oldPixelXY": [
+                415,
+                693
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  19,
+                  44,
+                  25
+                ],
+                "texture": [
+                  16,
+                  38,
+                  19
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                391,
+                696
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  19,
+                  43,
+                  24
+                ],
+                "texture": [
+                  16,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                353,
+                701
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                327,
+                704
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 7,
+          "fixedSourceRow": 8.818181818181818,
+          "station": [
+            {
+              "oldPixelXY": [
+                414,
+                672
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  24
+                ],
+                "texture": [
+                  17,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                391,
+                675
+              ],
+              "owner": "west",
+              "known": true,
+              "values": {
+                "old": [
+                  20,
+                  43,
+                  25
+                ],
+                "texture": [
+                  17,
+                  38,
+                  19
+                ],
+                "base": [
+                  27,
+                  46,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                355,
+                679
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  27,
+                  49,
+                  34
+                ],
+                "texture": [
+                  22,
+                  43,
+                  27
+                ],
+                "base": [
+                  28,
+                  47,
+                  30
+                ]
+              }
+            },
+            {
+              "oldPixelXY": [
+                331,
+                682
+              ],
+              "owner": "east",
+              "known": true,
+              "values": {
+                "old": [
+                  26,
+                  47,
+                  33
+                ],
+                "texture": [
+                  22,
+                  43,
+                  27
+                ],
+                "base": [
+                  27,
+                  46,
+                  29
+                ]
+              }
+            }
+          ],
+          "valid": true,
+          "J": {
+            "old": 7.661449999999995,
+            "texture": 5.2166,
+            "base": 1.623649999999996
+          }
+        },
+        {
+          "number": 8,
+          "fixedSourceRow": 9.204545454545455,
+          "station": [
+            {
+              "oldPixelXY": [
+                413,
+                653
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                391,
+                656
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                357,
+                660
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                334,
+                662
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 9,
+          "fixedSourceRow": 9.59090909090909,
+          "station": [
+            {
+              "oldPixelXY": [
+                413,
+                636
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                391,
+                639
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                359,
+                642
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                337,
+                644
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 10,
+          "fixedSourceRow": 9.977272727272727,
+          "station": [
+            {
+              "oldPixelXY": [
+                412,
+                621
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                392,
+                623
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                361,
+                626
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                340,
+                628
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 11,
+          "fixedSourceRow": 10.363636363636363,
+          "station": [
+            {
+              "oldPixelXY": [
+                411,
+                607
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                392,
+                609
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                362,
+                612
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                343,
+                613
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        },
+        {
+          "number": 12,
+          "fixedSourceRow": 10.75,
+          "station": [
+            {
+              "oldPixelXY": [
+                411,
+                594
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                392,
+                596
+              ],
+              "owner": "west",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                364,
+                598
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            },
+            {
+              "oldPixelXY": [
+                345,
+                600
+              ],
+              "owner": "east",
+              "known": false,
+              "reason": "no fully registered pure old opposite side/settled/mip pixel"
+            }
+          ],
+          "valid": false
+        }
+      ],
+      "distanceM": 249.73759982343333,
+      "rawFrameMetaSHA256": "40b8bc77d63d64b1b783f78af5936e747fe991326dfe16c2fe15f32b7a88cf6c",
+      "oldNativeValidation": {
+        "nativeOldActiveGroundDraws": {
+          "28-13": [
+            "28-13",
+            3,
+            4,
+            1,
+            4,
+            2,
+            3,
+            true,
+            true
+          ],
+          "29-13": [
+            "29-13",
+            6,
+            7,
+            5,
+            9,
+            2,
+            8,
+            true,
+            true
+          ]
+        },
+        "eachRoleInjectedSuccessfully": true,
+        "observedCoverageCounts": [
+          {
+            "ordinaryBoundingRole": 14321,
+            "warmNativeQualifiedRole": 14321,
+            "fullyPureWarmNativeRole": 5301
+          },
+          {
+            "ordinaryBoundingRole": 14809,
+            "warmNativeQualifiedRole": 14809,
+            "fullyPureWarmNativeRole": 4827
+          }
+        ],
+        "all13PNGsGLTopBottomAndAlphaVerified": true,
+        "queueSHA256": "232740fbd902658de960c40879f848d4a491936873e2cff9f57564d648c416d6",
+        "actualOrdinaryCallsAndTriangles": [
+          186,
+          430034
+        ]
+      },
+      "actualTime": 4.811111111111097
+    }
+  ]
+}

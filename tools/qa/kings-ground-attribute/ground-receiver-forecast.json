@@ -1,0 +1,129 @@
+{
+  "case": "Conservative original ground source-receiver forecast for prior observed 28-13 east / 29-13 west edge (no live footprint or edit).",
+  "oldCandidateWorldXYBound": [
+    [
+      79197.50038384915,
+      9545.010671764918
+    ],
+    [
+      79221.30128554227,
+      9599.959616575077
+    ]
+  ],
+  "literalSharedEdgeWorldX": 79209.40083469571,
+  "developmentEdgeXAxisSourcePixelMetres": 9.520360677247046,
+  "oldObservedSourceRows": [
+    5.0,
+    11.0
+  ],
+  "realOriginalFourDetailOwners": {
+    "28-12": "6bdcd60338c38c6fa785a51e226125f0390ab43057258917c19bf0228dafbefe",
+    "29-12": "a4371e9ed5f018e9f1e96251c59ce351a971603011de92e2855085f0232fd642",
+    "28-13": "85b9a68e37f049add0f2060fd64458d13d78ee134a256b36d26a7761af729f96",
+    "29-13": "2b1de39cd8b60ca2e6381498cde82329ab7a7c03ea293a476028a0bbb6fb197c"
+  },
+  "distanceToNorthDetailBlendRelevantM": [
+    45.79078734179997,
+    100.73973215195993
+  ],
+  "availableCoverAuthority": {
+    "rasterDecodedSHA256": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "fixedRGBAuthorityBox": [
+      3711,
+      1607,
+      2,
+      4
+    ],
+    "codesRGOneTexelExpanded": [
+      [
+        10,
+        255
+      ]
+    ],
+    "receiverClassCodesNearest": [
+      10
+    ],
+    "minContinuousSignedMFullTapLowerBound": 254,
+    "noDataInSupportingTerrainTaps": 0
+  },
+  "mappedNRN": {
+    "sourceHash": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "closestCenterlineDistanceM": 24.569629385585202,
+    "closestMappedRenderedHalfWidthUnbankedMarginM": 21.7696293855852,
+    "oldMappedOrdinal": 11017
+  },
+  "mappedAEB": {
+    "packedAuthorityHash": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "minimumDistanceToAnyOriginalFootprintAABBM": 849.958429726037,
+    "nearestMappedPage": "q1330"
+  },
+  "nearestOtherwiseReservedMaterialScopeBoundsM": {
+    "existingOldBasinLegacyReceiver": 5573.821704290366,
+    "existingDuneSand29-13": 4587.736397603548
+  },
+  "sameOldRegularMeshEdgeForecast": {
+    "scope": "Source reproduction of two equal N112 seam heights; not signed actual renderer.",
+    "primitiveCountOnSharedBoundary": 112,
+    "sameSeamYF32Bytes": true,
+    "projectedParallelFloat32EndpointDeltaM": 7.171936158556491e-05,
+    "globalFloat32YWidthsSHA256": [
+      "9f0ec7925f13685d570f37bff78ee7c5f3de9107bb0e1aaa9e5b0afd6d97845c",
+      "9f0ec7925f13685d570f37bff78ee7c5f3de9107bb0e1aaa9e5b0afd6d97845c"
+    ]
+  },
+  "actualCamerasProjectedOnForecastOldFence": [
+    {
+      "actualFlightTravelM": 244.5449200083488,
+      "phaseIIFrameSHA256": "4c5b6a6124b39144591fee7dc364ab5fcce040ef5f0c863fa69faafa704875f8",
+      "profile": "primary-240",
+      "forecastsOnFrame": 30,
+      "computedCloseFullBlendRangeCount": 30,
+      "totalForecastStations": 45,
+      "projectedEndpointScreens": [
+        [
+          380.6897919211626,
+          985.1228172694618
+        ],
+        [
+          390.52062322755955,
+          572.3741752619104
+        ]
+      ],
+      "distanceEyeMMinMax": [
+        45.7658582191431,
+        93.70027708585702
+      ],
+      "rhoSquaredApproxMinMax": [
+        5.7087792866197526e-05,
+        0.0014868026196595092
+      ]
+    },
+    {
+      "actualFlightTravelM": 249.73759982343333,
+      "phaseIIFrameSHA256": "590f4309927239b24368e0d06069e5de3f0d9868c893762cf7afe37ff31deaa2",
+      "profile": "companion-240",
+      "forecastsOnFrame": 26,
+      "computedCloseFullBlendRangeCount": 26,
+      "totalForecastStations": 45,
+      "projectedEndpointScreens": [
+        [
+          347.28669699234894,
+          1104.71684801839
+        ],
+        [
+          379.08400319202144,
+          589.7585545979132
+        ]
+      ],
+      "distanceEyeMMinMax": [
+        42.30435588767955,
+        88.9863735143233
+      ],
+      "rhoSquaredApproxMinMax": [
+        3.519583407494831e-05,
+        0.0011875533717279037
+      ]
+    }
+  ],
+  "blockingQuestion": "Need actual both old ground draw/material+texture uploads and adjacent readiness, old shared edge alpha and protected co-owners. No production change."
+}
