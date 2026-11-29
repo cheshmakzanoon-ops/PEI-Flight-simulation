@@ -1,0 +1,291 @@
+{
+  "scope": "Conservative physical original face and exact UV window cell only, no timing/lifecycle/art approval. Geometry ambiguity rejected.",
+  "rawReceiptSHA256": "73cf4f412b96e84893e3c5aa4957dcebe5706eb16848815be5c613d15864992d",
+  "stockChartSHA256": "46d8ddd97ecd8e20d28d42ea08dcbc29db84b3446772d7babb2a01e4e6052e43",
+  "expectedFrames": 16,
+  "actualFrames": 11,
+  "allThreeBandsSameUniqueCellIds": [],
+  "sufficientCellIdentityEvidenceForAllBands": false,
+  "rows": [
+    {
+      "t": 14.044444444444398,
+      "purePair": 21,
+      "claimedCellNoExactProjection": 1,
+      "multiplePossibleEncodedCells": 13,
+      "exactProjectedOnlyOriginalClaimedCell": 8,
+      "uniqueByBand": [
+        0,
+        0,
+        8
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          26,
+          27
+        ]
+      ]
+    },
+    {
+      "t": 14.666666666666618,
+      "purePair": 0,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 0,
+      "exactProjectedOnlyOriginalClaimedCell": 0,
+      "uniqueByBand": [
+        0,
+        0,
+        0
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "t": 15.21111111111106,
+      "purePair": 30,
+      "claimedCellNoExactProjection": 2,
+      "multiplePossibleEncodedCells": 13,
+      "exactProjectedOnlyOriginalClaimedCell": 17,
+      "uniqueByBand": [
+        0,
+        0,
+        17
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          16,
+          26,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "t": 15.888888888888836,
+      "purePair": 26,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 12,
+      "exactProjectedOnlyOriginalClaimedCell": 14,
+      "uniqueByBand": [
+        0,
+        0,
+        14
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          27,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "t": 16.411111111111122,
+      "purePair": 39,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 15,
+      "exactProjectedOnlyOriginalClaimedCell": 24,
+      "uniqueByBand": [
+        0,
+        0,
+        24
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          16,
+          26,
+          27,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "t": 17.011111111111216,
+      "purePair": 62,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 21,
+      "exactProjectedOnlyOriginalClaimedCell": 41,
+      "uniqueByBand": [
+        0,
+        0,
+        41
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          16,
+          21,
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "t": 17.61111111111131,
+      "purePair": 59,
+      "claimedCellNoExactProjection": 1,
+      "multiplePossibleEncodedCells": 19,
+      "exactProjectedOnlyOriginalClaimedCell": 40,
+      "uniqueByBand": [
+        0,
+        0,
+        40
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ]
+      ]
+    },
+    {
+      "t": 18.211111111111403,
+      "purePair": 76,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 21,
+      "exactProjectedOnlyOriginalClaimedCell": 55,
+      "uniqueByBand": [
+        0,
+        40,
+        15
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ],
+        [
+          16,
+          17,
+          21,
+          47
+        ]
+      ]
+    },
+    {
+      "t": 18.811111111111497,
+      "purePair": 95,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 22,
+      "exactProjectedOnlyOriginalClaimedCell": 73,
+      "uniqueByBand": [
+        0,
+        66,
+        7
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ],
+        [
+          12,
+          21,
+          49
+        ]
+      ]
+    },
+    {
+      "t": 19.41111111111159,
+      "purePair": 109,
+      "claimedCellNoExactProjection": 3,
+      "multiplePossibleEncodedCells": 19,
+      "exactProjectedOnlyOriginalClaimedCell": 90,
+      "uniqueByBand": [
+        0,
+        80,
+        10
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ],
+        [
+          12,
+          21,
+          47,
+          49
+        ]
+      ]
+    },
+    {
+      "t": 20.011111111111685,
+      "purePair": 125,
+      "claimedCellNoExactProjection": 0,
+      "multiplePossibleEncodedCells": 24,
+      "exactProjectedOnlyOriginalClaimedCell": 101,
+      "uniqueByBand": [
+        0,
+        89,
+        12
+      ],
+      "uniqueCohortIdsByBand": [
+        [],
+        [
+          16,
+          17,
+          26,
+          27,
+          51,
+          52,
+          53,
+          54
+        ],
+        [
+          12,
+          21,
+          49
+        ]
+      ]
+    }
+  ]
+}

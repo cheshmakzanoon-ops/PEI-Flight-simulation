@@ -50,3 +50,10 @@ include the full-gain sequence and does not approve a default change.
 The [independent aperture calculation](motion-aperture-support.json) confirms
 that any footprint narrower than the fade cutoff stays isolated from a
 neighboring window cell. It is a mathematical control, not a moving render.
+
+The [separate physical cell proof](motion-physical-cell-proof.md) checks
+which original window a role pixel could represent. The first replay's
+encoded green/blue cell IDs are candidates, not geometric certification:
+the four-sample resolve can mix adjacent roles. Only an independently
+unique projected old cell counts for the stricter same-window evidence.
+This additional check does not replace the original optical gates.
