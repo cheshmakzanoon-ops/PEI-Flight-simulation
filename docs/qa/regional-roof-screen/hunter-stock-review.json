@@ -1,0 +1,165 @@
+{
+  "scope": "Two ordinary existing stock flight observations. Color-only role markers, no survey, geometry, placement or flight change. The crop shows original game art, not a completed reconstruction.",
+  "bothRowsVisibleInBothFrames": true,
+  "rawReceiptSHA256": "d470b9e2108ecc59c591597a30b51e10b6114d300ecf47a76e49a4ff3a2941de",
+  "signedEmittedStockSHA256": "39c77d3b9c1a1299b2ce8f1ee1ecfd922020003fd3207f14518aab8e2e2f5f86",
+  "travelM": 216.74914291958828,
+  "frames": [
+    {
+      "time": 14.044444444444398,
+      "roles": [
+        {
+          "qOrdinal": 217,
+          "pixels": 18,
+          "xRange": [
+            330,
+            352
+          ],
+          "yRange": [
+            395,
+            398
+          ],
+          "projectedBounds": [
+            329.19441355894423,
+            395.3914518572872,
+            353.2728245756729,
+            398.62530306332286
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 45.55936932,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        },
+        {
+          "qOrdinal": 24,
+          "pixels": 43,
+          "xRange": [
+            294,
+            318
+          ],
+          "yRange": [
+            390,
+            392
+          ],
+          "projectedBounds": [
+            293.4037194593685,
+            390.4478352615207,
+            319.7219140102967,
+            392.8283469163366
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 40.11500559,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        }
+      ],
+      "exactPngAndRgbaRestore": true,
+      "originalCamera": [
+        -10959.440882489509,
+        139.23407166040485,
+        16824.306134598908
+      ],
+      "draws": 251,
+      "triangles": 327503,
+      "coowners": {
+        "wholeOriginalUnindexed": true,
+        "registeredPeersInOriginalAttributeHash": {
+          "neutral": [
+            6,
+            141,
+            312,
+            458
+          ],
+          "home": [
+            303,
+            367,
+            372
+          ],
+          "farm": [
+            112,
+            247,
+            252,
+            277,
+            285,
+            433
+          ]
+        }
+      },
+      "acceptedStockIndexEntries": 0
+    },
+    {
+      "time": 18.066666666666936,
+      "roles": [
+        {
+          "qOrdinal": 217,
+          "pixels": 256,
+          "xRange": [
+            138,
+            185
+          ],
+          "yRange": [
+            467,
+            476
+          ],
+          "projectedBounds": [
+            138.15032637085605,
+            466.8217940594855,
+            186.3150837897859,
+            476.6881182379475
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 238.64674909,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        },
+        {
+          "qOrdinal": 24,
+          "pixels": 199,
+          "xRange": [
+            95,
+            144
+          ],
+          "yRange": [
+            452,
+            458
+          ],
+          "projectedBounds": [
+            95.3592432061497,
+            452.3916069962648,
+            145.8845992297491,
+            459.08439864503345
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 186.74911534,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        }
+      ],
+      "exactPngAndRgbaRestore": true,
+      "originalCamera": [
+        -10780.730251067509,
+        140.6536405876736,
+        16946.83828112874
+      ],
+      "draws": 251,
+      "triangles": 327195,
+      "coowners": {
+        "wholeOriginalUnindexed": true,
+        "registeredPeersInOriginalAttributeHash": {
+          "neutral": [
+            6,
+            141,
+            312,
+            458
+          ],
+          "home": [
+            303,
+            367,
+            372
+          ],
+          "farm": [
+            112,
+            247,
+            252,
+            277,
+            285,
+            433
+          ]
+        }
+      },
+      "acceptedStockIndexEntries": 0
+    }
+  ]
+}

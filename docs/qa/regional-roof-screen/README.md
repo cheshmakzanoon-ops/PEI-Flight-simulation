@@ -51,6 +51,14 @@ The [fixed Georgetown pair](georgetown-stock.md) found no visible stock
 roof pixels in the first view and partial coverage only in the second.
 Both stay in Standard; no Georgetown survey body was read.
 
+## Hunter River: two original window-of-flight passes
+
+The [two fixed Confederation Trail Chase views](hunter-stock.md) saw both
+original roof roles in both frames. Row 217 stays out of its registered
+gable family even though it is visible. Row 24 passed the optical gate only:
+an independently sealed historical footprint and source check still
+precedes any data or model change.
+
 ## Source custody
 
 The [coordinate possibilities](candidate-tile-locators.json) only guide

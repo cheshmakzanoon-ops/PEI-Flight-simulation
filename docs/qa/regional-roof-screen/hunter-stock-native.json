@@ -1,0 +1,382 @@
+{
+  "scope": "Actual stock Hunter River Standard Chase, diagnostic colors only; this does not measure real-world roof height",
+  "frames": [
+    {
+      "route": "hunter-river-trail",
+      "ids": [
+        217,
+        24
+      ],
+      "spans": [
+        [
+          14844,
+          14928
+        ],
+        [
+          1605,
+          1671
+        ]
+      ],
+      "flatHeightSpreadY": [
+        0,
+        0
+      ],
+      "indexCount": 0,
+      "exactPose": {
+        "x": -10941.33467766698,
+        "z": 16837.02760084307,
+        "y": 135.06879910802672,
+        "heading": 2.1868975527488956,
+        "pitch": 0.040000000095878334,
+        "bank": 0,
+        "gamma": 0.006739357819956282,
+        "speed": 52.12042454665871,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 14.044444444444398,
+        "vertical": 0.3512555317913318,
+        "alpha": 0.05726085350605785,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        -10959.440882489509,
+        139.23407166040485,
+        16824.306134598908
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -9146.838696508727,
+        0,
+        15893.478271879245,
+        1
+      ],
+      "currentCoowners": {
+        "wholeOriginalUnindexed": true,
+        "registeredPeersInOriginalAttributeHash": {
+          "neutral": [
+            6,
+            141,
+            312,
+            458
+          ],
+          "home": [
+            303,
+            367,
+            372
+          ],
+          "farm": [
+            112,
+            247,
+            252,
+            277,
+            285,
+            433
+          ]
+        }
+      },
+      "eye": [
+        -0.5768513992282985,
+        0.08568632940126106,
+        -0.8123424869856879,
+        0,
+        6.938893903907227e-18,
+        0.9944829225701436,
+        0.10489860207050258,
+        -0.0,
+        0.8168491067561706,
+        0.06051090538146193,
+        -0.573668865393235,
+        0,
+        -20064.888245663373,
+        -217.4456416150013,
+        734.1556893318883,
+        1
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "seal": {
+        "attributes": {
+          "position": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+          "normal": "b46e7bdfe4009f1176ba154020df5741581f506ec59ab83d1ee4d858b1d04650",
+          "color": "9a5acf6b373e92ebb5b97b8be4ff77c0cbad4cf749569529a219ee778976d7d9",
+          "uv": "326b4fbdad664f962a63014be138373f629f26e479a49d1a93ef8cc4b62c2203",
+          "topFlag": "3330b836079382a9ac206226a1d14e1a9847f5b74e68f386e7119506f9813b5e",
+          "facadeStyle": "0ff7254d9581f1069d429caae57385089a5caa1e5ccd1191b6cf8e4806fed10e"
+        },
+        "P": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+        "top": "3330b836079382a9ac206226a1d14e1a9847f5b74e68f386e7119506f9813b5e",
+        "index": null,
+        "stockProgram": "94f406c73be4387bb01e9c76206f301adaeb4546ac7a636fcb1dadbb3ebf2634",
+        "stockTuple": 1,
+        "match": true
+      },
+      "originalAperture": "b1d183811d5da3410d91f23687409b17a33111dbf917d9afd1eb1e23f2addf13",
+      "originalRGBASHA": "aabb8a064be73b47080935073c519c4cf1aeb5d2db9c10ef899b4b3477375364",
+      "restoreRGBASHA": "aabb8a064be73b47080935073c519c4cf1aeb5d2db9c10ef899b4b3477375364",
+      "roleRows": [
+        {
+          "row": 217,
+          "roofPixels": 18,
+          "A": {
+            "calls": 251,
+            "tris": 327503,
+            "pngSHA256": "130f7bd3bf21ad8252f47c4013f6877507c15a1012853e387fea6b033216bafc",
+            "rgbaSHA256": "4edc7096218ed2a3e3bd86589a51fa405aa5f2a85e421cf9a3f1b833f8fa2cc3"
+          },
+          "B": {
+            "calls": 251,
+            "tris": 327503,
+            "pngSHA256": "ad175924d802cc23eff3d904fb6cb8c7485522233281e0dd18dfba6c6326f3bf",
+            "rgbaSHA256": "77df57eba17b49c7fd16216c07e45e724d48c1b7154d02d1f234b9d27643c58f"
+          }
+        },
+        {
+          "row": 24,
+          "roofPixels": 43,
+          "A": {
+            "calls": 251,
+            "tris": 327503,
+            "pngSHA256": "323de0d78e885985264eaf2fed5dfbc927c004d90fa018f6aa2e6ff29ef474b4",
+            "rgbaSHA256": "f5c2129b014079ec8db2c5b3c5787d7b4dcfc8b3b81504953f8fc0d0fb930f33"
+          },
+          "B": {
+            "calls": 251,
+            "tris": 327503,
+            "pngSHA256": "fe36655b84ece5a17390870b849f5d677987bbdf251c3ac42575c887fd3c76d2",
+            "rgbaSHA256": "ad8ae04bef11c5ebdbc39065477845aaf2afb0819c050617bdb397f190114baa"
+          }
+        }
+      ],
+      "exactRestore": true,
+      "queueSha256": "3a87fda32fe9e09dd6d74dc98bbba3c8076f3c33bc323e296eed58f0724c9e36",
+      "calls": 251,
+      "triangles": 327503
+    },
+    {
+      "route": "hunter-river-trail",
+      "ids": [
+        217,
+        24
+      ],
+      "spans": [
+        [
+          14844,
+          14928
+        ],
+        [
+          1605,
+          1671
+        ]
+      ],
+      "flatHeightSpreadY": [
+        0,
+        0
+      ],
+      "indexCount": 0,
+      "exactPose": {
+        "x": -10762.56968961295,
+        "z": 16959.59705055391,
+        "y": 136.48914395910683,
+        "heading": 2.1868975527488956,
+        "pitch": 0.040000000000768275,
+        "bank": 0,
+        "gamma": 0.0068049165004063,
+        "speed": 52.13888150666543,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 18.066666666666936,
+        "vertical": 0.35479799679742546,
+        "alpha": 0.0571952372166798,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        -10780.730251067509,
+        140.6536405876736,
+        16946.83828112874
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -9146.838696508727,
+        0,
+        15893.478271879245,
+        1
+      ],
+      "currentCoowners": {
+        "wholeOriginalUnindexed": true,
+        "registeredPeersInOriginalAttributeHash": {
+          "neutral": [
+            6,
+            141,
+            312,
+            458
+          ],
+          "home": [
+            303,
+            367,
+            372
+          ],
+          "farm": [
+            112,
+            247,
+            252,
+            277,
+            285,
+            433
+          ]
+        }
+      },
+      "eye": [
+        -0.5768359396217169,
+        0.085557358014878,
+        -0.8123670582010605,
+        0,
+        6.938893903907228e-18,
+        0.9944997115327242,
+        0.10473931335142744,
+        -0.0,
+        0.8168600239702828,
+        0.06041740023240407,
+        -0.5736631755555053,
+        0,
+        -20061.907388726126,
+        -241.39311834284229,
+        949.13497892349,
+        1
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "seal": {
+        "attributes": {
+          "position": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+          "normal": "b46e7bdfe4009f1176ba154020df5741581f506ec59ab83d1ee4d858b1d04650",
+          "color": "9a5acf6b373e92ebb5b97b8be4ff77c0cbad4cf749569529a219ee778976d7d9",
+          "uv": "326b4fbdad664f962a63014be138373f629f26e479a49d1a93ef8cc4b62c2203",
+          "topFlag": "3330b836079382a9ac206226a1d14e1a9847f5b74e68f386e7119506f9813b5e",
+          "facadeStyle": "0ff7254d9581f1069d429caae57385089a5caa1e5ccd1191b6cf8e4806fed10e"
+        },
+        "P": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+        "top": "3330b836079382a9ac206226a1d14e1a9847f5b74e68f386e7119506f9813b5e",
+        "index": null,
+        "stockProgram": "94f406c73be4387bb01e9c76206f301adaeb4546ac7a636fcb1dadbb3ebf2634",
+        "stockTuple": 1,
+        "match": true
+      },
+      "originalAperture": "66fc50a24fde9ab47e66183784917ab23a50832a780a9488a28fdffcf0da9b18",
+      "originalRGBASHA": "e495ad664fa080820fd061624e64da353444964295684712ef7faa4c4b8cd6e5",
+      "restoreRGBASHA": "e495ad664fa080820fd061624e64da353444964295684712ef7faa4c4b8cd6e5",
+      "roleRows": [
+        {
+          "row": 217,
+          "roofPixels": 256,
+          "A": {
+            "calls": 251,
+            "tris": 327195,
+            "pngSHA256": "0bd8d70940fcd34294a91c99f6fea119b8d38cc6d4993adc17c92e4a5d7ecad2",
+            "rgbaSHA256": "8e41d256e77845ae3a3ae1cab1e33c51ee49ec627d356d7b0b1cd74a91810c80"
+          },
+          "B": {
+            "calls": 251,
+            "tris": 327195,
+            "pngSHA256": "87bd9cbfb39a89d5ca84e3db67cd110ec4b07558174f582d775acb62d389d9a6",
+            "rgbaSHA256": "cc04d5cf1616e5f3efa74e6c486b5de97663386efa55ce5b8d001fdf55739c4b"
+          }
+        },
+        {
+          "row": 24,
+          "roofPixels": 199,
+          "A": {
+            "calls": 251,
+            "tris": 327195,
+            "pngSHA256": "79ce486a9d2703777986d5bbcc92c5395e1d685ea1e698e0e93c08d8d2afb78f",
+            "rgbaSHA256": "799230e8d127ee266bef6075db929922147d4a6eee915d603a3e5d59b56b79a3"
+          },
+          "B": {
+            "calls": 251,
+            "tris": 327195,
+            "pngSHA256": "72490ba61b47f64ff1d6d7687896d23bb3130f436ef99f09e98ab488e352193a",
+            "rgbaSHA256": "8019609e726aca43c31d9c804aa63368dff355201c874543173f1d70adb28609"
+          }
+        }
+      ],
+      "exactRestore": true,
+      "queueSha256": "3a87fda32fe9e09dd6d74dc98bbba3c8076f3c33bc323e296eed58f0724c9e36",
+      "calls": 251,
+      "triangles": 327195
+    }
+  ],
+  "errors": [],
+  "pass": true,
+  "dispatch": {
+    "route": "hunter-river-trail",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "exists": true,
+    "frames": 0,
+    "error": null
+  },
+  "beginEvent": {
+    "trusted": true,
+    "id": "start"
+  },
+  "travelM": 216.74914291958828,
+  "status": "PASS"
+}
