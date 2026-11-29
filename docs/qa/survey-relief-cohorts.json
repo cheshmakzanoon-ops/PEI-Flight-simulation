@@ -1,0 +1,899 @@
+{
+  "summary": "Geometric prospect list, not live admission, survey accuracy or a quality score. Tests actual optional N112 mesh changes at child centre only. Area is entire parent rectangles estimated from qualifying centres and is not area proved modified by >=0.8 m. Onshore obstacles, canopy occlusions and candidate visibility still require separate current native validation.",
+  "pins": {
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "cover": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "buildings": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "hedges": "601cb33036c694028dc1c04f0107263108d9d786218f69ace58fdb2798f09f2a",
+    "index": "b459c10444b85a4b7fa33a7a0ccfbf6fa63162e5db4a6344dd08b9b72831dbf0"
+  },
+  "scope": {
+    "minCentreChangeM": 0.8,
+    "minimumConnectedParents": 4
+  },
+  "stats": {
+    "testedMembers": 199,
+    "unavailableInRuntimeCohort": 1,
+    "signedParentCentres": 52975,
+    "terrainParentCentresActuallyEvaluated": 51416,
+    "dryParentCentresAtLeast0p8M": 9350,
+    "qualifiedGroups": 493
+  },
+  "bands": [
+    {
+      "name": "west",
+      "maxLongitudeInclusive": -63.8,
+      "groups": 7,
+      "strongest": [
+        {
+          "tile": "7-8",
+          "sign": 1,
+          "cellCount": 8,
+          "estimatedFootprintHectares": 2.2776,
+          "centreMagnitudeM": [
+            0.8279,
+            1.1477,
+            1.8124,
+            1.8563
+          ],
+          "wgs84": [
+            -63.9025042,
+            46.6472869
+          ],
+          "parentBox": [
+            15,
+            64,
+            18,
+            66
+          ],
+          "localCellWords": [
+            7183,
+            7184,
+            7295,
+            7296,
+            7297,
+            7408,
+            7409,
+            7410
+          ],
+          "addedTileTriangles": 1806
+        },
+        {
+          "tile": "7-8",
+          "sign": 1,
+          "cellCount": 6,
+          "estimatedFootprintHectares": 1.7082,
+          "centreMagnitudeM": [
+            1.0828,
+            1.3973,
+            1.9152,
+            1.9809
+          ],
+          "wgs84": [
+            -63.9062249,
+            46.6497781
+          ],
+          "parentBox": [
+            10,
+            59,
+            12,
+            61
+          ],
+          "localCellWords": [
+            6619,
+            6620,
+            6730,
+            6731,
+            6732,
+            6842
+          ],
+          "addedTileTriangles": 1806
+        },
+        {
+          "tile": "4-5",
+          "sign": -1,
+          "cellCount": 5,
+          "estimatedFootprintHectares": 1.4235,
+          "centreMagnitudeM": [
+            0.9676,
+            1.1713,
+            1.6591,
+            1.7091
+          ],
+          "wgs84": [
+            -64.1461925,
+            46.7892386
+          ],
+          "parentBox": [
+            8,
+            98,
+            9,
+            101
+          ],
+          "localCellWords": [
+            10984,
+            11096,
+            11208,
+            11209,
+            11321
+          ],
+          "addedTileTriangles": 19110
+        }
+      ]
+    },
+    {
+      "name": "central",
+      "maxLongitudeInclusive": -63.15,
+      "groups": 326,
+      "strongest": [
+        {
+          "tile": "11-11",
+          "sign": 1,
+          "cellCount": 24,
+          "estimatedFootprintHectares": 6.8328,
+          "centreMagnitudeM": [
+            0.8525,
+            1.4085,
+            2.6166,
+            3.2518
+          ],
+          "wgs84": [
+            -63.5755548,
+            46.5080344
+          ],
+          "parentBox": [
+            27,
+            22,
+            33,
+            29
+          ],
+          "localCellWords": [
+            2491,
+            2492,
+            2493,
+            2603,
+            2604,
+            2605,
+            2606,
+            2715,
+            2716,
+            2717,
+            2718,
+            2719,
+            2828,
+            2829,
+            2830,
+            2941,
+            2942,
+            2943,
+            3055,
+            3056,
+            3167,
+            3168,
+            3169,
+            3279
+          ],
+          "addedTileTriangles": 56478
+        },
+        {
+          "tile": "14-14",
+          "sign": -1,
+          "cellCount": 19,
+          "estimatedFootprintHectares": 5.4093,
+          "centreMagnitudeM": [
+            0.8391,
+            1.4953,
+            2.885,
+            3.1468
+          ],
+          "wgs84": [
+            -63.3047951,
+            46.3175773
+          ],
+          "parentBox": [
+            73,
+            89,
+            78,
+            97
+          ],
+          "localCellWords": [
+            10042,
+            10154,
+            10155,
+            10266,
+            10378,
+            10490,
+            10491,
+            10601,
+            10602,
+            10603,
+            10604,
+            10605,
+            10606,
+            10716,
+            10717,
+            10718,
+            10829,
+            10830,
+            10942
+          ],
+          "addedTileTriangles": 31786
+        },
+        {
+          "tile": "11-11",
+          "sign": 1,
+          "cellCount": 19,
+          "estimatedFootprintHectares": 5.4093,
+          "centreMagnitudeM": [
+            0.9557,
+            1.4364,
+            1.9513,
+            2.1454
+          ],
+          "wgs84": [
+            -63.5566839,
+            46.5072766
+          ],
+          "parentBox": [
+            55,
+            22,
+            58,
+            32
+          ],
+          "localCellWords": [
+            2520,
+            2521,
+            2522,
+            2632,
+            2633,
+            2744,
+            2745,
+            2856,
+            2857,
+            2968,
+            3080,
+            3192,
+            3304,
+            3415,
+            3416,
+            3417,
+            3527,
+            3528,
+            3639
+          ],
+          "addedTileTriangles": 56478
+        }
+      ]
+    },
+    {
+      "name": "east",
+      "maxLongitudeInclusive": null,
+      "groups": 160,
+      "strongest": [
+        {
+          "tile": "19-13",
+          "sign": 1,
+          "cellCount": 16,
+          "estimatedFootprintHectares": 4.5552,
+          "centreMagnitudeM": [
+            0.8056,
+            1.277,
+            1.4098,
+            1.5238
+          ],
+          "wgs84": [
+            -62.89787,
+            46.3801491
+          ],
+          "parentBox": [
+            87,
+            71,
+            93,
+            74
+          ],
+          "localCellWords": [
+            8039,
+            8040,
+            8041,
+            8151,
+            8152,
+            8153,
+            8154,
+            8155,
+            8265,
+            8266,
+            8267,
+            8268,
+            8378,
+            8379,
+            8380,
+            8381
+          ],
+          "addedTileTriangles": 23484
+        },
+        {
+          "tile": "20-18",
+          "sign": 1,
+          "cellCount": 12,
+          "estimatedFootprintHectares": 3.4164,
+          "centreMagnitudeM": [
+            0.8856,
+            1.3209,
+            1.6352,
+            1.8324
+          ],
+          "wgs84": [
+            -62.8421038,
+            46.1168168
+          ],
+          "parentBox": [
+            54,
+            70,
+            59,
+            73
+          ],
+          "localCellWords": [
+            7895,
+            8006,
+            8007,
+            8010,
+            8119,
+            8120,
+            8121,
+            8122,
+            8232,
+            8233,
+            8234,
+            8235
+          ],
+          "addedTileTriangles": 26522
+        },
+        {
+          "tile": "19-17",
+          "sign": 1,
+          "cellCount": 12,
+          "estimatedFootprintHectares": 3.4164,
+          "centreMagnitudeM": [
+            0.8095,
+            0.9776,
+            1.317,
+            1.6236
+          ],
+          "wgs84": [
+            -62.92768,
+            46.1950054
+          ],
+          "parentBox": [
+            45,
+            16,
+            50,
+            19
+          ],
+          "localCellWords": [
+            1838,
+            1949,
+            1950,
+            1951,
+            1952,
+            2064,
+            2065,
+            2066,
+            2175,
+            2176,
+            2177,
+            2178
+          ],
+          "addedTileTriangles": 22060
+        }
+      ]
+    }
+  ],
+  "largest": [
+    {
+      "tile": "11-11",
+      "sign": 1,
+      "cellCount": 24,
+      "estimatedFootprintHectares": 6.8328,
+      "centreMagnitudeM": [
+        0.8525,
+        1.4085,
+        2.6166,
+        3.2518
+      ],
+      "wgs84": [
+        -63.5755548,
+        46.5080344
+      ],
+      "parentBox": [
+        27,
+        22,
+        33,
+        29
+      ],
+      "localCellWords": [
+        2491,
+        2492,
+        2493,
+        2603,
+        2604,
+        2605,
+        2606,
+        2715,
+        2716,
+        2717,
+        2718,
+        2719,
+        2828,
+        2829,
+        2830,
+        2941,
+        2942,
+        2943,
+        3055,
+        3056,
+        3167,
+        3168,
+        3169,
+        3279
+      ],
+      "addedTileTriangles": 56478
+    },
+    {
+      "tile": "14-14",
+      "sign": -1,
+      "cellCount": 19,
+      "estimatedFootprintHectares": 5.4093,
+      "centreMagnitudeM": [
+        0.8391,
+        1.4953,
+        2.885,
+        3.1468
+      ],
+      "wgs84": [
+        -63.3047951,
+        46.3175773
+      ],
+      "parentBox": [
+        73,
+        89,
+        78,
+        97
+      ],
+      "localCellWords": [
+        10042,
+        10154,
+        10155,
+        10266,
+        10378,
+        10490,
+        10491,
+        10601,
+        10602,
+        10603,
+        10604,
+        10605,
+        10606,
+        10716,
+        10717,
+        10718,
+        10829,
+        10830,
+        10942
+      ],
+      "addedTileTriangles": 31786
+    },
+    {
+      "tile": "11-11",
+      "sign": 1,
+      "cellCount": 19,
+      "estimatedFootprintHectares": 5.4093,
+      "centreMagnitudeM": [
+        0.9557,
+        1.4364,
+        1.9513,
+        2.1454
+      ],
+      "wgs84": [
+        -63.5566839,
+        46.5072766
+      ],
+      "parentBox": [
+        55,
+        22,
+        58,
+        32
+      ],
+      "localCellWords": [
+        2520,
+        2521,
+        2522,
+        2632,
+        2633,
+        2744,
+        2745,
+        2856,
+        2857,
+        2968,
+        3080,
+        3192,
+        3304,
+        3415,
+        3416,
+        3417,
+        3527,
+        3528,
+        3639
+      ],
+      "addedTileTriangles": 56478
+    },
+    {
+      "tile": "15-16",
+      "sign": -1,
+      "cellCount": 19,
+      "estimatedFootprintHectares": 5.4093,
+      "centreMagnitudeM": [
+        0.8436,
+        1.1205,
+        1.5304,
+        1.8948
+      ],
+      "wgs84": [
+        -63.2635037,
+        46.2509001
+      ],
+      "parentBox": [
+        19,
+        9,
+        25,
+        13
+      ],
+      "localCellWords": [
+        1029,
+        1030,
+        1139,
+        1140,
+        1141,
+        1142,
+        1143,
+        1251,
+        1252,
+        1253,
+        1255,
+        1363,
+        1366,
+        1367,
+        1368,
+        1369,
+        1479,
+        1480,
+        1481
+      ],
+      "addedTileTriangles": 17948
+    },
+    {
+      "tile": "11-11",
+      "sign": 1,
+      "cellCount": 18,
+      "estimatedFootprintHectares": 5.1246,
+      "centreMagnitudeM": [
+        0.8023,
+        1.1942,
+        1.5363,
+        1.7922
+      ],
+      "wgs84": [
+        -63.5346664,
+        46.5161815
+      ],
+      "parentBox": [
+        83,
+        6,
+        92,
+        9
+      ],
+      "localCellWords": [
+        760,
+        868,
+        869,
+        871,
+        872,
+        873,
+        874,
+        875,
+        979,
+        980,
+        981,
+        982,
+        983,
+        986,
+        987,
+        988,
+        1093,
+        1094
+      ],
+      "addedTileTriangles": 56478
+    },
+    {
+      "tile": "11-11",
+      "sign": -1,
+      "cellCount": 17,
+      "estimatedFootprintHectares": 4.8399,
+      "centreMagnitudeM": [
+        0.8125,
+        2.2004,
+        2.8839,
+        3.0028
+      ],
+      "wgs84": [
+        -63.5459107,
+        46.5064166
+      ],
+      "parentBox": [
+        70,
+        24,
+        72,
+        33
+      ],
+      "localCellWords": [
+        2760,
+        2872,
+        2982,
+        2983,
+        2984,
+        3095,
+        3096,
+        3207,
+        3208,
+        3319,
+        3320,
+        3431,
+        3432,
+        3543,
+        3544,
+        3655,
+        3767
+      ],
+      "addedTileTriangles": 56478
+    },
+    {
+      "tile": "19-13",
+      "sign": 1,
+      "cellCount": 16,
+      "estimatedFootprintHectares": 4.5552,
+      "centreMagnitudeM": [
+        0.8056,
+        1.277,
+        1.4098,
+        1.5238
+      ],
+      "wgs84": [
+        -62.89787,
+        46.3801491
+      ],
+      "parentBox": [
+        87,
+        71,
+        93,
+        74
+      ],
+      "localCellWords": [
+        8039,
+        8040,
+        8041,
+        8151,
+        8152,
+        8153,
+        8154,
+        8155,
+        8265,
+        8266,
+        8267,
+        8268,
+        8378,
+        8379,
+        8380,
+        8381
+      ],
+      "addedTileTriangles": 23484
+    },
+    {
+      "tile": "14-14",
+      "sign": 1,
+      "cellCount": 15,
+      "estimatedFootprintHectares": 4.2705,
+      "centreMagnitudeM": [
+        0.9028,
+        1.2217,
+        1.7657,
+        2.032
+      ],
+      "wgs84": [
+        -63.3321735,
+        46.3344973
+      ],
+      "parentBox": [
+        34,
+        55,
+        39,
+        60
+      ],
+      "localCellWords": [
+        6196,
+        6306,
+        6307,
+        6308,
+        6419,
+        6420,
+        6421,
+        6422,
+        6533,
+        6534,
+        6535,
+        6646,
+        6647,
+        6758,
+        6759
+      ],
+      "addedTileTriangles": 31786
+    },
+    {
+      "tile": "13-14",
+      "sign": 1,
+      "cellCount": 15,
+      "estimatedFootprintHectares": 4.2705,
+      "centreMagnitudeM": [
+        0.868,
+        1.1948,
+        1.6964,
+        1.8254
+      ],
+      "wgs84": [
+        -63.4238328,
+        46.3166705
+      ],
+      "parentBox": [
+        17,
+        93,
+        23,
+        97
+      ],
+      "localCellWords": [
+        10435,
+        10545,
+        10547,
+        10548,
+        10657,
+        10658,
+        10659,
+        10660,
+        10771,
+        10772,
+        10773,
+        10884,
+        10885,
+        10886,
+        10887
+      ],
+      "addedTileTriangles": 20482
+    },
+    {
+      "tile": "14-14",
+      "sign": 1,
+      "cellCount": 15,
+      "estimatedFootprintHectares": 4.2705,
+      "centreMagnitudeM": [
+        0.8235,
+        1.0506,
+        1.5926,
+        2.1519
+      ],
+      "wgs84": [
+        -63.3254645,
+        46.3254269
+      ],
+      "parentBox": [
+        45,
+        73,
+        48,
+        80
+      ],
+      "localCellWords": [
+        8221,
+        8333,
+        8445,
+        8557,
+        8558,
+        8559,
+        8560,
+        8670,
+        8671,
+        8672,
+        8782,
+        8783,
+        8895,
+        9007,
+        9008
+      ],
+      "addedTileTriangles": 31786
+    },
+    {
+      "tile": "13-16",
+      "sign": -1,
+      "cellCount": 14,
+      "estimatedFootprintHectares": 3.9858,
+      "centreMagnitudeM": [
+        1.0044,
+        2.3288,
+        3.1165,
+        3.8807
+      ],
+      "wgs84": [
+        -63.3879588,
+        46.2400881
+      ],
+      "parentBox": [
+        66,
+        32,
+        73,
+        35
+      ],
+      "localCellWords": [
+        3656,
+        3767,
+        3768,
+        3876,
+        3877,
+        3878,
+        3879,
+        3880,
+        3881,
+        3986,
+        3987,
+        3988,
+        3992,
+        3993
+      ],
+      "addedTileTriangles": 16002
+    },
+    {
+      "tile": "14-14",
+      "sign": -1,
+      "cellCount": 14,
+      "estimatedFootprintHectares": 3.9858,
+      "centreMagnitudeM": [
+        0.8351,
+        1.2142,
+        1.6063,
+        1.6838
+      ],
+      "wgs84": [
+        -63.3254915,
+        46.3202887
+      ],
+      "parentBox": [
+        43,
+        86,
+        49,
+        91
+      ],
+      "localCellWords": [
+        9675,
+        9676,
+        9677,
+        9788,
+        9789,
+        9790,
+        9791,
+        9792,
+        9903,
+        9904,
+        10016,
+        10017,
+        10128,
+        10240
+      ],
+      "addedTileTriangles": 31786
+    }
+  ]
+}

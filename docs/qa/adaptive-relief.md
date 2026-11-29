@@ -98,3 +98,7 @@ the two renders. Compare normal runtime with the flight test separately.
 The [all-departure positioning screen](atlas-route-survey-screen.md)
 describes which short launch corridors pass near the existing signed
 candidates. It is separate from the browser admission and motion checks.
+
+For the next visual passes, the [terrain shape census](survey-relief-cohorts.md)
+ranks connected changes on the actual optional mesh. It adds a per-region
+selection check, not a new coverage or runtime claim.
