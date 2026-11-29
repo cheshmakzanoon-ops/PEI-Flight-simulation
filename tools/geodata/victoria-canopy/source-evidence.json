@@ -1,0 +1,111 @@
+{
+  "source": {
+    "survey": "Prince Edward Island 2020/pei_2020_362000_684000.copc.laz",
+    "sha256": "6842dcb903220f83791a1221fb89bbf91505ef9ad9d589f3afff3785c17dd772",
+    "horizontal": "EPSG:2961, local relative height from class-2 bare survey points",
+    "origin": [
+      462297.088356262,
+      5117957.117441715
+    ],
+    "authorEnvelope": "76d118770fc4649ca91b1a17f90076a28429d0dbcf9bea462aceccd71f789e9a",
+    "classification": "Two 20 m SCL=4 pixels (col 3117,row 4102/4103) in S2B_20TMS_20250904_1_L2A; same two cells in both 1m observation folds. Not a new vegetation inventory."
+  },
+  "author": {
+    "firsts": 570,
+    "multipleFirsts": 261,
+    "distinctMetreCells": 106,
+    "eligibilityFloorM": 8.492340039248097
+  },
+  "held": {
+    "n": 383,
+    "multi": 163,
+    "nHeldCells": 69,
+    "nUpper": 23,
+    "veto": 0,
+    "unattributedFringePts": 0,
+    "fringeAnglesAndAGL": [],
+    "err": [
+      0.2106263246536635,
+      0.3504075474296151,
+      0.45743638684627685,
+      0.5827121593007213,
+      0.8295600761891038
+    ],
+    "nWithin": 23,
+    "missing": [],
+    "largestHeldExtensionOutsideHullM": 0.4472800616696011
+  },
+  "visualOptics": [
+    {
+      "phase": "fit",
+      "nonempty": 39,
+      "n": 39,
+      "flatApproxVisibleP90M": 0.9417117292469097,
+      "largestAbsM": {
+        "x": 5.699633909433368,
+        "z": 7.414190609404491,
+        "h": 9.056245563480307,
+        "hit": 6,
+        "top": 10.365815529163719,
+        "error": 1.309569965683412
+      }
+    },
+    {
+      "phase": "held",
+      "nonempty": 23,
+      "n": 23,
+      "flatApproxVisibleP90M": 0.8461037250006314,
+      "largestAbsM": {
+        "x": 4.478238896970665,
+        "z": 5.417846537643444,
+        "h": 10.728204905104295,
+        "hit": 4,
+        "top": 6.9750947900751825,
+        "error": 3.753110115029113
+      }
+    }
+  ],
+  "immutableVisualArt": {
+    "samples.generated.ts": "65dd46a467749c46e7ad80ddaad6f0cbeac94f7eeb4051343604db8184fc3243",
+    "leaves.ts": "288bac1482dff2e0c0a9de74d28ce093097d0e005ce8849f5d7db0046d97564d",
+    "crown.ts": "86bc9aacb4584d9d34efe1405e10372cb437b6eee25a0ed45ff90865f5b24c30"
+  },
+  "material": {
+    "rawRGBABytes": 65536,
+    "idealMipChainRGBABytes": 87380,
+    "geometryAttributesBytes": 580536,
+    "species": "not identified",
+    "basalSupports": "inferred",
+    "fineWind": "not simulated"
+  },
+  "offscreenArt": [
+    {
+      "n": 3774,
+      "bark": 666,
+      "area": 0.007021660745104233,
+      "winding": 0,
+      "lo": -0.3914051353931427,
+      "hi": 11.217669486999512,
+      "minDist": 4.8488560290673535,
+      "maxDist": 22.811113880747758,
+      "wet": 0,
+      "minDry": 1.9498102711287402,
+      "position": "0f284e6c82d05c3e252d9f42d2ff551823918d4d28fc8402fc900e41c474b1a1",
+      "mask": "9dd953f40f3955d8325f01825477fba26e24cace7b8b00f11f592fa84ec6e102"
+    },
+    {
+      "n": 624,
+      "bark": 160,
+      "area": 0.011316737817826873,
+      "winding": 0,
+      "lo": -0.33077582716941833,
+      "hi": 11.030652046203613,
+      "minDist": 4.308626952298569,
+      "maxDist": 23.148610763999073,
+      "wet": 0,
+      "minDry": 1.5186879908851552,
+      "position": "e371602ad57a4d3e4e1593b1590625a7a34fc2a731598ae3afbe28374900e966",
+      "mask": "9dd953f40f3955d8325f01825477fba26e24cace7b8b00f11f592fa84ec6e102"
+    }
+  ]
+}

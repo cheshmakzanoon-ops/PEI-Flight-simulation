@@ -1,0 +1,26 @@
+ (window as any).__canopyState=()=>({site:SITES[activeSite]?.id,mode:ui.mode,tree:victoriaCrown?.state,base:victoria?.state,vacant:buildings?.victoriaVacancyReady,x:f.x,z:f.z,eye:camera.position.toArray()});
+ (window as any).__canopyFrame=()=>{
+  const crown=vicTree(),museum=victoria?.object;if(!crown||!museum||crown.parent!==scene||museum.parent!==scene||ui.mode!=='flight')throw Error('active Victoria owners not drawn');
+  const nodes=crown.children.slice(0,2),house=museum.children.slice(0,2),walk=house[0].children.find(a=>a.name==='Victoria Seaport Museum · timber approach');if(!walk)throw Error('published timber owner missing');const native=renderer.renderBufferDirect,frames:any={};const mats=new Map();
+  function marker(m:any,sign:string){
+   const k=m.uuid+sign;if(mats.has(k))return mats.get(k);const copy=m.clone();const original=m.onBeforeCompile;
+   copy.onBeforeCompile=(s:any,r:any)=>{original.call(m,s,r);s.fragmentShader=s.fragmentShader.replace('#include <dithering_fragment>','#include <dithering_fragment>\ngl_FragColor=vec4('+(sign==='pink'?'1.,0.,1.':'0.,1.,0.')+',1.);');};
+   copy.customProgramCacheKey=()=>m.customProgramCacheKey()+':vicAudition:'+sign;mats.set(k,copy);return copy;
+  }
+  function draw(key:string,add:boolean,art?:string,tower?:string,board?:string){
+   const queue:string[]=[],hits:any[]=[],owns:any[]=[],walks:any[]=[];
+   renderer.renderBufferDirect=function(...a){const [cam,sc,g,m,o]=a;queue.push(o.uuid+':'+m.uuid+':'+g.uuid);if(cam!==camera||sc!==scene)throw Error('wrong actual frame');
+    if(nodes.includes(o)){hits.push([o.name,g.getAttribute('position').count/3]);if(!add)return;if(art)a[3]=marker(m,art);}
+    else if(house.includes(o)){owns.push([o.name,g.getAttribute('position').count/3]);if(tower)a[3]=marker(m,tower);}
+    else if(o===walk){walks.push([o.name,(g.getIndex()?.count??g.getAttribute('position').count)/3]);if(board)a[3]=marker(m,board);}
+    return native.apply(this,a);
+   };try{renderer.render(scene,camera);frames[key]={image:renderer.domElement.toDataURL('image/png'),queue,hits,owns,walks,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}finally{renderer.renderBufferDirect=native;}
+  }
+  const box=new THREE.Box3().setFromObject(crown,true);const corners=[];for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+   const q=new THREE.Vector3(x,y,z).project(camera);corners.push([(q.x+1)*renderer.domElement.width*.5,(-q.y+1)*renderer.domElement.height*.5,q.z]);}
+  try{draw('ordinary',true);draw('stock',false);draw('mask',true,'pink');draw('green',true,'green');
+   draw('museumStockPink',false,undefined,'pink');draw('museumStockGreen',false,undefined,'green');draw('museumNewPink',true,undefined,'pink');draw('museumNewGreen',true,undefined,'green');draw('boardStockPink',false,undefined,undefined,'pink');draw('boardStockGreen',false,undefined,undefined,'green');draw('boardNewPink',true,undefined,undefined,'pink');draw('boardNewGreen',true,undefined,undefined,'green');draw('restore',true);}
+  finally{renderer.renderBufferDirect=native;for(const m of mats.values())m.dispose();}
+  return {pose:{site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,eye:camera.position.toArray(),size:[renderer.domElement.width,renderer.domElement.height]},scene:(window as any).__canopyState(),corners,frames};
+  function vicTree(){return victoriaCrown?.object;}
+ };

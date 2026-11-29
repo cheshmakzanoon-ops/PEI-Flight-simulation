@@ -1,0 +1,873 @@
+{
+ "errors": [],
+ "poses": [
+  {
+   "pose": {
+    "site": "victoria-seaport",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -22331.487524946857,
+    "y": 56.076981082100026,
+    "z": 31805.366553489243,
+    "t": 0.5000000000000002,
+    "eye": [
+     -22351.292823788317,
+     60.25405387769861,
+     31816.193450538707
+    ],
+    "size": [
+     1120,
+     720
+    ]
+   },
+   "scene": {
+    "site": "victoria-seaport",
+    "mode": "flight",
+    "tree": {
+     "mounted": true,
+     "loaded": true,
+     "pending": false,
+     "broken": false,
+     "clear": true,
+     "revision": 3,
+     "total": 3163
+    },
+    "base": {
+     "loaded": true,
+     "mounted": true,
+     "failed": false,
+     "base": 2.008754400970386
+    },
+    "vacant": true,
+    "x": -22331.487524946857,
+    "z": 31805.366553489243,
+    "eye": [
+     -22351.292823788317,
+     60.25405387769861,
+     31816.193450538707
+    ]
+   },
+   "corners": [
+    [
+     724.6050203395382,
+     505.74310378517146,
+     0.9991630068071258
+    ],
+    [
+     816.0782377017298,
+     519.4971939209508,
+     0.9991112431577946
+    ],
+    [
+     725.6690483895031,
+     462.7896385021698,
+     0.9991575934203046
+    ],
+    [
+     817.836580127263,
+     473.96494276424033,
+     0.9991051374352252
+    ],
+    [
+     745.2533414836264,
+     486.29563657678636,
+     0.9992361975353389
+    ],
+    [
+     829.4420185129807,
+     497.6891001680544,
+     0.9991933181265099
+    ],
+    [
+     746.3455677407126,
+     447.0036531549715,
+     0.9992316915739133
+    ],
+    [
+     831.1202930474648,
+     456.2498432369004,
+     0.9991882906966214
+    ]
+   ],
+   "score": {
+    "px": 1882,
+    "crown": 1882,
+    "outsideCrown": 0,
+    "outsidePrism": 0,
+    "museumStock": 866,
+    "museumNew": 866,
+    "museumMaskChanged": 0,
+    "changedProtectedMuseum": 66,
+    "alpha": 0,
+    "restore": true,
+    "bbox": [
+     740,
+     461,
+     819,
+     509
+    ]
+   },
+   "frames": {
+    "ordinary": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "5cbd696eaf1f8c93b18219ef0cd21f9ae2497e2e191aae5945b08c5f5c676c2a",
+     "rgba": "9dc74b519008dd3cbd12b0d68bbb3294b9d78b363852afcaa0960f57d5ccb814"
+    },
+    "stock": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "78615ad6132d1afcf3fcdc2679866247f8088c5ca167022475e654f164a9290b",
+     "rgba": "5ed91aa7c2ed5d1fd147f4a990c2740b231f7f98fe5274e2f9ecf8452e73407c"
+    },
+    "mask": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "3324ebe83e5bfd3b93d103248c445da1ced83ef8227f931db828b29489377318",
+     "rgba": "3bb3d3a3b70f85f4afbf1f96a090641541b940e94087d1de7f38eada2159ff7f"
+    },
+    "green": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "304df8bc3f36b35276721ef2213e6a9fca36bc6e1bcd46edee0ab00e95fe28ed",
+     "rgba": "306dd05b74ab254995a43ab34323cde7c880c716da28991d18ec4164aaf098b6"
+    },
+    "museumStockPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "0680f0bb5afc49142623c33e27958b3957cb14b0d266066c17ef33c500c4948b",
+     "rgba": "3ab23be2e25252e608958f8c54d8c25538794026f0ed2864f123231edde48afc"
+    },
+    "museumStockGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "e1bcd66fe9c22b8d45080f9cfefa799a71402576a99288a5e3294423d94cf3df",
+     "rgba": "376a9399d7eb0c3335d7be951f71bd896d1852063cc06362f32d75be776a8696"
+    },
+    "museumNewPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "0d988c45fa57078af3de31d10ab51b8e6507269f1ab522769acfef0a0a0c42bf",
+     "rgba": "1010cedd527db688445eafd85eebf01df29051118859e2b1a3fd8799b8b256d8"
+    },
+    "museumNewGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "8a37ce10dfc3dffcb09c92342478a07a95ccbbad750ab7c46800eca01e75eda6",
+     "rgba": "1ad5c6f96119a7e1229bf3fce4bc20d1030cc503d24ab9dbc6fbe9eea9d6e5d0"
+    },
+    "boardStockPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "2e16a65551ae3059d9a168047284a6f9dd77af4c3537a26528db148886e431fa",
+     "rgba": "a21d73f2bb51e8323fd3af0d3907779e0fe3b30a5730e460de3cc76bd8512cfb"
+    },
+    "boardStockGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "cdea2a814ba4ab7e665930157c4df2938d83c1f4f0c643b86a0d1f298bca2151",
+     "rgba": "14b250c79076b5462b036234962704721ac259e4f87be0f4624a45d4e50ffdb7"
+    },
+    "boardNewPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "ab9e69fb7a9c619653fa582e6675294a21fc26da4f1677c799bd1b67d5087282",
+     "rgba": "352ddfbebbb2c83afbc786c0a5192fe3d92f22c413a9fdff3db2886d01e273a3"
+    },
+    "boardNewGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "ae0d986f0858ab15f0b50eeb607c487960ec28f55b553cb5ee7e27afa0a32686",
+     "rgba": "4e6a2524d3bc99103b49a5122565db692058d0eb9a70064bdeb1ac4e575a94c4"
+    },
+    "restore": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "5cbd696eaf1f8c93b18219ef0cd21f9ae2497e2e191aae5945b08c5f5c676c2a",
+     "rgba": "9dc74b519008dd3cbd12b0d68bbb3294b9d78b363852afcaa0960f57d5ccb814"
+    }
+   }
+  },
+  {
+   "pose": {
+    "site": "victoria-seaport",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -22272.506927833376,
+    "y": 56.507858026614365,
+    "z": 31774.419263161926,
+    "t": 1.7444444444444402,
+    "eye": [
+     -22291.939308162804,
+     60.67022928776824,
+     31785.050519863795
+    ],
+    "size": [
+     1120,
+     720
+    ]
+   },
+   "scene": {
+    "site": "victoria-seaport",
+    "mode": "flight",
+    "tree": {
+     "mounted": true,
+     "loaded": true,
+     "pending": false,
+     "broken": false,
+     "clear": true,
+     "revision": 3,
+     "total": 3163
+    },
+    "base": {
+     "loaded": true,
+     "mounted": true,
+     "failed": false,
+     "base": 2.008754400970386
+    },
+    "vacant": true,
+    "x": -22272.506927833376,
+    "z": 31774.419263161926,
+    "eye": [
+     -22291.939308162804,
+     60.67022928776824,
+     31785.050519863795
+    ]
+   },
+   "corners": [
+    [
+     804.3870965588093,
+     628.0339288017482,
+     0.9987145300219986
+    ],
+    [
+     957.4910188537965,
+     661.8014089485479,
+     0.9985883293191107
+    ],
+    [
+     806.7980221733493,
+     563.0403653473755,
+     0.9987018441041331
+    ],
+    [
+     961.8013554714944,
+     590.7263892026195,
+     0.9985730164039017
+    ],
+    [
+     824.4247493363724,
+     583.9156704815223,
+     0.9988794151477469
+    ],
+    [
+     957.9315888254238,
+     609.2598797531192,
+     0.9987846951091088
+    ],
+    [
+     826.6959952367597,
+     526.9483934409474,
+     0.9988697860867676
+    ],
+    [
+     961.6410639753894,
+     547.6706614911375,
+     0.998773361907173
+    ]
+   ],
+   "score": {
+    "px": 5026,
+    "crown": 5026,
+    "outsideCrown": 0,
+    "outsidePrism": 0,
+    "museumStock": 2388,
+    "museumNew": 2388,
+    "museumMaskChanged": 0,
+    "changedProtectedMuseum": 108,
+    "alpha": 0,
+    "restore": true,
+    "bbox": [
+     822,
+     552,
+     955,
+     636
+    ]
+   },
+   "frames": {
+    "ordinary": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "5f27867386cf511d552e8ad654f7d5ebfbf8a796bd83838afd3ba10d5438d7b7",
+     "rgba": "1affdcb68798afc73c941c8244bdc3fbec9e77d829da6d8038cb03a129b4559d"
+    },
+    "stock": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "16bbdb561c11aa47b5985892b6162f7360d5a34cd9d2575244ec912c17242d0b",
+     "rgba": "424be743e18fdf63c44b2e6b70f544cc5df9c75986d7a92da67774f8782bd221"
+    },
+    "mask": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "39a3ea2724ecffa811455a73f472e47949fd16d1d7562d13fdf6e9b3ce31fca0",
+     "rgba": "3189831b33fd3a72df9796e99f29278073eead70e4bcd7ad9fa4a931d631349c"
+    },
+    "green": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "ba1ec9b5642eb4aced40815db490fecce3702c40ba5aebc87c5a90c23d77d3ac",
+     "rgba": "8082c802dfe135d5b28483054827107b60407f84ac7723c0a01ed344092dbc25"
+    },
+    "museumStockPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "0ca09f382d28b3e93d3da5d085008ddfdbe9959133b98fcb5298ecada95e6ab7",
+     "rgba": "5bb0d6cf35eb6955c9513cee6c3c9b49b157f937c9451886efdb3dac85a49af1"
+    },
+    "museumStockGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "9f0b282fdcdddedd3260bb58d5da761e2cb6a7b53362cbef532a9436e3bb8014",
+     "rgba": "50c93a55688a38c96e783a6391f20cca88e13815bb1e5388ab2953ea49ff5c77"
+    },
+    "museumNewPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "6efba47836117eb36ec660b452fcfdb3cc9c0e178ce134a98f9449c2b4a2af03",
+     "rgba": "611ab3e1c80a443c7ea39f2fbf671fe467f0126a416abfd02aea32967b21b227"
+    },
+    "museumNewGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "0fc08d662f234cceeef9d76020343a3222a4c25673dea5f483628bd67beff5b2",
+     "rgba": "a71f8e71174480af4589f70519c2b5f2c3e2d564c183d98a5aa0f1f3b6939fbf"
+    },
+    "boardStockPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "b198dd64c0b11efa35ceacf7df0fc260e4b1b59ef3fc6a0e0e5230d90644b555",
+     "rgba": "d7a225a7547447fbed977850f62e7e3f939ac87bd3800a26f4afc70ca089e846"
+    },
+    "boardStockGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 264,
+     "triangles": 304408,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "b1216a086d38fd7de2ef53be8dcf50a9bc3706a9a31c02058507c41f05668d85",
+     "rgba": "d06080e9da4b03034a136facc626bbb80982781466a2a55299d7074968b3bfe2"
+    },
+    "boardNewPink": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "a5f6a3d3043e9f9f6c3f0b5a7d88981e2d3e75c31bd1fea7eb33a74a22351fe6",
+     "rgba": "7af805b89e064fdf7ac6fa838ae9c7e8dc511b7964d71d6a283af9b1d11f6f8f"
+    },
+    "boardNewGreen": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "b8aff554d3df7aa3d631253709dbce90cc2b3c8e79e8814669c223bc1b6ef090",
+     "rgba": "04983bea1f18c3c717d44bd2b6aad278c89411f8927e82a81f8da0069482d6f7"
+    },
+    "restore": {
+     "hits": [
+      [
+       "Victoria \u00b7 dated leaf-on group close",
+       3774
+      ]
+     ],
+     "owns": [
+      [
+       "Victoria Seaport Museum \u00b7 exterior",
+       2026
+      ]
+     ],
+     "walks": [
+      [
+       "Victoria Seaport Museum \u00b7 timber approach",
+       420
+      ]
+     ],
+     "calls": 265,
+     "triangles": 308182,
+     "queueSHA": "53d4eb822cc1a7b210db12d98e91519eac8a1ad194ddfa38621287a423cd297e",
+     "png": "5f27867386cf511d552e8ad654f7d5ebfbf8a796bd83838afd3ba10d5438d7b7",
+     "rgba": "1affdcb68798afc73c941c8244bdc3fbec9e77d829da6d8038cb03a129b4559d"
+    }
+   }
+  }
+ ]
+}

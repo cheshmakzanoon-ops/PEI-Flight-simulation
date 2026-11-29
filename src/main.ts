@@ -1,3 +1,4 @@
+import {mountVictoriaGroup} from './render/victoria-canopy/mount.ts';
 import {VICTORIA_LIGHT_SITE,victoriaAtlas,victoriaMuseum,victoriaStandard} from './render/victoria-light/mount.ts';
 import {woodDryGradeOption} from './app/wood-dry-grade-option.ts';
 import {tignishRoofRequested} from './render/tignish-neighbour-roofs.ts';
@@ -542,6 +543,7 @@ async function run(){
  if(basilicaExterior==='stock')addBasilica(scene,terrain);
  addLighthouseScenery(scene,terrain);
  const victoria=useVictoria?victoriaMuseum(scene,world,()=>import('./render/victoria-light/exterior.ts').then(m=>m.buildVictoriaExterior)):undefined;
+ const victoriaCrown=victoria?mountVictoriaGroup(scene,world,vegetation,()=>import('./render/victoria-canopy/crown.ts').then(q=>q.makeVictoriaCrown)):undefined;
  const spinnakers=spinnakersJob?.then(pack=>{
   if(!pack)return;
   const seat=spinnakersDeckSurface(pack),deck=buildSpinnakersDeck(pack,cover,terrain,seat);
@@ -1562,6 +1564,7 @@ async function run(){
    ui.setDispatchWoodland(state==='active'?'other':state);
   }else if(dispatchStand)ui.setDispatchWoodland('other');
   if(museumShadow?.live&&(!buildings?.beaconsfieldPreviewActive||!world.groundGradeInstalled(BEACON_GRADE.id))){museumShadow.clear(vegetation.beaconsfieldShadowRoster());world.setBeaconsfieldGround(false);}
+  victoriaCrown?.update(camera.position,!!victoria?.object?.parent);
   if(rollingModule)vegetation.updateRollingShadows(camera.position.x,camera.position.z,eyeAGL);
   if(miscoucheRequest){
    const d2=(camera.position.x-MISCOUCHE_OWNER[0])**2+(camera.position.z-MISCOUCHE_OWNER[1])**2;
