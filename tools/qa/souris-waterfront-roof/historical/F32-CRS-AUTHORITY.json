@@ -1,0 +1,76 @@
+{
+  "scope": "Actual emitted float32 X/Z with exact browser origin reprojected using original local game georeference and offline GDAL. No held values.",
+  "geometrySHA256": "2c10739d33e083ef35563249bf84b3be534a67d0dcc2aa72b2ca58eab0bb85f7",
+  "nativeStockSHA256": "9694208c2f6a2e77f7bd78dccc32a3a6d5146f4d12b80bb34748ddb2fa0722b7",
+  "literalOldCapY": 14.618598937988281,
+  "exactBrowserOriginalSHA256": "eb5386b53247e9524e6d9293f6eabb34cdc265c72b12ec0429b62b7c9f088c65",
+  "literalNodeSameAttributeBaselineSHA256": "2970a5aa381b9981f9fd78fb35e11199f0ccd4b9465a55e8d8366426d05a7429",
+  "WKT": "6f15a566bdf98f65f06c99fc8877fe2a4b7fe4a2ebeb17238b8923a8ca673a40",
+  "authority": "EPSG2961/CGVD2013",
+  "gameGeoMetresPerLongitude": 76762.59317717305,
+  "gameGeoMetresPerLatitude": 111161.08375388647,
+  "nativeOldWorldOrigin": [
+    71588.21867758292,
+    0.0,
+    14929.7116757332
+  ],
+  "actualF32NativeVerticesXY": {
+    "0": [
+      557190.334398789,
+      5134616.59820635
+    ],
+    "0:7": [
+      557187.011218341,
+      5134614.78488926
+    ],
+    "1": [
+      557195.96689585,
+      5134606.65002124
+    ],
+    "1:7": [
+      557190.315565213,
+      5134608.77497612
+    ],
+    "2": [
+      557194.359781554,
+      5134605.74594711
+    ],
+    "2:7": [
+      557191.087745378,
+      5134607.3704157
+    ],
+    "3": [
+      557195.846402746,
+      5134603.09293954
+    ],
+    "3:4": [
+      557194.007068243,
+      5134602.06075073
+    ],
+    "3:5": [
+      557193.393207104,
+      5134603.17725384
+    ],
+    "3:7": [
+      557192.154221423,
+      5134605.43074682
+    ],
+    "4": [
+      557192.019992354,
+      5134600.9456597
+    ],
+    "5": [
+      557190.767335957,
+      5134603.26748273
+    ],
+    "6": [
+      557187.552121446,
+      5134601.57043567
+    ],
+    "7": [
+      557181.838577075,
+      5134611.96238772
+    ]
+  },
+  "intendedToActualComponentAbsM": 4.237249959260225e-05
+}

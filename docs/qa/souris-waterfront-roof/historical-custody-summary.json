@@ -1,0 +1,24 @@
+{
+  "scope": "Aggregates and source identities, no raw held cells, source point IDs or public artwork activation.",
+  "transport": {
+    "sha256": "d172eaf93922d080298d514791a0e2c9a347e872a28a8bbd57f7a3848f7ec9ca",
+    "combinedBytesIncludingInitialAuthority": 1676325,
+    "conditionalRanges": 8,
+    "compressedLeaves": 5,
+    "originOptions": 1
+  },
+  "author": {
+    "cells": 30,
+    "p90M": 0.33016750379281296,
+    "signedMedianM": -0.007708676296442896,
+    "returnedCandidateSHA256": "832da8bdc17bee21f4f2db6fea2d57fe9e880f1e0eaef6f4b35c892d24f16944"
+  },
+  "detached": {
+    "faces": 16,
+    "meshSHA256": "2c10739d33e083ef35563249bf84b3be534a67d0dcc2aa72b2ca58eab0bb85f7",
+    "originalFaceCount": 6,
+    "registeredF32SHA256": "98fcd802e32afd3cef5d4040c40ccd0c49575274f8d2f792487b0bc102a1d7ed"
+  },
+  "admitted": "HOLD",
+  "toolAdjustment": "Before opening held elevations or creating its token, the scorer CLI refused because an argument-parser variable shadowed the read-only decoder. Only the CLI variable was renamed. The original locked model, actual Float32 mesh, thresholds and all inputs stayed fixed; exactly one score followed."
+}

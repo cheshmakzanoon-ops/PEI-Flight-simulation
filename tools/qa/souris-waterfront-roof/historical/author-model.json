@@ -1,0 +1,33 @@
+{
+  "scope": "Only immutable author interior medians. No held data loaded or claimed.",
+  "source": "73dc4a178517644152089b825a19062386e4c4be5dddd85fd9ea3dd919507c7f",
+  "split": "2220bff2bdfe8e43802b01561fb930a9179ce0460d921c8322f2681fdebc3025",
+  "rows": 30,
+  "winner": {
+    "angle": 0,
+    "ridgeFraction": 0.6,
+    "ridge": 0.5516892093153922,
+    "planeCoeffs": [
+      14.9090843175711,
+      -0.052727846189283334,
+      0.18767968639048171,
+      -0.7056874852004672
+    ],
+    "basisNative": [
+      [
+        0.48178998625952413,
+        0.8762867162864261
+      ],
+      [
+        -0.8762867162864261,
+        0.48178998625952413
+      ]
+    ],
+    "p90": 0.33016750379281296,
+    "signedMedian": -0.007708676296442896,
+    "meanSquare": 0.05383288812885456,
+    "authorFlatAbsoluteZ": 14.54625,
+    "stockOriginalAbsoluteZ": 14.618598937988281,
+    "signedStockShiftByAuthor": -0.07234893798828068
+  }
+}

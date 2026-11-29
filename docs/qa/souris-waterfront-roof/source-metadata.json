@@ -1,0 +1,61 @@
+{
+  "method": "Metadata-only conditional COPC; not a point or elevation fit.",
+  "authority": {
+    "url": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_457000_701000.copc.laz",
+    "officialDataset": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+    "licence": "https://open.canada.ca/en/open-government-licence-canada",
+    "status": 200,
+    "noBodyRead": true,
+    "identity": {
+      "Content-Type": "binary/octet-stream",
+      "Content-Length": "52238150",
+      "ETag": "\"cc873f421d8ba714d30ad623fb3be1a1-7\"",
+      "Last-Modified": "Wed, 15 Oct 2025 13:15:23 GMT",
+      "Accept-Ranges": "bytes"
+    }
+  },
+  "ranges": [
+    {
+      "start": 0,
+      "endExclusive": 375,
+      "received": 375,
+      "sha256": "008b09d09a093bfedfe636d82db95af6634e4c14f0e4ee02566f21ba6fb922f6"
+    },
+    {
+      "start": 375,
+      "endExclusive": 1377,
+      "received": 1002,
+      "sha256": "5da7d7cb592d10461406b1d82164ea263933bd54a0bd5bed80d6001c1c9e102a"
+    }
+  ],
+  "totalBytes": 1377,
+  "firstPointOffset": 1377,
+  "format": 6,
+  "vlrs": [
+    {
+      "user": "copc",
+      "record": 1,
+      "bytes": 160,
+      "sha256": "462e90b53a34cb4158ad1e90f7af4af6a96945cbae9ddce471951d95ec885a47"
+    },
+    {
+      "user": "laszip encoded",
+      "record": 22204,
+      "bytes": 40,
+      "sha256": "dfd336afeb1bfa4f6f705e9a4d34865276b1f5a04248e17f88d4f42ab5081322"
+    },
+    {
+      "user": "LASF_Projection",
+      "record": 2112,
+      "bytes": 640,
+      "sha256": "6f15a566bdf98f65f06c99fc8877fe2a4b7fe4a2ebeb17238b8923a8ca673a40"
+    }
+  ],
+  "copc": {
+    "half": 499.8549999999814,
+    "spacing": 6.8007482993194746,
+    "rootHierarchyOffset": 52227238,
+    "rootHierarchyBytes": 10912
+  },
+  "crsWktSha256": "6f15a566bdf98f65f06c99fc8877fe2a4b7fe4a2ebeb17238b8923a8ca673a40"
+}

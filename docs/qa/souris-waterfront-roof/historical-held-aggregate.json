@@ -1,0 +1,105 @@
+{
+  "scope": "Historical interior model only; once-only exact original held strips. No art or gameplay approval.",
+  "model": "832da8bdc17bee21f4f2db6fea2d57fe9e880f1e0eaef6f4b35c892d24f16944",
+  "geometry": "2c10739d33e083ef35563249bf84b3be534a67d0dcc2aa72b2ca58eab0bb85f7",
+  "registeredF32": "98fcd802e32afd3cef5d4040c40ccd0c49575274f8d2f792487b0bc102a1d7ed",
+  "approved": "1a2fdcd7857b56584565847b5d22503bd724c1d92504883179646ae19e9b5688",
+  "firstHeldEvaluation": true,
+  "newNetworkBytes": 0,
+  "heldBinsUsed": 77,
+  "maxRegisteredF32FitDifferenceM": 1.4631409857912558e-05,
+  "aggregate": {
+    "general": {
+      "n": 77,
+      "absMedian": 0.2612504683379804,
+      "signedMedian": -0.2612504683379804,
+      "absP90": 0.619440131936769,
+      "above65Fraction": 0.09090909090909091
+    },
+    "strips": [
+      {
+        "n": 28,
+        "absMedian": 0.17867981329664495,
+        "signedMedian": -0.04899005657863942,
+        "absP90": 0.5311142881607209,
+        "above65Fraction": 0.0
+      },
+      {
+        "n": 28,
+        "absMedian": 0.3439700219103141,
+        "signedMedian": -0.3439700219103141,
+        "absP90": 0.692477691449314,
+        "above65Fraction": 0.14285714285714285
+      },
+      {
+        "n": 21,
+        "absMedian": 0.3484507291828347,
+        "signedMedian": -0.3484507291828347,
+        "absP90": 0.7971641866511927,
+        "above65Fraction": 0.14285714285714285
+      }
+    ],
+    "sides": [
+      {
+        "n": 46,
+        "absMedian": 0.3670651537022742,
+        "signedMedian": -0.3670651537022742,
+        "absP90": 0.7021439586285769,
+        "above65Fraction": 0.13043478260869565
+      },
+      {
+        "n": 20,
+        "absMedian": 0.19467745327066588,
+        "signedMedian": -0.15909691285301175,
+        "absP90": 0.4579154655685001,
+        "above65Fraction": 0.05
+      }
+    ],
+    "sideSupportPerStrip": [
+      [
+        18,
+        8
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        10,
+        7
+      ]
+    ],
+    "authorMedianFlat": {
+      "n": 77,
+      "absMedian": 0.3812500000000014,
+      "signedMedian": -0.28275000000000006,
+      "absP90": 0.92885,
+      "above65Fraction": 0.2727272727272727
+    },
+    "originalRolledToAuthorMedian": {
+      "n": 77,
+      "absMedian": 0.3812500000000014,
+      "signedMedian": -0.28275000000000006,
+      "absP90": 0.92885,
+      "above65Fraction": 0.2727272727272727
+    },
+    "gains": [
+      {
+        "absolute": 0.309409868063231,
+        "ratio": 0.333110693936837
+      },
+      {
+        "absolute": 0.309409868063231,
+        "ratio": 0.333110693936837
+      }
+    ],
+    "twoComparatorsNumericallyEqual": true,
+    "heldGates": {
+      "coverage": true,
+      "global": false,
+      "stripsAndSides": false,
+      "versusBothFlats": false
+    },
+    "accepted": false
+  }
+}

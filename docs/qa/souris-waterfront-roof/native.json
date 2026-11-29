@@ -1,0 +1,412 @@
+{
+  "scope": "Registered stock only, no changes to PEI, no estimated visibility inferred from camera ranges.",
+  "route": "souris-waterfront-pass",
+  "frames": [
+    {
+      "route": "souris-waterfront-pass",
+      "ordinal": 39,
+      "tile": "q130333",
+      "triangleCount": 6,
+      "f": {
+        "x": 72546.96805209831,
+        "z": 15847.26373893379,
+        "y": 104.34458739992313,
+        "heading": 6.147049625524028,
+        "pitch": 0.04000000000074806,
+        "bank": 0,
+        "gamma": 0.007092930737206623,
+        "speed": 52.126646204596405,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 18.088888888889162,
+        "vertical": 0.3697275909285848,
+        "alpha": 0.05690720229420449,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        72549.75856621382,
+        108.50811857699826,
+        15868.968934174305
+      ],
+      "V": [
+        0.9911216095254454,
+        -0.013997990884652266,
+        0.13221955749012243,
+        0,
+        -1.734723475976807e-18,
+        0.9944425206085549,
+        0.10528092517499987,
+        0,
+        -0.1329584714551525,
+        -0.10434620001177386,
+        0.9856134716060918,
+        0,
+        -69795.71962777119,
+        2563.5123785353594,
+        -25244.590370773552,
+        1
+      ],
+      "P": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "sourceWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        71588.21867758292,
+        0,
+        14929.7116757332,
+        1
+      ],
+      "seal": {
+        "attributes": {
+          "position": "78876bd44d75b01e3b1079e79f20901b871b6164bec1c9c7f64c2898d4af1f27",
+          "normal": "6cbb9333fd34e6871ff23ef7cd548769466cdf413b7ee924099f162c9cda5f21",
+          "color": "d6b410250229042425eae52bf3495436534f10fd332b84cc39964f3c437c4e7f",
+          "uv": "0b7672fda999bab9bf6eafcb5adf46805e69cd5b2dbcdaa3d08a8432745297b4",
+          "topFlag": "1c80ad2cdd509203801cd09a091c0fe28b9b9d454586894df8d6d475ed5cd97a",
+          "facadeStyle": "bd46c2eb338451e283ef50648f56beb82ef9d54b50458914b84bd5737d80b691"
+        },
+        "match": true,
+        "stockProgram": "94f406c73be4387bb01e9c76206f301adaeb4546ac7a636fcb1dadbb3ebf2634"
+      },
+      "begin": {
+        "id": "start",
+        "trusted": true
+      },
+      "reads": {
+        "old": {
+          "png": "c224cebf192d1cb5dde7441b8a968277d56611b78ffcf5965fce79fa1d63e579",
+          "RGBA": "0fa741ffb24d3f2d5f26e81251287711ebfd654342e07152afc6e70f35b58cd4",
+          "calls": 159,
+          "tris": 292339,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "A": {
+          "png": "52a6a4f74a7b69d2dd90a3b5c6ceac49f064dd7049e80ab6817333c755d3a7cd",
+          "RGBA": "492f2f00d32863dc92cfba7daee95b0b45553a752c87f38b700b394ad7c0ae2b",
+          "calls": 159,
+          "tris": 292339,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "B": {
+          "png": "6af70fb3c6318e5d717d75c664c46cd8ef71fe9e046abd5c084de445ff5af305",
+          "RGBA": "52d58fe10ef659bf3b994c1352b902e06fbd6945a33ebf4528ffb53ec672597c",
+          "calls": 159,
+          "tris": 292339,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "restore": {
+          "png": "c224cebf192d1cb5dde7441b8a968277d56611b78ffcf5965fce79fa1d63e579",
+          "RGBA": "0fa741ffb24d3f2d5f26e81251287711ebfd654342e07152afc6e70f35b58cd4",
+          "calls": 159,
+          "tris": 292339,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        }
+      },
+      "roofPixels": 34,
+      "fullyCovered": 16
+    },
+    {
+      "route": "souris-waterfront-pass",
+      "ordinal": 39,
+      "tile": "q130333",
+      "triangleCount": 6,
+      "f": {
+        "x": 72526.61258333824,
+        "z": 15645.485195905061,
+        "y": 105.80337459645594,
+        "heading": 6.147049625524028,
+        "pitch": 0.04000000000000667,
+        "bank": 0,
+        "gamma": 0.0071328763340153265,
+        "speed": 52.13936495067918,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 22.02222222222311,
+        "vertical": 0.3719004887210525,
+        "alpha": 0.0568672181182989,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        72529.40317206137,
+        109.96669569733443,
+        15667.190682348546
+      ],
+      "V": [
+        0.9911214611457626,
+        -0.013997877222532058,
+        0.1322206817769124,
+        -0.0,
+        0,
+        0.9944427038328638,
+        0.10527919449531896,
+        0,
+        -0.13295957752749,
+        -0.10434446907644947,
+        0.9856135056485709,
+        0,
+        -69802.34499375589,
+        2540.686796094374,
+        -25043.25907352101,
+        1
+      ],
+      "P": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "sourceWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        71588.21867758292,
+        0,
+        14929.7116757332,
+        1
+      ],
+      "seal": {
+        "attributes": {
+          "position": "78876bd44d75b01e3b1079e79f20901b871b6164bec1c9c7f64c2898d4af1f27",
+          "normal": "6cbb9333fd34e6871ff23ef7cd548769466cdf413b7ee924099f162c9cda5f21",
+          "color": "d6b410250229042425eae52bf3495436534f10fd332b84cc39964f3c437c4e7f",
+          "uv": "0b7672fda999bab9bf6eafcb5adf46805e69cd5b2dbcdaa3d08a8432745297b4",
+          "topFlag": "1c80ad2cdd509203801cd09a091c0fe28b9b9d454586894df8d6d475ed5cd97a",
+          "facadeStyle": "bd46c2eb338451e283ef50648f56beb82ef9d54b50458914b84bd5737d80b691"
+        },
+        "match": true,
+        "stockProgram": "94f406c73be4387bb01e9c76206f301adaeb4546ac7a636fcb1dadbb3ebf2634"
+      },
+      "begin": {
+        "id": "start",
+        "trusted": true
+      },
+      "reads": {
+        "old": {
+          "png": "c42ea33761a02b2d3320c9df5460d9016e1384d27e8723ecdf1d3512c4e46a68",
+          "RGBA": "3a8e34e73b434b950af481b173ba4205df16493bad816d5a00058b5377cc5170",
+          "calls": 159,
+          "tris": 296283,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "A": {
+          "png": "fdc1a6416a33f0c6611bf9e824fb505d82fa109a85f2badc9cba7c061923a6b6",
+          "RGBA": "97d0e8e62109334a4cf00e8b6fe975e11d977dc9e17483ea27d227f2c76437e9",
+          "calls": 159,
+          "tris": 296283,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "B": {
+          "png": "a7bebb564df520ba28f0e61f183523b202e5cd05995d15f7b764dc03b1f39654",
+          "RGBA": "2aaee266a545be9f7f211c3b2d55c19479a3aad8597fc2db38e91db4f8f5adbd",
+          "calls": 159,
+          "tris": 296283,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "restore": {
+          "png": "c42ea33761a02b2d3320c9df5460d9016e1384d27e8723ecdf1d3512c4e46a68",
+          "RGBA": "3a8e34e73b434b950af481b173ba4205df16493bad816d5a00058b5377cc5170",
+          "calls": 159,
+          "tris": 296283,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        }
+      },
+      "roofPixels": 87,
+      "fullyCovered": 62
+    },
+    {
+      "route": "souris-waterfront-pass",
+      "ordinal": 39,
+      "tile": "q130333",
+      "triangleCount": 6,
+      "f": {
+        "x": 72505.61831187841,
+        "z": 15437.390793652352,
+        "y": 107.31502605580937,
+        "heading": 6.147049625524028,
+        "pitch": 0.04000000000000026,
+        "bank": 0,
+        "gamma": 0.00716152842775082,
+        "speed": 52.149624744684935,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 26.0777777777793,
+        "vertical": 0.37346782771528647,
+        "alpha": 0.05683853557642296,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        72508.41220681905,
+        111.47796199743536,
+        15459.12868878012
+      ],
+      "V": [
+        0.9911241396224296,
+        -0.01398614272843808,
+        0.13220184442464558,
+        0,
+        0,
+        0.9944503719310278,
+        0.10520673821690502,
+        0,
+        -0.1329396098147517,
+        -0.10427293789771218,
+        0.9856237692773452,
+        0,
+        -69809.70712790954,
+        2515.2224670844407,
+        -24834.35875078779,
+        0.9999999999999999
+      ],
+      "P": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "sourceWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        71588.21867758292,
+        0,
+        14929.7116757332,
+        1
+      ],
+      "seal": {
+        "attributes": {
+          "position": "78876bd44d75b01e3b1079e79f20901b871b6164bec1c9c7f64c2898d4af1f27",
+          "normal": "6cbb9333fd34e6871ff23ef7cd548769466cdf413b7ee924099f162c9cda5f21",
+          "color": "d6b410250229042425eae52bf3495436534f10fd332b84cc39964f3c437c4e7f",
+          "uv": "0b7672fda999bab9bf6eafcb5adf46805e69cd5b2dbcdaa3d08a8432745297b4",
+          "topFlag": "1c80ad2cdd509203801cd09a091c0fe28b9b9d454586894df8d6d475ed5cd97a",
+          "facadeStyle": "bd46c2eb338451e283ef50648f56beb82ef9d54b50458914b84bd5737d80b691"
+        },
+        "match": true,
+        "stockProgram": "94f406c73be4387bb01e9c76206f301adaeb4546ac7a636fcb1dadbb3ebf2634"
+      },
+      "begin": {
+        "id": "start",
+        "trusted": true
+      },
+      "reads": {
+        "old": {
+          "png": "d86feef3606fb9197bc2f37a6ac6949a691c083918f70842cac314cd48921f4b",
+          "RGBA": "9fdbfd9420f03fc8506b043b40de65f22e71ddba4f2065c4f48673adb4bc8490",
+          "calls": 159,
+          "tris": 298169,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "A": {
+          "png": "ded84d5ec493f1d613e92445e574366327d2742ffdc22151effa4e690574f3f5",
+          "RGBA": "e1aff8fd4b6abe4b161aec16144e61f077f1e8f6dc6f34a8a36110c5ca8a22b1",
+          "calls": 159,
+          "tris": 298169,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "B": {
+          "png": "d64a26b71fbc155d8c620e88fad47a509142ba8e4a585ad5042f9d8eea0fa0ac",
+          "RGBA": "0f1b78c8d0c29c8044575fec72a257562963e8358d82b5a3c1a0a65a479bad51",
+          "calls": 159,
+          "tris": 298169,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        },
+        "restore": {
+          "png": "d86feef3606fb9197bc2f37a6ac6949a691c083918f70842cac314cd48921f4b",
+          "RGBA": "9fdbfd9420f03fc8506b043b40de65f22e71ddba4f2065c4f48673adb4bc8490",
+          "calls": 159,
+          "tris": 298169,
+          "queue": "7a72e6334894584f6d4b18743193adba2be761db7b283a593fad65e5905f497f"
+        }
+      },
+      "roofPixels": 798,
+      "fullyCovered": 735
+    }
+  ],
+  "errors": [],
+  "complete": true,
+  "everyApertureVisible": true,
+  "dispatch": {
+    "route": "souris-waterfront-pass",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "exists": true,
+    "frames": 0,
+    "error": null,
+    "begin": null
+  }
+}
