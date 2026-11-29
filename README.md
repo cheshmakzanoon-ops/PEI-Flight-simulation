@@ -48,7 +48,9 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | --- | --- |
 | **Cavendish** | Follow PEI’s north shore and switch from Chase to Cockpit with **V**. For the detailed dunes and lake approach, choose **Cavendish Dunelands · coastal pass**. |
 | **Charlottetown waterfront · low pass** | Start over the harbour, then use the atlas (**M**) to reposition. For a runway start, use Charlottetown or Summerside and follow the [pilot guide](docs/FLIGHT.md). |
-| **Wood Islands · harbour pass** | Start above the strait, northwest toward the harbour. This [virtual sightseeing pass](docs/qa/wood-islands-harbour.md) uses the existing base scenery. |
+| **Wood Islands · harbour pass** | Start above the strait, northwest toward the harbour. Use standard ground or enable [Wood Islands dry terrain](docs/qa/wood-islands-dry-flight.md) in Dispatch. The option changes local ground contact. |
+| **Tignish · neighbourhood pass** | See a [LiDAR-fitted roof](docs/qa/tignish-neighbour-roof.md) north of the church. |
+| **Charlottetown · northern rooftops** | See the [measured roofline](docs/qa/charlottetown-north-roof.md) above the existing fitted façade. |
 | **Eastern Kings · turbine skyline** | Approach the eastern end of the island from the sea. Standard includes [both generations of the Eastern Kings turbines](docs/qa/east-point-phase-ii.md). |
 | **New Glasgow · field-edge pass** | Start 42 metres above the terrain and fly southwest across mapped farm hedges. See the [route guide](docs/qa/new-glasgow-field-edge.md). |
 | **New Glasgow · River Clyde pass** | Cross the river with the Mill site on your right. Use the [River Clyde route guide](docs/qa/new-glasgow-river-clyde.md). |

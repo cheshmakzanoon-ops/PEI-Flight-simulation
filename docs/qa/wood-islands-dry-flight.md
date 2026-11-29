@@ -1,7 +1,11 @@
 # Wood Islands | dry terrain flight option
 
-The regular simulator is unchanged. To fly the measured bank, start the
-web build in a WebGL2 browser and add:
+The regular simulator is unchanged. In Standard Dispatch, choose
+**Wood Islands · harbour pass**, then select **Preview** on the
+**Wood Islands dry terrain** card. This reloads the same departure.
+You can return to stock with **Use original**.
+
+To open the option directly in a WebGL2 browser, add:
 
     ?departure=wood-islands-harbour&woodIslandsDryGrade=1
 
@@ -49,3 +53,8 @@ ordinary 960 × 600 departure with the new terrain, plus the cold stock
 control. Separate 1200 × 760 and 1280 × 720 runs exercised an unsupported
 resize and the actual restart button. These runs do not establish
 performance on every browser or every supported display size.
+
+[Dispatch control check](wood-islands-dispatch-control.json): selecting the
+harbour departure alone made no data request. The Preview and Use original
+buttons both reloaded the same departure and kept the other supported
+query settings.

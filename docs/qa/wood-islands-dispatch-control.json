@@ -1,0 +1,35 @@
+{
+  "status": "PASS actual Dispatch measured/stock round-trip",
+  "errors": [],
+  "external": [],
+  "scope": "Actual browser user clicks and reloads; no flight-data injection.",
+  "selectedSnapshot": {
+    "label": "Wood Islands \u00b7 harbour pass",
+    "scope": false,
+    "title": "Wood Islands dry terrain",
+    "aria": "Preview Wood Islands dry terrain",
+    "text": "Preview",
+    "display": "flex",
+    "buttonVisible": true
+  },
+  "selectFirstOpensCardBeforeDownload": true,
+  "enabledReady": {
+    "diagnostics": [
+      ""
+    ],
+    "departure": [
+      "wood-islands-harbour"
+    ],
+    "woodIslandsDryGrade": [
+      "1"
+    ]
+  },
+  "disabledExactSameDeparture": {
+    "diagnostics": [
+      ""
+    ],
+    "departure": [
+      "wood-islands-harbour"
+    ]
+  }
+}

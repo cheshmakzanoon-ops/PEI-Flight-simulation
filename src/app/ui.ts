@@ -171,7 +171,7 @@ export class UI {
   if(!card)return;
   $('landmark-preview-title').textContent=card.title;
   $('landmark-preview-info').textContent=card.status==='selected'?
-    'Selected. Wait for the preview-ready message before beginning.':
+    (card.selectedDescription??'Selected. Wait for the preview-ready message before beginning.'):
     card.status==='blocked'?'Unavailable with the current scenery settings.':card.description;
   const button=$<HTMLButtonElement>('landmark-preview-switch');
   button.disabled=card.status==='blocked';

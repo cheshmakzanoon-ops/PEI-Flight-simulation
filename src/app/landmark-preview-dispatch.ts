@@ -1,8 +1,12 @@
+import {woodDryGradeOption} from './wood-dry-grade-option.ts';
 import {HANGAR9_OPTION,HANGAR9_ROUTE,hangar9Consent} from './hangar9-preview-option.ts';
 import {EAST_RIM_OPTION,EAST_RIM_ROUTE,eastRimConsent} from './east-roof-rim-option.ts';
 import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-shingle-option.ts';
 
 const CARDS=[
+ {route:'wood-islands-harbour',flag:'woodIslandsDryGrade',accept:(raw:string)=>woodDryGradeOption(raw).allowed,
+  title:'Wood Islands dry terrain',description:'Surveyed dry-bank contours. This option also changes aircraft ground contact in that area.',
+  selectedDescription:'Wait for Wood Islands dry terrain to be ready before beginning. It changes local aircraft ground contact.'},
  {route:HANGAR9_ROUTE,flag:HANGAR9_OPTION,accept:hangar9Consent,title:'Hangar 9 apron finish',
   description:'Compare a painted apron wall from Chase view. The roof, other faces and runway stay the same.'},
  {route:EAST_RIM_ROUTE,flag:EAST_RIM_OPTION,accept:eastRimConsent,title:'East Point roof forms',
@@ -11,7 +15,7 @@ const CARDS=[
   description:'See a finish that makes the station roof folds easier to read. The roof shape and flight controls stay the same.'},
 ] as const;
 type Status='available'|'selected'|'blocked';
-export type LandmarkPreviewCard=Readonly<{title:string;description:string;status:Status;url?:string}>;
+export type LandmarkPreviewCard=Readonly<{title:string;description:string;status:Status;url?:string;selectedDescription?:string}>;
 
 function pieces(q:string){return q.replace(/^\?/,'').split('&').filter(Boolean);}
 const isKey=(piece:string,key:string)=>new URLSearchParams('&'+piece).has(key);
@@ -20,7 +24,8 @@ const isKey=(piece:string,key:string)=>new URLSearchParams('&'+piece).has(key);
 export function landmarkPreviewCard(originalHref:string,selectedRoute:string):LandmarkPreviewCard|undefined{
  const card=CARDS.find(row=>row.route===selectedRoute);if(!card)return;
  const u=new URL(originalHref),raw=u.search,params=new URLSearchParams(raw);
- const describe=(status:Status,url?:string):LandmarkPreviewCard=>({title:card.title,description:card.description,status,url});
+ const describe=(status:Status,url?:string):LandmarkPreviewCard=>({title:card.title,description:card.description,status,url,
+  ...('selectedDescription'in card?{selectedDescription:card.selectedDescription}:{})});
  const selected=card.accept(raw),parts=pieces(raw);
  if(selected){
   u.search=parts.filter(p=>!isKey(p,card.flag)).join('&');
