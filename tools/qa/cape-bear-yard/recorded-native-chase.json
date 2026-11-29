@@ -1,0 +1,146 @@
+{
+  "scope": "Detached historical vegetation scope. Four registered synthetic modeled roots and their original shadow draw instances are contested; flight and ground are stock.",
+  "location": "cape-bear-museum-low",
+  "errors": [],
+  "outside": [],
+  "frames": [
+    {
+      "pose": {
+        "mode": "flight",
+        "site": "cape-bear-museum-low",
+        "view": "Chase",
+        "t": 1.077777777777776,
+        "x": 57062.52390156939,
+        "z": 55079.767365275846,
+        "y": 42.210204680282,
+        "alive": "flying",
+        "ready": true,
+        "revision": 3
+      },
+      "pins": [
+        10004,
+        10018,
+        10022,
+        10023
+      ],
+      "results": [
+        {
+          "state": "ordinary",
+          "calls": 136,
+          "triangles": 251799,
+          "pngHash": "3daf58e51afd7e43de903979a53a302113e8fa79f8b7176f262b397f28d9e571",
+          "rgbaHash": "9b0674f907a088c7294d0278de2a8584c4762a7aa0f1a5c6532d3438b1d127c8"
+        },
+        {
+          "state": "remove",
+          "calls": 136,
+          "triangles": 251799,
+          "pngHash": "7f6dcce1d7ed32c2aad0361df99432fbd58b0bebcef800639343275e75e6f1c2",
+          "rgbaHash": "694e1f636543802f8765ba6d380d5598a6d096f2a493936628eed431be7e9232"
+        },
+        {
+          "state": "pinA",
+          "calls": 136,
+          "triangles": 251799,
+          "pngHash": "faad34d0fc3fb397c589ad1a0d46ce2113e9731ce94e47ed1cbe9436a711a908",
+          "rgbaHash": "92ff2025869225e5d7dc5542e2a7a1a358c4b2e311b00c79e8d3ae5bfa49e1b6"
+        },
+        {
+          "state": "pinB",
+          "calls": 136,
+          "triangles": 251799,
+          "pngHash": "53bde6d75112abf10e1f384e800cbe64668d9f9b58e539014669cabe578928be",
+          "rgbaHash": "d416adc99174a849133ef50384ff9aad7657172a4bd94efed2448cba6b80e107"
+        },
+        {
+          "state": "restore",
+          "calls": 136,
+          "triangles": 251799,
+          "pngHash": "3daf58e51afd7e43de903979a53a302113e8fa79f8b7176f262b397f28d9e571",
+          "rgbaHash": "9b0674f907a088c7294d0278de2a8584c4762a7aa0f1a5c6532d3438b1d127c8"
+        }
+      ],
+      "gl": 0,
+      "stockInstances": 12457,
+      "score": {
+        "visibleSignedMask": 1657,
+        "changedRGB": 1644,
+        "rgbOver2": 1561,
+        "outsideRGB": 0,
+        "alphaExact": true,
+        "exactStockReturn": true,
+        "sameCalls": true,
+        "sameSubmittedTriangles": true
+      }
+    },
+    {
+      "pose": {
+        "mode": "flight",
+        "site": "cape-bear-museum-low",
+        "view": "Chase",
+        "t": 2.133333333333328,
+        "x": 57045.74907121561,
+        "z": 55131.735495934714,
+        "y": 42.613123383942586,
+        "alive": "flying",
+        "ready": true,
+        "revision": 3
+      },
+      "pins": [
+        10004,
+        10018,
+        10022,
+        10023
+      ],
+      "results": [
+        {
+          "state": "ordinary",
+          "calls": 134,
+          "triangles": 249583,
+          "pngHash": "91c03ee4c666e6f58d34deee57b17cc8375c4cd1c19919f4e9fdf7dbc0fb9d29",
+          "rgbaHash": "4e06d975c0e84de580a133a6ae0ebbac94086bb60173f94afac8abf2738f82a0"
+        },
+        {
+          "state": "remove",
+          "calls": 134,
+          "triangles": 249583,
+          "pngHash": "59a3affabb1d85409169775c0c5c20d625bee7899442b599a9136f7b2d431df7",
+          "rgbaHash": "1cb9de203d61d52b0043da136d30f8be6dc2c46666bbe5301156afbad2e5ce2b"
+        },
+        {
+          "state": "pinA",
+          "calls": 134,
+          "triangles": 249583,
+          "pngHash": "b0e4aa78beac2a91fb43c8b4aa400dccd612deda9fc61c55e8db17d2356ddf96",
+          "rgbaHash": "9fbe387799e5ad8f0687dd28b4cb55b850839586aa57fdcc52de8ad54089d319"
+        },
+        {
+          "state": "pinB",
+          "calls": 134,
+          "triangles": 249583,
+          "pngHash": "b179f82afae0446a5e354b6f37bcdae131f86a92cf1580f2aef4d2c35b66cd40",
+          "rgbaHash": "d771e2041749db6e22d2354bf9b36f3ea9c764eb093e25328b7ff9ba4063ec90"
+        },
+        {
+          "state": "restore",
+          "calls": 134,
+          "triangles": 249583,
+          "pngHash": "91c03ee4c666e6f58d34deee57b17cc8375c4cd1c19919f4e9fdf7dbc0fb9d29",
+          "rgbaHash": "4e06d975c0e84de580a133a6ae0ebbac94086bb60173f94afac8abf2738f82a0"
+        }
+      ],
+      "gl": 0,
+      "stockInstances": 12457,
+      "score": {
+        "visibleSignedMask": 4443,
+        "changedRGB": 4392,
+        "rgbOver2": 4178,
+        "outsideRGB": 0,
+        "alphaExact": true,
+        "exactStockReturn": true,
+        "sameCalls": true,
+        "sameSubmittedTriangles": true
+      }
+    }
+  ]
+}

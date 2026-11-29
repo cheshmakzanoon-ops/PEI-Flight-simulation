@@ -1,0 +1,77 @@
+{
+  "scope": "Detached historical vegetation scope. Four registered synthetic modeled roots and their original shadow draw instances are contested; flight and ground are stock.",
+  "location": "cape-bear-private-base-look",
+  "errors": [],
+  "outside": [],
+  "frames": [
+    {
+      "pose": {
+        "mode": "flight",
+        "site": "cape-bear-private-base-look",
+        "view": "Scenery",
+        "t": 0.47777777777777797,
+        "x": 57013.49860673656,
+        "z": 55198.29536850676,
+        "y": 49.76269520032465,
+        "alive": "flying",
+        "ready": true,
+        "revision": 4
+      },
+      "pins": [
+        9396,
+        9410,
+        9414,
+        9415
+      ],
+      "results": [
+        {
+          "state": "ordinary",
+          "calls": 192,
+          "triangles": 289473,
+          "pngHash": "13e58cef4fe14bd22890f0a05602b50b2c82499d01726dc9ee923c64d9e4ad81",
+          "rgbaHash": "e94cd15f0af9bea2aa8f45970cf0270e74b9d3d666858d1c0d49ec9450dc691b"
+        },
+        {
+          "state": "remove",
+          "calls": 192,
+          "triangles": 289473,
+          "pngHash": "a7f4998b67937486d790595874f7243cfb825bb35a0352eeba71317c5adb91e9",
+          "rgbaHash": "e4797d6aba48fe8b4d52e763a9b43214f923c5f1636887cc05c6a12843054657"
+        },
+        {
+          "state": "pinA",
+          "calls": 192,
+          "triangles": 289473,
+          "pngHash": "04d22155ef4e0ee2698ad580afa00f976b93327a9a5cbc9fc48440b70c4cdb6b",
+          "rgbaHash": "f7eecfb5d236c7b31fd46e30c2daa6a8c0da309a459931536cefab1d7cb3f730"
+        },
+        {
+          "state": "pinB",
+          "calls": 192,
+          "triangles": 289473,
+          "pngHash": "c9f11bda159f48aba712a5a9be1b2ffa85fe4ba24938b420f0413f8636a37d87",
+          "rgbaHash": "1d982c9a481e7bf0156dc718159479367aa269adbed624acf3e6a8e2afa09c92"
+        },
+        {
+          "state": "restore",
+          "calls": 192,
+          "triangles": 289473,
+          "pngHash": "13e58cef4fe14bd22890f0a05602b50b2c82499d01726dc9ee923c64d9e4ad81",
+          "rgbaHash": "e94cd15f0af9bea2aa8f45970cf0270e74b9d3d666858d1c0d49ec9450dc691b"
+        }
+      ],
+      "gl": 0,
+      "stockInstances": 12554,
+      "score": {
+        "visibleSignedMask": 23576,
+        "changedRGB": 22374,
+        "rgbOver2": 18932,
+        "outsideRGB": 0,
+        "alphaExact": true,
+        "exactStockReturn": true,
+        "sameCalls": true,
+        "sameSubmittedTriangles": true
+      }
+    }
+  ]
+}

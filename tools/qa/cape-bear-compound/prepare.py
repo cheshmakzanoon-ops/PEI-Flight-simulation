@@ -17,7 +17,10 @@ cases.add_argument('--attribute-native-retirement',action='store_true',help='Rep
 cases.add_argument('--typed-woodland-rebind',action='store_true',help='Rebind both native woodland draw roles while retaining typed World contact.')
 p.add_argument('--with-dated-bearing',action='store_true',help='Use the same dated quarter-turn in the typed woodland test.')
 p.add_argument('--test-low-owner-loss',action='store_true',help='Prepare the private controlled pre-solver/presentation owner-loss test.')
+p.add_argument('--test-historic-yard',action='store_true',help='Prepare a detached Cape four-crown historical scenery replay.')
 a=p.parse_args()
+if a.test_historic_yard and not a.dated_bearing:
+    p.error('The historical yard uses the unchanged dated-visual fixture app; pass --dated-bearing as well.')
 if a.test_low_owner_loss and not (a.with_dated_bearing and a.typed_woodland_rebind):
     p.error('The owner-loss fixture requires both typed rebind and dated bearing.')
 if a.with_dated_bearing and not a.typed_woodland_rebind:
@@ -119,6 +122,13 @@ if a.attribute_native_retirement or a.typed_woodland_rebind:
             imports="import {capeDatedWindowBearing as QATurn} from './qa-cape-dated-window-bearing.ts';\n"+imports
             instrument=apply_word_patch('woodland-dated-bearing-source.json',instrument)
 prepared_main=imports+s[:i+1]+instrument+s[i+1:]
+if a.test_historic_yard:
+    yard=tool.parent/'cape-bear-yard'
+    pin=json.loads((yard/'program-pin.json').read_text())
+    sha=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+    if sha(prepared_main)!=pin['beforeSHA256']:raise SystemExit('Unknown historic yard source app.')
+    prepared_main=imports+s[:i+1]+(yard/'snippet.txt').read_text()+instrument+s[i+1:]
+    if sha(prepared_main)!=pin['withYardSHA256']:raise SystemExit('Unknown prepared yard source app.')
 if a.test_low_owner_loss:prepared_main=apply_word_patch('fence-main-source.json',prepared_main)
 main.write_text(prepared_main)
 qa=d/'qa';qa.mkdir()
@@ -127,6 +137,7 @@ if a.dated_bearing:shutil.copy2(tool/'capture_bearing_flight.py',qa/'capture_bea
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
+if a.test_historic_yard:shutil.copy2(tool.parent/'cape-bear-yard/capture.py',qa/'capture_yard.py')
 if a.test_low_owner_loss:shutil.copy2(tool/'capture_owner_loss.py',qa/'capture_owner_loss.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')
 entry=d/'build.mjs'

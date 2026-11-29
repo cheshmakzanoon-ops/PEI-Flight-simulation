@@ -1,0 +1,65 @@
+
+if(Reflect.get(window,'__capeYardQA')===true){
+ const rows:readonly (readonly number[])[]=[[56949.61328125, 55171.6171875, 7.411403656005859, 16.43928337097168, 13.69736099243164, 1, 0.9906759858131409, 0, 0, 0, 0], [56926.796875, 55180.484375, 7.329486846923828, 14.988900184631348, 12.70274829864502, 2, 1.1690970659255981, 0, 0, 0, 0], [56968.625, 55186.41015625, 5.663224220275879, 10.284682273864746, 11.316123008728027, 0, 0.9784915447235107, 0, 0, 0, 0], [56977.89453125, 55182.41015625, 5.38923978805542, 9.99350643157959, 10.383774757385254, 2, 0.9901981949806213, 0, 0, 0, 0]];
+ (window as any).__capeYardState=()=>({mode:ui.mode,site:SITES[activeSite]?.id,view:names[view],t:f.time,x:f.x,z:f.z,y:f.y,
+  alive:f.status,ready:!!vegetation.stockBordenCanopyOwners(),revision:vegetation.stockCanopyRevision});
+ (window as any).__capeYardCapture=()=>new Promise((resolve,reject)=>{
+  const normal=renderer.render;
+  renderer.render=function(s,c){
+   const base=normal.call(this,s,c);if(s!==scene||c!==camera)return base;
+   renderer.render=normal;
+   const owner=vegetation.stockBordenCanopyOwners();
+   if(!owner||!owner.crown.visible||!owner.shadow.visible) {reject(Error('Missing live forest draw'));return base;}
+   const {crown,shadow}=owner,stock=crown.geometry;
+   const cm=crown.material,sm=shadow.material,extra:THREE.ShaderMaterial[]=[];
+   let altered:THREE.InstancedBufferGeometry|undefined;
+   const snap=(state:string)=>({state,rgba:renderer.domElement.toDataURL('image/png'),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
+   try{
+    if(shadow.geometry!==stock)throw Error('Incompatible stock role geometry');
+    const starting=snap('ordinary'),pins=[] as number[];
+    const root=stock.getAttribute('stem'),shape=stock.getAttribute('shape'),hedge=stock.getAttribute('hedgeGround');
+    const cut=new Float32Array(stock.instanceCount);
+    const targets=new Map(rows.map(r=>[r[0]+':'+r[1],r]));
+    for(let k=0;k<stock.instanceCount;k++){
+     const x=root.getX(k),z=root.getZ(k),key=x+':'+z,m=targets.get(key);
+     if(!m)continue;
+     const q=[x,z,root.getY(k),shape.getX(k),shape.getY(k),shape.getZ(k),shape.getW(k),hedge.getX(k),hedge.getY(k),hedge.getZ(k),hedge.getW(k)];
+     if(!q.every((v,i)=>Object.is(m[i],v)))throw Error('Unexpected source for dated yard');
+     cut[k]=1;pins.push(k);
+    }
+    if(pins.length!==4)throw Error('Wrong live yard owner count');
+    altered=stock.clone();altered.setAttribute('qaYardCut',new THREE.InstancedBufferAttribute(cut,1));altered.instanceCount=stock.instanceCount;
+    const marker=(m:THREE.ShaderMaterial,kind:'remove'|'pinA'|'pinB')=>{
+     const tag='void main(){',top='attribute float qaYardCut; varying float qaYardOn;';
+     if(m.vertexShader.split(tag).length!==2||m.fragmentShader.split(tag).length!==2||m.fragmentShader.trimEnd().at(-1)!=='}')
+       throw Error('Unknown original draw program');
+     const clone=new THREE.ShaderMaterial().copy(Object.create(m,{uniforms:{value:{}}}));extra.push(clone);
+     clone.uniforms=m.uniforms;
+     clone.vertexShader=top+m.vertexShader.replace(tag,tag+'qaYardOn=qaYardCut;');
+     if(kind==='remove') clone.fragmentShader='varying float qaYardOn;'+m.fragmentShader.replace(tag,tag+'if(qaYardOn>.5)discard;');
+     else{
+      const value=kind==='pinA'?'1.,0.,1.':'0.,1.,0.';
+      const end=m.fragmentShader.lastIndexOf('}');
+      clone.fragmentShader='varying float qaYardOn;'+m.fragmentShader.slice(0,end)+'if(qaYardOn>.5)gl_FragColor.rgb=vec3('+value+');\n'+m.fragmentShader.slice(end);
+     }
+     clone.customProgramCacheKey=()=>m.customProgramCacheKey()+':qa-cape-yard:'+kind;
+     return clone;
+    };
+    const marks=[['remove',marker(cm,'remove'),marker(sm,'remove')],
+     ['pinA',marker(cm,'pinA'),marker(sm,'pinA')],['pinB',marker(cm,'pinB'),marker(sm,'pinB')]] as const;
+    const pose=(window as any).__capeYardState();
+    crown.geometry=shadow.geometry=altered;
+    const results=[starting];
+    for(const [name,a,b]of marks){crown.material=a;shadow.material=b;normal.call(this,s,c);results.push(snap(name));}
+    crown.geometry=shadow.geometry=stock;crown.material=cm;shadow.material=sm;
+    normal.call(this,s,c);results.push(snap('restore'));
+    const gl=renderer.getContext(),err=gl.getError();
+    resolve({pose,pins,results,gl:err,stockInstances:stock.instanceCount});
+   }catch(e){reject(e);}finally{
+    crown.geometry=shadow.geometry=stock;crown.material=cm;shadow.material=sm;
+    altered?.dispose();for(const m of extra)m.dispose();
+   }
+   return base;
+  };
+ });
+}

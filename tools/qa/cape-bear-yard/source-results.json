@@ -1,0 +1,236 @@
+{
+  "scope": "Private DTM/DSM differential check; no claim of present vegetation or permission to remove land-cover or change modeled roots yet.",
+  "prelockSHA256": "71dcd958e7c206253978f1c1fda2b1b792a9128383cc4e25bc6d4a52605d7e1e",
+  "survey": {
+    "window": [
+      181042,
+      67670,
+      114,
+      114
+    ],
+    "datasetAffine": [
+      2261621.0,
+      1.0,
+      0.0,
+      371370.0,
+      0.0,
+      -1.0
+    ],
+    "dimensions": [
+      197442,
+      108635
+    ],
+    "sourceEPSG": 3979,
+    "sourceURLs": [
+      "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+      "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dsm.tif"
+    ],
+    "explicitSourceETags": [
+      "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+      "\"42e6d17ec9152bd7a5347d13d196dccd-133\""
+    ],
+    "verticalDatum": "CGVD2013 from paired NRCan metadata; same 2020 epoch."
+  },
+  "results": [
+    {
+      "x": 56949.61328125,
+      "z": 55171.6171875,
+      "stockRootY": 7.411403656005859,
+      "stockPredictedHeightM": 16.43928337097168,
+      "stockPredictedWidthM": 13.69736099243164,
+      "lonLat": [
+        -62.45810722483272,
+        46.00367866771026
+      ],
+      "surveySearchRadiusM": 8.283548545837402,
+      "insideMappedYardM": 12.454557708386645,
+      "originalWholeOwnerWordsSHA256": "2818ac395a2f0e92bc080b35f21a4f3716c784d3e7dd411396ebc92175bf3b38",
+      "EPSG3979XY": [
+        2442725.264306865,
+        303676.62900718313
+      ],
+      "pixels": 216,
+      "valid": 216,
+      "lowGroundM": 9.029821395874023,
+      "medianHeightM": 0.022554397583007812,
+      "p90M": 0.03390932083129883,
+      "maxM": 0.1518077850341797,
+      "qualifiedNumericalOnly": true
+    },
+    {
+      "x": 56926.796875,
+      "z": 55180.484375,
+      "stockRootY": 7.329486846923828,
+      "stockPredictedHeightM": 14.988900184631348,
+      "stockPredictedWidthM": 12.70274829864502,
+      "lonLat": [
+        -62.45840445822864,
+        46.003598898899085
+      ],
+      "surveySearchRadiusM": 7.736511564254761,
+      "insideMappedYardM": 14.294997578177023,
+      "originalWholeOwnerWordsSHA256": "3a94ff23232b4f4ceb42d80f8a098011fe2aba2e8f4ca701810265a008b1b06a",
+      "EPSG3979XY": [
+        2442709.330225879,
+        303657.38484961976
+      ],
+      "pixels": 185,
+      "valid": 185,
+      "lowGroundM": 9.171331405639648,
+      "medianHeightM": 0.03103160858154297,
+      "p90M": 0.04103984832763672,
+      "maxM": 0.046970367431640625,
+      "qualifiedNumericalOnly": true
+    },
+    {
+      "x": 56949.265625,
+      "z": 55186.19921875,
+      "stockRootY": 6.495741367340088,
+      "stockPredictedHeightM": 11.98392391204834,
+      "stockPredictedWidthM": 11.563265800476074,
+      "lonLat": [
+        -62.45811175381273,
+        46.003547488427394
+      ],
+      "surveySearchRadiusM": 7.109796190261841,
+      "insideMappedYardM": 25.23099685931744,
+      "originalWholeOwnerWordsSHA256": "6b533cf36064970b86254f1198614de7f053f40e7aec48e90c033cf7879fd6d2",
+      "EPSG3979XY": [
+        2442732.1837061765,
+        303663.5799075044
+      ],
+      "pixels": 160,
+      "valid": 160,
+      "lowGroundM": 8.970195770263672,
+      "medianHeightM": 0.642392635345459,
+      "p90M": 2.1878124237060543,
+      "maxM": 3.852877616882324,
+      "qualifiedNumericalOnly": false
+    },
+    {
+      "x": 56968.625,
+      "z": 55186.41015625,
+      "stockRootY": 5.663224220275879,
+      "stockPredictedHeightM": 10.284682273864746,
+      "stockPredictedWidthM": 11.316123008728027,
+      "lonLat": [
+        -62.45785955577983,
+        46.00354559084334
+      ],
+      "surveySearchRadiusM": 6.973867654800416,
+      "insideMappedYardM": 27.90199420687418,
+      "originalWholeOwnerWordsSHA256": "d0a1f85a79dd8cbaacc08578192e782fa67dfc23d0d0f722fe50a7430796e70a",
+      "EPSG3979XY": [
+        2442749.538013807,
+        303673.07911280106
+      ],
+      "pixels": 153,
+      "valid": 153,
+      "lowGroundM": 8.914566993713379,
+      "medianHeightM": 0.033557891845703125,
+      "p90M": 0.04965534210205079,
+      "maxM": 0.057374000549316406,
+      "qualifiedNumericalOnly": true
+    },
+    {
+      "x": 56977.89453125,
+      "z": 55182.41015625,
+      "stockRootY": 5.38923978805542,
+      "stockPredictedHeightM": 9.99350643157959,
+      "stockPredictedWidthM": 10.383774757385254,
+      "lonLat": [
+        -62.457738799942035,
+        46.00358157465948
+      ],
+      "surveySearchRadiusM": 6.46107611656189,
+      "insideMappedYardM": 21.86834340357855,
+      "originalWholeOwnerWordsSHA256": "6637be0a6412439e2b27ce53e5a1bc8a661eb67508ce090fb41b458654f7162d",
+      "EPSG3979XY": [
+        2442755.8143502553,
+        303681.24844225735
+      ],
+      "pixels": 132,
+      "valid": 132,
+      "lowGroundM": 9.071036338806152,
+      "medianHeightM": 0.02161264419555664,
+      "p90M": 0.037747669219970706,
+      "maxM": 0.05667304992675781,
+      "qualifiedNumericalOnly": true
+    },
+    {
+      "x": 56989.7109375,
+      "z": 55181.05078125,
+      "stockRootY": 4.812126159667969,
+      "stockPredictedHeightM": 15.515439987182617,
+      "stockPredictedWidthM": 15.239310264587402,
+      "lonLat": [
+        -62.45758486550912,
+        46.0035938035345
+      ],
+      "surveySearchRadiusM": 9.131620645523071,
+      "insideMappedYardM": 13.622307661053368,
+      "originalWholeOwnerWordsSHA256": "dd2513631f479218973e39efc6ee7add5cdbc72530d44271deac2062989d97b8",
+      "EPSG3979XY": [
+        2442765.6691211914,
+        303688.360464148
+      ],
+      "pixels": 259,
+      "valid": 259,
+      "lowGroundM": 9.076895713806152,
+      "medianHeightM": 0.02978038787841797,
+      "p90M": 4.837207794189457,
+      "maxM": 6.832956314086914,
+      "qualifiedNumericalOnly": false
+    },
+    {
+      "x": 56873.41015625,
+      "z": 55207.40625,
+      "stockRootY": 7.385177135467529,
+      "stockPredictedHeightM": 5.131365776062012,
+      "stockPredictedWidthM": 5.514256954193115,
+      "lonLat": [
+        -62.45909993654094,
+        46.003356710949035
+      ],
+      "surveySearchRadiusM": 3.782841324806214,
+      "insideMappedYardM": 8.783969787134401,
+      "originalWholeOwnerWordsSHA256": "1140a92b676624a4944bf7e916f9e6db2525d2098ead9acd02f7c1dfd8cc67ec",
+      "EPSG3979XY": [
+        2442675.10732663,
+        303606.9053730791
+      ],
+      "pixels": 48,
+      "valid": 48,
+      "lowGroundM": 9.29531192779541,
+      "medianHeightM": 2.209887981414795,
+      "p90M": 3.7328796386718763,
+      "maxM": 4.311648368835449,
+      "qualifiedNumericalOnly": false
+    },
+    {
+      "x": 56867.0703125,
+      "z": 55215.15234375,
+      "stockRootY": 7.5578227043151855,
+      "stockPredictedHeightM": 12.110711097717285,
+      "stockPredictedWidthM": 13.209064483642578,
+      "lonLat": [
+        -62.459182526816846,
+        46.0032870274457
+      ],
+      "surveySearchRadiusM": 8.014985466003418,
+      "insideMappedYardM": 11.107270598329055,
+      "originalWholeOwnerWordsSHA256": "fd91e3b5471b6c3d78b59963185153c588cf544661b7c8f0ec4113402f70cfa1",
+      "EPSG3979XY": [
+        2442673.2983541717,
+        303596.8941844593
+      ],
+      "pixels": 202,
+      "valid": 202,
+      "lowGroundM": 9.27474594116211,
+      "medianHeightM": 2.154909610748291,
+      "p90M": 8.971434783935548,
+      "maxM": 10.966588973999023,
+      "qualifiedNumericalOnly": false
+    }
+  ]
+}

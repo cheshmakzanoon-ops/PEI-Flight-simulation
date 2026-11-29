@@ -69,3 +69,5 @@ with `node --experimental-strip-types --test test/cape-bear-study.test.mjs`.
 It checks the retained payloads, the bounded lantern change and closed
 model sections; the ground, contact and native render results above are
 recorded study evidence, not claims reproduced by that unit test.
+
+The [detached historical yard check](../../qa/cape-bear-yard/) masks four exact stock crown and shadow owners at native scale. It keeps the stock generic building and ground in that separate comparison. It is not present-day vegetation or a player option.
