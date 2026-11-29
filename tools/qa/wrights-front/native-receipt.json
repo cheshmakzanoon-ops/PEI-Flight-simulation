@@ -1,0 +1,445 @@
+{
+  "errors": [],
+  "poses": [
+    {
+      "pose": {
+        "site": "wrights-front-bluff",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22697.394617445356,
+        "y": 41.98844762436713,
+        "z": 32934.458633153445,
+        "t": 0.35555555555555557,
+        "eye": [
+          -22678.577823689688,
+          46.17399702952012,
+          32944.52344531696
+        ],
+        "viewMatrix": [
+          0.470112720945032,
+          -0.09461236759748835,
+          0.8775206718381376,
+          0,
+          6.93889390390723e-18,
+          0.9942378476391001,
+          0.10719655928232906,
+          0,
+          -0.8826063842991727,
+          -0.05039446616016112,
+          0.4674038598201494,
+          0,
+          39738.53464838895,
+          -531.36020513904,
+          4497.5737362912305,
+          1
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "mounted": true,
+        "base": 2.0412647636979617,
+        "failed": false
+      },
+      "hull": [
+        [
+          720.4794764230444,
+          511.50938314571846,
+          0.9988614099030226
+        ],
+        [
+          720.9622227867658,
+          491.8197781441166,
+          0.9988579834778781
+        ],
+        [
+          726.2746345350207,
+          515.6394407760951,
+          0.9988408991336113
+        ],
+        [
+          726.7838478881438,
+          495.6068484259333,
+          0.9988373480061423
+        ],
+        [
+          732.6469184233341,
+          510.6115543949505,
+          0.9988658687169487
+        ],
+        [
+          733.1642271948548,
+          490.9965653293206,
+          0.9988624691048956
+        ],
+        [
+          738.6372099587481,
+          514.7090521665598,
+          0.9988455196469167
+        ],
+        [
+          739.1820969133573,
+          494.7536896477243,
+          0.9988419968065457
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "mounted": true,
+          "base": 2.0412647636979617,
+          "failed": false
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "wrights-front-bluff",
+        "interested": "12-16",
+        "stock": 2.041264816471915,
+        "x": -22697.394617445356,
+        "z": 32934.458633153445,
+        "eye": [
+          -22678.577823689688,
+          46.17399702952012,
+          32944.52344531696
+        ]
+      },
+      "score": {
+        "pixels": 279,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 279,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          721,
+          493,
+          738,
+          515
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "e2d037878a4aad22af0fdfd5ec2b600f4393d9ae4275a5d82777fed5ebc69ad5",
+          "rgbaSHA256": "65bdb43a3d712d91064e348cada7fe1bedeef307789b2f8f6655949009055869"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 242,
+          "triangles": 291778,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "d3521a744ce80aac37f28793393244fc0b80938ecd4e11ac9d474e855ebf5715",
+          "rgbaSHA256": "e3070391a3520b31a0c9054f7ac0404da759f93d0e60aee23c1e1f06e1302f29"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "71cd6b48057a3bfee59c3035040cb7a6dedad69c16bc4167cda6f6453e9bbf50",
+          "rgbaSHA256": "2bc8072685f01bebec902750d59a715270cc609329a4954e76668ba294f7d5e0"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "bcf3572a30bb39f3038a672b5680f2545126a7a9c6862ab18a684c21f36cc883",
+          "rgbaSHA256": "242651d512e1f04e492c5ac22fcbc7541604a23da9a12df97f77b829dd573835"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "e2d037878a4aad22af0fdfd5ec2b600f4393d9ae4275a5d82777fed5ebc69ad5",
+          "rgbaSHA256": "65bdb43a3d712d91064e348cada7fe1bedeef307789b2f8f6655949009055869"
+        }
+      }
+    },
+    {
+      "pose": {
+        "site": "wrights-front-bluff",
+        "mode": "flight",
+        "view": "Chase",
+        "x": -22737.99628491268,
+        "y": 42.28394122081607,
+        "z": 32912.26144831575,
+        "t": 1.2777777777777752,
+        "eye": [
+          -22718.51770099123,
+          46.44561330970519,
+          32922.68805245387
+        ],
+        "viewMatrix": [
+          0.4702692797176217,
+          -0.09288523003312264,
+          0.8776212956597869,
+          0,
+          -6.938893903907227e-18,
+          0.9944458317183971,
+          0.1052496450250799,
+          0,
+          -0.8825229767852331,
+          -0.04949567475647969,
+          0.46765732500040186,
+          0,
+          39738.849619320405,
+          -526.8717292722826,
+          4536.830329466641,
+          1
+        ],
+        "projection": [
+          1.2893719553093699,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "size": [
+          1120,
+          720
+        ]
+      },
+      "base": {
+        "mounted": true,
+        "base": 2.0412647636979617,
+        "failed": false
+      },
+      "hull": [
+        [
+          792.9525909763335,
+          624.0705191671907,
+          0.998319446345224
+        ],
+        [
+          793.9693606857269,
+          595.446051065068,
+          0.9983121092263143
+        ],
+        [
+          803.5261784341391,
+          633.1987452206648,
+          0.9982743800193353
+        ],
+        [
+          804.6177223746772,
+          603.8443572145882,
+          0.9982666433191689
+        ],
+        [
+          810.4558697015924,
+          622.1051782111701,
+          0.9983291492924874
+        ],
+        [
+          811.5426988501692,
+          593.6381217046766,
+          0.9983218968128779
+        ],
+        [
+          821.4332647448523,
+          631.1269344216779,
+          0.9982846086114077
+        ],
+        [
+          822.5980976519795,
+          601.9380420870941,
+          0.9982769635367263
+        ]
+      ],
+      "live": {
+        "profile": true,
+        "state": {
+          "mounted": true,
+          "base": 2.0412647636979617,
+          "failed": false
+        },
+        "vacancy": true,
+        "active": "flight",
+        "site": "wrights-front-bluff",
+        "interested": "12-16",
+        "stock": 2.041264816471915,
+        "x": -22737.99628491268,
+        "z": 32912.26144831575,
+        "eye": [
+          -22718.51770099123,
+          46.44561330970519,
+          32922.68805245387
+        ]
+      },
+      "score": {
+        "pixels": 652,
+        "beyondMask": 0,
+        "beyondPrism": 0,
+        "guardOutside": 0,
+        "markerArea": 652,
+        "alphaDiff": 0,
+        "restore": true,
+        "bbox": [
+          794,
+          598,
+          821,
+          632
+        ]
+      },
+      "frames": {
+        "ordinary": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "8456753ad6e1ac79e91f60e59055d496afef888cae00118d37e58c749d8cb552",
+          "rgbaSHA256": "f5f7d35e2feef1a05240d6fd72c6b0617f85c64c927d4c8dd4bcda76fef79575"
+        },
+        "stock": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 242,
+          "triangles": 291778,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "11e4897621b563e37f51a19bd3d5fcace6bb90b47b4a310e0bdabf777a0ca9be",
+          "rgbaSHA256": "d8dbc8a4840ff1157571c123cd6d8ff2f74a1b5044c9b9c801d6e323f07883ff"
+        },
+        "mask": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "459b45ade580124b89a0acef6676f093a1494aea33a7d0a4e5dcbcfb7f5fc560",
+          "rgbaSHA256": "f309c7c2372e72206d2c1ba24f636c166f9c8063d03580c055aaaaa79a2e5eca"
+        },
+        "green": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "637144a24fdb48ca9c7be7051065aa3897f7d065c836a1535d388fd54219461d",
+          "rgbaSHA256": "812f260a6bf615f0a9e2a76adc66046ca55bdbaadd48fc4f316a53010b0a01ad"
+        },
+        "restore": {
+          "actual": [
+            {
+              "name": "Wrights Front Range \u00b7 cedar tower",
+              "triangles": 220,
+              "visible": true,
+              "registeredGeometry": "5d05f7d0-5002-4bec-abbf-f4b6237295b3",
+              "material": "28326aa2-1ed7-4ce0-b184-c2336adecfe2"
+            }
+          ],
+          "calls": 243,
+          "triangles": 291998,
+          "queueSHA256": "398ffce27ae65a8796eade81898f5a1442ee28508cf0f20b502326325788a620",
+          "pngSHA256": "8456753ad6e1ac79e91f60e59055d496afef888cae00118d37e58c749d8cb552",
+          "rgbaSHA256": "f5f7d35e2feef1a05240d6fd72c6b0617f85c64c927d4c8dd4bcda76fef79575"
+        }
+      }
+    }
+  ]
+}

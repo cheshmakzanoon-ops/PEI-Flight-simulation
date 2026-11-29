@@ -1,3 +1,4 @@
+import {WRIGHTS_FRONT_SITE,wrightsFront} from './render/wrights-front-seat.ts';
 import {mountVictoriaGroup} from './render/victoria-canopy/mount.ts';
 import {VICTORIA_LIGHT_SITE,victoriaAtlas,victoriaMuseum,victoriaStandard} from './render/victoria-light/mount.ts';
 import {woodDryGradeOption} from './app/wood-dry-grade-option.ts';
@@ -339,7 +340,7 @@ async function run(){
  const useVictoria=victoriaStandard(options)&&victoriaAtlas({terrain,cover},terrainSha,await verifyDecodedCover(cover));
  if(capeLightAtlas&&capeLightModule)SITES.push(capeLightModule.NORTH_CAPE_LIGHT_PREVIEW);
  SITES.push(NEW_GLASGOW_FIELD_EDGE_DEPARTURE,NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, CAPITAL_NORTH_ROOFS_DEPARTURE);
- if(useVictoria)SITES.push(VICTORIA_LIGHT_SITE);
+ if(useVictoria)SITES.push(VICTORIA_LIGHT_SITE,WRIGHTS_FRONT_SITE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -543,6 +544,7 @@ async function run(){
  if(basilicaExterior==='stock')addBasilica(scene,terrain);
  addLighthouseScenery(scene,terrain);
  const victoria=useVictoria?victoriaMuseum(scene,world,()=>import('./render/victoria-light/exterior.ts').then(m=>m.buildVictoriaExterior)):undefined;
+ const wright=useVictoria?wrightsFront(scene,world,()=>import('./render/wrights-front-art.ts').then(m=>m.createWrightsFrontTower)):undefined;
  const victoriaCrown=victoria?mountVictoriaGroup(scene,world,vegetation,()=>import('./render/victoria-canopy/crown.ts').then(q=>q.makeVictoriaCrown)):undefined;
  const spinnakers=spinnakersJob?.then(pack=>{
   if(!pack)return;
@@ -1467,6 +1469,7 @@ async function run(){
   snap=false;camera.up.copy(up);camera.lookAt(aim);camera.updateMatrixWorld();
   groundY.copy(aircraft.root.position);world.update(camera.position,time);
   victoria?.update(camera.position,(ui.mode==='flight'||ui.mode==='paused')&&buildings?.victoriaVacancyReady===true);
+  wright?.update(camera.position,(ui.mode==='flight'||ui.mode==='paused')&&buildings?.victoriaVacancyReady===true);
   for(const fields of routeFields){
    const selected=SITES[activeSite]?.id===fields.route.id&&ui.mode!=='crash'&&
     !(ui.mode!=='flight'&&ui.mode!=='paused'&&ui.mode!=='dispatch'&&ui.previous==='crash');

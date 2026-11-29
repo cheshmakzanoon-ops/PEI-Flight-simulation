@@ -1,0 +1,89 @@
+{
+  "dataSHA256": "7a0f8c55d646844358792383caeb1045d0bfa51e2202c1c14c04c740cd548f7e",
+  "rawFrame": "NAD83(CSRS) / UTM zone 20N (EPSG 2961), LAS local vertical frame",
+  "heldPlate": {
+    "author": 14,
+    "held": 25,
+    "medianAuthorZ": 8.79,
+    "medianHeldZ": 8.783,
+    "independentHeldBoundsXY": [
+      1.8850000000093132,
+      1.9769999999552965
+    ],
+    "provenance": "The chosen plate helps identify the site. It is not a modern survey of the rendered wall or cap height."
+  },
+  "smallChosen": {
+    "count": 25,
+    "center": [
+      461674.18460700294,
+      5116884.468726606
+    ],
+    "distance": 3.9948176865797826,
+    "delta": [
+      -3.0882793566561304,
+      2.533988745883107
+    ],
+    "lonlat": [
+      -63.49679023536337,
+      46.20446707559834
+    ],
+    "range": [
+      2.441999999980908,
+      2.1289999997243285
+    ],
+    "heightQ": [
+      2.011856877851264,
+      4.037847327120904,
+      4.164394829574889,
+      4.21755922624283
+    ],
+    "ground": 4.696555189525459,
+    "class6": 0,
+    "single": 15
+  },
+  "widerAlternate": {
+    "count": 44,
+    "center": [
+      461661.8097988213,
+      5116886.849006607
+    ],
+    "distance": 16.22519995362378,
+    "delta": [
+      -15.463087538315449,
+      4.914268746972084
+    ],
+    "lonlat": [
+      -63.49695082890946,
+      46.20448780021562
+    ],
+    "range": [
+      4.489999999990687,
+      4.393000000156462
+    ],
+    "heightQ": [
+      1.6682766476258208,
+      2.6552909147654504,
+      3.128501045630664,
+      3.284902199644723
+    ],
+    "ground": 2.202561391441569,
+    "class6": 0,
+    "single": 30
+  },
+  "chosenCenterNative": [
+    461673.769367003,
+    5116884.324006606
+  ],
+  "chosenWGS84LonLat": [
+    -63.49679560590062,
+    46.204465749774684
+  ],
+  "differentGuidePin": {
+    "WGS84LonLat": [
+      -63.496,
+      46.20479
+    ],
+    "firstPoints15m": 4443,
+    "highestMAboveLocalGround": 1.5161359214655057
+  }
+}
