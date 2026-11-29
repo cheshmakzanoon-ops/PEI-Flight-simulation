@@ -1,0 +1,239 @@
+{
+  "scope": "CPU data-only, no terrain/foliage products, live renderer or finer terrain survey. Source nearest and conservative angular role overlap use unchanged ordinary q15-16. No actual traced light or native depth coverage. Each genuine foreground structure (regular warm/cold alternatives, hedgerow silhouette fade) is conservatively projected as an opaque prism. Source buildings use infinite vertical footprint AABBs (\u00b110km) before projecting. Rounded H/W, padding .008m/1.05m; original shaders and uniforms untouched. One common 1.05m canopy Y buffer is a local allowance not a guarantee on off-patch current-exotic assets. Does not cover shadow/aircraft/cloud/actual frame.",
+  "source": {
+    "pilot": "3913f4e4fc513fc2e847aaf825420acc22f247d1e3861602e6cf03e14783bfbd",
+    "heightIndex": "5878c49f6a6c2cb896606c07be2d2943586edad10f45871116d36ef88d716efe",
+    "members": {
+      "15-15": {
+        "member": "9f71aae8a93e783f26fe87de11140944e9cb3a7e19d271d7259d1afd27520a17",
+        "packed": "4349159056869c70fa2312dac41ad501062078086c1df67e1a178d30252fdcb5",
+        "pack": "12855288e70c257e00967046576e0e2e1752d0b70b31b39564244b0fa7d21b0b"
+      },
+      "15-16": {
+        "member": "f215f0b6b1ccab14ba7943c8cad646bf92c4c35e9079620f0e1cce45166845b3",
+        "packed": "6f5e6cdc554893886639b3819b076f7a9c79cb1dce01ef293c8c834513d7d695",
+        "pack": "972a58959e3fb4e483fd157ee61be5bc2998b3282d1772261600f8d468200bfc"
+      }
+    }
+  },
+  "realF32HeightSourceSemantics": "Actual ForestStream.height/ForestHeights.height in the untouched production implementation. Evaluate all three distinct cold/pilot/resident possibilities, positive geometry only; optional role omission and real GPU alpha are not inferred.",
+  "regularCount": 1738,
+  "positiveEFICount": 1325,
+  "retainedHedgeRecords": 420,
+  "threeEnvelopesThatHitUnderBlanketMaximum": {
+    "1349": {
+      "words": [
+        -5055.44140625,
+        25.978260040283203,
+        27544.01171875
+      ],
+      "f32HWFallbackPilotEFI": [
+        [
+          9.424049377441406,
+          9.663408279418945
+        ],
+        [
+          9.424049377441406,
+          9.663408279418945
+        ],
+        [
+          9.424049377441406,
+          9.663408279418945
+        ]
+      ],
+      "sourceEFIPositive": false,
+      "distToFixed": 54.46100712897896,
+      "distToExteriorStitch": 28.94193930104529
+    },
+    "1350": {
+      "words": [
+        -5046.8447265625,
+        26.998685836791992,
+        27541.404296875
+      ],
+      "f32HWFallbackPilotEFI": [
+        [
+          18.459596633911133,
+          21.631269454956055
+        ],
+        [
+          18.459596633911133,
+          21.631269454956055
+        ],
+        [
+          18.459596633911133,
+          21.631269454956055
+        ]
+      ],
+      "sourceEFIPositive": false,
+      "distToFixed": 48.05008668067603,
+      "distToExteriorStitch": 9.777594094237642
+    },
+    "1376": {
+      "words": [
+        -5146.9052734375,
+        17.5916748046875,
+        27633.173828125
+      ],
+      "f32HWFallbackPilotEFI": [
+        [
+          12.31884479522705,
+          11.674274444580078
+        ],
+        [
+          12.31884479522705,
+          11.674274444580078
+        ],
+        [
+          11.037071228027344,
+          10.459568977355957
+        ]
+      ],
+      "sourceEFIPositive": true,
+      "distToFixed": 73.92379789799452,
+      "distToExteriorStitch": 25.131341502019158
+    }
+  },
+  "actualOrColdShadowBounds": {
+    "19-source-parents": {
+      "nearestM": 48.05008668067603,
+      "nearestId": [
+        "roots",
+        1350
+      ],
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    },
+    "21-exterior-restitched-actual-subtriangles": {
+      "nearestM": 9.777594094237642,
+      "nearestId": [
+        "roots",
+        1350
+      ],
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    }
+  },
+  "exactOrColdMaximumCarrierPlanBoxes": {
+    "19-source-parents": {
+      "nearestM": 49.497589982223865,
+      "nearestId": [
+        1350
+      ],
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    },
+    "21-exterior-restitched-actual-subtriangles": {
+      "nearestM": 16.364276518578464,
+      "nearestId": [
+        1350
+      ],
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    }
+  },
+  "preselectedCameraPrismRayUpperObstruction": {
+    "6800": {
+      "time": 125.8,
+      "oldExactTerrainFiveRayPixels": 19022,
+      "fiveRayPixelsOutsideAnyForegroundConservativeCrownOrBuildingPrism": 18630,
+      "parentCenterRows": [
+        {
+          "q": 1139,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        }
+      ],
+      "eligibleCentersOutsideAllThosePrisms": 1
+    },
+    "6900": {
+      "time": 127.65,
+      "oldExactTerrainFiveRayPixels": 27101,
+      "fiveRayPixelsOutsideAnyForegroundConservativeCrownOrBuildingPrism": 27062,
+      "parentCenterRows": [
+        {
+          "q": 1029,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1139,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1140,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1141,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1252,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        }
+      ],
+      "eligibleCentersOutsideAllThosePrisms": 5
+    },
+    "7000": {
+      "time": 129.5,
+      "oldExactTerrainFiveRayPixels": 24353,
+      "fiveRayPixelsOutsideAnyForegroundConservativeCrownOrBuildingPrism": 24353,
+      "parentCenterRows": [
+        {
+          "q": 1029,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1030,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1141,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1142,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        }
+      ],
+      "eligibleCentersOutsideAllThosePrisms": 4
+    },
+    "7100": {
+      "time": 131.33333333333334,
+      "oldExactTerrainFiveRayPixels": 20495,
+      "fiveRayPixelsOutsideAnyForegroundConservativeCrownOrBuildingPrism": 20495,
+      "parentCenterRows": [
+        {
+          "q": 1029,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1030,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        },
+        {
+          "q": 1143,
+          "physicalCenterOpaquePrismIntersections": 0,
+          "fiveScreenRaysClear": true
+        }
+      ],
+      "eligibleCentersOutsideAllThosePrisms": 3
+    }
+  },
+  "limits": "Crown footprint geometries here are opaque supersets. The 5 sample test is not a proof of every continuous ray in the pixel, MSAA, unknown streaming, terrain contact, all roads, canopy light coverage or real shadow pixels."
+}

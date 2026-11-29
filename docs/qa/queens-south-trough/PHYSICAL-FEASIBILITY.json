@@ -1,0 +1,543 @@
+{
+  "scope": "Detached geographic and terrain-only line-of-sight forecast. Five signed rays per candidate screen square; not native four-sample rasterizer, not first-hit against aircraft, hedges, road, structures or vegetation. Non-terrain occluders still require separate admission.",
+  "oldAndPublicMemberHashes": {
+    "tile": "15-16",
+    "origin": [
+      -3046.515416718781,
+      30013.492613549497
+    ],
+    "source": {
+      "id": "15-16",
+      "pack": 19,
+      "offset": 400659,
+      "bytes": 91926,
+      "cells": 507,
+      "sha256": "6e7787e16249e03137b47f7e7c4f9fe9c7195296fb9b05e46f8ed4676e16f9a9",
+      "archiveSha256": "04fc4e71a1d12de72d6219fa4f2faee3d1df68cf46cd3dc8922b0fc7dc182f83"
+    },
+    "regular": {
+      "P": "f453a617c0a55984c5455a9a9eba0376dc3cfc36c9e426693e5bfe7c41b5bd33",
+      "UV": "f86d226f4b033ad084c8e29988d5711cbb09f7d1694610e9d871e97199bb6275",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    },
+    "candidate": {
+      "P": "104ce9a22e34dd41ddd7b9ee725f6bc7edbd2be70996d197945db6d17b493b6a",
+      "E": "4a940dea9de03133dae8d80a09a3da7b979859c0de3cb38dc5eaf4e752330083"
+    },
+    "localFit": {
+      "P": "e7c964f11c1dec3658ab3f1429a1462a764bc86bd1beeb8727e679545f634296",
+      "UV": "d16ccb593f930c9b99d4719765020084e34730516f3cb2bb3a9a8b0b2674d037",
+      "E": "4f297b3c18adc4713b7b9731eb57c4ca893ea2d616787d461d90ac58cbc2ab6e",
+      "addedTriangles": 712
+    },
+    "meadow": true
+  },
+  "fullFootprintEnums": [
+    30,
+    40
+  ],
+  "fiveMetreMoatStrongCoastMin": 254,
+  "numberDry": 19,
+  "fixedParentWords": [
+    1029,
+    1030,
+    1139,
+    1140,
+    1141,
+    1142,
+    1143,
+    1251,
+    1252,
+    1253,
+    1255,
+    1363,
+    1366,
+    1367,
+    1368,
+    1369,
+    1479,
+    1480,
+    1481
+  ],
+  "continuousAreas": {
+    "meaning": [
+      "sum",
+      "largest connected",
+      "number of connected polygons"
+    ],
+    "values": {
+      "overview": {
+        "deltaBelowM0p75": [
+          33576.3575481362,
+          27053.74509344631,
+          3
+        ],
+        "aboveP0p75": [
+          0.024954170642075724,
+          0.024954170642075724,
+          1
+        ]
+      },
+      "isolated": {
+        "deltaBelowM0p75": [
+          21232.510780153418,
+          14704.769878830553,
+          5
+        ],
+        "aboveP0p75": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "flight": {
+    "id": "queens-meadow-low",
+    "name": "Queens County \u00b7 inland meadow pass",
+    "region": "Queens County",
+    "lon": -63.35949592323,
+    "lat": 46.25395821978,
+    "heading": 90,
+    "height": 55,
+    "note": "Start at 55 metres and cross a mapped open-ground pocket west of Charlottetown."
+  },
+  "cameraStages": [
+    {
+      "target": 6800,
+      "t": 125.8,
+      "flightDistance": 6800.8201009607155,
+      "yAGL": 108.12645005576013,
+      "stock": {
+        "trueConservative5pointPixelsTerrainOnly": 19022,
+        "oldOrNewCenterSourcePolygonPixels": 19862,
+        "fullySampledOrigParents": {
+          "1029": 928,
+          "1030": 716,
+          "1139": 2200,
+          "1140": 1425,
+          "1141": 1017,
+          "1142": 779,
+          "1143": 674,
+          "1251": 2129,
+          "1252": 1476,
+          "1253": 1104,
+          "1255": 614,
+          "1363": 741,
+          "1366": 881,
+          "1367": 624,
+          "1368": 473,
+          "1369": 371,
+          "1479": 640,
+          "1480": 487,
+          "1481": 390
+        },
+        "closedSampleUnionBoundsXY": [
+          795,
+          398,
+          1175,
+          509
+        ],
+        "originalFullPixelAtEachNearCenter": [
+          {
+            "q": 1139,
+            "slant": 508.246577406868,
+            "screen": [
+              1008.1662331440798,
+              494.22094050722933
+            ]
+          }
+        ]
+      },
+      "local": {
+        "trueConservative5pointPixelsTerrainOnly": 19022,
+        "oldOrNewCenterSourcePolygonPixels": 19862,
+        "fullySampledOrigParents": {
+          "1029": 780,
+          "1030": 792,
+          "1139": 2072,
+          "1140": 1364,
+          "1141": 1007,
+          "1142": 851,
+          "1143": 697,
+          "1251": 2085,
+          "1252": 1529,
+          "1253": 1210,
+          "1255": 616,
+          "1363": 780,
+          "1366": 834,
+          "1367": 614,
+          "1368": 479,
+          "1369": 383,
+          "1479": 621,
+          "1480": 508,
+          "1481": 432
+        },
+        "closedSampleUnionBoundsXY": [
+          795,
+          398,
+          1175,
+          509
+        ]
+      }
+    },
+    {
+      "target": 6900,
+      "t": 127.65,
+      "flightDistance": 6900.592826616054,
+      "yAGL": 111.76952960529815,
+      "stock": {
+        "trueConservative5pointPixelsTerrainOnly": 27101,
+        "oldOrNewCenterSourcePolygonPixels": 27991,
+        "fullySampledOrigParents": {
+          "1029": 1701,
+          "1030": 1232,
+          "1139": 4029,
+          "1140": 2790,
+          "1141": 1846,
+          "1142": 1343,
+          "1143": 1081,
+          "1251": 255,
+          "1252": 2035,
+          "1253": 2023,
+          "1255": 1003,
+          "1363": 0,
+          "1366": 1512,
+          "1367": 1004,
+          "1368": 754,
+          "1369": 568,
+          "1479": 1012,
+          "1480": 791,
+          "1481": 603
+        },
+        "closedSampleUnionBoundsXY": [
+          830,
+          412,
+          1175,
+          575
+        ],
+        "originalFullPixelAtEachNearCenter": [
+          {
+            "q": 1029,
+            "slant": 491.9131684821448,
+            "screen": [
+              911.7016832426316,
+              478.3781620338537
+            ]
+          },
+          {
+            "q": 1139,
+            "slant": 425.66370389271964,
+            "screen": [
+              1124.5850788554337,
+              551.728194863847
+            ]
+          },
+          {
+            "q": 1140,
+            "slant": 469.1004567958651,
+            "screen": [
+              1053.6328949439956,
+              513.4017043974105
+            ]
+          },
+          {
+            "q": 1141,
+            "slant": 514.7329655030677,
+            "screen": [
+              999.5327182639894,
+              484.9572060292043
+            ]
+          },
+          {
+            "q": 1252,
+            "slant": 498.13950009232093,
+            "screen": [
+              1153.333474141388,
+              517.4973532923543
+            ]
+          }
+        ]
+      },
+      "local": {
+        "trueConservative5pointPixelsTerrainOnly": 27101,
+        "oldOrNewCenterSourcePolygonPixels": 27991,
+        "fullySampledOrigParents": {
+          "1029": 1476,
+          "1030": 1338,
+          "1139": 3878,
+          "1140": 2678,
+          "1141": 1838,
+          "1142": 1456,
+          "1143": 1115,
+          "1251": 262,
+          "1252": 2076,
+          "1253": 2193,
+          "1255": 1001,
+          "1363": 0,
+          "1366": 1416,
+          "1367": 1038,
+          "1368": 752,
+          "1369": 591,
+          "1479": 988,
+          "1480": 824,
+          "1481": 648
+        },
+        "closedSampleUnionBoundsXY": [
+          830,
+          412,
+          1175,
+          575
+        ]
+      }
+    },
+    {
+      "target": 7000,
+      "t": 129.5,
+      "flightDistance": 7000.967324142865,
+      "yAGL": 114.8440136445066,
+      "stock": {
+        "trueConservative5pointPixelsTerrainOnly": 24353,
+        "oldOrNewCenterSourcePolygonPixels": 25048,
+        "fullySampledOrigParents": {
+          "1029": 3607,
+          "1030": 2382,
+          "1139": 0,
+          "1140": 1759,
+          "1141": 3647,
+          "1142": 2576,
+          "1143": 1904,
+          "1251": 0,
+          "1252": 0,
+          "1253": 491,
+          "1255": 1799,
+          "1363": 0,
+          "1366": 85,
+          "1367": 1131,
+          "1368": 1332,
+          "1369": 924,
+          "1479": 0,
+          "1480": 543,
+          "1481": 978
+        },
+        "closedSampleUnionBoundsXY": [
+          881,
+          432,
+          1175,
+          604
+        ],
+        "originalFullPixelAtEachNearCenter": [
+          {
+            "q": 1029,
+            "slant": 403.90146988853763,
+            "screen": [
+              998.351371254569,
+              530.2054170048801
+            ]
+          },
+          {
+            "q": 1030,
+            "slant": 450.6184951976512,
+            "screen": [
+              945.4705019795688,
+              496.1296213063555
+            ]
+          },
+          {
+            "q": 1141,
+            "slant": 431.3299636297422,
+            "screen": [
+              1110.818918702267,
+              538.5727259403255
+            ]
+          },
+          {
+            "q": 1142,
+            "slant": 475.2622500767933,
+            "screen": [
+              1043.1387931465142,
+              502.77276402316795
+            ]
+          }
+        ]
+      },
+      "local": {
+        "trueConservative5pointPixelsTerrainOnly": 24353,
+        "oldOrNewCenterSourcePolygonPixels": 25048,
+        "fullySampledOrigParents": {
+          "1029": 3220,
+          "1030": 2524,
+          "1139": 0,
+          "1140": 1650,
+          "1141": 3629,
+          "1142": 2777,
+          "1143": 1977,
+          "1251": 0,
+          "1252": 0,
+          "1253": 555,
+          "1255": 1793,
+          "1363": 0,
+          "1366": 63,
+          "1367": 1134,
+          "1368": 1307,
+          "1369": 948,
+          "1479": 0,
+          "1480": 529,
+          "1481": 1050
+        },
+        "closedSampleUnionBoundsXY": [
+          881,
+          432,
+          1175,
+          604
+        ]
+      }
+    },
+    {
+      "target": 7100,
+      "t": 131.33333333333334,
+      "flightDistance": 7100.140451043341,
+      "yAGL": 109.06342116651304,
+      "stock": {
+        "trueConservative5pointPixelsTerrainOnly": 20495,
+        "oldOrNewCenterSourcePolygonPixels": 20973,
+        "fullySampledOrigParents": {
+          "1029": 6032,
+          "1030": 5480,
+          "1139": 0,
+          "1140": 0,
+          "1141": 7,
+          "1142": 2415,
+          "1143": 3779,
+          "1251": 0,
+          "1252": 0,
+          "1253": 0,
+          "1255": 774,
+          "1363": 0,
+          "1366": 0,
+          "1367": 0,
+          "1368": 195,
+          "1369": 1233,
+          "1479": 0,
+          "1480": 0,
+          "1481": 22
+        },
+        "closedSampleUnionBoundsXY": [
+          962,
+          459,
+          1175,
+          658
+        ],
+        "originalFullPixelAtEachNearCenter": [
+          {
+            "q": 1029,
+            "slant": 323.6975585770357,
+            "screen": [
+              1151.1271511381747,
+              621.540946062286
+            ]
+          },
+          {
+            "q": 1030,
+            "slant": 365.93440351764565,
+            "screen": [
+              1054.5802201702604,
+              560.572016999354
+            ]
+          },
+          {
+            "q": 1143,
+            "slant": 437.5494723400852,
+            "screen": [
+              1096.6287914667957,
+              522.7451838352329
+            ]
+          }
+        ]
+      },
+      "local": {
+        "trueConservative5pointPixelsTerrainOnly": 20495,
+        "oldOrNewCenterSourcePolygonPixels": 20973,
+        "fullySampledOrigParents": {
+          "1029": 5527,
+          "1030": 5682,
+          "1139": 0,
+          "1140": 0,
+          "1141": 6,
+          "1142": 2561,
+          "1143": 3853,
+          "1251": 0,
+          "1252": 0,
+          "1253": 0,
+          "1255": 848,
+          "1363": 0,
+          "1366": 0,
+          "1367": 0,
+          "1368": 180,
+          "1369": 1248,
+          "1479": 0,
+          "1480": 0,
+          "1481": 22
+        },
+        "closedSampleUnionBoundsXY": [
+          962,
+          459,
+          1175,
+          658
+        ]
+      }
+    }
+  ],
+  "oldOnlyPairOrder": [
+    {
+      "targets": [
+        6900,
+        7000
+      ],
+      "oldCenterCounts": [
+        5,
+        4
+      ],
+      "geometryPixelCount": [
+        27101,
+        24353
+      ],
+      "pass": true
+    },
+    {
+      "targets": [
+        7000,
+        7100
+      ],
+      "oldCenterCounts": [
+        4,
+        3
+      ],
+      "geometryPixelCount": [
+        24353,
+        20495
+      ],
+      "pass": true
+    },
+    {
+      "targets": [
+        6800,
+        6900
+      ],
+      "oldCenterCounts": [
+        1,
+        5
+      ],
+      "geometryPixelCount": [
+        19022,
+        27101
+      ],
+      "pass": false
+    }
+  ],
+  "verdict": "geometric model only",
+  "detachedGeometryMeshes": {
+    "local-19-parent-surface.obj": "38c5de3ae911518d0ddc9ca752cb851c9c3ee93adfad62dff174cbe6db3c046b",
+    "old-19-parent-surface.obj": "6326cab15fced5843aaaaaa8566587ea9365bfd3a3bd48aa5e14f6fe8857aa21"
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "scope": "Original registries and actual old footprint geometry in metre XZ; not a harvested-site/native render, biological canopy occupancy, fine survey, simulated contact release, or a hard guarantee about farmland usage. Includes external old adaptive retriangulation, not part of the signed 19-parent source.",
+  "source": {
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "cover": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "buildings": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "hedges": "601cb33036c694028dc1c04f0107263108d9d786218f69ace58fdb2798f09f2a"
+  },
+  "selectedAreaBounds": {
+    "19-source-parents": {
+      "metres2": 54092.74281612037,
+      "gameXZ": [
+        -5059.391637421906,
+        27553.873228783872,
+        -4678.577306367219,
+        27815.534849877622
+      ]
+    },
+    "21-exterior-restitched-actual-subtriangles": {
+      "metres2": 37010.81801904748,
+      "gameXZ": [
+        -5113.793737031281,
+        27501.540953393247,
+        -4624.175206757844,
+        27867.867125268247
+      ]
+    }
+  },
+  "road": {
+    "wholeDecodedRecords": 19465,
+    "envelopeSegmentsWithin1100mAABB": 39,
+    "extent": {
+      "19-source-parents": {
+        "nearestM": 327.963825580958,
+        "nearestId": [
+          4917,
+          2
+        ],
+        "nearestMeta": {
+          "sourceFlags": 10,
+          "halfWidthM": 3.6,
+          "bridge": false,
+          "paved": true
+        },
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 278.1348430815685,
+        "nearestId": [
+          4917,
+          2
+        ],
+        "nearestMeta": {
+          "sourceFlags": 10,
+          "halfWidthM": 3.6,
+          "bridge": false,
+          "paved": true
+        },
+        "overlapCount": 0,
+        "intersections": []
+      }
+    }
+  },
+  "buildings": {
+    "wholeIndexCount": 85866,
+    "verifiedPackedMembers": {
+      "q03110": "e154d1b0fddb7bff3be24bde662cb985625b4e582d3ac71547cc3b0e64fa87a5",
+      "q031110": "2afd5274ecbf00d2997e5f037200329b0e30daf0e60160298f5770fe9553b242",
+      "q031112": "e6ae7c69a1dad2e0d89fd7e6deace5bc5af3e0a3fce39ebdcfb300e10d6d0223"
+    },
+    "candidatesInspected": 103,
+    "extent": {
+      "19-source-parents": {
+        "nearestM": 105.78943759242085,
+        "nearestId": [
+          "q031112",
+          33
+        ],
+        "nearestMeta": {
+          "sourceMaxAboveLocalM": 6.85,
+          "sourceMinAboveLocalM": 2.18
+        },
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 57.35974801226453,
+        "nearestId": [
+          "q031112",
+          33
+        ],
+        "nearestMeta": {
+          "sourceMaxAboveLocalM": 6.85,
+          "sourceMinAboveLocalM": 2.18
+        },
+        "overlapCount": 0,
+        "intersections": []
+      }
+    }
+  },
+  "parkingSidewalksTrails": {
+    "trail": {
+      "source": "2848f6ba638caaaa7bcd9d355289aa6712e05148a433f57335eaa4d3639da1ab",
+      "tileCount": 304,
+      "tileExtentLowerBound": {
+        "19-source-parents": {
+          "nearestM": 4832.313228783871,
+          "nearestId": "-6,25",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        },
+        "21-exterior-restitched-actual-subtriangles": {
+          "nearestM": 4779.980953393246,
+          "nearestId": "-6,25",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        }
+      }
+    },
+    "sidewalk": {
+      "source": "e2dce7c86c4b5cd45ea45fb92ed89c2ae504306e4349e1291e627a669630e384",
+      "tileCount": 115,
+      "tileExtentLowerBound": {
+        "19-source-parents": {
+          "nearestM": 3789.996018867162,
+          "nearestId": "-2,35",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        },
+        "21-exterior-restitched-actual-subtriangles": {
+          "nearestM": 3770.336615430982,
+          "nearestId": "-2,35",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        }
+      }
+    },
+    "parking": {
+      "source": "071f8b599e27afcda8a1924cb152135f342c47756de1667fea28c0fdbb294303",
+      "tileCount": 136,
+      "tileExtentLowerBound": {
+        "19-source-parents": {
+          "nearestM": 3667.403374362974,
+          "nearestId": "-3,29",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        },
+        "21-exterior-restitched-actual-subtriangles": {
+          "nearestM": 3666.877509952303,
+          "nearestId": "-3,29",
+          "nearestMeta": {},
+          "overlapCount": 0,
+          "intersections": []
+        }
+      }
+    }
+  },
+  "originalRunwayEnvelope": {
+    "19-source-parents": {
+      "nearestM": 10718.354356863301,
+      "nearestId": "CYYG03",
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    },
+    "21-exterior-restitched-actual-subtriangles": {
+      "nearestM": 10666.487164234644,
+      "nearestId": "CYYG03",
+      "nearestMeta": {},
+      "overlapCount": 0,
+      "intersections": []
+    }
+  },
+  "vegetation": {
+    "regularSourceSubsetCount": 1738,
+    "hedgeSourceSubsetCount": 420,
+    "hashedHedgeMembers": {
+      "15-15": "633acb3421a2b7980d0ba9d41230757e2d0cad03a8820056e09f60a99cb76953",
+      "15-16": "f2d13c15fb9dad7aa117d2f88569e2099686dcc51d5865bf84cfd03100d8ae44"
+    },
+    "regularRoot": {
+      "19-source-parents": {
+        "nearestM": 60.39396059134881,
+        "nearestId": 1348,
+        "nearestMeta": {
+          "sourceRootXZ": [
+            -5064.28076171875,
+            27546.009765625
+          ]
+        },
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 38.002791834045844,
+        "nearestId": 1350,
+        "nearestMeta": {
+          "sourceRootXZ": [
+            -5046.8447265625,
+            27541.404296875
+          ]
+        },
+        "overlapCount": 0,
+        "intersections": []
+      }
+    },
+    "hedgeRoot": {
+      "19-source-parents": {
+        "nearestM": 94.74041628387204,
+        "nearestId": 250,
+        "nearestMeta": {
+          "sourceRootXZ": [
+            -4850.65576171875,
+            27459.1328125
+          ],
+          "height": 5,
+          "style": 3
+        },
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 43.3262938810378,
+        "nearestId": 250,
+        "nearestMeta": {
+          "sourceRootXZ": [
+            -4850.65576171875,
+            27459.1328125
+          ],
+          "height": 5,
+          "style": 3
+        },
+        "overlapCount": 0,
+        "intersections": []
+      }
+    },
+    "possibleUnculledCrownBoxes": {
+      "19-source-parents": {
+        "nearestM": 35.15915849549492,
+        "nearestId": [
+          "roots",
+          1348
+        ],
+        "nearestMeta": {},
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 2.6023757288945553,
+        "nearestId": [
+          "roots",
+          1350
+        ],
+        "nearestMeta": {},
+        "overlapCount": 0,
+        "intersections": []
+      }
+    },
+    "possibleUnculledShadowBoxes": {
+      "19-source-parents": {
+        "nearestM": 32.82773854949847,
+        "nearestId": [
+          "roots",
+          1348
+        ],
+        "nearestMeta": {},
+        "overlapCount": 0,
+        "intersections": []
+      },
+      "21-exterior-restitched-actual-subtriangles": {
+        "nearestM": 0.0,
+        "nearestId": [
+          "roots",
+          1349
+        ],
+        "nearestMeta": {},
+        "overlapCount": 3,
+        "intersections": [
+          {
+            "id": [
+              "roots",
+              1349
+            ],
+            "intersectionAreaM2": 16.102697142283432,
+            "meta": {}
+          },
+          {
+            "id": [
+              "roots",
+              1350
+            ],
+            "intersectionAreaM2": 65.52906553434514,
+            "meta": {}
+          },
+          {
+            "id": [
+              "roots",
+              1376
+            ],
+            "intersectionAreaM2": 11.678062886147018,
+            "meta": {}
+          }
+        ]
+      }
+    }
+  },
+  "atlasAdditionalPasses": {
+    "originalProvinceField": {
+      "directory": {
+        "packedSize": 115861,
+        "rawSize": 123524,
+        "packedHash": "a77f319fba8091c2d06b913af5c2cd0ef58a695e1147f45de51295039f5d524a",
+        "rawHash": "aa037e64ea3d04a9fc96517d997e28164ea00fcc80411ae6ccac9f9d842f5a52"
+      },
+      "selectedSourceIds": {
+        "-6:26": null,
+        "-6:27": "63ceb03ccb101e1f44007a062b9cbaa05724c92355c3fa3c4129cc37318bfd60",
+        "-5:26": "98c7291b57075aa60c13db523ccbe901ab37a8232a28137e62f2a7ddcde36bec",
+        "-5:27": null
+      },
+      "study": {
+        "19-source-parents": {
+          "positiveBilinearClosedCellCount": 0,
+          "maxSourceG": 0,
+          "byShard": {},
+          "nearestKnownTexelSupportInAPadded120mBox": null
+        },
+        "21-exterior-restitched-actual-subtriangles": {
+          "positiveBilinearClosedCellCount": 0,
+          "maxSourceG": 0,
+          "byShard": {},
+          "nearestKnownTexelSupportInAPadded120mBox": null
+        }
+      }
+    },
+    "originalGrassStudy": {
+      "directory": {
+        "packedSize": 249810,
+        "rawSize": 268040,
+        "packedHash": "747230b599e4b3e39a71c69c7e6426cc385d483bd116ae8d301f27cddd91f55b",
+        "rawHash": "d35a214e611a13510b7dd7c32b7564ecb05f5b7fa503e4d5c76e19799078bcf7"
+      },
+      "selectedSourceIds": {
+        "-6:26": "42480384757ad2aa9bbe33c1327bf33b7564187092c9fc8cb4f26bf0f7dd53fe",
+        "-6:27": "3d15d9e62cca01af9cae07c24434504a220598a956966d678fa9f2b01b481d8e",
+        "-5:26": "95d44749d796082c392ba42d1e078667ff7de4dffefa82085ab52de30e95705a",
+        "-5:27": null
+      },
+      "study": {
+        "19-source-parents": {
+          "positiveBilinearClosedCellCount": 0,
+          "maxSourceG": 0,
+          "byShard": {},
+          "nearestKnownTexelSupportInAPadded120mBox": [
+            69.60113852424972,
+            [
+              -4970,
+              27482,
+              2
+            ]
+          ]
+        },
+        "21-exterior-restitched-actual-subtriangles": {
+          "positiveBilinearClosedCellCount": 0,
+          "maxSourceG": 0,
+          "byShard": {},
+          "nearestKnownTexelSupportInAPadded120mBox": [
+            33.032664490334945,
+            [
+              -4910,
+              27466,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "ordinaryExistingMeadow": {
+    "programMember": true,
+    "distanceCutoff": 180,
+    "programHash": "74ef0e1a10c3ef22ec1580a0f8ff0536e231d493e4fa6e4a0cd55f9ebc1a38da",
+    "roleAreaNote": "decorator depends simultaneously on feature distance, actual optical footprint, Cover/normal and grass; true native current sampler not observed."
+  },
+  "originalAerialWestSeam": {
+    "peer": "14-16",
+    "oldTileSource": {
+      "pack": 2,
+      "offset": 1326898,
+      "bytes": 45398,
+      "sha256": "a72dc92329f4b6d65616f425f89cad3dc84967fe14a51bdc59566447d4c2dbe4"
+    },
+    "nearestOldWestTileEdgeM": [
+      1033.63916015625,
+      979.237060546875
+    ],
+    "note": "Published 20-texel north-south window; this is conservative true whole-boundary distance, not a promise unchanged whole-tile indices."
+  },
+  "forecastOnly": {
+    "6800": {
+      "t": 125.8,
+      "eye": [
+        -5466.870063576785,
+        135.5676595113365,
+        27394.25288237874
+      ],
+      "nearestExactOld3DFaceM": 473.0843044670336,
+      "centerRays": [
+        {
+          "q": 1139,
+          "possibleWholeCrownBoxIntersections": 20,
+          "possibleRegular": 20,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        }
+      ],
+      "bothStaticSupersetsClear": 0
+    },
+    "6900": {
+      "t": 127.65,
+      "eye": [
+        -5366.816475701362,
+        136.2526283059032,
+        27394.900269081223
+      ],
+      "nearestExactOld3DFaceM": 390.0792871759719,
+      "centerRays": [
+        {
+          "q": 1029,
+          "possibleWholeCrownBoxIntersections": 14,
+          "possibleRegular": 14,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1139,
+          "possibleWholeCrownBoxIntersections": 10,
+          "possibleRegular": 10,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1140,
+          "possibleWholeCrownBoxIntersections": 5,
+          "possibleRegular": 5,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1141,
+          "possibleWholeCrownBoxIntersections": 5,
+          "possibleRegular": 5,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1252,
+          "possibleWholeCrownBoxIntersections": 0,
+          "possibleRegular": 0,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        }
+      ],
+      "bothStaticSupersetsClear": 1
+    },
+    "7000": {
+      "t": 129.5,
+      "eye": [
+        -5266.727138167707,
+        136.93730515477947,
+        27395.5478823786
+      ],
+      "nearestExactOld3DFaceM": 317.053892643288,
+      "centerRays": [
+        {
+          "q": 1029,
+          "possibleWholeCrownBoxIntersections": 8,
+          "possibleRegular": 8,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1030,
+          "possibleWholeCrownBoxIntersections": 3,
+          "possibleRegular": 3,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1141,
+          "possibleWholeCrownBoxIntersections": 3,
+          "possibleRegular": 3,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1142,
+          "possibleWholeCrownBoxIntersections": 0,
+          "possibleRegular": 0,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        }
+      ],
+      "bothStaticSupersetsClear": 1
+    },
+    "7100": {
+      "t": 131.33333333333334,
+      "eye": [
+        -5167.5561406318475,
+        137.61517076839863,
+        27396.189549045197
+      ],
+      "nearestExactOld3DFaceM": 262.9082820889364,
+      "centerRays": [
+        {
+          "q": 1029,
+          "possibleWholeCrownBoxIntersections": 4,
+          "possibleRegular": 4,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1030,
+          "possibleWholeCrownBoxIntersections": 0,
+          "possibleRegular": 0,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        },
+        {
+          "q": 1143,
+          "possibleWholeCrownBoxIntersections": 0,
+          "possibleRegular": 0,
+          "possibleHedge": 0,
+          "buildingInfinitePrismBoxIntersections": 0
+        }
+      ],
+      "bothStaticSupersetsClear": 2
+    }
+  },
+  "limit": "Static cell/box or point distance is not coverage/current use. Forest and hedgerow boxes deliberately overbound possible original survivors, crown alpha and actual streaming/mesh/LOD not observed, unrelated structures and aircraft not part of the ray bound. Buildings are original footprint coordinates, no roof overhang or current structure claim. No source opened beyond local published registries."
+}

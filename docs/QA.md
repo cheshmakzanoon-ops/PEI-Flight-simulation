@@ -96,6 +96,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [North Cape and Dalvay offshore water](qa/north-gulf-water/): two matched ordinary flights show less repetition in the original wind-ripple layers.
 - [Reuse live scenery texture uniforms](qa/live-material-epochs.md): three existing material preparation paths avoid discarded texture copies.
 - [Tracadie Bay lighting hold](qa/tracadie-medium-light/): two matched marsh views preserved their old look after the proposed change fell below the visual requirement.
+- [Queens County inland terrain study](qa/queens-south-trough/): a reproducible comparison isolates surveyed-overview relief, neighboring scenery and ground contact; no terrain or behavior is changed.
 - [Regional roof screening](qa/regional-roof-screen/): three-county stock atlas and real Chase evidence; original roofs stay when visibility or independent accuracy gates fail.
 - [Seacow stock window filter](qa/seacow-stock-openings/): detached native material comparison; no change to Standard.
 - [Access PEI O’Leary membrane tone](qa/oleary-access-roof-tone.md): one signed roof color review and ordinary departure proof.

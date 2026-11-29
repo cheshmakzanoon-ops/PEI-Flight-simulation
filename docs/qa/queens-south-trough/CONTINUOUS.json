@@ -1,0 +1,71 @@
+{
+  "scope": "Strict 19-parent unsplit original perimeter from the published 16m overview. No fine elevation or observed GPU scene/optical effect. A flight/contact example is fixed-step simulator only.",
+  "dependency": "8c241d16ff0ec73fbb8cc6ccf16d4eb4b8096ce15ee6fa6b7f7978a7eaeaf44e",
+  "fixedRows": 19,
+  "oldExactRimEdges": 30,
+  "allInteriorOppositeEdges": 762,
+  "allOutsideParentsSourceTriplesExact": 12525,
+  "oldTriangles": 38,
+  "intactTriangles": 518,
+  "maxOriginalCellPlanFootprintOrOverlapErrorMetres2": 0.0,
+  "minTriangleAreaMetres2": 88.96748751401901,
+  "maxFaceSlope": 0.19121112017351555,
+  "newInterpolatedUVAuxDrift": 3.074900389865576e-08,
+  "strongLoweredAreaM2": {
+    "sum": 21432.308653440552,
+    "largest": 14728.773475234291,
+    "components": 5
+  },
+  "strongRaisedAreaM2": {
+    "sum": 0,
+    "largest": 0,
+    "components": 0
+  },
+  "continuousBoundsMetres": {
+    "S": [
+      20.548572973553057,
+      36.30598637049986
+    ],
+    "N": [
+      20.43428611755371,
+      36.30598449707031
+    ],
+    "S-N": [
+      -0.5015587810755093,
+      1.8064872257680626
+    ],
+    "S-O on exact undivided original rim": [
+      -0.4910709774629751,
+      0.5625000788573189
+    ]
+  },
+  "continuousCoupledPhysicalMinusActualVisibleTerrainMetres": {
+    "outer": [
+      -0.4910709774729751,
+      0.5634866175909536
+    ],
+    "attainedWithin": [
+      -0.4910709774629751,
+      0.5625000788573189
+    ],
+    "targetGapEachSide": 0.001,
+    "allClippedPolys": 891,
+    "subproblems": 1207,
+    "maxDepth": 9,
+    "method": "Original C=S+w(N\u2212S); each bilinear-minus-affine extremum on polygon/edge stationary points, multiply by monotone exact w enclosing that convex polygon; recursively bound extremes to one millimetre. Inherits original S\u2212O at perimeter, not height-exact there. Stock and coupled agree across geometric boundary with first derivative of ramp zero."
+  },
+  "frozenCameraTerrainOnly5RayCounts": {
+    "6900": {
+      "old": 27101,
+      "intact": 27101
+    },
+    "7000": {
+      "old": 24353,
+      "intact": 24353
+    }
+  },
+  "coarseGeometryGate": true,
+  "notEvidence": [
+    "No proof of independent fine elevations, no land-cover expansion, no mounted real flight, no promise original contact matches perimeter with the physical terrain draw, no camera re-selection."
+  ]
+}
