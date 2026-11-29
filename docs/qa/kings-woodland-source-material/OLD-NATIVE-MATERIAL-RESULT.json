@@ -1,0 +1,628 @@
+{
+  "scope": "No new candidate image. Only previously marked and restored real old tree pixels, exact old source painter and analytic finite original texture-coordinate intervals. Upper/lower bounds only under the prelocked qualification (not arbitrary hardware filtering).",
+  "prelock": "bc6d030e47eeba0e47a5a729da38448af9dec845d7eb463aa3f1f46fb03e340a",
+  "stockReceipt": "6b487cbdf8864c8115846cdf5df80812c6084196bfc33b9630ad6729ec350243",
+  "source": "16a8d3ce2d41fb7918132e7d1b58150e8953acfa7179c27a031f7d6d486c55b6",
+  "rows": [
+    {
+      "pose": "primary-120",
+      "d": 123.40407055928056,
+      "roots": [
+        {
+          "id": 1,
+          "family": 0,
+          "oldPure": 5777,
+          "possible": {
+            "wood": 63,
+            "foliage": 2189,
+            "woodComponents": {
+              "biggest": [
+                63,
+                4,
+                17
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": true
+          },
+          "certain": {
+            "wood": 23,
+            "foliage": 1011,
+            "woodComponents": {
+              "biggest": [
+                23,
+                2,
+                13
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 2,
+          "family": 0,
+          "oldPure": 5419,
+          "possible": {
+            "wood": 42,
+            "foliage": 2065,
+            "woodComponents": {
+              "biggest": [
+                42,
+                3,
+                14
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": true
+          },
+          "certain": {
+            "wood": 11,
+            "foliage": 951,
+            "woodComponents": {
+              "biggest": [
+                11,
+                2,
+                11
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 3,
+          "family": 2,
+          "oldPure": 1707,
+          "possible": {
+            "wood": 0,
+            "foliage": 1241,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 779,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 4,
+          "family": 3,
+          "oldPure": 3450,
+          "possible": {
+            "wood": 4,
+            "foliage": 2086,
+            "woodComponents": {
+              "biggest": [
+                4,
+                2,
+                2
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 1005,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 5,
+          "family": 1,
+          "oldPure": 3177,
+          "possible": {
+            "wood": 0,
+            "foliage": 1471,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 700,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 6,
+          "family": 0,
+          "oldPure": 2667,
+          "possible": {
+            "wood": 11,
+            "foliage": 946,
+            "woodComponents": {
+              "biggest": [
+                6,
+                3,
+                3
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 4,
+            "foliage": 371,
+            "woodComponents": {
+              "biggest": [
+                3,
+                1,
+                3
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        }
+      ]
+    },
+    {
+      "pose": "companion-120",
+      "d": 128.5949664092408,
+      "roots": [
+        {
+          "id": 1,
+          "family": 0,
+          "oldPure": 7045,
+          "possible": {
+            "wood": 70,
+            "foliage": 2629,
+            "woodComponents": {
+              "biggest": [
+                70,
+                4,
+                18
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": true
+          },
+          "certain": {
+            "wood": 25,
+            "foliage": 1263,
+            "woodComponents": {
+              "biggest": [
+                25,
+                2,
+                13
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 2,
+          "family": 0,
+          "oldPure": 6439,
+          "possible": {
+            "wood": 64,
+            "foliage": 2431,
+            "woodComponents": {
+              "biggest": [
+                64,
+                4,
+                16
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": true
+          },
+          "certain": {
+            "wood": 24,
+            "foliage": 1145,
+            "woodComponents": {
+              "biggest": [
+                24,
+                2,
+                12
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 3,
+          "family": 2,
+          "oldPure": 2388,
+          "possible": {
+            "wood": 0,
+            "foliage": 1746,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 1110,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 4,
+          "family": 3,
+          "oldPure": 4105,
+          "possible": {
+            "wood": 4,
+            "foliage": 2457,
+            "woodComponents": {
+              "biggest": [
+                4,
+                2,
+                2
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 1234,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 5,
+          "family": 1,
+          "oldPure": 3480,
+          "possible": {
+            "wood": 0,
+            "foliage": 1472,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 705,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 6,
+          "family": 0,
+          "oldPure": 3194,
+          "possible": {
+            "wood": 9,
+            "foliage": 1121,
+            "woodComponents": {
+              "biggest": [
+                7,
+                3,
+                4
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 1,
+            "foliage": 471,
+            "woodComponents": {
+              "biggest": [
+                1,
+                1,
+                1
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        }
+      ]
+    },
+    {
+      "pose": "primary-240",
+      "d": 244.5449200083488,
+      "roots": [
+        {
+          "id": 1,
+          "family": 1,
+          "oldPure": 4405,
+          "possible": {
+            "wood": 23,
+            "foliage": 1842,
+            "woodComponents": {
+              "biggest": [
+                23,
+                3,
+                8
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 2,
+            "foliage": 974,
+            "woodComponents": {
+              "biggest": [
+                2,
+                1,
+                2
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 2,
+          "family": 2,
+          "oldPure": 1824,
+          "possible": {
+            "wood": 0,
+            "foliage": 1102,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 597,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 3,
+          "family": 1,
+          "oldPure": 2551,
+          "possible": {
+            "wood": 0,
+            "foliage": 1131,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 515,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        }
+      ]
+    },
+    {
+      "pose": "companion-240",
+      "d": 249.73759982343333,
+      "roots": [
+        {
+          "id": 1,
+          "family": 1,
+          "oldPure": 5271,
+          "possible": {
+            "wood": 23,
+            "foliage": 2174,
+            "woodComponents": {
+              "biggest": [
+                23,
+                3,
+                9
+              ],
+              "numberOfValidConnectedPatches": 1
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 6,
+            "foliage": 1167,
+            "woodComponents": {
+              "biggest": [
+                6,
+                2,
+                4
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 2,
+          "family": 2,
+          "oldPure": 3203,
+          "possible": {
+            "wood": 0,
+            "foliage": 1611,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 785,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        },
+        {
+          "id": 3,
+          "family": 1,
+          "oldPure": 3074,
+          "possible": {
+            "wood": 0,
+            "foliage": 1332,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          },
+          "certain": {
+            "wood": 0,
+            "foliage": 645,
+            "woodComponents": {
+              "biggest": [
+                0,
+                0,
+                0
+              ],
+              "numberOfValidConnectedPatches": 0
+            },
+            "possibleOrCertainGate": false
+          }
+        }
+      ]
+    }
+  ],
+  "eligibility": {
+    "possible": {
+      "views": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [],
+        []
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      "pass": false
+    },
+    "certain": {
+      "views": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "pairs": [
+        [],
+        []
+      ],
+      "pass": false
+    }
+  },
+  "result": "HOLD: wholly unambiguous original replacement opportunity insufficient"
+}

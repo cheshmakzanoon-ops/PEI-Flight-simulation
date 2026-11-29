@@ -1,0 +1,465 @@
+{
+  "purpose": "One content-addressed canonical OLD atlas replay only. Source local binding and primitive budget; no camera-dependent new color, native branch, or optical result.",
+  "sourcePrelock": "628ab501ea4540b2a5c8c602117bd0db9dac889fce0df702a5c41133b4c2bede",
+  "canonicalGenerator": "e79128a34a68ae378712589e2fb6a2472288edad35c9f9edd0b83f57b5eb5885",
+  "wireOriginal": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+  "wireReconstructed": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+  "decodedOriginalRGBA": "e2b59792f4fe77ee32492b1074b8e322331ccec5e3dfbf8db161eaaee5b4c954",
+  "decodedReconstructedRGBA": "e2b59792f4fe77ee32492b1074b8e322331ccec5e3dfbf8db161eaaee5b4c954",
+  "pillow": "13.0.0",
+  "libWebP": "1.6.0",
+  "exactAllRGBA": true,
+  "families": [
+    {
+      "family": 0,
+      "seed": 267,
+      "needles": false,
+      "woodSegments": 61,
+      "leafCentres": 8190,
+      "woodFlatF32": "0d550eed2fee60a9a7382bb62adbe1c208e1fbe465dd6b40785df8bdf72362c3",
+      "leafXYZRadiusF32": "3c060a5d1bffaa59798e133084472e70a5e9660cbbe4ed77b0ca8e4b498528ed",
+      "leafSRGB8": "386ccaef3d3e6e37a1beb6b9f47007c7eeab12bb876a66ed2f8536d6723a6cdd",
+      "maxWoodLocalF32Error": 2.8949277197654055e-08,
+      "maxLeafLocalF32Error": 5.931293478589339e-08,
+      "woodEndsBounds": [
+        [
+          -0.30406378928877176,
+          0.0,
+          -0.3407487498023385
+        ],
+        [
+          0.3331426531532722,
+          0.9799203194279063,
+          0.3080567390632072
+        ]
+      ],
+      "leafCenterBounds": [
+        [
+          -0.4069359601510484,
+          0.5343784751137524,
+          -0.4428326111337303
+        ],
+        [
+          0.43443228987297816,
+          1.1196246409670545,
+          0.41308100296846356
+        ]
+      ],
+      "minmaxWidth": [
+        0.0065,
+        0.027
+      ],
+      "minmaxLeafRadius": [
+        0.0040011185826868976,
+        0.011999902037702159
+      ],
+      "canonical": [
+        {
+          "bake": "side",
+          "elevationDeg": 7,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "e040a836eb3f60ad547d3aa09aa1565aa8d3234e26bc1322411b8c9058184d54",
+          "reconstructedRGBA": "e040a836eb3f60ad547d3aa09aa1565aa8d3234e26bc1322411b8c9058184d54",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "bake": "top",
+          "elevationDeg": 82,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "d3ad154e855b0e170a31a5eaa81407991177428b44fe111271e5eb992afb7485",
+          "reconstructedRGBA": "d3ad154e855b0e170a31a5eaa81407991177428b44fe111271e5eb992afb7485",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "family": 1,
+      "seed": 902,
+      "needles": false,
+      "woodSegments": 61,
+      "leafCentres": 8190,
+      "woodFlatF32": "e49eb695c2096427786ca653b483fec5392964768a3663d5d04741e0fa6bd244",
+      "leafXYZRadiusF32": "efb70ff30cc8b62c80f7b7c6028f46b7cee35fb871ecde8818db0076a5dfe1a3",
+      "leafSRGB8": "542aad87dba6f07467bdc8c3593fd4a6caa484fa52ecdf364f25dfd0b62298b2",
+      "maxWoodLocalF32Error": 2.9107271259931622e-08,
+      "maxLeafLocalF32Error": 5.9439372090963616e-08,
+      "woodEndsBounds": [
+        [
+          -0.3229259289336808,
+          0.0,
+          -0.3547703793497132
+        ],
+        [
+          0.36019074246484706,
+          0.9645572038667171,
+          0.36154262209071236
+        ]
+      ],
+      "leafCenterBounds": [
+        [
+          -0.43623036932675024,
+          0.44756192537221007,
+          -0.45131115611131534
+        ],
+        [
+          0.4577286322683163,
+          1.0812995746800456,
+          0.4768217005148073
+        ]
+      ],
+      "minmaxWidth": [
+        0.0065,
+        0.027
+      ],
+      "minmaxLeafRadius": [
+        0.0040002252336067655,
+        0.011998499127955621
+      ],
+      "canonical": [
+        {
+          "bake": "side",
+          "elevationDeg": 7,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "3fc5cd1bc0cfc71f21bf54f72d9c907c3b901c5c31030bc3d84a38909b3a4166",
+          "reconstructedRGBA": "3fc5cd1bc0cfc71f21bf54f72d9c907c3b901c5c31030bc3d84a38909b3a4166",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "bake": "top",
+          "elevationDeg": 82,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "8f3854c8c28cb6430e5e7a913281a56b0dd9a2b959c4d06792777ba764e6ed1f",
+          "reconstructedRGBA": "8f3854c8c28cb6430e5e7a913281a56b0dd9a2b959c4d06792777ba764e6ed1f",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "family": 2,
+      "seed": 351,
+      "needles": true,
+      "woodSegments": 98,
+      "leafCentres": 26384,
+      "woodFlatF32": "d33d99ba4cbf9b5f22540142828e4761cf151a2f67ccba594f9f3bcd9295cd1f",
+      "leafXYZRadiusF32": "2d8521e975101ab90bc554aea940b3968d3c74339b2f266ae3b3f2177b70a2a2",
+      "leafSRGB8": "ff7c0472739d9ce40548c4de84555d6f23ad687ef0364ee07f0bf48b65a132f6",
+      "maxWoodLocalF32Error": 2.9529884426615638e-08,
+      "maxLeafLocalF32Error": 2.979945934455941e-08,
+      "woodEndsBounds": [
+        [
+          -0.24069296705951662,
+          0.0,
+          -0.255074289114355
+        ],
+        [
+          0.3051907485736576,
+          0.95,
+          0.2981152864390841
+        ]
+      ],
+      "leafCenterBounds": [
+        [
+          -0.28193725523848134,
+          0.0512293022306263,
+          -0.3009471830733436
+        ],
+        [
+          0.3531052485406478,
+          0.9497166237899946,
+          0.3456978531107729
+        ]
+      ],
+      "minmaxWidth": [
+        0.00281,
+        0.02
+      ],
+      "minmaxLeafRadius": [
+        0.0030003634331291005,
+        0.009999990425413682
+      ],
+      "canonical": [
+        {
+          "bake": "side",
+          "elevationDeg": 7,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "10eda891922cfd499e61fbf3a72cfb2903dca68177ef35f3aa04d3914de0005b",
+          "reconstructedRGBA": "10eda891922cfd499e61fbf3a72cfb2903dca68177ef35f3aa04d3914de0005b",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "bake": "top",
+          "elevationDeg": 82,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "2520ea6d0982c76713eb340057078ffc46895e4165d77b988e7396adb9982a73",
+          "reconstructedRGBA": "2520ea6d0982c76713eb340057078ffc46895e4165d77b988e7396adb9982a73",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "family": 3,
+      "seed": 444,
+      "needles": true,
+      "woodSegments": 98,
+      "leafCentres": 26384,
+      "woodFlatF32": "62f34f8ed559fcadd4b5037e658da9d8f2559b4a38fbf3f0ef2ce00863180d64",
+      "leafXYZRadiusF32": "b79720b28ce24b9310287ac08aea1aa9154228c11e94aee4eb4ac64ae711a136",
+      "leafSRGB8": "260406ba8376b9cf37250724d3e51a07916c3baf3ee364a4602dfe6f0759733c",
+      "maxWoodLocalF32Error": 2.9690718328367893e-08,
+      "maxLeafLocalF32Error": 2.9800097611776266e-08,
+      "woodEndsBounds": [
+        [
+          -0.2404783027887719,
+          0.0,
+          -0.22924788855833583
+        ],
+        [
+          0.2512949236836555,
+          0.95,
+          0.20436830016647614
+        ]
+      ],
+      "leafCenterBounds": [
+        [
+          -0.2837258670673557,
+          0.06145322369653562,
+          -0.26926641966731024
+        ],
+        [
+          0.29657867171699254,
+          0.9466361687143494,
+          0.24662272875002822
+        ]
+      ],
+      "minmaxWidth": [
+        0.00281,
+        0.02
+      ],
+      "minmaxLeafRadius": [
+        0.003000025366130582,
+        0.00999918369991721
+      ],
+      "canonical": [
+        {
+          "bake": "side",
+          "elevationDeg": 7,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "43889da9dc4c6373aeb3b4086c24170218fb2f93921ad012c480027171032889",
+          "reconstructedRGBA": "43889da9dc4c6373aeb3b4086c24170218fb2f93921ad012c480027171032889",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "bake": "top",
+          "elevationDeg": 82,
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "oldRGBA": "47e138144b721307a5e7e99b40f35b4ffb8878ea24964e72266029b5870cf094",
+          "reconstructedRGBA": "47e138144b721307a5e7e99b40f35b4ffb8878ea24964e72266029b5870cf094",
+          "differentRGBA": 0,
+          "differentAlpha": 0,
+          "maxCodes": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "registeredApertures": [
+    {
+      "members": [
+        {
+          "id": 1,
+          "family": 0,
+          "oldTurnUInt32": 3716914151,
+          "spinWords": [
+            1059703474,
+            3208615694
+          ],
+          "H": 10.356890678405762,
+          "W": 9.969618797302246
+        },
+        {
+          "id": 2,
+          "family": 0,
+          "oldTurnUInt32": 1578604174,
+          "spinWords": [
+            3207354621,
+            1060981585
+          ],
+          "H": 11.861767768859863,
+          "W": 11.60490894317627
+        },
+        {
+          "id": 3,
+          "family": 2,
+          "oldTurnUInt32": 697940928,
+          "spinWords": [
+            1057341888,
+            1062881040
+          ],
+          "H": 8.565692901611328,
+          "W": 7.842165470123291
+        },
+        {
+          "id": 4,
+          "family": 3,
+          "oldTurnUInt32": 3131422776,
+          "spinWords": [
+            3188073452,
+            3212692292
+          ],
+          "H": 8.773088455200195,
+          "W": 9.859044075012207
+        },
+        {
+          "id": 5,
+          "family": 1,
+          "oldTurnUInt32": 2889707164,
+          "spinWords": [
+            3203313925,
+            3210902155
+          ],
+          "H": 7.81083869934082,
+          "W": 7.952367305755615
+        },
+        {
+          "id": 6,
+          "family": 0,
+          "oldTurnUInt32": 3913715752,
+          "spinWords": [
+            1062810688,
+            3204939323
+          ],
+          "H": 7.607019424438477,
+          "W": 8.585590362548828
+        }
+      ],
+      "privateLeafPointPrimitives": 85528,
+      "originalWoodSegments": 440,
+      "hexCappedTrianglesIfBuilt": 8800,
+      "maximumFamilies": 4,
+      "rootImageTiles": 6
+    },
+    {
+      "members": [
+        {
+          "id": 1,
+          "family": 1,
+          "oldTurnUInt32": 2026435323,
+          "spinWords": [
+            3212574495,
+            1043620662
+          ],
+          "H": 9.721877098083496,
+          "W": 8.612300872802734
+        },
+        {
+          "id": 2,
+          "family": 2,
+          "oldTurnUInt32": 310694774,
+          "spinWords": [
+            1063649849,
+            1054918861
+          ],
+          "H": 7.875086784362793,
+          "W": 7.661808967590332
+        },
+        {
+          "id": 3,
+          "family": 1,
+          "oldTurnUInt32": 1172283167,
+          "spinWords": [
+            3188923233,
+            1065179190
+          ],
+          "H": 7.454584121704102,
+          "W": 6.93223237991333
+        }
+      ],
+      "privateLeafPointPrimitives": 42764,
+      "originalWoodSegments": 220,
+      "hexCappedTrianglesIfBuilt": 4400,
+      "maximumFamilies": 2,
+      "rootImageTiles": 3
+    }
+  ],
+  "notes": [
+    "Top-origin PNG source first 256 rows are the 7 degree side map; normal TextureLoader/flipY=true maps stock upper GL v half to those rows. No actual runtime change; pixel/upload contract remains externally verified original.",
+    "20 triangles is the proposed constant-width closed hex cylinder bound per authored centerline (12 sides + 4 cap triangles per end), not a measured botanical surface or any existing new draw. Leaf record is one GL point, not two triangles and not a 3D leaf survey."
+  ]
+}

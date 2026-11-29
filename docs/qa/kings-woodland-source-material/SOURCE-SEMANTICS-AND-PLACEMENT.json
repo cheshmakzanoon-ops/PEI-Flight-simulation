@@ -1,0 +1,330 @@
+{
+  "purpose": "Model-only categorical source and geometry feasibility, no new image, observed current art or GPU. Geometric projected branch midpoints are not known visible.",
+  "source": "fcb6e7f7cf28c8fbb5acd4e33a64a3ba2480309f28b94fa6a3650908f113ad54",
+  "fixedPhysicalScreening": {
+    "oldSourceSideTop": "all nonzero original component support, conservative categorical premix",
+    "sourceLANCZOSRadiusAt384": 4.5,
+    "extraSourceTexelChebyshevRadiusAt256": 8,
+    "geometryPlaneDepthBothAtLeastM": 0.15,
+    "relativeShiftBinsPixels": [
+      0.75,
+      1.0
+    ],
+    "anchors": "all source centerline midpoints; fixed global spin and old shader plane UV, no selection from RGBA"
+  },
+  "families": [
+    {
+      "family": 0,
+      "views": [
+        {
+          "side": "side",
+          "literalOriginalWoodAndLeafDraws": [
+            61,
+            8190
+          ],
+          "preencodeReferenceRGBA": "015e0271da3a642655e07d1e28af793a0fd7286f6e08311760df58381d9621ed",
+          "sourceOwner384": "0af435450164a2212a54a4145dc5696d9115c88163d658cb5996c3c5886bbb55",
+          "sourceOwnerNativePossible": "c06fb95fd91b2f33abc71d2db702caad5188c2e9f49653566e5c0b67db40c1db",
+          "sourceSafe8": "71d665a84fa7c0ca78314c21c11495b5c9b67841be3309e9ce1e6638248c4f15",
+          "stockDecodedAlpha": "460245563f15f2db3a6149a685b05552cf5228ae7ed3c2460b6dedfb5fde5bbf",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 3105,
+            "foliage": 15510
+          }
+        },
+        {
+          "side": "top",
+          "literalOriginalWoodAndLeafDraws": [
+            61,
+            8190
+          ],
+          "preencodeReferenceRGBA": "17b99760d7bb243115a1b32fb4fea63b94aba1fd57a32a078008b4c5f197d79c",
+          "sourceOwner384": "7c71496e429cfab22dc6e4812ec96f347dca93f83913b5252f62e4ea7e4c2a6d",
+          "sourceOwnerNativePossible": "60319a53319c5bdad783c32dbe5b6d95a9bdbca36b5b3a80a6350e11e34e00ab",
+          "sourceSafe8": "d8cdc943d35e8786b230f5a175e78f126bfe87b0f6ec6d97e955828cd75202f2",
+          "stockDecodedAlpha": "17c21ea9042240007a221182b8d651c3bfef105d7c0287f7a3fef2f9b1234ad5",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 26,
+            "foliage": 26649
+          }
+        }
+      ],
+      "jointEightNativeTexels": {
+        "wood": 275,
+        "foliage": 14674,
+        "mixed": 21402
+      },
+      "jointSHA256": "97b62db7713711ecadf2d4c21572aa8da9fbcb13720de6e3460594cc4dd936a5"
+    },
+    {
+      "family": 1,
+      "views": [
+        {
+          "side": "side",
+          "literalOriginalWoodAndLeafDraws": [
+            61,
+            8190
+          ],
+          "preencodeReferenceRGBA": "c860404d9ac1787b54698dbd6e36eaa7ecd55c0cc8cf9c1f3143b51e2bb6eb74",
+          "sourceOwner384": "64230c988a2d1612db1afcf31747c44db10ddfd6548d33d571522e586df26e6d",
+          "sourceOwnerNativePossible": "82449358dffd95b850c50c4488921e71fa81f848b3e9c7449fb3c7395e74f718",
+          "sourceSafe8": "c8f3f4c6e5a2be522c7d302c1d6e5a5fee361cf56b90f9929b564b039491df55",
+          "stockDecodedAlpha": "1d899ddcc1a0d4f8c8d5f020b1c663985edc19ee9b13a620e800438932fa1dbb",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 2498,
+            "foliage": 17419
+          }
+        },
+        {
+          "side": "top",
+          "literalOriginalWoodAndLeafDraws": [
+            61,
+            8190
+          ],
+          "preencodeReferenceRGBA": "4eb28c644ba9cdacd6c57061157dff39a009ed27ee24d1af8b3a2a5de6a4ea30",
+          "sourceOwner384": "dfa53787d925d379d2188b47af9b09c70aed298cc352ce5e877d38fd20c51727",
+          "sourceOwnerNativePossible": "b710282bebd1b629dfa84692cb4d3f67ca5e635d9c4e4b17460a7a45c562e77c",
+          "sourceSafe8": "ef19c33d29fd9b361116008c57836e64b66b559acd709d790baf2b3c4ea08d60",
+          "stockDecodedAlpha": "3a5090dc5a13b64d4cc2eb096c5074b4a5a4786d9be004751c5d37f9c53d93e2",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 318,
+            "foliage": 27284
+          }
+        }
+      ],
+      "jointEightNativeTexels": {
+        "wood": 136,
+        "foliage": 16514,
+        "mixed": 21233
+      },
+      "jointSHA256": "c6bc480fc427f843a3e1da36b54f9e891ef6db03dfeb1729c8681d789e73ee07"
+    },
+    {
+      "family": 2,
+      "views": [
+        {
+          "side": "side",
+          "literalOriginalWoodAndLeafDraws": [
+            98,
+            26384
+          ],
+          "preencodeReferenceRGBA": "887b8bbbfa1684f1d84fbf6a1f20a8a695b9592fe347f5b2fcac667ce29947eb",
+          "sourceOwner384": "eb0d869371cedde2177a93ebb5db9c9cfefc59448429d4a9ec0d017bc8e0b8e1",
+          "sourceOwnerNativePossible": "9efebb66b12180e377e32a65701b206154988de00b5f8a11702d0a789c581914",
+          "sourceSafe8": "f3bf7d68b5b9949b1c2f8618eec807cd45b1bd2a06b849445bb686767211c9be",
+          "stockDecodedAlpha": "2278971b6461bc1d7317318b0e340f83f6dcd939579319147e910fd45fb0c9fc",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 82,
+            "foliage": 20719
+          }
+        },
+        {
+          "side": "top",
+          "literalOriginalWoodAndLeafDraws": [
+            98,
+            26384
+          ],
+          "preencodeReferenceRGBA": "575e9943bfffca5ed540e730b72dd52349dce6b59e9bf07ee03546af158c70e1",
+          "sourceOwner384": "b04e0f2ea5fef9bb57da18765cace72923bcd774324b4c45fa6f54457b04e9f6",
+          "sourceOwnerNativePossible": "b3e7220ae425ffbb8761ee2dd4e1e3e7fa530434dd6325ef1ecc0da799aafc66",
+          "sourceSafe8": "ae0b45120208d2e436eeffc137780ecd74678d04e250ffa10ac8b7ed6f3e1566",
+          "stockDecodedAlpha": "9e6b355581799130b75d6f96288a1cfc628e0f9da6829dbd06f0bc0ee7cfa4c9",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 0,
+            "foliage": 14773
+          }
+        }
+      ],
+      "jointEightNativeTexels": {
+        "wood": 14,
+        "foliage": 9825,
+        "mixed": 15502
+      },
+      "jointSHA256": "1b1afee0c7a036b7be31ee7d1771bbf298f2bf08fbfbdd7a9a0b57eb8158758b"
+    },
+    {
+      "family": 3,
+      "views": [
+        {
+          "side": "side",
+          "literalOriginalWoodAndLeafDraws": [
+            98,
+            26384
+          ],
+          "preencodeReferenceRGBA": "2fe425b2b66c1ce256f035bfdb055f327953555d7d95f2e4150054a43f3e42e4",
+          "sourceOwner384": "2a92fea89a01ac06c8cdb54b1937fe8a80ea5da50961a6e157a2fb8cdc73936e",
+          "sourceOwnerNativePossible": "68326794ea39d4ec007661ee7427ad0df65125e94650a4fb1135f86779a101e4",
+          "sourceSafe8": "5d750a8a4529a78e262d84c9e769c82da511fd5157b9bcf1da95ef1d2c912f43",
+          "stockDecodedAlpha": "bf8537593d7ad1e4a77343069574418c4481a6278495a7ca0d5172cb700b30d4",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 112,
+            "foliage": 18032
+          }
+        },
+        {
+          "side": "top",
+          "literalOriginalWoodAndLeafDraws": [
+            98,
+            26384
+          ],
+          "preencodeReferenceRGBA": "deade0a6c69c933d527ea2adb26d4bf0beb408e513dba730348b8d717209fa76",
+          "sourceOwner384": "65b1272bd5a1f81cd7eaaf2f31f0e99720eb3106ed0b197968b6d17ff7e49c8e",
+          "sourceOwnerNativePossible": "827e8de2acf71b81d389b6176890f3cab821af5cf2c6894d52eebe8ce0d2406f",
+          "sourceSafe8": "6e03b6bf566ce5794d1cbdbee4664ed0a2853a9d3207077b36618bb28c8e48f9",
+          "stockDecodedAlpha": "a9cc3f0b940cc71ba4cb88ed82d17876f8fe6a8549db32b47152a47442ed66f9",
+          "visiblePureRoleCellsBeforeReserve": {
+            "wood": 0,
+            "foliage": 11274
+          }
+        }
+      ],
+      "jointEightNativeTexels": {
+        "wood": 13,
+        "foliage": 10456,
+        "mixed": 10399
+      },
+      "jointSHA256": "27949986991e4f796362c4df644e49d7041a2a418398bc27f48724718538bf3d"
+    }
+  ],
+  "realPoseGeometry": [
+    [
+      {
+        "id": 1,
+        "family": 0,
+        "topMix": [
+          0.1893419120268167,
+          0.2319244943970248
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 23,
+        "relativeShiftAtLeast075": 22,
+        "relativeShiftAtLeast1": 20,
+        "largestEligiblePx": 2.796120886106396,
+        "medianEligiblePx": 1.5665907042628229,
+        "largestFrontReserveM": 2.942886641803412
+      },
+      {
+        "id": 2,
+        "family": 0,
+        "topMix": [
+          0.11781279131321902,
+          0.1498532879115201
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 34,
+        "relativeShiftAtLeast075": 29,
+        "relativeShiftAtLeast1": 24,
+        "largestEligiblePx": 1.9755359006476247,
+        "medianEligiblePx": 1.1968898925872695,
+        "largestFrontReserveM": 3.380704861486123
+      },
+      {
+        "id": 3,
+        "family": 2,
+        "topMix": [
+          0.21433158615891137,
+          0.2632559951092882
+        ],
+        "totalSegments": 98,
+        "frontInsideBoth": 43,
+        "relativeShiftAtLeast075": 43,
+        "relativeShiftAtLeast1": 40,
+        "largestEligiblePx": 1.7385523937670149,
+        "medianEligiblePx": 1.1672687220534033,
+        "largestFrontReserveM": 1.2697698677101101
+      },
+      {
+        "id": 4,
+        "family": 3,
+        "topMix": [
+          0.2404530882157645,
+          0.30431646915922134
+        ],
+        "totalSegments": 98,
+        "frontInsideBoth": 42,
+        "relativeShiftAtLeast075": 42,
+        "relativeShiftAtLeast1": 42,
+        "largestEligiblePx": 1.8822444658640216,
+        "medianEligiblePx": 1.57889319014088,
+        "largestFrontReserveM": 1.3739054160208326
+      },
+      {
+        "id": 5,
+        "family": 1,
+        "topMix": [
+          0.12302116553202357,
+          0.15377701474617883
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 30,
+        "relativeShiftAtLeast075": 26,
+        "relativeShiftAtLeast1": 17,
+        "largestEligiblePx": 1.9047269527288877,
+        "medianEligiblePx": 1.0901818679433473,
+        "largestFrontReserveM": 2.570891470324071
+      },
+      {
+        "id": 6,
+        "family": 0,
+        "topMix": [
+          0.26625068168907645,
+          0.3316282269159418
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 23,
+        "relativeShiftAtLeast075": 23,
+        "relativeShiftAtLeast1": 23,
+        "largestEligiblePx": 2.267774358001784,
+        "medianEligiblePx": 1.5322046406069163,
+        "largestFrontReserveM": 2.439221329302015
+      }
+    ],
+    [
+      {
+        "id": 1,
+        "family": 1,
+        "topMix": [
+          0.2860736347970673,
+          0.3561885799483754
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 21,
+        "relativeShiftAtLeast075": 21,
+        "relativeShiftAtLeast1": 21,
+        "largestEligiblePx": 3.0088951517072795,
+        "medianEligiblePx": 2.194377738412533,
+        "largestFrontReserveM": 2.285889800689823
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "topMix": [
+          0.23082052807914086,
+          0.2833064691213382
+        ],
+        "totalSegments": 98,
+        "frontInsideBoth": 43,
+        "relativeShiftAtLeast075": 43,
+        "relativeShiftAtLeast1": 33,
+        "largestEligiblePx": 1.311061269922241,
+        "medianEligiblePx": 1.111419628606554,
+        "largestFrontReserveM": 1.184115178169094
+      },
+      {
+        "id": 3,
+        "family": 1,
+        "topMix": [
+          0.18411975320882099,
+          0.22631243065879383
+        ],
+        "totalSegments": 61,
+        "frontInsideBoth": 20,
+        "relativeShiftAtLeast075": 14,
+        "relativeShiftAtLeast1": 9,
+        "largestEligiblePx": 1.7473702303898322,
+        "medianEligiblePx": 0.9477499508180498,
+        "largestFrontReserveM": 2.0922441847480115
+      }
+    ]
+  ]
+}
