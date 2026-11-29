@@ -1,0 +1,10 @@
+# Reproduce the Queens original-only flight
+
+Work in a fresh **detached copy**, never the player checkout. The observer changes the order of operations only for this diagnostic. It is not a playable preview or a benchmark.
+
+1. Point `qa` at this folder by absolute path. Check out player commit `4e4985b0d449499001877f34cd62e869b66130b6` in a separate worktree. In it, install the lockfile dependencies with Node 24.
+2. Copy `PROSPECTIVE.md`, `capture.py`, `serve-local.py` and `build.mjs` into that worktree's root. Copy both `queens-trough-*.ts` files from this folder to `src/render/`. Run `git apply --unidiff-zero "$qa/stock-observer.patch"` and `sha256sum -c "$qa/FROZEN.sha256"`. The zero-context patch is valid only on this pinned original commit; the checksum locks the full result.
+3. Run the TypeScript check, then `node build.mjs`. Check the `FIXTURE-BUILD.sha256` manifest before recording. Set `PEI_CHROME` to the local headless shell binary, then run `python3 -B serve-local.py --port 4884` and `python3 -B capture.py 4884 ./fresh-raw` from separate terminals. The capture machine used Chrome for Testing headless 158.0.8127.36, NumPy, Pillow and Playwright. Different browser/driver or ordinary scheduling can move the first valid moment slightly, but must still meet every frozen window and threshold. A failed run stays failed.
+4. Rebuild the archived stock terrain arrays from the untouched current analysis checkout using the [source replay](../replay.py). From the checkout run `node --experimental-transform-types tools/art/queens-south-trough/register-world-rims.mjs . > rim.json`; this reads existing published terrain only. Use Python with GDAL, NumPy and Pillow to run `replay-native-old.py RAW REPLAY_OUTPUT/intact NEW_REPORT.json --rim rim.json`. The raw native dimensions, proof, observation times and hashes are not taken from the downsized illustration.
+
+A new run must never adjust the start, receiver, masks, windows, viewport or filenames to borrow a previous success. No source raster download is required for this original-only route.

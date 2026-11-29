@@ -1,0 +1,14 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -0,0 +1 @@
++import {observeQueensTroughOld} from './render/queens-trough-witness.ts';
+@@ -1354,0 +1356 @@
++ let queensOldNeutral=false;
+@@ -1365 +1367,4 @@
+-    else renderer.render(scene,camera);
++    else{
++     const standard=()=>renderer.render(scene,camera);
++     if(!observeQueensTroughOld(renderer,scene,camera,world,SITES[activeSite].id,ui.mode,view,f,queensOldNeutral,standard))standard();
++    }
+@@ -1392,0 +1398 @@
++  queensOldNeutral=u.pitch===0&&u.roll===0&&u.yaw===0&&u.power===0&&!u.brake;
