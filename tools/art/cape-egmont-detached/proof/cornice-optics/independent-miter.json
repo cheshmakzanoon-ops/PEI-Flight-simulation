@@ -1,0 +1,53 @@
+{
+  "schema": "independent-cape-egmont-closed-cornice-typed-cpu-1",
+  "source": "afc97e8e743041775e701f5fa4315dd9ddc3f25a8816c54d6d467c6e283c3d47",
+  "exactFactory": "14853a50fc39c8fd7cdc6211ba14bf01290ad09a849ca459217738122f4faa84",
+  "unchangedOriginalTypedPeers": true,
+  "oldBounds": [
+    [
+      -3.4660000801086426,
+      3.508776903152466
+    ],
+    [
+      -0.02800000086426735,
+      13.466401100158691
+    ],
+    [
+      -3.4660000801086426,
+      3.4660000801086426
+    ]
+  ],
+  "oldProfileSections": [
+    9.357000350952148,
+    9.63700008392334,
+    9.746999740600586,
+    9.866999626159668
+  ],
+  "oldProfileRadii": [
+    2,
+    2.3299999237060547,
+    2.5299999713897705,
+    2.5799999237060547
+  ],
+  "newYStations": 16,
+  "exteriorNew": {
+    "triangles": 128,
+    "profile": 120,
+    "annularReturn": 8,
+    "addedToWhole": 104,
+    "oldClosedOpposedEdges": 8,
+    "greatestForwardDeviationMetres": 0,
+    "greatestInboardCoveMetres": 0.09732147029470006,
+    "annularDepthMetres": 0.023029804229736328,
+    "smallestSlopedTriangleArea": 0.05141911824218657,
+    "position": "494f5da4e64e789fe778ae3642e2b73cfdedd887c1f56db62f2fa896117b5706",
+    "normal": "cf68fb5da4b57767aae36f7eee74af64ffe754990e3923d7dee03411ff42ee1a",
+    "color": "33bbe1a377e6748c0c5de525314d74a69bb31443db6ed6c4bc35f3a420064693"
+  },
+  "guard": {
+    "interpretedArtOnly": true,
+    "sameSurveyAndPlacementHold": true,
+    "oneMeshAndOneOpaqueDrawPossible": true,
+    "noClaim": "New untextured wood paint/normals differ as well as contour; no measured construction, N112 elevation, world placement, or whole in-game PBR pixel identity."
+  }
+}

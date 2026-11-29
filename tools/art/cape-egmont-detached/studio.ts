@@ -1,5 +1,6 @@
 import * as T from 'three';
 import {egmontTower} from './tower.ts';
+import {egmontMoldedStudy} from './molded-cornice.ts';
 const scene=new T.Scene(),r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 r.setSize(innerWidth,innerHeight);r.shadowMap.enabled=true;r.toneMapping=T.ACESFilmicToneMapping;r.outputColorSpace=T.SRGBColorSpace;
 scene.background=new T.Color(0xcbdce0);
@@ -13,9 +14,11 @@ horizon.add(new T.Mesh(new T.SphereGeometry(20,32,12),new T.ShaderMaterial({side
 })));
 const pm=new T.PMREMGenerator(r);scene.environment=pm.fromScene(horizon,.02).texture;scene.environmentIntensity=.63;pm.dispose();
 const pad=new T.Mesh(new T.PlaneGeometry(110,110),new T.MeshStandardMaterial({color:0x8f9982,roughness:1}));pad.rotation.x=-Math.PI/2;pad.receiveShadow=true;pad.position.y=-.023;scene.add(pad);
-const art=egmontTower();art.traverse(o=>{if(o instanceof T.Mesh){o.castShadow=!(o.material instanceof T.MeshPhysicalMaterial&&o.material.transmission>0);o.receiveShadow=true;}});scene.add(art);
-const q=new URLSearchParams(location.search),c=new T.PerspectiveCamera(31,innerWidth/innerHeight,.1,150);
-if(q.has('deck')){c.position.set(13,11.1,9);c.lookAt(0,10.9,0);}
+const q=new URLSearchParams(location.search);
+const art=q.has('cornice')?egmontMoldedStudy():egmontTower();art.traverse(o=>{if(o instanceof T.Mesh){o.castShadow=!(o.material instanceof T.MeshPhysicalMaterial&&o.material.transmission>0);o.receiveShadow=true;}});scene.add(art);
+const c=new T.PerspectiveCamera(31,innerWidth/innerHeight,.1,150);
+if(q.has('joinery')){c.position.set(10,10.35,8);c.lookAt(0,9.65,0);}
+else if(q.has('deck')){c.position.set(13,11.1,9);c.lookAt(0,10.9,0);}
 else if(q.has('weather')){c.position.set(11,3.8,6);c.lookAt(2,3.65,0);}
 else {c.position.set(29,8.65,18);c.lookAt(0,6.73,0);}
 document.body.append(r.domElement);r.render(scene,c);

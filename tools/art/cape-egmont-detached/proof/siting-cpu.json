@@ -1,0 +1,291 @@
+{
+  "scope": "Mapped identity matches signed AEB roof envelope only. No certified footprint, yaw, seat, native frame, high resolution geography or current site conditions.",
+  "authority": {
+    "ccg": "https://notmar.gc.ca/publications/list-lights/atl/atl942-en",
+    "wgs84PublishedPoint": [
+      -64.134,
+      46.40183333333333
+    ],
+    "wireSHA": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab",
+    "indexSHA": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "archive": {
+      "id": "q0230",
+      "offset": 188124,
+      "bounds": [
+        -64.138943,
+        46.385631,
+        -63.995042,
+        46.447497
+      ],
+      "count": 741,
+      "bytes": 33089,
+      "sha256": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab"
+    },
+    "recordSHA": "bda6423db2b71a04d46bc4caa685b0c58c1076f138ccd3e4173d2b0dc82818d0",
+    "originalTerrainSHA": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "originalDecodedCoverSHA": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "artSHA": "14853a50fc39c8fd7cdc6211ba14bf01290ad09a849ca459217738122f4faa84"
+  },
+  "site": {
+    "terrainTile": [
+      4,
+      13
+    ],
+    "roofRingVertices": 7,
+    "oldShape": {
+      "area": 25.808097966562393,
+      "centre": [
+        -71697.08965657344,
+        10910.356149653582
+      ],
+      "distance": -0.7953310561476729
+    },
+    "otherNearbyBuilding": {
+      "area": 55.72057521271461,
+      "centre": [
+        -71677.18299058481,
+        10872.706917121017
+      ],
+      "distance": 40.317452570149726
+    },
+    "approximateMappedEdges": [
+      {
+        "metres": 1.2607343507881512,
+        "bearingFromNorthDegrees": 14.096090161379607
+      },
+      {
+        "metres": 2.3135845099788184,
+        "bearingFromNorthDegrees": 95.51430386637662
+      },
+      {
+        "metres": 4.784139284716208,
+        "bearingFromNorthDegrees": 158.34356486368836
+      },
+      {
+        "metres": 2.653610144678301,
+        "bearingFromNorthDegrees": 234.09329497375805
+      },
+      {
+        "metres": 2.313584509964159,
+        "bearingFromNorthDegrees": 264.4856961336336
+      },
+      {
+        "metres": 4.34354271114161,
+        "bearingFromNorthDegrees": 337.1200380743868
+      },
+      {
+        "metres": 2.1476269235130068,
+        "bearingFromNorthDegrees": 55.29442197155521
+      }
+    ],
+    "stockLodNote": "Atlas 47m cover plus terrain only, not attached fine receiver.",
+    "detachedOuterBodyBase": {
+      "size": 6.8972,
+      "area": 47.57136783999999
+    },
+    "ownCentreStockGroundHeight": 5.726631135386966,
+    "simulated7p1mSeatSamples": {
+      "n": 1089,
+      "cover": [
+        30.584877720033774,
+        37.9800610753025
+      ],
+      "height": [
+        5.54721115318279,
+        5.928389485211037
+      ]
+    },
+    "realSeatAndBearingQualified": false,
+    "nearestListedStockSites": [
+      [
+        "miscouche-woodlot-pass",
+        18065.775103567838
+      ],
+      [
+        "prince-meadow-low",
+        20633.35434803228
+      ],
+      [
+        "prince-fields",
+        20950.899246593042
+      ],
+      [
+        "cysu",
+        22594.132974315235
+      ],
+      [
+        "summerside",
+        25494.948437674677
+      ]
+    ]
+  },
+  "originalMesh": {
+    "nonIndexed": true,
+    "vertices": 42441,
+    "span": [
+      17226,
+      17283
+    ],
+    "originalRoleVerts": {
+      "roof": 15,
+      "wall": 42
+    },
+    "origin": [
+      -66552.59256515981,
+      0,
+      9274.83618408955
+    ],
+    "bounds": [
+      [
+        -71700.17703781606,
+        4.891485214233398,
+        10907.0144067458
+      ],
+      [
+        -71694.03592453481,
+        19.411592483520508,
+        10913.4616723708
+      ]
+    ],
+    "attrs": {
+      "position": {
+        "whole": "937aedba1d5100e5b57ec8bac897b8e171fc7d75a7f577f595134f138975848d",
+        "local": "530d38d96f4f36d5ce234322c36ac3941d1240a81b3521c009b9742682afdb4c"
+      },
+      "uv": {
+        "whole": "0c5ccb0d19bacc32e13b4ee23e9121e69ec23b29c646481be2dc7bae787bdb90",
+        "local": "13bd747edf1c6af5ab7ec337be0631cd3006e12e538e08b268de1afe95bc6e4c"
+      },
+      "color": {
+        "whole": "f467ac703b2baeea7d3acff07bc9383bbb2fdaaacce635b316c461c852072b2a",
+        "local": "827093de5c9ed9fbfcd70f0377da889b44b85d37dabc0bbcf8f143e85d2a1d4b"
+      },
+      "topFlag": {
+        "whole": "69df1ab01ae53d52165d4c488b1a436a5cd83306c16e37b260a6043ef6c2a6b2",
+        "local": "9afcf00825cc0f2530eca268c606e3cf5c7b5cf8a6be1bb72493f8cd4423f187"
+      },
+      "facadeStyle": {
+        "whole": "2afc74801d4e23e6e2ef1b1e8182ea659e5af88ce1b4da0314646276396ddf07",
+        "local": "65a16cb7861335d5ace3c60718b5052e44660726da4cd13bb745381b235a1785"
+      },
+      "normal": {
+        "whole": "a726bcb2444d295295e2c2a8fbe7f6bd8125859c371bd72f538baa06067c81fe",
+        "local": "677ded305df09296a7f4029babb3f258efa55f6b2830494512f79a2b56aa4abc"
+      }
+    }
+  },
+  "oldCorniceAuthoredScope": {
+    "wholePosVertices": 159,
+    "tailVertices": 72,
+    "tailPositionSHA": "3c0436246c2b065a9cb3f856206fdcbbfd61e844fd13d7bb5d6e49ef71aac8ac",
+    "box": [
+      [
+        -2.5799999237060547,
+        9.357000350952148,
+        -2.5799999237060547
+      ],
+      [
+        2.5799999237060547,
+        9.866999626159668,
+        2.5799999237060547
+      ]
+    ]
+  },
+  "route": {
+    "status": "Prospective nonproduction sim course. CPU forecast only; no true raster, coverage or collision clearance claim.",
+    "exactSpawn": {
+      "id": "cape-egmont-cpu-route-prospect",
+      "name": "Cape Egmont detached survey pass",
+      "region": "Prince County",
+      "lon": -64.14312980659052,
+      "lat": 46.40222876763494,
+      "heading": 90,
+      "height": 64,
+      "note": "Game-only route forecast; not installed."
+    },
+    "worldOrigin": [
+      -72397.08965657395,
+      10868.356149653368
+    ],
+    "fullyUnmodifiedOwnerSpan": [
+      17226,
+      17283
+    ],
+    "ordinaryNeutralFrameThresholds": [
+      420,
+      535,
+      820
+    ],
+    "toleranceForwardM": 6.5,
+    "firstCrossings": [
+      {
+        "window": 420,
+        "at": 420.1223542518497,
+        "time": 7.788888888888864,
+        "plane": [
+          -71976.9761470788,
+          66.71214771418533,
+          10871.082260764184
+        ],
+        "camera": [
+          -72001.18944403909,
+          70.86045144575664,
+          10871.034180005425
+        ],
+        "stockSpanFullBoxInFrustum": true,
+        "stockVertsInClip": 57,
+        "stockBoxScreenOfInsideVertices": [
+          621.4366203005599,
+          393.1538889589904,
+          636.806082693236,
+          428.3691953198127
+        ],
+        "oldMToTower": 306.6315346367063
+      },
+      {
+        "window": 535,
+        "at": 535.2645008664222,
+        "time": 9.92222222222219,
+        "plane": [
+          -71861.83642145782,
+          67.51799828940622,
+          10871.82892743077
+        ],
+        "camera": [
+          -71886.05144050515,
+          71.66596374263716,
+          10871.78084667201
+        ],
+        "stockSpanFullBoxInFrustum": true,
+        "stockVertsInClip": 57,
+        "stockBoxScreenOfInsideVertices": [
+          666.4945332206506,
+          464.0976695783374,
+          691.999462625672,
+          522.0152900643391
+        ],
+        "oldMToTower": 192.8590412367882
+      },
+      {
+        "window": 820,
+        "at": 820.2212986070382,
+        "time": 15.19999999999995,
+        "plane": [
+          -71576.88561105319,
+          69.53091176393507,
+          10873.676149652792
+        ],
+        "camera": [
+          -71601.10400872001,
+          73.67823813019079,
+          10873.628068894033
+        ],
+        "stockSpanFullBoxInFrustum": false,
+        "stockVertsInClip": 0,
+        "stockBoxScreenOfInsideVertices": null,
+        "oldMToTower": 102.77254745370253
+      }
+    ],
+    "planeClearanceInCoarseCpuFlightM": 61.28307291215599
+  }
+}

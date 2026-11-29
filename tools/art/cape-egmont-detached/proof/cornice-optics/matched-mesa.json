@@ -1,0 +1,198 @@
+{
+  "scope": "Opaque-role static Mesa only. Actual locked factory geometry, textures and r187 Standard GLSL (no PMREM, shadows or glass transmission). Original camera scales, not a WebGL studio reproduction.",
+  "size": [
+    900,
+    750
+  ],
+  "three": "187",
+  "driver": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "samples": 4,
+  "depthBits": 24,
+  "sourceManifestSHA": "e03c3d41e9c2a1df78ad6d5f78b6bd9f5cd35da2436b8d248b6234ec4dd262be",
+  "views": {
+    "exterior": {
+      "affected": 5903,
+      "strongRGBGT2": 5663,
+      "oldVisibleMSAAPixels": 5911,
+      "newVisibleMSAAPixels": 5828,
+      "oldPure": 5491,
+      "newPure": 5409,
+      "oldMarkerOutsideProjected": 0,
+      "newMarkerOutsideProjected": 0,
+      "rgbOutsideVisibleRole": 0,
+      "rgbOutsideProjection": 0,
+      "alphaChanged": 0,
+      "oldFullVersusSplitExact": true,
+      "oldRestoreExact": true,
+      "newRepeatExact": true,
+      "crop1to1": [
+        300,
+        232,
+        607,
+        285
+      ],
+      "omittedGlassProjectedPixelsInCrop": 0,
+      "raw": {
+        "old": {
+          "png": "a777b3e90e0871c717ebc1db56110b9f45a2507aae081a14b70d86c27169e53e",
+          "decoded": "922f2c330b201e1cca836168f65dd1ce6a188b799fcedd5636fa3b5acc077c1d"
+        },
+        "split": {
+          "png": "a777b3e90e0871c717ebc1db56110b9f45a2507aae081a14b70d86c27169e53e",
+          "decoded": "922f2c330b201e1cca836168f65dd1ce6a188b799fcedd5636fa3b5acc077c1d"
+        },
+        "coat": {
+          "png": "a0d3314960cc924b418a29ad93d9b3b577cb3082c15fe67b480fc4f028dc8df8",
+          "decoded": "197bee4aac9db3f0ba7c278c0eb3fdbc8632f9406cfb12e36b3b4564777fddd5"
+        },
+        "repeat": {
+          "png": "a0d3314960cc924b418a29ad93d9b3b577cb3082c15fe67b480fc4f028dc8df8",
+          "decoded": "197bee4aac9db3f0ba7c278c0eb3fdbc8632f9406cfb12e36b3b4564777fddd5"
+        },
+        "restore": {
+          "png": "a777b3e90e0871c717ebc1db56110b9f45a2507aae081a14b70d86c27169e53e",
+          "decoded": "922f2c330b201e1cca836168f65dd1ce6a188b799fcedd5636fa3b5acc077c1d"
+        },
+        "old-high": {
+          "png": "e634a4ab7c81a9122d82bfa87af1e215bcfc353633df2d93a5ff0ff3e2bbd4ef",
+          "decoded": "9200d7b2b5304fa4975e2b98c01bf913a9673093b6441609fe4c566abf1f9fc9"
+        },
+        "old-low": {
+          "png": "bf1628bcce24a5176057390441b083d296af531563a06bd3a46ef861cf74477b",
+          "decoded": "55cf2674a40b73e78a52585e8273ab0325b61c27fa5690fc3ba3a9c48e015c0f"
+        },
+        "coat-high": {
+          "png": "c143953f8b6161cf4c83a9d0392e376ad8ec1c2578301180957dcd61f3ee9db9",
+          "decoded": "082d4ed17b39b62871c8159fca0bd5321ae0baa5b0d1c531d7131f415b864b7f"
+        },
+        "coat-low": {
+          "png": "267b8c8403e29d0d7e3a6efecbb2675bc1e50aba4410d6cde1a61954c7097ed2",
+          "decoded": "5b53cebd54e3feb8c48212492bc0dd77f033b41f334db0fdf4ecf918383aaad4"
+        }
+      }
+    },
+    "deck": {
+      "affected": 22615,
+      "strongRGBGT2": 21762,
+      "oldVisibleMSAAPixels": 22463,
+      "newVisibleMSAAPixels": 22275,
+      "oldPure": 21532,
+      "newPure": 21327,
+      "oldMarkerOutsideProjected": 0,
+      "newMarkerOutsideProjected": 0,
+      "rgbOutsideVisibleRole": 0,
+      "rgbOutsideProjection": 0,
+      "alphaChanged": 0,
+      "oldFullVersusSplitExact": true,
+      "oldRestoreExact": true,
+      "newRepeatExact": true,
+      "crop1to1": [
+        143,
+        431,
+        782,
+        551
+      ],
+      "omittedGlassProjectedPixelsInCrop": 0,
+      "raw": {
+        "old": {
+          "png": "9a3019bdfc458614682eabc75b0fa3e28c65d8d44d2c4196adfa0cfb529db93b",
+          "decoded": "d8867312299ecb1723dd7d84f907b09c6f96b525eef56d158768a60e45d34f2d"
+        },
+        "split": {
+          "png": "9a3019bdfc458614682eabc75b0fa3e28c65d8d44d2c4196adfa0cfb529db93b",
+          "decoded": "d8867312299ecb1723dd7d84f907b09c6f96b525eef56d158768a60e45d34f2d"
+        },
+        "coat": {
+          "png": "255ba2044c324103afb7c87fdafbaa53e97737f3dd607751db091fb3a0c0a5b8",
+          "decoded": "1704346bb65e684d83b45774e9e743a4b68d4421b4022590afb7d67929bdf7f7"
+        },
+        "repeat": {
+          "png": "255ba2044c324103afb7c87fdafbaa53e97737f3dd607751db091fb3a0c0a5b8",
+          "decoded": "1704346bb65e684d83b45774e9e743a4b68d4421b4022590afb7d67929bdf7f7"
+        },
+        "restore": {
+          "png": "9a3019bdfc458614682eabc75b0fa3e28c65d8d44d2c4196adfa0cfb529db93b",
+          "decoded": "d8867312299ecb1723dd7d84f907b09c6f96b525eef56d158768a60e45d34f2d"
+        },
+        "old-high": {
+          "png": "2d62145a4c084d59983febe2343968c8efa864102a51644ae09858fe48226fb0",
+          "decoded": "3594e0ff11523bce94ff45728e5c7d3afc1879fd0806246c5a664d147397cbfe"
+        },
+        "old-low": {
+          "png": "3a515fb7986b517de108974bd74c7c29f2b71dfebf10f7b3a90f7aaa89e3176c",
+          "decoded": "476114560b9765b93b7c6208116df14b64b7b0410276459d88ac6105420888c8"
+        },
+        "coat-high": {
+          "png": "ab4d6ef741a9a692a47a578fd16f4527c617b33d5fa330aa92b2c41770c56ef2",
+          "decoded": "c14844eead8c1d81beb6caa595f61a26c304fcc72bbf81d06a754bae311c8b33"
+        },
+        "coat-low": {
+          "png": "6b19b1b5514833417ff525d20cb14ec1119ae6e5c8b1d574a9ae381c2cb965a4",
+          "decoded": "3241ded48bedd21c4752fa2311d286b2464f93b123c36f5c84d4903043c1d2e4"
+        }
+      }
+    },
+    "joinery": {
+      "affected": 38603,
+      "strongRGBGT2": 37032,
+      "oldVisibleMSAAPixels": 38429,
+      "newVisibleMSAAPixels": 38060,
+      "oldPure": 37279,
+      "newPure": 36894,
+      "oldMarkerOutsideProjected": 0,
+      "newMarkerOutsideProjected": 0,
+      "rgbOutsideVisibleRole": 0,
+      "rgbOutsideProjection": 0,
+      "alphaChanged": 0,
+      "oldFullVersusSplitExact": true,
+      "oldRestoreExact": true,
+      "newRepeatExact": true,
+      "crop1to1": [
+        66,
+        328,
+        858,
+        448
+      ],
+      "omittedGlassProjectedPixelsInCrop": 0,
+      "raw": {
+        "old": {
+          "png": "8847a10560a6898d5c61f038f480c0cd6742b62471a693d85086b0f95544a34a",
+          "decoded": "32e3c09b3f5edd3b8c84b6fab1a0a80ca947a8e7e09b2f5273d988b55ec8e86d"
+        },
+        "split": {
+          "png": "8847a10560a6898d5c61f038f480c0cd6742b62471a693d85086b0f95544a34a",
+          "decoded": "32e3c09b3f5edd3b8c84b6fab1a0a80ca947a8e7e09b2f5273d988b55ec8e86d"
+        },
+        "coat": {
+          "png": "56aa2f0daf85c1a2909660d7607a0ea042f388d93cc5c63bd0d19c5e0abb864e",
+          "decoded": "bfd5ad94c546614a8f36fe3ab27752e389e3b1623c7a22f72f8386ed03834b16"
+        },
+        "repeat": {
+          "png": "56aa2f0daf85c1a2909660d7607a0ea042f388d93cc5c63bd0d19c5e0abb864e",
+          "decoded": "bfd5ad94c546614a8f36fe3ab27752e389e3b1623c7a22f72f8386ed03834b16"
+        },
+        "restore": {
+          "png": "8847a10560a6898d5c61f038f480c0cd6742b62471a693d85086b0f95544a34a",
+          "decoded": "32e3c09b3f5edd3b8c84b6fab1a0a80ca947a8e7e09b2f5273d988b55ec8e86d"
+        },
+        "old-high": {
+          "png": "cdb3a7fdeebd7d40b162445a55e595e30dd67dd14f22222dd20b78f26d95b41a",
+          "decoded": "96c6e0d34a5c9fc901f631dea613ae46135759c88fbe57d6d8d6a8bd6a91d33f"
+        },
+        "old-low": {
+          "png": "05a887c93cfc9d24bffc8c0854d77776fb4a72b4c626ad6022ebb17022013da9",
+          "decoded": "7afe17b9da1462405dcb9910919d9fb007266a68faaa6bc9a7c97789df4861c4"
+        },
+        "coat-high": {
+          "png": "fb57f071f863e7a87e7ec167c20f25643589e741167349896b156acde6ebc747",
+          "decoded": "53c0386786759c15f6d6cec6f7cbba00c9c771e74b7d33e36af224dedfc56630"
+        },
+        "coat-low": {
+          "png": "a25768ed2dbf1e2f96c364c81dc926fde94fb4b7900c73b284100ff9f972f8d6",
+          "decoded": "6435cc228202aeee99e45f02b639fca9013b95585ba456c1b66b93021c7ee54f"
+        }
+      }
+    }
+  }
+}

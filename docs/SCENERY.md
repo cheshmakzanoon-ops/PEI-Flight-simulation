@@ -48,7 +48,7 @@ The separate [offshore ripple treatment](qa/north-gulf-water/) reduces the repea
 
 **North Cape, Prince County:** select **North Cape · lighthouse low pass** and wait for the [lighthouse to be ready](qa/north-cape-lighthouse-preview.md). Stay in Chase to see the original tower and lantern art on the unchanged terrain. **Use original scenery** keeps the same course. The separate wind-farm pass keeps its existing turbines and settings.
 
-The [Cape Egmont lighthouse studio](qa/cape-egmont-detached.md) is a separate Prince County model with unverified placement; it does not alter the live island.
+The [Cape Egmont lighthouse studio](qa/cape-egmont-detached.md) is a separate Prince County model with unverified placement; it does not alter the live island. Its [rounded timber gallery trim](qa/cape-egmont-cornice-study.md) is an optional same-camera studio comparison, not installed scenery.
 
 **Tracadie Bay · marsh pass** starts over one of [three mapped coastal marsh patches](qa/coastal-marsh.md). Get close to see wind-laid grasses; the patch layer is also available at Cascumpec and Morell in Standard.
 

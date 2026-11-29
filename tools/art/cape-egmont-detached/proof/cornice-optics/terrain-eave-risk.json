@@ -1,0 +1,108 @@
+{
+  "decision": "HOLD: no post-relocation wall/rim azimuth, independent footing or signed current local scene receiver.",
+  "sources": {
+    "officialAid": "https://notmar.gc.ca/publications/list-lights/atl/atl942-en",
+    "outlineDefinition": "https://download-telecharger.services.geo.ca/pub/nrcan_rncan/extraction/auto_building/pdf/AutoExtractBuilding_en_Specifications.pdf",
+    "archiveNear1mBareEarth": {
+      "path": "docs/qa/coastal-terrain-intake-190.json",
+      "sha": "c5a50b51a90f8094a1f26fd23c92821130844b2d77314ddcbcd12c6426c1b3a2",
+      "source": "NRCan HRDEM 1m mosaic; capture date not assigned per pixel.",
+      "pixelWindowDigest": "0ce3974fd21b32d2dafc1af01d3e13d55ecc4f9bc2dd2659a725b4b3d2ceee6b",
+      "availableOnlyAsPreviousSummary": true,
+      "n": 49,
+      "minMedianMaxCGVD2013": [
+        8.7258,
+        8.8054,
+        8.8506
+      ],
+      "minMedianMaxNativeMinusArchivedRenderLiftAligned": [
+        3.0676,
+        3.3226,
+        3.6984
+      ]
+    },
+    "optionalSignedRelief": {
+      "path": "docs/qa/coastal-adaptive-scope.json",
+      "sha": "a47e76b3798be55d2f2de5ece939a1fbfc085ea4b9105f9d79b86c876664aa36",
+      "id": "4-13",
+      "surveyAlreadyOwns": false,
+      "seedAvailable": false
+    },
+    "q0230Owner": "e7ba39cbb07279521219cf7acfd264786241ca709f0fce9c89ace9a208db3fab",
+    "stockTerrainCGVD2013": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "stockCover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "newRawSurveyReads": 0
+  },
+  "eave": {
+    "outlineOnlyNotFoundation": true,
+    "roundedAidPointSignedEaveDistanceM": -0.7953310561476729,
+    "fourSignedEaveDistancesForTenthsSecondHalfStepBoxM": [
+      0.5048765977715286,
+      -2.1155788147645507,
+      1.0804497381103604,
+      -0.7407904627776978
+    ],
+    "publishedPrecisionSensitivityNotPositionErrorModel": true,
+    "previous1mArchiveAnchorDistanceToLightM": 2.4982156638824904,
+    "previous1mArchiveAnchorDistanceToStockRoofCentreM": 0.382035663851637,
+    "stockRoofGameAreaM2": 25.808097966562393,
+    "unplacedModelBaseM2": 47.57136783999999,
+    "minIfForcedPlanAreaOutsideM2": 21.7632698734376
+  },
+  "ownOriginalTerrain": {
+    "analysisBox": "closed +/-8 m around published old source anchor, no possible near-rim stitches",
+    "marginToTileRimM": 1402.8276004071013,
+    "tile": "4-13",
+    "checks": [
+      {
+        "lod": 56,
+        "fullP": "7fd6de1dad1ce94fc4d56545b1251d1a2b2a64b8e8cd18f3ff533c16b3671875",
+        "fullE": "29635fb54afa1aafa0e83d5571c5f808e1c3c4925601028afe34c3ed2f5f5d5f",
+        "continuousSubmittedY": {
+          "faces": 2,
+          "interval": [
+            4.5526198136326235,
+            5.1703761898739495
+          ]
+        },
+        "meshRayChecks": 49,
+        "maxRayVersusVisual": 0.0000027147051770981534,
+        "sampledStockCover": [
+          28.30077044809741,
+          40.7883181507957
+        ],
+        "sampledStockPhysics": [
+          5.4309314636755355,
+          6.076065089525595
+        ]
+      },
+      {
+        "lod": 112,
+        "fullP": "4c46548efcbc84ec064ce4d99ae1acb962bcfbdc4073621b85a4fe54facd7319",
+        "fullE": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "continuousSubmittedY": {
+          "faces": 6,
+          "interval": [
+            5.055959928406235,
+            5.861062430053921
+          ]
+        },
+        "meshRayChecks": 49,
+        "maxRayVersusVisual": 0.000004909014268861256,
+        "sampledStockCover": [
+          28.30077044809741,
+          40.7883181507957
+        ],
+        "sampledStockPhysics": [
+          5.4309314636755355,
+          6.076065089525595
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Live N112/N56 rays are not checked in EGL or a browser: exact original CPU World meshes only.",
+    "Elevation difference is not a constant datum correction and cannot establish eave height, angle, wall or access.",
+    "No independent provincial signed footprint was delivered from the bounded service attempt; no conclusion from failure or absence."
+  ]
+}
