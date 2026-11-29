@@ -1,0 +1,61 @@
+ const KQ=window as any,kw=world as any,kt=()=>kw.byId.get('26-14'),ks=()=>{const t=kt(),m=t?.fine;return {mode:ui.mode,site:SITES[activeSite]?.id,t:f.time,x:f.x,y:f.y,z:f.z,view:names[view],status:f.status,owner:!!m?.visible,subdivision:t?.lod,seams:t?.seams,geometry:m?.geometry.attributes.position.count};};
+ KQ.__farmState=ks;KQ.__farmActions=[];KQ.__farmErrors=[];
+ KQ.__farmPhysicalPrep=async()=>{
+ const [{prepareCoupled},{CONTROLS},{neutral,SURVEY_AIRFRAME}]=await Promise.all([import('./render/kings-private/lease.ts'),import('./render/kings-private/controls.ts'),import('./sim/flight.ts')]);
+ const q=await prepareCoupled(world,scene),{h}=q,{o,old,next,mat}=h, baseRender=renderer.render,real=renderer.renderBufferDirect;
+ type Probe={kind:string;x:number;z:number;weight?:number;y?:number;nominalFace?:number};
+ const runSite=SITES.find(s=>s.id==='kings-fields')!,rw=SITES.find(s=>s.id==='cyyg')!;
+ const sites:Probe[]=[...CONTROLS.probes,{kind:'water',...projectSite(-62.8,46.65)},{kind:'dispatchLocator',...projectSite(rw.lon,rw.lat)},((g)=>({kind:'runway',x:g.x,z:g.z}))(spawn(rw,sceneSurface))];
+ const need=(v:unknown,s:string)=>{if(!v)throw Error('physical experiment: '+s);};
+ const equal=(a:unknown,b:unknown)=>JSON.stringify(a)===JSON.stringify(b),outside=(p:Probe)=>['nearExterior','collar','water','dispatchLocator','runway'].includes(p.kind);
+ const ray=(x:number,z:number)=>{const r=new THREE.Raycaster(new THREE.Vector3(x,200,z),new THREE.Vector3(0,-1,0),0,400);return r.intersectObject(o,false)[0]?.point.y;};
+ const probes=()=>sites.map(p=>{const R=world.surface(p.x,p.z),F=sceneSurface(p.x,p.z),L=q.sample(p.x,p.z),point=ray(p.x,p.z);
+  return {kind:p.kind,x:p.x,z:p.z,sample:R,scene:F,visualY:world.visualGroundHeight(p.x,p.z),rayY:point??null,signedWeight:L?.weight??null,signedY:L?.y??null,stockParentY:L?.old??null};});
+ const flightStep=()=>CONTROLS.witnesses.map(p=>{const simulation=spawn(runSite,sceneSurface);simulation.x=p.x;simulation.z=p.z;simulation.y=p.bodyStartY;
+  let calls=0;step(simulation,neutral,(x,z)=>{calls++;return sceneSurface(x,z);});const ground=sceneSurface(simulation.x,simulation.z),r=ray(simulation.x,simulation.z);
+  return {start:[p.x,p.bodyStartY,p.z],x:simulation.x,z:simulation.z,altitude:simulation.y,clearance:simulation.y-ground.height-SURVEY_AIRFRAME.gearHeightM,ground,ray:r??null,status:simulation.status,notice:simulation.notice,calls};});
+ let trackNative=false;const normalHits:string[]=[];const watch:typeof renderer.renderBufferDirect=function(this:typeof renderer,...v){if(trackNative&&v[4]===o&&v[0]===camera&&v[1]===scene)normalHits.push(v[2]===old?'stock':v[2]===next?'measured':'foreign');return real.apply(this,v);};
+ renderer.renderBufferDirect=watch;
+ const draw=()=>{const prior=renderer.renderBufferDirect,queue:any[]=[],own:any[]=[];renderer.renderBufferDirect=function(...a){
+   if(a[4]===o){need(a[0]===camera&&a[1]===scene&&a[3]===mat,'literal own native material/camera');own.push(a[2]===old?'stock':a[2]===next?'measured':'foreign');}
+   queue.push(a[4]===o?['26-14']: [a[4].uuid,a[2].uuid,a[3].uuid,a[5]?.start??0]);return real.apply(this,a);
+  };try{baseRender.call(renderer,scene,camera);return{queue,own,tris:renderer.info.render.triangles,draws:renderer.info.render.calls,png:renderer.domElement.toDataURL('image/png')};}finally{renderer.renderBufferDirect=prior;}};
+ let first=false,busy=false,continueN=0,final=false,startXZ:number[]=[];
+ renderer.render=function(s,c){const regular=!busy&&s===scene&&c===camera;if(regular){normalHits.length=0;trackNative=true;}const out=baseRender.call(this,s,c);if(regular)trackNative=false;if(busy||final||s!==scene||c!==camera||ui.mode!=='flight'||f.time<3.95)return out;busy=true;
+  try{need(SITES[activeSite]?.id==='kings-fields'&&names[view]==='Chase'&&f.status==='flying','ordinary flight alive');const state=ks();
+   if(!first){
+    need(Math.abs(f.time-4)<=.2&&q.h.still()&&!q.valid()&&!kw.qaField,'selected old-first time and owner');
+    const ordinary=renderer.domElement.toDataURL('image/png'),prev=probes(),st=flightStep(),a=draw();need(ordinary===a.png&&equal(a.own,['stock']),'real ordinary equals exact stock');
+    need(q.install()&&q.valid(),'synchronous optical and physical commit');const v=probes(),b=draw(),hi=flightStep();
+    need(equal(a.queue,b.queue)&&a.draws===b.draws&&b.tris-a.tris===5542&&equal(b.own,['measured']),'actual same queue / measured owner +5542');
+    for(let j=0;j<sites.length;j++){const p=sites[j],x=prev[j],z=v[j];
+     need(x.sample.land===z.sample.land&&x.sample.runway===z.sample.runway&&equal(x.sample,x.scene)&&equal(z.sample,z.scene),'water/ground/runway semantics & real flight wrapper');
+     if(outside(p)){need(equal(x.sample,z.sample)&&x.visualY===z.visualY,'unchanged '+p.kind);}
+     if(z.signedWeight!==null&&p.weight!==undefined){
+      need(Math.abs(z.signedWeight-p.weight)<1e-7&&z.rayY!==null&&x.rayY!==null&&Math.abs(z.rayY-z.visualY)<.00004,'actual submitted V2 triangle/visual at '+j);
+      const expected=p.kind==='collar'?x.sample.height:z.rayY!+(1-z.signedWeight)*(x.sample.height-z.stockParentY!);
+      need(Math.abs(z.sample.height-expected)<1e-8,'transition/one contact at '+j+' '+JSON.stringify([z.sample.height,expected]));
+     }
+     if(p.kind==='water')need(!z.sample.land&&!z.sample.runway,'actual ocean negative');if(p.kind==='runway')need(z.sample.land&&z.sample.runway,'actual mapped simulator airstrip negative '+JSON.stringify(p)+' '+JSON.stringify(z.sample));
+    }
+    for(let j=0;j<st.length;j++){const u=st[j],v=hi[j];need(u.status==='flying'&&v.status==='stopped'&&v.notice==='Terrain contact'&&u.x===v.x&&u.z===v.z&&u.calls>0&&v.calls>0&&u.clearance>.35&&v.ray!==null&&Math.abs(v.altitude-v.ray!-SURVEY_AIRFRAME.gearHeightM)<1e-8,'actual same start/step; stock flying, measured floor stops exactly on triangle '+j);}
+    q.retire('explicit-same-frame-rollback');const back=probes(),returned=flightStep(),z=draw();need(!world.qaField&&equal(prev,back)&&equal(st,returned)&&equal(a.queue,z.queue)&&a.png===z.png&&z.tris===a.tris&&equal(z.own,['stock']),'original same-frame contact/optics fully restored');
+    need(q.install(),'fresh commit for multi-frame lifetime');startXZ=[f.x,f.z];KQ.__farmActions.push({kind:'one-frame',state,seal:h.seal,ordinary,a,b,z,prev,v,st,hi,back,returned,lookup:{maximumBin:q.maximumBin,bytes:q.bytes},sampleCount:gl.getParameter(gl.SAMPLES),error:gl.getError()});first=true;return out;
+   }
+   need(equal(normalHits,['measured']),'one actual measured native submission this movement frame');need(q.valid(),'pose-to-pose exact active lease '+JSON.stringify(q.reasons));const moved=Math.hypot(f.x-startXZ[0],f.z-startXZ[1]),p0=CONTROLS.witnesses[0],sample=world.surface(p0.x,p0.z),vis=world.visualGroundHeight(p0.x,p0.z),ry=ray(p0.x,p0.z);
+   need(ry!==undefined&&Math.abs(sample.height-ry)<1e-8&&Math.abs(vis-ry)<1e-8,'moving frames retain coupled mesh');
+   KQ.__farmActions.push({kind:'live',n:++continueN,state,moved,nativeSubmissions:normalHits.slice(),physical:sample.height,visual:vis,nativeFace:ry});
+   if(continueN<12||moved<9)return out;
+   // Call genuine LOD selection from a controlled distant update; no fake tile.lod/geometry fields.
+   const worldTime=kw.recent;
+   kw.update(new THREE.Vector3(o.position.x+8500,80,o.position.z),Math.max(worldTime,f.time)+1.1);
+   const distant=ks(),down=world.surface(p0.x,p0.z),downOwner=kt()?.fine;
+   need(distant.subdivision===56&&downOwner!==o&&!kw.qaField&&!q.valid()&&q.reasons.includes('natural-stream-lod-56')&&!q.install(),'real 112-to-56 transition restores stock, refuses stale promotion '+JSON.stringify([distant,q.reasons]));
+   need(Math.abs(down.height-p0.stockPhysicsY)<1e-8,'former core now ordinary inherited flight');
+   kw.update(new THREE.Vector3(f.x,f.y,f.z),Math.max(worldTime,f.time)+2.3);
+   const back=ks(),backOwner=kt()?.fine,groundBack=world.surface(p0.x,p0.z);
+   need(back.subdivision===112&&back.geometry===12769&&backOwner!==o&&backOwner!==downOwner&&!q.install()&&!kw.qaField&&equal(groundBack,down),'fresh 112 original and no cached lease resurrection');
+   KQ.__farmActions.push({kind:'lifetime',distant,back,down,groundBack,lastTravel:moved,retireReasons:q.reasons.slice(),oldDisposedNotReinstalled:q.h.o!==backOwner,remainingCandidateGround:false,point:[p0.x,p0.z]});q.dispose();final=true;
+  }catch(e){q.retire('error');KQ.__farmErrors.push(String(e));final=true;}finally{busy=false;}return out;};
+ return {stockDispatch:true,initial:ks(),seal:h.seal,lookup:q.bytes,witnessCount:CONTROLS.witnesses.length,probes:sites.length};
+ };

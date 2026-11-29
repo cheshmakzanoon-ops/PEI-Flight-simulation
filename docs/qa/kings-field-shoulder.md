@@ -32,4 +32,6 @@ Every changed pixel fell inside the projected old-or-new terrain triangles, with
 
 Ground visible to the pilot and ground used for aircraft contact must agree. In a separate grid check, this candidate stood more than one metre above the old contact surface at 3,681 sampled locations. The camera evidence establishes the shape and historical agreement, not a safe flight transition, current agricultural conditions or navigation. No game option, imagery, crop or road assets, physics, or default terrain changed.
 
+A [separate controlled flight-step rehearsal](../../tools/art/kings-field-shoulder/physical/) checks the same geometry against actual aircraft contact, rollback and a level-of-detail transition. It does not enable the terrain in Standard.
+
 The [replay kit](../../tools/art/kings-field-shoulder/) includes source registration, the original frozen mesh, an independent field check and a native capture recipe. Government of Canada source data: [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).

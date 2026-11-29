@@ -1,0 +1,47 @@
+{
+  "scope": "Controlled same-state exact stock app step() using pose-derived signed triangles for a hypothetical local receiver. NOT a Chromium render, new mounted feature, swept flight or landing/navigation realism proof.",
+  "lookupSHA256": "e5458aa984fe07e49e17df5fff1cbb845bf86c8befa450dc5596676e5ad8e2a7",
+  "lookupBinMaximum": 32,
+  "lookups": 48248,
+  "evidence": [
+    {
+      "sameActualEndpointXZ": [
+        64392.26773499849,
+        17481.841778636768
+      ],
+      "stockFlight": "flying",
+      "candidateFlight": "stopped",
+      "candidateNotice": "Terrain contact",
+      "stockRemainingClearanceM": 0.7317670923140125,
+      "differenceAtActualEndpointM": 1.4352336769087284,
+      "solvedCandidateContactYplusGear": 18.745093707203733,
+      "actualStartingSimulationStatus": "flying"
+    },
+    {
+      "sameActualEndpointXZ": [
+        64286.6764141459,
+        17456.22701741374
+      ],
+      "stockFlight": "flying",
+      "candidateFlight": "stopped",
+      "candidateNotice": "Terrain contact",
+      "stockRemainingClearanceM": 0.6880441391915597,
+      "differenceAtActualEndpointM": 1.3189406405697355,
+      "solvedCandidateContactYplusGear": 17.9920801623759,
+      "actualStartingSimulationStatus": "flying"
+    },
+    {
+      "sameActualEndpointXZ": [
+        64337.92423004251,
+        17455.672121598396
+      ],
+      "stockFlight": "flying",
+      "candidateFlight": "stopped",
+      "candidateNotice": "Terrain contact",
+      "stockRemainingClearanceM": 0.6280929052534412,
+      "differenceAtActualEndpointM": 1.238864456585656,
+      "solvedCandidateContactYplusGear": 18.599234682382175,
+      "actualStartingSimulationStatus": "flying"
+    }
+  ]
+}

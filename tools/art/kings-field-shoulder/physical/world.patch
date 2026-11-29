@@ -1,0 +1,45 @@
+--- a/src/render/world.ts
++++ b/src/render/world.ts
+@@ -2239,7 +2239,12 @@
+  }
+  /** Height of the submitted regular grid (including sewn tile-edge vertices).
+   * Decorative roots use this, not the map or aerodynamic contact sampler. */
++ // Private detached field experiment. No default controller is created.
++ qaField?:{tile:object;seam:string;valid():boolean;retire(reason:string):void;contains(x:number,z:number):boolean;
++  physical(x:number,z:number,base:number,land:boolean,runway:boolean):number;visual(x:number,z:number):number|undefined};
+  visualGroundHeight(x:number,z:number){
++  const trial=this.qaField;if(trial?.contains(x,z)){const y=trial.visual(x,z);if(y!==undefined)return y;}
++
+   return this.dryWood?.visual(x,z)??this.restoredBaywalkY(x,z)??this.provinceVisualGroundHeight(x,z);
+  }
+  restoredBaywalkY(x:number,z:number){
+@@ -2295,6 +2300,11 @@
+   return this.terrain.inlandGrids.filter(g=>this.byId.get(g.spec.tileX+'-'+g.spec.tileZ)?.lod===112);
+  }
+  groundHeight(x:number,z:number,land?:boolean){
++  const base=this.qaFieldInheritedHeight(x,z,land),trial=this.qaField;
++  if(!trial?.contains(x,z))return base;
++  return trial.physical(x,z,base,land??(this.cover.distance(this.terrain,x,z)>=0),!!runwayAt(x,z));
++ }
++ private qaFieldInheritedHeight(x:number,z:number,land?:boolean){
+   const pond=this.freshwaterAt(x,z);if(pond)return pond.spec.waterY;
+   // Both shaders use the continuous Cover mask. A missing province DEM cell
+   // cannot revoke visible land, and even positive offshore survey samples
+@@ -2405,6 +2415,7 @@
+    if(proposedLOD!==112&&this.princeLandscape?.terrain===tile)this.clearPrinceLandscape();
+    if(proposedLOD!==112&&this.stagedChurch?.owner===tile)this.dropStMarysStage();
+    if(proposedLOD!==112&&this.stagedPointPrim?.owner===tile)this.dropPointPrimStage();
++   if(this.qaField?.tile===tile&&proposedLOD!==112)this.qaField.retire('natural-stream-lod-'+proposedLOD);
+    tile.lod=proposedLOD;
+    if(tile.lod!==old){changedGround=true;if(tile.lod<112)this.withdrawAdaptive(tile);}
+    const fine=tile.lod>8;
+@@ -2423,7 +2434,8 @@
+   // meet and avoids vertical skirts appearing along coastline/harbour tiles.
+   for(const tile of this.tiles)if(tile.lod>8&&tile.fine){
+     const n=tile.lod,levels=[[0,-1],[1,0],[0,1],[-1,0]].map(([ox,oz])=>Math.min(n,this.byId.get((tile.i+ox)+'-'+(tile.j+oz))?.lod??n));
+-    const key=n+':'+levels.join(',');if(tile.seams===key)continue;tile.seams=key;changedGround=true;
++    const key=n+':'+levels.join(',');if(tile.seams===key)continue;
++    if(this.qaField?.tile===tile&&this.qaField.seam!==key)this.qaField.retire('natural-stream-seam');tile.seams=key;changedGround=true;
+     const pos=tile.fine.geometry.getAttribute('position');
+     for(let side=0;side<4;side++){
+       const m=levels[side],ratio=n/m;let a=0,b=0;

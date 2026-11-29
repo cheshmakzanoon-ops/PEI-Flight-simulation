@@ -1,0 +1,76 @@
+{
+  "scope": "Independent controlled live-app contact audit with actual rendering/step/LOD selection in detached copy. The three low aircraft are controlled copies; the target LOD reset is a forced far camera World.update, not ordinary flight traversal. Native first frames independently decoded; no second scope-mask QA claimed.",
+  "typedNativeReceiptSHA256": "b7b7d6f174c96e4f5208711152f01abe3c80a784c93530c1274e72c8af9b916f",
+  "allFourActualPngsExact": true,
+  "draws": 144,
+  "geometryDeltaTris": 5542,
+  "localizedTerrainDifferencePriorSeparateOpticsProof": true,
+  "actualRGBAChanged": 7125,
+  "RGBOverTwo": 1642,
+  "unchangedStockAndReturn": "exact full framebuffer, world/scene sample and controlled flight results",
+  "physicalKinds": {
+    "collar": 7,
+    "transition": 7,
+    "core": 7,
+    "nearExterior": 2,
+    "water": 1,
+    "dispatchLocator": 1,
+    "runway": 1
+  },
+  "actualMaximumErrorsM": {
+    "coreY": 2.1316282072803006e-14,
+    "transitionY": 3.197442310920451e-14,
+    "rayVsWorldVisual": 3.197442310920451e-14
+  },
+  "gearCases": [
+    {
+      "exactRerunEndpointXZ": [
+        64392.26773499849,
+        17481.841778636768
+      ],
+      "stockRemainingClearanceM": 0.7317670923134849,
+      "measuredYPlusGear": 18.745093707203733,
+      "gearErrorM": 1.0658141036401503e-14,
+      "statusStock": "flying",
+      "statusMeasured": "stopped"
+    },
+    {
+      "exactRerunEndpointXZ": [
+        64286.6764141459,
+        17456.22701741374
+      ],
+      "stockRemainingClearanceM": 0.6880441391918386,
+      "measuredYPlusGear": 17.9920801623759,
+      "gearErrorM": 7.105427357601002e-15,
+      "statusStock": "flying",
+      "statusMeasured": "stopped"
+    },
+    {
+      "exactRerunEndpointXZ": [
+        64337.92423004251,
+        17455.672121598396
+      ],
+      "stockRemainingClearanceM": 0.6280929052537183,
+      "measuredYPlusGear": 18.599234682382175,
+      "gearErrorM": 2.1316282072803006e-14,
+      "statusStock": "flying",
+      "statusMeasured": "stopped"
+    }
+  ],
+  "movingNativeFrames": 12,
+  "distinctMovingTimes": 12,
+  "controlledLOD": {
+    "levels": [
+      112,
+      56,
+      112
+    ],
+    "observedPlaneAdvanceM": 19.631321374386374,
+    "noColdOldLeaseResurrection": true
+  },
+  "stillHeld": [
+    "low-clearance natural owner loss requires safe pre-solver gate",
+    "not public or selected start",
+    "no new current land survey, no performance benchmark"
+  ]
+}

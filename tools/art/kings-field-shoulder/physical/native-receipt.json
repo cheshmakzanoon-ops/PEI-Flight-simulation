@@ -1,0 +1,2281 @@
+{
+ "ordinaryRoute": "http://127.0.0.1:4802/?departure=kings-fields",
+ "errors": [],
+ "results": [
+  {
+   "kind": "one-frame",
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 3.966666666666655,
+    "x": 63871.17021901468,
+    "y": 82.58251679211317,
+    "z": 17231.04243201497,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 12769
+   },
+   "seal": {
+    "exactOrigin": [
+     63976.82375110042,
+     0,
+     18291.05105404871
+    ],
+    "exactWorld": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     63976.82375110042,
+     0,
+     18291.05105404871,
+     1
+    ],
+    "base": {
+     "position": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+     "uv": "3c00666dd06b7b604b9b0d59dd28763b254ad589682890c781a8828eb8c81cde",
+     "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+     "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    },
+    "liveP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+    "nextP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+    "nextIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+    "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "fragment": "73cab7e333f8ac218b2f12b826ec06f10fcba6a8ed0ceaa827aa2108ddbbfce0",
+    "seam": "112:112,56,56,56",
+    "draw": "",
+    "sourceCount": 12769,
+    "candidateCount": 15542,
+    "plusTriangles": 5542
+   },
+   "a": {
+    "own": [
+     "stock"
+    ],
+    "tris": 248305,
+    "draws": 144,
+    "queueSHA256": "c22d162edf0279918e5ddf65b8e7efe76041c75739b9203fec15a298f6a0cfef"
+   },
+   "b": {
+    "own": [
+     "measured"
+    ],
+    "tris": 253847,
+    "draws": 144,
+    "queueSHA256": "c22d162edf0279918e5ddf65b8e7efe76041c75739b9203fec15a298f6a0cfef"
+   },
+   "z": {
+    "own": [
+     "stock"
+    ],
+    "tris": 248305,
+    "draws": 144,
+    "queueSHA256": "c22d162edf0279918e5ddf65b8e7efe76041c75739b9203fec15a298f6a0cfef"
+   },
+   "prev": [
+    {
+     "kind": "collar",
+     "x": 64250.69506864599,
+     "z": 17298.136747408083,
+     "sample": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.468132555247838,
+     "rayY": 15.468131821051543,
+     "signedWeight": 0,
+     "signedY": 15.46813201904296,
+     "stockParentY": 15.468131821051538
+    },
+    {
+     "kind": "collar",
+     "x": 64301.780843385575,
+     "z": 17345.798368501833,
+     "sample": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.34045859996261,
+     "rayY": 17.34045945345781,
+     "signedWeight": 0,
+     "signedY": 17.34045918782552,
+     "stockParentY": 17.34045945345782
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17363.24246029871,
+     "sample": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.09602579468617,
+     "rayY": 17.096025932039595,
+     "signedWeight": 0,
+     "signedY": 17.09602610270182,
+     "stockParentY": 17.09602593203958
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.27026583470817,
+     "rayY": 16.270265749621075,
+     "signedWeight": 0,
+     "signedY": 16.27026621500651,
+     "stockParentY": 16.270265749621085
+    },
+    {
+     "kind": "collar",
+     "x": 64240.90043160172,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 11.534324836906878,
+     "rayY": 11.534324762888161,
+     "signedWeight": 0,
+     "signedY": 11.534324963887581,
+     "stockParentY": 11.534324762888177
+    },
+    {
+     "kind": "collar",
+     "x": 64361.03829984716,
+     "z": 17455.13369565027,
+     "sample": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.241819627460707,
+     "rayY": 16.24181935571133,
+     "signedWeight": 0,
+     "signedY": 16.24181938171384,
+     "stockParentY": 16.24181935571131
+    },
+    {
+     "kind": "collar",
+     "x": 64410.17924019547,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.178852522639113,
+     "rayY": 15.17885247060272,
+     "signedWeight": 0,
+     "signedY": 15.178852399190337,
+     "stockParentY": 15.178852470602719
+    },
+    {
+     "kind": "transition",
+     "x": 64253.36756417008,
+     "z": 17302.18809831954,
+     "sample": {
+      "height": 15.602213727203193,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.602213727203193,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.575754362587475,
+     "rayY": 15.575753731518319,
+     "signedWeight": 0.17635966837432793,
+     "signedY": 15.610148747762066,
+     "stockParentY": 15.57575373151834
+    },
+    {
+     "kind": "transition",
+     "x": 64298.70260648779,
+     "z": 17350.46902279871,
+     "sample": {
+      "height": 17.506671866916005,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.506671866916005,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.42621974983031,
+     "rayY": 17.426220136576717,
+     "signedWeight": 0.2248408893747103,
+     "signedY": 17.530865987142032,
+     "stockParentY": 17.426220136576696
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17379.596321789595,
+     "sample": {
+      "height": 17.80972912372708,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.80972912372708,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.262586496539434,
+     "rayY": 17.262586608508855,
+     "signedWeight": 0.7663501004381171,
+     "signedY": 17.75715001424176,
+     "stockParentY": 17.26258660850886
+    },
+    {
+     "kind": "transition",
+     "x": 64353.10467557958,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.24234759039419,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.24234759039419,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.233733505186503,
+     "rayY": 16.23373342552466,
+     "signedWeight": 0.19223202268312298,
+     "signedY": 16.4848906199141,
+     "stockParentY": 16.23373342552464
+    },
+    {
+     "kind": "transition",
+     "x": 64250.289327272294,
+     "z": 17459.185087251833,
+     "sample": {
+      "height": 15.080227067326286,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.080227067326286,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.03088357407649,
+     "rayY": 15.03088312501535,
+     "signedWeight": 0.3378121753533681,
+     "signedY": 15.438623110453287,
+     "stockParentY": 15.030883125015336
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17501.705106783083,
+     "sample": {
+      "height": 13.699003936263008,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 13.699003936263008,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 13.644620735907713,
+     "rayY": 13.644620902740286,
+     "signedWeight": 0.17336931824684143,
+     "signedY": 13.628032684326119,
+     "stockParentY": 13.644620902740273
+    },
+    {
+     "kind": "transition",
+     "x": 64407.50674467138,
+     "z": 17500.61483578699,
+     "sample": {
+      "height": 15.309388265816224,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.309388265816224,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.235666533427985,
+     "rayY": 15.235666472279206,
+     "signedWeight": 0.17636268834299992,
+     "signedY": 15.472772916158343,
+     "stockParentY": 15.235666472279197
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17312.000415214072,
+     "sample": {
+      "height": 15.996520643804379,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.996520643804379,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.850047064807516,
+     "rayY": 15.850046689134473,
+     "signedWeight": 1,
+     "signedY": 16.271230061848865,
+     "stockParentY": 15.850046689134487
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17393.76964128829,
+     "sample": {
+      "height": 17.48663890225892,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.48663890225892,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.323666976621027,
+     "rayY": 17.323667001584795,
+     "signedWeight": 1,
+     "signedY": 18.31127230326336,
+     "stockParentY": 17.323667001584802
+    },
+    {
+     "kind": "core",
+     "x": 64291.902344036615,
+     "z": 17410.123523124228,
+     "sample": {
+      "height": 17.474978418588417,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.474978418588417,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.26902312366404,
+     "rayY": 17.269022728847688,
+     "signedWeight": 1,
+     "signedY": 18.25740559895831,
+     "stockParentY": 17.26902272884769
+    },
+    {
+     "kind": "core",
+     "x": 64329.30377225927,
+     "z": 17413.394275077353,
+     "sample": {
+      "height": 17.405985303837152,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.405985303837152,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.06416879051099,
+     "rayY": 17.064168254884862,
+     "signedWeight": 1,
+     "signedY": 18.293949762980173,
+     "stockParentY": 17.06416825488484
+    },
+    {
+     "kind": "core",
+     "x": 64246.24543282243,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 12.788020067216998,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 12.788020067216998,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 12.65617622835776,
+     "rayY": 12.656175982619402,
+     "signedWeight": 1,
+     "signedY": 12.946234067281136,
+     "stockParentY": 12.656175982619402
+    },
+    {
+     "kind": "core",
+     "x": 64308.902984905755,
+     "z": 17461.36560889897,
+     "sample": {
+      "height": 15.287915604385594,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.287915604385594,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.23391617994337,
+     "rayY": 15.23391599814957,
+     "signedWeight": 1,
+     "signedY": 16.385178883870307,
+     "stockParentY": 15.233915998149573
+    },
+    {
+     "kind": "core",
+     "x": 64397.306345908364,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 15.528370118570324,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.528370118570324,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.265495736155632,
+     "rayY": 15.265495668941611,
+     "signedWeight": 1,
+     "signedY": 16.920677185058686,
+     "stockParentY": 15.265495668941623
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64221,
+     "z": 17371,
+     "sample": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.67178747304291,
+     "rayY": 16.671787529187696,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64425,
+     "z": 17477,
+     "sample": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.009144980127758,
+     "rayY": 16.009144942761225,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "water",
+     "x": 30705.03727086966,
+     "z": -16674.162563082813,
+     "sample": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "scene": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "visualY": 0.12,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "dispatchLocator",
+     "x": 5565.395472975507,
+     "z": 24488.653357680898,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 45.70585960881159,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "runway",
+     "x": 5568.249729019719,
+     "z": 24470.87776883368,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "visualY": 45.77145631221482,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    }
+   ],
+   "v": [
+    {
+     "kind": "collar",
+     "x": 64250.69506864599,
+     "z": 17298.136747408083,
+     "sample": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.468132555247838,
+     "rayY": 15.46813201904294,
+     "signedWeight": 0,
+     "signedY": 15.46813201904296,
+     "stockParentY": 15.468131821051538
+    },
+    {
+     "kind": "collar",
+     "x": 64301.780843385575,
+     "z": 17345.798368501833,
+     "sample": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.34045859996261,
+     "rayY": 17.34045918782553,
+     "signedWeight": 0,
+     "signedY": 17.34045918782552,
+     "stockParentY": 17.34045945345782
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17363.24246029871,
+     "sample": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.09602579468617,
+     "rayY": 17.096026102701813,
+     "signedWeight": 0,
+     "signedY": 17.09602610270182,
+     "stockParentY": 17.09602593203958
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.27026583470817,
+     "rayY": 16.27026621500653,
+     "signedWeight": 0,
+     "signedY": 16.27026621500651,
+     "stockParentY": 16.270265749621085
+    },
+    {
+     "kind": "collar",
+     "x": 64240.90043160172,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 11.534324836906878,
+     "rayY": 11.534324963887599,
+     "signedWeight": 0,
+     "signedY": 11.534324963887581,
+     "stockParentY": 11.534324762888177
+    },
+    {
+     "kind": "collar",
+     "x": 64361.03829984716,
+     "z": 17455.13369565027,
+     "sample": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.241819627460707,
+     "rayY": 16.24181938171381,
+     "signedWeight": 0,
+     "signedY": 16.24181938171384,
+     "stockParentY": 16.24181935571131
+    },
+    {
+     "kind": "collar",
+     "x": 64410.17924019547,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.178852522639113,
+     "rayY": 15.178852399190362,
+     "signedWeight": 0,
+     "signedY": 15.178852399190337,
+     "stockParentY": 15.178852470602719
+    },
+    {
+     "kind": "transition",
+     "x": 64253.36756417008,
+     "z": 17302.18809831954,
+     "sample": {
+      "height": 15.631942267382753,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.631942267382753,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.610148747762066,
+     "rayY": 15.610148747762054,
+     "signedWeight": 0.17635966837432793,
+     "signedY": 15.610148747762066,
+     "stockParentY": 15.57575373151834
+    },
+    {
+     "kind": "transition",
+     "x": 64298.70260648779,
+     "z": 17350.46902279871,
+     "sample": {
+      "height": 17.593228878880115,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.593228878880115,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.530865987142032,
+     "rayY": 17.530865987142022,
+     "signedWeight": 0.2248408893747103,
+     "signedY": 17.530865987142032,
+     "stockParentY": 17.426220136576696
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17379.596321789595,
+     "sample": {
+      "height": 17.88498980796853,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.88498980796853,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.75715001424176,
+     "rayY": 17.757150014241745,
+     "signedWeight": 0.7663501004381171,
+     "signedY": 17.75715001424176,
+     "stockParentY": 17.26258660850886
+    },
+    {
+     "kind": "transition",
+     "x": 64353.10467557958,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.49184886644705,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.49184886644705,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.4848906199141,
+     "rayY": 16.484890619914097,
+     "signedWeight": 0.19223202268312298,
+     "signedY": 16.4848906199141,
+     "stockParentY": 16.23373342552464
+    },
+    {
+     "kind": "transition",
+     "x": 64250.289327272294,
+     "z": 17459.185087251833,
+     "sample": {
+      "height": 15.471298068271663,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.471298068271663,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.438623110453287,
+     "rayY": 15.438623110453278,
+     "signedWeight": 0.3378121753533681,
+     "signedY": 15.438623110453287,
+     "stockParentY": 15.030883125015336
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17501.705106783083,
+     "sample": {
+      "height": 13.672987368402822,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 13.672987368402822,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 13.628032684326119,
+     "rayY": 13.628032684326087,
+     "signedWeight": 0.17336931824684143,
+     "signedY": 13.628032684326119,
+     "stockParentY": 13.644620902740273
+    },
+    {
+     "kind": "transition",
+     "x": 64407.50674467138,
+     "z": 17500.61483578699,
+     "sample": {
+      "height": 15.533492935997712,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.533492935997712,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.472772916158343,
+     "rayY": 15.472772916158334,
+     "signedWeight": 0.17636268834299992,
+     "signedY": 15.472772916158343,
+     "stockParentY": 15.235666472279197
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17312.000415214072,
+     "sample": {
+      "height": 16.271230061848865,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.271230061848865,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.271230061848865,
+     "rayY": 16.271230061848854,
+     "signedWeight": 1,
+     "signedY": 16.271230061848865,
+     "stockParentY": 15.850046689134487
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17393.76964128829,
+     "sample": {
+      "height": 18.31127230326336,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 18.31127230326336,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 18.31127230326336,
+     "rayY": 18.311272303263365,
+     "signedWeight": 1,
+     "signedY": 18.31127230326336,
+     "stockParentY": 17.323667001584802
+    },
+    {
+     "kind": "core",
+     "x": 64291.902344036615,
+     "z": 17410.123523124228,
+     "sample": {
+      "height": 18.25740559895831,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 18.25740559895831,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 18.25740559895831,
+     "rayY": 18.257405598958314,
+     "signedWeight": 1,
+     "signedY": 18.25740559895831,
+     "stockParentY": 17.26902272884769
+    },
+    {
+     "kind": "core",
+     "x": 64329.30377225927,
+     "z": 17413.394275077353,
+     "sample": {
+      "height": 18.293949762980173,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 18.293949762980173,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 18.293949762980173,
+     "rayY": 18.293949762980162,
+     "signedWeight": 1,
+     "signedY": 18.293949762980173,
+     "stockParentY": 17.06416825488484
+    },
+    {
+     "kind": "core",
+     "x": 64246.24543282243,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 12.946234067281136,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 12.946234067281136,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 12.946234067281136,
+     "rayY": 12.946234067281154,
+     "signedWeight": 1,
+     "signedY": 12.946234067281136,
+     "stockParentY": 12.656175982619402
+    },
+    {
+     "kind": "core",
+     "x": 64308.902984905755,
+     "z": 17461.36560889897,
+     "sample": {
+      "height": 16.385178883870307,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.385178883870307,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.385178883870307,
+     "rayY": 16.38517888387031,
+     "signedWeight": 1,
+     "signedY": 16.385178883870307,
+     "stockParentY": 15.233915998149573
+    },
+    {
+     "kind": "core",
+     "x": 64397.306345908364,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 16.920677185058686,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.920677185058686,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.920677185058686,
+     "rayY": 16.920677185058707,
+     "signedWeight": 1,
+     "signedY": 16.920677185058686,
+     "stockParentY": 15.265495668941623
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64221,
+     "z": 17371,
+     "sample": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.67178747304291,
+     "rayY": 16.671787529187696,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64425,
+     "z": 17477,
+     "sample": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.009144980127758,
+     "rayY": 16.009144942761225,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "water",
+     "x": 30705.03727086966,
+     "z": -16674.162563082813,
+     "sample": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "scene": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "visualY": 0.12,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "dispatchLocator",
+     "x": 5565.395472975507,
+     "z": 24488.653357680898,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 45.70585960881159,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "runway",
+     "x": 5568.249729019719,
+     "z": 24470.87776883368,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "visualY": 45.77145631221482,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    }
+   ],
+   "st": [
+    {
+     "start": [
+      64391.8773069925,
+      18.041521934349213,
+      17481.393550580553
+     ],
+     "x": 64392.26773499849,
+     "z": 17481.841778636768,
+     "altitude": 18.041627122609018,
+     "clearance": 0.7317670923134849,
+     "ground": {
+      "height": 15.909860030295533,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.416375072365838,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    },
+    {
+     "start": [
+      64286.2859861392,
+      17.36107838674036,
+      17455.77878935666
+     ],
+     "x": 64286.6764141459,
+     "z": 17456.22701741374,
+     "altitude": 17.361183660997725,
+     "clearance": 0.6880441391918386,
+     "ground": {
+      "height": 15.273139521805886,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.382729957479796,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    },
+    {
+     "start": [
+      64337.53380203647,
+      17.988357936071203,
+      17455.223893542112
+     ],
+     "x": 64337.92423004251,
+     "z": 17455.672121598396,
+     "altitude": 17.98846313104996,
+     "clearance": 0.6280929052537183,
+     "ground": {
+      "height": 15.960370225796243,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.921728425092368,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    }
+   ],
+   "hi": [
+    {
+     "start": [
+      64391.8773069925,
+      18.041521934349213,
+      17481.393550580553
+     ],
+     "x": 64392.26773499849,
+     "z": 17481.841778636768,
+     "altitude": 18.745093707203733,
+     "clearance": -1.3322676295501878e-15,
+     "ground": {
+      "height": 17.345093707203734,
+      "land": true,
+      "runway": false
+     },
+     "ray": 17.345093707203745,
+     "status": "stopped",
+     "notice": "Terrain contact",
+     "calls": 1
+    },
+    {
+     "start": [
+      64286.2859861392,
+      17.36107838674036,
+      17455.77878935666
+     ],
+     "x": 64286.6764141459,
+     "z": 17456.22701741374,
+     "altitude": 17.9920801623759,
+     "clearance": -1.3322676295501878e-15,
+     "ground": {
+      "height": 16.5920801623759,
+      "land": true,
+      "runway": false
+     },
+     "ray": 16.592080162375908,
+     "status": "stopped",
+     "notice": "Terrain contact",
+     "calls": 1
+    },
+    {
+     "start": [
+      64337.53380203647,
+      17.988357936071203,
+      17455.223893542112
+     ],
+     "x": 64337.92423004251,
+     "z": 17455.672121598396,
+     "altitude": 18.599234682382175,
+     "clearance": -1.3322676295501878e-15,
+     "ground": {
+      "height": 17.199234682382176,
+      "land": true,
+      "runway": false
+     },
+     "ray": 17.199234682382155,
+     "status": "stopped",
+     "notice": "Terrain contact",
+     "calls": 1
+    }
+   ],
+   "back": [
+    {
+     "kind": "collar",
+     "x": 64250.69506864599,
+     "z": 17298.136747408083,
+     "sample": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.474427207769823,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.468132555247838,
+     "rayY": 15.468131821051543,
+     "signedWeight": 0,
+     "signedY": 15.46813201904296,
+     "stockParentY": 15.468131821051538
+    },
+    {
+     "kind": "collar",
+     "x": 64301.780843385575,
+     "z": 17345.798368501833,
+     "sample": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.408149266460097,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.34045859996261,
+     "rayY": 17.34045945345781,
+     "signedWeight": 0,
+     "signedY": 17.34045918782552,
+     "stockParentY": 17.34045945345782
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17363.24246029871,
+     "sample": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.306685912615077,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.09602579468617,
+     "rayY": 17.096025932039595,
+     "signedWeight": 0,
+     "signedY": 17.09602610270182,
+     "stockParentY": 17.09602593203958
+    },
+    {
+     "kind": "collar",
+     "x": 64356.18291247737,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.277925111485292,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.27026583470817,
+     "rayY": 16.270265749621075,
+     "signedWeight": 0,
+     "signedY": 16.27026621500651,
+     "stockParentY": 16.270265749621085
+    },
+    {
+     "kind": "collar",
+     "x": 64240.90043160172,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 11.59323620151101,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 11.534324836906878,
+     "rayY": 11.534324762888161,
+     "signedWeight": 0,
+     "signedY": 11.534324963887581,
+     "stockParentY": 11.534324762888177
+    },
+    {
+     "kind": "collar",
+     "x": 64361.03829984716,
+     "z": 17455.13369565027,
+     "sample": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.270765033921567,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.241819627460707,
+     "rayY": 16.24181935571133,
+     "signedWeight": 0,
+     "signedY": 16.24181938171384,
+     "stockParentY": 16.24181935571131
+    },
+    {
+     "kind": "collar",
+     "x": 64410.17924019547,
+     "z": 17504.666227388552,
+     "sample": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.191842945627391,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.178852522639113,
+     "rayY": 15.17885247060272,
+     "signedWeight": 0,
+     "signedY": 15.178852399190337,
+     "stockParentY": 15.178852470602719
+    },
+    {
+     "kind": "transition",
+     "x": 64253.36756417008,
+     "z": 17302.18809831954,
+     "sample": {
+      "height": 15.602213727203193,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.602213727203193,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.575754362587475,
+     "rayY": 15.575753731518319,
+     "signedWeight": 0.17635966837432793,
+     "signedY": 15.610148747762066,
+     "stockParentY": 15.57575373151834
+    },
+    {
+     "kind": "transition",
+     "x": 64298.70260648779,
+     "z": 17350.46902279871,
+     "sample": {
+      "height": 17.506671866916005,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.506671866916005,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.42621974983031,
+     "rayY": 17.426220136576717,
+     "signedWeight": 0.2248408893747103,
+     "signedY": 17.530865987142032,
+     "stockParentY": 17.426220136576696
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17379.596321789595,
+     "sample": {
+      "height": 17.80972912372708,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.80972912372708,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.262586496539434,
+     "rayY": 17.262586608508855,
+     "signedWeight": 0.7663501004381171,
+     "signedY": 17.75715001424176,
+     "stockParentY": 17.26258660850886
+    },
+    {
+     "kind": "transition",
+     "x": 64353.10467557958,
+     "z": 17453.033842134646,
+     "sample": {
+      "height": 16.24234759039419,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.24234759039419,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.233733505186503,
+     "rayY": 16.23373342552466,
+     "signedWeight": 0.19223202268312298,
+     "signedY": 16.4848906199141,
+     "stockParentY": 16.23373342552464
+    },
+    {
+     "kind": "transition",
+     "x": 64250.289327272294,
+     "z": 17459.185087251833,
+     "sample": {
+      "height": 15.080227067326286,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.080227067326286,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.03088357407649,
+     "rayY": 15.03088312501535,
+     "signedWeight": 0.3378121753533681,
+     "signedY": 15.438623110453287,
+     "stockParentY": 15.030883125015336
+    },
+    {
+     "kind": "transition",
+     "x": 64348.5711672788,
+     "z": 17501.705106783083,
+     "sample": {
+      "height": 13.699003936263008,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 13.699003936263008,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 13.644620735907713,
+     "rayY": 13.644620902740286,
+     "signedWeight": 0.17336931824684143,
+     "signedY": 13.628032684326119,
+     "stockParentY": 13.644620902740273
+    },
+    {
+     "kind": "transition",
+     "x": 64407.50674467138,
+     "z": 17500.61483578699,
+     "sample": {
+      "height": 15.309388265816224,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.309388265816224,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.235666533427985,
+     "rayY": 15.235666472279206,
+     "signedWeight": 0.17636268834299992,
+     "signedY": 15.472772916158343,
+     "stockParentY": 15.235666472279197
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17312.000415214072,
+     "sample": {
+      "height": 15.996520643804379,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.996520643804379,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.850047064807516,
+     "rayY": 15.850046689134473,
+     "signedWeight": 1,
+     "signedY": 16.271230061848865,
+     "stockParentY": 15.850046689134487
+    },
+    {
+     "kind": "core",
+     "x": 64263.5679629331,
+     "z": 17393.76964128829,
+     "sample": {
+      "height": 17.48663890225892,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.48663890225892,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.323666976621027,
+     "rayY": 17.323667001584795,
+     "signedWeight": 1,
+     "signedY": 18.31127230326336,
+     "stockParentY": 17.323667001584802
+    },
+    {
+     "kind": "core",
+     "x": 64291.902344036615,
+     "z": 17410.123523124228,
+     "sample": {
+      "height": 17.474978418588417,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.474978418588417,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.26902312366404,
+     "rayY": 17.269022728847688,
+     "signedWeight": 1,
+     "signedY": 18.25740559895831,
+     "stockParentY": 17.26902272884769
+    },
+    {
+     "kind": "core",
+     "x": 64329.30377225927,
+     "z": 17413.394275077353,
+     "sample": {
+      "height": 17.405985303837152,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 17.405985303837152,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 17.06416879051099,
+     "rayY": 17.064168254884862,
+     "signedWeight": 1,
+     "signedY": 18.293949762980173,
+     "stockParentY": 17.06416825488484
+    },
+    {
+     "kind": "core",
+     "x": 64246.24543282243,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 12.788020067216998,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 12.788020067216998,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 12.65617622835776,
+     "rayY": 12.656175982619402,
+     "signedWeight": 1,
+     "signedY": 12.946234067281136,
+     "stockParentY": 12.656175982619402
+    },
+    {
+     "kind": "core",
+     "x": 64308.902984905755,
+     "z": 17461.36560889897,
+     "sample": {
+      "height": 15.287915604385594,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.287915604385594,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.23391617994337,
+     "rayY": 15.23391599814957,
+     "signedWeight": 1,
+     "signedY": 16.385178883870307,
+     "stockParentY": 15.233915998149573
+    },
+    {
+     "kind": "core",
+     "x": 64397.306345908364,
+     "z": 17490.80251889246,
+     "sample": {
+      "height": 15.528370118570324,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 15.528370118570324,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 15.265495736155632,
+     "rayY": 15.265495668941611,
+     "signedWeight": 1,
+     "signedY": 16.920677185058686,
+     "stockParentY": 15.265495668941623
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64221,
+     "z": 17371,
+     "sample": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.939751503131102,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.67178747304291,
+     "rayY": 16.671787529187696,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "nearExterior",
+     "x": 64425,
+     "z": 17477,
+     "sample": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 16.9189586323448,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 16.009144980127758,
+     "rayY": 16.009144942761225,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "water",
+     "x": 30705.03727086966,
+     "z": -16674.162563082813,
+     "sample": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "scene": {
+      "height": -0.055,
+      "land": false,
+      "runway": false
+     },
+     "visualY": 0.12,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "dispatchLocator",
+     "x": 5565.395472975507,
+     "z": 24488.653357680898,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": false
+     },
+     "visualY": 45.70585960881159,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    },
+    {
+     "kind": "runway",
+     "x": 5568.249729019719,
+     "z": 24470.87776883368,
+     "sample": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "scene": {
+      "height": 47.12,
+      "land": true,
+      "runway": true
+     },
+     "visualY": 45.77145631221482,
+     "rayY": null,
+     "signedWeight": null,
+     "signedY": null,
+     "stockParentY": null
+    }
+   ],
+   "returned": [
+    {
+     "start": [
+      64391.8773069925,
+      18.041521934349213,
+      17481.393550580553
+     ],
+     "x": 64392.26773499849,
+     "z": 17481.841778636768,
+     "altitude": 18.041627122609018,
+     "clearance": 0.7317670923134849,
+     "ground": {
+      "height": 15.909860030295533,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.416375072365838,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    },
+    {
+     "start": [
+      64286.2859861392,
+      17.36107838674036,
+      17455.77878935666
+     ],
+     "x": 64286.6764141459,
+     "z": 17456.22701741374,
+     "altitude": 17.361183660997725,
+     "clearance": 0.6880441391918386,
+     "ground": {
+      "height": 15.273139521805886,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.382729957479796,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    },
+    {
+     "start": [
+      64337.53380203647,
+      17.988357936071203,
+      17455.223893542112
+     ],
+     "x": 64337.92423004251,
+     "z": 17455.672121598396,
+     "altitude": 17.98846313104996,
+     "clearance": 0.6280929052537183,
+     "ground": {
+      "height": 15.960370225796243,
+      "land": true,
+      "runway": false
+     },
+     "ray": 15.921728425092368,
+     "status": "flying",
+     "notice": "",
+     "calls": 1
+    }
+   ],
+   "lookup": {
+    "maximumBin": 32,
+    "bytes": 48248
+   },
+   "sampleCount": 4,
+   "error": 0,
+   "frameHashes": {
+    "ordinary": {
+     "png": "6bf940d32add2e635772409de9d130f9061611e893ad075a9ad03e0f30c05cd6",
+     "rgba": "68eb295c2af128396661c52ba0337aa794532f1b3d5c1dcd34b096cde7340115"
+    },
+    "a": {
+     "png": "6bf940d32add2e635772409de9d130f9061611e893ad075a9ad03e0f30c05cd6",
+     "rgba": "68eb295c2af128396661c52ba0337aa794532f1b3d5c1dcd34b096cde7340115"
+    },
+    "b": {
+     "png": "2b19d016346352c114c905aa72bfb5c0f02b6e97c6600f283ed733f7f2b0af24",
+     "rgba": "a367ae178ae5e334cc2738ef1a60223c167f6a23047a6d5dfcb108f3c9f32c3c"
+    },
+    "z": {
+     "png": "6bf940d32add2e635772409de9d130f9061611e893ad075a9ad03e0f30c05cd6",
+     "rgba": "68eb295c2af128396661c52ba0337aa794532f1b3d5c1dcd34b096cde7340115"
+    }
+   },
+   "realColourPixels": 7125,
+   "realColourOverTwo": 1642,
+   "uniqueAlphaChanged": 0
+  },
+  {
+   "kind": "live",
+   "n": 1,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.066666666666655,
+    "x": 63874.68666245415,
+    "y": 82.61892372018053,
+    "z": 17235.079602315243,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 5.353888166220872,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 2,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.077777777777766,
+    "x": 63875.07738161451,
+    "y": 82.62296867359477,
+    "z": 17235.52818067033,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 5.948769669483532,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 3,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.099999999999988,
+    "x": 63875.85882186618,
+    "y": 82.63105845489437,
+    "z": 17236.425339703725,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 7.13853569611879,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 4,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.199999999999988,
+    "x": 63879.37533481384,
+    "y": 82.6674608885307,
+    "z": 17240.46259363196,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 12.492532576217757,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 5,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.211111111111099,
+    "x": 63879.76606168356,
+    "y": 82.67150549159217,
+    "z": 17240.91118126247,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 13.087426137253564,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 6,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.233333333333321,
+    "x": 63880.54751734533,
+    "y": 82.67959465858503,
+    "z": 17241.808358836333,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 14.277216265958657,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 7,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.244444444444432,
+    "x": 63880.93824613688,
+    "y": 82.68363922703843,
+    "z": 17242.256948779075,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 14.872112832829812,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 8,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.266666666666654,
+    "x": 63881.719705640025,
+    "y": 82.69172834500944,
+    "z": 17243.154130974628,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 16.061908969599635,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 9,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.277777777777765,
+    "x": 63882.11043635109,
+    "y": 82.69577289892558,
+    "z": 17243.602723226813,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 16.6568085386776,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 10,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.299999999999987,
+    "x": 63882.8918996909,
+    "y": 82.7038620074621,
+    "z": 17244.499910038405,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 17.846610676159944,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 11,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.3111111111110985,
+    "x": 63883.282632319104,
+    "y": 82.70790656635866,
+    "z": 17244.948504597167,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 18.441513243725126,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "live",
+   "n": 12,
+   "state": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.333333333333321,
+    "x": 63884.06409949076,
+    "y": 82.71599570394707,
+    "z": 17245.845696019,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 15542
+   },
+   "moved": 19.631321374386374,
+   "nativeSubmissions": [
+    "measured"
+   ],
+   "physical": 17.356389000516575,
+   "visual": 17.356389000516575,
+   "nativeFace": 17.35638900051657
+  },
+  {
+   "kind": "lifetime",
+   "distant": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.333333333333321,
+    "x": 63884.06409949076,
+    "y": 82.71599570394707,
+    "z": 17245.845696019,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 56,
+    "seams": "56:56,56,56,8",
+    "geometry": 3249
+   },
+   "back": {
+    "mode": "flight",
+    "site": "kings-fields",
+    "t": 4.333333333333321,
+    "x": 63884.06409949076,
+    "y": 82.71599570394707,
+    "z": 17245.845696019,
+    "view": "Chase",
+    "status": "flying",
+    "owner": true,
+    "subdivision": 112,
+    "seams": "112:112,56,56,56",
+    "geometry": 12769
+   },
+   "down": {
+    "height": 15.926654868181325,
+    "land": true,
+    "runway": false
+   },
+   "groundBack": {
+    "height": 15.926654868181325,
+    "land": true,
+    "runway": false
+   },
+   "lastTravel": 19.631321374386374,
+   "retireReasons": [
+    "explicit-same-frame-rollback",
+    "natural-stream-lod-56"
+   ],
+   "oldDisposedNotReinstalled": true,
+   "remainingCandidateGround": false,
+   "point": [
+    64391.8773069925,
+    17481.393550580553
+   ]
+  }
+ ],
+ "admission": {
+  "stockDispatch": true,
+  "initial": {
+   "mode": "dispatch",
+   "site": "kings-fields",
+   "t": 0,
+   "x": 63731.7276997188,
+   "y": 81.27830646539712,
+   "z": 17070.953163152968,
+   "view": "Chase",
+   "status": "flying",
+   "owner": true,
+   "subdivision": 112,
+   "seams": "112:112,56,56,56",
+   "geometry": 12769
+  },
+  "seal": {
+   "exactOrigin": [
+    63976.82375110042,
+    0,
+    18291.05105404871
+   ],
+   "exactWorld": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    63976.82375110042,
+    0,
+    18291.05105404871,
+    1
+   ],
+   "base": {
+    "position": "dfdda2bc261fd76da816ee6933ff36bdebd21168e7da672d8323c04255ae0607",
+    "uv": "3c00666dd06b7b604b9b0d59dd28763b254ad589682890c781a8828eb8c81cde",
+    "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+   },
+   "liveP": "ff45014a87cf52b2f6d2575cd52156006b526ce3af88a3df8676672f063b0650",
+   "nextP": "4f7fa33b3d0bf33b1d9c0ec727e9bf2b488784104bbf75ed1ec983a91c40a27d",
+   "nextIndex": "9831784e518fbf62e5f13006366f7f781726d432b32cf4a9033d76e49de6a319",
+   "vertex": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+   "fragment": "73cab7e333f8ac218b2f12b826ec06f10fcba6a8ed0ceaa827aa2108ddbbfce0",
+   "seam": "112:112,56,56,56",
+   "draw": "",
+   "sourceCount": 12769,
+   "candidateCount": 15542,
+   "plusTriangles": 5542
+  },
+  "lookup": 48248,
+  "witnessCount": 3,
+  "probes": 26
+ },
+ "passed": true
+}
