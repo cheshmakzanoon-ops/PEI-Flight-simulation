@@ -1,0 +1,285 @@
+{
+  "scope": "Detached no raster; adapted ODbL plan only, signed regular render owner and registered N112/N112 south seam required. No terrain, collision, photos, product or old alpha authority.",
+  "origin": [
+    4722.036062017916,
+    27035.379604540376
+  ],
+  "maxFitM": 9.094947017729282e-13,
+  "pathWays": [
+    "1568338914",
+    "1568338915",
+    "1568692025",
+    "258637450"
+  ],
+  "excludedStepsId": "1568692024",
+  "assumedWidthsInPlanM": {
+    "258637450": 1.88,
+    "1568338914": 1.88,
+    "1568338915": 2.15,
+    "1568692025": 2.21
+  },
+  "originalColorsAndGradesNotMeasured": true,
+  "source": {
+    "q": "q1200031",
+    "ordinal": 112,
+    "originalPlan": 266.00909839753035,
+    "fixtures": {
+      "tools/art/dalton-hall/study-data.json": "29548c7b8c67fac4d88633e254701c1f24f2a41151daa73696ee37fb0a240351",
+      "tools/art/dalton-hall/quad/quad-ground.ts": "7812dc3118bc009e9fe7022c103c85302c1003c474839386ff6e444ce5de39e3",
+      "data/odbl/dalton-heritage-quad/draped-walkway.json": "8d2b6c6892722fef88990d853908f97285bd3a2914f3f4a3ea43b44543d364b7",
+      "data/odbl/dalton-heritage-quad/ways.json": "d78c667b089e44222e0958d39e803c883411b50426027da5b3eae23c3b5e1b0c",
+      "src/render/world.ts": "cb3e45fedddd45a71d28c127cb9de0418f5a056c687d5950eacc91f608b46371",
+      "src/sim/terrain.ts": "28e7d7bb77b24a5a6eff45ec6aec60767142a854118ada4e385a1c5957d3393f",
+      "src/render/dalton-main-hip.ts": "b222590f65464603115f354f3e1024c112fef82b33d54dff0ebad0c4aec43690",
+      "src/render/roads.ts": "dbdce54ac6b3b02ab08ad785454a303d89218be038bfda55d30cde544322bd77",
+      "src/render/sidewalks.ts": "02ca9fbc0e85283e1f20a9a3f88c5ea36d5b73d54a66be53a476be6201b7d965",
+      "src/render/parking-surfaces.ts": "bbf91d4f079d34879e254b07716725a2366048c3ecbd06133a7990a6ca905fa5",
+      "src/sim/places.ts": "1d1b57c2304216b3f2dba589c6592b3a01b067d5e0c06956e893a83e324f28e4",
+      "src/app/dalton-campus-option.ts": "21ac54904037edfb5469c2d4c2c524e94fe64c07c1363c2342305114f587ac1e",
+      "public/world/terrain.json": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98",
+      "public/world/cover.json": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab",
+      "public/world/buildings/index.json": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "public/world/buildings/tiles.pack": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+      "public/world/height.bin.gz": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4",
+      "public/world/cover.bin.gz": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+      "public/world/roads.bin.gz": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0"
+    },
+    "fineStudioHeightsUsed": false,
+    "terrainDecoded": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "coverDecoded": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "sidewalkDecoded": "e2dce7c86c4b5cd45ea45fb92ed89c2ae504306e4349e1291e627a669630e384",
+    "parkingDecoded": "071f8b599e27afcda8a1924cb152135f342c47756de1667fea28c0fdbb294303"
+  },
+  "receiver": {
+    "tile": "16-15",
+    "requiredSouthTile": "16-16",
+    "representativeWholeTileSeam": "112:112,112,112,112",
+    "offchartPermutations": 27,
+    "southLODNegatives": [
+      {
+        "key": "112:112,112,56,112",
+        "localYChanges": [
+          [
+            12741,
+            29.1200008392334,
+            28.852142333984375
+          ],
+          [
+            12743,
+            28.14272689819336,
+            28.28071403503418
+          ]
+        ]
+      },
+      {
+        "key": "112:112,112,8,112",
+        "localYChanges": [
+          [
+            12741,
+            29.1200008392334,
+            28.680065155029297
+          ],
+          [
+            12742,
+            28.584285736083984,
+            28.240129470825195
+          ],
+          [
+            12743,
+            28.14272689819336,
+            27.800195693969727
+          ]
+        ]
+      }
+    ],
+    "localSeat": [
+      [
+        12517,
+        1686.4638671875,
+        28.1200008392334,
+        2825.94580078125
+      ],
+      [
+        12628,
+        1577.6597900390625,
+        29.1200008392334,
+        2878.278076171875
+      ],
+      [
+        12629,
+        1632.0618896484375,
+        28.788366317749023,
+        2878.278076171875
+      ],
+      [
+        12630,
+        1686.4638671875,
+        28.161279678344727,
+        2878.278076171875
+      ],
+      [
+        12741,
+        1577.6597900390625,
+        29.1200008392334,
+        2930.6103515625
+      ],
+      [
+        12742,
+        1632.0618896484375,
+        28.584285736083984,
+        2930.6103515625
+      ],
+      [
+        12743,
+        1686.4638671875,
+        28.14272689819336,
+        2930.6103515625
+      ]
+    ],
+    "supportP32": "b8405036a7bd4434ed7581b4dd866e29ac07bc7be9c24d873f0eebe38c333ce7",
+    "N112Regular": true,
+    "edgeYChangedAt112": 211,
+    "southSeamM": 3.824358330701216,
+    "matrix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3046.5154167193305,
+      0,
+      24152.271833799103,
+      1
+    ],
+    "beforeP": "d734ee1e813eb19b75a38dfec24c77245604ae01fa5e248ab1871eaebeb2c13f",
+    "representativeWholeP": "9d1c2ada4d173cb3c957540c824acec936453d6fa5965983fedad7863e36e581",
+    "UV": "d78b3bafafdfb83fa1d8e7bd62b57aefefdcf552aeec2b404c101f5ea3f25a7e",
+    "N": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+    "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "enrolled": [
+      24813,
+      25034,
+      25035,
+      25036,
+      25037
+    ],
+    "minAdjacentLift": 0.03299904691838407,
+    "maxAdjacentLift": 0.033000951165913506,
+    "positivePlaneVisits": 4336
+  },
+  "signedDry": {
+    "broadAabbWithTenCmReserve": true,
+    "linearFootprintSourceTexels": 9,
+    "minimumCoverG": 255,
+    "nearestHeightCells": 6,
+    "minimumHeightWordM": 28
+  },
+  "coOwners": {
+    "checkedBuildingAtlasParts": [
+      "q1200031",
+      "q1200032",
+      "q1200033"
+    ],
+    "byCategory": {
+      "building": {
+        "checked": 6,
+        "minClearanceM": 3.7303743429140024,
+        "nearest": "q1200031:112"
+      },
+      "sidewalk": {
+        "checked": 0,
+        "minClearanceM": 32,
+        "nearest": "none within 32 m bbox (lower bound)"
+      },
+      "parking": {
+        "checked": 0,
+        "minClearanceM": 32,
+        "nearest": "none within 32 m bbox (lower bound)"
+      },
+      "road": {
+        "checked": 2,
+        "minClearanceM": 32,
+        "nearest": "none within 32 m bbox (lower bound)"
+      },
+      "runway": {
+        "checked": 0,
+        "minClearanceM": 32,
+        "nearest": "none within 32 m bbox (lower bound)"
+      }
+    },
+    "runways": [
+      {
+        "id": "CYYG03",
+        "boxDistance": 2661.2109706833403
+      },
+      {
+        "id": "CYYG10",
+        "boxDistance": 4153.603369781261
+      },
+      {
+        "id": "CYSU05",
+        "boxDistance": 56011.669104342946
+      }
+    ]
+  },
+  "typed": {
+    "position": {
+      "bytes": 48672,
+      "sha256": "29ef45f57892fdc425f3dcd238878dee28c5751b8db250cd762cb51dd3b0e989"
+    },
+    "normal": {
+      "bytes": 48672,
+      "sha256": "c23e185ba24920ddc1c42bb0853d9346bc6300ffa7573cc001c0590a58994434"
+    },
+    "receiverFace": {
+      "bytes": 2704,
+      "sha256": "17b8f0bc0a69fdfdb22f922f87cbc9054a65ff66b092d97004c48a5cf390d790"
+    },
+    "pathFace": {
+      "bytes": 2704,
+      "sha256": "8a86690c5f6690d8bfcbf8fd0be1c39466145256aa88177a1f84a94d8508440c"
+    }
+  },
+  "routeCpuOnly": {
+    "maxCenter": 3244.024703103615,
+    "maxSouth": 3421.9719945371025,
+    "minAgl": 40.86743240492849,
+    "maxAgl": 45.07554255465941,
+    "physicalPredicatesOnly": true,
+    "shadowOrCanopyQualification": false,
+    "controllerOrBrowserQualification": false
+  },
+  "mesh": {
+    "sourceArea": 266.0090819345912,
+    "clipArea": 266.0090819345912,
+    "typedArea": 266.009082226519,
+    "minLift": 0.03299904691838407,
+    "maxLift": 0.033000951165913506,
+    "maxPointFacetLeak": 0.0000013426900582950305,
+    "maxSlope": 0.012168703699471888,
+    "smallestTri": 9.416817192686722e-8,
+    "maxAuthoredPlanLoss": 2.5118795932144167e-15,
+    "originalReceiverFloors": [
+      24813,
+      25034,
+      25035,
+      25036,
+      25037
+    ],
+    "sourceFaceCount": 1240,
+    "drawTriangles": 1352,
+    "fullyCoveredSourceFaces": 1240,
+    "liftDesign": 0.033,
+    "drawsWhenStandalone": 1,
+    "hasMap": false,
+    "changesBase": false,
+    "hasCollider": false
+  }
+}
