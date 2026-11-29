@@ -1,0 +1,454 @@
+{
+  "scope": "Source/pose-only geometry range and cohort ordering before imagery. No physical current tree claim, no visibility or native optical confirmation.",
+  "sourceTypedReceiptSHA256": "0c6c9351b90845de33cfd01bbdae3a5dcda9956fedae496ca4689a5ca43f594d",
+  "eligibilityTapeSHA256": "1316ee997c67c4a8417f86fef705cadca064331468e2cab2a560604d1af4544b",
+  "frames": [
+    {
+      "primary": "primary-120",
+      "companion": "companion-120",
+      "sharedExactPotentialRoots": 11,
+      "nominated": [
+        {
+          "id": 1,
+          "words": [
+            1201317981,
+            1108831973,
+            1175683610,
+            1092990419,
+            1092584335,
+            0,
+            1064364644
+          ],
+          "physicalCanonicalStockRoot": [
+            79184.7265625,
+            37.85829544067383,
+            9440.525390625,
+            10.356890678405762,
+            9.969618797302246,
+            0,
+            0.9410765171051025
+          ],
+          "tile": "28-12",
+          "minimumClippedOldPolygonPx2": 20790.63966645603,
+          "firstPose": {
+            "slant": 72.6807743090813,
+            "horizontal": 68.1942208623114,
+            "oldCompletePolygonPx2": 20790.63966645603,
+            "oldPotentialProjectedArea": 21116,
+            "oldPotentialExtent": [
+              158,
+              170
+            ]
+          },
+          "companionPose": {
+            "slant": 68.74625506385591,
+            "horizontal": 63.96960737218724,
+            "oldCompletePolygonPx2": 25542.226479566656,
+            "oldPotentialProjectedArea": 25881,
+            "oldPotentialExtent": [
+              178,
+              181
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "words": [
+            1201317970,
+            1108832440,
+            1175693995,
+            1094568397,
+            1094299061,
+            0,
+            1062206618
+          ],
+          "physicalCanonicalStockRoot": [
+            79184.640625,
+            37.860076904296875,
+            9450.6669921875,
+            11.861767768859863,
+            11.60490894317627,
+            0,
+            0.8124481439590454
+          ],
+          "tile": "28-12",
+          "minimumClippedOldPolygonPx2": 19421.880489494884,
+          "firstPose": {
+            "slant": 79.29976615458561,
+            "horizontal": 75.51997779712933,
+            "oldCompletePolygonPx2": 19421.880489494884,
+            "oldPotentialProjectedArea": 19727,
+            "oldPotentialExtent": [
+              149,
+              159
+            ]
+          },
+          "companionPose": {
+            "slant": 75.02729601025933,
+            "horizontal": 71.00765489014123,
+            "oldCompletePolygonPx2": 23127.64848595392,
+            "oldPotentialProjectedArea": 23467,
+            "oldPotentialExtent": [
+              164,
+              175
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "words": [
+            1201327170,
+            1109174863,
+            1175698266,
+            1091112212,
+            1090188037,
+            1073741824,
+            1067031957
+          ],
+          "physicalCanonicalStockRoot": [
+            79256.515625,
+            39.166316986083984,
+            9454.837890625,
+            8.565692901611328,
+            7.842165470123291,
+            2,
+            1.200121521949768
+          ],
+          "tile": "29-12",
+          "minimumClippedOldPolygonPx2": 15596.200978052919,
+          "firstPose": {
+            "slant": 69.18618701766565,
+            "horizontal": 64.52659784292652,
+            "oldCompletePolygonPx2": 16093.692837278446,
+            "oldPotentialProjectedArea": 16387,
+            "oldPotentialExtent": [
+              139,
+              153
+            ]
+          },
+          "companionPose": {
+            "slant": 65.2032875126246,
+            "horizontal": 60.22077590562208,
+            "oldCompletePolygonPx2": 15596.200978052919,
+            "oldPotentialProjectedArea": 15770,
+            "oldPotentialExtent": [
+              125,
+              147
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "words": [
+            1201323307,
+            1109023594,
+            1175700158,
+            1091329682,
+            1092468389,
+            1077936128,
+            1064005867
+          ],
+          "physicalCanonicalStockRoot": [
+            79226.3359375,
+            38.589271545410156,
+            9456.685546875,
+            8.773088455200195,
+            9.859044075012207,
+            3,
+            0.9196917414665222
+          ],
+          "tile": "29-12",
+          "minimumClippedOldPolygonPx2": 13258.34627307416,
+          "firstPose": {
+            "slant": 68.04788938544185,
+            "horizontal": 63.12673710488146,
+            "oldCompletePolygonPx2": 13258.34627307416,
+            "oldPotentialProjectedArea": 13496,
+            "oldPotentialExtent": [
+              120,
+              121
+            ]
+          },
+          "companionPose": {
+            "slant": 63.29914335299379,
+            "horizontal": 57.95979150069479,
+            "oldCompletePolygonPx2": 15899.359341297299,
+            "oldPotentialProjectedArea": 16172,
+            "oldPotentialExtent": [
+              131,
+              134
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "words": [
+            1201327787,
+            1109244267,
+            1175709030,
+            1090122340,
+            1090419147,
+            1065353216,
+            1062033354
+          ],
+          "physicalCanonicalStockRoot": [
+            79261.3359375,
+            39.43107223510742,
+            9465.349609375,
+            7.81083869934082,
+            7.952367305755615,
+            1,
+            0.8021208047866821
+          ],
+          "tile": "29-12",
+          "minimumClippedOldPolygonPx2": 10494.373242626556,
+          "firstPose": {
+            "slant": 80.11274560905647,
+            "horizontal": 76.05548806749586,
+            "oldCompletePolygonPx2": 11274.593225364268,
+            "oldPotentialProjectedArea": 11517,
+            "oldPotentialExtent": [
+              122,
+              121
+            ]
+          },
+          "companionPose": {
+            "slant": 76.0760927801007,
+            "horizontal": 71.77785922509572,
+            "oldCompletePolygonPx2": 10494.373242626556,
+            "oldPotentialProjectedArea": 10670,
+            "oldPotentialExtent": [
+              103,
+              129
+            ]
+          }
+        },
+        {
+          "id": 6,
+          "words": [
+            1201320994,
+            1108922658,
+            1175694795,
+            1089694900,
+            1091133076,
+            0,
+            1064228826
+          ],
+          "physicalCanonicalStockRoot": [
+            79208.265625,
+            38.20423126220703,
+            9451.4482421875,
+            7.607019424438477,
+            8.585590362548828,
+            0,
+            0.9329811334609985
+          ],
+          "tile": "28-12",
+          "minimumClippedOldPolygonPx2": 10256.077920397162,
+          "firstPose": {
+            "slant": 68.47757419131015,
+            "horizontal": 63.13080838008616,
+            "oldCompletePolygonPx2": 10256.077920397162,
+            "oldPotentialProjectedArea": 10441,
+            "oldPotentialExtent": [
+              105,
+              108
+            ]
+          },
+          "companionPose": {
+            "slant": 63.84932192234347,
+            "horizontal": 58.06081834659681,
+            "oldCompletePolygonPx2": 12347.29070307035,
+            "oldPotentialProjectedArea": 12572,
+            "oldPotentialExtent": [
+              116,
+              120
+            ]
+          }
+        }
+      ],
+      "sourceGeometrySelectionPassed": true
+    },
+    {
+      "primary": "primary-240",
+      "companion": "companion-240",
+      "sharedExactPotentialRoots": 4,
+      "nominated": [
+        {
+          "id": 1,
+          "words": [
+            1201321346,
+            1109089321,
+            1175817976,
+            1092324559,
+            1091161084,
+            1065353216,
+            1064334182
+          ],
+          "physicalCanonicalStockRoot": [
+            79211.015625,
+            38.84000015258789,
+            9571.7421875,
+            9.721877098083496,
+            8.612300872802734,
+            1,
+            0.9392608404159546
+          ],
+          "tile": "29-13",
+          "minimumClippedOldPolygonPx2": 14103.987815148663,
+          "firstPose": {
+            "slant": 66.865470328788,
+            "horizontal": 61.84722946591556,
+            "oldCompletePolygonPx2": 14103.987815148663,
+            "oldPotentialProjectedArea": 14361,
+            "oldPotentialExtent": [
+              117,
+              141
+            ]
+          },
+          "companionPose": {
+            "slant": 62.29628782753205,
+            "horizontal": 56.859650610247634,
+            "oldCompletePolygonPx2": 16942.45190451888,
+            "oldPotentialProjectedArea": 17216,
+            "oldPotentialExtent": [
+              129,
+              156
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "words": [
+            1201322898,
+            1109089321,
+            1175823438,
+            1090257078,
+            1089809802,
+            1073741824,
+            1062043264
+          ],
+          "physicalCanonicalStockRoot": [
+            79223.140625,
+            38.84000015258789,
+            9577.076171875,
+            7.875086784362793,
+            7.661808967590332,
+            2,
+            0.8027114868164062
+          ],
+          "tile": "29-13",
+          "minimumClippedOldPolygonPx2": 10360.16939853545,
+          "firstPose": {
+            "slant": 73.71561583014518,
+            "horizontal": 68.75745722438037,
+            "oldCompletePolygonPx2": 10360.16939853545,
+            "oldPotentialProjectedArea": 10587,
+            "oldPotentialExtent": [
+              109,
+              119
+            ]
+          },
+          "companionPose": {
+            "slant": 69.41160136470113,
+            "horizontal": 64.10603156969512,
+            "oldCompletePolygonPx2": 12546.022633462358,
+            "oldPotentialProjectedArea": 12805,
+            "oldPotentialExtent": [
+              121,
+              134
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "words": [
+            1201323448,
+            1109089321,
+            1175828195,
+            1089375220,
+            1088279769,
+            1065353216,
+            1067067548
+          ],
+          "physicalCanonicalStockRoot": [
+            79227.4375,
+            38.84000015258789,
+            9581.7216796875,
+            7.454584121704102,
+            6.93223237991333,
+            1,
+            1.20436429977417
+          ],
+          "tile": "29-13",
+          "minimumClippedOldPolygonPx2": 8090.717959752801,
+          "firstPose": {
+            "slant": 78.99401130239514,
+            "horizontal": 74.29332067553052,
+            "oldCompletePolygonPx2": 8090.717959752801,
+            "oldPotentialProjectedArea": 8291,
+            "oldPotentialExtent": [
+              96,
+              106
+            ]
+          },
+          "companionPose": {
+            "slant": 74.74599159814562,
+            "horizontal": 69.74528053132042,
+            "oldCompletePolygonPx2": 9701.83795510992,
+            "oldPotentialProjectedArea": 9923,
+            "oldPotentialExtent": [
+              106,
+              118
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "words": [
+            1201325171,
+            1109111510,
+            1175826427,
+            1091519717,
+            1092973432,
+            1065353216,
+            1065560180
+          ],
+          "physicalCanonicalStockRoot": [
+            79240.8984375,
+            38.924644470214844,
+            9579.9951171875,
+            8.954319953918457,
+            10.340690612792969,
+            1,
+            1.024672031402588
+          ],
+          "tile": "29-13",
+          "minimumClippedOldPolygonPx2": 2935.849604332827,
+          "firstPose": {
+            "slant": 81.48461068918131,
+            "horizontal": 77.28773868457316,
+            "oldCompletePolygonPx2": 7864.127789402839,
+            "oldPotentialProjectedArea": 8008,
+            "oldPotentialExtent": [
+              73,
+              131
+            ]
+          },
+          "companionPose": {
+            "slant": 77.68656787927482,
+            "horizontal": 73.25933099693971,
+            "oldCompletePolygonPx2": 2935.849604332827,
+            "oldPotentialProjectedArea": 3034,
+            "oldPotentialExtent": [
+              31,
+              131
+            ]
+          }
+        }
+      ],
+      "sourceGeometrySelectionPassed": true
+    }
+  ],
+  "provisionalNominationsPassed": true
+}

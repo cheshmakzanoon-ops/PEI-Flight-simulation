@@ -1,0 +1,16 @@
+--- src/main.ts
++++ src/main.ts
+@@ -1,3 +1,4 @@
++import {observeKings} from './render/qa-kings-woodland-stock.ts';
+ import {forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+ import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
+ import type {GeorgetownWoodlandAir} from './render/georgetown-woodland-air/controller.ts';
+@@ -1352,7 +1353,7 @@
+     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+-    else renderer.render(scene,camera);
++    else {const base=()=>renderer.render(scene,camera);if(!observeKings(renderer,scene,camera,vegetation,forestStream,terrain,cover,SITES[activeSite].id,ui.mode,view,f,aircraft.root,base))base();}
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };

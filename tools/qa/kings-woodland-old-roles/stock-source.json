@@ -1,0 +1,94 @@
+{
+  "stream-v1": {
+    "tiles": [
+      {
+        "id": "28-12",
+        "sha256": "b97ea5e14d74ddd8cedb900f41d717e592761c63e1131ed8a5895eaebf106171",
+        "pack": "heights-03.pack",
+        "byteRange": [
+          478492,
+          52460
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "29-12",
+        "sha256": "20b80833635289136d82646e4e2da1d745d40b25e03942779923ec31c8a2836e",
+        "pack": "heights-04.pack",
+        "byteRange": [
+          0,
+          49781
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "28-13",
+        "sha256": "6b9e194428f793f533ca11d3a2c559e83c14c293565085da7562a36fdfb634b1",
+        "pack": "heights-05.pack",
+        "byteRange": [
+          204875,
+          37846
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "29-13",
+        "sha256": "4ea1e42854244b0455163062d16439af9135557bd32c2621720d0198713ad8cc",
+        "pack": "heights-05.pack",
+        "byteRange": [
+          242721,
+          24813
+        ],
+        "decoded": 104976
+      }
+    ],
+    "catalogueSHA": "5878c49f6a6c2cb896606c07be2d2943586edad10f45871116d36ef88d716efe"
+  },
+  "crown-v1": {
+    "tiles": [
+      {
+        "id": "28-12",
+        "sha256": "eb7a295ad3a39e2ee26cab0d89f2ef7939d8f08c7e4542f328f7b84338901389",
+        "pack": "crown-04.pack",
+        "byteRange": [
+          57856,
+          61336
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "29-12",
+        "sha256": "ed34c5dac8cb1883de486c8b95f63b584a5c113ff763e9ce46538bcf1931e770",
+        "pack": "crown-04.pack",
+        "byteRange": [
+          119192,
+          56725
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "28-13",
+        "sha256": "5bb1d13b6ec1fbe4b12c18c265faa1c20330d37ba0f1c33bb15cf9c30ff94a32",
+        "pack": "crown-05.pack",
+        "byteRange": [
+          387562,
+          42052
+        ],
+        "decoded": 104976
+      },
+      {
+        "id": "29-13",
+        "sha256": "16bfb311a236e9cdc9027be3d31e2b9600870da918646b66d4273d041e7ca808",
+        "pack": "crown-05.pack",
+        "byteRange": [
+          429614,
+          27396
+        ],
+        "decoded": 104976
+      }
+    ],
+    "catalogueSHA": "54e8689b87a9dc0009ca79e92635460afb459813100d95f634af4be8cf86655a"
+  },
+  "oldAtlasSHA": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+  "base": "a800209a3a5d27175b1017cc24d09c4bf65fe67b"
+}

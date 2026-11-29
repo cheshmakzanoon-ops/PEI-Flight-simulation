@@ -1,0 +1,70 @@
+{
+  "scope": "Archived exact four original local EFI source tiles; no assertion they are loaded or visible in a real view.",
+  "catalogueSHA256": "5878c49f6a6c2cb896606c07be2d2943586edad10f45871116d36ef88d716efe",
+  "boundary": [
+    {
+      "x": -97488.49333500945,
+      "z": -66696.65025233204
+    },
+    {
+      "x": 97488.49333501,
+      "z": 62250.20690217668
+    }
+  ],
+  "projectedTileWidthM": 6093.030833438108,
+  "projectedTileHeightM": 5861.220779750396,
+  "officialInputDerivedOnly": [
+    {
+      "owner": "28-12",
+      "rangeBytes": 52460,
+      "wireSHA256": "69ed4352c27df2bf921a88bf9cabbabdb7f52571451eff8994025ceccec24d07",
+      "decodedSHA256": "b97ea5e14d74ddd8cedb900f41d717e592761c63e1131ed8a5895eaebf106171",
+      "decodedBytes": 104976,
+      "stockWorldMetresHalfOpenXZ": [
+        73116.37000125756,
+        3637.9991046727228,
+        79209.40083469568,
+        9499.219884423117
+      ]
+    },
+    {
+      "owner": "29-12",
+      "rangeBytes": 49781,
+      "wireSHA256": "07f83e59b6036ef700add99bbe11be668879e2483c59d574de8be94cc714724c",
+      "decodedSHA256": "20b80833635289136d82646e4e2da1d745d40b25e03942779923ec31c8a2836e",
+      "decodedBytes": 104976,
+      "stockWorldMetresHalfOpenXZ": [
+        79209.40083469568,
+        3637.9991046727228,
+        85302.43166813378,
+        9499.219884423117
+      ]
+    },
+    {
+      "owner": "28-13",
+      "rangeBytes": 37846,
+      "wireSHA256": "51320cc85c37bfdf22156f55342ea17b36684ee4626383aed709448f2086cc2c",
+      "decodedSHA256": "6b9e194428f793f533ca11d3a2c559e83c14c293565085da7562a36fdfb634b1",
+      "decodedBytes": 104976,
+      "stockWorldMetresHalfOpenXZ": [
+        73116.37000125756,
+        9499.219884423117,
+        79209.40083469568,
+        15360.440664173511
+      ]
+    },
+    {
+      "owner": "29-13",
+      "rangeBytes": 24813,
+      "wireSHA256": "f779e2750a92e86b1e35132efb424ee6cb6c0d72130c2965fd048a0dfa9809a0",
+      "decodedSHA256": "4ea1e42854244b0455163062d16439af9135557bd32c2621720d0198713ad8cc",
+      "decodedBytes": 104976,
+      "stockWorldMetresHalfOpenXZ": [
+        79209.40083469568,
+        9499.219884423117,
+        85302.43166813378,
+        15360.440664173511
+      ]
+    }
+  ]
+}

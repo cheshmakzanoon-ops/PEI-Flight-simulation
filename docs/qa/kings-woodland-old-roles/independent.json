@@ -1,0 +1,526 @@
+{
+  "scope": "Independent stock-only optics in one unchanged virtual Kings route. No art candidate/mount, modern natural-tree inventory or individual MSAA sample positions.",
+  "originalSelectionSHA256": "6123e39a9f1ad01613564930e219ff92656ddb0b750f7e8600651d41181d4e47",
+  "frozenBuildSHA256": "daf017b554031ccc8a71853ee67883052bf98b504ecdb4b6e11c9375c00cf738",
+  "firstNativeIntakeSHA256": "14f4de42b97eb608c72cc98d44c9d0b63df099b2d17f648f19de3f9af5e8df0d",
+  "rawReceiptSHA256": "6b487cbdf8864c8115846cdf5df80812c6084196bfc33b9630ad6729ec350243",
+  "complete": true,
+  "actualObserverErrors": [],
+  "scoreErrors": [],
+  "independentAndAuthorCountsMatch": true,
+  "paired": [
+    {
+      "primary": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "companion": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sameReadablyPersistent": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fixedOpticalMinimum": true
+    },
+    {
+      "primary": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "companion": [
+        1,
+        2,
+        3
+      ],
+      "sameReadablyPersistent": [
+        1,
+        2,
+        3
+      ],
+      "fixedOpticalMinimum": true
+    }
+  ],
+  "producerPrelockPassed": true,
+  "qualifiesOnlyForLaterDetachedArtReview": true,
+  "rows": [
+    {
+      "purePixels": 22197,
+      "fullUnionPixels": 22207,
+      "unionPixels": 23444,
+      "mixedOrUnknownUnassigned": 1247,
+      "fullUnknownNonregisteredIDs": 0,
+      "fullRegisteredEndpointOutsideUnion": 0,
+      "anyRGBAOutsideExactOriginalCard": 0,
+      "unionRGBOutsideExactOriginalCard": 0,
+      "identityRGBOutsideExactOriginalCard": 0,
+      "protectedControlsPureAndAnyOriginalRoleOverlap": {
+        "near": [
+          418,
+          0
+        ],
+        "far": [
+          154855,
+          0
+        ],
+        "aircraft": [
+          12239,
+          0
+        ]
+      },
+      "legs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "register": {
+        "1": {
+          "admitted": true,
+          "pure": 5777,
+          "largest8": 5764,
+          "extent": [
+            118,
+            137
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "2": {
+          "admitted": true,
+          "pure": 5419,
+          "largest8": 5402,
+          "extent": [
+            113,
+            131
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "3": {
+          "admitted": true,
+          "pure": 1707,
+          "largest8": 1704,
+          "extent": [
+            52,
+            55
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "4": {
+          "admitted": true,
+          "pure": 3450,
+          "largest8": 3450,
+          "extent": [
+            57,
+            100
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "5": {
+          "admitted": true,
+          "pure": 3177,
+          "largest8": 3164,
+          "extent": [
+            99,
+            66
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "6": {
+          "admitted": true,
+          "pure": 2667,
+          "largest8": 2645,
+          "extent": [
+            77,
+            95
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        }
+      },
+      "correctScope": true,
+      "pose": "primary-120",
+      "actualM": 123.40407055928056,
+      "time": 2.3777777777777716,
+      "sourcesEpoch": 2,
+      "metadataSHA256": "408f8689f1e6403e147e6b82866f3b1ea4bfe98f17403e00857385ea70087735",
+      "allLocalOpticalCountsMatchAuthor": true,
+      "costAndAuthority": {
+        "calls": 186,
+        "triangles": 431476,
+        "oldCrownGL": [
+          396,
+          397
+        ],
+        "markedCrownGL": [
+          449,
+          450
+        ],
+        "unchangedOriginalShadowGL": [
+          444,
+          445
+        ],
+        "shadowProof": "Original shader body, queue item, instanced GL submission, program/VAO and flags only; no hidden per-sample alpha claim.",
+        "registeredOpaqueAircraftSourceEntries": 117,
+        "oldQueueSHA256": "cbf152fde3bc3aff7ca04e629b99eaa7ebd8d0cb22b467c876e3f7a3e879e096"
+      },
+      "everyRGBAArmTopBottomAndPNGSHARechecked": true
+    },
+    {
+      "purePixels": 26651,
+      "fullUnionPixels": 26655,
+      "unionPixels": 28230,
+      "mixedOrUnknownUnassigned": 1579,
+      "fullUnknownNonregisteredIDs": 0,
+      "fullRegisteredEndpointOutsideUnion": 0,
+      "anyRGBAOutsideExactOriginalCard": 0,
+      "unionRGBOutsideExactOriginalCard": 0,
+      "identityRGBOutsideExactOriginalCard": 0,
+      "protectedControlsPureAndAnyOriginalRoleOverlap": {
+        "near": [
+          2661,
+          0
+        ],
+        "far": [
+          157309,
+          0
+        ],
+        "aircraft": [
+          12242,
+          0
+        ]
+      },
+      "legs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "register": {
+        "1": {
+          "admitted": true,
+          "pure": 7045,
+          "largest8": 7031,
+          "extent": [
+            132,
+            150
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "2": {
+          "admitted": true,
+          "pure": 6439,
+          "largest8": 6429,
+          "extent": [
+            123,
+            143
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "3": {
+          "admitted": true,
+          "pure": 2388,
+          "largest8": 2377,
+          "extent": [
+            57,
+            68
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "4": {
+          "admitted": true,
+          "pure": 4105,
+          "largest8": 4104,
+          "extent": [
+            63,
+            110
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "5": {
+          "admitted": true,
+          "pure": 3480,
+          "largest8": 3457,
+          "extent": [
+            92,
+            67
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "6": {
+          "admitted": true,
+          "pure": 3194,
+          "largest8": 3181,
+          "extent": [
+            86,
+            101
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        }
+      },
+      "correctScope": true,
+      "pose": "companion-120",
+      "actualM": 128.5949664092408,
+      "time": 2.477777777777771,
+      "sourcesEpoch": 2,
+      "metadataSHA256": "7eb2bcbe10c4900ed5140493800f6d7dfbbbeeeb747352ab8e43f72f959d476c",
+      "allLocalOpticalCountsMatchAuthor": true,
+      "costAndAuthority": {
+        "calls": 186,
+        "triangles": 431476,
+        "oldCrownGL": [
+          396,
+          397
+        ],
+        "markedCrownGL": [
+          449,
+          450
+        ],
+        "unchangedOriginalShadowGL": [
+          444,
+          445
+        ],
+        "shadowProof": "Original shader body, queue item, instanced GL submission, program/VAO and flags only; no hidden per-sample alpha claim.",
+        "registeredOpaqueAircraftSourceEntries": 117,
+        "oldQueueSHA256": "cbf152fde3bc3aff7ca04e629b99eaa7ebd8d0cb22b467c876e3f7a3e879e096"
+      },
+      "everyRGBAArmTopBottomAndPNGSHARechecked": true
+    },
+    {
+      "purePixels": 9980,
+      "fullUnionPixels": 9981,
+      "unionPixels": 11667,
+      "mixedOrUnknownUnassigned": 1687,
+      "fullUnknownNonregisteredIDs": 0,
+      "fullRegisteredEndpointOutsideUnion": 0,
+      "anyRGBAOutsideExactOriginalCard": 0,
+      "unionRGBOutsideExactOriginalCard": 0,
+      "identityRGBOutsideExactOriginalCard": 0,
+      "protectedControlsPureAndAnyOriginalRoleOverlap": {
+        "near": [
+          41965,
+          0
+        ],
+        "far": [
+          149857,
+          0
+        ],
+        "aircraft": [
+          12220,
+          0
+        ]
+      },
+      "legs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "register": {
+        "1": {
+          "admitted": true,
+          "pure": 4405,
+          "largest8": 4389,
+          "extent": [
+            102,
+            122
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "2": {
+          "admitted": true,
+          "pure": 1824,
+          "largest8": 1667,
+          "extent": [
+            57,
+            87
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "3": {
+          "admitted": true,
+          "pure": 2551,
+          "largest8": 2547,
+          "extent": [
+            81,
+            72
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "4": {
+          "admitted": true,
+          "pure": 1200,
+          "largest8": 1196,
+          "extent": [
+            41,
+            48
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        }
+      },
+      "correctScope": true,
+      "pose": "primary-240",
+      "actualM": 244.5449200083488,
+      "time": 4.711111111111097,
+      "sourcesEpoch": 3,
+      "metadataSHA256": "4c5b6a6124b39144591fee7dc364ab5fcce040ef5f0c863fa69faafa704875f8",
+      "allLocalOpticalCountsMatchAuthor": true,
+      "costAndAuthority": {
+        "calls": 186,
+        "triangles": 430142,
+        "oldCrownGL": [
+          396,
+          397
+        ],
+        "markedCrownGL": [
+          449,
+          450
+        ],
+        "unchangedOriginalShadowGL": [
+          444,
+          445
+        ],
+        "shadowProof": "Original shader body, queue item, instanced GL submission, program/VAO and flags only; no hidden per-sample alpha claim.",
+        "registeredOpaqueAircraftSourceEntries": 117,
+        "oldQueueSHA256": "cbf152fde3bc3aff7ca04e629b99eaa7ebd8d0cb22b467c876e3f7a3e879e096"
+      },
+      "everyRGBAArmTopBottomAndPNGSHARechecked": true
+    },
+    {
+      "purePixels": 11548,
+      "fullUnionPixels": 11549,
+      "unionPixels": 15111,
+      "mixedOrUnknownUnassigned": 3563,
+      "fullUnknownNonregisteredIDs": 0,
+      "fullRegisteredEndpointOutsideUnion": 0,
+      "anyRGBAOutsideExactOriginalCard": 0,
+      "unionRGBOutsideExactOriginalCard": 0,
+      "identityRGBOutsideExactOriginalCard": 0,
+      "protectedControlsPureAndAnyOriginalRoleOverlap": {
+        "near": [
+          46198,
+          0
+        ],
+        "far": [
+          151823,
+          0
+        ],
+        "aircraft": [
+          12220,
+          0
+        ]
+      },
+      "legs": [
+        1,
+        2,
+        3
+      ],
+      "register": {
+        "1": {
+          "admitted": true,
+          "pure": 5271,
+          "largest8": 5258,
+          "extent": [
+            112,
+            133
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "2": {
+          "admitted": true,
+          "pure": 3203,
+          "largest8": 3159,
+          "extent": [
+            67,
+            98
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "3": {
+          "admitted": true,
+          "pure": 3074,
+          "largest8": 3069,
+          "extent": [
+            90,
+            88
+          ],
+          "outsideOwn": 0,
+          "legible": true
+        },
+        "4": {
+          "admitted": true,
+          "pure": 0,
+          "largest8": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwn": 0,
+          "legible": false
+        }
+      },
+      "correctScope": true,
+      "pose": "companion-240",
+      "actualM": 249.73759982343333,
+      "time": 4.811111111111097,
+      "sourcesEpoch": 3,
+      "metadataSHA256": "590f4309927239b24368e0d06069e5de3f0d9868c893762cf7afe37ff31deaa2",
+      "allLocalOpticalCountsMatchAuthor": true,
+      "costAndAuthority": {
+        "calls": 186,
+        "triangles": 430142,
+        "oldCrownGL": [
+          396,
+          397
+        ],
+        "markedCrownGL": [
+          449,
+          450
+        ],
+        "unchangedOriginalShadowGL": [
+          444,
+          445
+        ],
+        "shadowProof": "Original shader body, queue item, instanced GL submission, program/VAO and flags only; no hidden per-sample alpha claim.",
+        "registeredOpaqueAircraftSourceEntries": 117,
+        "oldQueueSHA256": "cbf152fde3bc3aff7ca04e629b99eaa7ebd8d0cb22b467c876e3f7a3e879e096"
+      },
+      "everyRGBAArmTopBottomAndPNGSHARechecked": true
+    }
+  ]
+}

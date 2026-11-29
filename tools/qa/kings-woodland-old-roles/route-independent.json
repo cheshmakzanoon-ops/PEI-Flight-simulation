@@ -1,0 +1,184 @@
+{
+  "scope": "Real unchanged route coordinates and straight neutral station estimate only; historical regional stand pointers (not admitted named crowns or evidence of visibility).",
+  "row": {
+    "lon": -62.16750720087922,
+    "lat": 46.41638738574205,
+    "id": "kings-woodland-view",
+    "name": "Kings County · woodland view pass",
+    "heading": 195,
+    "height": 26,
+    "region": "Kings County",
+    "note": "Virtual low woodland pass. Enable Woodland scenery view in Standard and cycle to Scenery with V to look down."
+  },
+  "at": {
+    "x": 79256.8246972692,
+    "z": 9294.468816409564
+  },
+  "individualExistingStandIDs": [
+    {
+      "id": "0911576",
+      "stockCount": 1081,
+      "stock": "3cf79412600fa645d0fe1cb861ea248243e464a1a0b6003258c097abb0670b7b",
+      "optionalCount": 364,
+      "additional": "c5db92407762a3d205cb2891a4af8722d83c8936679cf5c11ca6756a1397b70a",
+      "bounds": [
+        -13778.2306,
+        10714.335,
+        -13470.7545,
+        11240.3819
+      ]
+    },
+    {
+      "id": "1900486",
+      "stockCount": 507,
+      "stock": "4da1da8c3adc60724bea10998601b764f6ef7fcd31f27e8862ef6f57056fbacb",
+      "optionalCount": 201,
+      "additional": "435cc3b50f0242816784c294c8a3b91e436f8638f12471cc973d05b58f36a2d7",
+      "bounds": [
+        78810.82,
+        10100.0583,
+        79141.5947,
+        10318.4432
+      ]
+    }
+  ],
+  "flags": {
+    "engage": 655,
+    "release": 920
+  },
+  "rows": [
+    {
+      "virtualHorizontalMetres": 0,
+      "viewApproxMeterXZ": [
+        79256.8246972692,
+        9294.468816409564
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92738.44922018664,
+          "centreM": 92906.9770214654
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 813.7888966692562,
+          "centreM": 973.6989317374683
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 120,
+      "viewApproxMeterXZ": [
+        79225.7664118569,
+        9410.379915564252
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92705.69177792994,
+          "centreM": 92873.88851288805
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 694.7957621019461,
+          "centreM": 853.7551927562013
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 125.5,
+      "viewApproxMeterXZ": [
+        79224.34290710883,
+        9415.692507608843
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92704.19384060484,
+          "centreM": 92872.37538982499
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 689.3502764015572,
+          "centreM": 848.2581528058178
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 130.5,
+      "viewApproxMeterXZ": [
+        79223.04881188332,
+        9420.522136740288
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92702.83234155926,
+          "centreM": 92871.00008466108
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 684.4005914085916,
+          "centreM": 843.2608772578519
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 240,
+      "viewApproxMeterXZ": [
+        79194.70812644459,
+        9526.291014718941
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92673.07814184202,
+          "centreM": 92840.94331566014
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 576.2203864212727,
+          "centreM": 733.8298499309414
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 245.5,
+      "viewApproxMeterXZ": [
+        79193.28462169653,
+        9531.60360676353
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92671.58679927657,
+          "centreM": 92839.43676469516
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 570.7999529323406,
+          "centreM": 728.3338611468165
+        }
+      ]
+    },
+    {
+      "virtualHorizontalMetres": 256,
+      "viewApproxMeterXZ": [
+        79190.56702172295,
+        9541.745827939565
+      ],
+      "stand": [
+        {
+          "id": "0911576",
+          "closestBoundsM": 92668.74053055081,
+          "centreM": 92836.56145887022
+        },
+        {
+          "id": "1900486",
+          "closestBoundsM": 560.4561577440028,
+          "centreM": 717.8416895448023
+        }
+      ]
+    }
+  ]
+}
