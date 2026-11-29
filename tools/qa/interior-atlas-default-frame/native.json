@@ -1,0 +1,172 @@
+{
+  "cases": {
+    "legacy": {
+      "scope": "Reproduced naive render-target switch loses original fractional raster rectangles",
+      "pass": true,
+      "mode": "legacy",
+      "origin": {
+        "viewport": [
+          5,
+          8,
+          338,
+          218
+        ],
+        "scissor": [
+          14,
+          17,
+          302,
+          194
+        ]
+      },
+      "wrong": {
+        "viewport": [
+          4,
+          7,
+          337,
+          217
+        ],
+        "scissor": [
+          13,
+          16,
+          301,
+          193
+        ]
+      },
+      "stockBytesUnchangedBeforeNextDraw": true
+    },
+    "rounded": {
+      "scope": "Detached actual WebGL attachment lifecycle only, no scenery or art admission",
+      "pass": true,
+      "mode": "rounded",
+      "origin": {
+        "viewport": [
+          5,
+          8,
+          338,
+          218
+        ],
+        "scissor": [
+          14,
+          17,
+          302,
+          194
+        ]
+      },
+      "defaultRGBA": "9af2625746c8cf0963bad8da5a0e566f06001dfebcfb136235554f313031a4e6",
+      "defaultSize": [
+        360,
+        234
+      ],
+      "foreground": [
+        0,
+        255,
+        0,
+        255
+      ],
+      "far": [
+        0,
+        0,
+        255,
+        255
+      ],
+      "outside": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oldNativeRendererRestored": true,
+      "publicationFault": "failed"
+    },
+    "floored": {
+      "scope": "Detached actual WebGL attachment lifecycle only, no scenery or art admission",
+      "pass": true,
+      "mode": "floored",
+      "origin": {
+        "viewport": [
+          4,
+          7,
+          337,
+          217
+        ],
+        "scissor": [
+          13,
+          16,
+          301,
+          193
+        ]
+      },
+      "defaultRGBA": "43a7b7d8d7cd98a5ba04588b4a99b61bb4b008bebaf45f0f58e8dc8d420a8f5f",
+      "defaultSize": [
+        360,
+        234
+      ],
+      "foreground": [
+        0,
+        255,
+        0,
+        255
+      ],
+      "far": [
+        0,
+        0,
+        255,
+        255
+      ],
+      "outside": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oldNativeRendererRestored": true,
+      "publicationFault": "failed"
+    },
+    "mixed": {
+      "scope": "Detached actual WebGL attachment lifecycle only, no scenery or art admission",
+      "pass": true,
+      "mode": "mixed",
+      "origin": {
+        "viewport": [
+          5,
+          8,
+          338,
+          218
+        ],
+        "scissor": [
+          13,
+          16,
+          301,
+          193
+        ]
+      },
+      "defaultRGBA": "9af2625746c8cf0963bad8da5a0e566f06001dfebcfb136235554f313031a4e6",
+      "defaultSize": [
+        360,
+        234
+      ],
+      "foreground": [
+        0,
+        255,
+        0,
+        255
+      ],
+      "far": [
+        0,
+        0,
+        255,
+        255
+      ],
+      "outside": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oldNativeRendererRestored": true,
+      "publicationFault": "failed"
+    }
+  },
+  "pass": true,
+  "errors": []
+}
