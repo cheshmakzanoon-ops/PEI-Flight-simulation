@@ -1,0 +1,75 @@
+{
+  "title": "Signed stock canopy nomination, original terrain/cover/roof clearance and initial geometry only; no visibility/optics promotion",
+  "bounds": [
+    50112,
+    34368,
+    50688,
+    34944
+  ],
+  "geographic": [
+    {
+      "lon": -62.54718203325495,
+      "lat": 46.19082705170371
+    },
+    {
+      "lon": -62.53967837846477,
+      "lat": 46.18564538217919
+    }
+  ],
+  "geographicAreaM2": 331776,
+  "stockCensus": 1281,
+  "fourWordRosterSHA256": "d3771130ef9c6ab5d07b362b77f45687624b7e2799fedac7150bacac484c8658",
+  "stockPlaneAtlasSha": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+  "stockPrograms": {
+    "v": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+    "f": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8"
+  },
+  "source": {
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "poses": [
+    {
+      "eligible": 1171,
+      "core": 719,
+      "dist": [
+        679.682,
+        967.998,
+        1259.041
+      ],
+      "air": [
+        0.014,
+        0.02,
+        0.026
+      ],
+      "projectedCenter": [
+        321,
+        323,
+        921,
+        372
+      ],
+      "nearProjectedCountNotVisibility": true
+    },
+    {
+      "eligible": 1281,
+      "core": 747,
+      "dist": [
+        476.282,
+        778.57,
+        1054.92
+      ],
+      "air": [
+        0.01,
+        0.016,
+        0.022
+      ],
+      "projectedCenter": [
+        245,
+        329,
+        1007,
+        416
+      ],
+      "nearProjectedCountNotVisibility": true
+    }
+  ]
+}

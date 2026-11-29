@@ -1,0 +1,533 @@
+{
+  "scope": "Detached same-RAF, same-draw ordinary Georgetown woodland airlight only. No modification to the playable island. Signed canopy forest-regular roots, no footprint / current weather claim.",
+  "frames": [
+    {
+      "exactPose": {
+        "x": 51105.137437011246,
+        "z": 35270.265644296866,
+        "y": 66.10872669732623,
+        "heading": 5.3930673886624785,
+        "pitch": 0.040000000095878334,
+        "bank": 0,
+        "gamma": 0.007372668871798229,
+        "speed": 52.09794692013998,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 14.044444444444398,
+        "vertical": 0.38409743183821143,
+        "alpha": 0.056627486542908556,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "V": [
+        0.6304113076930019,
+        -0.0818389096381221,
+        0.7719352148995683,
+        0,
+        2.7755575615628914e-17,
+        0.9944270434043319,
+        0.10542701430904433,
+        0,
+        -0.7762612853497199,
+        -0.06646238195673342,
+        0.6268980528378102,
+        0,
+        -4838.2541208625335,
+        6458.951470164084,
+        -61589.78182223527,
+        1
+      ],
+      "P": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "camera": [
+        51122.00511957249,
+        70.27079549638573,
+        35284.042236005575
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "tuple": {
+        "position": [
+          -0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          -0.5,
+          -0.5,
+          0,
+          0.5,
+          -0.5,
+          0
+        ],
+        "uv": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "index": [
+          0,
+          2,
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "sun": [
+        -0.5988930707832083,
+        0.7386347872992903,
+        -0.3094280865713243
+      ],
+      "snap": {
+        "revision": 10,
+        "original": 10637,
+        "total": 10802,
+        "otherNear": 64,
+        "otherFar": 8387,
+        "mesh": 566,
+        "geometry": 590,
+        "shadow": 567,
+        "atlasWidth": 1024,
+        "atlasHeight": 512
+      },
+      "seal": [
+        "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+        "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+        "9ae4c7ce429ff5d110a2019fb9e7c35ff400d7562e6dc10161f11a719001ab10",
+        "5f8d24a76d3ecd934e257223890074bfb722352fb275076999785383b4383126",
+        "e4b1d6016388b4b957cc599d64bc3d6875f1df0c50fb1fbf0674f0a899dce209",
+        "7b63a0d1794b42de1597379b8ab20220637615f916dd2d0830f2e257678717df"
+      ],
+      "native": {
+        "old": {
+          "png": "43d184e7acd5058e6685397d7da0d595d80726a5a717cb6c9df930e5455478e7",
+          "RGBA": "67ba68d37a938c1c2261ce61e8d2e2db84132d09480ba77174da5c7ed18f6282",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "off": {
+          "png": "43d184e7acd5058e6685397d7da0d595d80726a5a717cb6c9df930e5455478e7",
+          "RGBA": "67ba68d37a938c1c2261ce61e8d2e2db84132d09480ba77174da5c7ed18f6282",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "next": {
+          "png": "b0b0f0b1b28f6de88d0fb9331f5eed5da1598c701ece15f8b3294b7d0fc66fab",
+          "RGBA": "9598d2598771a9f7daf4d2e994d6773a8b6da0a0db7e00c7f6425b53c3e7dc5e",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "oldA": {
+          "png": "eac147afa59900f4694f5f46b3b2061da8fb466d15965d4af6eb52cd91819db9",
+          "RGBA": "81f5bca481f55fe94d74b8bf189e4e980cd652d59957b181eb89bd6a0113805c",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "oldB": {
+          "png": "f2956c885b8b4c964df175f8ffda74561a8f70cd0d2b1c32996b72992ea314ad",
+          "RGBA": "4579fb349d84cea228f3ace538ef569d3f16e8c54f0c2463397015131dbeea3c",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "nextA": {
+          "png": "eac147afa59900f4694f5f46b3b2061da8fb466d15965d4af6eb52cd91819db9",
+          "RGBA": "81f5bca481f55fe94d74b8bf189e4e980cd652d59957b181eb89bd6a0113805c",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "nextB": {
+          "png": "f2956c885b8b4c964df175f8ffda74561a8f70cd0d2b1c32996b72992ea314ad",
+          "RGBA": "4579fb349d84cea228f3ace538ef569d3f16e8c54f0c2463397015131dbeea3c",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "nearA": {
+          "png": "df7965b8c04cc2dcf6866b40f4703849a35f043f65696021ca8132ea81af7559",
+          "RGBA": "1ed362f75d1e4a2a7b679bbfff7ada64740b9ad5f9485242bb896665f1c94fd0",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "nearB": {
+          "png": "ec332dd8d362294c5e7b78a3a699d38728045bc61404b62ccb747d370af67ef3",
+          "RGBA": "6a83537625bc18e6dcfcabf5e46ff4b85a7138a6f92740b4e72062e8a7a0cb22",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "farA": {
+          "png": "9d6ac37e92ea6cb4f5cc2e68d2e8ddfc57656967b864d81de44e93ff99b3d0ad",
+          "RGBA": "02bdcc32a42453c5f208d0f39975b9b4974aa44325130eaf683b7c72a5860790",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "farB": {
+          "png": "561a9feb3fdcf93e42befdbe59c30b00afe59ff9c24784050e13069ea43b5135",
+          "RGBA": "ce33b3a845fc384f40735b1e83704fd7bf4a46625d0e4f76c4e4da1f1c7c39a0",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "again": {
+          "png": "b0b0f0b1b28f6de88d0fb9331f5eed5da1598c701ece15f8b3294b7d0fc66fab",
+          "RGBA": "9598d2598771a9f7daf4d2e994d6773a8b6da0a0db7e00c7f6425b53c3e7dc5e",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        },
+        "restored": {
+          "png": "43d184e7acd5058e6685397d7da0d595d80726a5a717cb6c9df930e5455478e7",
+          "RGBA": "67ba68d37a938c1c2261ce61e8d2e2db84132d09480ba77174da5c7ed18f6282",
+          "draws": 334,
+          "triangles": 324629,
+          "queue": "382e6f25da30578e990f0e388b9a8b1fd5f7478cccc571382682c600f878efed"
+        }
+      },
+      "scored": {
+        "rgb": 12277,
+        "strong": 11072,
+        "peak": 19,
+        "visibleSupport": 13063,
+        "fullyCovered": 12257,
+        "fullyCoveredStrong": 10700,
+        "exterior": 0,
+        "allAlphaUnchanged": true,
+        "rows": 1171,
+        "fullCoverMaskChange": 0,
+        "signedPaletteMaximumDeviation": 0,
+        "unchangedNearFar4x": {
+          "near": [
+            12093,
+            0
+          ],
+          "far": [
+            13365,
+            0
+          ]
+        },
+        "targetRGBMeanAbsoluteStep": 7.530798727257894,
+        "pass": true
+      }
+    },
+    {
+      "exactPose": {
+        "x": 50952.48268667244,
+        "z": 35141.94673243611,
+        "y": 67.63339792217825,
+        "heading": 5.3930673886624785,
+        "pitch": 0.040000000000832266,
+        "bank": 0,
+        "gamma": 0.007419704444815134,
+        "speed": 52.11247104220342,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 18.00000000000026,
+        "vertical": 0.3866555853045649,
+        "alpha": 0.05658040656256745,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "V": [
+        0.6304096850613221,
+        -0.08184478256933102,
+        0.7719359173837318,
+        -0.0,
+        -2.7755575615628914e-17,
+        0.9944262602565881,
+        0.105434400989888,
+        0,
+        -0.776262603105988,
+        -0.06646686752266444,
+        0.626895945545064,
+        0,
+        -4841.498932890151,
+        6436.870521066908,
+        -61391.61681490473,
+        1
+      ],
+      "P": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "camera": [
+        50969.34613141568,
+        71.79526465977413,
+        35155.719727324074
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "tuple": {
+        "position": [
+          -0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          -0.5,
+          -0.5,
+          0,
+          0.5,
+          -0.5,
+          0
+        ],
+        "uv": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "index": [
+          0,
+          2,
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "sun": [
+        -0.5988930707832083,
+        0.7386347872992903,
+        -0.3094280865713243
+      ],
+      "snap": {
+        "revision": 12,
+        "original": 11640,
+        "total": 11803,
+        "otherNear": 288,
+        "otherFar": 8979,
+        "mesh": 566,
+        "geometry": 590,
+        "shadow": 567,
+        "atlasWidth": 1024,
+        "atlasHeight": 512
+      },
+      "seal": [
+        "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+        "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+        "9ae4c7ce429ff5d110a2019fb9e7c35ff400d7562e6dc10161f11a719001ab10",
+        "5f8d24a76d3ecd934e257223890074bfb722352fb275076999785383b4383126",
+        "1970afd5adbed09e0c1c3a4290cc88e300d9532e59d4adc9cf276e59213d3819",
+        "7b63a0d1794b42de1597379b8ab20220637615f916dd2d0830f2e257678717df"
+      ],
+      "native": {
+        "old": {
+          "png": "2faed0508acba71d1a0d0426344dcc746dd26c6477f51fca2ca92493bade33be",
+          "RGBA": "08405382eccc42264fa97362d08a7c3c8bb1bf0d3f3e6a7b7d13ed6cb6a2d382",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "off": {
+          "png": "2faed0508acba71d1a0d0426344dcc746dd26c6477f51fca2ca92493bade33be",
+          "RGBA": "08405382eccc42264fa97362d08a7c3c8bb1bf0d3f3e6a7b7d13ed6cb6a2d382",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "next": {
+          "png": "450cecfd488b60ebbe35686b360dc4967d51f480937594ea53c718c27295793d",
+          "RGBA": "865f53f70f2c9475f323f8f2e57532457bb4c62c3bae690368f58561d6c457b9",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "oldA": {
+          "png": "c94e170f03dd4ff7d398a271081cd54350aa57270c251aaedbe8d13fa0c444e7",
+          "RGBA": "66bdc1e4f068b8084a5da427ddacd681046792e4d17739839a2a9a3920c9e1ca",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "oldB": {
+          "png": "5df95833c963416383bd0527320a2a38d1a0eb73202c44a20fafbc56e28d079a",
+          "RGBA": "94001f26964b8103185713540ece5e95662e24698a387eb7f2afc4d4a9c1769a",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "nextA": {
+          "png": "c94e170f03dd4ff7d398a271081cd54350aa57270c251aaedbe8d13fa0c444e7",
+          "RGBA": "66bdc1e4f068b8084a5da427ddacd681046792e4d17739839a2a9a3920c9e1ca",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "nextB": {
+          "png": "5df95833c963416383bd0527320a2a38d1a0eb73202c44a20fafbc56e28d079a",
+          "RGBA": "94001f26964b8103185713540ece5e95662e24698a387eb7f2afc4d4a9c1769a",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "nearA": {
+          "png": "68f2f20652f700e8700aae315c8a4cf4665e04b82def9e9423ed9a4321334b91",
+          "RGBA": "db3cac8a59e0844f6aebc60d1283273aead5887ce57b3fb297dc95b08e17e960",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "nearB": {
+          "png": "2c514436bb9670ab32e5ddee1c22c77a5b1995f0d9a070cb7581431be1738510",
+          "RGBA": "92f8a30251535e24c6c96e036c9c66f7e9172339be047db6a8ff59320a1680bb",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "farA": {
+          "png": "01b18a0a7f3b695824b973c64908ae23fadf16d8480938bb2ef5a1ae3c5b165d",
+          "RGBA": "25c7508c0eb68485b21ec1c77adaa43a18d655a9368de3b93d11b956760b240d",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "farB": {
+          "png": "c28a4b64918a89349f0ab46e449422b7989c826cd1864772a0c6752274be1017",
+          "RGBA": "995a4a38d63473cb899c5230d6e40e081c57a44fbdff36e11fc5ee32865a5cd2",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "again": {
+          "png": "450cecfd488b60ebbe35686b360dc4967d51f480937594ea53c718c27295793d",
+          "RGBA": "865f53f70f2c9475f323f8f2e57532457bb4c62c3bae690368f58561d6c457b9",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        },
+        "restored": {
+          "png": "2faed0508acba71d1a0d0426344dcc746dd26c6477f51fca2ca92493bade33be",
+          "RGBA": "08405382eccc42264fa97362d08a7c3c8bb1bf0d3f3e6a7b7d13ed6cb6a2d382",
+          "draws": 335,
+          "triangles": 356529,
+          "queue": "7793f6efada727e10d6e593f86e23a7c06ce4e36fdd785cb0149f04a4776a10f"
+        }
+      },
+      "scored": {
+        "rgb": 24257,
+        "strong": 21640,
+        "peak": 16,
+        "visibleSupport": 25798,
+        "fullyCovered": 24387,
+        "fullyCoveredStrong": 21062,
+        "exterior": 0,
+        "allAlphaUnchanged": true,
+        "rows": 1264,
+        "fullCoverMaskChange": 0,
+        "signedPaletteMaximumDeviation": 0,
+        "unchangedNearFar4x": {
+          "near": [
+            115815,
+            0
+          ],
+          "far": [
+            10879,
+            0
+          ]
+        },
+        "targetRGBMeanAbsoluteStep": 5.957450007517666,
+        "pass": true
+      }
+    }
+  ],
+  "errors": [],
+  "pass": true,
+  "dispatch": {
+    "route": "georgetown-low",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "exists": true,
+    "error": "",
+    "frames": 0
+  },
+  "begin": {
+    "id": "start",
+    "trusted": true
+  },
+  "travelMetres": 199.42220523836255
+}
