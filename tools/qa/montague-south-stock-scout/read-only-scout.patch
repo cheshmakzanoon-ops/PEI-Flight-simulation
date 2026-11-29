@@ -1,0 +1,62 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -393,6 +393,9 @@
+   terrain.meshElevation(daltonStart.x,daltonStart.z))&&
+   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
+  if(daltonSite)SITES.push(DALTON_CAMPUS_ROUTE);
++ let montagueScoutFrame=0;
++ const montagueSouthScout={"id":"montague-heritage-pass","lon":-62.64842103025911,"lat":46.15929683382247,"heading":20.19516765615611,"height":45,"name":"Montague \u00b7 heritage pass","region":"Kings County","note":"Virtual sightseeing only, not an aviation route."};
++ if(options.get('departure')===montagueSouthScout.id)SITES.push(montagueSouthScout);
+  const daylightModule=await daylightJob;
+  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
+  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
+@@ -2253,7 +2256,27 @@
+        try{
+         if(view===0&&(playing||ui.mode==='paused')&&f.status==='flying')
+          endBridgeSun=world.beginBridgeSun(camera,!!endBorden||!!endWood||!!endRim||!!endLake||!!endCapeSky||!!endRiver||!!endPrince||!!endDunelands||!!endRidge||!!endPrinceField||!!endQuay||!!finishFields);
++        (window as unknown as {__peiMontagueScoutFrame?:number}).__peiMontagueScoutFrame=++montagueScoutFrame;
+         drawWorld();
++        if(playing&&view===0&&activeSite>=0&&SITES[activeSite].id===montagueSouthScout.id){
++          const o=projectSite(montagueSouthScout.lon,montagueSouthScout.lat),d=Math.hypot(f.x-o.x,f.z-o.z);
++          const probe=window as unknown as {__peiMontagueScout?:Record<string,unknown>};
++          const results=probe.__peiMontagueScout??={};
++          for(const lo of [300,342,376]){
++            if(d<lo||d>=lo+8||results[lo])continue;
++            const roofs:{role:number,vertices:number}[]=[];
++            scene.traverse(obj=>{
++              if(!(obj instanceof THREE.Mesh)||!obj.visible||!obj.material?.fragmentShader?.includes('shadeMontagueHall'))return;
++              const a=obj.geometry.getAttribute('facadeStyle');
++              if(!a)return;
++              for(const role of [47,48]){let n=0;for(let i=0;i<a.count;i++)if(a.getX(i)===role)n++;
++                roofs.push({role,vertices:n});}
++            });
++            results[lo]={d,position:[f.x,f.y,f.z],camera:camera.position.toArray(),status:f.status,
++              ground:world.groundHeight(f.x,f.z),view,width:renderer.domElement.width,height:renderer.domElement.height,
++              roles:roofs,submittedTileFrame:(window as unknown as {__peiMontaguePaint?:number}).__peiMontaguePaint,frame:montagueScoutFrame,residency:buildings?.diagnostics(),png:renderer.domElement.toDataURL('image/png')};
++          }
++        }
+        }finally{try{endBridgeSun?.();}finally{endWood?.();}}
+       }
+      }finally{eastWallGain.value=0;}
+--- a/src/render/buildings.ts
++++ b/src/render/buildings.ts
+@@ -1838,6 +1838,9 @@
+   }
+   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.setAttribute('topFlag',new THREE.Float32BufferAttribute(R,1));g.setAttribute('facadeStyle',new THREE.Uint8BufferAttribute(F,1));g.computeVertexNormals();g.computeBoundingSphere();
+   const mesh=new THREE.Mesh(g,actualPrince?this.sourceNeutralMaterial():actualRustico&&this.rusticoNeutralMat?this.rusticoNeutralMat:tile.id===SOURIS_ROOF.sourceTileId&&this.sourisMat?this.sourisMat:tile.id===WATER_STREET_TILE&&this.waterStreetMat?this.waterStreetMat:tile.id===VICTORIA_TILE&&this.victoriaMat?this.victoriaMat:tile.id===MONTAGUE_HALL_TILE&&this.montagueMat?this.montagueMat:tile.id===MCLEAN_TILE&&this.sourisMcleanMat?this.sourisMcleanMat:this.mat);mesh.position.set(ox,0,oz);
++  if(tile.id==='q103301'&&mesh.material===this.montagueMat){
++   mesh.onAfterRender=()=>{const q=window as unknown as {__peiMontagueScoutFrame?:number;__peiMontaguePaint?:number};q.__peiMontaguePaint=q.__peiMontagueScoutFrame;};
++  }
+   if(usedDalton)mesh.userData.daltonMainHip=true;
+   if(westSpan&&mesh.material===this.mat&&!townSpans?.length){
+    const token={atlas:this.atlasHash??'',tile:tile.id,wire:massingChunk??'',row:SRS_WEST_WALL.row,ordinal:SRS_WEST_WALL.ordinal};
+--- a/vite.config.ts
++++ b/vite.config.ts
+@@ -2,6 +2,7 @@
+ export default defineConfig({
+  base:'./',
+  build:{
++  copyPublicDir:false,
+   target:'es2022',
+   chunkSizeWarningLimit:700,
+   rollupOptions:{

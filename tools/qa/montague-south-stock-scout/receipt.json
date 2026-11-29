@@ -1,0 +1,151 @@
+{
+  "scope": "Private Montague route scout: unchanged ordinary native flight renderer, no new appearance or geometry.",
+  "cuts": {
+    "300": {
+      "d": 304.46315899826004,
+      "position": [
+        42456.05335720493,
+        79.08341346655216,
+        37591.19618710938
+      ],
+      "camera": [
+        42448.29477752563,
+        83.24721495588871,
+        37611.7451332353
+      ],
+      "status": "flying",
+      "ground": 31.41390895807726,
+      "view": 0,
+      "width": 1080,
+      "height": 700,
+      "roles": [
+        {
+          "role": 47,
+          "vertices": 1935
+        },
+        {
+          "role": 48,
+          "vertices": 3657
+        }
+      ],
+      "submittedTileFrame": 84,
+      "frame": 84,
+      "residency": {
+        "wanted": 11,
+        "ready": 11,
+        "loading": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "asset": "300-original.png",
+      "pngSHA256": "dbfa898c3dc31f2c9aa405167394d5c5594226f8fa0e360136ccc665f94ed474"
+    },
+    "342": {
+      "d": 344.0687381459756,
+      "position": [
+        42471.067085297815,
+        79.36131673816928,
+        37554.54663228499
+      ],
+      "camera": [
+        42463.11918645436,
+        83.5215248256525,
+        37575.5577720534
+      ],
+      "status": "flying",
+      "ground": 29.118308921610716,
+      "view": 0,
+      "width": 1080,
+      "height": 700,
+      "roles": [
+        {
+          "role": 47,
+          "vertices": 1935
+        },
+        {
+          "role": 48,
+          "vertices": 3657
+        }
+      ],
+      "submittedTileFrame": 114,
+      "frame": 114,
+      "residency": {
+        "wanted": 11,
+        "ready": 11,
+        "loading": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "asset": "342-original.png",
+      "pngSHA256": "278cf3670d76f6d6f46e8cc7baa396e79f4a111e1c145c0929076f74ad6cd12a"
+    },
+    "376": {
+      "d": 377.8531537921591,
+      "position": [
+        42483.87401292388,
+        79.59893709830077,
+        37523.28372541883
+      ],
+      "camera": [
+        42475.781541747136,
+        83.75637220479332,
+        37544.647827603665
+      ],
+      "status": "flying",
+      "ground": 26.572002126024586,
+      "view": 0,
+      "width": 1080,
+      "height": 700,
+      "roles": [
+        {
+          "role": 47,
+          "vertices": 1935
+        },
+        {
+          "role": 48,
+          "vertices": 3657
+        }
+      ],
+      "submittedTileFrame": 142,
+      "frame": 142,
+      "residency": {
+        "wanted": 11,
+        "ready": 11,
+        "loading": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "asset": "376-original.png",
+      "pngSHA256": "be79640d4ecb1a8b23824698a51efc56beef8b19f64138af1b7265a4217257bb"
+    }
+  },
+  "errors": [],
+  "requests": [
+    [
+      "index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+    ],
+    [
+      "tiles.pack",
+      200,
+      "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+    ]
+  ],
+  "dispatch": [
+    "montague-heritage-pass",
+    42340.63205930455,
+    77.09537797586256,
+    37872.9331906751,
+    32.095377975862554,
+    "Chase",
+    {
+      "wanted": 11,
+      "ready": 11,
+      "loading": 0,
+      "pending": 0,
+      "failed": 0
+    },
+    null
+  ]
+}

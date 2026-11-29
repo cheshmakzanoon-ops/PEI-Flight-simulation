@@ -1,0 +1,33 @@
+{
+  "windows": [
+    [
+      300,
+      308
+    ],
+    [
+      342,
+      350
+    ],
+    [
+      376,
+      384
+    ]
+  ],
+  "site": {
+    "id": "montague-heritage-pass",
+    "lon": -62.64842103025911,
+    "lat": 46.15929683382247,
+    "heading": 20.19516765615611,
+    "height": 45,
+    "name": "Montague \u00b7 heritage pass",
+    "region": "Kings County",
+    "note": "Virtual sightseeing only, not an aviation route."
+  },
+  "criteria": [
+    "actual neutral Chase only and plane stays flying",
+    "current signed tile is drawn unchanged and both distinct house silhouettes unobstructed by cockpit/UI/canopy in at least two windows",
+    "at least late view shows a separable shaded verandah under its roof, not just the residence footprint",
+    "zero console/page errors; stock geometry ownership rows verified and products gated independently",
+    "do not adjust windows after reading an actual frame"
+  ]
+}
