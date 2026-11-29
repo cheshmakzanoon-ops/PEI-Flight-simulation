@@ -8,43 +8,62 @@
       "off": {
         "calls": 251,
         "triangles": 230852,
-        "sha256": "e6f914d9e6c2b037c40bb6b22f081a4f655adda82458b9a0662e78f5be07835a"
+        "sha256": "b1071d4dfaf0b0cfdb1819f7901d81733d4e9db1f97f7a2026e180257cf88bab"
       },
       "on": {
         "calls": 252,
         "triangles": 231236,
-        "sha256": "44a351df54f8ad2a9e14ccec92c8af591faa46b5e795697638c44c071f0071e5"
+        "sha256": "4fbafc91504656bfbd28ff4e35209985e731d0fbb27a5a6ce7705a331e9511a1"
       },
       "restore": {
         "calls": 251,
         "triangles": 230852,
-        "sha256": "e6f914d9e6c2b037c40bb6b22f081a4f655adda82458b9a0662e78f5be07835a"
+        "sha256": "b1071d4dfaf0b0cfdb1819f7901d81733d4e9db1f97f7a2026e180257cf88bab"
+      },
+      "final": {
+        "calls": 251,
+        "triangles": 230852,
+        "sha256": "b1071d4dfaf0b0cfdb1819f7901d81733d4e9db1f97f7a2026e180257cf88bab"
+      },
+      "bezelLow": {
+        "calls": 251,
+        "triangles": 230852,
+        "sha256": "0c21412aa361b68ee14fe34bca9edcd884a786a03c3e2b765b8dc30c91602051"
+      },
+      "bezelHigh": {
+        "calls": 251,
+        "triangles": 230852,
+        "sha256": "c9d9060d7670782891196b2462d08471dfd8fe9152fad8ce3d6ddfc2ae98488a"
       },
       "contextSamples": 4,
       "camera": 5.637413483941685,
       "view": 1,
+      "visibleStockRimPixels": 21150,
+      "rgbChangesAtOldRimPixels": 0,
+      "fullyMarkedRimPixels": 18876,
+      "rgbChangesAtFullyMarkedRimPixels": 0,
       "byDial": [
         {
-          "rgbPixels": 12866,
+          "rgbPixels": 11770,
           "brightDetailPixels": 925
         },
         {
-          "rgbPixels": 12791,
-          "brightDetailPixels": 1153
+          "rgbPixels": 11846,
+          "brightDetailPixels": 1155
         },
         {
-          "rgbPixels": 12898,
+          "rgbPixels": 11949,
           "brightDetailPixels": 779
         },
         {
-          "rgbPixels": 12885,
-          "brightDetailPixels": 641
+          "rgbPixels": 11792,
+          "brightDetailPixels": 639
         }
       ],
       "observedOriginalBrightDetail": 3498,
       "retainedAbove90PercentOfOriginalBrightness": 3498,
       "difference": {
-        "rgbPixels": 51702,
+        "rgbPixels": 47357,
         "outside": 0,
         "alpha": 0,
         "maxRGBCode": 8
@@ -52,51 +71,84 @@
     },
     {
       "off": {
-        "calls": 255,
-        "triangles": 262342,
-        "sha256": "3cc214386f937491085c403a4da88b4e7f150bc31f7f98737adbf11823b07128"
+        "calls": 253,
+        "triangles": 237126,
+        "sha256": "a45fac030ead83de2b3ba3c0c444afa4cf0a966634b048b8c1500713d5cf7186"
       },
       "on": {
-        "calls": 256,
-        "triangles": 262726,
-        "sha256": "5deaf12dd451e6da59f397ec6f8c80760a61a7ef93849f130789095329a235a4"
+        "calls": 254,
+        "triangles": 237510,
+        "sha256": "0c47a52b03608d22ac4da75e66dcead8329ee10a30343d63640e008c3e7f34b5"
       },
       "restore": {
-        "calls": 255,
-        "triangles": 262342,
-        "sha256": "3cc214386f937491085c403a4da88b4e7f150bc31f7f98737adbf11823b07128"
+        "calls": 253,
+        "triangles": 237126,
+        "sha256": "a45fac030ead83de2b3ba3c0c444afa4cf0a966634b048b8c1500713d5cf7186"
+      },
+      "final": {
+        "calls": 253,
+        "triangles": 237126,
+        "sha256": "a45fac030ead83de2b3ba3c0c444afa4cf0a966634b048b8c1500713d5cf7186"
+      },
+      "bezelLow": {
+        "calls": 253,
+        "triangles": 237126,
+        "sha256": "5f48d73e21069dab2fd57314c1bc6c386222522f2005db9c7166210f85b10615"
+      },
+      "bezelHigh": {
+        "calls": 253,
+        "triangles": 237126,
+        "sha256": "665029bfb9bcff0cfeb42a6706a95ea8af4493aef15ddf0176ffdb87e9076336"
       },
       "contextSamples": 4,
-      "camera": 5.673214769376781,
+      "camera": 5.6502083952252065,
       "view": 1,
+      "visibleStockRimPixels": 21150,
+      "rgbChangesAtOldRimPixels": 0,
+      "fullyMarkedRimPixels": 18876,
+      "rgbChangesAtFullyMarkedRimPixels": 0,
       "byDial": [
         {
-          "rgbPixels": 12881,
-          "brightDetailPixels": 923
+          "rgbPixels": 11783,
+          "brightDetailPixels": 926
         },
         {
-          "rgbPixels": 12799,
-          "brightDetailPixels": 1155
+          "rgbPixels": 11852,
+          "brightDetailPixels": 1152
         },
         {
-          "rgbPixels": 12902,
+          "rgbPixels": 11949,
           "brightDetailPixels": 779
         },
         {
-          "rgbPixels": 12881,
-          "brightDetailPixels": 643
+          "rgbPixels": 11792,
+          "brightDetailPixels": 654
         }
       ],
-      "observedOriginalBrightDetail": 3500,
-      "retainedAbove90PercentOfOriginalBrightness": 3500,
+      "observedOriginalBrightDetail": 3511,
+      "retainedAbove90PercentOfOriginalBrightness": 3511,
       "difference": {
-        "rgbPixels": 51725,
+        "rgbPixels": 47376,
         "outside": 0,
         "alpha": 0,
         "maxRGBCode": 8
       }
     }
   ],
+  "exterior": {
+    "view": 2,
+    "old": {
+      "calls": 340,
+      "triangles": 251090,
+      "sha256": "727f152dcccbccd87c49cae9bff9e2fe7bafcc127e445b04122a7157a86e13b0"
+    },
+    "withGlassVisibleInHiddenCockpit": {
+      "calls": 340,
+      "triangles": 251090,
+      "sha256": "727f152dcccbccd87c49cae9bff9e2fe7bafcc127e445b04122a7157a86e13b0"
+    },
+    "exact": true
+  },
   "nativeROI": [
     286,
     600,

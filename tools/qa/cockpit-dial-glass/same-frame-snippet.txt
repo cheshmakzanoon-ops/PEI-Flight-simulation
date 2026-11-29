@@ -1,0 +1,41 @@
+  const diag=window as unknown as {qaDialCapture?:boolean;qaDialResult?:unknown};
+  const a=aircraft.cockpit.getObjectByName('Survey cockpit instrument glass');
+  if(diag.qaDialCapture&&ui.mode==='flight'&&a instanceof THREE.Mesh){
+   diag.qaDialCapture=false;
+   const shot=(b:boolean)=>{
+    a.visible=b;standardWorld();
+    return {image:renderer.domElement.toDataURL(),calls:renderer.info.render.calls,
+      triangles:renderer.info.render.triangles};
+   };
+   try{
+    const off=shot(false),on=shot(true),restore=shot(false);
+    const p=a.geometry.getAttribute('position');
+    a.updateMatrixWorld(true);
+    const pre=new THREE.Vector3();
+    const rings=Array.from({length:4},(_,i)=>Array.from({length:32},(_,k)=>{
+     pre.fromBufferAttribute(p,i*65+33+k).applyMatrix4(a.matrixWorld).project(camera);
+     return [(pre.x+1)*renderer.domElement.width*.5,(1-pre.y)*renderer.domElement.height*.5];
+    }));
+    const rims=aircraft.cockpit.children.filter(m=>m instanceof THREE.Mesh&&m.geometry instanceof THREE.TorusGeometry&&
+      m.geometry.parameters.radius===.076&&m.geometry.parameters.tube===.006);
+    if(rims.length!==4)throw new Error('Expected exactly four original dial rims');
+    const marked=(value:number)=>{
+     const marker=new THREE.MeshBasicMaterial({color:value,toneMapped:false});
+     const send=renderer.renderBufferDirect;
+     const take:typeof send=(...params)=>{
+      if(rims.includes(params[4]))params[3]=marker;
+      return send.call(renderer,...params);
+     };
+     renderer.renderBufferDirect=take;
+     try{return shot(false);}finally{
+      if(renderer.renderBufferDirect===take)renderer.renderBufferDirect=send;
+      marker.dispose();
+     }
+    };
+    const bezelLow=view===1?marked(0):undefined,bezelHigh=view===1?marked(0xffffff):undefined;
+    const final=shot(false); // leave the real, unmodified stock screen for this diagnostic frame only
+    diag.qaDialResult={off,on,restore,final,bezelLow,bezelHigh,rings,contextSamples:gl.getParameter(gl.SAMPLES),
+      camera:f.heading,view};
+   }finally{a.visible=true;}
+   return;
+  }

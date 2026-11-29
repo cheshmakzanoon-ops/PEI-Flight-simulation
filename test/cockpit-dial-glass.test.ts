@@ -63,3 +63,19 @@ test('the real aircraft hides the covers outside Cockpit and never adds them to 
   else Reflect.deleteProperty(globalThis,'document');
  }
 });
+test('glazing exposes both real bezel planes in the shader and a local coordinate per vertex',()=>{
+ const sky=new THREE.Texture(),m=makeCockpitDialGlass(sky),g=m.geometry;
+ assert.equal(g.getAttribute('dialAperture').count,260);
+ assert.equal(g.getAttribute('dialAperture').itemSize,2);
+ const body=m.material.fragmentShader;
+ assert.match(body,/-1\.189-glassSeat\.z/);
+ assert.match(body,/-1\.177-glassSeat\.z/);
+ assert.match(body,/smoothstep\(0\.,\.00115,\.0688-radius\)/);
+ assert(m.material.vertexShader.includes('dot(eye,modelMatrix[2].xyz)'));
+ for(let i=0;i<260;i++){
+  const a=g.getAttribute('dialAperture');
+  const h=Math.hypot(a.getX(i),a.getY(i));
+  assert(h<=.069201);
+ }
+ m.geometry.dispose();m.material.dispose();sky.dispose();
+});
