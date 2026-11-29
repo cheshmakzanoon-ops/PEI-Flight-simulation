@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
-if [ "$#" != 1 ]; then echo 'Usage: bash prepare.sh <new output directory>' >&2; exit 64; fi
+if [ "$#" -lt 1 ] || [ "$#" -gt 2 ] || { [ "$#" -eq 2 ] && [ "$2" != "--sparse" ]; }; then
+  echo 'Usage: bash prepare.sh <new output directory> [--sparse]' >&2; exit 64
+fi
+variant=${2-}
 here=$(cd "$(dirname "$0")" && pwd -P)
 src=$(git -C "$here" rev-parse --show-toplevel)
 ref=4f5a2c111cd16607efc51c056fd1d224a9aa9262
@@ -19,6 +22,16 @@ test -d "$src/node_modules"
 ln -s "$src/node_modules" "$work/app/node_modules"
 ln -s "$src/public" "$work/app/public"
 patch -d "$work/app" -p1 < "$here/main.patch"
+if [ "$variant" = "--sparse" ]; then
+  for s in seacow-clay-study seacow-clay-receiver seacow-native; do
+    cp "$work/app/src/$s.ts" "$work/app/src/$s-dense-v1.ts"
+    cp "$here/sparse/$s.ts" "$work/app/src/$s.ts"
+  done
+  sed -i 's|./seacow-clay-study.ts|./seacow-clay-study-dense-v1.ts|' "$work/app/src/seacow-clay-receiver-dense-v1.ts"
+  sed -i 's|./seacow-clay-receiver.ts|./seacow-clay-receiver-dense-v1.ts|' "$work/app/src/seacow-native-dense-v1.ts"
+  cp "$here/sparse/capture.py" "$work/qa/capture.py"
+  patch -d "$work/app" -p1 < "$here/sparse/main.patch"
+fi
 (cd "$work/app"; node_modules/.bin/tsc --noEmit -p tsconfig.json)
 (cd "$work"; node build.mjs)
 echo "Serve from the scratch directory with: python3 qa/serve.py --port 4819"

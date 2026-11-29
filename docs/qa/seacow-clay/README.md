@@ -31,3 +31,15 @@ line is still present; it was not repaired by changing colors.
 
 Read the [independent projection and appearance receipt](independent-review.json)
 or [rebuild the detached comparison](../../../tools/art/seacow-clay-study/).
+
+### Sparse filtered trial
+
+A separate version leaves the original mesh and its position/UV buffers
+literally in place and encodes the signed flag and bank distance from
+vertex ordinals. The [same-frame independent comparison](sparse-independent-review.json)
+confirmed both native mask palettes were identical to the dense version,
+with zero spill onto the old wet margins or other faces. Filtering small
+details improved how the shader is sampled, but did **not** remove the
+retaining-wall look. This version is not in the playable build either.
+The [engineering notes](../../../tools/art/seacow-clay-study/sparse/)
+document the original buffer sizes and exact replay instructions.
