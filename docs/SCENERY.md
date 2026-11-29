@@ -169,3 +169,7 @@ Original Three.js exterior studies for [Province House](qa/province-house-study.
 separate from the playable atlas. The
 [Green Gables gravel fixture](qa/gables-gravel.md) is a material test,
 not a courtyard reconstruction.
+
+### Detached architectural studies
+
+[Dalton Hall, Charlottetown](../tools/art/dalton-hall/README.md) includes a measured main roof, an original study of the Heritage Quad façade, and repeatable native studio views. It is not installed in Standard scenery.

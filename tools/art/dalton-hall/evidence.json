@@ -1,0 +1,141 @@
+{
+  "scope": "Official federal evidence for the separately estimated hipped main volume, not trim/facade dimensions or game integration.",
+  "officialPhotosBundled": false,
+  "sceneMounted": false,
+  "originalAtlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "originalOwner": {
+    "tile": "q1200031",
+    "ordinal": 112,
+    "sha256": "11560f74d476f94fecac4bb98299bd989ce89b0ed48d9d5f1a50a84ea4b0c571"
+  },
+  "heightEvidence": {
+    "source": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/10_3-mosaic-1m",
+    "nativeBox": [
+      382348,
+      197202,
+      382402,
+      197254
+    ],
+    "shape": [
+      52,
+      54
+    ],
+    "srs": "NAD83(CSRS) / Canada Atlas Lambert",
+    "firstCell": [
+      2382348.5,
+      302797.5
+    ],
+    "surfaceAndGroundSha256": "f5cbbe87ca40208610d72d54d9c4d47c543062d3be22ab123420f8acf9391e6e",
+    "interiorRoofCells": 358,
+    "windowElevationsM": [
+      [
+        27.747438430786133,
+        27.90805835723877,
+        29.631991386413574,
+        44.106332778930664,
+        50.246463012695266,
+        51.517784118652344
+      ],
+      [
+        27.720457077026367,
+        27.863096237182617,
+        28.433298110961914,
+        28.544232749938963,
+        28.606464290618895,
+        28.633882522583008
+      ]
+    ],
+    "interiorElevationM": [
+      41.35185623168945,
+      42.61521949768066,
+      43.835378646850586,
+      45.3835090637207,
+      45.60069515228272,
+      45.62070846557617
+    ]
+  },
+  "sourceFits": {
+    "datum": "CGVD2013 absolute m",
+    "center": [
+      2382375.56554668,
+      302773.6917272097
+    ],
+    "basis": [
+      [
+        0.715528974700297,
+        -0.6985830561675123
+      ],
+      [
+        0.6985830561675123,
+        0.715528974700297
+      ]
+    ],
+    "planes": [
+      [
+        50.6417800205534,
+        0.5129649314684428,
+        -0.11999999999999998
+      ],
+      [
+        49.61004741774755,
+        -0.3729017889536944,
+        -0.11999999999999998
+      ],
+      [
+        46.71234276946847,
+        -0.036619452582142685,
+        0.6396803843081604
+      ],
+      [
+        44.81031048280952,
+        0.035076006111386726,
+        -0.608518442429356
+      ]
+    ],
+    "sampleCounts": [
+      272,
+      86
+    ],
+    "holdout": "phase 2 of (floor(X / 3) + 2 * floor(Y / 3)) modulo 4 over 1 m cell centers > 1.5 m inside the footprint",
+    "heldResultsPureHipOnly": {
+      "stockFlat": [
+        1.6400699615478516,
+        3.283191680908203,
+        4.201099395751953
+      ],
+      "fitted": [
+        0.14861124791223546,
+        0.7398812240397596,
+        1.2517145946832002
+      ],
+      "statistics": [
+        "median absolute error",
+        "90th percentile absolute error",
+        "maximum absolute error"
+      ]
+    }
+  },
+  "independentGeometry": "73 main cap triangles, 70 enclosing body triangles, 31 original lower toe heights.",
+  "editorial": [
+    {
+      "pose": "quad",
+      "sha": "607d161746518e9546739fad3bcc7639d9a01703081178f6c5c13258994fae82",
+      "kind": "asset editor only",
+      "calls": 8,
+      "triangles": 6053,
+      "samples": 4,
+      "file": "quad-daylight.webp",
+      "thumbnailSha256": "f232fbd7079614c64c854f4ca9185b2b1a3889304d3d2b6a8a3d67494d49a769"
+    },
+    {
+      "pose": "hip-directional",
+      "sha": "ef69a659116759152372965b482b4fc2d082906c98abd4e417c68bb9c7d9f574",
+      "kind": "asset editor only",
+      "calls": 15,
+      "triangles": 12104,
+      "samples": 4,
+      "file": "hip-daylight.webp",
+      "thumbnailSha256": "d10db37461c2e4f4580bacce7948366aa04e8b2c94f8c0bf07b1b509692351da"
+    }
+  ]
+}
