@@ -828,6 +828,14 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(standardPrince&&(after==='dispatch'||before==='dispatch'&&after!=='flight')){
+    princeReadyDisplayed=false;princeDispatchClearance=undefined;
+    if(after==='dispatch'){
+     if(princeMeasuredFlight||princeHeldFlight)world.clearPrinceLandscape();
+     princeMeasuredFlight=undefined;princeHeldFlight=undefined;
+     if(ui.selected===activeSite&&SITES[activeSite]?.id===PRINCE_LANDSCAPE_ROUTE&&f.time>0)reposition(activeSite);
+    }
+   }
    if(after==='dispatch'||after!=='flight'&&after!=='paused'){seacowClay?.reset();forestPreview?.reset();}
    if(forestAir.requested&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===GEORGETOWN_AIR_ROUTE&&f.time>0)reposition(activeSite);
    if(seacowClayOption.requested&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===SEACOW_CLAY_ROUTE&&f.time>0)

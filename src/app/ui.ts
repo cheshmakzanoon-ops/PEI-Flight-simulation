@@ -91,10 +91,10 @@ export class UI {
   </section>
   <section class="regional-detail" id="prince-landscape-lens" hidden>
     <div><span class="eyebrow">PRINCE GRASSLAND</span><small id="prince-landscape-info">${prince.active?
-     'Checking the measured land. A flight started before it is ready keeps the original ground.':stockPrince?'Original ground selected for this comparison.':!prince.compatible?
+     'Checking the measured land. A flight started before it is ready keeps the original ground.':stockPrince?'Original ground selected for this comparison.':!prince.compatible&&!normalPrince?
      'Unavailable with the current scenery settings.':'See the surveyed field contours. This changes local ground contact.'}</small></div>
     <button type="button" id="prince-landscape-switch" aria-describedby="prince-landscape-info"
-     ${!prince.compatible&&!prince.selected&&!stockPrince?'disabled':''}>${princeTitle}</button>
+     ${!prince.compatible&&!prince.selected&&!stockPrince&&!normalPrince?'disabled':''}>${princeTitle}</button>
   </section>
   <details class="scenery-reviews"><summary>Optional scenery studies <span id="scenery-review-count">${reviewCount?reviewCount+' selected':''}</span></summary><div class="scenery-review-list">${reviewOptions}
   <p class="review-note">Apply reloads the map and keeps your departure.</p><button type="button" id="apply-scenery-reviews" disabled>Apply studies</button></div></details><div class="brief-meta"><span>Aircraft <b>Survey 01</b></span><span>Conditions <b>Late summer</b></span></div><button class="gold" id="start">Begin flight <span aria-hidden="true">→</span></button></section>

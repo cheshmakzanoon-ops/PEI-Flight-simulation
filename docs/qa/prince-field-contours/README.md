@@ -97,3 +97,9 @@ neither original flight view was re-rendered or selected again to obtain it.
 The [independent calibration replay](standard-msaa-coverage-independent.json)
 records exact isolated sample support, not the per-sample contributions of
 the full scene or a guarantee across all renderers.
+
+Returning to Dispatch starts a fresh readiness check for the same route.
+The [browser reentry check](standard-reentry.json) flew the measured field
+twice from the same original launch point, then selected the original
+ground and verified that no terrain source was requested. Unrelated North
+Cape comparison options stayed selected throughout.
