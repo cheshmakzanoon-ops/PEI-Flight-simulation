@@ -249,6 +249,9 @@ export class Buildings {
  private rusticoHarbourRoof=false;
  private capitalSourceRoof=false;
  enableCapitalSourceRoof(){this.capitalSourceRoof=true;}
+ private standardEastRoofs=false;
+ private readonly eastRoofLeases=new WeakMap<THREE.Mesh,()=>void>();
+ enableStandardEastRoofs(){if(!this.shadowedBuildings&&!this.eastWallOptics)this.standardEastRoofs=true;}
  private elmiraStation=false;
  private readonly elmiraLeases=new WeakMap<THREE.Mesh,()=>void>();
  enableElmiraStation(){this.elmiraStation=true;}
@@ -902,6 +905,7 @@ export class Buildings {
     if(this.chunkObserver?.id===id){this.chunkObserver.content=undefined;this.chunkObserver.mesh=undefined;}
     if(this.opticalOwnerObserver?.id===id){this.opticalOwnerObserver.content=undefined;this.opticalOwnerObserver.mesh=undefined;}
     if(this.eastVillageObserver?.id===id){this.eastVillageObserver.content=undefined;this.eastVillageObserver.mesh=undefined;}
+    this.eastRoofLeases.get(m)?.();this.eastRoofLeases.delete(m);
     this.elmiraLeases.get(m)?.();this.elmiraLeases.delete(m);
     if(id===SPINNAKERS_TILE&&this.spinnakers?.assembled)this.scene.remove(this.spinnakers.assembled);m.geometry.dispose();this.meshes.delete(id);
     if(this.kingsResident?.mesh===m)this.kingsResident=undefined;
@@ -1162,13 +1166,17 @@ export class Buildings {
    const eye=this.eastVillageObserver,eastVillageTap=eye&&eye.id===tile.id&&eye.offset===tile.offset&&eye.size===tile.bytes;
    const seawardRoofTap=this.seawardRoofWatch&&!!this.residentProofIndex&&tile.id==='q12000111'&&tile.offset===2066452&&tile.bytes===11843;
    let seawardRoofBytes:ArrayBuffer|undefined;
+   const ordinaryEast=this.standardEastRoofs&&!rimTap&&!eastVillageTap&&!!globalThis.crypto?.subtle&&
+    this.atlasHash==='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'&&tile.id==='q1333'&&
+    tile.count===222&&tile.offset===3260377&&tile.bytes===9073;
+   let eastRoofsWire:ArrayBuffer|undefined;
    let observed:ArrayBuffer|undefined,kingsWire:ArrayBuffer|undefined,churchWire:ArrayBuffer|undefined;
    const kings=this.standardKingsRidge&&!!this.residentProofIndex&&kingsCrownTile(this.atlasHash,tile);
    const nativeChurch=this.standardIndianRiver&&!!this.residentProofIndex&&indianRiverResidentTile(this.atlasHash,tile);
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(vicVacant||candidate||capitalCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(ordinaryEast||vicVacant||candidate||capitalCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
@@ -1177,6 +1185,7 @@ export class Buildings {
     if(schoolLink)schoolWire=raw;
     if(foundersWest)foundersWire=raw;
     if(tapped||eastVillageTap||rimTap)observed=raw;
+    if(ordinaryEast)eastRoofsWire=raw;
     if(seawardRoofTap)seawardRoofBytes=raw;
     if(kings)kingsWire=raw;
     if(nativeChurch)churchWire=raw;
@@ -1229,6 +1238,17 @@ export class Buildings {
     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};
    this.meshes.set(tile.id,mesh);this.scene.add(mesh);if(wharf)this.scene.add(wharf);
    // Publish all stock neighbours and release this streaming slot first. A slow, absent or rejected optional asset cannot hold the tile.
+   if(eastRoofsWire&&features.length===222&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
+    const pin=this.pinAuthoredOwner(mesh),wire=eastRoofsWire,mat=this.mat,version=mat.version;
+    const before=mesh.onBeforeRender,after=mesh.onAfterRender,vertex=mat.vertexShader,fragment=mat.fragmentShader;
+    let retired=false,release:(()=>void)|undefined;
+    const current=()=>!retired&&this.wanted.has(tile.id)&&this.meshes.get(tile.id)===mesh&&pin.baseOwner()&&
+     mesh.geometry===pin.stock&&mesh.onBeforeRender===before&&mesh.onAfterRender===after&&
+     mat.version===version&&mat.vertexShader===vertex&&mat.fragmentShader===fragment;
+    this.eastRoofLeases.set(mesh,()=>{retired=true;release?.();});
+    void import('./east-roof-standard.ts').then(m=>m.installEastRoofs({mesh:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,wire,current}))
+     .then(lease=>{if(retired)lease?.();else release=lease;}).catch(()=>{});
+   }
    if(elmiraCandidate&&massingChunk==='f55e626176b8f9d0b6d28d574140df901293af5be805f6ab63a0df05c1e61f84'&&features.length===284&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);let art:(()=>void)|undefined;
     const active=()=>!controller.signal.aborted&&this.wanted.has(tile.id)&&this.meshes.get(tile.id)===mesh&&mesh.parent===this.scene&&mesh.visible&&mesh.material===this.mat;

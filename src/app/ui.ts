@@ -175,8 +175,8 @@ export class UI {
     card.status==='blocked'?'Unavailable with the current scenery settings.':card.description;
   const button=$<HTMLButtonElement>('landmark-preview-switch');
   button.disabled=card.status==='blocked';
-  button.textContent=card.status==='selected'?'Use original':'Preview';
-  button.setAttribute('aria-label',(card.status==='selected'?'Turn off ':'Preview ')+card.title);
+  button.textContent=card.action??(card.status==='selected'?'Use original':'Preview');
+  button.setAttribute('aria-label',card.action??((card.status==='selected'?'Turn off ':'Preview ')+card.title));
  }
  /** This status never requests scenery; only an explicitly scoped caller may show it. */
  setLocalScenery(label:string,state:'waiting'|'ready'|'stock'|'other'){

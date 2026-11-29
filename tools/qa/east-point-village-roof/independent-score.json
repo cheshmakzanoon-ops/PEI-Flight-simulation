@@ -1,0 +1,224 @@
+{
+  "scope": "Independent raw native pixel replay, geometric support through camera P/V, and mathematical lower-wall rays. Ray sample positions are reference quadrature, not claimed hardware MSAA sample coordinates.",
+  "nativeSHA": "7864c5b9bc8c83c61161710f72247ad13c7fc8f3b1b7c6bcfecd8555b1375dca",
+  "row49Only": true,
+  "frames": [
+    {
+      "travelM": 259.59392629488127,
+      "simulatedSeconds": 5.177777777777762,
+      "positionDelta": 713,
+      "strongRGB": 425,
+      "oldTris": 319031,
+      "newTris": 319065,
+      "sameDraws": 348,
+      "geoProjection": {
+        "additionalPixelReserve": 0.0,
+        "outsideRGB": 0,
+        "outsideIndependentRoleMarker": 0,
+        "strongUniquelySupportRow48": 0,
+        "strongUniquelySupportRow49": 425
+      },
+      "matchedNativeLowerWall": {
+        "row": 49,
+        "mutualOpaque": 651,
+        "differingChannels_1Or2": 274,
+        "differingPixels_Above2": 26,
+        "mostChanged": 21,
+        "above2LocationsXY": [
+          [
+            198,
+            367
+          ],
+          [
+            199,
+            367
+          ],
+          [
+            197,
+            368
+          ],
+          [
+            199,
+            368
+          ],
+          [
+            201,
+            368
+          ],
+          [
+            203,
+            368
+          ],
+          [
+            242,
+            368
+          ],
+          [
+            243,
+            368
+          ],
+          [
+            199,
+            369
+          ],
+          [
+            201,
+            369
+          ],
+          [
+            243,
+            369
+          ],
+          [
+            227,
+            370
+          ],
+          [
+            228,
+            370
+          ],
+          [
+            229,
+            370
+          ],
+          [
+            230,
+            370
+          ],
+          [
+            243,
+            370
+          ],
+          [
+            198,
+            371
+          ],
+          [
+            199,
+            371
+          ],
+          [
+            220,
+            371
+          ],
+          [
+            223,
+            371
+          ],
+          [
+            243,
+            371
+          ],
+          [
+            203,
+            372
+          ],
+          [
+            221,
+            374
+          ],
+          [
+            229,
+            374
+          ],
+          [
+            202,
+            376
+          ],
+          [
+            230,
+            378
+          ]
+        ]
+      },
+      "lowerWallReference": {
+        "referenceRaysSameOldWallNormal": 130,
+        "maxRayDistanceDifferenceMetres": 0.0001599203437763208,
+        "maxInterpolatedUVDifference": 3.2581854762976204e-05
+      }
+    },
+    {
+      "travelM": 296.3766073946782,
+      "simulatedSeconds": 5.911111111111093,
+      "positionDelta": 894,
+      "strongRGB": 577,
+      "oldTris": 320903,
+      "newTris": 320937,
+      "sameDraws": 348,
+      "geoProjection": {
+        "additionalPixelReserve": 0.0,
+        "outsideRGB": 0,
+        "outsideIndependentRoleMarker": 0,
+        "strongUniquelySupportRow48": 0,
+        "strongUniquelySupportRow49": 577
+      },
+      "matchedNativeLowerWall": {
+        "row": 49,
+        "mutualOpaque": 901,
+        "differingChannels_1Or2": 295,
+        "differingPixels_Above2": 6,
+        "mostChanged": 6,
+        "above2LocationsXY": [
+          [
+            142,
+            390
+          ],
+          [
+            146,
+            391
+          ],
+          [
+            151,
+            392
+          ],
+          [
+            169,
+            393
+          ],
+          [
+            170,
+            393
+          ],
+          [
+            171,
+            393
+          ]
+        ]
+      },
+      "lowerWallReference": {
+        "referenceRaysSameOldWallNormal": 30,
+        "maxRayDistanceDifferenceMetres": 0.00018613343084439293,
+        "maxInterpolatedUVDifference": 3.798566458520275e-05
+      }
+    },
+    {
+      "travelM": 446.3302845835929,
+      "simulatedSeconds": 8.899999999999972,
+      "positionDelta": 0,
+      "strongRGB": 0,
+      "oldTris": 324196,
+      "newTris": 324230,
+      "sameDraws": 349,
+      "geoProjection": {
+        "additionalPixelReserve": 0.0,
+        "outsideRGB": 0,
+        "outsideIndependentRoleMarker": 0,
+        "strongUniquelySupportRow48": 0,
+        "strongUniquelySupportRow49": 0
+      },
+      "matchedNativeLowerWall": {
+        "row": 49,
+        "mutualOpaque": 0,
+        "differingChannels_1Or2": 0,
+        "differingPixels_Above2": 0,
+        "mostChanged": null,
+        "above2LocationsXY": []
+      },
+      "lowerWallReference": {
+        "referenceRaysSameOldWallNormal": 0,
+        "maxRayDistanceDifferenceMetres": 0.0,
+        "maxInterpolatedUVDifference": 0.0
+      }
+    }
+  ]
+}

@@ -52,4 +52,4 @@ node --experimental-strip-types "$study/replacement.mjs" /tmp/east-point-rim.jso
 cmp /tmp/east-point-rim.json "$study/seven-lane-proof.json"
 ```
 
-The [normal Chase comparisons](ordinary-chase/) now show both rebuilt roofs in a private flight test, including an unchanged out-of-view frame. Standard still uses the original roof geometry. The separate [explicit roof-form preview](../../../../docs/qa/east-point-roof-rim-preview.md) can replay the scoped geometry.
+The [normal Chase comparisons](ordinary-chase/) now show both rebuilt roofs in a private flight test, including an unchanged out-of-view frame. The [later Standard release](../../../../docs/qa/east-point-village-roof.md) promotes row 49 only; row 48 remains stock. The separate [explicit roof-form preview](../../../../docs/qa/east-point-roof-rim-preview.md) can replay the scoped geometry.

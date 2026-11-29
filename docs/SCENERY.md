@@ -19,6 +19,8 @@ approach](qa/victoria-timber-approach.md) and [east-side grove](qa/victoria-east
 the water, with the [short, seaward-facing tower](qa/wrights-front-bluff.md)
 to the right. Both are Standard departures.
 
+**East Point, Kings County:** the existing **East Point · lighthouse pass** includes [one measured village roof](qa/east-point-village-roof.md). Choose **Use original flat roof** in Dispatch for the stock comparison.
+
 **Tignish, Prince County:** choose **Tignish · neighbourhood pass** to compare the low town skyline with a [2020 LiDAR-supported roof](qa/tignish-neighbour-roof.md) north of the church.
 
 **Charlottetown, Queens County:** on **Charlottetown · northern rooftops**, look left of the nose for a [surveyed pitched roof among the trees](qa/charlottetown-north-roof.md).
@@ -59,7 +61,7 @@ In Dispatch, choose **Use detailed preview** to enable the [curated profile](qa/
 | --- | --- | --- |
 | West Cape, Eastern Kings and Hermanville | `?stockRegionalWind` | Standard includes [74 earlier turbines](qa/regional-wind.md) and [seven Eastern Kings Phase II turbines](qa/east-point-phase-ii.md). Select **Eastern Kings · turbine skyline** to see both local arrays. Use `?stockEastPointPhaseII` to compare without the new turbines. The earlier arrays retain their [moving blade shadows](qa/regional-wind-rotor-light.md). |
 | East Point village | `?departure=east-light&eastPointWallPreview=1` | [Optional close wall finish](qa/east-point-wall-finish/) on twelve existing buildings. Wait for the Dispatch readiness message; Standard remains the default. |
-| East Point roof forms | `?departure=east-light&eastPointRimPreview=1` | [Two measured roof forms and their upper-wall joins](qa/east-point-roof-rim-preview.md). Separate from the wall finish option; Standard is unchanged. |
+| East Point roof forms | `?departure=east-light&eastPointRimPreview=1` | [Two measured roof forms and their upper-wall joins](qa/east-point-roof-rim-preview.md). Historical two-roof comparison, separate from the walls option. Standard promotes only the independently corroborated western roof. |
 | Summerside railway roof | `?departure=spinnakers-low&railShinglePreview=1` | [Optional roof material on the original authored station](qa/summerside-rail-roof-preview.md). Standard and the station shadow comparison use their original finishes. |
 | North Cape | `?stockNorthCapeWind` | Standard streams [all 16 commercial turbines](qa/north-cape-turbines.md) near the [wind farm low pass](qa/north-cape-departure.md). The flag hides them; `?northCapeWind` retains the older shadow study. |
 | North Cape lighthouse | `?departure=northcape-light-low&northCapeLightPreview` | [Optional offshore pass and modeled lighthouse](qa/north-cape-lighthouse-preview.md). Wait for the lighthouse readiness message, then begin in Chase. |

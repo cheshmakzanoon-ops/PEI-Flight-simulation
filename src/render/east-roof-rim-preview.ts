@@ -1,55 +1,13 @@
 import * as T from 'three';
 import {EAST_RIM_ROUTE} from '../app/east-roof-rim-option.ts';
-import {eastRoofRimWire as q} from './east-roof-rim-wire.generated.ts';
-
-export type EastRimOwner = Readonly<{
- wire:ArrayBuffer;mesh:T.Mesh<T.BufferGeometry,T.ShaderMaterial>;current:()=>boolean
-}>;
+import {prepareEastRim as prepare,type EastRimOwner} from './east-roof-rim-geometry.ts';
+export type {EastRimOwner} from './east-roof-rim-geometry.ts';
 export type EastRimFrame = Readonly<{
  route:string;selected:boolean;mode:string;view:number;flight:object;time:number;status:string
 }>;
 type Direct=T.WebGLRenderer['renderBufferDirect'];
-const names=['position','uv','color','topFlag','normal','facadeStyle'] as const;
 const same=<V>(a:ArrayLike<V>,b:ArrayLike<V>)=>a.length===b.length&&Array.prototype.every.call(a,(v:V,i:number)=>v===b[i]);
-const bytes=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
-const hash=async(a:Uint8Array)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a.slice().buffer)),
- x=>x.toString(16).padStart(2,'0')).join('');
-const exactShape=(g:T.BufferGeometry)=>!g.index&&!g.groups.length&&g.drawRange.start===0&&g.drawRange.count===Infinity&&
- names.every(k=>g.getAttribute(k) instanceof T.BufferAttribute)&&Object.keys(g.attributes).length===names.length&&
- !Object.keys(g.morphAttributes).length;
 const readyRoute=(f:EastRimFrame)=>f.route===EAST_RIM_ROUTE&&f.selected&&f.mode==='dispatch'&&f.time===0&&f.status==='flying';
-
-async function prepare(src:EastRimOwner){
- if(!globalThis.crypto?.subtle||!src.current())return;
- const {mesh,wire}=src,g=mesh.geometry,mat=mesh.material;
- const table=names.map(k=>g.getAttribute(k)) as T.BufferAttribute[];
- const versions=table.map(a=>a.version),arrays=table.map(a=>a.array);
- const matrix=mesh.matrixWorld.elements.slice(),shader=[mat.vertexShader,mat.fragmentShader] as const;
- const valid=()=>src.current()&&mesh.geometry===g&&mesh.material===mat&&same(mesh.position.toArray(),q.owner)&&
-  same(matrix,mesh.matrixWorld.elements)&&mesh.visible&&!mesh.castShadow&&!mesh.receiveShadow&&
-  mesh.layers.mask===1&&!mat.transparent&&mat.depthTest&&mat.depthWrite&&mat.colorWrite&&
-  mat.vertexShader===shader[0]&&mat.fragmentShader===shader[1]&&exactShape(g)&&
-  table.every((a,i)=>a===g.getAttribute(names[i])&&a.version===versions[i]&&a.array===arrays[i]);
- if(!valid()||await hash(new Uint8Array(wire))!==q.sourceWire||!valid())return;
- const candidate=new T.BufferGeometry();
- try{
-  for(let i=0;i<names.length;i++){
-   const k=names[i],prior=table[i],spec=q.lane[k],Ctor=k==='facadeStyle'?Uint8Array:Float32Array;
-   if(!(prior.array instanceof Ctor)||prior.normalized||prior.itemSize!==spec.size||prior.count!==q.sourceVertices||
-      await hash(bytes(prior.array))!==spec.pin||!valid())throw Error('old geometry '+k);
-   const unit=Ctor.BYTES_PER_ELEMENT,srcBytes=bytes(prior.array),
-    low=q.oldRows[0]*unit*spec.size,high=q.oldRows[1]*unit*spec.size;
-   const insertion=Uint8Array.from(atob(spec.inserted),c=>c.charCodeAt(0));
-   const next=new Uint8Array(q.nextVertices*unit*spec.size);
-   next.set(srcBytes.subarray(0,low));next.set(insertion,low);next.set(srcBytes.subarray(high),low+insertion.length);
-   if(await hash(next)!==spec.newProof||!valid())throw Error('new geometry '+k);
-   candidate.setAttribute(k,new T.BufferAttribute(new Ctor(next.buffer),spec.size));
-  }
-  candidate.computeBoundingSphere();
-  if(!valid()||!candidate.boundingSphere||!Number.isFinite(candidate.boundingSphere.radius))throw Error('expired geometry');
-  return {mesh,g,mat,candidate,valid,dispose:()=>candidate.dispose()};
- }catch{candidate.dispose();return;}
-}
 
 type Built=NonNullable<Awaited<ReturnType<typeof prepare>>>;
 type Surface=Readonly<{w:number;h:number;ratio:number}>;

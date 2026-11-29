@@ -4,10 +4,8 @@ The [Dispatch browser check](landmark-dispatch-browser.json) selected this
 option by keyboard, observed the existing preview draw in flight, then
 restored the original appearance without changing departure.
 
-In Dispatch, select **East Point · lighthouse pass** and choose **Preview**
-under **East Point roof forms**. Choose **Use original** to turn it off.
-On a local build you can also append
-`?departure=east-light&eastPointRimPreview=1` to the simulator URL.
+In ordinary Standard, **East Point · lighthouse pass** now streams [one of these two roofs](east-point-village-roof.md). The Dispatch control compares that single roof with the original flat building. The older two-roof comparison is still available explicitly at `?departure=east-light&eastPointRimPreview=1`; **Use original flat roofs** restores both originals.
+
 Wait for **East Point roof forms preview ready.** in Dispatch before
 choosing **Begin flight**, then view the approach in Chase. An early
 launch keeps the original geometry for that flight. Choose the
@@ -29,8 +27,7 @@ row. A plain browser launch also rendered the alternate positions with
 diagnostics absent. The [matched comparisons](../../tools/art/east-point-measured-roofs/rim/ordinary-chase/)
 show the original and rebuilt roofs drawn within the same frames;
 the view was unchanged once the roofs were out of view. The preview
-falls back on unsupported renderer settings and never replaces the
-original material or default geometry. Native checks kept the original roof when
+falls back on unsupported renderer settings and does not replace the original material. The default one-roof path is a separate streamed geometry operation. Native checks kept the original roof when
 antialiasing was unavailable or the verified module arrived after Begin.
 The prior wall preview still reached its original active draw independently.
 

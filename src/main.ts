@@ -8,7 +8,7 @@ import {woodDryGradeOption} from './app/wood-dry-grade-option.ts';
 import {tignishRoofRequested} from './render/tignish-neighbour-roofs.ts';
 import {HANGAR9_ROUTE,hangar9Consent,hangar9StockSearch} from './app/hangar9-preview-option.ts';
 import {Hangar9Preview} from './render/hangar9-preview.ts';
-import {EAST_RIM_ROUTE,eastRimConsent,eastRimStockSearch} from './app/east-roof-rim-option.ts';
+import {EAST_RIM_ROUTE,eastRimConsent,eastRimStockSearch,eastRoofChoice} from './app/east-roof-rim-option.ts';
 import type {EastRimOwner,EastRimPreview} from './render/east-roof-rim-preview.ts';
 import {RAIL_SHINGLE_ROUTE,railShingleConsent,railShingleStockSearch} from './app/rail-shingle-option.ts';
 import type {RailShinglePreview} from './render/rail-shingle-preview.ts';
@@ -922,6 +922,7 @@ async function run(){
  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
+  if(eastRoofChoice(location.search)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
   if(hangar9Apron){
    const read=v.observeHangar9Owner();

@@ -1,0 +1,159 @@
+{
+ "observations": {
+  "flatOriginal": {
+   "route": "departure=east-light&diagnostics&stockEastPointRoofs=1",
+   "action": "Use Standard roof form",
+   "real": {
+    "count": 11988,
+    "drawn": 1,
+    "state": {
+     "mode": "dispatch",
+     "site": "east-light",
+     "view": "Chase",
+     "t": 0,
+     "x": 94579.19105359512,
+     "y": 57.945,
+     "z": 5480.241429066863,
+     "status": "flying",
+     "count": 11988,
+     "promoted": false,
+     "lease": false,
+     "standard": false,
+     "origin": [
+      89807.85854948164,
+      0,
+      4457.559458530726
+     ]
+    }
+   }
+  },
+  "normalViaButton": {
+   "route": "diagnostics&departure=east-light",
+   "action": "Use original flat roof",
+   "real": {
+    "mode": "dispatch",
+    "site": "east-light",
+    "view": "Chase",
+    "t": 0,
+    "x": 94579.19105359512,
+    "y": 57.945,
+    "z": 5480.241429066863,
+    "status": "flying",
+    "count": 12090,
+    "promoted": true,
+    "lease": true,
+    "standard": true,
+    "origin": [
+     89807.85854948164,
+     0,
+     4457.559458530726
+    ]
+   }
+  },
+  "roundTripOriginal": {
+   "route": "diagnostics&departure=east-light&stockEastPointRoofs=1",
+   "real": {
+    "count": 11988,
+    "drawn": 1,
+    "state": {
+     "mode": "dispatch",
+     "site": "east-light",
+     "view": "Chase",
+     "t": 0,
+     "x": 94579.19105359512,
+     "y": 57.945,
+     "z": 5480.241429066863,
+     "status": "flying",
+     "count": 11988,
+     "promoted": false,
+     "lease": false,
+     "standard": false,
+     "origin": [
+      89807.85854948164,
+      0,
+      4457.559458530726
+     ]
+    }
+   }
+  },
+  "legacyTwoRoof": {
+   "state": {
+    "mode": "flight",
+    "site": "east-light",
+    "view": "Chase",
+    "t": 0.6888888888888884,
+    "x": 94547.28090143489,
+    "y": 58.07525005855262,
+    "z": 5467.061176397035,
+    "status": "flying",
+    "count": 11988,
+    "promoted": false,
+    "lease": false,
+    "standard": false,
+    "origin": [
+     89807.85854948164,
+     0,
+     4457.559458530726
+    ]
+   },
+   "preview": {
+    "phase": "active",
+    "reason": "",
+    "submitted": true
+   },
+   "renderedNativeByExistingGuard": true
+  },
+  "legacyFittedWall": {
+   "state": {
+    "mode": "flight",
+    "site": "east-light",
+    "view": "Chase",
+    "t": 0.6888888888888884,
+    "x": 94547.28090143489,
+    "y": 58.07525005855262,
+    "z": 5467.061176397035,
+    "status": "flying",
+    "count": 11988,
+    "promoted": false,
+    "lease": false,
+    "standard": false,
+    "origin": [
+     89807.85854948164,
+     0,
+     4457.559458530726
+    ]
+   },
+   "preview": {
+    "phase": "active",
+    "gain": 1
+   }
+  },
+  "conflictingLegacyOptions": {
+   "real": {
+    "count": 11988,
+    "drawn": 1,
+    "state": {
+     "mode": "dispatch",
+     "site": "east-light",
+     "view": "Chase",
+     "t": 0,
+     "x": 94579.19105359512,
+     "y": 57.945,
+     "z": 5480.241429066863,
+     "status": "flying",
+     "count": 11988,
+     "promoted": false,
+     "lease": false,
+     "standard": false,
+     "origin": [
+      89807.85854948164,
+      0,
+      4457.559458530726
+     ]
+    }
+   },
+   "bothOriginal": true
+  }
+ },
+ "errors": []
+}

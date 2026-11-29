@@ -1,6 +1,6 @@
 import {woodDryGradeOption} from './wood-dry-grade-option.ts';
 import {HANGAR9_OPTION,HANGAR9_ROUTE,hangar9Consent} from './hangar9-preview-option.ts';
-import {EAST_RIM_OPTION,EAST_RIM_ROUTE,eastRimConsent} from './east-roof-rim-option.ts';
+import {EAST_RIM_OPTION,EAST_RIM_ROUTE,EAST_RIM_STOCK,eastRimConsent,eastRoofChoice} from './east-roof-rim-option.ts';
 import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-shingle-option.ts';
 
 const CARDS=[
@@ -15,7 +15,7 @@ const CARDS=[
   description:'See a finish that makes the station roof folds easier to read. The roof shape and flight controls stay the same.'},
 ] as const;
 type Status='available'|'selected'|'blocked';
-export type LandmarkPreviewCard=Readonly<{title:string;description:string;status:Status;url?:string;selectedDescription?:string}>;
+export type LandmarkPreviewCard=Readonly<{title:string;description:string;status:Status;url?:string;action?:string;selectedDescription?:string}>;
 
 function pieces(q:string){return q.replace(/^\?/,'').split('&').filter(Boolean);}
 const isKey=(piece:string,key:string)=>new URLSearchParams('&'+piece).has(key);
@@ -27,6 +27,19 @@ export function landmarkPreviewCard(originalHref:string,selectedRoute:string):La
  const describe=(status:Status,url?:string):LandmarkPreviewCard=>({title:card.title,description:card.description,status,url,
   ...('selectedDescription'in card?{selectedDescription:card.selectedDescription}:{})});
  const selected=card.accept(raw),parts=pieces(raw);
+ if(card.flag===EAST_RIM_OPTION){
+  const mode=eastRoofChoice(raw);
+  if(mode!=='other'||selected){
+   const showStock=mode==='standard'||selected,action=showStock?(selected?'Use original flat roofs':'Use original flat roof'):'Use Standard roof form';
+   const next=parts.filter(p=>!isKey(p,'departure')&&!isKey(p,EAST_RIM_STOCK)&&!isKey(p,EAST_RIM_OPTION));
+   next.push('departure='+encodeURIComponent(selectedRoute));if(showStock)next.push(EAST_RIM_STOCK+'=1');
+   u.search=next.join('&');
+   const description=selected?'The explicit Chase preview is selected. Wait for its ready message before beginning.':
+    showStock?'Standard streams one pitched village roof supported by elevation measurements. The original building stays visible while it loads.':
+    'Showing the original flat building. Use Standard to restore the elevation-based roof form.';
+   return {title:'East Point roof forms',status:showStock?'selected':'available',description,selectedDescription:description,action,url:u.href};
+  }
+ }
  if(selected){
   u.search=parts.filter(p=>!isKey(p,card.flag)).join('&');
   return describe('selected',u.href);
