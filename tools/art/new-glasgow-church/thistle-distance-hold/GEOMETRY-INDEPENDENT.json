@@ -1,0 +1,141 @@
+{
+  "candidateSHA256": "877e54804b3d5701e1e3d81e0d12ccdb6789a459ece528c593b4fe48edbf9753",
+  "compiledPacketSHA256": "fdb0f76c0d4c609b4ae4578bdf44b0d70abe1fb6e5896a19c04afc747e9cafcc",
+  "scope": "Independently re-emitted exact uploaded Float32. Same-shell unordered triangle intersection as exact dyadic plane sections or coplanar polygon half-plane clipping, forbids all except shared vertices/edges. Independent exact ray parity and plane/edge distance for published support witnesses. No native or sightline claim.",
+  "wholeOldPrefixPNUVRoleExact": 15552,
+  "literalEightCapFaces": true,
+  "exactWholeAndOrnamentBoundingBox": true,
+  "typedWholeGeomHashes": {
+    "position": "9e7f7eec43ceb9ff4bda40961b1c1dbba9cd07cd7e634fa3051783ec905b7d05",
+    "normal": "e3f2afc8e4b761babcb839d0e290f48a3bb86c3edf9389f49de3251ff4d87b00",
+    "uv": "97db5ab0b1cd0d015ed302d5ada770960c5e2578586d9060b77853bd76d6ab21",
+    "churchRole": "bc74c6333a87b7eca415d0c8188cbb136d25d5e59bcf3f65267dd50dd1e463d5"
+  },
+  "parts": [
+    {
+      "name": "forged socket (literal original)",
+      "nativeTriangles": 80,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 0.0003075979488713477,
+      "oneForwardOneReverseEdgePairs": 120,
+      "exactPairsExaminedAfterBounds": 508,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "chamfered shaft (literal original)",
+      "nativeTriangles": 80,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 0.0005767254804001754,
+      "oneForwardOneReverseEdgePairs": 120,
+      "exactPairsExaminedAfterBounds": 536,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "lower-left volute",
+      "nativeTriangles": 68,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 7.546061420043094e-05,
+      "oneForwardOneReverseEdgePairs": 102,
+      "exactPairsExaminedAfterBounds": 499,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "upper-left volute",
+      "nativeTriangles": 68,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 3.109326651504415e-05,
+      "oneForwardOneReverseEdgePairs": 102,
+      "exactPairsExaminedAfterBounds": 494,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "lower-right volute",
+      "nativeTriangles": 68,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 7.575640598724683e-05,
+      "oneForwardOneReverseEdgePairs": 102,
+      "exactPairsExaminedAfterBounds": 499,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "upper-right volute",
+      "nativeTriangles": 68,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 3.120612517386923e-05,
+      "oneForwardOneReverseEdgePairs": 102,
+      "exactPairsExaminedAfterBounds": 521,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "left primary blade",
+      "nativeTriangles": 80,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 2.4482536898320023e-05,
+      "oneForwardOneReverseEdgePairs": 120,
+      "exactPairsExaminedAfterBounds": 678,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "right primary blade",
+      "nativeTriangles": 80,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 2.081867867973697e-05,
+      "oneForwardOneReverseEdgePairs": 120,
+      "exactPairsExaminedAfterBounds": 678,
+      "exactUnallowedFacetPairs": []
+    },
+    {
+      "name": "single crown cylinder",
+      "nativeTriangles": 124,
+      "typedExactSourcePositions": true,
+      "strictlyPositiveDyadicVolume": 0.0004513612385722028,
+      "oneForwardOneReverseEdgePairs": 186,
+      "exactPairsExaminedAfterBounds": 815,
+      "exactUnallowedFacetPairs": []
+    }
+  ],
+  "interiorBalls": [
+    {
+      "child": "chamfered shaft (literal original)",
+      "supportedBy": "forged socket (literal original)",
+      "interiorBallRadiusM": 0.017922604723054358
+    },
+    {
+      "child": "lower-left volute",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.00317295872604353
+    },
+    {
+      "child": "upper-left volute",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.0027750227000200006
+    },
+    {
+      "child": "lower-right volute",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.0031458008907353056
+    },
+    {
+      "child": "upper-right volute",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.0027904206799466056
+    },
+    {
+      "child": "left primary blade",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.0012507201597458707
+    },
+    {
+      "child": "right primary blade",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.0012585137938671376
+    },
+    {
+      "child": "single crown cylinder",
+      "supportedBy": "chamfered shaft (literal original)",
+      "interiorBallRadiusM": 0.010585269050717426
+    }
+  ],
+  "minimumInteriorBallRadiusM": 0.0012507201597458707,
+  "pass": true
+}

@@ -1,0 +1,86 @@
+{
+  "sourceCaptureReceiptSHA256": "702564588dfb56fe9ef55cc594ad29da2dca6e8dc5084a6c6f8da817c0e4e8d9",
+  "predeclaredThresholdsSHA256": "324ff573f99ba80a0d520573440d7639436fed75734bfaaabb42accd39b0f5bd",
+  "geometryReferenceAndCoarsePinExact": true,
+  "retainedSameContextRestoreWitnessSHA256": "a4bfa8c0dfffec35da2d01828f734065541be4ed24652e2935ec06e475ab5489",
+  "scope": "Only two independent saved 984x600 4x detached frames of old dense art versus one seven-part downsamples V2, no scenes rerendered. Restore summary from true same-context driver; no separate after image was needed for this scorer. No product scene, movement or hill point claims.",
+  "rows": [
+    {
+      "view": "scale-only",
+      "originalResolvedNativeRGBA_SHA256": "a4747e7f52c11cdf0ce3202a728d2677ac240a0d3fb3dc7350b5e0aa312efe08",
+      "coarseResolvedNativeRGBA_SHA256": "b95d116721debfff6d590e605e778c31c7ae10c8479164bdbc5bdf6a24395b7c",
+      "originalPhaseRGBAAndBothMarkersMatchCalibration": true,
+      "oldAndNewEquivalentOpaquePixels": [
+        4.0,
+        3.25
+      ],
+      "oldAndNewNativeSignedPixels": [
+        12,
+        10
+      ],
+      "nativeOutsideIndependentClosedOwnMasks": [
+        0,
+        0
+      ],
+      "closedOldAndNewMaskSize": [
+        21,
+        21
+      ],
+      "RGBAAlphaExact": true,
+      "changedRGB": 11,
+      "changedOutsideIndependentClosedUnion": 0,
+      "changedOutsideActualSignedUnion": 0,
+      "nativeWeightedIoUNumeratorDenominatorInSamples": [
+        11,
+        18
+      ],
+      "nativeWeightedIoU": 0.6111111111111112,
+      "nativeEquivalentOpaqueAreaRatio": 0.8125,
+      "symmetricNativeSupportPx": 1.0,
+      "referenceAndCoarsePaletteQuantizationWorstResidualTo4xCode": [
+        0.75,
+        0.75
+      ],
+      "pass": false
+    },
+    {
+      "view": "scale-companion",
+      "originalResolvedNativeRGBA_SHA256": "330fc2b5bebf9bfb463b25538862ddbb856c20d3e1e368f2baa6a7ed0e63fe2c",
+      "coarseResolvedNativeRGBA_SHA256": "4c29df5a6e1bfae379c553bd34dc052587a9e32b4515bea775b9bdaef48c95a2",
+      "originalPhaseRGBAAndBothMarkersMatchCalibration": true,
+      "oldAndNewEquivalentOpaquePixels": [
+        5.5,
+        3.0
+      ],
+      "oldAndNewNativeSignedPixels": [
+        12,
+        10
+      ],
+      "nativeOutsideIndependentClosedOwnMasks": [
+        0,
+        0
+      ],
+      "closedOldAndNewMaskSize": [
+        26,
+        24
+      ],
+      "RGBAAlphaExact": true,
+      "changedRGB": 11,
+      "changedOutsideIndependentClosedUnion": 0,
+      "changedOutsideActualSignedUnion": 0,
+      "nativeWeightedIoUNumeratorDenominatorInSamples": [
+        12,
+        22
+      ],
+      "nativeWeightedIoU": 0.5454545454545454,
+      "nativeEquivalentOpaqueAreaRatio": 0.5454545454545454,
+      "symmetricNativeSupportPx": 1.0,
+      "referenceAndCoarsePaletteQuantizationWorstResidualTo4xCode": [
+        0.75,
+        0.75
+      ],
+      "pass": false
+    }
+  ],
+  "terminal": "HOLD"
+}

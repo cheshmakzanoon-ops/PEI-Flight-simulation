@@ -1,0 +1,134 @@
+{
+  "scope": "Actual paired r187 structured mesh scene; single native context, reference, coarse, A/B, off and restore.",
+  "coverageSamples": 4,
+  "artDraws": 1,
+  "extraStudioGroundDraws": 1,
+  "views": [
+    {
+      "camera": {
+        "name": "scale-only",
+        "eye": [
+          74,
+          24,
+          -158
+        ],
+        "aim": [
+          0.7,
+          5.3,
+          -8
+        ],
+        "fov": 33.6,
+        "purpose": "Representative 50\u201385px height, actual unscaled pixels. Independent approximate northwestern lens, not River Clyde flight or co-owner context",
+        "view": [
+          -0.898463127610179,
+          -0.04887156250460471,
+          0.4363204999805689,
+          0,
+          6.938893903907227e-18,
+          0.9937854730898379,
+          0.11131232400595686,
+          0,
+          -0.43904898169217416,
+          0.10001001876794961,
+          -0.892879604325857,
+          0,
+          -2.883467664210271,
+          -4.432772763479318,
+          -176.03419025819048,
+          1
+        ],
+        "pp": [
+          2.019609631553213,
+          0,
+          0,
+          0,
+          0,
+          3.3121597957472693,
+          0,
+          0,
+          0,
+          0,
+          -1.0003750703256862,
+          -1,
+          0,
+          0,
+          -0.12002250421954117,
+          0
+        ]
+      },
+      "image": "scale-only.webp",
+      "SHA256": "b8ce6676f53bffd5b696b0a57d6ff7b077c819136ec29d5868fe80064abdfb7d",
+      "subjectNativeBBox": [
+        447,
+        260,
+        527,
+        337
+      ],
+      "subjectPixelCount": 3344,
+      "immediateOpaqueRerenderExact": true
+    },
+    {
+      "camera": {
+        "name": "scale-companion",
+        "eye": [
+          -5.000675861324281,
+          24,
+          -174.8544044810448
+        ],
+        "aim": [
+          0.7,
+          5.3,
+          -8
+        ],
+        "fov": 33.6,
+        "purpose": "Predeclared equal-distance 28 degree horizontal companion, detached only",
+        "view": [
+          -0.9994168673704895,
+          0.0038008313325402594,
+          -0.03393344804966127,
+          0,
+          0,
+          0.993785473089838,
+          0.11131232400595688,
+          0,
+          0.03414564709238178,
+          0.11124741415776235,
+          -0.9932059643537456,
+          0,
+          0.9727569838983972,
+          -4.379744276046821,
+          -176.50762337479242,
+          1
+        ],
+        "pp": [
+          2.019609631553213,
+          0,
+          0,
+          0,
+          0,
+          3.3121597957472693,
+          0,
+          0,
+          0,
+          0,
+          -1.0003750703256862,
+          -1,
+          0,
+          0,
+          -0.12002250421954117,
+          0
+        ]
+      },
+      "image": "scale-companion.webp",
+      "SHA256": "ce6d6192fb5ef563115e283039a5e58dd6230b3bc49587a580323ac0e5934a7e",
+      "subjectNativeBBox": [
+        459,
+        261,
+        514,
+        336
+      ],
+      "subjectPixelCount": 2351,
+      "immediateOpaqueRerenderExact": true
+    }
+  ]
+}

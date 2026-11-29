@@ -1,0 +1,161 @@
+{
+  "scope": "Standalone geometry silhouette comparison in two frozen art-view cameras. Not a place survey, normal aircraft view, model promotion or FPS check.",
+  "unchangedBodyAndTwoLiteralForgingPartsThrough15552": {
+    "position": "b6ec6a26d96a066533f148bff52e425a97366a69eb393f46dde87d529dd3639a",
+    "normal": "8d85ebc22829b485d432de09a61104f77a1b084e4a14659a587e4979d1423cd2",
+    "uv": "34e39fe4326a080d947df5c0426e90dda7b231511c5ffe457c74bf578b36662e",
+    "churchRole": "fcd06c352e9d9bd7eb3fd27b8a3c02217d72dceae239b36cd437ed83c4b92d70"
+  },
+  "ornamentTriangles": [
+    12080,
+    716
+  ],
+  "originalAndCoarseUseSameMaterialAndFloor": true,
+  "sameSessionRestore": [
+    {
+      "view": "scale-only",
+      "oldOffRestoreExactInSameNativeScene": true,
+      "newRepeatExact": true,
+      "oldProgram": 1,
+      "mode": "same exact renderer, per-arm geometry arrays only"
+    },
+    {
+      "view": "scale-companion",
+      "oldOffRestoreExactInSameNativeScene": true,
+      "newRepeatExact": true,
+      "oldProgram": 1,
+      "mode": "same exact renderer, per-arm geometry arrays only"
+    }
+  ],
+  "lockedThresholds": {
+    "scope": "Both predeclared original small-size fixed views, same one native device; no motion, alternative angles or exact age/size attribution.",
+    "weightedCoverageIoUMinimum": 0.7,
+    "nativeEquivalentOpaqueAreaRatio": [
+      0.8,
+      1.2
+    ],
+    "symmetricNativeSupportDistanceMaxPhysicalPixels": 1,
+    "requiredRealAlphaAndGeometryExteriorChanges": 0,
+    "outlineApexAndAllSourceAxisBoundsExact": true,
+    "independentPerViewPassRequired": true
+  },
+  "rows": [
+    {
+      "view": "scale-only",
+      "originalSubjectBounds": [
+        447,
+        260,
+        527,
+        337
+      ],
+      "coarseSubjectBounds": [
+        447,
+        260,
+        527,
+        337
+      ],
+      "actualOriginalRolePixelBounds": [
+        514,
+        260,
+        517,
+        267
+      ],
+      "actualCoarseRolePixelBounds": [
+        514,
+        260,
+        517,
+        267
+      ],
+      "sourceCoverageRoleOutsidePhysical": [
+        0,
+        0
+      ],
+      "rgbChangedPixels": 11,
+      "rgbChangedOutsideBothNativeRoles": 0,
+      "rgbChangedOutsideBothPhysicalSupports": 0,
+      "alphaUnchanged": true,
+      "oldArtMass": 4.0,
+      "coarseArtMass": 3.25,
+      "oldNativeRolePixels": 12,
+      "coarseNativeRolePixels": 10,
+      "weightedIou": 0.6111111111111112,
+      "pngOrLosslessWebpHashes": {
+        "render": [
+          "541a4e29c6672d31fa5c2d142dccf0144188362b1057059be19ced0686246d35",
+          "8e814da36b58ebeeb06174f0d6ebd4488303fb483b1f3b21f540056cb8bb65ab"
+        ],
+        "referenceMarkers": [
+          "b8ce6676f53bffd5b696b0a57d6ff7b077c819136ec29d5868fe80064abdfb7d",
+          "54aeefc953d274065cfc48ab5fbc7a987a3211c77df4ea8686d48e0d9b1bd99e"
+        ],
+        "coarseMarkers": [
+          "7f84d6b68e0fc211fd9719645e8a4c5efe12275550572a9d40883dc878ae5a5a",
+          "41054927a120e9af9a40b3dc7eae11547ed90c81f89879db172f7ed9ab73d227"
+        ]
+      },
+      "oldCoarseMassRatio": 0.8125,
+      "centroidDriftPx": 0.3701923076923208,
+      "symmetricSupportDistancePx": 1.0,
+      "passed": false
+    },
+    {
+      "view": "scale-companion",
+      "originalSubjectBounds": [
+        459,
+        261,
+        514,
+        336
+      ],
+      "coarseSubjectBounds": [
+        459,
+        261,
+        514,
+        336
+      ],
+      "actualOriginalRolePixelBounds": [
+        504,
+        261,
+        508,
+        267
+      ],
+      "actualCoarseRolePixelBounds": [
+        504,
+        261,
+        507,
+        267
+      ],
+      "sourceCoverageRoleOutsidePhysical": [
+        0,
+        0
+      ],
+      "rgbChangedPixels": 11,
+      "rgbChangedOutsideBothNativeRoles": 0,
+      "rgbChangedOutsideBothPhysicalSupports": 0,
+      "alphaUnchanged": true,
+      "oldArtMass": 5.5,
+      "coarseArtMass": 3.0,
+      "oldNativeRolePixels": 12,
+      "coarseNativeRolePixels": 10,
+      "weightedIou": 0.5454545454545454,
+      "pngOrLosslessWebpHashes": {
+        "render": [
+          "cf99e8145e030167fe015397124a530ce87b5f4d9641381df88cd83e46106333",
+          "b12fe094c309d5c9fbc961de24e7eafd29b6cf1724ec034c481d0f59bb957c26"
+        ],
+        "referenceMarkers": [
+          "ce6d6192fb5ef563115e283039a5e58dd6230b3bc49587a580323ac0e5934a7e",
+          "795f80857e705a73e08bce88589ae58f620d8c0380de5d8e44ad10fac7d5b99f"
+        ],
+        "coarseMarkers": [
+          "1ce5c0566a88e6d8e3328d8ea20f9ac53005993dde652741a32fe7d42c949692",
+          "59facbb5b31800bf0328aaa7b026a0a08537ec344be7da188388206394fffa50"
+        ]
+      },
+      "oldCoarseMassRatio": 0.5454545454545454,
+      "centroidDriftPx": 0.08834775598255093,
+      "symmetricSupportDistancePx": 1.0,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

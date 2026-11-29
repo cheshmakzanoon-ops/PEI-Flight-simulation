@@ -1,0 +1,254 @@
+{
+  "scope": "Solved detached F32 surfaces, no pixel or viewer claims",
+  "oldCloseUnchanged": true,
+  "opaqueChurchDrawsWhenMountedAlone": 1,
+  "wholeOriginalAndTimberSeatPrefixWords": 15552,
+  "ornamentOld": 12080,
+  "ornamentFar": 716,
+  "totalFar": 5740,
+  "geometryLaneBytes": 619920,
+  "wholeBounds": {
+    "min": [
+      -3.0250000953674316,
+      0,
+      -13.274999618530273
+    ],
+    "max": [
+      5.833000183105469,
+      12.223999977111816,
+      -0.6169999837875366
+    ]
+  },
+  "originalOrnamentBounds": [
+    [
+      -2.0336294174194336,
+      -1.4631446599960327
+    ],
+    [
+      11.204999923706055,
+      12.223999977111816
+    ],
+    [
+      -12.0418701171875,
+      -11.9581298828125
+    ]
+  ],
+  "originalExtremeWidthVertexAnchors": [
+    [
+      -2.0336294174194336,
+      11.513691902160645,
+      -11.996139526367188
+    ],
+    [
+      -1.4631446599960327,
+      11.512741088867188,
+      -11.996139526367188
+    ]
+  ],
+  "continuousOldApexCentreAtExactOriginalY": [
+    -1.7519999742507935,
+    12.223999977111816,
+    -12.000432968139648
+  ],
+  "retainedOriginalAttributeWordsExact": true,
+  "allPositionsLiteralOriginalDonors": true,
+  "originalShadersMatched": true,
+  "outputHashes": {
+    "position": "9e7f7eec43ceb9ff4bda40961b1c1dbba9cd07cd7e634fa3051783ec905b7d05",
+    "normal": "e3f2afc8e4b761babcb839d0e290f48a3bb86c3edf9389f49de3251ff4d87b00",
+    "uv": "97db5ab0b1cd0d015ed302d5ada770960c5e2578586d9060b77853bd76d6ab21",
+    "churchRole": "bc74c6333a87b7eca415d0c8188cbb136d25d5e59bcf3f65267dd50dd1e463d5"
+  },
+  "closedPartTable": [
+    {
+      "name": "forged socket (literal original)",
+      "count": 80,
+      "edgeCount": 120,
+      "volumeLocal": 0.0003075979488713476,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "chamfered shaft (literal original)",
+      "count": 80,
+      "edgeCount": 120,
+      "volumeLocal": 0.0005767254804001754,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "lower-left volute",
+      "count": 68,
+      "edgeCount": 102,
+      "volumeLocal": 0.00007546061420043099,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "upper-left volute",
+      "count": 68,
+      "edgeCount": 102,
+      "volumeLocal": 0.000031093266515044146,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "lower-right volute",
+      "count": 68,
+      "edgeCount": 102,
+      "volumeLocal": 0.00007575640598724684,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "upper-right volute",
+      "count": 68,
+      "edgeCount": 102,
+      "volumeLocal": 0.00003120612517386923,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "left primary blade",
+      "count": 80,
+      "edgeCount": 120,
+      "volumeLocal": 0.00002448253689832002,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "right primary blade",
+      "count": 80,
+      "edgeCount": 120,
+      "volumeLocal": 0.00002081867867973698,
+      "strictNonAdjacentCrossingCount": 0
+    },
+    {
+      "name": "single crown cylinder",
+      "count": 124,
+      "edgeCount": 186,
+      "volumeLocal": 0.0004513612385722028,
+      "strictNonAdjacentCrossingCount": 0
+    }
+  ],
+  "seatOverlapProof": [
+    {
+      "name": "socket ↔ borne shaft",
+      "interiorStation": [
+        16,
+        0.5483870967741935,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.017922604723054358,
+      "witness": [
+        -1.75,
+        11.258225806451613,
+        -12
+      ]
+    },
+    {
+      "name": "lower-left volute",
+      "interiorStation": [
+        32,
+        0.01611328125,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0031729587260434853,
+      "witness": [
+        -1.7611917575850384,
+        11.55519174982328,
+        -11.997946664108895
+      ]
+    },
+    {
+      "name": "upper-left volute",
+      "interiorStation": [
+        48,
+        0.02392578125,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0027750227000200006,
+      "witness": [
+        -1.7607402102003107,
+        11.818303562467918,
+        -11.997929600416683
+      ]
+    },
+    {
+      "name": "lower-right volute",
+      "interiorStation": [
+        31,
+        0.015625,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0031458008907353056,
+      "witness": [
+        -1.7388674286194146,
+        11.555137980729342,
+        -11.99794827029109
+      ]
+    },
+    {
+      "name": "upper-right volute",
+      "interiorStation": [
+        48,
+        0.02392578125,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0027904206799466056,
+      "witness": [
+        -1.7392265084781684,
+        11.818258447921835,
+        -11.997929594712332
+      ]
+    },
+    {
+      "name": "left primary blade",
+      "interiorStation": [
+        65,
+        0.06451612903225806,
+        3,
+        0.17
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0012507201597458707,
+      "witness": [
+        -1.7545040503496765,
+        11.963026534870108,
+        -12.004385620804241
+      ]
+    },
+    {
+      "name": "right primary blade",
+      "interiorStation": [
+        69,
+        0.1935483870967742,
+        4,
+        0.33
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.0012585137938671376,
+      "witness": [
+        -1.739168906904036,
+        11.96384102800841,
+        -12.001522259404581
+      ]
+    },
+    {
+      "name": "single crown cylinder",
+      "interiorStation": [
+        75,
+        0.3870967741935484,
+        -1,
+        0
+      ],
+      "mutualSupportedBallRadiusLocalM": 0.010585269050717426,
+      "witness": [
+        -1.7495085414378875,
+        12.028350737787061,
+        -11.998773355637827
+      ]
+    }
+  ],
+  "connectedComponentGraph": {
+    "components": 9,
+    "reached": 9,
+    "isolated": []
+  }
+}
