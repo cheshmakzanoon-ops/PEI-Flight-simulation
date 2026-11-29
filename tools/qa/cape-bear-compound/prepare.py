@@ -18,7 +18,10 @@ cases.add_argument('--typed-woodland-rebind',action='store_true',help='Rebind bo
 p.add_argument('--with-dated-bearing',action='store_true',help='Use the same dated quarter-turn in the typed woodland test.')
 p.add_argument('--test-low-owner-loss',action='store_true',help='Prepare the private controlled pre-solver/presentation owner-loss test.')
 p.add_argument('--test-historic-yard',action='store_true',help='Prepare a detached Cape four-crown historical scenery replay.')
+p.add_argument('--compose-historic-yard',action='store_true',help='Render the historic yard draft alongside graded terrain and the dated tower.')
 a=p.parse_args()
+if a.compose_historic_yard and (not a.dated_bearing or a.test_historic_yard):
+    p.error('Composition requires the dated bearing and does not use the stock-only yard probe.')
 if a.test_historic_yard and not a.dated_bearing:
     p.error('The historical yard uses the unchanged dated-visual fixture app; pass --dated-bearing as well.')
 if a.test_low_owner_loss and not (a.with_dated_bearing and a.typed_woodland_rebind):
@@ -130,6 +133,14 @@ if a.test_historic_yard:
     prepared_main=imports+s[:i+1]+(yard/'snippet.txt').read_text()+instrument+s[i+1:]
     if sha(prepared_main)!=pin['withYardSHA256']:raise SystemExit('Unknown prepared yard source app.')
 if a.test_low_owner_loss:prepared_main=apply_word_patch('fence-main-source.json',prepared_main)
+if a.compose_historic_yard:
+    patch=json.loads((tool.parent/'cape-bear-yard'/'compound-yard-source-patch.json').read_text())
+    sha=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+    if sha(prepared_main)!=patch['beforeSHA256']:raise SystemExit('Unrecognized dated tower source for historical yard composition.')
+    for edit in patch['edits']:
+        if prepared_main.count(edit['before'])!=1:raise SystemExit('Ambiguous combined historical yard edit.')
+        prepared_main=prepared_main.replace(edit['before'],edit['after'])
+    if sha(prepared_main)!=patch['afterSHA256']:raise SystemExit('Unrecognized composed historical yard program.')
 main.write_text(prepared_main)
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
@@ -137,6 +148,7 @@ if a.dated_bearing:shutil.copy2(tool/'capture_bearing_flight.py',qa/'capture_bea
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
+if a.compose_historic_yard:shutil.copy2(tool.parent/'cape-bear-yard'/'capture_compound.py',qa/'capture_compound_yard.py')
 if a.test_historic_yard:shutil.copy2(tool.parent/'cape-bear-yard/capture.py',qa/'capture_yard.py')
 if a.test_low_owner_loss:shutil.copy2(tool/'capture_owner_loss.py',qa/'capture_owner_loss.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')

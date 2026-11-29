@@ -1,0 +1,54 @@
+{
+  "beforeSHA256": "7c8e8d31b0107b886228f8577399284e7a39ed2f6554d25c011e139ad02f81ab",
+  "afterSHA256": "1b4441c13f37b9e085f38d556a3f01b84b84eee7a04ed88b2c95324afe83c0e6",
+  "edits": [
+    {
+      "before": "    let wet:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;\n    try{\n",
+      "after": "    let wet:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;\n    let yardKeep:THREE.BufferGeometry|undefined,yardCut:THREE.BufferGeometry|undefined;\n    try{\n"
+    },
+    {
+      "before": "     const src=g.getAttribute('stem'),shape=g.getAttribute('shape'),hedge=g.getAttribute('hedgeGround');\n",
+      "after": "     const historic=new Float32Array(g.instanceCount);\n     const certifiedYard=[[56949.61328125, 55171.6171875, 10415, 10533], [56926.796875, 55180.484375, 11547, 11637], [56968.625, 55186.41015625, 12023, 12113], [56977.89453125, 55182.41015625, 12113, 12189]] as const;\n     const historical=new Set(certifiedYard.map(r=>r[0]+':'+r[1]));let historicFound=0;\n     const src=g.getAttribute('stem'),shape=g.getAttribute('shape'),hedge=g.getAttribute('hedgeGround');\n"
+    },
+    {
+      "before": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);\n",
+      "after": "      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);if(historical.has(key)){if(!wanted.has(key)||!rootY.has(key))throw Error(\"Conflicting historic owner\");historic[k]=1;historicFound++;}\n"
+    },
+    {
+      "before": "     if(allowed.size!==245||live!==113||seated!==82)throw Error('incomplete local role roster');\n",
+      "after": "     if(allowed.size!==245||live!==113||seated!==82||historicFound!==4)throw Error('incomplete local role roster');\n"
+    },
+    {
+      "before": "     markedCrown=g.clone();markedCrown.setAttribute('qaRoot',crownKey);markedCrown.instanceCount=g.instanceCount;\n",
+      "after": "     movedCrown.setAttribute('qaHistoricYard',new THREE.InstancedBufferAttribute(historic,1));\n     markedCrown=g.clone();markedCrown.setAttribute('qaRoot',crownKey);markedCrown.instanceCount=g.instanceCount;\n"
+    },
+    {
+      "before": "     const ocean=Reflect.get(world,'woodOldOcean') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;\n",
+      "after": "     const historicCrown=(sign:string)=>{\n      const m=originalCrownMaterial;\n      const a=new THREE.ShaderMaterial().copy(Object.create(m,{uniforms:{value:{}}}));extra.push(a);a.uniforms=m.uniforms;\n      a.vertexShader='attribute float qaHistoricYard; varying float qaHistoricYardV;'+m.vertexShader.replace(oldMain,oldMain+'qaHistoricYardV=qaHistoricYard;');\n      a.fragmentShader='varying float qaHistoricYardV;'+(sign?\n       m.fragmentShader.replace(crownEnd,crownEnd+'\\n if(qaHistoricYardV>.5)gl_FragColor.rgb=vec3('+sign+');'):\n       m.fragmentShader.replace(oldMain,oldMain+'if(qaHistoricYardV>.5)discard;'));\n      a.customProgramCacheKey=()=>m.customProgramCacheKey()+':historic-yard:'+sign;\n      return a;\n     };\n     const historicMask=historicCrown(''),hA=historicCrown('1.,0.,1.'),hB=historicCrown('0.,1.,0.');\n\n     const ocean=Reflect.get(world,'woodOldOcean') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;\n"
+    },
+    {
+      "before": "     const directV=`\n",
+      "after": "     const I=baked.index!.array as Uint16Array,keep=new Uint16Array((12503-374)*3),drop=new Uint16Array(374*3);\n     let at=0,u0=0,v0=0;\n     for(let f=0;f<I.length/3;f++){\n      const index=f*3,a=I.subarray(index,index+3);\n      if(certifiedYard.some(k=>f>=k[2]&&f<k[3])){drop.set(a,v0);v0+=3;}\n      else {keep.set(a,u0);u0+=3;}\n      at++;\n     }\n     if(at!==12503||u0!==keep.length||v0!==drop.length)throw Error('Wrong historic index split');\n     pins.push(['kept historic shade',asBytes(keep),'a822dfd376216c5bc5b16dbce3b0f811dfd610728b344e9739eb70cc08840d4a'],['removed historic shade',asBytes(drop),'2afbbbb9c633712227dee65faa4b9b875d3089ac59cf62d6bcb4669317ddea87']);\n     yardKeep=baked.clone();yardKeep.setIndex(new THREE.BufferAttribute(keep,1));\n     yardCut=baked.clone();yardCut.setIndex(new THREE.BufferAttribute(drop,1));\n     const directV=`\n"
+    },
+    {
+      "before": "     try{normal.call(this,scene,camera);}finally{scene.remove(wet);actualV.colorWrite=true;}\n",
+      "after": "     try{for(const q of [baked,yardKeep,yardCut]){wet.geometry=q;normal.call(this,scene,camera);}}finally{wet.geometry=baked;scene.remove(wet);actualV.colorWrite=true;}\n"
+    },
+    {
+      "before": "     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'|'sealed-prior'='',crownMark?:THREE.ShaderMaterial,whitenWater?:'0.'|'1.',markTower?:THREE.MeshStandardMaterial[])=>{\n",
+      "after": "     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'|'sealed-prior'='',crownMark?:THREE.ShaderMaterial,whitenWater?:'0.'|'1.',markTower?:THREE.MeshStandardMaterial[],yardShade?:THREE.BufferGeometry)=>{\n"
+    },
+    {
+      "before": "        submit.call(renderer,camera,scene,baked!,newMat,wet!,a[5]);count++;\n",
+      "after": "        submit.call(renderer,camera,scene,yardShade??baked!,newMat,wet!,a[5]);count++;\n"
+    },
+    {
+      "before": "     replay('restore',false,m);\n",
+      "after": "     replay('yardShadeOnly',true,discard,actualV,true,'sealed',undefined,undefined,undefined,yardKeep);\n     replay('yardCombined',true,discard,actualV,true,'sealed',historicMask,undefined,undefined,yardKeep);\n     replay('yardShadeA',true,discard,colorA,true,'sealed',undefined,undefined,undefined,yardCut);\n     replay('yardShadeB',true,discard,colorB,true,'sealed',undefined,undefined,undefined,yardCut);\n     replay('yardCrownA',true,discard,actualV,true,'sealed',hA,undefined,undefined,yardKeep);\n     replay('yardCrownB',true,discard,actualV,true,'sealed',hB,undefined,undefined,yardKeep);\n     replay('yardWetA',true,discard,actualV,true,'sealed',historicMask,'0.',undefined,yardKeep);\n     replay('yardWetB',true,discard,actualV,true,'sealed',historicMask,'1.',undefined,yardKeep);\n     replay('restore',false,m);\n"
+    },
+    {
+      "before": "     newGrade?.dispose();tagged?.dispose();baked?.dispose();for(const x of extra)x.dispose();\n",
+      "after": "     newGrade?.dispose();tagged?.dispose();yardKeep?.dispose();yardCut?.dispose();baked?.dispose();for(const x of extra)x.dispose();\n"
+    }
+  ]
+}

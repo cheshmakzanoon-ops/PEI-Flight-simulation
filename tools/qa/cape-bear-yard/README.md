@@ -26,3 +26,19 @@ PEI_CHROME=/path/to/chromium python "$YARD/qa/capture_yard.py" "$YARD" 4761 --cl
 ```
 
 `select.py` consumes the exact official layer query result and the prior signed Cape receiver; `measure.py` consumes the frozen prelock and the remote signed Canada DEMs. Keep raw downloaded sources and frame PNGs out of Git. Derived Canada elevation measurements attribute the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
+
+## Coexistence with the dated lighthouse and graded shoreline
+
+The [separate compound close replay](recorded-compound-yard-close.json) retains the corrected quarter-turn tower, the little lower seal and the same detached Cape terrain. It first withholds the four affected **replacement** shadow owners and then skips the same four seated crowns. Other existing foliage remains. The paired screenshot is from that native test, not a retouched landscape.
+
+![Same in-engine Scenery frame and correctly oriented white tower before and after the four-root test](compound-yard-before-after.webp)
+
+The [packed caster receipt](exact-packed-caster-complement.json) checks all four intervals against the unchanged original vertex and index streams. The selected block totals **374 triangles**, while the 109 other ordered caster batches keep their original indices and all vertices. No new shadow draw is added. At the observed frame, the replacement shade change affected 14,934 RGB pixels and the crown change affected 9,392; the combined difference was 24,003 pixels. The native tracker measured zero RGB outside each corresponding color witness and zero at 9,528 independently marked stable fully wet or curtain pixels. Intermediate witness masks are reproducible with the full-frame capture flag; only the recorded score and visible comparison are archived here. Alpha and the stock return were exact. The three rendered arms had the same 202 draws; the cleared comparator had 308,018 rather than 308,392 submitted triangles. This is not a measured FPS or physical collision result.
+
+The tower geometry, frame and draw identity are held, but mixed silhouette pixels can change slightly where the altered shade appears behind them. The stock coast color, nearby tree shapes and absent small structures are still approximate. This combination is confined to an independently prepared visual replay, not a changed player map or a survey of today’s site.
+
+```sh
+COMPOUND=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$COMPOUND" --dated-bearing --compose-historic-yard
+PEI_CHROME=/path/to/chromium python "$COMPOUND/qa/capture_compound_yard.py" "$COMPOUND" 4762 --base-look --all-frames
+```

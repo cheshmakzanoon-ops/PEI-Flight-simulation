@@ -1,0 +1,53 @@
+{
+  "scope": "Detached historical four-owner comparison only. Count exact old native replacement shadow triangles; do not change any vertices, texture, receiving physical surface, or any of the 109 held caster index blocks.",
+  "allOriginalXYZUVRoleVertexSHA256": "e771594d1e9ced1bb1fc50981780efa3c57137d795d39535905b9347cfa19527",
+  "allOriginalIndexSHA256": "67f618e4dbcab47c68a92e2682df1e85851b7bb011ab31de11538d24a04acc6e",
+  "flatBeforeUInt16DedupSHA256": "f49ed0e87dc398f7fad152039bbda0eafa823ccee1b8055bbb55a76691ae04be",
+  "keptIndicesSHA256": "a822dfd376216c5bc5b16dbce3b0f811dfd610728b344e9739eb70cc08840d4a",
+  "removedIndicesSHA256": "2afbbbb9c633712227dee65faa4b9b875d3089ac59cf62d6bcb4669317ddea87",
+  "originalTriangles": 12503,
+  "retainedTriangles": 12129,
+  "removedTriangles": 374,
+  "fourOwnedRemovedIntervals": [
+    {
+      "ownerXZ": [
+        56949.61328125,
+        55171.6171875
+      ],
+      "startTriangle": 10415,
+      "endTriangleExclusive": 10533,
+      "count": 118,
+      "littleEndianIndicesSHA256": "c0371c5e55db35934bbbf7b6f81e2ad1076302bc144ef9caccd20db0ee174343"
+    },
+    {
+      "ownerXZ": [
+        56926.796875,
+        55180.484375
+      ],
+      "startTriangle": 11547,
+      "endTriangleExclusive": 11637,
+      "count": 90,
+      "littleEndianIndicesSHA256": "2bcb98c37469063cd52dd9e9962987e142acce77fde9cbe2c7171bd12ac930e7"
+    },
+    {
+      "ownerXZ": [
+        56968.625,
+        55186.41015625
+      ],
+      "startTriangle": 12023,
+      "endTriangleExclusive": 12113,
+      "count": 90,
+      "littleEndianIndicesSHA256": "d28c623b4b1fa54e98072edc55fe05138e0ea240f96c7bba6981b0cc299d917c"
+    },
+    {
+      "ownerXZ": [
+        56977.89453125,
+        55182.41015625
+      ],
+      "startTriangle": 12113,
+      "endTriangleExclusive": 12189,
+      "count": 76,
+      "littleEndianIndicesSHA256": "b3741be141a9a2d0efcc9a3155cb57e9e5e5661fc247d384f047e89dc4e0f30c"
+    }
+  ]
+}
