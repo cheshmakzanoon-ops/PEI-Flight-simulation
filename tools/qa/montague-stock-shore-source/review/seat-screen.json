@@ -1,0 +1,289 @@
+{
+  "label": "CPU source geometry projection before visibility/depth; old RGB code is only a screen coincidence, not proof of sky or expected fill.",
+  "surface": "Untouched original stock unstitched regular World.patch reconstruction. No fitted water/grade data applied.",
+  "cameraReceipt": "41f533e89f72c8cb8f133890457af570aa59c00785aa42991029fe848628341b",
+  "geometryCap": 768,
+  "traces": [
+    {
+      "ij": [
+        2932,
+        2196
+      ],
+      "branch": 0,
+      "pathEdges": 13,
+      "staticHorizontalBoundM": 0.04208712071856615,
+      "saddle": null
+    },
+    {
+      "ij": [
+        2933,
+        2197
+      ],
+      "branch": 0,
+      "pathEdges": 8,
+      "staticHorizontalBoundM": 0.022715821955834103,
+      "saddle": null
+    },
+    {
+      "ij": [
+        2934,
+        2196
+      ],
+      "branch": 0,
+      "pathEdges": 21,
+      "staticHorizontalBoundM": 0.04460505794559991,
+      "saddle": -1.0909090909090908
+    },
+    {
+      "ij": [
+        2935,
+        2196
+      ],
+      "branch": 0,
+      "pathEdges": 11,
+      "staticHorizontalBoundM": 0.04471958391468007,
+      "saddle": null
+    },
+    {
+      "ij": [
+        2936,
+        2195
+      ],
+      "branch": 0,
+      "pathEdges": 24,
+      "staticHorizontalBoundM": 0.042691349497380876,
+      "saddle": -0.2777777777777778
+    },
+    {
+      "ij": [
+        2936,
+        2195
+      ],
+      "branch": 1,
+      "pathEdges": 24,
+      "staticHorizontalBoundM": 0.04251658113406142,
+      "saddle": -0.2777777777777778
+    }
+  ],
+  "lod": [
+    {
+      "n": 112,
+      "owners": [
+        {
+          "key": "22-17",
+          "M": [
+            39604.70041734797,
+            0,
+            35874.71339329989
+          ],
+          "n": 112,
+          "P": "8f9e07f57577e271835e2d8fbd3afebc0f14c0b637e5cdb9c6370c4dd025eb6f",
+          "UV": "3830a9f20782b99fa123a47ded49afc74fcb3c9c4103b0e26609d3361bb93347",
+          "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "used": 48,
+          "trimIdx": [
+            101,
+            84,
+            107,
+            88
+          ],
+          "preservedExternalLatticeRim": true
+        }
+      ],
+      "sha": "c01ea0832cf61607633f1803f2f1e18d337a1aa18e26ca82d04ae6500df93e53",
+      "triangles": 204,
+      "worldBBox": [
+        [
+          42103.79508972168,
+          -0.15000000596046448,
+          37385.27066040039
+        ],
+        [
+          42341.80411148071,
+          6.733386039733887,
+          37514.849609375
+        ]
+      ],
+      "maxLocalCoordinateFloatShiftM": 0.000006846363248769194,
+      "maxAffineGuardM": 0.0037855480624866544,
+      "screen": [
+        {
+          "d": 319.84869461597685,
+          "centres": {
+            "geometryCount": 2454,
+            "coincidentOldRGB201_210_216": 676
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 976,
+            "coincidentOldRGB201_210_216": 292
+          },
+          "potentiallyTouches": {
+            "geometryCount": 2837,
+            "coincidentOldRGB201_210_216": 678
+          }
+        },
+        {
+          "d": 378.92036672599335,
+          "centres": {
+            "geometryCount": 3561,
+            "coincidentOldRGB201_210_216": 1236
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 1702,
+            "coincidentOldRGB201_210_216": 701
+          },
+          "potentiallyTouches": {
+            "geometryCount": 4032,
+            "coincidentOldRGB201_210_216": 1239
+          }
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "owners": [
+        {
+          "key": "22-17",
+          "M": [
+            39604.70041734797,
+            0,
+            35874.71339329989
+          ],
+          "n": 56,
+          "P": "9d8fc3dd3058b629c64bdfc2c626eb1f582b24f68ceb24322bad2af638243a16",
+          "UV": "c2d147c07305a697425029e63e35a88abcefce96e4f076a3c210ec7e04ef421d",
+          "E": "29635fb54afa1aafa0e83d5571c5f808e1c3c4925601028afe34c3ed2f5f5d5f",
+          "used": 16,
+          "trimIdx": [
+            50,
+            42,
+            54,
+            44
+          ],
+          "preservedExternalLatticeRim": true
+        }
+      ],
+      "sha": "357357349efa1a13c36f1d3739c7a66d4ca090ef278b00602bf7c0cb3fb847d0",
+      "triangles": 204,
+      "worldBBox": [
+        [
+          42103.79508972168,
+          -0.15000000596046448,
+          37385.27066040039
+        ],
+        [
+          42341.80411148071,
+          7.9656476974487305,
+          37514.849609375
+        ]
+      ],
+      "maxLocalCoordinateFloatShiftM": 0.000006846363248769194,
+      "maxAffineGuardM": 7.365804899350792e-7,
+      "screen": [
+        {
+          "d": 319.84869461597685,
+          "centres": {
+            "geometryCount": 2951,
+            "coincidentOldRGB201_210_216": 681
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 1308,
+            "coincidentOldRGB201_210_216": 318
+          },
+          "potentiallyTouches": {
+            "geometryCount": 3331,
+            "coincidentOldRGB201_210_216": 683
+          }
+        },
+        {
+          "d": 378.92036672599335,
+          "centres": {
+            "geometryCount": 4505,
+            "coincidentOldRGB201_210_216": 1245
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 2371,
+            "coincidentOldRGB201_210_216": 729
+          },
+          "potentiallyTouches": {
+            "geometryCount": 4965,
+            "coincidentOldRGB201_210_216": 1245
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "owners": [
+        {
+          "key": "22-17",
+          "M": [
+            39604.70041734797,
+            0,
+            35874.71339329989
+          ],
+          "n": 8,
+          "P": "e0d684fea9a4756d01f97dcde280d0813a17458e1a14ac53ef183f3604921ff3",
+          "UV": "53f2fdd33e6ffa9395f15ecb098b8ebe1b155cbe49c3e24e4452b5e018187dbb",
+          "E": "277a3ea1a6d5b7d2044ea2b7ef38e4bc217e49293ae88d27dc64eecb8a2236c2",
+          "used": 2,
+          "trimIdx": [
+            7,
+            6,
+            8,
+            7
+          ],
+          "preservedExternalLatticeRim": false
+        }
+      ],
+      "sha": "9b45e139353638dabe14e042b8e99a385cb6a6c2729e7c69b07f84994da9da62",
+      "triangles": 202,
+      "worldBBox": [
+        [
+          42103.79508972168,
+          -0.15000000596046448,
+          37385.27066040039
+        ],
+        [
+          42341.80411148071,
+          14.22435188293457,
+          37514.849609375
+        ]
+      ],
+      "maxLocalCoordinateFloatShiftM": 0.000005403635441325605,
+      "maxAffineGuardM": 0,
+      "screen": [
+        {
+          "d": 319.84869461597685,
+          "centres": {
+            "geometryCount": 5751,
+            "coincidentOldRGB201_210_216": 684
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 3072,
+            "coincidentOldRGB201_210_216": 366
+          },
+          "potentiallyTouches": {
+            "geometryCount": 6171,
+            "coincidentOldRGB201_210_216": 684
+          }
+        },
+        {
+          "d": 378.92036672599335,
+          "centres": {
+            "geometryCount": 8614,
+            "coincidentOldRGB201_210_216": 1246
+          },
+          "fullSquaresInOneTriangle": {
+            "geometryCount": 5419,
+            "coincidentOldRGB201_210_216": 780
+          },
+          "potentiallyTouches": {
+            "geometryCount": 9070,
+            "coincidentOldRGB201_210_216": 1246
+          }
+        }
+      ]
+    }
+  ]
+}
