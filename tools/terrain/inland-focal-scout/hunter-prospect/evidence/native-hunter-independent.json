@@ -1,0 +1,67 @@
+{
+  "schema": "pei-hunter-river-independent-native-v1",
+  "scope": "Detached Hunter River terrain diagnostic through existing neutral Standard flight. No flight contact changed, no shader/geometry installed in product. Eight same-frame submissions per pose plus immediate old primary. Review only exact 1200\u00d7760 native images.",
+  "method": [
+    "Verify all 9 PNG and decoded RGBA digests per pose, actual target and old-normalized opaque submission order.",
+    "Recover the signed old 3-vertex triangle and 837 closed indexed candidate triangles from the source archive. Only 3 native originals are referenced and fitted vs neutral X/Z words are exact.",
+    "Independently use the frozen native camera inverse view/projection and terrain origin (recorded archive-to-live deviation \u22641 nanometre). Clip projected homogeneous polygons to the real view. Intersect each queried full pixel square with actual old/replacement geometry or just the height-moved child triangles, without padding or a fitted box.",
+    "Use fit minus identically tessellated neutral to attribute height-only pixels. The separately marked actual old/new visible support is checked without the original harness two-pixel expansion. Compare every alpha byte and the old RGBA with immediate submission and post-control restore."
+  ],
+  "testThreshold": [
+    "Both rows had at least 100 height-only RGB pixels by more than two channel levels, and no strong pixel crossed either exact independent support. An earlier 99-pixel run remains recorded HOLD; this is narrow same-frame causality, not a robust art improvement."
+  ],
+  "visualAssessment": "Near-indistinguishable at actual flight size without the auxiliary highlight. No visible seam in these exact views. At most six 8-bit RGB levels changed, a small patch rather than a noticeable landscape redesign.",
+  "proofArchiveSHA256": "9b3f36800e57c6b6caedfbb28e089f497d369aead63a54ceb839e1131377159f",
+  "originalNativeReceiptSHA256": "fb5df19500d54e1287f966ca35deeadefae76baad3906c4e7cc1aedb3b51f630",
+  "independentReadbackSHA256": "c5d82a0a2729532674e1792c71af2565030a49811e0a7f04cf38e74a0f9c3be0",
+  "pairs": [
+    {
+      "actualFlightTravelM": 275.52955157587985,
+      "minimumProtocolTravelM": 269,
+      "affectedSceneRgbAny": 766,
+      "affectedSceneRgbOverTwoLevels": 104,
+      "heightOnlyRgbAny": 638,
+      "heightOnlyRgbOverTwoLevels": 106,
+      "maximumHeightOnlyRgbDifference8Bit": 6,
+      "countAtThatMaximum": 2,
+      "retessellationOnlyRgbOverTwoLevels": 0,
+      "nativeWitnessMarkerPixels": 1382,
+      "heightOnlyOverTwoOutsideUndilatedNativeWitness": 0,
+      "heightOnlyOverTwoOutsideActualProjectedMovedChildTriangles": 0,
+      "stockToCandidateOverTwoOutsideActualOriginalOrReplacementTriangleUnion": 0,
+      "heightOnlyAnyOutsideUndilatedNativeWitness": 0,
+      "heightOnlyAnyOutsideActualProjectedMovedChildTriangles": 0,
+      "stockToCandidateAnyOutsideActualOriginalOrReplacementTriangleUnion": 0,
+      "allAlphaExact": true,
+      "stockPrimaryAndExactRestoreRgba": true,
+      "orderedNativeQueueIdenticalAcrossEightArms": true,
+      "actualSubmittedExtraTriangles": 836,
+      "completeRuntimeArchivePositionsBitMatch": false,
+      "ownerToArchiveWorldTranslationMaxErrorM": 7.275957614183426e-12
+    },
+    {
+      "actualFlightTravelM": 328.15375681422233,
+      "minimumProtocolTravelM": 322.7,
+      "affectedSceneRgbAny": 1324,
+      "affectedSceneRgbOverTwoLevels": 187,
+      "heightOnlyRgbAny": 1131,
+      "heightOnlyRgbOverTwoLevels": 191,
+      "maximumHeightOnlyRgbDifference8Bit": 6,
+      "countAtThatMaximum": 4,
+      "retessellationOnlyRgbOverTwoLevels": 0,
+      "nativeWitnessMarkerPixels": 2442,
+      "heightOnlyOverTwoOutsideUndilatedNativeWitness": 0,
+      "heightOnlyOverTwoOutsideActualProjectedMovedChildTriangles": 0,
+      "stockToCandidateOverTwoOutsideActualOriginalOrReplacementTriangleUnion": 0,
+      "heightOnlyAnyOutsideUndilatedNativeWitness": 0,
+      "heightOnlyAnyOutsideActualProjectedMovedChildTriangles": 0,
+      "stockToCandidateAnyOutsideActualOriginalOrReplacementTriangleUnion": 0,
+      "allAlphaExact": true,
+      "stockPrimaryAndExactRestoreRgba": true,
+      "orderedNativeQueueIdenticalAcrossEightArms": true,
+      "actualSubmittedExtraTriangles": 836,
+      "completeRuntimeArchivePositionsBitMatch": false,
+      "ownerToArchiveWorldTranslationMaxErrorM": 7.275957614183426e-12
+    }
+  ]
+}

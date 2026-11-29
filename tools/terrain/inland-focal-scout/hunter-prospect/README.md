@@ -1,5 +1,9 @@
 # Hunter River: a bounded measured-rise mesh prospect
 
+[Native Chase comparison and its limits](native/): the detached height-only
+shape is measurable in two stricter views, but barely visible at normal
+flight scale. It is not installed or considered production art.
+
 This detached CPU study tests one original terrain triangle in the
 signed 14-14 atlas tile. It is not a change to Hunter River or the
 aircraft surface. The [stronger separation near the trail](../)
