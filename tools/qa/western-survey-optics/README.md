@@ -67,8 +67,14 @@ See the [ordinary flight receipts](ordinary-flight.json), [matched receipt](matc
 
 ## Reproduce
 
-Use Node 22.12+, the repository's locked dependencies, Python with NumPy,
-Pillow, SciPy and Playwright, and a compatible local Chromium. Start from
+Use the repository's locked dependencies. A literal native replay also
+needs the recorded OS-aligned environment, including the binary digests
+in [environment.json](environment.json) and versions in
+[requirements-replay.txt](requirements-replay.txt). A different Pillow
+build can change this exact historical screening mask. For review,
+[start with the independent comparison](independent/REVIEW.md), which
+sends the same preprojected polygon bytes to two Pillow versions and
+explains the original one-pixel HOLD without rewriting it. Start from
 commit `d0636fd62ed016bd981e284823baf2b07b2fe2aa` with its dependencies
 installed. Supply an output path that does not exist; the test creates a
 temporary development clone of the source only inside that path. It does
@@ -83,6 +89,9 @@ python tools/qa/western-survey-optics/replay.py \
 ```
 
 Use `--stage-only` to verify the exact detached build without opening a
-browser. Runtime Vite never imports the comparison module in this folder.
+browser. `--environment-only` tests the playback environment, including the
+Pillow native raster binary and Chromium executable SHA-256, without
+building, creating an output or starting a browser. Runtime Vite never
+imports the comparison module in this folder.
 No Google Maps or Street View pixels or models are used here. Contains
 derived information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).

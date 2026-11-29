@@ -1,0 +1,319 @@
+{
+  "scope": "After-the-fact CPU supplement; original West matched HOLD is immutable.",
+  "sceneOwnership": "Same-tile geometric possibility only, never actual sample ownership or foremost scene receiver. Illustrative .625/.875 is not an asserted driver pattern.",
+  "nativeRawReceiptSHA256": "67b35abc5b849ad7135a2f67d86fe439337e4681fb3d7e6920a07539ac983470",
+  "prelockSHA256": "6dccb89f47ccf04241dd8b466bc0e7534511f530731ee51fefbfdf676ad0a3cd",
+  "runSourceManifestSHA256": "2e86489c691ab5248a1c96f27227ee6e0925301ad0d3b30bbeb2960132ad308b",
+  "postCaptureScorerManifestSHA256": "4c88b95cceca77124706c7e5950ef59d8504a2adfc08cbe084caa281cfa55712",
+  "projectionEnvironment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "cuts": {
+    "300": {
+      "distanceM": 301.424116995745,
+      "timeSimSeconds": 6.011111111111092,
+      "changedAll": 13730,
+      "alphaChanged": 0,
+      "exactRGBARepeatAndRestore": true,
+      "drawDelta": 0,
+      "triangleDelta": 1806,
+      "unchangedPairedPeerDraws": 174,
+      "unpaddedNominalF64Exterior": 0,
+      "unpaddedAnyAssociationExterior": 0,
+      "robustTargetCentres": 2130,
+      "robustTargetApertureStrongAtLeast4": 465,
+      "formalRasterEnvironmentVariants": [
+        {
+          "python": "3.12.14",
+          "pillow": "13.0.0",
+          "pillowBinarySHA256": "d898ef14b7c4455374dd640484f463ecc7f4e88b8fb41503cd8d19edcd200bf6",
+          "sourceFormalEnvironment": true,
+          "projectedPolygonInputSHA256": "fec92a4aef9a6094bd975dd5a440536e61d6845229e69ca3ba8c150af88602be",
+          "preDilationMaskSHA256": "ae0495c48a70fdd3ada86515dd3395b5e78e1f5e0f95653259fd019621ea3c6f",
+          "dilatedMaskPixels": 32523,
+          "formalExterior": [
+            {
+              "xy": [
+                780,
+                360
+              ],
+              "activeRGBA": [
+                133,
+                122,
+                109,
+                255
+              ],
+              "retainedOldRGBA": [
+                133,
+                123,
+                110,
+                255
+              ],
+              "maxAbsRGB": 1,
+              "nearestFormalStampChebyshevPx": 3,
+              "physicallyCoveredByNominalF64": true,
+              "nominalF64OldTriangleWitnesses": [
+                {
+                  "indices": [
+                    6556,
+                    6557,
+                    6444
+                  ],
+                  "pixelOverlapArea": 0.32741040672458077,
+                  "positiveAreaPolygonXYWithinPixel": [
+                    [
+                      0.9999999999999999,
+                      1.0
+                    ],
+                    [
+                      1.0,
+                      0.7281477610784104
+                    ],
+                    [
+                      0.0,
+                      0.6170314254724281
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "illustrativeSampleXY_625_875Inside": true
+                }
+              ],
+              "nominalF64ActiveTriangleWitnesses": [
+                {
+                  "indices": [
+                    6557,
+                    6444,
+                    14044
+                  ],
+                  "pixelOverlapArea": 0.10694936995453042,
+                  "positiveAreaPolygonXYWithinPixel": [
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      1.0,
+                      0.9399063298050687
+                    ],
+                    [
+                      0.0,
+                      0.8461949302858705
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "illustrativeSampleXY_625_875Inside": false
+                },
+                {
+                  "indices": [
+                    6444,
+                    6556,
+                    14044
+                  ],
+                  "pixelOverlapArea": 0.2204610367700503,
+                  "positiveAreaPolygonXYWithinPixel": [
+                    [
+                      1.0,
+                      0.7281477610784104
+                    ],
+                    [
+                      0.0,
+                      0.6170314254724281
+                    ],
+                    [
+                      0.0,
+                      0.8461949302858705
+                    ],
+                    [
+                      0.9999999999999999,
+                      0.9399063298050686
+                    ]
+                  ],
+                  "illustrativeSampleXY_625_875Inside": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "python": "3.13.5",
+          "pillow": "11.1.0",
+          "pillowBinarySHA256": "64f36d56a852fc106d4dad4ab666a7641a5162f97a8f531c27da62223f17a1c5",
+          "sourceFormalEnvironment": false,
+          "projectedPolygonInputSHA256": "fec92a4aef9a6094bd975dd5a440536e61d6845229e69ca3ba8c150af88602be",
+          "preDilationMaskSHA256": "7df907ec625d69bce815689fbdcfc0035565e55a02508d914ff18e9fb3a3c36b",
+          "dilatedMaskPixels": 32342,
+          "formalExterior": []
+        }
+      ],
+      "nativeInputs": {
+        "old": {
+          "p": {
+            "file": "300-old-p.f32",
+            "bytes": 153228,
+            "sha256": "0bb1ac4226713ee86b7122d5cba7b98c79f73f4d5b319f71274eeefd46d3ce07"
+          },
+          "uv": {
+            "file": "300-old-uv.f32",
+            "bytes": 102152,
+            "sha256": "67b5968eba096c071fe740e0f3014cb34f0f3f86ae14907e376245f09e72d4b5"
+          },
+          "i": {
+            "file": "300-old-i.u16",
+            "bytes": 150528,
+            "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+          },
+          "tri": 25088,
+          "vertices": 12769
+        },
+        "measured": {
+          "p": {
+            "file": "300-measured-p.f32",
+            "bytes": 169176,
+            "sha256": "b73b42ab678770dd4788a2db89a6baba191f8fcb7cfff11126d00478193dc27d"
+          },
+          "uv": {
+            "file": "300-measured-uv.f32",
+            "bytes": 112784,
+            "sha256": "bca28fdf879f3b1f59afbee2fbe97798f48e903344f6d46235adc0a351bff611"
+          },
+          "i": {
+            "file": "300-measured-i.u16",
+            "bytes": 161364,
+            "sha256": "b5cc96f435c02fbb1e6b5c915c67abf0e2a13c27643e2c5e610c4143b3c4c739"
+          },
+          "tri": 26894,
+          "vertices": 14098
+        },
+        "arms": {
+          "ordinary": {
+            "asset": "300-ordinary.png",
+            "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5",
+            "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2"
+          },
+          "stock": {
+            "asset": "300-stock.png",
+            "pngSHA256": "c44deea42e5c3cc5ff36cb408e03acb7925a1844e9333b813a155313e5b7a12a",
+            "hash": "3829fe0c8144053a2f84feeba82fc8164f9e7b1141d5c6de6f84a5028270577c"
+          },
+          "repeat": {
+            "asset": "300-repeat.png",
+            "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5",
+            "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2"
+          },
+          "restored": {
+            "asset": "300-restored.png",
+            "pngSHA256": "b2c7193de88186e6fbdb6dad79f68b6df62ee1a72edf7a04723db7d457625ab5",
+            "hash": "af1f4e6f352ce4ad52bca571cf1fa5d5dbbef9c67ad9fd9e06696114158259a2"
+          }
+        },
+        "exactMatricesAndEpochSHA256": "6bd1d6af9fe6883c47e98e8b9853e9ce25a586206477516cc8d6285e27484142"
+      }
+    },
+    "650": {
+      "distanceM": 654.5981383220143,
+      "timeSimSeconds": 13.044444444444402,
+      "changedAll": 27793,
+      "alphaChanged": 0,
+      "exactRGBARepeatAndRestore": true,
+      "drawDelta": 0,
+      "triangleDelta": 1806,
+      "unchangedPairedPeerDraws": 173,
+      "unpaddedNominalF64Exterior": 0,
+      "unpaddedAnyAssociationExterior": 0,
+      "robustTargetCentres": 7633,
+      "robustTargetApertureStrongAtLeast4": 1253,
+      "formalRasterEnvironmentVariants": [
+        {
+          "python": "3.12.14",
+          "pillow": "13.0.0",
+          "pillowBinarySHA256": "d898ef14b7c4455374dd640484f463ecc7f4e88b8fb41503cd8d19edcd200bf6",
+          "sourceFormalEnvironment": true,
+          "projectedPolygonInputSHA256": "935ecee3a989032a8ac602c3e992ef907b6e29de917723d1fd1862c8b6ab1771",
+          "preDilationMaskSHA256": "f7c2cf52269f47bef7ed0b234e865dad6e7ecfdac243053c9e5eb9e3be7ea528",
+          "dilatedMaskPixels": 64213,
+          "formalExterior": []
+        },
+        {
+          "python": "3.13.5",
+          "pillow": "11.1.0",
+          "pillowBinarySHA256": "64f36d56a852fc106d4dad4ab666a7641a5162f97a8f531c27da62223f17a1c5",
+          "sourceFormalEnvironment": false,
+          "projectedPolygonInputSHA256": "935ecee3a989032a8ac602c3e992ef907b6e29de917723d1fd1862c8b6ab1771",
+          "preDilationMaskSHA256": "f3901c668a9f7b880bc0cfe2fb942386a151bd6c4efd5772c5d77f5761902d2d",
+          "dilatedMaskPixels": 64075,
+          "formalExterior": []
+        }
+      ],
+      "nativeInputs": {
+        "old": {
+          "p": {
+            "file": "650-old-p.f32",
+            "bytes": 153228,
+            "sha256": "0bb1ac4226713ee86b7122d5cba7b98c79f73f4d5b319f71274eeefd46d3ce07"
+          },
+          "uv": {
+            "file": "650-old-uv.f32",
+            "bytes": 102152,
+            "sha256": "67b5968eba096c071fe740e0f3014cb34f0f3f86ae14907e376245f09e72d4b5"
+          },
+          "i": {
+            "file": "650-old-i.u16",
+            "bytes": 150528,
+            "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+          },
+          "tri": 25088,
+          "vertices": 12769
+        },
+        "measured": {
+          "p": {
+            "file": "650-measured-p.f32",
+            "bytes": 169176,
+            "sha256": "b73b42ab678770dd4788a2db89a6baba191f8fcb7cfff11126d00478193dc27d"
+          },
+          "uv": {
+            "file": "650-measured-uv.f32",
+            "bytes": 112784,
+            "sha256": "bca28fdf879f3b1f59afbee2fbe97798f48e903344f6d46235adc0a351bff611"
+          },
+          "i": {
+            "file": "650-measured-i.u16",
+            "bytes": 161364,
+            "sha256": "b5cc96f435c02fbb1e6b5c915c67abf0e2a13c27643e2c5e610c4143b3c4c739"
+          },
+          "tri": 26894,
+          "vertices": 14098
+        },
+        "arms": {
+          "ordinary": {
+            "asset": "650-ordinary.png",
+            "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4",
+            "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b"
+          },
+          "stock": {
+            "asset": "650-stock.png",
+            "pngSHA256": "34b3ee55cd77d7aed334669df36d1c7adceede3ed0c7a597b76b83d606cf12f2",
+            "hash": "81323403b1cdc478d9f3f198941ae5b2b64c7765f23329a61e41b86e61eb6bb4"
+          },
+          "repeat": {
+            "asset": "650-repeat.png",
+            "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4",
+            "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b"
+          },
+          "restored": {
+            "asset": "650-restored.png",
+            "pngSHA256": "e0e707837a9cce0f2c4cce8ce7ef80bbfb9b7ca524740ff7db671e5cfe0b6ca4",
+            "hash": "ba2677543a22861a097ec161db18acd775a6f275f679ccf7d0e79ec6d03c753b"
+          }
+        },
+        "exactMatricesAndEpochSHA256": "607efebc3d42dd6b0af613249c40b495d4d0f9d839362a25da8bda1d42f57257"
+      }
+    }
+  }
+}
