@@ -1,0 +1,55 @@
+{
+  "case": "charlottetown-north-2020",
+  "gridEPSG": 3979,
+  "metresPerCell": 1,
+  "verticalDatum": "CGVD2013, metres",
+  "acquisition": "2020 PEI survey; digital surface model and point classifications may derive from the same flights",
+  "source": {
+    "dtm": {
+      "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/10_3-mosaic-1m-dtm.tif",
+      "etag": "eb6a8f985dbf26b24d503d1502ce589b-2727"
+    },
+    "dsm": {
+      "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/10_3-mosaic-1m-dsm.tif",
+      "etag": "a117346714667913c801489b24ec0356-2829"
+    }
+  },
+  "rows": {
+    "19": {
+      "bounds3979": [
+        2384213,
+        302359,
+        2384240,
+        302318
+      ],
+      "sha256": {
+        "dtm": "318382162110f6b3fc8b297e170122a32db86e6b073d909001ab9c24a70b292a",
+        "dsm": "2d281db06df00074e6bc4052ebf1ced9314dd11b47953995fcdcd5ea7aa8e2cb"
+      },
+      "stockPacketSHA256": "559912336503f086b7623c6b03a45636b2abbdd7f463bad6b3c541249e39e315",
+      "stockFullPositionSHA256": "7d6990e664e0eb1519c58ebbb2a4562e367e0936206e9048d112bd3b3270cc17",
+      "stockSpan": [
+        1479,
+        1572
+      ]
+    },
+    "343": {
+      "bounds3979": [
+        2384257,
+        302315,
+        2384306,
+        302286
+      ],
+      "sha256": {
+        "dtm": "71effea112de183390d442701a9dd631b65e6df48f83a34454b45a37f013e95d",
+        "dsm": "a607bb6f10cc9d238f9b299a2ccc8f1f968dd422f800b8064cb11249758afaa6"
+      },
+      "stockPacketSHA256": "17128b77126770a21270fa80340e5d4288549e15b248941449225aa03bbd86fe",
+      "stockFullPositionSHA256": "7d6990e664e0eb1519c58ebbb2a4562e367e0936206e9048d112bd3b3270cc17",
+      "stockSpan": [
+        25032,
+        25170
+      ]
+    }
+  }
+}

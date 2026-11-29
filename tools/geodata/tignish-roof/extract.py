@@ -4,10 +4,17 @@ from pathlib import Path
 import numpy as np
 import laspy
 f,k=map(Path,sys.argv[1:3]);lock=json.loads((f/'LOCK.json').read_text());roster=json.loads((f/'roster.json').read_text())['rows'];fn=k/'tignish-native-lidar.copc.laz'
+case=None
+if (f/'case.json').is_file():
+ from case_files import Collection
+ case=Collection.read(f/'case.json',lock);fn=case.local_source(k)
 assert hashlib.sha256(fn.read_bytes()).hexdigest()==lock['nativeCOPCSHA256']
 blocks=[]
 with laspy.open(fn) as las:
- assert las.header.point_count==10647230
+ assert las.header.point_count==(case.source_count if case else 10647230)
+ if case:
+  assert np.allclose([las.header.mins[:2],las.header.maxs[:2]],case.native_bounds,atol=1e-6,rtol=0)
+  assert 'AUTHORITY["EPSG","2961"]' in next(v.string for v in las.header.vlrs if v.__class__.__name__=='WktCoordinateSystemVlr')
  for d in las.chunk_iterator(300000):
   g=(np.asarray(d.classification)==6)&(np.asarray(d.return_number)==1)&~np.asarray(d.synthetic,dtype=bool)&~np.asarray(d.withheld,dtype=bool)
   blocks.append(np.stack([np.asarray(t)[g]for t in(d.x,d.y,d.z,d.gps_time)],1))

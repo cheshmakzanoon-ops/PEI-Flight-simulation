@@ -12,7 +12,13 @@ def inside(coords):
  r=ogr.Geometry(ogr.wkbLinearRing)
  for p in coords:r.AddPoint_2D(*p)
  r.CloseRings();g=ogr.Geometry(ogr.wkbPolygon);g.AddGeometry(r);return g
-r0=[421024.139,5199955.42];r1=[422023.886,5200955.17]
+if (f/'case.json').is_file():
+ from case_files import Collection
+ case=Collection.read(f/'case.json',lock)
+ if case.tile!=t: raise ValueError('Signed atlas entry changed')
+ r0,r1=case.native_bounds
+else:
+ r0,r1=[421024.139,5199955.42],[422023.886,5200955.17]
 roster=[]; rejects={}
 for i,r in enumerate(json.loads(gzip.decompress(part))['features']):
  reason=''

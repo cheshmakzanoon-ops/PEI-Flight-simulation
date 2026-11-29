@@ -1,0 +1,65 @@
+{
+ "id": "souris-waterfront-2020",
+ "tile": {
+  "id": "q130331",
+  "offset": 3127037,
+  "bounds": [
+   -62.285804,
+   46.339105,
+   -62.247328,
+   46.357217
+  ],
+  "count": 374,
+  "bytes": 16254,
+  "sha256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55"
+ },
+ "atlasSHA256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+ "native": {
+  "sourceUrl": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_457000_700000.copc.laz",
+  "sourceETag": "\"a1a5f35aab8ff44a228e91b462fd6efc-5\"",
+  "fileName": "souris.copc.laz",
+  "fileSHA256": "17df6c80f31b21e3b11061227b19e2abf9a3e2804710ea61d2417d973cf1e95d",
+  "bytes": 35814087,
+  "count": 5935493,
+  "bounds": [
+   [
+    556979.1551782492,
+    5132977.497115636
+   ],
+   [
+    557978.8051782491,
+    5133977.211115636
+   ]
+  ],
+  "axisEPSG": 2961
+ },
+ "protected": [
+  0,
+  2,
+  43,
+  44,
+  59,
+  72,
+  92,
+  96,
+  98,
+  99,
+  167,
+  170,
+  173,
+  175,
+  180,
+  189,
+  202,
+  217,
+  218,
+  243,
+  245,
+  266,
+  298,
+  300,
+  336,
+  359
+ ],
+ "lockedProtocol": "5b99c2841caf8617c9fcf98546d4358cc6de1f5560f0e2fafc508fa3f284e839"
+}

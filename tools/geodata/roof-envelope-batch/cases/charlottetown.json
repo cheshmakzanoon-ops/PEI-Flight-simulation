@@ -1,0 +1,43 @@
+{
+ "id": "charlottetown-north-2020",
+ "tile": {
+  "id": "q120010",
+  "offset": 2315907,
+  "bounds": [
+   -63.121014,
+   46.229939,
+   -63.081134,
+   46.248197
+  ],
+  "count": 669,
+  "bytes": 31680,
+  "sha256": "d06f88504309e7251d901e1ae2213cf2bb42fb57fd3a82e29ac5e9e1793c1e34"
+ },
+ "atlasSHA256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+ "native": {
+  "sourceUrl": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_390000_688000.copc.laz",
+  "sourceETag": "\"0b7526035272de4dee33b9aee1675a35-6\"",
+  "fileName": "charlottetown.copc.laz",
+  "fileSHA256": "cd1ce89ce0db254ccbfdf4caaa53d6a46da8d2080f70a466dca40075acd4685f",
+  "bytes": 48962513,
+  "count": 8473880,
+  "bounds": [
+   [
+    490003.8756651636,
+    5120984.067793046
+   ],
+   [
+    491003.4956651636,
+    5121983.690793047
+   ]
+  ],
+  "axisEPSG": 2961
+ },
+ "protected": [
+  152,
+  185,
+  313,
+  320
+ ],
+ "lockedProtocol": "5b99c2841caf8617c9fcf98546d4358cc6de1f5560f0e2fafc508fa3f284e839"
+}

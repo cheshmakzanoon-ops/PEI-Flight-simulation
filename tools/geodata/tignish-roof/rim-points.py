@@ -6,7 +6,12 @@ from laspy.copc import Bounds
 from roof_model import roof,features
 f,k=map(Path,sys.argv[1:3]);lock=json.loads((f/'RIM-LOCK.json').read_text());assert hashlib.sha256((f/'author-seal.json').read_bytes()).hexdigest()==lock['existingFit']
 rid=lock['row'];m=json.loads((f/'author-seal.json').read_text())['res'][str(rid)];a=next(a for a in json.loads((f/'roster.json').read_text())['rows']if a['row']==rid);o=np.array(a['origin']);p=np.array(a['nativePlan']);v=m['roof']
-native=k/'tignish-native-lidar.copc.laz';assert hashlib.sha256(native.read_bytes()).hexdigest()==json.loads((f/'LOCK.json').read_text())['nativeCOPCSHA256']
+protocol=json.loads((f/'LOCK.json').read_text())
+native=k/'tignish-native-lidar.copc.laz'
+if (f/'case.json').is_file():
+ from case_files import Collection,validate_rim
+ validate_rim(lock);native=Collection.read(f/'case.json',protocol).local_source(k)
+assert hashlib.sha256(native.read_bytes()).hexdigest()==protocol['nativeCOPCSHA256']
 with CopcReader.open(native) as reader:
  d=reader.query(Bounds(p.min(0)-5,p.max(0)+5));mask=(np.asarray(d.classification)==6)&(np.asarray(d.return_number)==1)&~np.asarray(d.synthetic,dtype=bool)&~np.asarray(d.withheld,dtype=bool);b=np.c_[np.asarray(d.x)[mask],np.asarray(d.y)[mask],np.asarray(d.z)[mask],np.asarray(d.gps_time)[mask]]
 for cols in [slice(0,2),3]:

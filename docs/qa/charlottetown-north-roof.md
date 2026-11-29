@@ -31,6 +31,8 @@ The original wall widths, UV phase, and fitted window rows stay in place below t
 
 Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada). Sources: Natural Resources Canada [lidar point clouds](https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947), [High Resolution Digital Elevation Model](https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995), and the simulator’s registered [Automatically Extracted Buildings](https://open.canada.ca/data/en/dataset/7a5cda52-c7df-427f-9ced-26f19a8a64d6). The original [frozen method](../../tools/geodata/tignish-roof/README.md) describes the three spatial partitions, weathered-edge reservations and fail-closed gates.
 
+To reproduce the two-town screen from the full public point clouds, rerun the [registered roof-envelope batch tool](../../tools/geodata/roof-envelope-batch/README.md). It includes the four native 1 m raster windows, the old fitted-town mesh exporter, and the exact held verdict for the second apparently plausible Charlottetown roof.
+
 With the repository's locked npm dependencies and Python Playwright, NumPy, Pillow and SciPy installed, replay the ordinary route in a private output folder:
 
 ```sh
