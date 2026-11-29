@@ -1,3 +1,5 @@
+import {CAPITAL_ROOF_COLLECTION} from './charlottetown-roof-cohort.ts';
+import {roofRowLocks,seatRegisteredRoof,signedRoofTile} from './registered-roof-envelope.ts';
 import {TIGNISH_ROW,tignishOwner,tignishRidge,tignishTile} from './tignish-neighbour-roofs.ts';
 import {compoundHeight,compoundRoof,compoundRoofEdge,compoundRoofTriangles} from './oleary-compound-roofs.ts';
 import {TerminalWallPreview} from './summerside-terminal/wall-preview.ts';
@@ -244,6 +246,8 @@ export class Buildings {
   return !!owner?.visible&&owner.parent===this.scene&&owner.userData.newGlasgowRoofTone===true;
  }
  private rusticoHarbourRoof=false;
+ private capitalSourceRoof=false;
+ enableCapitalSourceRoof(){this.capitalSourceRoof=true;}
  private tignishRoof=false;
  enableTignishRoof(){this.tignishRoof=true;}
  private olearyAccessRoof=false;
@@ -1108,6 +1112,7 @@ export class Buildings {
    const candidate=pinned&&this.atlasHash===pinned.pack&&tile.offset===pinned.offset&&
     tile.bytes===pinned.bytes&&!!globalThis.crypto?.subtle;
    const rusticoCandidate=this.rusticoRoof&&tile.id===RUSTICO_MASSING_TILE&&!!globalThis.crypto?.subtle;
+   const capitalCandidate=this.capitalSourceRoof&&signedRoofTile(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const tignishCandidate=this.tignishRoof&&tignishTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const newGlasgowRoofCandidate=this.newGlasgowRoofTone&&newGlasgowRoofAtlasAllows(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const harbourRoofCandidate=this.rusticoHarbourRoof&&rusticoHarbourRoofAtlasAllows(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
@@ -1149,7 +1154,7 @@ export class Buildings {
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(candidate||tignishCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(candidate||capitalCandidate||tignishCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
@@ -1174,7 +1179,7 @@ export class Buildings {
     if(tryStation&&railOwnerAllows(features))stationBytes=raw;
     if(tryStDavids&&stDavidsOwnerAllows(features))stDavidsBytes=raw;
     // Bounded appearances share a single digest of the already-read chunk.
-    if(tignishCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
+    if(capitalCandidate||tignishCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
      const digest=await crypto.subtle.digest('SHA-256',raw);
      massingChunk=Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
     }catch{/** A crypto failure is stock geometry, not a missing streamed tile. */}
@@ -1510,6 +1515,8 @@ export class Buildings {
   const tileWall=tile.id==='q1333'&&this.eastWallOptics?this.eastWallOptics:this.townWallOptics;
   const townSpans=tileWall&&townTileRegion(tile.x1,tile.z1,tile.x2,tile.z2,tileWall.areas)?[] as number[]:undefined;
   let facade=0,measuredDowntownRoofs=0,measuredWaterRoof=false,paintedHarbourRoof=false,paintedOlearyAccessRoof=false,paintedNewGlasgowRoof=false;
+  const capital=this.capitalSourceRoof?roofRowLocks(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile,massingChunk,features):undefined;
+  let usedCapital=false;
   const tignish=this.tignishRoof&&tignishOwner(this.atlasHash,tile,massingChunk,features);
   let usedTignish=false;
   const westWall=this.sourisWestLink?sourisFacingAdmittedEdge(this.atlasHash,tile,massingChunk,features):undefined;
@@ -1644,7 +1651,11 @@ export class Buildings {
    // and leave this exact outline on the ordinary legacy generator.
    const nearTignish=tignish&&i===TIGNISH_ROW&&facade===0&&rings.length===1&&!synthGable&&!fit&&!neutralSource?
     tignishRidge(ring,center,base,(x,z)=>this.t.meshElevation(x,z)):undefined;
-   const neutral=nearTignish??(neutralSource&&Math.abs(neutralSource.datum-base)<=.8?neutralSource:undefined);
+   const capitalPin=capital?.get(i);
+   const nearCapital=capitalPin&&facade===0&&rings.length===1&&!synthGable&&!fit&&!neutralSource?
+    seatRegisteredRoof(capitalPin,center,ring,base,(x,z)=>this.t.meshElevation(x,z)):undefined;
+   if(nearCapital)usedCapital=true;
+   const neutral=nearCapital??nearTignish??(neutralSource&&Math.abs(neutralSource.datum-base)<=.8?neutralSource:undefined);
    if(nearTignish)usedTignish=true;
    const compoundSource=!fit&&!neutral&&rings.length===1&&facade===0&&
     this.olearyCompoundRoofs&&!this.olearySeat&&massingChunk===OLEARY.chunk&&olearyAtlasOwner(this.atlasHash,tile)?
@@ -1654,7 +1665,7 @@ export class Buildings {
     measuredDowntownRoofs++;
     if(tile.id==='q032001'&&i===383)measuredWaterRoof=true;
    }
-   const preserveRoofFoot=!!nearTignish||!!compound||(neutral?.downtown&&!(tile.id==='q032001'&&i===383));
+   const preserveRoofFoot=!!nearCapital||!!nearTignish||!!compound||(neutral?.downtown&&!(tile.id==='q032001'&&i===383));
    const eave=base+(synthGable?low:h);
    const rim=(p:Pt)=>fit?base+roofHeight(p,fit):neutral?neutral.datum+neutralRoofHeight(p,center,neutral.planes):
     compound?compound.datum+compoundHeight(p,center,compound.parts):eave;
@@ -1697,7 +1708,7 @@ export class Buildings {
     }
     if(westEdge&&P.length/3===first+6)westSpan=[first,P.length/3];
     if(fitWalls&&townSpans){
-     const [width,floor,top]=townWallVertex(len,wallDatum,rimMin);
+     const [width,floor,top]=townWallVertex(len,wallDatum,nearCapital?eave:rimMin); // retain the original fitted window courses on surviving walls
      if(width>0)townSpans.push(first,P.length/3,width,floor,top);
     }
    }}
@@ -1781,6 +1792,7 @@ export class Buildings {
   if(actualRustico)mesh.userData.rusticoMassing=true;
   if(paintedHarbourRoof)mesh.userData.rusticoHarbourRoofTone=true;
   if(paintedOlearyAccessRoof)mesh.userData.olearyAccessRoofTone=true;
+  if(usedCapital)mesh.userData.capitalRidge2020=true;
   if(usedTignish)mesh.userData.tignishRidge2020=true;
   if(paintedNewGlasgowRoof)mesh.userData.newGlasgowRoofTone=true;
   if(markBarn&&barnStart>=0&&barnEnd>barnStart)mesh.userData.barnTriangles=[barnStart,barnEnd];

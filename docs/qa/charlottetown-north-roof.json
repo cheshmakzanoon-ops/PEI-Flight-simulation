@@ -1,0 +1,432 @@
+{
+ "case": {
+  "id": "charlottetown-north-2020",
+  "tile": {
+   "id": "q120010",
+   "offset": 2315907,
+   "bounds": [
+    -63.121014,
+    46.229939,
+    -63.081134,
+    46.248197
+   ],
+   "count": 669,
+   "bytes": 31680,
+   "sha256": "d06f88504309e7251d901e1ae2213cf2bb42fb57fd3a82e29ac5e9e1793c1e34"
+  },
+  "atlasSHA256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "native": {
+   "sourceUrl": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_390000_688000.copc.laz",
+   "sourceETag": "\"0b7526035272de4dee33b9aee1675a35-6\"",
+   "fileName": "charlottetown.copc.laz",
+   "fileSHA256": "cd1ce89ce0db254ccbfdf4caaa53d6a46da8d2080f70a466dca40075acd4685f",
+   "bytes": 48962513,
+   "count": 8473880,
+   "bounds": [
+    [
+     490003.8756651636,
+     5120984.067793046
+    ],
+    [
+     491003.4956651636,
+     5121983.690793047
+    ]
+   ],
+   "axisEPSG": 2961
+  },
+  "protected": [
+   152,
+   185,
+   313,
+   320
+  ],
+  "lockedProtocol": "5b99c2841caf8617c9fcf98546d4358cc6de1f5560f0e2fafc508fa3f284e839"
+ },
+ "predeclaredNative": {
+  "actor": "Sha-pinned q120010/343 only, actual normal Standard fitted-town material; retain roof19, all other owners, old shader, uniform group's current references, texture and full sorted queue",
+  "launch": "Virtual new southeast normal launch: +132m east,+181m south of registered 16-vertex centre, 52m above starting terrain, 331deg NW. Offline real Three intersections 17/17 over all signed near roof rays at original start and after 75m.",
+  "gates": "Two actual unpaused physical Chase poses >=60m apart, >=250 before/after pixels >2 each, >400 genuine independently marked owner pixels each, zero outside old/new visible marker or independent 3D projected box, identical alpha and complete queue and restored frame; exact +20 triangles. Compare two extra independent, real first fitted course masks (surface world y old floor +.16 to +2.68). Require >=30 common one-pixel-eroded lower-wall cores pooled, >=97% with \u22642 RGB error and no large (>12) change in the two-pixel-eroded intersections unless source-facing occlusion reason is independently demonstrated. Never count the marker as improved art."
+ },
+ "rawCloudCheck": {
+  "passAll": true,
+  "passes": {
+   "cells": true,
+   "sides": true,
+   "median": true,
+   "p90": true,
+   "eachSlab": true,
+   "flat": true,
+   "plane": true,
+   "raw": true,
+   "component": true
+  },
+  "cellCounts": [
+   38,
+   40
+  ],
+  "allPoints": 549,
+  "bothSides": [
+   42,
+   36
+  ],
+  "residual": [
+   0.029754190072930342,
+   0.31545033098767267,
+   0.3802885885264341,
+   -0.01564266163692185
+  ],
+  "flatResidual": [
+   0.3465000000000007,
+   0.76335,
+   0.8505200000000007,
+   -0.02925000000000111
+  ],
+  "singleResidual": [
+   0.35213977807978036,
+   0.6700897663296841,
+   0.7630413271369832,
+   -0.029705891431157205
+  ],
+  "rawResidual": [
+   0.03517793223096177,
+   0.31502317019498455,
+   0.36997882923233527,
+   -0.019571350339743887
+  ],
+  "slabs": {
+   "1": [
+    0.016341708030298108,
+    0.1368147346740349,
+    0.18499979085505366,
+    -0.006988778331297851
+   ],
+   "2": [
+    0.11804482292639751,
+    0.3581677635278153,
+    0.4036683234839686,
+    -0.11804482292639751
+   ]
+  },
+  "maxComponent": 0
+ },
+ "perimeter": {
+  "points": 392,
+  "coverage": 0.8852459016393442,
+  "supported": 54,
+  "binCount": 61,
+  "quantile": [
+   0.04935772078180012,
+   0.2888086579391989,
+   0.3666303936783102
+  ],
+  "coherent": 0,
+  "passed": true
+ },
+ "grade": {
+  "sourceSHA": [
+   "71effea112de183390d442701a9dd631b65e6df48f83a34454b45a37f013e95d",
+   "a607bb6f10cc9d238f9b299a2ccc8f1f968dd422f800b8064cb11249758afaa6"
+  ],
+  "cells": 330,
+  "area": 391.5166178140789,
+  "areaFraction": 0.8428761002341628,
+  "rasterQuant": [
+   0.12520971728833974,
+   0.5238141552705748,
+   0.8143885737007279,
+   1.6708829079110306
+  ],
+  "oldNativeQuant": [
+   0.6420192718505859,
+   1.4455970764160158,
+   1.8469807529449462,
+   3.1276254653930664
+  ],
+  "largestBad": 1,
+  "oldRoof": 13.088007926940918,
+  "roofSpan": [
+   25032,
+   25170
+  ],
+  "stockPanelVertices": 138,
+  "oldGround": 5.848007643334363,
+  "referenceGround": 5.918864190047556,
+  "centerDelta": 0.07085654671319297,
+  "maxPerim": 0.3204309295662817,
+  "minClear": 5.070144865370381,
+  "check": {
+   "coverage": true,
+   "terrain": true,
+   "absMedian": true,
+   "p90": true,
+   "component": true
+  },
+  "passed": true
+ },
+ "stockAndMounted": {
+  "row": 343,
+  "old": [
+   25032,
+   25170
+  ],
+  "now": [
+   25032,
+   25230
+  ],
+  "oldFlatRoof": 13.088007926940918,
+  "roofTriangles": 30,
+  "wallTriangles": 36,
+  "registeredShapeArea": 390.0269604618777,
+  "roofProjectedArea": 390.0258263424039,
+  "addedTriangles": 20,
+  "stock": {
+   "position": "7d6990e664e0eb1519c58ebbb2a4562e367e0936206e9048d112bd3b3270cc17",
+   "uv": "92108c7e856f2f5e3c25df9dda1c50f91529d3cb8c0b8f13fa3c3057ed05f798",
+   "color": "8aa3d6f47db10b29887deafdd1bebde160dc948a8d9379575da407551c0594b6",
+   "topFlag": "6870352cb7c7b206b250704f985bbf290e0da077631077c714cfce89b0c44e19",
+   "facadeStyle": "00ffb54e73f828115e946bf3ea01eca6767caa4d38a11a471013f556cd3f2c93",
+   "normal": "9b6e2cb3beeced2c7689d9a85b4e096d02e75f978cfbd44f62d3a19dec328d87",
+   "townWallFit": "5711d7a061136473b2fbc294722b444963f230e78daf4da63e3bc35cadb494f5"
+  },
+  "candidate": {
+   "position": "48a590cf3ef5b10261e731d0ce49b11b105fad1a73b6f9ffd90c16211d07a753",
+   "uv": "91bbb21580889c25f6e230f60599d972471bc255d0f24b3f9489ddfd2cd55f55",
+   "color": "f2eb90400d994cf5f00c7ae5a0a3938a8b283a0d9cc160ed08bb8a0663493d47",
+   "topFlag": "dfdfeeb7472ecbadd294d06f06fc27c977ee436e7b5748bf56bea2a959451423",
+   "facadeStyle": "37ce724469d45a9ebb4a728ffc913c3a778b7344495885e8dc3170e1b7673846",
+   "normal": "2d522fda7d0fca56dd55b48c2198e527ab6c14fcec3003c6c6e61f36072f595c",
+   "townWallFit": "2e67cd70cad21b80c8f7337eab2ce6bb15fc85c9c7a38d576f788951fcbb020c"
+  }
+ },
+ "native": {
+  "renderer": "Three r187 / WebGL2 / ordinary Begin flight / Chase / original shader",
+  "site": "charlottetown-north-roofs",
+  "travel": [
+   0.0,
+   69.43962100444757
+  ],
+  "frames": [
+   {
+    "time": 0.21111111111111103,
+    "eye": [
+     6279.646637349463,
+     58.82824290740166,
+     28540.799455111068
+    ],
+    "rgba": "036a3ab2874d104782974c2a783b90af57aeeb863bab3bdb683c879b2c0893d0",
+    "previousRGBA": "b5e8f1fc5f77de4de493aa9489ee44702ed21bd852eabace045a8fb6d6a78c2c",
+    "projection": [
+     [
+      430.21832546064945,
+      410.7587486310553
+     ],
+     [
+      527.4865036132514,
+      455.9390402066003
+     ]
+    ],
+    "significant": 457,
+    "pixelDifference": 642,
+    "oldMask": 880,
+    "newMask": 742,
+    "ownerUnion": 880,
+    "changedOutsideOwner": 0,
+    "guardOutsideIndependentPrism": 0,
+    "alphaChange": 0,
+    "restored": true,
+    "calls": 263,
+    "stockTriangles": 371723,
+    "candidateTriangles": 371743,
+    "lowerCourse": {
+     "stock": 80,
+     "candidate": 80,
+     "common": 80,
+     "fullMin1px": 19,
+     "over2": 0,
+     "fullMin2px": 2,
+     "over12": 0,
+     "maxAt2px": 0
+    }
+   },
+   {
+    "time": 1.5777777777777742,
+    "eye": [
+     6248.594272610051,
+     59.22737728306166,
+     28480.680778748225
+    ],
+    "rgba": "a84b5a6451c991fce7800b61657e1a1f961c44d6d7e2d4505a6c448a5f073618",
+    "previousRGBA": "6d3ff14f3079028431db7c3f5b95ad4c6d25342a4d4a4fb03978f280f3c7d3b5",
+    "projection": [
+     [
+      371.96317987960924,
+      464.34679677262193
+     ],
+     [
+      504.078354883737,
+      540.115209853871
+     ]
+    ],
+    "significant": 811,
+    "pixelDifference": 1524,
+    "oldMask": 2688,
+    "newMask": 2499,
+    "ownerUnion": 2688,
+    "changedOutsideOwner": 0,
+    "guardOutsideIndependentPrism": 0,
+    "alphaChange": 0,
+    "restored": true,
+    "calls": 267,
+    "stockTriangles": 438057,
+    "candidateTriangles": 438077,
+    "lowerCourse": {
+     "stock": 568,
+     "candidate": 568,
+     "common": 567,
+     "fullMin1px": 306,
+     "over2": 5,
+     "fullMin2px": 161,
+     "over12": 0,
+     "maxAt2px": 3
+    }
+   }
+  ]
+ },
+ "sourceTransfer": {
+  "charlottetown": {
+   "collection": "charlottetown-north-2020",
+   "authorSeal": "55f4e3bd2877ae73579c706f2f22a00a8ab354d5f5f2ab5b72198969c03686da",
+   "rosterCount": 45,
+   "authorSelected": [
+    19,
+    343
+   ],
+   "blindPassed": [
+    19,
+    343
+   ],
+   "rim": {
+    "19": {
+     "passed": true,
+     "checks": {
+      "coverage": true,
+      "edge": true,
+      "corner": true,
+      "crest": true,
+      "absoluteMedian": true,
+      "absoluteP90": true,
+      "coherent": true,
+      "maximum": true
+     },
+     "coverage": 0.8888888888888888,
+     "coherent": 0,
+     "quantile": [
+      0.015416346140295634,
+      0.04558569247035713,
+      0.05674519668840894
+     ]
+    },
+    "343": {
+     "passed": true,
+     "checks": {
+      "coverage": true,
+      "edge": true,
+      "corner": true,
+      "crest": true,
+      "absoluteMedian": true,
+      "absoluteP90": true,
+      "coherent": true,
+      "maximum": true
+     },
+     "coverage": 0.8852459016393442,
+     "coherent": 0,
+     "quantile": [
+      0.04935772078180012,
+      0.2888086579391989,
+      0.3666303936783102
+     ]
+    }
+   },
+   "disposition": "No automatic publication. Verify untouched stock, bare earth, independent 1m DSM, joined walls, projection and a real flight before release."
+  },
+  "souris": {
+   "collection": "souris-waterfront-2020",
+   "authorSeal": "8d8f3c96555c0be66f7634608d8afebef11cf339507e22cb8e623b5b5d6b3dd3",
+   "rosterCount": 68,
+   "authorSelected": [
+    4,
+    84,
+    91,
+    106
+   ],
+   "blindPassed": [
+    84
+   ],
+   "rim": {
+    "84": {
+     "passed": false,
+     "checks": {
+      "coverage": true,
+      "edge": true,
+      "corner": true,
+      "crest": true,
+      "absoluteMedian": true,
+      "absoluteP90": false,
+      "coherent": false,
+      "maximum": false
+     },
+     "coverage": 0.9821428571428571,
+     "coherent": 9,
+     "quantile": [
+      0.24333007815449026,
+      2.3000355135638753,
+      3.824605739095474
+     ]
+    }
+   },
+   "disposition": "No automatic publication. Verify untouched stock, bare earth, independent 1m DSM, joined walls, projection and a real flight before release."
+  }
+ },
+ "otherRasterCandidate": {
+  "sourceSHA": [
+   "318382162110f6b3fc8b297e170122a32db86e6b073d909001ab9c24a70b292a",
+   "2d281db06df00074e6bc4052ebf1ced9314dd11b47953995fcdcd5ea7aa8e2cb"
+  ],
+  "cells": 251,
+  "area": 301.2706106628757,
+  "areaFraction": 0.8331380198278653,
+  "rasterQuant": [
+   0.11220129573561088,
+   0.4347963814098019,
+   1.449617629488932,
+   5.6502917718838255
+  ],
+  "oldNativeQuant": [
+   1.2429962158203125,
+   1.8978281021118164,
+   2.3088574409484863,
+   4.231474876403809
+  ],
+  "largestBad": 6,
+  "oldRoof": 13.915274620056152,
+  "roofSpan": [
+   1479,
+   1572
+  ],
+  "stockPanelVertices": 93,
+  "oldGround": 6.005274813484485,
+  "referenceGround": 6.1774890226098975,
+  "centerDelta": 0.1722142091254124,
+  "maxPerim": 0.1980027611794659,
+  "minClear": 5.299618930147624,
+  "check": {
+   "coverage": true,
+   "terrain": true,
+   "absMedian": true,
+   "p90": true,
+   "component": false
+  },
+  "passed": false
+ },
+ "sheetSHA256": "e8e4694bbe02b41055165a436b4bb17d02b6e13a2be2b80894065a49cb069a88"
+}

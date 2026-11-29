@@ -128,3 +128,10 @@ export const TIGNISH_NEIGHBOUR_ROOF_DEPARTURE:Site={
  lon:-64.0331739579,lat:46.9531230212,heading:331,height:52,
  note:'Fly northwest across Tignish. Look just left of the nose for the long roof north of the church. Its broad form follows 2020 LiDAR, not a current survey. Virtual sightseeing only.',
 };
+
+/** Informal virtual sightseeing; append without shifting the existing routes. */
+export const CAPITAL_NORTH_ROOFS_DEPARTURE:Site={
+ id:'charlottetown-north-roofs',name:'Charlottetown · northern rooftops',region:'Queens County',
+ lon:-63.1182553499,lat:46.2433207323,heading:331,height:52,
+ note:'Cross northwest over the northern neighbourhoods. Look just left of the nose for a broad roof whose changing pitch was interpreted from 2020 LiDAR. The façade is illustrative. Virtual sightseeing only.',
+};
