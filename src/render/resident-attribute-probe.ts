@@ -12,6 +12,7 @@ export class ResidentAttributeProbe{
  private readonly source:Words;
  private readonly cb:()=>void;
  private readonly previous:()=>void;
+ private readonly fenceOnUpload:boolean;
  private readonly gl:WebGL2RenderingContext;
  private readonly deadContext=()=>{this.resident=undefined;this.epoch++;};
  private readonly canvas:HTMLCanvasElement|OffscreenCanvas;
@@ -20,8 +21,8 @@ export class ResidentAttributeProbe{
  private done=false;
  private reads=0;
  constructor(gl:WebGL2RenderingContext,a:T.BufferAttribute,binding:number,
-  active:()=>boolean=()=>true){
-  this.active=active;
+  active:()=>boolean=()=>true,fenceOnUpload=false){
+  this.active=active;this.fenceOnUpload=fenceOnUpload;
   if(T.REVISION!=='187'||!(a.array instanceof Float32Array||a.array instanceof Uint16Array)||a.normalized||
      (binding!==gl.ARRAY_BUFFER_BINDING&&binding!==gl.ELEMENT_ARRAY_BUFFER_BINDING)||
      a.onUploadCallback!==T.BufferAttribute.prototype.onUploadCallback)
@@ -33,7 +34,11 @@ export class ResidentAttributeProbe{
    if(this.done||!this.active()||gl.isContextLost()||a.array!==this.source)return;
    const buffer=gl.getParameter(binding) as WebGLBuffer|null;
    if(buffer&&gl.isBuffer(buffer)){
-    this.epoch++;this.resident={buffer,version:a.version};
+    // Immutable sources can queue their existing fence during the actual
+    // upload callback, rather than during the first eligible repair draw.
+    // Poll and byte authentication still happen only at the existing check.
+    const sync=this.fenceOnUpload?gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0)??undefined:undefined;
+    this.epoch++;this.resident={buffer,version:a.version,sync};
    }
   };
   a.onUpload(this.cb);

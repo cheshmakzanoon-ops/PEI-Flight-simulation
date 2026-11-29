@@ -7,11 +7,11 @@ import {ResidentAttributeProbe} from '../src/render/resident-attribute-probe.ts'
 function engine(){
  const AB=1,ABE=2,E=3,EE=4,C=5,CE=6;
  const bound=new Map(),stores=new Map(),canvas=new EventTarget();
- let ready=false,deleted=0; const gl={
+ let ready=false,deleted=0,fences=0; const gl={
   ARRAY_BUFFER:AB,ARRAY_BUFFER_BINDING:ABE,ELEMENT_ARRAY_BUFFER:E,ELEMENT_ARRAY_BUFFER_BINDING:EE,
   COPY_READ_BUFFER:C,COPY_READ_BUFFER_BINDING:CE,BUFFER_SIZE:7,FLOAT:8,UNSIGNED_SHORT:9,canvas,
   SYNC_GPU_COMMANDS_COMPLETE:10,ALREADY_SIGNALED:11,CONDITION_SATISFIED:12,TIMEOUT_EXPIRED:13,WAIT_FAILED:14,
-  fenceSync(condition,flags){A.equal(condition,10);A.equal(flags,0);return {};},
+  fenceSync(condition,flags){A.equal(condition,10);A.equal(flags,0);fences++;return {};},
   clientWaitSync(f,flags,timeout){A.ok(f);A.equal(flags,0);A.equal(timeout,0);return ready?12:13;},
   deleteSync(f){A.ok(f);deleted++;},
   getParameter(key){return bound.get(key-1)??null;},
@@ -26,7 +26,7 @@ function engine(){
   getBufferParameter(key){return stores.get(bound.get(key)).length;},
   getBufferSubData(key,offset,a){a.set(stores.get(bound.get(key)).subarray(offset,offset+a.byteLength));},
  };
- return {gl,canvas,ready(on){ready=on;},deleted(){return deleted;}};
+ return {gl,canvas,ready(on){ready=on;},deleted(){return deleted;},fences(){return fences;}};
 }
 test('matches actually uploaded words and rejects CPU-only or partially unuploaded changes',()=>{
  const {gl,ready,deleted}=engine();
@@ -82,4 +82,21 @@ test('regional dynamic uploads are ignored while outside the local gate',()=>{
  active=false;
  a.needsUpdate=true;driver.update(a,gl.ARRAY_BUFFER);
  active=true;A(!probe.matches(3));probe.dispose();
+});
+
+test('an immutable source can queue its zero-time fence at the actual upload without authorizing early words',()=>{
+ const {gl,ready,fences,deleted}=engine();
+ const p=new T.BufferAttribute(new Float32Array([1,2,3]),3),ix=new T.BufferAttribute(new Uint16Array([0,1,2]),1);
+ const m=new ResidentAttributeProbe(gl,p,gl.ARRAY_BUFFER_BINDING,undefined,true);
+ const n=new ResidentAttributeProbe(gl,ix,gl.ELEMENT_ARRAY_BUFFER_BINDING,undefined,true);
+ const driver=WebGLAttributes(gl);
+ A(!m.matches(3));A(!n.matches(3));A.equal(fences(),0);
+ driver.update(p,gl.ARRAY_BUFFER);driver.update(ix,gl.ELEMENT_ARRAY_BUFFER);
+ A.equal(fences(),2);A(!m.matches(3));A(!n.matches(3));A.equal(m.diagnostics.reads+n.diagnostics.reads,0);
+ ready(true);A(m.matches(3));A(n.matches(3));A.equal(m.diagnostics.reads+n.diagnostics.reads,2);
+ A.equal(fences(),2);
+ ix.array[0]=7;A(!n.matches(3));
+ ix.needsUpdate=true;driver.update(ix,gl.ELEMENT_ARRAY_BUFFER);
+ A.equal(fences(),3);A.equal(deleted(),1);A(n.matches(3));
+ m.dispose();n.dispose();
 });

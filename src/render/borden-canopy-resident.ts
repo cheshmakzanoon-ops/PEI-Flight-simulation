@@ -87,8 +87,8 @@ export class BordenPropResident{
      p.itemSize!==3||!('getBufferSubData' in gl)||r.capabilities.precision!=='highp')
    throw new TypeError('unsupported shutter source');
   this.mesh=mesh;this.r=r;this.gl=gl;this.g=g;this.p=p;this.i=i;this.m=mesh.material;
-  const pp=new ResidentAttributeProbe(gl,p,gl.ARRAY_BUFFER_BINDING);
-  try{this.probeI=new ResidentAttributeProbe(gl,i,gl.ELEMENT_ARRAY_BUFFER_BINDING);}
+  const pp=new ResidentAttributeProbe(gl,p,gl.ARRAY_BUFFER_BINDING,undefined,true);
+  try{this.probeI=new ResidentAttributeProbe(gl,i,gl.ELEMENT_ARRAY_BUFFER_BINDING,undefined,true);}
   catch(e){pp.dispose();throw e;}
   this.probeP=pp;
  }

@@ -1,0 +1,240 @@
+{
+  "base": "523d21e7a2c6abc3753bb2826d467489ed1b2912",
+  "candidate": {
+    "src/render/resident-attribute-probe.ts": "06ab028352d2320f405d8f0b102b8bd6cc22970c2c7f4dfd9895c8136bfba781",
+    "src/render/borden-canopy-resident.ts": "6a54fa3d4ef9f37c7b17e5c9d4c5b758010eecb743f44dc43a0f7db5a2c5741e"
+  },
+  "status": "PASS: upload-bound static prop fence alone enables naturally submitted later curtain and centre pass; first two remain held",
+  "rawStatusCaveat": "Raw harness uses generic FLUSH CANDIDATE status string for either experimental product mode. This case adds zero gl.flush calls, exactly as the untapped source and counters show.",
+  "normalFrames": 41,
+  "normalRangeM": [
+    2.842791036289522,
+    186.5605326008329
+  ],
+  "firstAt45m": {
+    "mode": "flight",
+    "view": "Chase",
+    "x": -38791.27023911728,
+    "y": 51.160261146674365,
+    "z": 27919.686578339493,
+    "t": 0.9444444444444431,
+    "heading": 6.003932626860493,
+    "frame": 81,
+    "renderer": "187",
+    "counts": [
+      238,
+      270578,
+      0
+    ],
+    "prop": [],
+    "early": {
+      "frame": 81,
+      "earlier": false,
+      "land": 1,
+      "water": 1,
+      "shore": 1,
+      "skies": 1,
+      "pointOwners": 1,
+      "pointExpected": true,
+      "canopy": [
+        {
+          "epoch": 1,
+          "reads": 0,
+          "cachedBytes": 0,
+          "qaUpload": "upload captured the active original GL buffer",
+          "qaUploadMS": 2492.9000000059605,
+          "qaProbe": {
+            "reason": "GL zero-wait timeout",
+            "words": 12,
+            "version": 0,
+            "uploaded": 0,
+            "epoch": 1,
+            "arraySame": true,
+            "uploadHook": true,
+            "fence": true,
+            "cached": 0,
+            "reads": 0,
+            "outcome": 37147
+          }
+        },
+        {
+          "epoch": 3,
+          "reads": 0,
+          "cachedBytes": 0,
+          "qaUpload": "upload captured the active original GL buffer",
+          "qaUploadMS": 25545.90000000596,
+          "qaProbe": {
+            "reason": "GL zero-wait timeout",
+            "words": 297,
+            "version": 3,
+            "uploaded": 3,
+            "epoch": 3,
+            "arraySame": true,
+            "uploadHook": true,
+            "fence": true,
+            "cached": 0,
+            "reads": 0,
+            "outcome": 37147
+          }
+        },
+        {
+          "epoch": 3,
+          "reads": 0,
+          "cachedBytes": 0,
+          "qaUpload": "upload captured the active original GL buffer",
+          "qaUploadMS": 25546.10000000894,
+          "qaProbe": {
+            "reason": "GL zero-wait timeout",
+            "words": 396,
+            "version": 3,
+            "uploaded": 3,
+            "epoch": 3,
+            "arraySame": true,
+            "uploadHook": true,
+            "fence": true,
+            "cached": 0,
+            "reads": 0,
+            "outcome": 37147
+          }
+        },
+        {
+          "epoch": 1,
+          "reads": 0,
+          "cachedBytes": 0,
+          "qaUpload": "upload captured the active original GL buffer",
+          "qaUploadMS": 2496.2000000029802,
+          "qaProbe": {
+            "reason": "GL zero-wait timeout",
+            "words": 396,
+            "version": 1,
+            "uploaded": 1,
+            "epoch": 1,
+            "arraySame": true,
+            "uploadHook": true,
+            "fence": true,
+            "cached": 0,
+            "reads": 0,
+            "outcome": 37147
+          }
+        },
+        {
+          "epoch": 1,
+          "reads": 0,
+          "cachedBytes": 0,
+          "qaUpload": "upload captured the active original GL buffer",
+          "qaUploadMS": 10926.5,
+          "qaProbe": {
+            "reason": "GL zero-wait timeout",
+            "words": 6,
+            "version": 0,
+            "uploaded": 0,
+            "epoch": 1,
+            "arraySame": true,
+            "uploadHook": true,
+            "fence": true,
+            "cached": 0,
+            "reads": 0,
+            "outcome": 37147
+          }
+        }
+      ]
+    },
+    "distance": 48.33578698726063
+  },
+  "probe": {
+    "position": {
+      "words": 294,
+      "sourceVersion": 0,
+      "epoch": 1,
+      "reads": 1,
+      "uploadToFirstEligibleCheckWallMS": 30994.29999999702,
+      "firstStatus": "resident words authenticated",
+      "zeroWaitTimeouts": 0
+    },
+    "index": {
+      "words": 288,
+      "sourceVersion": 0,
+      "epoch": 1,
+      "reads": 1,
+      "uploadToFirstEligibleCheckWallMS": 22095.0,
+      "firstStatus": "resident words authenticated",
+      "zeroWaitTimeouts": 0
+    }
+  },
+  "points": [
+    [
+      87,
+      79.04805303329685,
+      234
+    ],
+    [
+      88,
+      84.16700266725626,
+      250
+    ],
+    [
+      89,
+      85.87333394115389,
+      252
+    ],
+    [
+      90,
+      90.99237201105888,
+      269
+    ],
+    [
+      91,
+      96.11147668608537,
+      293
+    ],
+    [
+      92,
+      101.23064839631965,
+      358
+    ],
+    [
+      93,
+      106.34988767869756,
+      371
+    ],
+    [
+      94,
+      108.62512698242925,
+      336
+    ],
+    [
+      95,
+      112.03801130512593,
+      312
+    ],
+    [
+      96,
+      117.15739523282049,
+      211
+    ],
+    [
+      97,
+      122.27684864378419,
+      111
+    ],
+    [
+      98,
+      127.39637213578062,
+      3
+    ]
+  ],
+  "arcOnly": [
+    [
+      99,
+      129.1028956382509
+    ],
+    [
+      100,
+      134.22251343671334
+    ]
+  ],
+  "fullyBackToStockM": 139.34220255250432,
+  "glFlushObserved": 0,
+  "observationalGPUChanges": "none: no replay or readPixels",
+  "rawSHA256": "f9d8bf9f8a4203d2b908a1ce768a16126d5cc4ff6c34293c96a8022602e22f6e"
+}

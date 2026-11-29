@@ -61,3 +61,22 @@ the legacy early-positive test or change those guards.
 
 The [counterfactual witness](../../tools/qa/borden-orthophoto/) records the
 ordinary camera, exact shader hashes and raw-frame comparisons.
+
+### Ordinary rendering without a comparison readback
+
+The propeller participates in the late-colour geometry check. Its two
+immutable buffers now enqueue their existing fences from the real upload
+callback rather than when the first nearby repair tries to draw. The
+renderer still uses a zero-time poll, then checks the original buffer
+identity, version, and actual uploaded bytes. No forced wait, flush,
+unverified buffer, or new material is used.
+
+In the reference native Chase run, the two buffers authenticated once at
+79.05 m. Twelve ordinary frames then submitted the certified fill between
+79.05 and 127.40 m. By 139.34 m the render was back to the original
+unmodified scene. These are natural renderer submissions, not extra
+same-frame renders or readbacks. Earlier frames can still keep the
+original shoreline while their separate woodland buffers are pending.
+
+The [passive witness](../../tools/qa/borden-orthophoto/) records the normal
+frame counts and exact upload checks.
