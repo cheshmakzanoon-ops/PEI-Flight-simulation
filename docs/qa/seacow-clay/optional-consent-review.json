@@ -1,0 +1,166 @@
+{
+  "scope": "Explicit opt-in Seacow clay. Real local browser consent and lifecycle tests on the regular uninstrumented candidate; not an end-user render frame performance result or gameplay-world expansion.",
+  "bundleIndexSHA256": "1c753c9bcbfc7685601c6a9e537edcafcd59552c930055e9424caea388de8fff",
+  "method": "Capture-phase actual isTrusted user input and genuine ordinary flight travel; exact optional chunk delivery recorded. Draft deliberately substitutes programmatic DOM click in one negative only. Verification has no clock/pose changes.",
+  "sealedReceiptProvenance": [
+    {
+      "receiptSHA256": "a6d8fd84f307686598f6256f3ec1c85f5954a8c7f7974c104d38b6077ee4f847",
+      "exactHarnessSHA256": "b6e263ea8173e4be91f6ef0d0caa525e9bff989fad77da21e1426401b130ac5c",
+      "chunk": "controller-DOEdTJyi.js",
+      "chunkSHA256": "dbd0e2f5f1782811dbcdef6d73a16682501ca0c10b6c7c82080a05cfade6ae42",
+      "chunkBytes": 19221
+    },
+    {
+      "receiptSHA256": "62629d5dae31e22baf455f0749e2a8b9c17962327c19409c52e49a77e8937f24",
+      "exactHarnessSHA256": "0161f667a1a14b705dada415c0117b6ad4f4f9f3879702370d16e6b850197498",
+      "chunk": "controller-DOEdTJyi.js",
+      "chunkSHA256": "dbd0e2f5f1782811dbcdef6d73a16682501ca0c10b6c7c82080a05cfade6ae42",
+      "chunkBytes": 19221
+    }
+  ],
+  "verifiedCases": [
+    {
+      "case": "default",
+      "rawQuery": "?departure=seacow-head-coast",
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch"
+        }
+      ],
+      "namedControllerRequestCount": 0,
+      "namedControllerExactResponseCount": 0,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": false,
+      "earlyRequestChannelWithheldUntilTrustedBegin": false,
+      "ordinaryDefaultHudAltitudeTicksFt": [
+        "256",
+        "257"
+      ]
+    },
+    {
+      "case": "duplicate",
+      "rawQuery": "?departure=seacow-head-coast&diagnostics&seacowClayPreview=1&seacowClayPreview=1",
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch"
+        }
+      ],
+      "namedControllerRequestCount": 0,
+      "namedControllerExactResponseCount": 0,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": false,
+      "earlyRequestChannelWithheldUntilTrustedBegin": false,
+      "positiveOrdinaryMovementAfterActionM": 42.67398583738842,
+      "observedOrdinaryFlightFramesWithoutRearming": 13
+    },
+    {
+      "case": "warm-synthetic",
+      "rawQuery": "?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "events": [
+        {
+          "id": "start",
+          "trusted": false,
+          "mode": "dispatch"
+        }
+      ],
+      "namedControllerRequestCount": 1,
+      "namedControllerExactResponseCount": 1,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": false,
+      "earlyRequestChannelWithheldUntilTrustedBegin": false,
+      "positiveOrdinaryMovementAfterActionM": 534.9662651687329,
+      "observedOrdinaryFlightFramesWithoutRearming": 111
+    },
+    {
+      "case": "cold-trusted",
+      "rawQuery": "?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch"
+        }
+      ],
+      "namedControllerRequestCount": 1,
+      "namedControllerExactResponseCount": 1,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": false,
+      "earlyRequestChannelWithheldUntilTrustedBegin": true,
+      "positiveOrdinaryMovementAfterActionM": 533.2792490086254,
+      "observedOrdinaryFlightFramesWithoutRearming": 111
+    },
+    {
+      "case": "view-cycle",
+      "rawQuery": "?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch"
+        },
+        {
+          "id": "view",
+          "trusted": true,
+          "mode": "flight"
+        },
+        {
+          "id": "view",
+          "trusted": true,
+          "mode": "flight"
+        },
+        {
+          "id": "view",
+          "trusted": true,
+          "mode": "flight"
+        }
+      ],
+      "namedControllerRequestCount": 1,
+      "namedControllerExactResponseCount": 1,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": true,
+      "earlyRequestChannelWithheldUntilTrustedBegin": false,
+      "positiveOrdinaryMovementAfterActionM": 161.87613312597153,
+      "observedOrdinaryFlightFramesWithoutRearming": 41
+    },
+    {
+      "case": "atlas-reposition",
+      "rawQuery": "?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch"
+        },
+        {
+          "id": "nav-map",
+          "trusted": true,
+          "mode": "flight"
+        },
+        {
+          "id": "fly-here",
+          "trusted": true,
+          "mode": "map"
+        }
+      ],
+      "namedControllerRequestCount": 1,
+      "namedControllerExactResponseCount": 1,
+      "externalRequests": 0,
+      "noNewAdmissionOrDrawAfterTestAction": true,
+      "positivePreviewFirstObserved": true,
+      "earlyRequestChannelWithheldUntilTrustedBegin": false,
+      "positiveOrdinaryMovementAfterActionM": 530.467568965221,
+      "observedOrdinaryFlightFramesWithoutRearming": 106,
+      "actualSameRouteOrdinaryRespawnObserved": true
+    }
+  ],
+  "bothBatchesPassed": true
+}

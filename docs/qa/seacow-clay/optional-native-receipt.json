@@ -1,0 +1,373 @@
+{
+  "check": "public candidate opt-in only; detached fixture, normal motion, no retake",
+  "frames": [
+    {
+      "pose": {
+        "t": 16.022222222222172,
+        "x": -46404.103066606935,
+        "y": 83.73765340111834,
+        "z": 20943.179445238435,
+        "heading": 5.585053606381855,
+        "speed": 52.11158384010006,
+        "status": "flying"
+      },
+      "eye": [
+        -46390.18476199744,
+        87.9003846755011,
+        20959.95564007201
+      ],
+      "view": [
+        0.7672455412927724,
+        -0.06759893091707614,
+        0.6377810469943653,
+        0,
+        -6.938893903907228e-18,
+        0.9944298616357677,
+        0.10540042830590376,
+        0,
+        -0.6413534745882028,
+        -0.0808680086680532,
+        0.7629718774684314,
+        0,
+        49035.40279536524,
+        -1528.3477879438988,
+        13585.65916321495,
+        1
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "model": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "original": {
+        "calls": 216,
+        "triangles": 231282,
+        "restore": true,
+        "pngSha256": "7f1a2711b4d75184d7691e04b80a21f19932ab09baf628c394f154fd5fbd164d",
+        "rgbaSHA256": "a9672008ed46060f53c7f45164fbed81368e34faba31643d65887d202ff0ce6d",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "sample": {
+        "calls": 216,
+        "triangles": 231282,
+        "restore": true,
+        "pngSha256": "c4f0824ae80ef07509667807d46bb1bddba93eb252c038bdbeba11e1d304d761",
+        "rgbaSHA256": "4c44940f84ece9b8169aed7e6f25df5ea2e03324c7965ed8b44796efff1fff17",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "A": {
+        "calls": 216,
+        "triangles": 231282,
+        "restore": true,
+        "pngSha256": "9f9ef4f368f96b2bd93351f956289cc02139ebb4d347be67be8385b989477b70",
+        "rgbaSHA256": "d4730dff336efad3da19ba1a4fdbfbe40e1a845e12e75ca11f86087431cf13a7",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "B": {
+        "calls": 216,
+        "triangles": 231282,
+        "restore": true,
+        "pngSha256": "328ff6775157cac1fe21c0ad84c44acd6698e6658c83e2eb3e2bf862e209b260",
+        "rgbaSHA256": "1ed41f1195a38aa90768029a62831275a089c0a4d80ffe6da7a51f578c0db964",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "restore": {
+        "calls": 216,
+        "triangles": 231282,
+        "restore": true,
+        "pngSha256": "7f1a2711b4d75184d7691e04b80a21f19932ab09baf628c394f154fd5fbd164d",
+        "rgbaSHA256": "a9672008ed46060f53c7f45164fbed81368e34faba31643d65887d202ff0ce6d",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "pair": [
+        [
+          2.5,
+          3.2999999970197678
+        ],
+        [
+          1.7000000029802322,
+          2.4000000059604645
+        ],
+        [
+          2.4000000059604645,
+          2.0999999940395355
+        ],
+        [
+          2.7999999970197678,
+          1.5999999940395355
+        ],
+        [
+          2.7999999970197678,
+          3.6000000089406967
+        ],
+        [
+          1.5,
+          2.3999999910593033
+        ],
+        [
+          1.8999999910593033,
+          2.1000000089406967
+        ],
+        [
+          2.1000000089406967,
+          1.5999999940395355
+        ],
+        [
+          1.5999999940395355,
+          1.4000000059604645
+        ],
+        [
+          1.9000000059604645,
+          1.3999999910593033
+        ],
+        [
+          4.0999999940395355,
+          2.2000000029802322
+        ],
+        [
+          1.7000000029802322,
+          2.1000000089406967
+        ]
+      ],
+      "samples": 4,
+      "timerAvailable": true,
+      "error": 0,
+      "result": {
+        "rgbAny": 3641,
+        "rgbOver2": 3481,
+        "rgbOver6": 3073,
+        "maskPixels": 3685,
+        "spill": 0,
+        "medianSignedLumaLoss": 12.5026,
+        "medianOfStrongOnlyForDiagnostic": 14.4132,
+        "alphaChange": 0,
+        "exactRestore": true,
+        "exactStockQueueAndCalls": true,
+        "exactHookRestore": true
+      }
+    },
+    {
+      "pose": {
+        "t": 18.011111111111372,
+        "x": -46466.94836550432,
+        "y": 84.48993234875222,
+        "z": 20864.475941201577,
+        "heading": 5.585053606381855,
+        "speed": 52.118850309692284,
+        "status": "flying"
+      },
+      "eye": [
+        -46453.03232480774,
+        88.65256780569865,
+        20881.2492727019
+      ],
+      "view": [
+        0.7672436685631381,
+        -0.06760641362267428,
+        0.6377825067269074,
+        0,
+        6.938893903907228e-18,
+        0.9944286639978075,
+        0.10541172714426034,
+        0,
+        -0.6413557149116064,
+        -0.08087648024373881,
+        0.7629690962900179,
+        0,
+        49033.10349230872,
+        -1539.879627673145,
+        13685.838493893805,
+        1
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "model": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "original": {
+        "calls": 216,
+        "triangles": 231458,
+        "restore": true,
+        "pngSha256": "503d8aec82b1d444434ab3ec1dbc9781e23d823dbefd686e93bcbe4235b8e7af",
+        "rgbaSHA256": "167b77e1e4261e9a463c09fe02a813baa487ab791258f940b48ec543207458b9",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "sample": {
+        "calls": 216,
+        "triangles": 231458,
+        "restore": true,
+        "pngSha256": "83e8619959b02671c86c50b3a4530a87d8d5aa9fe6f7e5d86f0d31d4458e778e",
+        "rgbaSHA256": "ff1e112b5ce4fd31e9b66f73c623e92335ac1c487a95a93f63c6ecdfb0e74dd0",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "A": {
+        "calls": 216,
+        "triangles": 231458,
+        "restore": true,
+        "pngSha256": "5b41f0a914ee8196078a42b7e00925c260902d2dcc6238334f3d6298cc6be8bb",
+        "rgbaSHA256": "bdcd0c8ff207467266814ed133003ea50696ef5cf3c8abcb7baa7c49dc0e9e01",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "B": {
+        "calls": 216,
+        "triangles": 231458,
+        "restore": true,
+        "pngSha256": "2f1dad57bf7e463506d5db716b44ba230caa84f6d4f5aee758a88f620e8b530d",
+        "rgbaSHA256": "cd97cf1732e62ce0303dae4f2654a7343c37d9e906ef984df1da83e6c3adea46",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "restore": {
+        "calls": 216,
+        "triangles": 231458,
+        "restore": true,
+        "pngSha256": "503d8aec82b1d444434ab3ec1dbc9781e23d823dbefd686e93bcbe4235b8e7af",
+        "rgbaSHA256": "167b77e1e4261e9a463c09fe02a813baa487ab791258f940b48ec543207458b9",
+        "queueSHA256": "55d8032752eb9ae1951a2216896cc49170a2d3597367afac2b2aa6f094b8f5a7"
+      },
+      "pair": [
+        [
+          2,
+          8.200000002980232
+        ],
+        [
+          2.2999999970197678,
+          2.2000000029802322
+        ],
+        [
+          1.5,
+          2.0999999940395355
+        ],
+        [
+          1.800000011920929,
+          2.2999999970197678
+        ],
+        [
+          1.7000000029802322,
+          1.8999999910593033
+        ],
+        [
+          1.9000000059604645,
+          2.0999999940395355
+        ],
+        [
+          1.9000000059604645,
+          3.2999999970197678
+        ],
+        [
+          1.9000000059604645,
+          2
+        ],
+        [
+          1.9000000059604645,
+          1.8999999910593033
+        ],
+        [
+          1.5999999940395355,
+          1.5
+        ],
+        [
+          2.3999999910593033,
+          1.6000000089406967
+        ],
+        [
+          2.1000000089406967,
+          1.7999999970197678
+        ]
+      ],
+      "samples": 4,
+      "timerAvailable": true,
+      "error": 0,
+      "result": {
+        "rgbAny": 6413,
+        "rgbOver2": 6173,
+        "rgbOver6": 5506,
+        "maskPixels": 6490,
+        "spill": 0,
+        "medianSignedLumaLoss": 13.0064,
+        "medianOfStrongOnlyForDiagnostic": 14.6482,
+        "alphaChange": 0,
+        "exactRestore": true,
+        "exactStockQueueAndCalls": true,
+        "exactHookRestore": true
+      }
+    }
+  ],
+  "errors": [],
+  "pass": true,
+  "dispatch": {
+    "phase": "ready",
+    "admitted": false,
+    "draws": 0
+  },
+  "movingDistanceM": 100.7163002754848,
+  "cpuSubmitMs": {
+    "pairCount": 24,
+    "stockMedian": 1.9000000059604645,
+    "candidateMedian": 2.0999999940395355,
+    "pairedDeltaMedian": 0.14999999105930328,
+    "pairedDeltaP90": 0.8699999973177909,
+    "mode": "performance.now; asynchronous CPU submit, no gl.finish/readback in samples; not GPU timing"
+  }
+}

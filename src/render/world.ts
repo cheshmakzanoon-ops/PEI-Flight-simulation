@@ -597,6 +597,11 @@ type KingsCrownStage={owner:Patch;stock:THREE.Mesh;measured:THREE.Mesh;morph:Kin
 type StMarysProposedGround=Readonly<{mesh:THREE.Mesh;gradeId:string;bounds:readonly [number,number,number,number];inChangedSupport:(x:number,z:number)=>boolean}>;
 interface Patch { relief?:ActiveRelief; id:string;i:number;j:number;lod:number;seams?:string;local:THREE.ShaderMaterial;status:'idle'|'loading'|'ready'|'missing'|'uncovered';retryAt?:number;failures?:number;detail?:THREE.Texture;detailSince?:number;coarse:THREE.Mesh;fine?:THREE.Mesh; x0:number;z0:number;w:number;d:number; }
 export class World {
+ private seacowStockCurtain?:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>;
+ seacowClayReceiver(){
+  const resident=this.seacowStockCurtain;
+  return resident?.parent===this.scene?resident:undefined;
+ }
  private dryWood?:DryContact;
  setWoodDryContact(contact?:DryContact){this.dryWood=contact;}
  private kingsShoulder?:FieldGround;
@@ -1468,6 +1473,8 @@ export class World {
    if(this.tryonSeatEnabled&&key==='-2,-1'&&!cuts.has(key)&&!rockGroups.has(key)&&m.material===material)
     this.tryonSeatShore=m;
    if(key==='-4,2')this.bordenShore=m;
+   if(key==='-4,1'&&!cuts.has(key)&&!rockGroups.has(key)&&!boundedStone&&m.material===material)
+    this.seacowStockCurtain=m;
    if(key==='0,2'&&this.cover.harbour&&!legacyShore&&!cuts.has(key)&&!rockGroups.has(key)&&!boundedStone&&
       m.material===material)this.quartermasterShore=m;
    this.shoreFaces.push(m);this.scene.add(m);

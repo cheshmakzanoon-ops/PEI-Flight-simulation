@@ -1,0 +1,615 @@
+{
+  "scope": "Detached exact product-bundle consent negatives only, no visual/physics/performance release.",
+  "method": "Real Chromium input; captured trusted state and actual app motion. Synthetic case calls native DOM click from JS. Cold case holds one attributed local application chunk until actual Begin. Duration is not fabricated: reported travel does not purport to measure exact simulation seconds.",
+  "asset": {
+    "path": "/assets/controller-DOEdTJyi.js",
+    "sha256": "dbd0e2f5f1782811dbcdef6d73a16682501ca0c10b6c7c82080a05cfade6ae42",
+    "bytes": 19221
+  },
+  "cases": [
+    {
+      "case": "default",
+      "location": "http://127.0.0.1:4829/?departure=seacow-head-coast",
+      "pass": true,
+      "steps": [
+        {
+          "gate": "ordinaryStartTrue",
+          "observed": {
+            "id": "start",
+            "trusted": true,
+            "mode": "dispatch",
+            "label": null,
+            "live": null,
+            "scene": null,
+            "frame": 0,
+            "sourceSequence": 0,
+            "realMs": 21549.59999999404
+          }
+        },
+        {
+          "gate": "actualStandardFlightVisibleHudChanged",
+          "observed": [
+            {
+              "dispatch": "flight",
+              "phase": null,
+              "scene": null,
+              "label": null,
+              "hud": [
+                "101",
+                "256",
+                "56"
+              ],
+              "f": 0,
+              "sourceSequence": 0
+            },
+            {
+              "dispatch": "flight",
+              "phase": null,
+              "scene": null,
+              "label": null,
+              "hud": [
+                "101",
+                "257",
+                "56"
+              ],
+              "f": 0,
+              "sourceSequence": 0
+            }
+          ]
+        }
+      ],
+      "end": {
+        "dispatch": "flight",
+        "phase": null,
+        "scene": null,
+        "label": null,
+        "hud": [
+          "101",
+          "257",
+          "56"
+        ],
+        "f": 0,
+        "sourceSequence": 0
+      },
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch",
+          "label": null,
+          "live": null,
+          "scene": null,
+          "frame": 0,
+          "sourceSequence": 0,
+          "realMs": 21549.59999999404
+        }
+      ],
+      "roleTraffic": {
+        "requests": [],
+        "responses": [],
+        "pending": [],
+        "scopeErrors": [],
+        "external": [],
+        "consoleErrors": [],
+        "failures": [
+          {
+            "url": "http://127.0.0.1:4829/world/detail/index.json",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:4829/world/woodland/hedgerows-v1/hedge-02.pack",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:4829/world/woodland/hedgerows-v1/hedge-03.pack",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "case": "duplicate",
+      "location": "http://127.0.0.1:4829/?departure=seacow-head-coast&diagnostics&seacowClayPreview=1&seacowClayPreview=1",
+      "pass": true,
+      "steps": [
+        {
+          "gate": "duplicateTrustedStart",
+          "observed": {
+            "id": "start",
+            "trusted": true,
+            "mode": "dispatch",
+            "label": null,
+            "live": null,
+            "scene": {
+              "site": "seacow-head-coast",
+              "mode": "dispatch",
+              "camera": "Chase",
+              "x": -45898.32596966456,
+              "z": 21576.61296749361,
+              "altitude": 77.945,
+              "speed": 52
+            },
+            "frame": 11,
+            "sourceSequence": 12,
+            "realMs": 20433.29999999702
+          }
+        },
+        {
+          "gate": "ordinaryFlightTravel",
+          "observed": {
+            "ordinaryMeasuredHorizontalTravelM": 42.67398583738842,
+            "requestedM": 40.0,
+            "snapshot": {
+              "dispatch": "flight",
+              "phase": null,
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -45924.9521520781,
+                "z": 21543.26457206998,
+                "altitude": 78.12005386173625,
+                "speed": 52.01622935363807
+              },
+              "label": null,
+              "hud": [
+                "101",
+                "256",
+                "56"
+              ],
+              "f": 25,
+              "sourceSequence": 26
+            }
+          }
+        },
+        {
+          "gate": "duplicateNoArm",
+          "observed": {
+            "observedFlightFrames": 13,
+            "last": {
+              "dispatch": "flight",
+              "phase": null,
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -45922.14908464352,
+                "z": 21546.7753005844,
+                "altitude": 78.09206388827265,
+                "speed": 52.01526645648485
+              },
+              "label": null,
+              "hud": [
+                "101",
+                "256",
+                "56"
+              ],
+              "f": 25,
+              "sourceSequence": 25,
+              "stamp": 25037.59999999404
+            }
+          }
+        }
+      ],
+      "end": {
+        "dispatch": "flight",
+        "phase": null,
+        "scene": {
+          "site": "seacow-head-coast",
+          "mode": "flight",
+          "camera": "Chase",
+          "x": -45924.9521520781,
+          "z": 21543.26457206998,
+          "altitude": 78.12005386173625,
+          "speed": 52.01622935363807
+        },
+        "label": null,
+        "hud": [
+          "101",
+          "256",
+          "56"
+        ],
+        "f": 25,
+        "sourceSequence": 26
+      },
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch",
+          "label": null,
+          "live": null,
+          "scene": {
+            "site": "seacow-head-coast",
+            "mode": "dispatch",
+            "camera": "Chase",
+            "x": -45898.32596966456,
+            "z": 21576.61296749361,
+            "altitude": 77.945,
+            "speed": 52
+          },
+          "frame": 11,
+          "sourceSequence": 12,
+          "realMs": 20433.29999999702
+        }
+      ],
+      "roleTraffic": {
+        "requests": [],
+        "responses": [],
+        "pending": [],
+        "scopeErrors": [],
+        "external": [],
+        "consoleErrors": [],
+        "failures": []
+      }
+    },
+    {
+      "case": "warm-synthetic",
+      "location": "http://127.0.0.1:4829/?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "pass": true,
+      "steps": [
+        {
+          "gate": "readyActuallyShown",
+          "observed": {
+            "dispatch": "dispatch",
+            "phase": {
+              "phase": "ready",
+              "admitted": false,
+              "draws": 0
+            },
+            "scene": {
+              "site": "seacow-head-coast",
+              "mode": "dispatch",
+              "camera": "Chase",
+              "x": -45898.32596966456,
+              "z": 21576.61296749361,
+              "altitude": 77.945,
+              "speed": 52
+            },
+            "label": "Seacow Head clay material preview ready.",
+            "hud": [
+              "101",
+              "256",
+              "56"
+            ],
+            "f": 9,
+            "sourceSequence": 10
+          }
+        },
+        {
+          "gate": "untrustedStartClick",
+          "observed": {
+            "id": "start",
+            "trusted": false,
+            "mode": "dispatch",
+            "label": "Seacow Head clay material preview ready.",
+            "live": {
+              "phase": "ready",
+              "admitted": false,
+              "draws": 0
+            },
+            "scene": {
+              "site": "seacow-head-coast",
+              "mode": "dispatch",
+              "camera": "Chase",
+              "x": -45898.32596966456,
+              "z": 21576.61296749361,
+              "altitude": 77.945,
+              "speed": 52
+            },
+            "frame": 12,
+            "sourceSequence": 13,
+            "realMs": 18837.40000000596
+          }
+        },
+        {
+          "gate": "continuedNativeFlight",
+          "observed": {
+            "ordinaryMeasuredHorizontalTravelM": 534.9662651687329,
+            "requestedM": 530,
+            "snapshot": {
+              "dispatch": "flight",
+              "phase": {
+                "phase": "ready",
+                "admitted": false,
+                "draws": 0
+              },
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -46232.12298825639,
+                "z": 21158.55979474188,
+                "altitude": 81.69402741122373,
+                "speed": 52.08633074954058
+              },
+              "label": "Seacow Head clay material preview ready.",
+              "hud": [
+                "101",
+                "268",
+                "56"
+              ],
+              "f": 124,
+              "sourceSequence": 125
+            }
+          }
+        },
+        {
+          "gate": "neverAdmitted",
+          "observed": {
+            "observedFlightFrames": 111,
+            "last": {
+              "dispatch": "flight",
+              "phase": {
+                "phase": "ready",
+                "admitted": false,
+                "draws": 0
+              },
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -46228.96504489238,
+                "z": 21162.51471827375,
+                "altitude": 81.65675301824729,
+                "speed": 52.085780256662304
+              },
+              "label": "Seacow Head clay material preview ready.",
+              "hud": [
+                "101",
+                "267",
+                "56"
+              ],
+              "f": 124,
+              "sourceSequence": 124,
+              "stamp": 117454.40000000596
+            }
+          }
+        }
+      ],
+      "end": {
+        "dispatch": "flight",
+        "phase": {
+          "phase": "ready",
+          "admitted": false,
+          "draws": 0
+        },
+        "scene": {
+          "site": "seacow-head-coast",
+          "mode": "flight",
+          "camera": "Chase",
+          "x": -46232.12298825639,
+          "z": 21158.55979474188,
+          "altitude": 81.69402741122373,
+          "speed": 52.08633074954058
+        },
+        "label": "Seacow Head clay material preview ready.",
+        "hud": [
+          "101",
+          "268",
+          "56"
+        ],
+        "f": 124,
+        "sourceSequence": 125
+      },
+      "events": [
+        {
+          "id": "start",
+          "trusted": false,
+          "mode": "dispatch",
+          "label": "Seacow Head clay material preview ready.",
+          "live": {
+            "phase": "ready",
+            "admitted": false,
+            "draws": 0
+          },
+          "scene": {
+            "site": "seacow-head-coast",
+            "mode": "dispatch",
+            "camera": "Chase",
+            "x": -45898.32596966456,
+            "z": 21576.61296749361,
+            "altitude": 77.945,
+            "speed": 52
+          },
+          "frame": 12,
+          "sourceSequence": 13,
+          "realMs": 18837.40000000596
+        }
+      ],
+      "roleTraffic": {
+        "requests": [
+          {
+            "url": "http://127.0.0.1:4829/assets/controller-DOEdTJyi.js",
+            "held": false,
+            "at": 126226.267005813
+          }
+        ],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:4829/assets/controller-DOEdTJyi.js",
+            "status": 200,
+            "at": 126229.233627962,
+            "bodySha256": "dbd0e2f5f1782811dbcdef6d73a16682501ca0c10b6c7c82080a05cfade6ae42"
+          }
+        ],
+        "pending": [],
+        "scopeErrors": [],
+        "external": [],
+        "consoleErrors": [],
+        "failures": []
+      }
+    },
+    {
+      "case": "cold-trusted",
+      "location": "http://127.0.0.1:4829/?departure=seacow-head-coast&diagnostics&seacowClayPreview=1",
+      "pass": true,
+      "steps": [
+        {
+          "gate": "coldTrustedActualClickWhileModulePending",
+          "observed": {
+            "id": "start",
+            "trusted": true,
+            "mode": "dispatch",
+            "label": null,
+            "live": null,
+            "scene": {
+              "site": "seacow-head-coast",
+              "mode": "dispatch",
+              "camera": "Chase",
+              "x": -45898.32596966456,
+              "z": 21576.61296749361,
+              "altitude": 77.945,
+              "speed": 52
+            },
+            "frame": 15,
+            "sourceSequence": 16,
+            "realMs": 20645.79999999702
+          }
+        },
+        {
+          "gate": "continuedNativeFlight",
+          "observed": {
+            "ordinaryMeasuredHorizontalTravelM": 533.2792490086254,
+            "requestedM": 530,
+            "snapshot": {
+              "dispatch": "flight",
+              "phase": {
+                "phase": "other",
+                "admitted": false,
+                "draws": 0
+              },
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -46231.070336544944,
+                "z": 21159.87810726162,
+                "altitude": 81.6816014120704,
+                "speed": 52.08614764264506
+              },
+              "label": null,
+              "hud": [
+                "101",
+                "268",
+                "56"
+              ],
+              "f": 127,
+              "sourceSequence": 128
+            }
+          }
+        },
+        {
+          "gate": "arrivingAuthorityDidNotPromote",
+          "observed": {
+            "observedFlightFrames": 111,
+            "last": {
+              "dispatch": "flight",
+              "phase": {
+                "phase": "other",
+                "admitted": false,
+                "draws": 0
+              },
+              "scene": {
+                "site": "seacow-head-coast",
+                "mode": "flight",
+                "camera": "Chase",
+                "x": -46227.912404967996,
+                "z": 21163.8330167462,
+                "altitude": 81.64433062961626,
+                "speed": 52.085595975850325
+              },
+              "label": null,
+              "hud": [
+                "101",
+                "268",
+                "56"
+              ],
+              "f": 127,
+              "sourceSequence": 127,
+              "stamp": 121772.40000000596
+            }
+          }
+        }
+      ],
+      "end": {
+        "dispatch": "flight",
+        "phase": {
+          "phase": "other",
+          "admitted": false,
+          "draws": 0
+        },
+        "scene": {
+          "site": "seacow-head-coast",
+          "mode": "flight",
+          "camera": "Chase",
+          "x": -46231.070336544944,
+          "z": 21159.87810726162,
+          "altitude": 81.6816014120704,
+          "speed": 52.08614764264506
+        },
+        "label": null,
+        "hud": [
+          "101",
+          "268",
+          "56"
+        ],
+        "f": 127,
+        "sourceSequence": 128
+      },
+      "events": [
+        {
+          "id": "start",
+          "trusted": true,
+          "mode": "dispatch",
+          "label": null,
+          "live": null,
+          "scene": {
+            "site": "seacow-head-coast",
+            "mode": "dispatch",
+            "camera": "Chase",
+            "x": -45898.32596966456,
+            "z": 21576.61296749361,
+            "altitude": 77.945,
+            "speed": 52
+          },
+          "frame": 15,
+          "sourceSequence": 16,
+          "realMs": 20645.79999999702
+        }
+      ],
+      "roleTraffic": {
+        "requests": [
+          {
+            "url": "http://127.0.0.1:4829/assets/controller-DOEdTJyi.js",
+            "held": true,
+            "at": 126359.755653549
+          }
+        ],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:4829/assets/controller-DOEdTJyi.js",
+            "status": 200,
+            "at": 126378.229231059,
+            "bodySha256": "dbd0e2f5f1782811dbcdef6d73a16682501ca0c10b6c7c82080a05cfade6ae42"
+          }
+        ],
+        "pending": [
+          "intercepted before cold Begin",
+          "released only after observed trusted flight transition"
+        ],
+        "scopeErrors": [],
+        "external": [],
+        "consoleErrors": [],
+        "failures": []
+      }
+    }
+  ],
+  "expectedCases": [
+    "default",
+    "duplicate",
+    "warm-synthetic",
+    "cold-trusted"
+  ],
+  "pass": true
+}

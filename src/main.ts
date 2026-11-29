@@ -1,3 +1,5 @@
+import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
+import type {SeacowClayPreview} from './render/seacow-clay-preview/controller.ts';
 import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
 import {CYYG10_GROUND_SITE,cyyg10BlocksRequested,cyyg10Registration} from './render/cyyg10-white-blocks.ts';
 import {ELMIRA_STATION_SITE,elmiraRequested} from './render/elmira-station/site.ts';
@@ -168,7 +170,8 @@ import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
- const woodDryOption=woodDryGradeOption(location.search);
+ const seacowClaySearch=location.search,seacowClayOption=seacowClayOptions(seacowClaySearch);
+ const woodDryOption=woodDryGradeOption(seacowClayOption.requested?seacowClayOption.stockSearch:location.search);
  const woodShoreOption=woodShorePreviewOption(woodDryOption.stockSearch);
  const roofToneVeto=new URLSearchParams(location.search).has(NEW_GLASGOW_ROOF_STOCK);
  const rawScenerySearch=withoutNewGlasgowRoofStock(woodShoreOption.stockSearch);
@@ -583,7 +586,8 @@ async function run(){
  let activeSite=0,f=spawn(SITES[0],sceneSurface),acc=0,view=0,time=0,last=performance.now(),snap=true;
  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
- const cameraCycle=()=>{view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+ let seacowClay:SeacowClayPreview|undefined;
+ const cameraCycle=()=>{seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
  const input=new Input(code=>{if(!ui)return;
   if(code==='Escape'){
    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
@@ -731,6 +735,7 @@ async function run(){
   },()=>{shoulderUnable=true;}).finally(()=>{shoulderLoading=false;});
  };
  const start=(i:number,trustedBegin=false)=>{
+  seacowClay?.begin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===SEACOW_CLAY_ROUTE);
   const shoulderRoute=SITES[i]?.id==='kings-fields',shoulderFromDispatch=shoulderRoute&&trustedBegin&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&kingsShoulder?.stage==='ready'&&shoulderReadyDisplayed&&f.time===0&&
    f.x===projectSite(SITES[i].lon,SITES[i].lat).x&&f.z===projectSite(SITES[i].lon,SITES[i].lat).z&&ui.isLocalSceneryReady('Surveyed Kings field shoulder');
@@ -793,6 +798,7 @@ async function run(){
   practiceFailure:(out:boolean)=>setEngineOut(f,out),
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
+   if(i!==activeSite)seacowClay?.reset();
    if(i!==activeSite&&(shoulderLabel||kingsShoulder))clearShoulderDispatch();
    if(i!==activeSite){
     hangar9Apron?.dispatch(false);
@@ -807,6 +813,9 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'||after!=='flight'&&after!=='paused')seacowClay?.reset();
+   if(seacowClayOption.requested&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===SEACOW_CLAY_ROUTE&&f.time>0)
+    reposition(activeSite);
    if(after==='dispatch'||before==='dispatch'&&after!=='flight'){
     if(shoulderLabel||kingsShoulder)clearShoulderDispatch();
     if(after==='dispatch'&&shoulderAllowed&&ui.selected===activeSite&&SITES[activeSite]?.id==='kings-fields'&&f.time>0)reposition(activeSite);
@@ -831,6 +840,45 @@ async function run(){
    }
   }},SITES,
   {search:standardSearch,url:standardURL.href,landmarkURL:location.href,reloadFallback:lightOption.route?{'northcape-light-low':'northcape-wind-low'}:undefined});
+ if(seacowClayOption.requested){
+  const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
+  const caps=renderer.capabilities,attr=g.getContextAttributes(),
+   originalSamplePath=!!attr?.depth&&attr.antialias&&g.getParameter(g.SAMPLES)===4&&caps.isWebGL2&&
+    caps.logarithmicDepthBuffer&&!caps.reversedDepthBuffer;
+  const atlas=standardLandAtlasMatches(terrain,terrainSha,cover);
+  const cw=new THREE.Vector2(),viewport=new THREE.Vector4();
+  const eligible=()=>{
+   if(location.href!==cleanURL||view!==0||ui.selected!==activeSite||SITES[activeSite]?.id!==SEACOW_CLAY_ROUTE||f.status!=='flying')return 'other' as const;
+   if(ui.mode==='dispatch'&&f.time===0)return 'dispatch' as const;
+   if(ui.mode==='flight'||ui.mode==='paused')return 'retained' as const;
+   return 'other' as const;
+  };
+  const qualified=()=>{
+   if(!atlas||!originalSamplePath||renderer.renderBufferDirect!==native||renderer.getContext()!==g||g.isContextLost())return false;
+   const {x:w,y:h}=renderer.getDrawingBufferSize(cw),q=renderer.getViewport(viewport);
+   return renderer.getRenderTarget()===null&&renderer.sortObjects&&renderer.autoClear&&renderer.autoClearColor&&renderer.autoClearDepth&&
+    !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&!renderer.shadowMap.enabled&&!renderer.xr.enabled&&
+    !renderer.xr.isPresenting&&!renderer.getScissorTest()&&!scene.overrideMaterial&&!scene.fog&&
+    renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&renderer.outputColorSpace===THREE.SRGBColorSpace&&
+    w>=900&&h>=550&&w<=1920&&h<=1200&&w/h>=1.48&&w/h<=1.85&&q.x===0&&q.y===0&&
+    Math.floor(q.z*renderer.getPixelRatio())===w&&Math.floor(q.w*renderer.getPixelRatio())===h&&
+    camera.parent===null&&camera.layers.mask===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
+    camera.far===350000&&camera.zoom===1&&camera.aspect===q.z/q.w&&camera.view===null&&camera.filmOffset===0;
+  };
+  let ended=false;
+  const stop=()=>{ended=true;seacowClay?.dispose();};
+  renderer.domElement.addEventListener('webglcontextlost',stop,{once:true});
+  window.addEventListener('pagehide',stop,{once:true});
+  window.addEventListener('popstate',stop,{once:true});
+  if(eligible()==='dispatch')ui.setLocalScenery(SEACOW_CLAY_LABEL,'waiting');
+  void import('./render/seacow-clay-preview/controller.ts').then(({SeacowClayPreview})=>{
+   if(ended)return;
+   seacowClay=new SeacowClayPreview(renderer,scene,camera,()=>world.seacowClayReceiver(),eligible,qualified,
+    state=>ui.setLocalScenery(SEACOW_CLAY_LABEL,state),()=>ui.isLocalSceneryReady(SEACOW_CLAY_LABEL));
+  }).catch(()=>{
+   if(!ended&&eligible()==='dispatch')ui.setLocalScenery(SEACOW_CLAY_LABEL,'stock');
+  });
+ }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
  const resize=()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
@@ -1252,6 +1300,7 @@ async function run(){
     if(seawardRoof&&SITES[activeSite].id===SEAWARD_ROUTE)seawardRoof.render(seawardFrame(),()=>renderer.render(scene,camera));
     else if(basinFinish)basinFinish.render(basinFrame(),()=>renderer.render(scene,camera));
     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
+    else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
     else renderer.render(scene,camera);
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
@@ -1867,6 +1916,7 @@ async function run(){
   }
   // Do not consume a promise surfacing between a click and a later frame: require one completed ready Dispatch paint.
   shoulderReadyDisplayed=!!(dispatch&&fieldRoute&&kingsShoulder?.stage==='ready'&&ui.isLocalSceneryReady('Surveyed Kings field shoulder'));
+  if(seacowClay&&diagnostic)Object.assign(window,{islandAirSeacowClay:seacowClay.state});
   if(diagnostic&&woodDry)Object.assign(window,{islandAirWoodDry:{stage:woodDry.dispatchState,
    mode:woodMode,measured:woodDry.usesMeasured,denied:woodDenied}});
   if(diagnostic&&capeLightPreview)Object.assign(window,{islandAirNorthCapeLightPreview:{...capeLightPreview.state,authorityReady:capeLightSupported()}});

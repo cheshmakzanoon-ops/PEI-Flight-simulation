@@ -5,8 +5,7 @@
 This first material study passed the technical isolation check but did
 **not** pass art review. The more red and darker bank is a real native
 game image, not a composited background. Its regular vertical pattern
-still looks like a retaining wall at flight size. No new bank, shoreline
-or material is available in the playable build.
+still looks like a retaining wall at flight size. No bank geometry or shoreline change shipped from this first study.
 
 The seven exact stock quads follow about **317 m** of the old game bank
 near the Seacow Head Lighthouse. The [Parks Canada heritage record](https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=16732)
@@ -66,7 +65,8 @@ passed the original isolation and brightness gates.
 
 The independent review accepted the appearance as a **detached material
 study only**. The flat silhouette and the pale stock sky gap are still
-visible. None of these alternatives is enabled in the game. The old
+visible. None is enabled by default. The later [explicit Chase preview](optional-preview.md)
+uses only V4, without the earlier variants. The old
 geometry, water, road, foliage, lighthouse and stock draw queue were
 unchanged in the comparison.
 

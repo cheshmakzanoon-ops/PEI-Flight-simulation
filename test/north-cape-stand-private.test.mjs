@@ -132,6 +132,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
    }};
   }
   scope.SEAWARD_ROUTE=SEAWARD_ROUTE;
+  scope.seacowClay=undefined; // foreign-scene optional material is never constructed for these stock branches
   const roofFrame={route,mode:'flight'};
   const railFrame={route,mode:'flight'};
   scope.railFrame=()=>railFrame;

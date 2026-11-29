@@ -1,9 +1,14 @@
+import {SEACOW_CLAY_ROUTE,SEACOW_CLAY_TOKEN,seacowClayOptions} from '../render/seacow-clay-preview/option.ts';
 import {woodDryGradeOption} from './wood-dry-grade-option.ts';
 import {HANGAR9_OPTION,HANGAR9_ROUTE,hangar9Consent} from './hangar9-preview-option.ts';
 import {EAST_RIM_OPTION,EAST_RIM_ROUTE,EAST_RIM_STOCK,eastRimConsent,eastRoofChoice} from './east-roof-rim-option.ts';
 import {RAIL_SHINGLE_OPTION,RAIL_SHINGLE_ROUTE,railShingleConsent} from './rail-shingle-option.ts';
 
 const CARDS=[
+ {route:SEACOW_CLAY_ROUTE,flag:SEACOW_CLAY_TOKEN,accept:(raw:string)=>seacowClayOptions(raw).requested,
+  title:'Seacow Head clay material',
+  description:'Try a local clay finish in Chase view. The cliff shape, water and flight controls stay the same.',
+  selectedDescription:'Wait for the clay preview to be ready, then begin. Switching away from Chase restores the original coast for that flight.'},
  {route:'wood-islands-harbour',flag:'woodIslandsDryGrade',accept:(raw:string)=>woodDryGradeOption(raw).allowed,
   title:'Wood Islands dry terrain',description:'Surveyed dry-bank contours. This option also changes aircraft ground contact in that area.',
   selectedDescription:'Wait for Wood Islands dry terrain to be ready before beginning. It changes local aircraft ground contact.'},

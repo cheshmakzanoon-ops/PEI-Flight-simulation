@@ -1,0 +1,45 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,4 @@
++import {pairedSeacow} from './render/seacow-clay-preview/paired-detached.ts';
+ import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
+ import type {SeacowClayPreview} from './render/seacow-clay-preview/controller.ts';
+ import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
+@@ -1300,7 +1301,15 @@
+     if(seawardRoof&&SITES[activeSite].id===SEAWARD_ROUTE)seawardRoof.render(seawardFrame(),()=>renderer.render(scene,camera));
+     else if(basinFinish)basinFinish.render(basinFrame(),()=>renderer.render(scene,camera));
+     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
+-    else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
++    else if(seacowClay){
++     const ordinary=()=>renderer.render(scene,camera);
++     const t=f.time,detached=seacowClay.detachedQA;
++     if(ui.mode==='flight'&&detached&&seacowClay.state.admitted&&
++        ((t>=16&&t<=16.12&&!pairedSeacow.frames.length)||(t>=18&&t<=18.12&&pairedSeacow.frames.length===1))){
++      pairedSeacow.take(renderer,scene,camera,detached,ordinary,()=>seacowClay!.render(ordinary),
++       {t,x:f.x,y:f.y,z:f.z,heading:f.heading,speed:f.speed,status:f.status});
++     }else seacowClay.render(ordinary);
++    }
+     else renderer.render(scene,camera);
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+--- a/src/render/seacow-clay-preview/controller.ts
++++ b/src/render/seacow-clay-preview/controller.ts
+@@ -39,6 +39,7 @@
+   if(!keepLabel)this.updatePhase('other');
+  }
+  dispose(){this.retired=true;this.reset();}
++ get detachedQA(){return this.lease?.scopeForDetachedQA;}
+  get state(){return {phase:this.lastPhase,admitted:this.committed,draws:this.draws};}
+  private stamp():SceneStamp {
+   if(this.retired||!this.qualified()||!this.lease?.valid())return empty;
+--- a/src/render/seacow-clay-preview/seacow-live-lease.ts
++++ b/src/render/seacow-clay-preview/seacow-live-lease.ts
+@@ -46,7 +46,7 @@
+    valid,args=>args[0]===camera&&args[1]===scene&&renderer.getRenderTarget()===null&&
+     !renderer.xr.isPresenting&&!gl.isContextLost());
+   retained=true;
+-  return {receiver:mesh,chosenMaterial:paint,valid,draw,dispose(){
++  return {receiver:mesh,chosenMaterial:paint,valid,draw,scopeForDetachedQA:scope,dispose(){
+    if(!disposed){disposed=true;scope.dispose();}
+   }};
+  }finally{if(!retained)scope.dispose();}
