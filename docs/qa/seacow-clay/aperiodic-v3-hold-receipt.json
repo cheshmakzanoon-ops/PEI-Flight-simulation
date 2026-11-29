@@ -1,0 +1,728 @@
+{
+ "scope": "Detached V3 aperiodic and light-balanced clay, paired with the previous filtered sparse V2. Two actual Standard native moving Chase views, all original surface/plane positions and unchanged scenery owners. No runtime promotion.",
+ "departure": "/?departure=seacow-head-coast",
+ "frames": [
+  {
+   "pose": {
+    "mode": "flight",
+    "route": "seacow-head-coast",
+    "view": "Chase",
+    "t": 16.022222222222172,
+    "x": -46404.103066606935,
+    "y": 83.73765340111834,
+    "z": 20943.179445238435,
+    "heading": 5.585053606381855,
+    "roll": 0,
+    "speed": 52.11158384010006,
+    "status": "flying",
+    "captures": 0,
+    "errors": [],
+    "registered": true,
+    "artReady": true,
+    "detail": 1,
+    "detailBound": true,
+    "detailClock": 17.21620000000001,
+    "lod": 112,
+    "seam": "112:56,56,112,112",
+    "tower": true,
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "live": 166,
+    "webgl": true,
+    "canvas": [
+     1200,
+     760
+    ]
+   },
+   "plane": {
+    "x": -46404.103066606935,
+    "y": 83.73765340111834,
+    "z": 20943.179445238435,
+    "t": 16.022222222222172,
+    "bank": 0,
+    "heading": 5.585053606381855
+   },
+   "view": [
+    0.7672436406302134,
+    -0.06760862027794931,
+    0.6377823064154478,
+    0,
+    1.3877787807814457e-17,
+    0.9944282998613618,
+    0.10541516226255893,
+    0,
+    -0.6413557483273196,
+    -0.08087911287195038,
+    0.7629687891313446,
+    0,
+    49035.362180966666,
+    -1528.56489995328,
+    13585.785442488084,
+    1
+   ],
+   "projection": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "model": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eye": [
+    -46390.18753721255,
+    87.90041780409923,
+    20959.952164546212
+   ],
+   "whole": 8370,
+   "real": {
+    "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+    "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+    "file": "0-real.png"
+   },
+   "frames": {
+    "old": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+     "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+     "deltaFile": "0-old.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "0-real.png"
+    },
+    "A": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "3fb2684a7c482890dfa3c4d4db817adabc381a9238d810e5633656827bf15dc1",
+     "rgba": "9512a78b9d2c7d11b36f5534eb4ceecadeab9b0cbce2603a9cbd472cac1db6fa",
+     "deltaFile": "0-A.npz",
+     "deltaSHA256": "21c8bdd24ff1c6b3f35a3c797247a7b0ee871bf44c9dbd8efe45b86ab01bbbd9",
+     "relativeTo": "0-real.png"
+    },
+    "B": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "acb58b83c8b066917f99ae3a46b6cbf4511496dc6e220e8a23afbcfdc372351d",
+     "rgba": "c8e57c66ab59e7b369b1e5887a50fdbf40751c6c0560bb6b58939922cd9d0a4a",
+     "deltaFile": "0-B.npz",
+     "deltaSHA256": "456e2699c64e6b5fd606cd6102c135dc47e441e6cf6848743a96d1b01668ea3a",
+     "relativeTo": "0-real.png"
+    },
+    "NA": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "34855459126034f7d3c5d619d2a65af30a85dde97a8c1d09202af21e397db91d",
+     "rgba": "e8b22c0d1f8d9c5f11431d5d56022de66564fdeb9d259b6f329ddb219bccb8b2",
+     "deltaFile": "0-NA.npz",
+     "deltaSHA256": "ad8adc75aa5979ade2300cd861576d038f13efc97356ca72817088150037f074",
+     "relativeTo": "0-real.png"
+    },
+    "NB": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "98f1a7de3ce4a4efdac7f6c4d1b756fd7731415ac8a6c4637916e6562f5f6f3e",
+     "rgba": "efc00ddd7e52af4bcb47d0ce1477e842cad353284f2dec4aa0ad86a93cc5bdc3",
+     "deltaFile": "0-NB.npz",
+     "deltaSHA256": "a7f5a17f46b3360eec8ea3f103e88ebc0e56ad380e246321c709bbc8550b1c88",
+     "relativeTo": "0-real.png"
+    },
+    "restore": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231258,
+     "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+     "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+     "deltaFile": "0-restore.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "0-real.png"
+    }
+   },
+   "cost": {
+    "calls": 216,
+    "tri": 231258
+   },
+   "draws": 216,
+   "submitted": {
+    "ocean": 1,
+    "selected regular curtain": 1,
+    "other curtain": 4,
+    "ground 8-14": 1,
+    "Mixed woodland canopies": 1,
+    "separate original building tile (includes keeper area)": 1,
+    "road": 5,
+    "tower: Seacow \u00b7 tapered white shaker shaft": 1,
+    "tower: Seacow \u00b7 cornice, portals and metalwork": 1,
+    "tower: Seacow \u00b7 internal optic": 1,
+    "tower: Seacow \u00b7 twelve lantern panes": 1,
+    "Canopy ground shadows": 1
+   },
+   "textureStable": true,
+   "materialUniforms": [
+    "atmosphericLabGain",
+    "detailClock",
+    "detailReady",
+    "detailSize",
+    "detailCardinal",
+    "detailDiagonal",
+    "eastRockBounds",
+    "rippleMap",
+    "sun",
+    "clock",
+    "imageMap",
+    "skyMap",
+    "coverMap",
+    "detailMap",
+    "hasDetail",
+    "detailBox",
+    "paintMap",
+    "airport",
+    "stripSize",
+    "extent"
+   ],
+   "registeredRows": [
+    1232,
+    1233,
+    1234,
+    1235,
+    1236,
+    1240,
+    1241
+   ],
+   "negatives": [
+    {
+     "id": 1221,
+     "p": [
+      -46435.55859375,
+      -0.14000000059604645,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375
+     ]
+    },
+    {
+     "id": 1239,
+     "p": [
+      -46802.7734375,
+      -0.14000000059604645,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    }
+   ],
+   "allPrimary": [
+    {
+     "id": 1232,
+     "p": [
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375
+     ]
+    },
+    {
+     "id": 1233,
+     "p": [
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1234,
+     "p": [
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1235,
+     "p": [
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1236,
+     "p": [
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1240,
+     "p": [
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    },
+    {
+     "id": 1241,
+     "p": [
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375
+     ]
+    }
+   ],
+   "samples": 4,
+   "glError": 0,
+   "paused": false,
+   "sameFrameSparseV2": {
+    "sameUndilatedPaletteAAndB": true,
+    "sameNativeQueue": true,
+    "resolved": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+      "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+      "deltaFile": "0-v2-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "998ebcb53f1ad7ef4dc9b3b82278a67e9c179e71a0512181dde3730c502452f0",
+      "rgba": "78c9013c541fb636ba59aa1050b6f9109ae9d9f71d697e287bc7834c0fda8661",
+      "deltaFile": "0-v2-fit.npz",
+      "deltaSHA256": "c339629ff8f2810203923a313f59b0ab9947d5e6dd3b31bf63810e643faba9dd",
+      "relativeTo": "0-real.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "7ad7696794c76c5d7aaed179c389293d5f5d17c396033fa255fcb630d7575841",
+      "rgba": "1b713ce65c99ff6fb4781740857c1bb5d10f31d63273ca762035443492f5f077",
+      "deltaFile": "0-v2-maskA.npz",
+      "deltaSHA256": "54a950ebc19990c81a4b301928b123daa7deb3168a5d26168eda6662ed2559b9",
+      "relativeTo": "0-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "7c4fe53dda4b0c376d4c3e92384b0041fcbd4079ee33701ca228256a6835a335",
+      "rgba": "d332f14995f8e3fd56d25b080f0fb2730db5511cafcf78ef6dc701cd83fc8f89",
+      "deltaFile": "0-v2-maskB.npz",
+      "deltaSHA256": "ed9118b9d0d103ca020f04d49b6cfcfea923a970294717bfaf57faa517b220a0",
+      "relativeTo": "0-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+      "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+      "deltaFile": "0-v2-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     }
+    }
+   },
+   "art": {
+    "actualOwnerChainLength": 316.6830200079471,
+    "comparisons": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+      "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+      "deltaFile": "0-art-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "06d9df380e81e34c2d563a61c1a843b5e5f25f84610c3360909dc39fce6e849b",
+      "rgba": "6284bff3eeeee25aebeb9576756d6ca3bc47aa35fdf03e8940bb95f5cf79d1ed",
+      "file": "0-art-fit.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "7ad7696794c76c5d7aaed179c389293d5f5d17c396033fa255fcb630d7575841",
+      "rgba": "1b713ce65c99ff6fb4781740857c1bb5d10f31d63273ca762035443492f5f077",
+      "deltaFile": "0-art-maskA.npz",
+      "deltaSHA256": "54a950ebc19990c81a4b301928b123daa7deb3168a5d26168eda6662ed2559b9",
+      "relativeTo": "0-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "7c4fe53dda4b0c376d4c3e92384b0041fcbd4079ee33701ca228256a6835a335",
+      "rgba": "d332f14995f8e3fd56d25b080f0fb2730db5511cafcf78ef6dc701cd83fc8f89",
+      "deltaFile": "0-art-maskB.npz",
+      "deltaSHA256": "ed9118b9d0d103ca020f04d49b6cfcfea923a970294717bfaf57faa517b220a0",
+      "relativeTo": "0-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231258,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef",
+      "rgba": "ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d",
+      "deltaFile": "0-art-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     }
+    },
+    "glError": 0,
+    "artMarkerPixels": 3683,
+    "medianLumaLoss": 14.7032,
+    "rgbAny": 3641,
+    "rgbOver2": 3496,
+    "rgbOver6": 3180,
+    "rgbAnyOutsideUndilatedExactMarker": 0,
+    "alphaDifferences": 0,
+    "stockAndRestoreExactlyOrdinary": true,
+    "v3VsSparseV2rgbMax": 38,
+    "v3VsSparseV2rgbOver2": 3189,
+    "nativeWholeQueueExact": true,
+    "oldFullyWetOrMarginPixels": 889,
+    "oldWetOrMarginChanged": 0,
+    "oldFullyNeighbourPixels": 969,
+    "oldFullyNeighbourChanged": 0
+   },
+   "scores": {
+    "selected": {
+     "sign": 4749,
+     "fullyCodedDryOrNeighbor": [
+      98,
+      645,
+      709,
+      893,
+      464,
+      128,
+      127
+     ],
+     "retainedWetOrEndMargin": [
+      10,
+      129,
+      119,
+      189,
+      255,
+      163,
+      24
+     ],
+     "outsideSign": 0
+    },
+    "neighbours": {
+     "sign": 1108,
+     "fullyCodedDryOrNeighbor": [
+      913,
+      56
+     ],
+     "retainedWetOrEndMargin": [],
+     "outsideSign": 0
+    },
+    "alpha": 0,
+    "exactOrdinaryRestore": true,
+    "jointMSAASignPixels": 10,
+    "allQueuesExact": true
+   }
+  }
+ ],
+ "errors": [
+  "{'actualOwnerChainLength': 316.6830200079471, 'comparisons': {'old': {'count': 1, 'calls': 216, 'tris': 231258, 'attributes': ['position', 'uv'], 'nativePngSha256': '8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef', 'rgba': 'ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d', 'deltaFile': '0-art-old.npz', 'deltaSHA256': '1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397', 'relativeTo': '0-real.png'}, 'fit': {'count': 1, 'calls': 216, 'tris': 231258, 'attributes': ['position', 'uv', 'gl_VertexID'], 'nativePngSha256': '06d9df380e81e34c2d563a61c1a843b5e5f25f84610c3360909dc39fce6e849b', 'rgba': '6284bff3eeeee25aebeb9576756d6ca3bc47aa35fdf03e8940bb95f5cf79d1ed', 'file': '0-art-fit.png'}, 'maskA': {'count': 1, 'calls': 216, 'tris': 231258, 'attributes': ['position', 'uv', 'gl_VertexID'], 'nativePngSha256': '7ad7696794c76c5d7aaed179c389293d5f5d17c396033fa255fcb630d7575841', 'rgba': '1b713ce65c99ff6fb4781740857c1bb5d10f31d63273ca762035443492f5f077', 'deltaFile': '0-art-maskA.npz', 'deltaSHA256': '54a950ebc19990c81a4b301928b123daa7deb3168a5d26168eda6662ed2559b9', 'relativeTo': '0-real.png'}, 'maskB': {'count': 1, 'calls': 216, 'tris': 231258, 'attributes': ['position', 'uv', 'gl_VertexID'], 'nativePngSha256': '7c4fe53dda4b0c376d4c3e92384b0041fcbd4079ee33701ca228256a6835a335', 'rgba': 'd332f14995f8e3fd56d25b080f0fb2730db5511cafcf78ef6dc701cd83fc8f89', 'deltaFile': '0-art-maskB.npz', 'deltaSHA256': 'ed9118b9d0d103ca020f04d49b6cfcfea923a970294717bfaf57faa517b220a0', 'relativeTo': '0-real.png'}, 'restore': {'count': 1, 'calls': 216, 'tris': 231258, 'attributes': ['position', 'uv'], 'nativePngSha256': '8abfac03b2817f393051a5969d5e423decaf9cf314a47c7064615282c86f1eef', 'rgba': 'ed4e90fb14af27199be9c2e2771abc61eff0a0223abb070a3892c0b896bf6f1d', 'deltaFile': '0-art-restore.npz', 'deltaSHA256': '1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397', 'relativeTo': '0-real.png'}}, 'glError': 0, 'artMarkerPixels': 3683, 'medianLumaLoss': 14.7032, 'rgbAny': 3641, 'rgbOver2': 3496, 'rgbOver6': 3180, 'rgbAnyOutsideUndilatedExactMarker': 0, 'alphaDifferences': 0, 'stockAndRestoreExactlyOrdinary': True, 'v3VsSparseV2rgbMax': 38, 'v3VsSparseV2rgbOver2': 3189, 'nativeWholeQueueExact': True, 'oldFullyWetOrMarginPixels': 889, 'oldWetOrMarginChanged': 0, 'oldFullyNeighbourPixels': 969, 'oldFullyNeighbourChanged': 0}"
+ ],
+ "pass": false,
+ "start": {
+  "mode": "dispatch",
+  "route": "seacow-head-coast",
+  "view": "Chase",
+  "t": 0,
+  "x": -45898.32596966456,
+  "y": 77.945,
+  "z": 21576.61296749361,
+  "heading": 5.585053606381854,
+  "roll": 0,
+  "speed": 52,
+  "status": "flying",
+  "captures": 0,
+  "errors": [],
+  "registered": true,
+  "artReady": true,
+  "detail": 1,
+  "detailBound": true,
+  "detailClock": 0.9832999999999994,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "tower": false,
+  "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "live": 0,
+  "webgl": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ },
+ "pins": {
+  "P": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+  "UV": "776f93758e4d09ee470d16c7e774cd84fece93087da6a36fca2c852183ba0abf",
+  "V": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+  "F": "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+ },
+ "last": {
+  "mode": "flight",
+  "route": "seacow-head-coast",
+  "view": "Chase",
+  "t": 17.722222222222438,
+  "x": -46457.81943088081,
+  "y": 84.38050722633552,
+  "z": 20875.908411029843,
+  "heading": 5.585053606381855,
+  "roll": 0,
+  "speed": 52.11785008193064,
+  "status": "flying",
+  "captures": 1,
+  "errors": [],
+  "registered": true,
+  "artReady": true,
+  "detail": 1,
+  "detailBound": true,
+  "detailClock": 18.91610000000005,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "tower": true,
+  "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "live": 203,
+  "webgl": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ }
+}

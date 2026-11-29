@@ -1,0 +1,1407 @@
+{
+ "scope": "Detached V4 analytically filtered and lighter natural clay, paired with V3 of the same frame. Two actual Standard native moving Chase views, all original surface/plane positions and unchanged scenery owners. No runtime promotion.",
+ "departure": "/?departure=seacow-head-coast",
+ "frames": [
+  {
+   "pose": {
+    "mode": "flight",
+    "route": "seacow-head-coast",
+    "view": "Chase",
+    "t": 16.077777777777737,
+    "x": -46405.85839350676,
+    "y": 83.75863116748725,
+    "z": 20940.981176331283,
+    "heading": 5.585053606381855,
+    "roll": 0,
+    "speed": 52.11179934424305,
+    "status": "flying",
+    "captures": 0,
+    "errors": [],
+    "registered": true,
+    "artReady": true,
+    "detail": 1,
+    "detailBound": true,
+    "detailClock": 17.26689999999998,
+    "lod": 112,
+    "seam": "112:56,56,112,112",
+    "tower": true,
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "live": 167,
+    "webgl": true,
+    "canvas": [
+     1200,
+     760
+    ]
+   },
+   "plane": {
+    "x": -46405.85839350676,
+    "y": 83.75863116748725,
+    "z": 20940.981176331283,
+    "t": 16.077777777777737,
+    "bank": 0,
+    "heading": 5.585053606381855
+   },
+   "view": [
+    0.7672263164733336,
+    -0.06769688017843171,
+    0.6377937846395707,
+    -0.0,
+    0,
+    0.9944140643046255,
+    0.10554936623758512,
+    0,
+    -0.6413764723707598,
+    -0.08098025146455728,
+    0.7629406396057147,
+    0,
+    49034.9291742945,
+    -1530.8585260811324,
+    13589.71383632289,
+    1
+   ],
+   "projection": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "model": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eye": [
+    -46391.95745497214,
+    87.92156602170543,
+    20957.735622017535
+   ],
+   "whole": 8370,
+   "real": {
+    "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+    "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+    "file": "0-real.png"
+   },
+   "frames": {
+    "old": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+     "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+     "deltaFile": "0-old.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "0-real.png"
+    },
+    "A": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "7f8f2da5cc692ab2e20aa4bec996eb209a71df077dd9bcc744e298bb65e679de",
+     "rgba": "f7e6021afc53629f495ddd60dd47f1e507c83e830233dcf12b8c56815c215e88",
+     "deltaFile": "0-A.npz",
+     "deltaSHA256": "0a1f9323b0ff0838248c1dfd3c855e47844060d3087de69c35211c7f118d9764",
+     "relativeTo": "0-real.png"
+    },
+    "B": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "40abb07020cf3d32e0c619d469cd880607fdd96cee8f78e8a42c4bccf43aad52",
+     "rgba": "f6f890844c2981175e891cd39e66e08edf0e3bc912ba7836b3e6581f57cd86ff",
+     "deltaFile": "0-B.npz",
+     "deltaSHA256": "d1df824452bccf6a9b72307041996637f7a42a157833eb4ad8adb106bf57e47b",
+     "relativeTo": "0-real.png"
+    },
+    "NA": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "3ddd3792e73cebd40ebe1029854bfc7b0080829ec9f2fdba9d53eb773a81f437",
+     "rgba": "5230d46a03afade7833f2bab9361d972eba8532108595377578280b28472ae1c",
+     "deltaFile": "0-NA.npz",
+     "deltaSHA256": "7512b975a7a85b31cff249d2182a235a022e4647517d9f5b235d6aeb8ebc092f",
+     "relativeTo": "0-real.png"
+    },
+    "NB": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "68c59bb7ca68ad21535fcf4a2fae99cf8c6d5bc350694897948d0b24645364b5",
+     "rgba": "3d486cf5893d688dddf7758ab0e4260b4c01f946cb2ddac865c0823e03bf0228",
+     "deltaFile": "0-NB.npz",
+     "deltaSHA256": "d5465fefeea7459cdf276004c466aafc59b0437b174f21c50e6b0708c35c5524",
+     "relativeTo": "0-real.png"
+    },
+    "restore": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231278,
+     "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+     "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+     "deltaFile": "0-restore.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "0-real.png"
+    }
+   },
+   "cost": {
+    "calls": 216,
+    "tri": 231278
+   },
+   "draws": 216,
+   "submitted": {
+    "ocean": 1,
+    "selected regular curtain": 1,
+    "other curtain": 4,
+    "ground 8-14": 1,
+    "Mixed woodland canopies": 1,
+    "separate original building tile (includes keeper area)": 1,
+    "road": 5,
+    "tower: Seacow \u00b7 tapered white shaker shaft": 1,
+    "tower: Seacow \u00b7 cornice, portals and metalwork": 1,
+    "tower: Seacow \u00b7 internal optic": 1,
+    "tower: Seacow \u00b7 twelve lantern panes": 1,
+    "Canopy ground shadows": 1
+   },
+   "textureStable": true,
+   "materialUniforms": [
+    "atmosphericLabGain",
+    "detailClock",
+    "detailReady",
+    "detailSize",
+    "detailCardinal",
+    "detailDiagonal",
+    "eastRockBounds",
+    "rippleMap",
+    "sun",
+    "clock",
+    "imageMap",
+    "skyMap",
+    "coverMap",
+    "detailMap",
+    "hasDetail",
+    "detailBox",
+    "paintMap",
+    "airport",
+    "stripSize",
+    "extent"
+   ],
+   "registeredRows": [
+    1232,
+    1233,
+    1234,
+    1235,
+    1236,
+    1240,
+    1241
+   ],
+   "negatives": [
+    {
+     "id": 1221,
+     "p": [
+      -46435.55859375,
+      -0.14000000059604645,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375
+     ]
+    },
+    {
+     "id": 1239,
+     "p": [
+      -46802.7734375,
+      -0.14000000059604645,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    }
+   ],
+   "allPrimary": [
+    {
+     "id": 1232,
+     "p": [
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375
+     ]
+    },
+    {
+     "id": 1233,
+     "p": [
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1234,
+     "p": [
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1235,
+     "p": [
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1236,
+     "p": [
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1240,
+     "p": [
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    },
+    {
+     "id": 1241,
+     "p": [
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375
+     ]
+    }
+   ],
+   "samples": 4,
+   "glError": 0,
+   "paused": false,
+   "sameFrameSparseV3": {
+    "sameUndilatedPaletteAAndB": true,
+    "sameNativeQueue": true,
+    "resolved": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+      "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+      "deltaFile": "0-v3-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "737d739d1993659a5c3df13fd738481a9f5a1e043b31b2b51489dc4ab0168fb9",
+      "rgba": "df3d4b5cabf95f9687754268785e17b12fcad0bbf0344255956e7f6eceafcb7a",
+      "deltaFile": "0-v3-fit.npz",
+      "deltaSHA256": "4285759273330bf50b68549791b106d93df5540e04ecd203351a4302bf4dc59f",
+      "relativeTo": "0-real.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "005ebe270421459f637dcf3adfb07b6d607e4ffcf7e8c972e8e69e4a6249b5c1",
+      "rgba": "4ceb727754439cdc96b626f0e830b2aa14387c19a29d298607027db6dada579d",
+      "deltaFile": "0-v3-maskA.npz",
+      "deltaSHA256": "8ce8e8efa62972a20041447d70c1a2066f23def8c27f067728e918485912eee8",
+      "relativeTo": "0-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "1dec29b9704b0df51fc84859c9b12d18ebf9e1eee9c2f38fee4c5a9f37e9e24b",
+      "rgba": "a4420ff6e5024fb7645ab430508e70d6bb2a8f5cad25230afa126080b14460a6",
+      "deltaFile": "0-v3-maskB.npz",
+      "deltaSHA256": "d18703bee120d5514be6335dd85d18b2e329954e8ad5148bef1fee531e4096f3",
+      "relativeTo": "0-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+      "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+      "deltaFile": "0-v3-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     }
+    }
+   },
+   "art": {
+    "actualOwnerChainLength": 316.6830200079471,
+    "comparisons": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+      "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+      "deltaFile": "0-art-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "9d0c3ab53f021a64fb264f00a7437b4a570c59c852e824ca4d19d1b1f85a202e",
+      "rgba": "adb49133a4c316c7f76df57e84d2e810bd3a6ce3a0ac9581fe29b43e5fd58577",
+      "file": "0-art-fit.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "005ebe270421459f637dcf3adfb07b6d607e4ffcf7e8c972e8e69e4a6249b5c1",
+      "rgba": "4ceb727754439cdc96b626f0e830b2aa14387c19a29d298607027db6dada579d",
+      "deltaFile": "0-art-maskA.npz",
+      "deltaSHA256": "8ce8e8efa62972a20041447d70c1a2066f23def8c27f067728e918485912eee8",
+      "relativeTo": "0-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "1dec29b9704b0df51fc84859c9b12d18ebf9e1eee9c2f38fee4c5a9f37e9e24b",
+      "rgba": "a4420ff6e5024fb7645ab430508e70d6bb2a8f5cad25230afa126080b14460a6",
+      "deltaFile": "0-art-maskB.npz",
+      "deltaSHA256": "d18703bee120d5514be6335dd85d18b2e329954e8ad5148bef1fee531e4096f3",
+      "relativeTo": "0-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231278,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "94388a62340c620ef0ee9a227af05415c8e20a056241feb62f17ff19f5e6b880",
+      "rgba": "f2ef39d46511d18f63612f004983345e62f2b1b0e74814ed81befd5b63553f89",
+      "deltaFile": "0-art-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "0-real.png"
+     }
+    },
+    "glError": 0,
+    "artMarkerPixels": 3744,
+    "medianLumaLoss": 12.569399999999998,
+    "rgbAny": 3705,
+    "rgbOver2": 3554,
+    "rgbOver6": 3115,
+    "rgbAnyOutsideUndilatedExactMarker": 0,
+    "alphaDifferences": 0,
+    "stockAndRestoreExactlyOrdinary": true,
+    "v4VsSparseV3rgbMax": 9,
+    "v4VsSparseV3rgbOver2": 1984,
+    "nativeWholeQueueExact": true,
+    "oldFullyWetOrMarginPixels": 922,
+    "oldWetOrMarginChanged": 0,
+    "oldFullyNeighbourPixels": 976,
+    "oldFullyNeighbourChanged": 0
+   },
+   "scores": {
+    "selected": {
+     "sign": 4857,
+     "fullyCodedDryOrNeighbor": [
+      89,
+      660,
+      717,
+      916,
+      472,
+      129,
+      122
+     ],
+     "retainedWetOrEndMargin": [
+      12,
+      133,
+      120,
+      191,
+      258,
+      165,
+      43
+     ],
+     "outsideSign": 0
+    },
+    "neighbours": {
+     "sign": 1127,
+     "fullyCodedDryOrNeighbor": [
+      922,
+      54
+     ],
+     "retainedWetOrEndMargin": [],
+     "outsideSign": 0
+    },
+    "alpha": 0,
+    "exactOrdinaryRestore": true,
+    "jointMSAASignPixels": 8,
+    "allQueuesExact": true
+   }
+  },
+  {
+   "pose": {
+    "mode": "flight",
+    "route": "seacow-head-coast",
+    "view": "Chase",
+    "t": 18.066666666666936,
+    "x": -46468.70395102688,
+    "y": 84.51098136155896,
+    "z": 20862.277364079844,
+    "heading": 5.585053606381855,
+    "roll": 0,
+    "speed": 52.11904060524061,
+    "status": "flying",
+    "captures": 1,
+    "errors": [],
+    "registered": true,
+    "artReady": true,
+    "detail": 1,
+    "detailBound": true,
+    "detailClock": 19.250199999999996,
+    "lod": 112,
+    "seam": "112:56,56,112,112",
+    "tower": true,
+    "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "live": 206,
+    "webgl": true,
+    "canvas": [
+     1200,
+     760
+    ]
+   },
+   "plane": {
+    "x": -46468.70395102688,
+    "y": 84.51098136155896,
+    "z": 20862.277364079844,
+    "t": 18.066666666666936,
+    "bank": 0,
+    "heading": 5.585053606381855
+   },
+   "view": [
+    0.7672436681159271,
+    -0.0676063625598424,
+    0.6377825126776715,
+    0,
+    0,
+    0.9944286724467124,
+    0.1054116474393088,
+    0,
+    -0.6413557154465976,
+    -0.08087641904347816,
+    0.7629691023276675,
+    0,
+    49033.04037453942,
+    -1540.1959626308471,
+    13688.63354238094,
+    1
+   ],
+   "projection": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "model": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "eye": [
+    -46454.787898284376,
+    88.67361353142314,
+    20879.050709929044
+   ],
+   "whole": 8370,
+   "real": {
+    "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+    "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+    "file": "1-real.png"
+   },
+   "frames": {
+    "old": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+     "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+     "deltaFile": "1-old.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "1-real.png"
+    },
+    "A": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "0ea1006a00ba8176a1d1b370df0d38a28798bedb1ad6e80e1cc0bb2e209b543b",
+     "rgba": "40cde9587ee928bf666725f15185ab88da9265192d5a81a1a09deeb704107534",
+     "deltaFile": "1-A.npz",
+     "deltaSHA256": "e80be5a449c69190d9bd83a66fc741705cb8212b1b3e6b3abe880a134e1fd44e",
+     "relativeTo": "1-real.png"
+    },
+    "B": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "200c85a15c6b8a8a7f2dced29fcc4fd7d84154f4df2f2de0ecf1e0e5bb2794af",
+     "rgba": "737c022086785a94dae995764c0179d4e9a47ce4b8329e8c7d333438f30dd94a",
+     "deltaFile": "1-B.npz",
+     "deltaSHA256": "adc92562f42e72ed50fbe6430fde6b9de2aff85ee7ffbc73ffdc9cdcce549e4d",
+     "relativeTo": "1-real.png"
+    },
+    "NA": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "396260ed80c085125afd7cb3599d6554f328c8026c054cd0ebd3e7de059184a6",
+     "rgba": "81d0c819cfc2442e39329d6590d9b5e944640623bc5053d6935d3a1d4714da71",
+     "deltaFile": "1-NA.npz",
+     "deltaSHA256": "570b43e038d132f71e7fc197766543a837008b73abc6b7b5119b19295659e0cf",
+     "relativeTo": "1-real.png"
+    },
+    "NB": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "ed2db7c2bb79ea210782e795bbfe7ce512791332756c362365747e198c9438c3",
+     "rgba": "68402ab710de5988dbd500cb67e639685382bf25cf4ad4276de99a26b2842b9b",
+     "deltaFile": "1-NB.npz",
+     "deltaSHA256": "805006f801d62421e4776b86ed94ec3f34b768fdc20e3ee5deaca49accacfbf2",
+     "relativeTo": "1-real.png"
+    },
+    "restore": {
+     "sameQueue": true,
+     "sameNamed": true,
+     "nTarget": 1,
+     "calls": 216,
+     "tri": 231438,
+     "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+     "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+     "deltaFile": "1-restore.npz",
+     "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+     "relativeTo": "1-real.png"
+    }
+   },
+   "cost": {
+    "calls": 216,
+    "tri": 231438
+   },
+   "draws": 216,
+   "submitted": {
+    "ocean": 1,
+    "selected regular curtain": 1,
+    "other curtain": 4,
+    "ground 8-14": 1,
+    "Mixed woodland canopies": 1,
+    "separate original building tile (includes keeper area)": 1,
+    "road": 5,
+    "tower: Seacow \u00b7 tapered white shaker shaft": 1,
+    "tower: Seacow \u00b7 cornice, portals and metalwork": 1,
+    "tower: Seacow \u00b7 internal optic": 1,
+    "tower: Seacow \u00b7 twelve lantern panes": 1,
+    "Canopy ground shadows": 1
+   },
+   "textureStable": true,
+   "materialUniforms": [
+    "atmosphericLabGain",
+    "detailClock",
+    "detailReady",
+    "detailSize",
+    "detailCardinal",
+    "detailDiagonal",
+    "eastRockBounds",
+    "rippleMap",
+    "sun",
+    "clock",
+    "imageMap",
+    "skyMap",
+    "coverMap",
+    "detailMap",
+    "hasDetail",
+    "detailBox",
+    "paintMap",
+    "airport",
+    "stripSize",
+    "extent"
+   ],
+   "registeredRows": [
+    1232,
+    1233,
+    1234,
+    1235,
+    1236,
+    1240,
+    1241
+   ],
+   "negatives": [
+    {
+     "id": 1221,
+     "p": [
+      -46435.55859375,
+      -0.14000000059604645,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46435.55859375,
+      5.71999979019165,
+      20486.853515625,
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375
+     ]
+    },
+    {
+     "id": 1239,
+     "p": [
+      -46802.7734375,
+      -0.14000000059604645,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46802.7734375,
+      5.71999979019165,
+      20555.80859375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    }
+   ],
+   "allPrimary": [
+    {
+     "id": 1232,
+     "p": [
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625,
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375
+     ]
+    },
+    {
+     "id": 1233,
+     "p": [
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875,
+      -46673.56640625,
+      -0.14000000059604645,
+      20545.275390625,
+      -46673.56640625,
+      7.71999979019165,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1234,
+     "p": [
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625,
+      -46625.96484375,
+      -0.14000000059604645,
+      20532.10546875,
+      -46625.96484375,
+      8.720000267028809,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1235,
+     "p": [
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875,
+      -46578.36328125,
+      -0.14000000059604645,
+      20545.275390625,
+      -46578.36328125,
+      8.720000267028809,
+      20545.275390625
+     ]
+    },
+    {
+     "id": 1236,
+     "p": [
+      -46483.16015625,
+      -0.14000000059604645,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46483.16015625,
+      3.7200000286102295,
+      20508.40234375,
+      -46530.76171875,
+      -0.14000000059604645,
+      20532.10546875,
+      -46530.76171875,
+      6.71999979019165,
+      20532.10546875
+     ]
+    },
+    {
+     "id": 1240,
+     "p": [
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375,
+      -46768.7734375,
+      -0.14000000059604645,
+      20579.513671875,
+      -46768.7734375,
+      5.71999979019165,
+      20579.513671875
+     ]
+    },
+    {
+     "id": 1241,
+     "p": [
+      -46685.46875,
+      -0.14000000059604645,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46685.46875,
+      5.71999979019165,
+      20555.80859375,
+      -46721.171875,
+      -0.14000000059604645,
+      20591.365234375,
+      -46721.171875,
+      5.71999979019165,
+      20591.365234375
+     ]
+    }
+   ],
+   "samples": 4,
+   "glError": 0,
+   "paused": false,
+   "sameFrameSparseV3": {
+    "sameUndilatedPaletteAAndB": true,
+    "sameNativeQueue": true,
+    "resolved": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+      "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+      "deltaFile": "1-v3-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "1-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "0660bc422e2ef640bfd245bd7a25db059e8c24c168162fffced03bbc508ab0e9",
+      "rgba": "f922fbe8a3ba4811979b06d63675d47b3fa229fb09b25e3fbf1e4aeeed690a82",
+      "deltaFile": "1-v3-fit.npz",
+      "deltaSHA256": "95ccf815eb18e5e65a28d7d4640501bb093e144407d89a7287475565c7f20321",
+      "relativeTo": "1-real.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "6a69080fc4e3e084537fa8375d4a930b51a248f9e30310bd440fb648dd7c64e9",
+      "rgba": "05e09911dff5bd4687941265ad2c563f9ad7abed278a1ba882fca3abb62cb977",
+      "deltaFile": "1-v3-maskA.npz",
+      "deltaSHA256": "eb2a5d5cccd9cff09e5043e8852e43d2163133a397fd04063a3a14318a0ab252",
+      "relativeTo": "1-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "58e3924fff9a934f6946a6c9a2ac62ca5fa460f82eea8e8ae8863e85a9bbf52c",
+      "rgba": "3beb339aedd6d2b5e56f01936390291acdc3f4fa85c21fe0e57a255bf9d58240",
+      "deltaFile": "1-v3-maskB.npz",
+      "deltaSHA256": "73a3bbeb29b3a78f39375133b14df70e9869dc8f34e1b849d4639ab4bcdc9f36",
+      "relativeTo": "1-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+      "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+      "deltaFile": "1-v3-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "1-real.png"
+     }
+    }
+   },
+   "art": {
+    "actualOwnerChainLength": 316.6830200079471,
+    "comparisons": {
+     "old": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+      "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+      "deltaFile": "1-art-old.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "1-real.png"
+     },
+     "fit": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "a5a6e9bf0f6b5be1918ce0111afde13f0970147e3353d8cf0fe8e11cc5ab81e7",
+      "rgba": "788f5cdf7a44464cef6b698ee345a6a68d61724d4f76fc6a041cbc3d60418e60",
+      "file": "1-art-fit.png"
+     },
+     "maskA": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "6a69080fc4e3e084537fa8375d4a930b51a248f9e30310bd440fb648dd7c64e9",
+      "rgba": "05e09911dff5bd4687941265ad2c563f9ad7abed278a1ba882fca3abb62cb977",
+      "deltaFile": "1-art-maskA.npz",
+      "deltaSHA256": "eb2a5d5cccd9cff09e5043e8852e43d2163133a397fd04063a3a14318a0ab252",
+      "relativeTo": "1-real.png"
+     },
+     "maskB": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv",
+       "gl_VertexID"
+      ],
+      "nativePngSha256": "58e3924fff9a934f6946a6c9a2ac62ca5fa460f82eea8e8ae8863e85a9bbf52c",
+      "rgba": "3beb339aedd6d2b5e56f01936390291acdc3f4fa85c21fe0e57a255bf9d58240",
+      "deltaFile": "1-art-maskB.npz",
+      "deltaSHA256": "73a3bbeb29b3a78f39375133b14df70e9869dc8f34e1b849d4639ab4bcdc9f36",
+      "relativeTo": "1-real.png"
+     },
+     "restore": {
+      "count": 1,
+      "calls": 216,
+      "tris": 231438,
+      "attributes": [
+       "position",
+       "uv"
+      ],
+      "nativePngSha256": "1ed13ecc6206710d52414c4b21997e28e7a890675f0430d88de217bde16306e9",
+      "rgba": "be2c9ab7859445c4bb2029159042019324c3bdf79cc6a8416e606adc5a836385",
+      "deltaFile": "1-art-restore.npz",
+      "deltaSHA256": "1f880ed5c2eb28852390f4675ff46553d3b0a1629299e4a9d5f2c97f9b458397",
+      "relativeTo": "1-real.png"
+     }
+    },
+    "glError": 0,
+    "artMarkerPixels": 6612,
+    "medianLumaLoss": 13.0602,
+    "rgbAny": 6523,
+    "rgbOver2": 6280,
+    "rgbOver6": 5600,
+    "rgbAnyOutsideUndilatedExactMarker": 0,
+    "alphaDifferences": 0,
+    "stockAndRestoreExactlyOrdinary": true,
+    "v4VsSparseV3rgbMax": 9,
+    "v4VsSparseV3rgbOver2": 3677,
+    "nativeWholeQueueExact": true,
+    "oldFullyWetOrMarginPixels": 1648,
+    "oldWetOrMarginChanged": 0,
+    "oldFullyNeighbourPixels": 749,
+    "oldFullyNeighbourChanged": 0
+   },
+   "scores": {
+    "selected": {
+     "sign": 8507,
+     "fullyCodedDryOrNeighbor": [
+      274,
+      1151,
+      1248,
+      1576,
+      772,
+      201,
+      346
+     ],
+     "retainedWetOrEndMargin": [
+      87,
+      219,
+      210,
+      350,
+      431,
+      255,
+      96
+     ],
+     "outsideSign": 0
+    },
+    "neighbours": {
+     "sign": 841,
+     "fullyCodedDryOrNeighbor": [
+      675,
+      74
+     ],
+     "retainedWetOrEndMargin": [],
+     "outsideSign": 0
+    },
+    "alpha": 0,
+    "exactOrdinaryRestore": true,
+    "jointMSAASignPixels": 6,
+    "allQueuesExact": true
+   }
+  }
+ ],
+ "errors": [],
+ "pass": true,
+ "start": {
+  "mode": "dispatch",
+  "route": "seacow-head-coast",
+  "view": "Chase",
+  "t": 0,
+  "x": -45898.32596966456,
+  "y": 77.945,
+  "z": 21576.61296749361,
+  "heading": 5.585053606381854,
+  "roll": 0,
+  "speed": 52,
+  "status": "flying",
+  "captures": 0,
+  "errors": [],
+  "registered": true,
+  "artReady": true,
+  "detail": 1,
+  "detailBound": true,
+  "detailClock": 0.9834000000000022,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "tower": false,
+  "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "live": 0,
+  "webgl": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ },
+ "pins": {
+  "P": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+  "UV": "776f93758e4d09ee470d16c7e774cd84fece93087da6a36fca2c852183ba0abf",
+  "V": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+  "F": "0e92b2fc24304ed5f47942b9581459391582224ee0dc96400a2caa1d98b92c66"
+ },
+ "seals": [
+  {
+   "groundSources": {
+    "position": "920c97dfac152913ce2074add5b30cf4a6f9e86f4f16497b0d356a0a48ce2b0d",
+    "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+    "uv": "5b3a78d0c405710128610029ffed60435870df58bd59dbe8129acf83ef141168",
+    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "groundV": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "groundF": "6984b0b7c14721ace899bda2c4237e7a6f7cfc3d8dfbad6329bc0c7af43cfb7a"
+   },
+   "terrain": "height.bin.gz",
+   "cover": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+  },
+  {
+   "groundSources": {
+    "position": "920c97dfac152913ce2074add5b30cf4a6f9e86f4f16497b0d356a0a48ce2b0d",
+    "normal": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+    "uv": "5b3a78d0c405710128610029ffed60435870df58bd59dbe8129acf83ef141168",
+    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "groundV": "a71f9476607f8cb5313693f8558281963fdffa6ec6cbc0c8591010505eba9496",
+    "groundF": "6984b0b7c14721ace899bda2c4237e7a6f7cfc3d8dfbad6329bc0c7af43cfb7a"
+   },
+   "terrain": "height.bin.gz",
+   "cover": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+  }
+ ],
+ "end": {
+  "mode": "flight",
+  "route": "seacow-head-coast",
+  "view": "Chase",
+  "t": 19.344444444444914,
+  "x": -46509.08424099735,
+  "y": 84.99559513445725,
+  "z": 20811.707917771077,
+  "heading": 5.585053606381855,
+  "roll": 0,
+  "speed": 52.12324079464819,
+  "status": "flying",
+  "captures": 2,
+  "errors": [],
+  "registered": true,
+  "artReady": true,
+  "detail": 1,
+  "detailBound": true,
+  "detailClock": 20.533600000000025,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "tower": true,
+  "road": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "live": 233,
+  "webgl": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ },
+ "travelAcrossFramesM": 100.71670250224,
+ "styleRequiresMedianLumaLossAtMost": 14,
+ "heldByFrozenStyleGate": false
+}

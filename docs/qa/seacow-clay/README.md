@@ -46,3 +46,31 @@ document the original buffer sizes and exact replay instructions.
 
 [Why the old pale shoreline line is still present](stock-sky-gap.md)
 documents a different scene defect and two held geometric repairs.
+
+### Aperiodic clay trial
+
+![Second ordinary Chase view at native scale: stock bank above and the filtered clay trial below](aperiodic-clay-comparison.webp)
+
+V3 broke up the repeating pattern but missed the predeclared brightness
+limit on the first flight frame (14.7032 codes of median darkening
+against a limit of 14). The test stopped there without a second shot.
+V4 is a distinct, lighter alternative. It accounts for the projected
+size and direction of small marks instead of repeating equal-width
+grooves. Two actual 1200 × 760 views, 100.7 m apart in ordinary flight,
+passed the original isolation and brightness gates.
+
+| V4 native time | Pixels changed above six RGB codes | Median darkening, 8-bit codes | Any RGB change outside the exact owner mask |
+| --- | ---: | ---: | ---: |
+| 16.078 s | 3,115 | 12.57 | 0 |
+| 18.067 s | 5,600 | 13.06 | 0 |
+
+The independent review accepted the appearance as a **detached material
+study only**. The flat silhouette and the pale stock sky gap are still
+visible. None of these alternatives is enabled in the game. The old
+geometry, water, road, foliage, lighthouse and stock draw queue were
+unchanged in the comparison.
+
+[Independent V4 review](aperiodic-independent-review.json) ·
+[Native V4 fixture receipt](aperiodic-native-receipt.json) ·
+[V3 hold receipt](aperiodic-v3-hold-receipt.json) ·
+[Reproduce the aperiodic variants](../../../tools/art/seacow-clay-study/aperiodic/)

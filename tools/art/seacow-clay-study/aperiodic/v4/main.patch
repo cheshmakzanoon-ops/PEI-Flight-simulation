@@ -1,0 +1,34 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,5 +1,5 @@
+-import {prepareSeacowTill as prepareDenseV1} from './seacow-clay-receiver-dense-v1.ts';
+-import {drawSeacowControlled as drawDenseV1,type Prepared as DenseV1} from './seacow-native-dense-v1.ts';
++import {prepareSeacowTill as prepareSeacowSparseControl} from './seacow-clay-receiver-sparse-v3.ts';
++import {drawSeacowControlled as drawSeacowSparseControl,type Prepared as SparseControl} from './seacow-native-sparse-v3.ts';
+ import {prepareSeacowTill} from './seacow-clay-receiver.ts';
+ import {drawSeacowControlled,type Prepared as SeacowPrepared} from './seacow-native.ts';
+ import seacowLocalPin from './seacow-owner-local.json';
+@@ -594,12 +594,12 @@
+  const scOld=scCurtain();if(scOld.length!==1)throw Error('true historic regular curtain cardinality: '+scOld.length);
+  const scO=scOld[0],scM=scO.material,scG=scO.geometry,scP=scG.getAttribute('position') as THREE.BufferAttribute,scUV=scG.getAttribute('uv') as THREE.BufferAttribute;
+  for(const row of SEACOW_WITNESS.quads){const words=(scP.array as Float32Array).subarray(row.id*18,(row.id+1)*18);if(!row.p.every((v,i)=>words[i]===v))throw Error('changed old curtain '+row.id);}
+- let seacowPaint:SeacowPrepared|undefined, denseV1:DenseV1|undefined;
++ let seacowPaint:SeacowPrepared|undefined, denseV1:SparseControl|undefined;
+  const paintPin={...seacowLocalPin,
+   rectangle:seacowLocalPin.rectangle as [number,number,number,number],
+   horizontalFacing:seacowLocalPin.horizontalFacing as [number,number],
+  };
+- void Promise.all([prepareSeacowTill(scO,paintPin),prepareDenseV1(scO,paintPin)]).then(([v,dense])=>{
++ void Promise.all([prepareSeacowTill(scO,paintPin),prepareSeacowSparseControl(scO,paintPin)]).then(([v,dense])=>{
+   if(!v||!dense)throw Error('Provisional art owner failed original pin checks');
+   seacowPaint=v;denseV1=dense;
+  }).catch(e=>scErrors.push(String(e)));
+@@ -663,7 +663,7 @@
+    const v=scTile().fine.geometry;const vb:Record<string,ArrayBufferView|string>={};for(const [k,a]of Object.entries(v.attributes) as [string,THREE.BufferAttribute][])vb[k]=a.array;vb.index=v.index.array;vb.groundV=scTile().local.vertexShader;vb.groundF=scTile().local.fragmentShader;const publicTerrain=(terrain as any).spec,publicCover=cover.sourceSha;
+    scQA.__scSeals.push(Promise.all(Object.entries(vb).map(async([k,b])=>[k,await scSha(b)] )).then(q=>({groundSources:Object.fromEntries(q),terrain:publicTerrain.file,cover:publicCover})));
+    const art=seacowPaint&&drawSeacowControlled(renderer,camera,()=>stockDraw.call(this,s,c),seacowPaint);
+-   const dense=denseV1&&drawDenseV1(renderer,camera,()=>stockDraw.call(this,s,c),denseV1);
++   const dense=denseV1&&drawSeacowSparseControl(renderer,camera,()=>stockDraw.call(this,s,c),denseV1);
+    if(!art||!dense)throw Error('Provisional art failed its frozen live hold');
+    scQA.__scTakes.push({art,dense,pose:st,plane,view:camera.matrixWorldInverse.elements.slice(),projection:camera.projectionMatrix.elements.slice(),model:scO.matrixWorld.elements.slice(),eye:camera.position.toArray(),whole:scG.getAttribute('position').count,
+      real:immediate,frames,cost:stockCost,draws:oldQueue.length,submitted:oldGroups,textureStable:before===JSON.stringify(textures()),materialUniforms:Object.keys(scM.uniforms),registeredRows:[...scRows],negatives:scNeg.map(id=>({id,p:scQ(id)})),allPrimary:SEACOW_WITNESS.quads,samples:gl.getParameter(gl.SAMPLES),glError:gl.getError(),paused:false});
