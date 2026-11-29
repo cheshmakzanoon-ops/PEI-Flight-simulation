@@ -74,3 +74,7 @@ unchanged in the comparison.
 [Native V4 fixture receipt](aperiodic-native-receipt.json) ·
 [V3 hold receipt](aperiodic-v3-hold-receipt.json) ·
 [Reproduce the aperiodic variants](../../../tools/art/seacow-clay-study/aperiodic/)
+
+See [one nearby roof checked against held historical laser data](../seacow-gable-168/)
+for a separate geometry test. Neither the clay option nor the local
+shoreline evidence alters that building.

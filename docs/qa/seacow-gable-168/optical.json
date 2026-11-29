@@ -1,0 +1,584 @@
+{
+ "scope": "Detached original r187 q03020 absolute vertex-ID prototype, 4 frozen roof/10 adjacent wall triangles, no changes to source geometry, material or normal gameplay. Two natural neutral Chase apertures of original current flight. True terrain, other submitted houses, tower four and coast retained.",
+ "frames": [
+  {
+   "pose": {
+    "mode": "flight",
+    "site": "seacow-head-coast",
+    "view": "Chase",
+    "t": 16.05555555555551,
+    "x": -46405.15626182495,
+    "y": 83.75023980191646,
+    "z": 20941.860484992794,
+    "heading": 5.585053606381855,
+    "bank": 0,
+    "status": "flying",
+    "captures": 0,
+    "frames": 168,
+    "errors": [],
+    "sourcePin": true,
+    "lod": 112,
+    "seam": "112:56,56,112,112",
+    "detail": 1,
+    "detailBound": true,
+    "detailAge": 17.23330000000002,
+    "tower": true,
+    "local": true,
+    "canvas": [
+     1200,
+     760
+    ]
+   },
+   "V": [
+    0.7672436277724114,
+    -0.06760864863406466,
+    0.6377823188772991,
+    0,
+    0,
+    0.9944282954425508,
+    0.1054152039471665,
+    0,
+    -0.6413557637089022,
+    -0.08087914349879266,
+    0.7629687729548782,
+    0,
+    49035.32404084357,
+    -1528.7559700926265,
+    13587.4630773014,
+    1
+   ],
+   "P": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "M": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -44922.928016551654,
+    0,
+    19780.447887501585,
+    1
+   ],
+   "eye": [
+    -46391.240740422756,
+    87.91300206851301,
+    20958.633193790603
+   ],
+   "frames": {
+    "real": {
+     "png": "48660573adbae4b136c413e56760d38bd55125d6cda750cacaffbcb7fc2c4b9b",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "2753266984c74576aa5bd39d2db3d49f570dd23be36c65c216dfc1a866c4d36e"
+    },
+    "old": {
+     "png": "48660573adbae4b136c413e56760d38bd55125d6cda750cacaffbcb7fc2c4b9b",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "2753266984c74576aa5bd39d2db3d49f570dd23be36c65c216dfc1a866c4d36e"
+    },
+    "off": {
+     "png": "48660573adbae4b136c413e56760d38bd55125d6cda750cacaffbcb7fc2c4b9b",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "2753266984c74576aa5bd39d2db3d49f570dd23be36c65c216dfc1a866c4d36e"
+    },
+    "new": {
+     "png": "b8cea2f7a78a4bb366d60aaf7ba41b71e31dce188239247199f523ff720b33f4",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "9ee8ffeef0a1286843cef025abd18a742f61df1254aa4bfdbf3830c9f248978f"
+    },
+    "oldA": {
+     "png": "9be655530c3e53de660751ed742aab6187a568e4ea94bdf3142b357330b97ddf",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "9bc26a3bb0d833342cc0004eda6fb6c1ff31147f69522065a621f94770b44a3a"
+    },
+    "oldB": {
+     "png": "db4e93c8ba34aaad42bc5a78e8afd3fbb43057afd8ab40cfbf2a89263653c911",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "c809fd6727c9394ccfc7cac82a6874be112dbdd8d4475d84e7a74227bd103e8d"
+    },
+    "newA": {
+     "png": "17f6eeaeb3454fadb4ad464d136838d9e1746130c0668710ba33ea971160fc29",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "a229e21fefc38f5cc1fe03920c1be263c814f7677a10da4db927ada601139c2d"
+    },
+    "newB": {
+     "png": "8a298a254b2ae011399ab61c9ad564d58c54af5a57ca909687e36cb593455cc0",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "2d6c56545f8bba0311cccd01f7919370b10fa6f4eb5329b38d2f1af6b92ade18"
+    },
+    "again": {
+     "png": "b8cea2f7a78a4bb366d60aaf7ba41b71e31dce188239247199f523ff720b33f4",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "9ee8ffeef0a1286843cef025abd18a742f61df1254aa4bfdbf3830c9f248978f"
+    },
+    "restore": {
+     "png": "48660573adbae4b136c413e56760d38bd55125d6cda750cacaffbcb7fc2c4b9b",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231266,
+     "rgba": "2753266984c74576aa5bd39d2db3d49f570dd23be36c65c216dfc1a866c4d36e"
+    }
+   },
+   "submitted": {
+    "ocean": 1,
+    "bank": 5,
+    "terrain": 1,
+    "canopy": 1,
+    "q03020": 1,
+    "road": 5,
+    "Seacow \u00b7 tapered white shaker shaft": 1,
+    "Seacow \u00b7 cornice, portals and metalwork": 1,
+    "Seacow \u00b7 internal optic": 1,
+    "Seacow \u00b7 twelve lantern panes": 1,
+    "canopy shadows": 1
+   },
+   "queueLength": 216,
+   "uniforms": [],
+   "textureVersionsEqual": true,
+   "samples": 4,
+   "glError": 0,
+   "proof": {
+    "vs": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "fs": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d",
+    "raw": {
+     "position": "722eb2c57d050bc66d7a36ae7a9973f280d450919fca0b8c2e678ebebfec9f15",
+     "uv": "eb121db1ddeb6982d5df0d4ae5e0df7288d96a569d61287c8983e67d956207c3",
+     "color": "aca50bd318f0cc64b6882c2a84c091cfe1da55f1c63a590d9e867091dfd40a31",
+     "topFlag": "c7b6c34850287079f8cacd20b13bfade69c50eaedf873f36e3d60ddbedc59203",
+     "facadeStyle": "d43d4604ad0af319a21a13564e67069913e482a88cba0bd8cc2801dc3533a527",
+     "normal": "c65a2458ef9c9d510b3660ba3aa86cc44dac551ee6b9546c8d272c71cfdc1658"
+    },
+    "section": {
+     "position": "477c9a5899976a983cbc54c60d22909e5f2d8746f8c86a1fb904e5d58f197eab",
+     "uv": "4fd0bf84dd561b803f78619874ac3fcf6ce9832a8e72693e21390d906d3048e3",
+     "color": "b7c00d7ea0c76618179ca7fdf9cf8a361529de45c5f98ae14003664f87cbc045",
+     "topFlag": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+     "facadeStyle": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+     "normal": "0ea416089e218dbb3787362b072bb8c99fb0a6cddcb276907806f1d873a85c87"
+    },
+    "index": "0afab496fb026de5698b8726db8c515f2828fbbf3b3d53e7ab42e51826f4382e",
+    "origin": [
+     -44922.928016551654,
+     0,
+     19780.447887501585
+    ],
+    "allNamedUniformObjectsRetained": true,
+    "mesh": "",
+    "sharedOriginalAttrs": [
+     "position",
+     "uv",
+     "color",
+     "topFlag",
+     "facadeStyle",
+     "normal"
+    ]
+   },
+   "score": {
+    "changes": 220,
+    "strong": 87,
+    "max": 93,
+    "signedOwnerPixels": 300,
+    "signedRoofRealStrong": 38,
+    "fullyMeasuredRoofRoles": [
+     105,
+     80
+    ],
+    "mutualLower": 116,
+    "mutualLowerChanges": 51,
+    "mutualLowerStrong": 3,
+    "deepLower": 57,
+    "deepLowerBeyond4": 0,
+    "maxMutualLower": 3,
+    "trueChangesOutsidePalette": 0,
+    "trueChangesOutsideClosedTriangles": 0,
+    "paletteOutsideClosedTriangles": 0,
+    "alpha": 0,
+    "trueOldOffRestore": true,
+    "trueCandidateRepeated": true,
+    "allDrawsAndTrisEqual": true,
+    "activeRoofSource": "a9d4731a291adc4ce5cca0d583e8800b87415d5775c6b39f41a51d14cc709168",
+    "independentBoxNotUsed": true,
+    "pass": true
+   }
+  },
+  {
+   "pose": {
+    "mode": "flight",
+    "site": "seacow-head-coast",
+    "view": "Chase",
+    "t": 18.04444444444471,
+    "x": -46468.001716003775,
+    "y": 84.50256153702655,
+    "z": 20863.156795898725,
+    "heading": 5.585053606381855,
+    "bank": 0,
+    "status": "flying",
+    "captures": 1,
+    "frames": 206,
+    "errors": [],
+    "sourcePin": true,
+    "lod": 112,
+    "seam": "112:56,56,112,112",
+    "detail": 1,
+    "detailBound": true,
+    "detailAge": 19.216600000000035,
+    "tower": true,
+    "local": true,
+    "canvas": [
+     1200,
+     760
+    ]
+   },
+   "V": [
+    0.7672436404629445,
+    -0.06760652487136795,
+    0.6377825287384293,
+    -0.0,
+    -6.93889390390723e-18,
+    0.9944286461964429,
+    0.10541189507788049,
+    0,
+    -0.6413557485274208,
+    -0.08087660612765095,
+    0.7629690546883963,
+    0,
+    49033.065022756775,
+    -1540.0726282843186,
+    13687.5173557132,
+    1.0000000000000002
+   ],
+   "P": [
+    1.270270148564046,
+    0,
+    0,
+    0,
+    0,
+    2.0056897082590197,
+    0,
+    0,
+    0,
+    0,
+    -1.0000004571429617,
+    -1,
+    0,
+    0,
+    -0.16000003657143694,
+    0
+   ],
+   "M": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -44922.928016551654,
+    0,
+    19780.447887501585,
+    1
+   ],
+   "eye": [
+    -46454.08570084189,
+    88.66519541186572,
+    20879.930094978627
+   ],
+   "frames": {
+    "real": {
+     "png": "c1577ba368697801e369cc18a630c2a4c829cf53d55fc286a95a2cbcf95ce0be",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "7f2c3361c6078c6da44be1c1affafff2a15a52b5975546fded0a88d8b9684d86"
+    },
+    "old": {
+     "png": "c1577ba368697801e369cc18a630c2a4c829cf53d55fc286a95a2cbcf95ce0be",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "7f2c3361c6078c6da44be1c1affafff2a15a52b5975546fded0a88d8b9684d86"
+    },
+    "off": {
+     "png": "c1577ba368697801e369cc18a630c2a4c829cf53d55fc286a95a2cbcf95ce0be",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "7f2c3361c6078c6da44be1c1affafff2a15a52b5975546fded0a88d8b9684d86"
+    },
+    "new": {
+     "png": "a82378c5d1b036abd05df5fabe31c0b9b280b562dfd20af8b9cc002f755c37a7",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "c1a5b645a4e818ae885931da7a14bee58c2de9f882ae200055be624729bcc07a"
+    },
+    "oldA": {
+     "png": "3ed2d7fd2ed2425f13d3b7752ac63afbe91edabe34306d4abaa5f0d8f2eaa07b",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "d40156af2977f59b100f0f5d03988b8fb92d99da4d2fe5ca0ca5410e35a9c546"
+    },
+    "oldB": {
+     "png": "60cd57fdfa4f1b8b3de93cbe899d05c847baf87ce176a20d926f04231bb10600",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "d95c58d83b08c4a39ef9b94f65ac46ab4d7c55cc8da58007733e7acbb52cb5b7"
+    },
+    "newA": {
+     "png": "13f59b8a879070a719170a9117f0680eadd2568bac22b81df7773f26bf8facad",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "bbbebe87f5559005a5498da7202f17dcf4dc5ec858b8b1a3acd6bcd80b515628"
+    },
+    "newB": {
+     "png": "22fc5fc1006d7841c22ffb3f0ca08763551b7914bac4491e1f536dbb70103d34",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "165ce858eab71f6e808a5a0aa812d6c8a9de91af32b72f98baaed2f7c1d747f4"
+    },
+    "again": {
+     "png": "a82378c5d1b036abd05df5fabe31c0b9b280b562dfd20af8b9cc002f755c37a7",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "c1a5b645a4e818ae885931da7a14bee58c2de9f882ae200055be624729bcc07a"
+    },
+    "restore": {
+     "png": "c1577ba368697801e369cc18a630c2a4c829cf53d55fc286a95a2cbcf95ce0be",
+     "sameQueue": true,
+     "programOK": true,
+     "n": 1,
+     "calls": 216,
+     "tri": 231438,
+     "rgba": "7f2c3361c6078c6da44be1c1affafff2a15a52b5975546fded0a88d8b9684d86"
+    }
+   },
+   "submitted": {
+    "ocean": 1,
+    "bank": 5,
+    "terrain": 1,
+    "canopy": 1,
+    "q03020": 1,
+    "road": 5,
+    "Seacow \u00b7 tapered white shaker shaft": 1,
+    "Seacow \u00b7 cornice, portals and metalwork": 1,
+    "Seacow \u00b7 internal optic": 1,
+    "Seacow \u00b7 twelve lantern panes": 1,
+    "canopy shadows": 1
+   },
+   "queueLength": 216,
+   "uniforms": [],
+   "textureVersionsEqual": true,
+   "samples": 4,
+   "glError": 0,
+   "proof": {
+    "vs": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "fs": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d",
+    "raw": {
+     "position": "722eb2c57d050bc66d7a36ae7a9973f280d450919fca0b8c2e678ebebfec9f15",
+     "uv": "eb121db1ddeb6982d5df0d4ae5e0df7288d96a569d61287c8983e67d956207c3",
+     "color": "aca50bd318f0cc64b6882c2a84c091cfe1da55f1c63a590d9e867091dfd40a31",
+     "topFlag": "c7b6c34850287079f8cacd20b13bfade69c50eaedf873f36e3d60ddbedc59203",
+     "facadeStyle": "d43d4604ad0af319a21a13564e67069913e482a88cba0bd8cc2801dc3533a527",
+     "normal": "c65a2458ef9c9d510b3660ba3aa86cc44dac551ee6b9546c8d272c71cfdc1658"
+    },
+    "section": {
+     "position": "477c9a5899976a983cbc54c60d22909e5f2d8746f8c86a1fb904e5d58f197eab",
+     "uv": "4fd0bf84dd561b803f78619874ac3fcf6ce9832a8e72693e21390d906d3048e3",
+     "color": "b7c00d7ea0c76618179ca7fdf9cf8a361529de45c5f98ae14003664f87cbc045",
+     "topFlag": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+     "facadeStyle": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+     "normal": "0ea416089e218dbb3787362b072bb8c99fb0a6cddcb276907806f1d873a85c87"
+    },
+    "index": "0afab496fb026de5698b8726db8c515f2828fbbf3b3d53e7ab42e51826f4382e",
+    "origin": [
+     -44922.928016551654,
+     0,
+     19780.447887501585
+    ],
+    "allNamedUniformObjectsRetained": true,
+    "mesh": "",
+    "sharedOriginalAttrs": [
+     "position",
+     "uv",
+     "color",
+     "topFlag",
+     "facadeStyle",
+     "normal"
+    ]
+   },
+   "score": {
+    "changes": 403,
+    "strong": 158,
+    "max": 93,
+    "signedOwnerPixels": 550,
+    "signedRoofRealStrong": 73,
+    "fullyMeasuredRoofRoles": [
+     197,
+     151
+    ],
+    "mutualLower": 214,
+    "mutualLowerChanges": 84,
+    "mutualLowerStrong": 1,
+    "deepLower": 124,
+    "deepLowerBeyond4": 0,
+    "maxMutualLower": 3,
+    "trueChangesOutsidePalette": 0,
+    "trueChangesOutsideClosedTriangles": 0,
+    "paletteOutsideClosedTriangles": 0,
+    "alpha": 0,
+    "trueOldOffRestore": true,
+    "trueCandidateRepeated": true,
+    "allDrawsAndTrisEqual": true,
+    "activeRoofSource": "a9d4731a291adc4ce5cca0d583e8800b87415d5775c6b39f41a51d14cc709168",
+    "independentBoxNotUsed": true,
+    "pass": true
+   }
+  }
+ ],
+ "errors": [],
+ "start": {
+  "mode": "dispatch",
+  "site": "seacow-head-coast",
+  "view": "Chase",
+  "t": 0,
+  "x": -45898.32596966456,
+  "y": 77.945,
+  "z": 21576.61296749361,
+  "heading": 5.585053606381854,
+  "bank": 0,
+  "status": "flying",
+  "captures": 0,
+  "frames": 0,
+  "errors": [],
+  "sourcePin": false,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "detail": 1,
+  "detailBound": true,
+  "detailAge": 0.9667000000000013,
+  "tower": false,
+  "local": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ },
+ "travelM": 100.71935154652043,
+ "end": {
+  "mode": "flight",
+  "site": "seacow-head-coast",
+  "view": "Chase",
+  "t": 18.82222222222261,
+  "x": -46492.58057692028,
+  "y": 84.79742551771852,
+  "z": 20832.375925346107,
+  "heading": 5.585053606381855,
+  "bank": 0,
+  "status": "flying",
+  "captures": 2,
+  "frames": 233,
+  "errors": [],
+  "sourcePin": true,
+  "lod": 112,
+  "seam": "112:56,56,112,112",
+  "detail": 1,
+  "detailBound": true,
+  "detailAge": 20.00000000000004,
+  "tower": true,
+  "local": true,
+  "canvas": [
+   1200,
+   760
+  ]
+ },
+ "pass": true
+}

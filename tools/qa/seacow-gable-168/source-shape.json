@@ -1,0 +1,66 @@
+{
+  "name": "Seacow Head virtual roof 168, original historical training model only, not a current facility survey",
+  "provenance": {
+    "scopeSHA256": "7c710aa7ef0ca81a4bd9578fd655a13e5ec71bb7bb67c25fa73719742d0f31b4",
+    "fullSevenAuthorSHA256": "a9d4731a291adc4ce5cca0d583e8800b87415d5775c6b39f41a51d14cc709168",
+    "rowSHA256": "64210cddbbed3043c54ec3be2dbc8738c9a5b17be6d562db8603aa50b3a9843d",
+    "officialEligibilityAggregateSHA256": "97be498550be40c5416ea98a5389bf1b78b7f95efcb3f6e51fff1277450fa6c4"
+  },
+  "model": {
+    "authorCenterEN": [
+      437969.97484559065,
+      5129477.463351481
+    ],
+    "authorMedianM": 0.050507297665649986,
+    "authorP90M": 0.2627153228010173,
+    "authorSides": [
+      31,
+      45
+    ],
+    "authorSlopes": [
+      0.014875517969250796,
+      0.5642564983376746,
+      -0.4419211250348481
+    ],
+    "breakFraction": 0.35,
+    "breakM": -1.7259423033677743,
+    "coefficients": [
+      14.096845245440312,
+      0.014875517969250796,
+      0.5642564983376746,
+      -0.4419211250348481
+    ],
+    "degrees": 111,
+    "normalEN": [
+      -0.35836794954530027,
+      0.9335804264972017
+    ],
+    "reliefM": [
+      2.2630512688840914,
+      3.2916064019366136
+    ],
+    "tangentEN": [
+      -0.9335804264972017,
+      -0.35836794954530027
+    ]
+  },
+  "footprintWGS84": [
+    [
+      -63.805782,
+      46.316073
+    ],
+    [
+      -63.805642,
+      46.31611
+    ],
+    [
+      -63.805589,
+      46.316015
+    ],
+    [
+      -63.80573,
+      46.315978
+    ]
+  ],
+  "datum": "This reproduction evaluates the frozen absolute training planes as local historical metric coordinates. The author-only vertical shift belongs only to the comparison with stock and is not applied."
+}

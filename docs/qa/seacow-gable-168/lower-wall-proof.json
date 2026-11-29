@@ -1,0 +1,47 @@
+{
+  "method": "Intersect both native wall triangle partitions plus literal upper plane Y=10.5. Lower quads lie on the same original XZ ruled planes; independent exact float-aware affine UV extrema at every overlay polygon vertex.",
+  "sourcePacketSHA256": "f0f9e12879066b6e539082ebf9c491f12356679a882e9dc3b035b98d95f86520",
+  "result": [
+    {
+      "quad": 0,
+      "oldAndNewExactSameLowerPhysicalAreaM2": 33.54433001752578,
+      "areaSymmetricDifferenceM2": 0.0,
+      "testedContinuousPiecewiseAffineOverlayVertices": 13,
+      "reachableUVAbsoluteDifferenceMax": [
+        1.7763568394002505e-15,
+        5.878544895310256e-08
+      ]
+    },
+    {
+      "quad": 1,
+      "oldAndNewExactSameLowerPhysicalAreaM2": 37.42133674277395,
+      "areaSymmetricDifferenceM2": 0.0,
+      "testedContinuousPiecewiseAffineOverlayVertices": 13,
+      "reachableUVAbsoluteDifferenceMax": [
+        1.7763568394002505e-15,
+        5.7755632720812855e-08
+      ]
+    },
+    {
+      "quad": 2,
+      "oldAndNewExactSameLowerPhysicalAreaM2": 40.0307107463893,
+      "areaSymmetricDifferenceM2": 0.0,
+      "testedContinuousPiecewiseAffineOverlayVertices": 13,
+      "reachableUVAbsoluteDifferenceMax": [
+        1.7763568394002505e-15,
+        5.9097252869122485e-08
+      ]
+    },
+    {
+      "quad": 3,
+      "oldAndNewExactSameLowerPhysicalAreaM2": 34.610736715258554,
+      "areaSymmetricDifferenceM2": 0.0,
+      "testedContinuousPiecewiseAffineOverlayVertices": 13,
+      "reachableUVAbsoluteDifferenceMax": [
+        0.0,
+        5.826685223198069e-08
+      ]
+    }
+  ],
+  "noImageClaim": true
+}

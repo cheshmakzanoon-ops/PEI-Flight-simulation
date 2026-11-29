@@ -1,0 +1,324 @@
+{
+  "scope": "A preregistered historical roof-envelope comparison on one 2020 survey. Open government source; no present-day, map publication, live renderer or surface-contact result. Only aggregate evidence, no individual coordinates, heights, return traces or held files.",
+  "source": {
+    "name": "pei_2020_337000_696000",
+    "url": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_337000_696000.copc.laz",
+    "objectBytes": 19865953,
+    "etag": "\"4902a1082a4e0662943a45a04a171b55-3\""
+  },
+  "license": "Open Government Licence \u2013 Canada",
+  "datum": {
+    "horizontalEPSG": 2961,
+    "verticalEPSG": 6647,
+    "reason": "LAS WKT proves UTM horizontal; government product specification \u00a76.2 (physical PDF page 14) specifies CGVD2013 orthometric m."
+  },
+  "conditionalRead": {
+    "actualBytes": 3208217,
+    "chargedBytes": 3208217,
+    "rangeResponses": 11,
+    "all206NoRedirectOrRetry": true,
+    "wholeFileRead": false,
+    "additionalBlindNetworkReads": 0,
+    "exactHeaderVlrSha256": "1b92201a5e84c6029ba9a158802a117d1897a4e1c2c529b0dc45856d9ec4433d"
+  },
+  "cohortMethod": "Frozen 0.50m native projected eligible cells \u2265.40m inside registered footprint; one median per native bin; two spatial hold strips plus .50m exclusion to author; class6 original first-and-single, invalid/duplicate individual records excluded. Original in-game Three r187 alternative and original stock checked; comparison stock vertical offset trained exclusively on author set and is not applied in-game. Acquisition dependency is not independence in date. Row 130 overlaps old lighthouse horizontal (non-Z) audit only.",
+  "sourceGeometrySeal": "7c710aa7ef0ca81a4bd9578fd655a13e5ec71bb7bb67c25fa73719742d0f31b4",
+  "frozenProtocolSha256": "08c5fdd7d667ed260688e277277d4093200dce02aee4abba34c8b087d3b0d96f",
+  "sealedAuthorModelSha256": "a9d4731a291adc4ce5cca0d583e8800b87415d5775c6b39f41a51d14cc709168",
+  "signedOldReceiverSha256": "173a50f965440793e5ee1e1a07482e33a1e3efb038ad5483b9c2c7f6e81e73ad",
+  "heldAggregateSHA256": "0ea8ea640e7a0957aeb411f4bea377376f5b3029ab596c725e8363671c69d4a0",
+  "onlyQualifiedRow": 168,
+  "heldOutcomes": [
+    {
+      "row": 168,
+      "decision": "PASS historical source screen only",
+      "coverage": {
+        "heldOccupied": 59,
+        "possible": 94,
+        "strips": [
+          [
+            28,
+            47
+          ],
+          [
+            31,
+            47
+          ]
+        ],
+        "creaseSidesOutside50cm": [
+          18,
+          34
+        ]
+      },
+      "heldError": {
+        "frozenFit": {
+          "medianAbsM": 0.09714539180134452,
+          "P90AbsM": 0.2929971335383368,
+          "signedMedianM": -0.017008213561201302,
+          "above55cmFraction": 0.0
+        },
+        "literalR187StockUnadjusted": {
+          "medianAbsM": 0.7463038782979048,
+          "P90AbsM": 0.8839914847744172,
+          "signedMedianM": 0.17390369259691596,
+          "above55cmFraction": 0.7627118644067796
+        },
+        "sameStockTrainingOnlyAlignment": {
+          "medianAbsM": 0.7327156422328525,
+          "P90AbsM": 1.0039178099075172,
+          "signedMedianM": 0.047551842897787466,
+          "above55cmFraction": 0.6949152542372882
+        },
+        "trainingFlat": {
+          "medianAbsM": 0.8580000000000005,
+          "P90AbsM": 1.4912000000000007,
+          "signedMedianM": 0.24099999999999966,
+          "above55cmFraction": 0.7288135593220338
+        },
+        "heldP90ByFrozenStripM": [
+          0.2863935895566661,
+          0.2897080164720407
+        ],
+        "P90ImprovementStockFraction": 0.708146293803346,
+        "P90ImprovementFlatFraction": 0.803515870749506
+      },
+      "failed": []
+    },
+    {
+      "row": 48,
+      "decision": "HOLD before blind",
+      "reason": "not eligible; author P90 exceeds .42m",
+      "noHeldOpenedForThisRow": true
+    },
+    {
+      "row": 11,
+      "decision": "HOLD before blind",
+      "reason": "not eligible; no credible constrained ridge",
+      "noHeldOpenedForThisRow": true
+    },
+    {
+      "row": 185,
+      "decision": "HOLD",
+      "coverage": {
+        "heldOccupied": 36,
+        "possible": 37,
+        "strips": [
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "creaseSidesOutside50cm": [
+          16,
+          12
+        ]
+      },
+      "heldError": {
+        "frozenFit": {
+          "medianAbsM": 0.8061355743856407,
+          "P90AbsM": 2.577351757987291,
+          "signedMedianM": -0.4457039374528282,
+          "above55cmFraction": 0.5555555555555556
+        },
+        "literalR187StockUnadjusted": {
+          "medianAbsM": 2.0722832849858923,
+          "P90AbsM": 3.4786062307597216,
+          "signedMedianM": -2.0722832849858923,
+          "above55cmFraction": 1.0
+        },
+        "sameStockTrainingOnlyAlignment": {
+          "medianAbsM": 0.21090202425867322,
+          "P90AbsM": 1.4353223609548227,
+          "signedMedianM": -0.02899941518099336,
+          "above55cmFraction": 0.3055555555555556
+        },
+        "trainingFlat": {
+          "medianAbsM": 0.5755000000000035,
+          "P90AbsM": 1.168000000000001,
+          "signedMedianM": -0.4340000000000046,
+          "above55cmFraction": 0.5833333333333334
+        },
+        "heldP90ByFrozenStripM": [
+          0.7959421920725918,
+          3.556602896171899
+        ],
+        "P90ImprovementStockFraction": -0.7956605624626049,
+        "P90ImprovementFlatFraction": -1.206636779098706
+      },
+      "failed": [
+        "median absolute error exceeds 0.18m",
+        "P90 exceeds 0.38m",
+        "one frozen strip P90 exceeds 0.50m or is absent",
+        "over 10% exceed 0.55m",
+        "fails both minimum improvements vs training-aligned actual stock roof",
+        "fails both minimum improvements vs author flat"
+      ]
+    },
+    {
+      "row": 155,
+      "decision": "HOLD",
+      "coverage": {
+        "heldOccupied": 77,
+        "possible": 77,
+        "strips": [
+          [
+            39,
+            39
+          ],
+          [
+            38,
+            38
+          ]
+        ],
+        "creaseSidesOutside50cm": [
+          36,
+          27
+        ]
+      },
+      "heldError": {
+        "frozenFit": {
+          "medianAbsM": 0.04405887952074927,
+          "P90AbsM": 0.10372911319204904,
+          "signedMedianM": 0.004981645009014102,
+          "above55cmFraction": 0.0
+        },
+        "literalR187StockUnadjusted": {
+          "medianAbsM": 1.711761931574511,
+          "P90AbsM": 1.8151859326614859,
+          "signedMedianM": -1.711761931574511,
+          "above55cmFraction": 1.0
+        },
+        "sameStockTrainingOnlyAlignment": {
+          "medianAbsM": 0.04290625588781438,
+          "P90AbsM": 0.12198221377648336,
+          "signedMedianM": -0.0058604863674300844,
+          "above55cmFraction": 0.0
+        },
+        "trainingFlat": {
+          "medianAbsM": 0.2419999999999991,
+          "P90AbsM": 0.4443999999999996,
+          "signedMedianM": -0.0129999999999999,
+          "above55cmFraction": 0.012987012987012988
+        },
+        "heldP90ByFrozenStripM": [
+          0.10761605550004881,
+          0.09656072324700245
+        ],
+        "P90ImprovementStockFraction": 0.1496373940046765,
+        "P90ImprovementFlatFraction": 0.7665861539332828
+      },
+      "failed": [
+        "fails both minimum improvements vs training-aligned actual stock roof"
+      ]
+    },
+    {
+      "row": 146,
+      "decision": "HOLD before blind",
+      "reason": "not eligible; author occupancy",
+      "noHeldOpenedForThisRow": true
+    },
+    {
+      "row": 130,
+      "decision": "HOLD",
+      "coverage": {
+        "heldOccupied": 45,
+        "possible": 55,
+        "strips": [
+          [
+            16,
+            23
+          ],
+          [
+            29,
+            32
+          ]
+        ],
+        "creaseSidesOutside50cm": [
+          14,
+          23
+        ]
+      },
+      "heldError": {
+        "frozenFit": {
+          "medianAbsM": 0.29030755970595123,
+          "P90AbsM": 0.7364329959527691,
+          "signedMedianM": 0.29030755970595123,
+          "above55cmFraction": 0.28888888888888886
+        },
+        "literalR187StockUnadjusted": {
+          "medianAbsM": 0.473416175842285,
+          "P90AbsM": 0.690616175842284,
+          "signedMedianM": 0.473416175842285,
+          "above55cmFraction": 0.28888888888888886
+        },
+        "sameStockTrainingOnlyAlignment": {
+          "medianAbsM": 0.09500000000000064,
+          "P90AbsM": 0.24619999999999892,
+          "signedMedianM": 0.028999999999999915,
+          "above55cmFraction": 0.0
+        },
+        "trainingFlat": {
+          "medianAbsM": 0.09500000000000064,
+          "P90AbsM": 0.24619999999999892,
+          "signedMedianM": 0.028999999999999915,
+          "above55cmFraction": 0.0
+        },
+        "heldP90ByFrozenStripM": [
+          0.6691359857655117,
+          0.7805506780446734
+        ],
+        "P90ImprovementStockFraction": -1.9911981963963135,
+        "P90ImprovementFlatFraction": -1.9911981963963135
+      },
+      "failed": [
+        "median absolute error exceeds 0.18m",
+        "P90 exceeds 0.38m",
+        "one frozen strip P90 exceeds 0.50m or is absent",
+        "over 10% exceed 0.55m",
+        "fails both minimum improvements vs training-aligned actual stock roof",
+        "fails both minimum improvements vs author flat"
+      ]
+    }
+  ],
+  "authorOccupancy": [
+    {
+      "row": 168,
+      "bins": 85,
+      "possible": 123
+    },
+    {
+      "row": 48,
+      "bins": 100,
+      "possible": 104
+    },
+    {
+      "row": 11,
+      "bins": 119,
+      "possible": 140
+    },
+    {
+      "row": 185,
+      "bins": 28,
+      "possible": 28
+    },
+    {
+      "row": 155,
+      "bins": 111,
+      "possible": 112
+    },
+    {
+      "row": 146,
+      "bins": null,
+      "possible": 23
+    },
+    {
+      "row": 130,
+      "bins": 47,
+      "possible": 68
+    }
+  ]
+}
