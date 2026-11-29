@@ -1,0 +1,57 @@
+{
+  "scope": "CPU ONLY: real pinned Three.js upload dispatcher to a call recorder, no driver, GLSL compilation, hardware sample or world image.",
+  "three": "187",
+  "enginePins": {
+    "src/renderers/webgl/WebGLTextures.js": "954bb7dcbc2f508f6d995a649787d1a147b5a0692bb1f0b38362b9a906fe6ab4",
+    "src/renderers/webgl/WebGLUtils.js": "63b51eb813151817e52d9b2fcb9f91fee3f111f3924af71ec8337caf367ed740",
+    "src/textures/DataTexture.js": "2c2a008a69a4be320698f24dbea286de80e73a2aec4f5bb4ad88a4c2ecb0c9aa"
+  },
+  "records": [
+    {
+      "role": "sampled direction/lobe table",
+      "internalFormat": "RGBA32F",
+      "unit": 0,
+      "uploadedBytes": 1110016,
+      "uploadedSourceSHA256": "054df23fe6ec7cc058a9166ffa4201c436807f60186dbf60da5c287741074f00",
+      "element": "Float32Array",
+      "width": 256,
+      "height": 271,
+      "immutableStorageLevels": 1,
+      "minMag": "NEAREST",
+      "unpackAlignment": 4,
+      "flipY": false,
+      "premultiplyAlpha": false,
+      "colorConversion": "NONE",
+      "secondBindDidNotReupload": true
+    },
+    {
+      "role": "synthetic integer address transfer control",
+      "internalFormat": "R32UI",
+      "unit": 1,
+      "uploadedBytes": 277504,
+      "uploadedSourceSHA256": "67d36736e684cf91bacb982aff0c2a8ed151f4593e53db6d6f733a7f42b4301f",
+      "element": "Uint32Array",
+      "width": 256,
+      "height": 271,
+      "immutableStorageLevels": 1,
+      "minMag": "NEAREST",
+      "unpackAlignment": 4,
+      "flipY": false,
+      "premultiplyAlpha": false,
+      "colorConversion": "NONE",
+      "secondBindDidNotReupload": true
+    }
+  ],
+  "allValidAddressTags": 69148,
+  "allZeroPaddingEntries": 228,
+  "isolatedCallerMutation": true,
+  "deniedWrongOrTruncatedBytes": true,
+  "requestedExtensionObjects": [],
+  "extensionAvailabilityQueries": [
+    "EXT_texture_filter_anisotropic",
+    "OES_texture_float_linear",
+    "WEBGL_multisampled_render_to_texture"
+  ],
+  "allAllocationsReleased": true,
+  "pass": true
+}

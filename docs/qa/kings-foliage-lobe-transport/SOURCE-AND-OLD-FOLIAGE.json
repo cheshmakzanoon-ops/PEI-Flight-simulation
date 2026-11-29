@@ -1,0 +1,487 @@
+{
+  "scope": "Source and existing original only. No new image, view-specific source lighting, candidate coloration or GPU run. Procedural lobe radials, not measured leaf blade normals.",
+  "prelock": "ce435ac14172c9da5b415a7b5c4fc3da79d2c3a69c0a8e80c371b0e8a9dc4cc0",
+  "shapeAndRadialProvenance": true,
+  "sourceFamilies": [
+    {
+      "family": 0,
+      "leafCount": 8190,
+      "lobeCount": 37,
+      "maxSourceRadialUnitDrift": 2.220446049250313e-16,
+      "maxPositionReconstructionMatureUnit": 0.0,
+      "maxOriginalBakedLightFormulaError": 2.220446049250313e-16,
+      "sourceNormalF32": "7ee9f91aff95451d1d1052456a669f2d5ab8957ddea644cdf532396130d2ed45",
+      "sourceLobeCenterAxesF32": "dd6eb84458ed0a6e4b55c65a59915165658e91b5e4a695519f2fa76455693b75",
+      "oldPaintIndependentTriples": "ec3ad738f651aa8611c40d000afe2e09887a631cca9dfc8efe068d7c9b0fc807",
+      "proposedOct16": "ee8a3210a3460c4be64ce8d6e155535bd7334fb50d0bd0a3f003b4f4f3667133",
+      "rawMaxOct16Degrees": 0.003548329907050883,
+      "actualF32XYZRadius": "3c060a5d1bffaa59798e133084472e70a5e9660cbbe4ed77b0ca8e4b498528ed",
+      "actualOriginalColors": "386ccaef3d3e6e37a1beb6b9f47007c7eeab12bb876a66ed2f8536d6723a6cdd"
+    },
+    {
+      "family": 1,
+      "leafCount": 8190,
+      "lobeCount": 37,
+      "maxSourceRadialUnitDrift": 2.220446049250313e-16,
+      "maxPositionReconstructionMatureUnit": 0.0,
+      "maxOriginalBakedLightFormulaError": 2.220446049250313e-16,
+      "sourceNormalF32": "309f1ef64d89416fc51b4a84f1b19ac3c521a80c2a2efc032e5520a67a39d1f9",
+      "sourceLobeCenterAxesF32": "45ca0d8cdf231563f579909daf81a4ebf7274f82e8256bbfbf8276c41b93a8fd",
+      "oldPaintIndependentTriples": "74a80b1138e4bb098539f009917418b22107f82af52ea8b12be6a2e2bc72263f",
+      "proposedOct16": "3e849a35c6154e7aa10e57c86c0b955641509ff8edc4ac8d4d1b0ba3debcddfd",
+      "rawMaxOct16Degrees": 0.0036136157937767363,
+      "actualF32XYZRadius": "efb70ff30cc8b62c80f7b7c6028f46b7cee35fb871ecde8818db0076a5dfe1a3",
+      "actualOriginalColors": "542aad87dba6f07467bdc8c3593fd4a6caa484fa52ecdf364f25dfd0b62298b2"
+    },
+    {
+      "family": 2,
+      "leafCount": 26384,
+      "lobeCount": 388,
+      "maxSourceRadialUnitDrift": 2.220446049250313e-16,
+      "maxPositionReconstructionMatureUnit": 0.0,
+      "maxOriginalBakedLightFormulaError": 2.220446049250313e-16,
+      "sourceNormalF32": "1538197a24d105957ae03038a29b5e1ad40096e015df8d6f6abb27d0e460c58c",
+      "sourceLobeCenterAxesF32": "4091fd3663766f68f4755758bbbba6983ae7c7e01c4f249cec32ded3d3fb3079",
+      "oldPaintIndependentTriples": "c3057d02b2783f40e01a7ee0c77ef3832a2076c60ac00362cdfb44c62576f0ab",
+      "proposedOct16": "03e084dfe3d8fbfbe9329c8cff8fb7dcd48328e5a7b2848ac78f25fac14911e4",
+      "rawMaxOct16Degrees": 0.0035821611487815725,
+      "actualF32XYZRadius": "2d8521e975101ab90bc554aea940b3968d3c74339b2f266ae3b3f2177b70a2a2",
+      "actualOriginalColors": "ff7c0472739d9ce40548c4de84555d6f23ad687ef0364ee07f0bf48b65a132f6"
+    },
+    {
+      "family": 3,
+      "leafCount": 26384,
+      "lobeCount": 388,
+      "maxSourceRadialUnitDrift": 2.220446049250313e-16,
+      "maxPositionReconstructionMatureUnit": 0.0,
+      "maxOriginalBakedLightFormulaError": 2.220446049250313e-16,
+      "sourceNormalF32": "8a9e4fa5fe00d6819fe593fb48e09b6e32a741a8548934569d2640d5588de9f3",
+      "sourceLobeCenterAxesF32": "e1bf85cd4f08f4387dd667c71060885214eb0494bd76763cd4d71a8c45b518cc",
+      "oldPaintIndependentTriples": "fcda5beb20e4047d0758c2079f6217013048c311fdcb77226ea91cc6b7000cca",
+      "proposedOct16": "57e686a47d5cbf3ce6390e3d02eaafd5fcc6feb791ab7b9fd78365f513ed2d6f",
+      "rawMaxOct16Degrees": 0.0035807147640822185,
+      "actualF32XYZRadius": "b79720b28ce24b9310287ac08aea1aa9154228c11e94aee4eb4ac64ae711a136",
+      "actualOriginalColors": "260406ba8376b9cf37250724d3e51a07916c3baf3ee364a4602dfe6f0759733c"
+    }
+  ],
+  "transformedSourceResults": [
+    [
+      {
+        "id": 1,
+        "family": 0,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.003590507486811324,
+        "maxSameSunCosineErrorOct16": 5.225905885825055e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 3.964483176466249e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 2,
+        "family": 0,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.0035728361460306466,
+        "maxSameSunCosineErrorOct16": 5.6326282754176615e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.043626935373856e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 3,
+        "family": 2,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.003659683979447917,
+        "maxSameSunCosineErrorOct16": 5.4950052147229034e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.5994818984734787e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 4,
+        "family": 3,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.003496077254917593,
+        "maxSameSunCosineErrorOct16": 5.67285718384436e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.521086213737924e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 5,
+        "family": 1,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.0035956122408974506,
+        "maxSameSunCosineErrorOct16": 5.190189275228185e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.2729703775279404e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 6,
+        "family": 0,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.0034684506835609826,
+        "maxSameSunCosineErrorOct16": 5.40830130783404e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.1150984347523845e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      }
+    ],
+    [
+      {
+        "id": 1,
+        "family": 1,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.003722780885963271,
+        "maxSameSunCosineErrorOct16": 5.4761271357617325e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 3.944883347761774e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.0035978904801953248,
+        "maxSameSunCosineErrorOct16": 4.678933121338158e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.1551400563333285e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      },
+      {
+        "id": 3,
+        "family": 1,
+        "actualUnitEncodedOct16WorstWorldDegrees": 0.003681608382366599,
+        "maxSameSunCosineErrorOct16": 5.303554028093793e-05,
+        "maxSameSunCosineErrorOriginalF32Dirs": 4.095595149133935e-08,
+        "sourceDirectionalResponseRangeOnly": [
+          0.93,
+          1.084
+        ],
+        "oct16Gate": false
+      }
+    ]
+  ],
+  "oldFoliageOpportunity": [
+    {
+      "name": "primary-120",
+      "d": 123.40407055928056,
+      "rows": [
+        {
+          "id": 1,
+          "family": 0,
+          "certainOldLeaves": 1011,
+          "possibleOldLeaves": 2189,
+          "largestCertain8": 597,
+          "wholeExtent": [
+            114,
+            54
+          ],
+          "legible": true,
+          "signedCertainMask": "166afcc671281146d28c7fcf507c39e03fc8b5cb6e8a48be1a8e02c4ecc7bc60"
+        },
+        {
+          "id": 2,
+          "family": 0,
+          "certainOldLeaves": 951,
+          "possibleOldLeaves": 2065,
+          "largestCertain8": 564,
+          "wholeExtent": [
+            110,
+            55
+          ],
+          "legible": true,
+          "signedCertainMask": "8062366ced2fede86acefc5107395a9729ccbe75d40da7f1464cef0bbdad81aa"
+        },
+        {
+          "id": 3,
+          "family": 2,
+          "certainOldLeaves": 779,
+          "possibleOldLeaves": 1241,
+          "largestCertain8": 518,
+          "wholeExtent": [
+            39,
+            53
+          ],
+          "legible": true,
+          "signedCertainMask": "c419adcd2d178016967af9435c499f8ae203eb341c8f1bc9523944532d17ae28"
+        },
+        {
+          "id": 4,
+          "family": 3,
+          "certainOldLeaves": 1005,
+          "possibleOldLeaves": 2086,
+          "largestCertain8": 808,
+          "wholeExtent": [
+            49,
+            88
+          ],
+          "legible": true,
+          "signedCertainMask": "81fb4bfd18c01062d808c056bc9b5349a7ef4229fec5e37e93c44e2dc96f5aab"
+        },
+        {
+          "id": 5,
+          "family": 1,
+          "certainOldLeaves": 700,
+          "possibleOldLeaves": 1471,
+          "largestCertain8": 498,
+          "wholeExtent": [
+            91,
+            58
+          ],
+          "legible": true,
+          "signedCertainMask": "7cb4aa3c31ade4e07fbdc0fefecdc640df3c5261c8926414d359e7aefb68b27a"
+        },
+        {
+          "id": 6,
+          "family": 0,
+          "certainOldLeaves": 371,
+          "possibleOldLeaves": 946,
+          "largestCertain8": 200,
+          "wholeExtent": [
+            74,
+            40
+          ],
+          "legible": true,
+          "signedCertainMask": "5b85ad5e90f43de47b54bb87e13c127c6ad7a1fcc9ddeda6e6dea37f3c940870"
+        }
+      ]
+    },
+    {
+      "name": "companion-120",
+      "d": 128.5949664092408,
+      "rows": [
+        {
+          "id": 1,
+          "family": 0,
+          "certainOldLeaves": 1263,
+          "possibleOldLeaves": 2629,
+          "largestCertain8": 731,
+          "wholeExtent": [
+            128,
+            60
+          ],
+          "legible": true,
+          "signedCertainMask": "80512cb0b82f15ccf5b47e43ef991b5a81b433f78b40fa2956a7262bad134011"
+        },
+        {
+          "id": 2,
+          "family": 0,
+          "certainOldLeaves": 1145,
+          "possibleOldLeaves": 2431,
+          "largestCertain8": 673,
+          "wholeExtent": [
+            120,
+            59
+          ],
+          "legible": true,
+          "signedCertainMask": "44d6ca5bac71692fc78413ba54ba0d286df3cbce78e18ec0bb818d9a43a59e92"
+        },
+        {
+          "id": 3,
+          "family": 2,
+          "certainOldLeaves": 1110,
+          "possibleOldLeaves": 1746,
+          "largestCertain8": 654,
+          "wholeExtent": [
+            44,
+            61
+          ],
+          "legible": true,
+          "signedCertainMask": "2d49a19240901cafd44d2229c6f9b21ed05cd4f5fc9d5b514e8e43d4d48b9334"
+        },
+        {
+          "id": 4,
+          "family": 3,
+          "certainOldLeaves": 1234,
+          "possibleOldLeaves": 2457,
+          "largestCertain8": 966,
+          "wholeExtent": [
+            55,
+            97
+          ],
+          "legible": true,
+          "signedCertainMask": "c10bd8bdd1c87449141302060cc9a16751d535ce51763b00e8185056e638c5bf"
+        },
+        {
+          "id": 5,
+          "family": 1,
+          "certainOldLeaves": 705,
+          "possibleOldLeaves": 1472,
+          "largestCertain8": 611,
+          "wholeExtent": [
+            91,
+            65
+          ],
+          "legible": true,
+          "signedCertainMask": "a2695224b5ebb08f51706a98d7a5f497107d7ea23d7241c05642e62ca7d19636"
+        },
+        {
+          "id": 6,
+          "family": 0,
+          "certainOldLeaves": 471,
+          "possibleOldLeaves": 1121,
+          "largestCertain8": 195,
+          "wholeExtent": [
+            82,
+            34
+          ],
+          "legible": true,
+          "signedCertainMask": "c72113c242d584989e8fe9ec4805a0f6c92263a0ee8b241f9f3af342531a5e9c"
+        }
+      ]
+    },
+    {
+      "name": "primary-240",
+      "d": 244.5449200083488,
+      "rows": [
+        {
+          "id": 1,
+          "family": 1,
+          "certainOldLeaves": 974,
+          "possibleOldLeaves": 1842,
+          "largestCertain8": 692,
+          "wholeExtent": [
+            95,
+            68
+          ],
+          "legible": true,
+          "signedCertainMask": "5765290d7456e2073b3d63a4576a34fdf9996d727c9ee824db7f66da67f9ec16"
+        },
+        {
+          "id": 2,
+          "family": 2,
+          "certainOldLeaves": 597,
+          "possibleOldLeaves": 1102,
+          "largestCertain8": 352,
+          "wholeExtent": [
+            46,
+            54
+          ],
+          "legible": true,
+          "signedCertainMask": "3ca0c5b6f40b1d533143dbaddc11902aaefa4185d704ed07f78a5cbed624988a"
+        },
+        {
+          "id": 3,
+          "family": 1,
+          "certainOldLeaves": 515,
+          "possibleOldLeaves": 1131,
+          "largestCertain8": 371,
+          "wholeExtent": [
+            75,
+            52
+          ],
+          "legible": true,
+          "signedCertainMask": "8f30cb547f2a73a73e5a8ba2704eb2e163c9e7035d00b67639e7fdfd67c1c170"
+        }
+      ]
+    },
+    {
+      "name": "companion-240",
+      "d": 249.73759982343333,
+      "rows": [
+        {
+          "id": 1,
+          "family": 1,
+          "certainOldLeaves": 1167,
+          "possibleOldLeaves": 2174,
+          "largestCertain8": 827,
+          "wholeExtent": [
+            104,
+            76
+          ],
+          "legible": true,
+          "signedCertainMask": "a73600550cc0dc0a84778c1a1ddf820daa142ececeab833d06b4c44cf9b301f0"
+        },
+        {
+          "id": 2,
+          "family": 2,
+          "certainOldLeaves": 785,
+          "possibleOldLeaves": 1611,
+          "largestCertain8": 429,
+          "wholeExtent": [
+            56,
+            83
+          ],
+          "legible": true,
+          "signedCertainMask": "0db124a434251dc0866bf16459ea8e846ffe14399817b97c775c3d9c30761993"
+        },
+        {
+          "id": 3,
+          "family": 1,
+          "certainOldLeaves": 645,
+          "possibleOldLeaves": 1332,
+          "largestCertain8": 459,
+          "wholeExtent": [
+            84,
+            58
+          ],
+          "legible": true,
+          "signedCertainMask": "14b0bef36dac191abcebf2a1bf0a19e18fb4a9408782827317f25a3724e80e13"
+        }
+      ]
+    }
+  ],
+  "fixedGroups": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "persistence": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "originalFoliageAreaPass": true,
+  "oct16WorkingRepresentationPass": false,
+  "newArtworkJudged": false
+}

@@ -1,0 +1,45 @@
+{
+  "docs": {
+    "INPUTS.json": "7dd51f634c8542af4db7c2cbb391bd9db0a6877770304e12370b7e70f7f7f964",
+    "SOURCE-PRESET.md": "fee2b0b1fdaf739b533a5318fdfa955812a4d2fe99173a94f114cc13343a884c",
+    "SOURCE-PRELOCK.sha256": "ce435ac14172c9da5b415a7b5c4fc3da79d2c3a69c0a8e80c371b0e8a9dc4cc0",
+    "SOURCE-AND-OLD-FOLIAGE.json": "cba87a0db5490dea513ea90488e87c772b5c635208e2e61be21be0e0afe701d2",
+    "literal-f32/PRESET.md": "ff3daa83fd4f514526ea651d4f427b3805b1e157bed7507299f69b6c2f67043c",
+    "literal-f32/PRELOCK.sha256": "b0edf3f2c1c192ef90db91929baf4ca7037441ce0872a4873aeb00f935cb0741",
+    "literal-f32/PRECISION-RESULT.json": "8afc5c266666eabae98851a1bd82112e7f6796be7394ab1dc4fa672efff6df35",
+    "literal-f32/IMPLEMENTATION.sha256": "6e7cdbf6915edd80e0d3c808342604d64341d213bdf4fa8cb541d1a331b6e9b3",
+    "contract/CPU-UPLOAD.json": "7faf6ebc962344f9d50d500d033e14c43a0a0e7de35624c9a02552ec7b729ce9"
+  },
+  "tools": {
+    "source-features.py": "b163f02a74a77e8ff57717d93479a354c4a1d38b3af35366bf40e65595ed5eda",
+    "literal-f32/precision.py": "de981624a7324094d5f2dfcd12fb09e0986d018bc3002f12971244227dc4c39a",
+    "literal-f32/role-address.ts": "906c6b51efe689978fb5fb51ea98db182f830013e34d7cc7cde51594b447c2e6",
+    "literal-f32/scope.test.mjs": "b70b3d8ca37f89a579d962a03ef295bcfa90723c9b84823d6dcc809d895fb48f",
+    "contract/data-textures.mts": "885160553938e7924427475f41b72c544adeb13fc05abff6674b7edfe04255e8",
+    "contract/audit-upload.mjs": "636e6cc55e747e3a0cc1adaaa3310778ff00e5340c28e9823534ef7232a20237",
+    "contract/no-raster-probe.mts": "78085e9d10f9086b08e187b8c12b5fca1ecfa9376bf55c0f3a10b60c051264da"
+  },
+  "source": {
+    "docs/qa/kings-woodland-source-material/ORIGINAL-STOCK-INPUTS.json": "13fbd9cd170356a76ed313f090aaa20d40cf4ed19d66d3c0cc8b59f03371ccf0",
+    "docs/qa/kings-woodland-source-material/CANONICAL-SOURCE-RESULT.json": "fcb6e7f7cf28c8fbb5acd4e33a64a3ba2480309f28b94fa6a3650908f113ad54",
+    "docs/qa/kings-woodland-source-material/SOURCE-PRELOCK.sha256": "628ab501ea4540b2a5c8c602117bd0db9dac889fce0df702a5c41133b4c2bede",
+    "docs/qa/kings-woodland-source-material/SOURCE-SEMANTICS-AND-PLACEMENT.json": "16a8d3ce2d41fb7918132e7d1b58150e8953acfa7179c27a031f7d6d486c55b6",
+    "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL-RESULT.json": "e4d40f34830d26d91597d57004719604fb12654e5f95f7949c04a1d10fdbe9d2",
+    "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL.sha256": "bc6d030e47eeba0e47a5a729da38448af9dec845d7eb463aa3f1f46fb03e340a",
+    "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL-PRELOCK.md": "8a7c13d442f562d6c5b7ff32496bb9609a37f949d8b967cef1a79c27eb75137e",
+    "tools/qa/kings-woodland-source-material/geometry-and-classes.py": "a19f012abca77a89ee7b9ab4aa00ba5499002925f45596795f1e3baf8c88d5a9",
+    "tools/qa/kings-woodland-source-material/old-material-qualification.py": "4e76cc2139de3a264b2ac00f42ab8a8ef2c593bf000d4a84ccfb7ebc35e269dc"
+  },
+  "prior": {
+    "ORIGINAL-STOCK-INPUTS.json": "docs/qa/kings-woodland-source-material/ORIGINAL-STOCK-INPUTS.json",
+    "CANONICAL-SOURCE-RESULT.json": "docs/qa/kings-woodland-source-material/CANONICAL-SOURCE-RESULT.json",
+    "SOURCE-PRELOCK.sha256": "docs/qa/kings-woodland-source-material/SOURCE-PRELOCK.sha256",
+    "SOURCE-SEMANTICS-AND-PLACEMENT.json": "docs/qa/kings-woodland-source-material/SOURCE-SEMANTICS-AND-PLACEMENT.json",
+    "OLD-NATIVE-MATERIAL-RESULT.json": "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL-RESULT.json",
+    "OLD-NATIVE-MATERIAL.sha256": "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL.sha256",
+    "OLD-NATIVE-MATERIAL-PRELOCK.md": "docs/qa/kings-woodland-source-material/OLD-NATIVE-MATERIAL-PRELOCK.md",
+    "geometry-and-classes.py": "tools/qa/kings-woodland-source-material/geometry-and-classes.py",
+    "old-material-qualification.py": "tools/qa/kings-woodland-source-material/old-material-qualification.py"
+  },
+  "reconstructedTable": "054df23fe6ec7cc058a9166ffa4201c436807f60186dbf60da5c287741074f00"
+}

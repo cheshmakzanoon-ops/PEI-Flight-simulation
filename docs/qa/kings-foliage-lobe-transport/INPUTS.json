@@ -1,0 +1,200 @@
+{
+  "scope": "Kings foliage lobe lighting: new CPU source feasibility only. No new optical render, branch replacement or window reselect. This reuses prior observations, not a new blind survey.",
+  "sourceInputsSHA256": "13fbd9cd170356a76ed313f090aaa20d40cf4ed19d66d3c0cc8b59f03371ccf0",
+  "woodNegativeSHA256": "e4d40f34830d26d91597d57004719604fb12654e5f95f7949c04a1d10fdbe9d2",
+  "oldClassMethod": "4e76cc2139de3a264b2ac00f42ab8a8ef2c593bf000d4a84ccfb7ebc35e269dc",
+  "sourceSemantics": "16a8d3ce2d41fb7918132e7d1b58150e8953acfa7179c27a031f7d6d486c55b6",
+  "oldArchive": "d7fb1796d82404dfca5536f8305aa96392f8018e1bd41591d8a27c11c6d3e8b3",
+  "woodHoldArchive": "a67b6fa0792cd4ed39ff9286a79dba840aaa550a392b00bf7b623bc238d65280",
+  "receivedOld": {
+    "optical-flight.json": "6b487cbdf8864c8115846cdf5df80812c6084196bfc33b9630ad6729ec350243",
+    "native-meta.json": "4da3411cbfafc43b0fcf52bac0f4026e26e67f01e86ae045162beb89a88f5b69",
+    "signed-endpoints.npz": "e7ac48407f3e6c4bccd66abce0bd8c3e4c4fccd1d65b77390c6c71e4a8b580af",
+    "COMMON-STOCK-SELECTION.json": "6123e39a9f1ad01613564930e219ff92656ddb0b750f7e8600651d41181d4e47"
+  },
+  "source": {
+    "tools/art/build_canopy.py": "e79128a34a68ae378712589e2fb6a2472288edad35c9f9edd0b83f57b5eb5885",
+    "public/art/canopy.webp": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+    "src/render/vegetation.ts": "7204270d7dc5cdb2827f550a6d314274ac2370b8492d2fb8479ec94e40917b23",
+    "src/render/stock-crown-program.ts": "8b4a7c4a6c5e3818c8bc36931d444b158b4e209233c6ca847e9138a6886dce39",
+    "src/render/crown-leaf-finish.ts": "6d8f7bd588713aae9000d8a6a6676773219179cf8b7a217523fbff594168aa95",
+    "src/render/woodland-volume.ts": "2f602dadcb0313c664f8b261fb196f05486acfb52f7d8a61aa0917564dcdf6ca",
+    "src/render/opaque-coverage-alpha.ts": "808024ef0e8b88da21569552924936c29c7e74a818780e24d863c19e198504b1",
+    "src/sim/tree-layout.ts": "fb13ce88f8e4d7e5c55cd0aa667df77c7961d4f07c0418614fb84af2dfd6c225",
+    "src/sim/forest-stream.ts": "00a2425fb3a502114f00f269f837e1972fef73afdcc8725b663f6b22beef94f3"
+  },
+  "families": [
+    [
+      267,
+      false
+    ],
+    [
+      902,
+      false
+    ],
+    [
+      351,
+      true
+    ],
+    [
+      444,
+      true
+    ]
+  ],
+  "roots": [
+    [
+      {
+        "id": 1,
+        "words": [
+          1201317981,
+          1108831973,
+          1175683610,
+          1092990419,
+          1092584335,
+          0,
+          1064364644
+        ],
+        "originalHeightMap": "28-12",
+        "shapeFamily": 0,
+        "H": 10.356890678405762,
+        "W": 9.969618797302246
+      },
+      {
+        "id": 2,
+        "words": [
+          1201317970,
+          1108832440,
+          1175693995,
+          1094568397,
+          1094299061,
+          0,
+          1062206618
+        ],
+        "originalHeightMap": "28-12",
+        "shapeFamily": 0,
+        "H": 11.861767768859863,
+        "W": 11.60490894317627
+      },
+      {
+        "id": 3,
+        "words": [
+          1201327170,
+          1109174863,
+          1175698266,
+          1091112212,
+          1090188037,
+          1073741824,
+          1067031957
+        ],
+        "originalHeightMap": "29-12",
+        "shapeFamily": 2,
+        "H": 8.565692901611328,
+        "W": 7.842165470123291
+      },
+      {
+        "id": 4,
+        "words": [
+          1201323307,
+          1109023594,
+          1175700158,
+          1091329682,
+          1092468389,
+          1077936128,
+          1064005867
+        ],
+        "originalHeightMap": "29-12",
+        "shapeFamily": 3,
+        "H": 8.773088455200195,
+        "W": 9.859044075012207
+      },
+      {
+        "id": 5,
+        "words": [
+          1201327787,
+          1109244267,
+          1175709030,
+          1090122340,
+          1090419147,
+          1065353216,
+          1062033354
+        ],
+        "originalHeightMap": "29-12",
+        "shapeFamily": 1,
+        "H": 7.81083869934082,
+        "W": 7.952367305755615
+      },
+      {
+        "id": 6,
+        "words": [
+          1201320994,
+          1108922658,
+          1175694795,
+          1089694900,
+          1091133076,
+          0,
+          1064228826
+        ],
+        "originalHeightMap": "28-12",
+        "shapeFamily": 0,
+        "H": 7.607019424438477,
+        "W": 8.585590362548828
+      }
+    ],
+    [
+      {
+        "id": 1,
+        "words": [
+          1201321346,
+          1109089321,
+          1175817976,
+          1092324559,
+          1091161084,
+          1065353216,
+          1064334182
+        ],
+        "originalHeightMap": "29-13",
+        "shapeFamily": 1,
+        "H": 9.721877098083496,
+        "W": 8.612300872802734
+      },
+      {
+        "id": 2,
+        "words": [
+          1201322898,
+          1109089321,
+          1175823438,
+          1090257078,
+          1089809802,
+          1073741824,
+          1062043264
+        ],
+        "originalHeightMap": "29-13",
+        "shapeFamily": 2,
+        "H": 7.875086784362793,
+        "W": 7.661808967590332
+      },
+      {
+        "id": 3,
+        "words": [
+          1201323448,
+          1109089321,
+          1175828195,
+          1089375220,
+          1088279769,
+          1065353216,
+          1067067548
+        ],
+        "originalHeightMap": "29-13",
+        "shapeFamily": 1,
+        "H": 7.454584121704102,
+        "W": 6.93223237991333
+      }
+    ]
+  ],
+  "fixedStdSunSource": {
+    "world": "src/render/world.ts",
+    "sha256": "69ce30e6c3a9f409f776ff0a8c96b6762e4dfc8cc92f82efc89b54aabb6a2243",
+    "property": "readonly sun=new THREE.Vector3(-.60,.74,-.31).normalize();",
+    "note": "source fixed reference; future native must witness the real original borrowed uniform/upload"
+  }
+}

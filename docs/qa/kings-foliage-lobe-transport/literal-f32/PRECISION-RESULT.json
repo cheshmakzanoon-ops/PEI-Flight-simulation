@@ -1,0 +1,142 @@
+{
+  "scope": "Pure CPU typed lease/representation only, no actual GL allocation, new game optics or memory/performance benchmark. Prior oct16 refused. Canonical source normal is a synthetic lobe direction, not a leaf blade measurement.",
+  "prelock": "b0edf3f2c1c192ef90db91929baf4ca7037441ce0872a4873aeb00f935cb0741",
+  "originalFoliageSource": "cba87a0db5490dea513ea90488e87c772b5c635208e2e61be21be0e0afe701d2",
+  "format": "RGBA32F read-only DataTexture (xyz original radial, a exact lobe ID), nearest texelFetch; R32UI separate chart integer ID only",
+  "size": [
+    256,
+    271
+  ],
+  "valid": 69148,
+  "paddedEntries": 228,
+  "bytes": 1110016,
+  "tableSHA256": "054df23fe6ec7cc058a9166ffa4201c436807f60186dbf60da5c287741074f00",
+  "families": [
+    {
+      "id": 0,
+      "lobes": 37,
+      "leafCount": 8190,
+      "localSourceF32": "7ee9f91aff95451d1d1052456a669f2d5ab8957ddea644cdf532396130d2ed45",
+      "materialNoChange": "386ccaef3d3e6e37a1beb6b9f47007c7eeab12bb876a66ed2f8536d6723a6cdd",
+      "literalLobeID_U16": "9b854dd918349e58900d8810b7b9571efbc72407d0d2f005efb13c195633f982",
+      "sourceTexelByFamily": "a41cc633b847b5d95c5314db6638f6b3449dee0bb9b3c577a44eb233418f6d73"
+    },
+    {
+      "id": 1,
+      "lobes": 37,
+      "leafCount": 8190,
+      "localSourceF32": "309f1ef64d89416fc51b4a84f1b19ac3c521a80c2a2efc032e5520a67a39d1f9",
+      "materialNoChange": "542aad87dba6f07467bdc8c3593fd4a6caa484fa52ecdf364f25dfd0b62298b2",
+      "literalLobeID_U16": "9b854dd918349e58900d8810b7b9571efbc72407d0d2f005efb13c195633f982",
+      "sourceTexelByFamily": "954a2a76153ed7766ca536264ab3270ee857fd6a7322a63975812dc3534b6c27"
+    },
+    {
+      "id": 2,
+      "lobes": 388,
+      "leafCount": 26384,
+      "localSourceF32": "1538197a24d105957ae03038a29b5e1ad40096e015df8d6f6abb27d0e460c58c",
+      "materialNoChange": "ff7c0472739d9ce40548c4de84555d6f23ad687ef0364ee07f0bf48b65a132f6",
+      "literalLobeID_U16": "540c0bff9a44d8bd6dfb75080efde85676d37450585859f9ff227c74c87a6f76",
+      "sourceTexelByFamily": "02f9ab5335f6909bc0f2394d3551f49deaa5b561d0001912b03f0b46c429c651"
+    },
+    {
+      "id": 3,
+      "lobes": 388,
+      "leafCount": 26384,
+      "localSourceF32": "8a9e4fa5fe00d6819fe593fb48e09b6e32a741a8548934569d2640d5588de9f3",
+      "materialNoChange": "260406ba8376b9cf37250724d3e51a07916c3baf3ee364a4602dfe6f0759733c",
+      "literalLobeID_U16": "540c0bff9a44d8bd6dfb75080efde85676d37450585859f9ff227c74c87a6f76",
+      "sourceTexelByFamily": "0f3653f15860aaba74aeb4a933435b62713bc1afa5fbcfa5ba1c8bfd1b9db4e0"
+    }
+  ],
+  "realRoots": [
+    [
+      {
+        "id": 1,
+        "family": 0,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.9219454072683106e-07,
+        "maxWorldAngleDegrees": 6.299583916828868e-06,
+        "pass": true
+      },
+      {
+        "id": 2,
+        "family": 0,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.8867566131675062e-07,
+        "maxWorldAngleDegrees": 6.659577428208047e-06,
+        "pass": true
+      },
+      {
+        "id": 3,
+        "family": 2,
+        "everySourceAndLobeBitExact": true,
+        "tested": 26384,
+        "maxSunCosineError": 1.8555305414391654e-07,
+        "maxWorldAngleDegrees": 7.080073070990262e-06,
+        "pass": true
+      },
+      {
+        "id": 4,
+        "family": 3,
+        "everySourceAndLobeBitExact": true,
+        "tested": 26384,
+        "maxSunCosineError": 2.056956022178369e-07,
+        "maxWorldAngleDegrees": 8.482981857870335e-06,
+        "pass": true
+      },
+      {
+        "id": 5,
+        "family": 1,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.8242747501506784e-07,
+        "maxWorldAngleDegrees": 6.45079043232606e-06,
+        "pass": true
+      },
+      {
+        "id": 6,
+        "family": 0,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.677234073849121e-07,
+        "maxWorldAngleDegrees": 6.331280642697842e-06,
+        "pass": true
+      }
+    ],
+    [
+      {
+        "id": 1,
+        "family": 1,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.6016066761714853e-07,
+        "maxWorldAngleDegrees": 7.179826656101175e-06,
+        "pass": true
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "everySourceAndLobeBitExact": true,
+        "tested": 26384,
+        "maxSunCosineError": 1.936656899292899e-07,
+        "maxWorldAngleDegrees": 7.170637050694498e-06,
+        "pass": true
+      },
+      {
+        "id": 3,
+        "family": 1,
+        "everySourceAndLobeBitExact": true,
+        "tested": 8190,
+        "maxSunCosineError": 1.864563100584249e-07,
+        "maxWorldAngleDegrees": 6.951776789828212e-06,
+        "pass": true
+      }
+    ]
+  ],
+  "zeroNeutralWrongOrUnqualified": true,
+  "oppositeSunNonRenderedAnalyticSanity": true,
+  "pass": true
+}

@@ -92,6 +92,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [Kings low woodland flight](qa/kings-woodland-old-roles/): registered original crowns from four in-flight views, with no new tree material.
 - [Kings woodland ground seam](qa/kings-ground-attribute/): an in-flight original texture and ground comparison; no repair was authorized.
 - [Kings woodland source material](qa/kings-woodland-source-material/): original atlas regeneration and the held branch-replacement feasibility test.
+- [Kings foliage direction transport](qa/kings-foliage-lobe-transport/): exact original leaf directions verified through CPU upload preparation; no new tree rendering.
 - [Regional roof screening](qa/regional-roof-screen/): three-county stock atlas and real Chase evidence; original roofs stay when visibility or independent accuracy gates fail.
 - [Seacow stock window filter](qa/seacow-stock-openings/): detached native material comparison; no change to Standard.
 - [Access PEI O’Leary membrane tone](qa/oleary-access-roof-tone.md): one signed roof color review and ordinary departure proof.
