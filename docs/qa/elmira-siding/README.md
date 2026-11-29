@@ -14,3 +14,5 @@ Both views came from one genuine Begin flight input, about 66.5 m apart with neu
 The [Canadian Register’s 2004 photographs](https://www.historicplaces.ca/en/rep-reg/image-image.aspx?id=4604) and the [provincial anniversary publication](https://www.princeedwardisland.ca/en/news/elmira-railway-museums-50th-anniversary-celebration) document painted timber, shadowed openings and deep support brackets. They are appearance references only; no photograph is included. No plank spacing, shading, overhang, ground contact or site geometry changed for these original frames.
 
 [Native observation](stock-live.json) · [Independent replay](stock-independent.json) · [How to reproduce](../../../tools/qa/elmira-siding/README.md)
+
+The first [detached siding trial](paint-hold.md) stayed out of Standard after the early view missed its required visible area.

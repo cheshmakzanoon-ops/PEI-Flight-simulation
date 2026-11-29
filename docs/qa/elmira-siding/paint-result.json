@@ -1,0 +1,69 @@
+{
+  "scope": "Elmira matched detached optics on the exact three original trackward wall triangles. Original geometry, measured roof and flight unchanged.",
+  "frames": [
+    {
+      "pos": {
+        "time": 0.18888888888888883,
+        "x": 87200.58867029233,
+        "y": 88.77342934257834,
+        "z": 6562.680496178219,
+        "status": "flying"
+      },
+      "pure": 498,
+      "mixed": 43,
+      "envelope": 706,
+      "exterior": 0,
+      "alphaPreserved": true,
+      "offAndRestore": true,
+      "markerSigns": true,
+      "paint": {
+        "nativeEligibleAny": 155,
+        "nativeEligiblePure": 147,
+        "strongOwned": 145,
+        "changed": 155,
+        "changedOutsidePaint": 0,
+        "changedOutsideExactFaceSupport": 0,
+        "eligibleOutsideTrack": 0,
+        "eligibleOutsideProjection": 0,
+        "fullTrackWithoutPaint": 351,
+        "alphaEveryPass": true,
+        "emptyOffIsStock": true,
+        "markerSigns": true
+      },
+      "pass": false
+    },
+    {
+      "pos": {
+        "time": 1.411111111111108,
+        "x": 87176.04373891593,
+        "y": 89.1260300111773,
+        "z": 6620.7250707826925,
+        "status": "flying"
+      },
+      "pure": 969,
+      "mixed": 60,
+      "envelope": 1325,
+      "exterior": 0,
+      "alphaPreserved": true,
+      "offAndRestore": true,
+      "markerSigns": true,
+      "paint": {
+        "nativeEligibleAny": 364,
+        "nativeEligiblePure": 344,
+        "strongOwned": 338,
+        "changed": 364,
+        "changedOutsidePaint": 0,
+        "changedOutsideExactFaceSupport": 0,
+        "eligibleOutsideTrack": 0,
+        "eligibleOutsideProjection": 0,
+        "fullTrackWithoutPaint": 624,
+        "alphaEveryPass": true,
+        "emptyOffIsStock": true,
+        "markerSigns": true
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "passed": false
+}
