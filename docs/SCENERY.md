@@ -50,7 +50,7 @@ The [Cape Egmont lighthouse studio](qa/cape-egmont-detached.md) is a separate Pr
 
 **Tracadie Bay · marsh pass** starts over one of [three mapped coastal marsh patches](qa/coastal-marsh.md). Get close to see wind-laid grasses; the patch layer is also available at Cascumpec and Morell in Standard.
 
-**Cape Tryon · cliff pass** starts offshore in Queens County. It passes the [repaired headland shoreline](qa/cape-tryon-coast.md), while keeping the original tower and flight surfaces. Standard includes the [original sandstone finish](qa/cape-tryon-stone.md) on the same signed coastal surfaces; choose **Turn off Cape Tryon sandstone** or use `stockCapeTryonRock` to compare. A separate [opt-in cliff-seat preview](qa/cape-tryon-sky-seat.md) reduces specified north, grazing and east openings without changing Standard or the flight surfaces.
+**Cape Tryon · cliff pass** starts offshore in Queens County. It passes the [repaired headland shoreline](qa/cape-tryon-coast.md), while keeping the original tower and flight surfaces. Standard includes the [original sandstone finish](qa/cape-tryon-stone.md) on the same signed coastal surfaces; choose **Turn off Cape Tryon sandstone** or use `stockCapeTryonRock` to compare. The [cliff-gap repair](qa/cape-tryon-sky-seat-standard.md) also reduces bright false-sky seams in ordinary Cape Tryon Chase flight. Use `stockCapeTryonSkySeat` to compare. It does not move the coast, alter collisions or replace the existing optional water study.
 
 Three additional [close-flight field-image joins](qa/inland-close-field-joins.md) remove straight raster tile lines without changing the landform, field boundaries or flight model.
 

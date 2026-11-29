@@ -1,0 +1,269 @@
+{
+  "scope": "Unmodified compiled product and opted shader refusal. No instruments modified camera or simulation state; a real Begin initiates the route. Optical comparisons are separate.",
+  "cases": {
+    "standard": {
+      "dispatch": "pending",
+      "frames": [
+        {
+          "m": 35,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.08788902531415,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23188.694739966235,
+          "z": -4305.514585722918
+        },
+        {
+          "m": 95,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.48008132771122,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23215.751044569788,
+          "z": -4254.565796484814
+        },
+        {
+          "m": 160,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 82.9444489371416,
+          "calls": 187,
+          "triangles": 275137,
+          "x": -23246.29580717957,
+          "z": -4197.048913462659
+        },
+        {
+          "m": 230,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 83.45810540517463,
+          "calls": 187,
+          "triangles": 275137,
+          "x": -23280.331480880785,
+          "z": -4132.959687788254
+        },
+        {
+          "m": 320,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 84.07763912270596,
+          "calls": 187,
+          "triangles": 276177,
+          "x": -23321.345623852674,
+          "z": -4055.731584223593
+        },
+        {
+          "m": 430,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 84.85610921932295,
+          "calls": 187,
+          "triangles": 276873,
+          "x": -23372.560995842894,
+          "z": -3959.297166273956
+        }
+      ],
+      "sourceSubmits": [
+        1,
+        0
+      ],
+      "errors": [],
+      "outsideChase": {
+        "camera": "Cockpit",
+        "state": "pending"
+      }
+    },
+    "standard-veto": {
+      "dispatch": null,
+      "frames": [
+        {
+          "m": 35,
+          "site": "cape-tryon-coast",
+          "state": null,
+          "rock": "live",
+          "altitude": 82.08788902531415,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23188.694739966235,
+          "z": -4305.514585722918
+        },
+        {
+          "m": 95,
+          "site": "cape-tryon-coast",
+          "state": null,
+          "rock": "live",
+          "altitude": 82.50863161246937,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23217.62641642168,
+          "z": -4251.0343763126875
+        },
+        {
+          "m": 160,
+          "site": "cape-tryon-coast",
+          "state": null,
+          "rock": "live",
+          "altitude": 82.96066883928503,
+          "calls": 186,
+          "triangles": 275074,
+          "x": -23247.367671744116,
+          "z": -4195.030571954277
+        },
+        {
+          "m": 230,
+          "site": "cape-tryon-coast",
+          "state": null,
+          "rock": "live",
+          "altitude": 83.4338586765817,
+          "calls": 186,
+          "triangles": 275074,
+          "x": -23278.72331326592,
+          "z": -4135.987842239911
+        }
+      ],
+      "sourceSubmits": [
+        0,
+        0
+      ],
+      "errors": []
+    },
+    "decline": {
+      "dispatch": "pending",
+      "frames": [
+        {
+          "m": 35,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.11912344834569,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23191.105482254607,
+          "z": -4300.974967942065
+        },
+        {
+          "m": 95,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.54536843713616,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23220.037643233514,
+          "z": -4246.493919312579
+        },
+        {
+          "m": 160,
+          "site": "cape-tryon-coast",
+          "state": "stock-shader",
+          "rock": "live",
+          "altitude": 82.98904229173384,
+          "calls": 186,
+          "triangles": 275110,
+          "x": -23249.243454377767,
+          "z": -4191.498440287276
+        },
+        {
+          "m": 230,
+          "site": "cape-tryon-coast",
+          "state": "stock-shader",
+          "rock": "live",
+          "altitude": 83.49852048721787,
+          "calls": 186,
+          "triangles": 275110,
+          "x": -23283.011799880966,
+          "z": -4127.9126950400805
+        }
+      ],
+      "sourceSubmits": [
+        1,
+        1
+      ],
+      "errors": []
+    },
+    "active": {
+      "dispatch": "pending",
+      "frames": [
+        {
+          "m": 35,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.08788902531415,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23188.694739966235,
+          "z": -4305.514585722918
+        },
+        {
+          "m": 95,
+          "site": "cape-tryon-coast",
+          "state": "pending",
+          "rock": "live",
+          "altitude": 82.48415820591588,
+          "calls": 186,
+          "triangles": 255678,
+          "x": -23216.018953405342,
+          "z": -4254.061310363897
+        },
+        {
+          "m": 160,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 82.96066883928503,
+          "calls": 187,
+          "triangles": 275141,
+          "x": -23247.367671744116,
+          "z": -4195.030571954277
+        },
+        {
+          "m": 230,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 83.44598185630194,
+          "calls": 187,
+          "triangles": 275141,
+          "x": -23279.527394838762,
+          "z": -4134.473768884503
+        },
+        {
+          "m": 320,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 84.10606326147403,
+          "calls": 187,
+          "triangles": 276173,
+          "x": -23323.222349065134,
+          "z": -4052.197819962213
+        },
+        {
+          "m": 430,
+          "site": "cape-tryon-coast",
+          "state": "mounted",
+          "rock": "live",
+          "altitude": 84.8847523493399,
+          "calls": 187,
+          "triangles": 276861,
+          "x": -23374.438285017637,
+          "z": -3955.762425201238
+        }
+      ],
+      "sourceSubmits": [
+        1,
+        0
+      ],
+      "errors": []
+    }
+  }
+}

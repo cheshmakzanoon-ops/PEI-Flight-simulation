@@ -5,8 +5,9 @@ For the narrower, now-qualified Standard Chase flight setting, see the [ordinary
 This is an **opt-in visual repair** for documented north, grazing, and east coastal
 views. Open the web build with
 `?departure=cape-tryon-coast&capeTryonSkySeatReview` and begin flight.
-Without that flag, the existing Standard view is unchanged. The sandstone
-and sea remain separate, and the optional water study takes precedence.
+An unflagged Standard Cape Tryon flight may run the narrower Chase repair
+linked above; `stockCapeTryonSkySeat` leaves it off. The sandstone and sea
+remain separate, and the optional water study takes precedence.
 The aircraft, collisions, underlying terrain, shoreline mask and flight
 model are unchanged.
 
