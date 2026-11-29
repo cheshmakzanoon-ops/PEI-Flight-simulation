@@ -20,6 +20,8 @@ The archived normal-control 1080×700 Chase frames are from the private V16b Lig
 | 404.445 m | 3,455 | 3,455 | Roof at [836,660]–[1006,699], cut off by the bottom; not second façade proof |
 | 612.958 m | 0 | 0 | Entire original footprint out; both source stock and new art untouched |
 
+A separate [located roof survey reference](../../geodata/north-cape-visitor-roof/README.md) now contains eight source-line-tested interior slope regions. It does not establish the complete roof, eaves, wall geometry or a game-coordinate vertical offset.
+
 First flight-facing work should seek a second **unobscured natural stock** aperture before that lower-edge clip, then independently authenticate exact old spans (and nearby lighthouse/road/site peers) with normal depth and 4× role markers. Full building replacement is on HOLD: first resolve an exact fascia/rim/seating and a pose-independent return, then retain the true original outline and contact against the signed original scenery. A camera framing success or this detached art is not an excuse to remove old roof/returns.
 
 ## Original art and reproduction
