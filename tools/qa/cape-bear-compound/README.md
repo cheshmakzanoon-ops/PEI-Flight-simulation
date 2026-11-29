@@ -31,3 +31,15 @@ PEI_CHROME=/path/to/chromium python "$WORK/qa/capture.py" "$WORK" 4730 --base-lo
 ```
 
 It uses loopback, never requests external imagery, and writes reports and frames to `$WORK/evidence` and `$WORK/evidence-base`. Add `--all-frames` to retain all intermediate marker PNGs. The recorded run used PEI Flight Sim commit `f74b1af`. Later changes to the protected owners may require a new reference rather than automatically passing.
+
+## Independent flight-contact probe
+
+The [separate contact fixture](recorded-contact.json) exercises the actual compiled game's `World.surface` interface without retaining any changes to the active flight. It reads the signed archived ground and independent apron weights, checks the two exact engine registrations, and subtracts a Float32-matched original child rather than leaving a rounding step along the edge. **264** carrier-edge queries and **153** stock wet queries return the original heights exactly. A 180-step neutral test gives identical stock and trial flight states. A deliberately below-surface copy of the aircraft, not the actual user plane, switches from flying to contact under the candidate and returns exactly to the old result after restoration.
+
+The method is restored synchronously before the next ordinary frame. This test does not install the ground on the map, approve streamed handoff, or certify airport or emergency flight use.
+
+```sh
+CONTACT=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$CONTACT" --contact-probe
+PEI_CHROME=/path/to/chromium python "$CONTACT/qa/capture_contact.py" "$CONTACT" 4731
+```

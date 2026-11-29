@@ -1,0 +1,55 @@
+ const readQAContact=fetch(root+'cape-contact-master.bin').then(r=>r.arrayBuffer()).then(async input=>{
+  const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',input)),x=>x.toString(16).padStart(2,'0')).join('');
+  if(input.byteLength!==723||sum!=='c1b4cfadcb2c88c364c3726562c2627f0e903794a4b9747aba2a040b1c72a086')throw Error('bad private contact stamp');
+  return input;
+ });
+ (window as any).__qaCapeContact=async()=>{
+  const mask=await readQAContact;
+  if(!assets||ui.mode!=='flight'||f.status!=='flying'||!Reflect.get(world,'byId').get('25-20')?.fine||
+      Object.prototype.hasOwnProperty.call(world,'surface'))throw Error('private contact fixture not available');
+  const field=new QAContact(terrain,assets.grade,mask,(x,z)=>terrain.atlasElevation(x,z));
+  const stock=world.surface,stockSample=(x:number,z:number)=>stock.call(world,x,z);
+  const undo=()=>{if(!Reflect.deleteProperty(world,'surface')||world.surface!==stock)throw Error('not original contact pointer');};
+  const next=(x:number,z:number)=>{
+   const a=stockSample(x,z),h=field.height(x,z,a.height,a.land,a.runway);
+   return Object.is(a.height,h)?a:{...a,height:h};
+  };
+  const point={x:56969.05147606667,z:55172.691860650775};
+  const [{x0,x1,z0,z1}]=[field.grid];
+  let checkedWet=0,checkedEdges=0,maxWet=0,maxEdge=0,minLandDistance=Infinity;
+  for(let i=0;i<=65;i++){
+   const a=i/65,edges=[[x0+(x1-x0)*a,z0],[x0+(x1-x0)*a,z1],[x0,z0+(z1-z0)*a],[x1,z0+(z1-z0)*a]];
+   for(const [x,z]of edges){const q=stockSample(x,z),r=next(x,z);if(q.land!==r.land||q.runway!==r.runway)throw Error('stock classifications changed');
+    maxEdge=Math.max(maxEdge,Math.abs(q.height-r.height));checkedEdges++;}
+  }
+  for(let i=0;i<=26;i++)for(let j=0;j<=26;j++){
+   const x=x0+(x1-x0)*i/26,z=z0+(z1-z0)*j/26,q=stockSample(x,z),r=next(x,z);
+   if(!q.land){maxWet=Math.max(maxWet,Math.abs(q.height-r.height));checkedWet++;}
+   if(q.height!==r.height)minLandDistance=Math.min(minLandDistance,cover.distance(terrain,x,z));
+  }
+  if(maxWet||maxEdge||checkedWet<10||minLandDistance<19)throw Error('runtime surface scope changed');
+  const controls={pitch:0,roll:0,yaw:0,power:0,brake:false};
+  const previewStock=structuredClone(f),previewNew=structuredClone(f);
+  const anchor={...SITES[activeSite],...geographic(point.x,point.z),height:1.72};
+  const lowBase=spawn(anchor,sceneSurface);
+  lowBase.y=8.4;lowBase.speed=18;lowBase.gamma=-.05;lowBase.pitch=0;
+  const lowOld=structuredClone(lowBase),lowNew=structuredClone(lowBase),lowRestore=structuredClone(lowBase);
+  const incoming=JSON.stringify(f),stockY=sceneSurface(point.x,point.z).height;
+  step(lowOld,controls,sceneSurface,FIXED_STEP);
+  for(let i=0;i<180;i++)step(previewStock,controls,sceneSurface,FIXED_STEP);
+  let trialY=NaN,canRestore=false;
+  try{
+    Object.defineProperty(world,'surface',{value:next,configurable:true});
+    trialY=sceneSurface(point.x,point.z).height;
+    step(lowNew,controls,sceneSurface,FIXED_STEP);
+    for(let i=0;i<180;i++)step(previewNew,controls,sceneSurface,FIXED_STEP);
+  }finally{undo();canRestore=Object.is(sceneSurface(point.x,point.z).height,stockY);}
+  step(lowRestore,controls,sceneSurface,FIXED_STEP);
+  const out={mode:'private synchronous diagnostic only',stockY,trialY,canRestore,sameActualPlane:incoming===JSON.stringify(f),
+    equalOrdinary180:JSON.stringify(previewStock)===JSON.stringify(previewNew),checkedWet,checkedEdges,maxWet,maxEdge,minLandDistance,
+    deliberateLowProbe:[lowOld.status,lowNew.status,lowRestore.status],restoredLowExactly:JSON.stringify(lowOld)===JSON.stringify(lowRestore)};
+  if(!(trialY-stockY>3.2)||!canRestore||!out.sameActualPlane||!out.equalOrdinary180||!out.restoredLowExactly||
+      lowOld.status!=='flying'||lowNew.status!=='stopped')throw Error(JSON.stringify(out));
+  return out;
+ };
+ (window as any).__qaCapeContactReady=()=>!!assets;

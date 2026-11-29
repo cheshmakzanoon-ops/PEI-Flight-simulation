@@ -1,0 +1,25 @@
+{
+  "scope": "Actual World.surface method called by the flight solver in a local private browser fixture. No gameplay state is changed and the original function is restored immediately.",
+  "outsideRequests": [],
+  "errors": [],
+  "outcome": {
+    "mode": "private synchronous diagnostic only",
+    "stockY": 6.7067975037479695,
+    "trialY": 9.943772029769708,
+    "canRestore": true,
+    "sameActualPlane": true,
+    "equalOrdinary180": true,
+    "checkedWet": 153,
+    "checkedEdges": 264,
+    "maxWet": 0,
+    "maxEdge": 0,
+    "minLandDistance": 22.209285220276684,
+    "deliberateLowProbe": [
+      "flying",
+      "stopped",
+      "flying"
+    ],
+    "restoredLowExactly": true
+  },
+  "fixtureBaseline": "b487dd5140346bbb57762c4078f7d5e4c73b0a4f"
+}

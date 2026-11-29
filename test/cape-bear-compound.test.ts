@@ -5,6 +5,8 @@ import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
 import {makeCapeBearLanternV2} from '../tools/art/cape-bear-study/cape-bear-lantern-v2.ts';
 import {capeGroundSeal} from '../tools/qa/cape-bear-compound/ground-seal.ts';
+import {PrivateCapeContactField} from '../tools/qa/cape-bear-compound/contact-field.ts';
+import {Terrain} from '../src/sim/terrain.ts';
 
 const load=(name:string)=>readFileSync(new URL('../tools/qa/cape-bear-compound/'+name,import.meta.url));
 const sha=(b:Buffer)=>createHash('sha256').update(b).digest('hex');
@@ -95,4 +97,42 @@ test('Cape isolation records independently signed water, tree and shade scope pl
  const close=base.captures[0];
  assert.equal(close.pose.view,'Scenery');assert.equal(close.score.sealOnlyPixels,44);
  assert.ok(close.score.towerPixelsRGBOver5>3500);
+});
+
+test('matched Float32 Cape contact preserves stock wet and carrier seams',()=>{
+ const raw=(p:string)=>readFileSync(new URL('../'+p,import.meta.url));
+ const spec=JSON.parse(raw('public/world/terrain.json').toString());
+ const atlas=gunzipSync(raw('public/world/'+spec.file));
+ assert.equal(sha(atlas),spec.sha256);
+ const buf=(u:Buffer)=>u.buffer.slice(u.byteOffset,u.byteOffset+u.byteLength) as ArrayBuffer;
+ const terrain=new Terrain(spec,new Int16Array(buf(atlas)));
+ const artifact='tools/art/cape-bear-study/';
+ const grade=gunzipSync(raw(artifact+'cape-aligned-solver-r2.gz'));
+ const mask=raw(artifact+'cape-contact-master-weights.bin');
+ assert.equal(sha(grade),'0e8204fc1d4708a5e647702bd43dbdceafeea287a11dab576d43002370a70c1b');
+ assert.equal(sha(mask),'c1b4cfadcb2c88c364c3726562c2627f0e903794a4b9747aba2a040b1c72a086');
+ const baseline=(x:number,z:number)=>terrain.atlasElevation(x,z);
+ const field=new PrivateCapeContactField(terrain,buf(grade),buf(mask),baseline);
+ const {x0,x1,z0,z1}=field.grid;
+ for(let k=0;k<=128;k++){
+  const t=k/128;
+  for(const [x,z]of [[x0+(x1-x0)*t,z0],[x0+(x1-x0)*t,z1],[x0,z0+(z1-z0)*t],[x1,z0+(z1-z0)*t]]){
+   const old=terrain.contactHeight(x,z,true);
+   assert.equal(field.height(x,z,old,true,false),old);
+  }
+ }
+ const [x,z]=[56969.05147606667,55172.691860650775];
+ const old=terrain.contactHeight(x,z,true);
+ assert.ok(Math.abs(field.height(x,z,old,true,false)-9.9437720)<1e-6);
+ assert.equal(field.height(x,z,old,true,true),old);
+ assert.equal(field.height(x,z,-.055,false,false),-.055);
+ const bad=Buffer.from(mask);bad.writeUInt16LE(0,0);
+ assert.throws(()=>new PrivateCapeContactField(terrain,buf(grade),buf(bad),baseline));
+ const r=JSON.parse(load('recorded-contact.json').toString());
+ assert.deepEqual(r.errors,[]);assert.deepEqual(r.outsideRequests,[]);
+ const p=r.outcome;
+ assert.ok(p.canRestore&&p.sameActualPlane&&p.equalOrdinary180&&p.restoredLowExactly);
+ assert.deepEqual(p.deliberateLowProbe,['flying','stopped','flying']);
+ assert.equal(p.checkedWet,153);assert.equal(p.checkedEdges,264);
+ assert.equal(p.maxWet,0);assert.equal(p.maxEdge,0);
 });

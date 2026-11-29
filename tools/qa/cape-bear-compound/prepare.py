@@ -7,6 +7,7 @@ from pathlib import Path
 
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('work',type=Path)
+p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, synchronous World.surface test.')
 a=p.parse_args()
 tool=Path(__file__).resolve().parent
 repo=tool.parents[2]
@@ -45,9 +46,19 @@ import {makeCapeBearLanternV2 as QACapeTower} from '../tools/art/cape-bear-study
 import {project as qaCapeProject} from './sim/geo.ts';
 import {CoastalGrid as QACapeGrid} from './sim/coastal-terrain.ts';
 """
-main.write_text(imports+s[:i+1]+(tool/'instrument.txt').read_text()+s[i+1:])
+instrument=(tool/'instrument.txt').read_text()
+if a.contact_probe:
+    c=tool/'contact-field.ts';source=c.read_text();tag="from '../../../src/sim/coastal-terrain.ts';"
+    if source.count(tag)!=1:raise SystemExit('Unknown contact module location.')
+    (app/'src/sim/qa-cape-contact-field.ts').write_text(source.replace(tag,"from './coastal-terrain.ts';"))
+    imports="import {PrivateCapeContactField as QAContact} from './sim/qa-cape-contact-field.ts';\n"+imports
+    anchor=" const snapshot=()=>({ready:!!assets"
+    if instrument.count(anchor)!=1:raise SystemExit('Unknown Cape contact test site.')
+    instrument=instrument.replace(anchor,(tool/'contact-probe.txt').read_text()+anchor)
+main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
+if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')
 entry=d/'build.mjs'
 entry.write_text("import {build} from './app/node_modules/vite/dist/node/index.js';await build({root:'./app',build:{outDir:'../build',emptyOutDir:true,copyPublicDir:false}});\n")
@@ -56,3 +67,5 @@ assets=d/'build/assets'
 for name in ('cape-compound.json','cape-shadow-packed.bin.gz','cape-seal.bin.gz'):
     shutil.copy2(tool/name,assets/name)
 shutil.copy2(repo/'tools/art/cape-bear-study/cape-aligned-solver-r2.gz',assets/'cape-grade.bin.gz')
+if a.contact_probe:
+    shutil.copy2(repo/'tools/art/cape-bear-study/cape-contact-master-weights.bin',assets/'cape-contact-master.bin')
