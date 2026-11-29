@@ -1,0 +1,148 @@
+{
+  "scope": "Detached one genuine piloted route; no effective installation or surveyed current facade. Independent 20 old/new readbacks, clipped exact triangles/samples and stock-role preservation. No GPU, no external data.",
+  "actualReceiptSHA256": "b8ade7ed423005e4e53640489f79b54a02e81e4aae34ca86f8c31055eb444582",
+  "inputLockSHA256": "c9b50b84a9b778ab618496f2db2804f735db9afd8ffe2734fca48de317a08a5f",
+  "distanceInSimM": 49.44315372339855,
+  "nativeErrors": [],
+  "rows": [
+    {
+      "time": 21.577777777778596,
+      "worldEyeM": [
+        -46344.31964554753,
+        87.8100012611547,
+        20598.354791504742
+      ],
+      "distanceM": 224.26785053336454,
+      "altitudeAboveActualGroundM": 83.7045344473604,
+      "RGBAny": 1152,
+      "RGBOver2": 432,
+      "trueRoofOver2EitherFull": 274,
+      "trueRoofOver2BothMutualFull": 57,
+      "fullyNativeMeasuredRoofRoles": [
+        736,
+        560
+      ],
+      "lowerOldAndNew": 630,
+      "lowerBothBeyond2": 4,
+      "lowerBothMax": 3,
+      "deepBoth": 462,
+      "deepBeyond4": 0,
+      "fullFrameNoPaletteViolation": 0,
+      "literalProjectedRGBAndPaletteSpill": [
+        0,
+        0
+      ],
+      "viewportReservePx": 148,
+      "actualProjectedWidthPx": 61,
+      "exactOffRollbackAndRepeat": true,
+      "exactPixelsAlpha": true,
+      "nativeDrawsAndTriangles": [
+        218,
+        240882
+      ],
+      "namedFrustumWorldSignedMeters": {
+        "Seacow \u00b7 tapered white shaker shaft": -101.18637138217478,
+        "Seacow \u00b7 cornice, portals and metalwork": -99.00999544857625,
+        "Seacow \u00b7 internal optic": -109.1583995628622,
+        "Seacow \u00b7 twelve lantern panes": -108.08306997128578
+      },
+      "counters": {
+        "ocean": 1,
+        "bank": 5,
+        "terrain": 1,
+        "canopy": 1,
+        "q03020": 1,
+        "road": 7,
+        "canopy shadows": 1
+      },
+      "keys": [
+        {
+          "type": "down",
+          "t": 2.0888888888888837,
+          "trusted": true,
+          "code": "ArrowRight",
+          "repeat": false
+        },
+        {
+          "type": "up",
+          "t": 3.3111111111111016,
+          "trusted": true,
+          "code": "ArrowRight",
+          "repeat": false
+        }
+      ],
+      "nativeMarkerEquality": true,
+      "numericPASS": true
+    },
+    {
+      "time": 22.544444444445414,
+      "worldEyeM": [
+        -46362.771060027066,
+        88.19632962739749,
+        20552.557840108224
+      ],
+      "distanceM": 183.20583504229313,
+      "altitudeAboveActualGroundM": 84.09131438411134,
+      "RGBAny": 2179,
+      "RGBOver2": 1129,
+      "trueRoofOver2EitherFull": 832,
+      "trueRoofOver2BothMutualFull": 467,
+      "fullyNativeMeasuredRoofRoles": [
+        1520,
+        1279
+      ],
+      "lowerOldAndNew": 1192,
+      "lowerBothBeyond2": 0,
+      "lowerBothMax": 2,
+      "deepBoth": 939,
+      "deepBeyond4": 0,
+      "fullFrameNoPaletteViolation": 0,
+      "literalProjectedRGBAndPaletteSpill": [
+        0,
+        0
+      ],
+      "viewportReservePx": 43,
+      "actualProjectedWidthPx": 89,
+      "exactOffRollbackAndRepeat": true,
+      "exactPixelsAlpha": true,
+      "nativeDrawsAndTriangles": [
+        218,
+        242406
+      ],
+      "namedFrustumWorldSignedMeters": {
+        "Seacow \u00b7 tapered white shaker shaft": -132.66798878590345,
+        "Seacow \u00b7 cornice, portals and metalwork": -130.49136606047068,
+        "Seacow \u00b7 internal optic": -140.63894096401557,
+        "Seacow \u00b7 twelve lantern panes": -139.56359157500438
+      },
+      "counters": {
+        "ocean": 1,
+        "bank": 5,
+        "terrain": 1,
+        "canopy": 1,
+        "q03020": 1,
+        "road": 7,
+        "canopy shadows": 1
+      },
+      "keys": [
+        {
+          "type": "down",
+          "t": 2.0888888888888837,
+          "trusted": true,
+          "code": "ArrowRight",
+          "repeat": false
+        },
+        {
+          "type": "up",
+          "t": 3.3111111111111016,
+          "trusted": true,
+          "code": "ArrowRight",
+          "repeat": false
+        }
+      ],
+      "nativeMarkerEquality": true,
+      "numericPASS": true
+    }
+  ],
+  "independentStrictPass": true
+}
