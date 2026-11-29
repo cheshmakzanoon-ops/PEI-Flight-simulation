@@ -1,3 +1,4 @@
+import {ELMIRA_STATION_SITE,elmiraRequested} from './render/elmira-station/site.ts';
 import{mappedCrossingsRequested}from'./render/mapped-crossings.ts';
 import {WRIGHTS_FRONT_SITE,wrightsFront} from './render/wrights-front-seat.ts';
 import {mountVictoriaGroup} from './render/victoria-canopy/mount.ts';
@@ -342,6 +343,8 @@ async function run(){
  if(capeLightAtlas&&capeLightModule)SITES.push(capeLightModule.NORTH_CAPE_LIGHT_PREVIEW);
  SITES.push(NEW_GLASGOW_FIELD_EDGE_DEPARTURE,NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, CAPITAL_NORTH_ROOFS_DEPARTURE);
  if(useVictoria)SITES.push(VICTORIA_LIGHT_SITE,WRIGHTS_FRONT_SITE);
+ const useElmira=elmiraRequested(options)&&standardLandAtlasMatches(terrain,terrainSha,cover)&&await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
+ if(useElmira)SITES.push(ELMIRA_STATION_SITE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -943,6 +946,7 @@ async function run(){
   if(schoolFinishRequested)v.enableGeorgetownSchoolWalls(olearyLinkPrograms(renderer,camera,scene,1,false,7400));
   if(useVictoria)v.enableVictoriaVacancy();
   if(tignishRoofRequested(options)){v.enableTignishRoof();v.enableCapitalSourceRoof();}
+  if(useElmira)v.enableElmiraStation();
   if(foundersWestRequested(options)){
    const [x,z]=FOUNDERS_WEST.xz;
    const eligible=()=>SITES[activeSite].id===FOUNDERS_WEST_ROUTE&&

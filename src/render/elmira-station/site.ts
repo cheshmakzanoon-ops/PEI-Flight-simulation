@@ -1,0 +1,5 @@
+import type{Site}from'../../sim/places.ts';
+/** Virtual sightseeing, no airfield or real-world route. The station uses stock terrain and flight physics. */
+export const ELMIRA_STATION_SITE:Site={id:'elmira-station-low',name:'Elmira · passenger station',region:'Kings County',lon:-62.06397296561,lat:46.441043109,heading:205,height:55,note:'Look ahead during the low pass for the hipped roof and track-side dormer. Virtual sightseeing only.'};
+export function elmiraRequested(q:URLSearchParams){return [...q.keys()].every(k=>k==='departure'||k==='diagnostics'||k==='scenery')&&['departure','diagnostics','scenery'].every(k=>q.getAll(k).length<=1)&&(!q.has('scenery')||!q.get('scenery')||q.get('scenery')==='standard')&&q.get('departure')!=='bridge';}
+export function elmiraTile(hash:string|undefined,t:{id:string;count:number;offset:number;bytes:number}){return hash==='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'&&t.id==='q1331'&&t.count===284&&t.offset===3238279&&t.bytes===12468;}

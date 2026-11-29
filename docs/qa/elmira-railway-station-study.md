@@ -1,5 +1,7 @@
 # Elmira Railway Museum: passenger station
 
+**Historical workshop record.** A later [bounded flight upgrade](elmira-station-flight.md) mounts the measured upper roof over clipped stock walls only. The complete station, platform seating and separate authored joinery remain unapproved. The decision and numbers below describe the original detached study.
+
 **Disposition: keep the station in the art workshop.** The replacement roof passed all ten tested survey regions, but the unchanged ground at the eastern contact failed. Publishing the station as flyable would suggest the building and its platform were seated correctly; that is not supported.
 
 ![Elmira roof and original joinery studies, with separate live stock-owner captures](art/elmira-railway-station-study.webp)

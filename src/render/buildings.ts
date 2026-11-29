@@ -1,3 +1,4 @@
+import {elmiraTile} from './elmira-station/site.ts';
 import {CAPITAL_ROOF_COLLECTION} from './charlottetown-roof-cohort.ts';
 import {roofRowLocks,seatRegisteredRoof,signedRoofTile} from './registered-roof-envelope.ts';
 import {TIGNISH_ROW,tignishOwner,tignishRidge,tignishTile} from './tignish-neighbour-roofs.ts';
@@ -248,6 +249,9 @@ export class Buildings {
  private rusticoHarbourRoof=false;
  private capitalSourceRoof=false;
  enableCapitalSourceRoof(){this.capitalSourceRoof=true;}
+ private elmiraStation=false;
+ private readonly elmiraLeases=new WeakMap<THREE.Mesh,()=>void>();
+ enableElmiraStation(){this.elmiraStation=true;}
  private tignishRoof=false;
  enableTignishRoof(){this.tignishRoof=true;}
  private olearyAccessRoof=false;
@@ -898,6 +902,7 @@ export class Buildings {
     if(this.chunkObserver?.id===id){this.chunkObserver.content=undefined;this.chunkObserver.mesh=undefined;}
     if(this.opticalOwnerObserver?.id===id){this.opticalOwnerObserver.content=undefined;this.opticalOwnerObserver.mesh=undefined;}
     if(this.eastVillageObserver?.id===id){this.eastVillageObserver.content=undefined;this.eastVillageObserver.mesh=undefined;}
+    this.elmiraLeases.get(m)?.();this.elmiraLeases.delete(m);
     if(id===SPINNAKERS_TILE&&this.spinnakers?.assembled)this.scene.remove(this.spinnakers.assembled);m.geometry.dispose();this.meshes.delete(id);
     if(this.kingsResident?.mesh===m)this.kingsResident=undefined;
     if(this.ridgeOwner?.mesh===m)this.ridgeOwner=undefined;
@@ -1121,6 +1126,7 @@ export class Buildings {
     tile.id==='q01322'&&tile.count===470&&tile.offset===55165&&tile.bytes===21721&&!!globalThis.crypto?.subtle;
    const rusticoCandidate=this.rusticoRoof&&tile.id===RUSTICO_MASSING_TILE&&!!globalThis.crypto?.subtle;
    const capitalCandidate=this.capitalSourceRoof&&signedRoofTile(CAPITAL_ROOF_COLLECTION,this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
+   const elmiraCandidate=this.elmiraStation&&!this.shadowedBuildings&&elmiraTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const tignishCandidate=this.tignishRoof&&tignishTile(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const newGlasgowRoofCandidate=this.newGlasgowRoofTone&&newGlasgowRoofAtlasAllows(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
    const harbourRoofCandidate=this.rusticoHarbourRoof&&rusticoHarbourRoofAtlasAllows(this.atlasHash,tile)&&!!globalThis.crypto?.subtle;
@@ -1162,7 +1168,7 @@ export class Buildings {
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(vicVacant||candidate||capitalCandidate||tignishCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(vicVacant||candidate||capitalCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
@@ -1187,7 +1193,7 @@ export class Buildings {
     if(tryStation&&railOwnerAllows(features))stationBytes=raw;
     if(tryStDavids&&stDavidsOwnerAllows(features))stDavidsBytes=raw;
     // Bounded appearances share a single digest of the already-read chunk.
-    if(vicVacant||capitalCandidate||tignishCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
+    if(vicVacant||capitalCandidate||tignishCandidate||elmiraCandidate||rusticoCandidate||standardRusticoCandidate||princeCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||olearyRoofCandidate||sourisWestCandidate)try{
      const digest=await crypto.subtle.digest('SHA-256',raw);
      massingChunk=Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
     }catch{/** A crypto failure is stock geometry, not a missing streamed tile. */}
@@ -1222,6 +1228,15 @@ export class Buildings {
    if(seawardRoofBytes&&this.residentProofIndex&&this.atlasHash)
     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};
    this.meshes.set(tile.id,mesh);this.scene.add(mesh);if(wharf)this.scene.add(wharf);
+   // Publish all stock neighbours and release this streaming slot first. A slow, absent or rejected optional asset cannot hold the tile.
+   if(elmiraCandidate&&massingChunk==='f55e626176b8f9d0b6d28d574140df901293af5be805f6ab63a0df05c1e61f84'&&features.length===284&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);let art:(()=>void)|undefined;
+    const active=()=>!controller.signal.aborted&&this.wanted.has(tile.id)&&this.meshes.get(tile.id)===mesh&&mesh.parent===this.scene&&mesh.visible&&mesh.material===this.mat;
+    this.elmiraLeases.set(mesh,()=>{controller.abort();clearTimeout(timer);art?.();});
+    void import('./elmira-station/shell.ts').then(m=>m.applyElmira(mesh,massingChunk,active,controller.signal)).then(lease=>{
+     if(controller.signal.aborted)lease?.();else art=lease;
+    }).catch(()=>{}).finally(()=>clearTimeout(timer));
+   }
    if(standardRusticoCandidate&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()&&
     standardRusticoNeighbourSource(this.atlasHash,tile,massingChunk,features)){
     // Do not allocate the alternate at all until the ordinary route is in

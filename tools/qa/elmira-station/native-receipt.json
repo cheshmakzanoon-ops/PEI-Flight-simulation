@@ -1,0 +1,765 @@
+{
+ "captures": [
+  {
+   "pose": {
+    "site": "elmira-station-low",
+    "mode": "flight",
+    "view": "Chase",
+    "t": 0.22222222222222213,
+    "x": 87199.91938012448,
+    "y": 88.77794969407068,
+    "z": 6564.2632790133175,
+    "status": "flying",
+    "base": 16506,
+    "rows": 284,
+    "loaded": 4,
+    "inflight": 0,
+    "promoted": true
+   },
+   "camera": {
+    "position": [
+     87208.3610018522,
+     92.97034585654599,
+     6545.864512737542
+    ],
+    "quaternion": [
+     -0.011986293248263634,
+     0.9749104359373798,
+     0.054209565760549,
+     0.2155627371662537
+    ],
+    "view": [
+     -0.9067780702391185,
+     -0.04674224950375188,
+     0.41900918062108056,
+     0,
+     -6.938893903907228e-18,
+     0.9938353035084388,
+     0.11086653913733198,
+     0,
+     -0.42160826762934844,
+     0.10053134641303958,
+     -0.9011880586508908,
+     0,
+     81838.41989532764,
+     3325.853183967376,
+     -30652.356254755297,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "ids": {
+    "tile": "ce369812-b74c-426e-9e8d-96d5b1ade842",
+    "upper": "641d4e87-ff20-462b-93a1-dad7c4dc252c"
+   },
+   "kind": "real neutral Chase",
+   "ordinary": {
+    "png": "8d86a5fd21fe9adc5bae8731c06ba284b7c561d268b950a35bd53f4f15685ce1",
+    "rgba": "21d534ffe3f02d46768cbbeba8d94c3387db07b70f11e274ff32f9c916530048"
+   },
+   "frames": {
+    "candidate": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "8d86a5fd21fe9adc5bae8731c06ba284b7c561d268b950a35bd53f4f15685ce1",
+     "rgba": "21d534ffe3f02d46768cbbeba8d94c3387db07b70f11e274ff32f9c916530048"
+    },
+    "stock": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333558,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "2876f35024d0c802de2c133e8634d481a4f352080469d1d39a8a9f77a69c4320",
+     "png": "81deac81f006024b1570718e6d7fc8e9d01cf41ae699665d29ecf19d9e2400ae",
+     "rgba": "b4dde79f8609182f6bdf702b5f5642dacbb54603758598e78c53044f5d15d3f7"
+    },
+    "oldA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333558,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "2876f35024d0c802de2c133e8634d481a4f352080469d1d39a8a9f77a69c4320",
+     "png": "b3164e84a02fc36d7774bedec8a702c50d3d161cc36e8bc2736166f0127a0e83",
+     "rgba": "e3b7191ad369bb6e9e3f9611e423909d1c30708cefafd496d2c030a891e479fb"
+    },
+    "oldB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333558,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "2876f35024d0c802de2c133e8634d481a4f352080469d1d39a8a9f77a69c4320",
+     "png": "e44f6b62c5f6a137c4a14106692a1c0554152c2c50ed7c9549f5a1f689bf9638",
+     "rgba": "feb912adfe251bd3ec143f8e4aa143229899acfe45d7b21c01b70ec81ee88e91"
+    },
+    "newA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "978f7a8661e784ee6829f4b36de0066652a9a9a61ee2cbd53295a185daa30cd1",
+     "rgba": "1ad957e25b5f79850dd97c0419d7fa14999ab179c9b491c49128f4b38c60899a"
+    },
+    "newB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "c1dce6818c9a35fde122426433bcc20ca879f990ceef44184e1b29b2a81e2436",
+     "rgba": "00cf5209de11e3e49f1ce2eb52365556d59c850281239aa12b891c8eb3f5409e"
+    },
+    "oldLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333558,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "2876f35024d0c802de2c133e8634d481a4f352080469d1d39a8a9f77a69c4320",
+     "png": "c345a3a3396616c26f0627059e923c6f661514097e717079b2b0af211f78078e",
+     "rgba": "70e26f5921c81d60dc12f136484e1efb5b14246fdb76a5f044c69dead3765237"
+    },
+    "oldLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333558,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "2876f35024d0c802de2c133e8634d481a4f352080469d1d39a8a9f77a69c4320",
+     "png": "a07d72a8fb5f16edf5a8f7d7a589eeff1ead000e81f02c26de734f6ec4d3177c",
+     "rgba": "7249b9a191191e5fcb61f82dfdb433389c7967dd884a6e9e1f287eb09e2f569f"
+    },
+    "newLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "e749f5a670ecbf3a670845760ba4f0e501d1379208097b0e771949182f39bc13",
+     "rgba": "ffe3ee5af286e3b495c5fcedb6ff6890e1c7da311b59dc94566b95ec006df57a"
+    },
+    "newLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "0cffd95ea00f0e71d5e260c6904f6006d3ef99be605d0e950821cc7898bc1cae",
+     "rgba": "61810971d7b35b396abfd9ce3b15fb2faf88a0347e019896d58575798c559bf0"
+    },
+    "restore": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 207,
+     "tri": 333630,
+     "queue": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "direct": "9eeaf48edd3a92210c0c3632b023b2bcd2dcb9b38838d1e0a055d9cd836df742",
+     "png": "8d86a5fd21fe9adc5bae8731c06ba284b7c561d268b950a35bd53f4f15685ce1",
+     "rgba": "21d534ffe3f02d46768cbbeba8d94c3387db07b70f11e274ff32f9c916530048"
+    }
+   },
+   "score": {
+    "changed": 1570,
+    "gt2": 1323,
+    "oldOwner": 2244,
+    "newOwner": 2100,
+    "outsideOwners": 0,
+    "outsideBox": 0,
+    "markersOutsideBox": 0,
+    "mutualOpaqueLower": 849,
+    "mutualOpaqueLowerChanged": 229,
+    "mutualOpaqueLowerGt2": 4,
+    "mutualOpaqueLowerMax": 29,
+    "mutualLowerPartial": 23,
+    "mutualLowerPartialSignedMax": 64,
+    "box": [
+     631,
+     413,
+     711,
+     466
+    ],
+    "alphaMatches": true,
+    "restoreMatches": true,
+    "extraDraws": 1,
+    "extraTriangles": 72
+   }
+  },
+  {
+   "pose": {
+    "site": "elmira-station-low",
+    "mode": "flight",
+    "view": "Chase",
+    "t": 1.4555555555555524,
+    "x": 87175.15108183355,
+    "y": 89.14189095312678,
+    "z": 6622.83602732455,
+    "status": "flying",
+    "base": 16506,
+    "rows": 284,
+    "loaded": 4,
+    "inflight": 0,
+    "promoted": true
+   },
+   "camera": {
+    "position": [
+     87184.2369069503,
+     93.30719389574841,
+     6602.913934062328
+    ],
+    "quaternion": [
+     -0.011328382204247067,
+     0.9752471930665693,
+     0.051445532212775785,
+     0.21475087284515668
+    ],
+    "view": [
+     -0.9075074607377556,
+     -0.04419189178670887,
+     0.41770478259845484,
+     0,
+     -2.0816681711721676e-17,
+     0.9944500499439575,
+     0.10520978170522187,
+     0,
+     -0.4200359612048837,
+     0.09547866184007948,
+     -0.902470839655175,
+     0,
+     81893.80675283237,
+     3129.609632599494,
+     -30468.152270487073,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "ids": {
+    "tile": "ce369812-b74c-426e-9e8d-96d5b1ade842",
+    "upper": "641d4e87-ff20-462b-93a1-dad7c4dc252c"
+   },
+   "kind": "real neutral Chase",
+   "ordinary": {
+    "png": "147afab15bc67f958909938a69b9f10010d7776b67a8e958e8c73d3c0562fa73",
+    "rgba": "4cb5331e09786999563c96ca5b9e26e8edb1330f9c8547b9d8c8fab2c7bc5cac"
+   },
+   "frames": {
+    "candidate": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "147afab15bc67f958909938a69b9f10010d7776b67a8e958e8c73d3c0562fa73",
+     "rgba": "4cb5331e09786999563c96ca5b9e26e8edb1330f9c8547b9d8c8fab2c7bc5cac"
+    },
+    "stock": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 205,
+     "tri": 333430,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "89fc2dcddc2a41896ddf0eb22bd826f88af31f5dcfa2f26a3b018e0b2eb4a7b6",
+     "png": "8d335042013da6e265f9e233a7c00f6edb8a114ec41c8216fec1f0c5099d16ce",
+     "rgba": "c40d10765518695ff3e0dfbccd734c6455f7b30a61dfa940fb696e6d1ad30633"
+    },
+    "oldA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 205,
+     "tri": 333430,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "89fc2dcddc2a41896ddf0eb22bd826f88af31f5dcfa2f26a3b018e0b2eb4a7b6",
+     "png": "686e326e05fdd2b14fb41ad7f1aa00deb82b08dd0aa1d5d5cf6296fdb9080567",
+     "rgba": "5ce557628b0611289d67bf6f2d13e040c17ba653339e4943433d57c22393b9d7"
+    },
+    "oldB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 205,
+     "tri": 333430,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "89fc2dcddc2a41896ddf0eb22bd826f88af31f5dcfa2f26a3b018e0b2eb4a7b6",
+     "png": "c272c2058eda6af1a20d7e23375178f4551155bb86e7005b92794509f4f27cd2",
+     "rgba": "083c6d6891a18f1fb64278ec41e2127106a61045f2fdb781e05df515c0cde06c"
+    },
+    "newA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "0c5b83a0de4c3619403609f125de072e1d4cd65ba1c87e7b402499c3387359d0",
+     "rgba": "b748ed849863d51260715233a26ea768eab5cccf0aa8247b396aac3c2c62f73f"
+    },
+    "newB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "fff3b4a8cd69d4aebb45c22945371be752d869cb92389cbe47d3207bf10ee0c9",
+     "rgba": "0b604ff5bd53b09346ebca68b9d8b1851df6befe9ca7780518f806cea57c6bce"
+    },
+    "oldLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 205,
+     "tri": 333430,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "89fc2dcddc2a41896ddf0eb22bd826f88af31f5dcfa2f26a3b018e0b2eb4a7b6",
+     "png": "cc8b5ba97233895219ead94920cc6bde90d44b52e30de520b4bb331c71887fa7",
+     "rgba": "8b8db700148583d62155b17ed3123d376225c334ff52021ff349bd8e6dc8e291"
+    },
+    "oldLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 205,
+     "tri": 333430,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "89fc2dcddc2a41896ddf0eb22bd826f88af31f5dcfa2f26a3b018e0b2eb4a7b6",
+     "png": "410fda92c95c086ea41ffc3ff502a7f59473e9363ab85f4e6f2d219bf9588032",
+     "rgba": "5831aff75f1a1057340580c4723164950e6d5b262c5905ecb32d77f2a1bd9d12"
+    },
+    "newLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "019ce0b1ac4683570abc8892a1e1d6ccedb76fcb6d1d001f382829240e813c3b",
+     "rgba": "655cfde4c643e7c780259017484004ca215826cb3c8563e21b33578fd5e69a58"
+    },
+    "newLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "e72257fae82a7674e52d6141457c91ce3c80ac4195894d4ad47c881d9db19ca2",
+     "rgba": "30bd3c799bf3722f273c4bde3b1f77a9809fcce5640dc7820fd9fbabf47c4bc4"
+    },
+    "restore": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 206,
+     "tri": 333502,
+     "queue": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "direct": "c7a8e3925b165c4afd534835b8473e2ec14fda14d8acedfaeb67327b919b96fd",
+     "png": "147afab15bc67f958909938a69b9f10010d7776b67a8e958e8c73d3c0562fa73",
+     "rgba": "4cb5331e09786999563c96ca5b9e26e8edb1330f9c8547b9d8c8fab2c7bc5cac"
+    }
+   },
+   "score": {
+    "changed": 3846,
+    "gt2": 3350,
+    "oldOwner": 5402,
+    "newOwner": 5033,
+    "outsideOwners": 0,
+    "outsideBox": 0,
+    "markersOutsideBox": 0,
+    "mutualOpaqueLower": 1868,
+    "mutualOpaqueLowerChanged": 445,
+    "mutualOpaqueLowerGt2": 7,
+    "mutualOpaqueLowerMax": 3,
+    "mutualLowerPartial": 26,
+    "mutualLowerPartialSignedMax": 64,
+    "box": [
+     692,
+     499,
+     807,
+     589
+    ],
+    "alphaMatches": true,
+    "restoreMatches": true,
+    "extraDraws": 1,
+    "extraTriangles": 72
+   }
+  },
+  {
+   "pose": {
+    "site": "elmira-station-low",
+    "mode": "flight",
+    "view": "Chase",
+    "t": 2.277777777777772,
+    "x": 87158.63573686827,
+    "y": 89.43990341191784,
+    "z": 6661.891273041852,
+    "status": "flying",
+    "base": 16506,
+    "rows": 284,
+    "loaded": 4,
+    "inflight": 0,
+    "promoted": true
+   },
+   "camera": {
+    "position": [
+     87094,
+     45.2,
+     6668.5
+    ],
+    "quaternion": [
+     0.010243213072524284,
+     0.9896759506880444,
+     0.0945280741479944,
+     -0.10724286649254414
+    ],
+    "view": [
+     -0.9767880883448264,
+     0.04054984654260271,
+     -0.21033482929137282,
+     0,
+     -2.081668171172169e-17,
+     0.9819190395676443,
+     0.1893013463622355,
+     -0.0,
+     0.21420791411070592,
+     0.18490730023426982,
+     -0.9591268215686674,
+     0,
+     83643.93629105706,
+     -4809.085406982126,
+     24706.28241107791,
+     1
+    ],
+    "projection": [
+     1.2708189158575163,
+     0,
+     0,
+     0,
+     0,
+     2.1445069205095586,
+     0,
+     0,
+     0,
+     0,
+     -1.000007384642651,
+     -1,
+     0,
+     0,
+     -0.48000177231423624,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "ids": {
+    "tile": "ce369812-b74c-426e-9e8d-96d5b1ade842",
+    "upper": "641d4e87-ff20-462b-93a1-dad7c4dc252c"
+   },
+   "kind": "independent fixed low track-side diagnostic",
+   "ordinary": {
+    "png": "7fb41dcadd1db25c869da7230dca603af821c8bc17d6be40c460b7f3d5abdf0d",
+    "rgba": "237e0d307eeb40792ad3e9ae8d3a5db08e9ea8858df056a42ca56a5c06e1745d"
+   },
+   "frames": {
+    "candidate": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "7fb41dcadd1db25c869da7230dca603af821c8bc17d6be40c460b7f3d5abdf0d",
+     "rgba": "237e0d307eeb40792ad3e9ae8d3a5db08e9ea8858df056a42ca56a5c06e1745d"
+    },
+    "stock": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 26,
+     "tri": 272928,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "8ba57f1e9a9957ada1a51d751d88fbb560a97185af607b509ac5f19adba88a19",
+     "png": "cee1f122346545bab7a0f8adaddc9b52cbd172f2fc854fc4f9f7a2d879c51c48",
+     "rgba": "c7041b42a30bc3bf872a927b6b884f90397776c19dd9f97aa268d24b64e3abab"
+    },
+    "oldA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 26,
+     "tri": 272928,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "8ba57f1e9a9957ada1a51d751d88fbb560a97185af607b509ac5f19adba88a19",
+     "png": "f8816ac4efe3d29f8eabcb5fc995278dad1bcda9609a6ccceccb1c034154c8d4",
+     "rgba": "3f5f1197517a5b64747cc3be929f27b987aed8722e15027e82256f5d0290fd2d"
+    },
+    "oldB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 26,
+     "tri": 272928,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "8ba57f1e9a9957ada1a51d751d88fbb560a97185af607b509ac5f19adba88a19",
+     "png": "56c4b2f12f0b96c2d335b80d58c749949eb44c39fbb785eca90d6d8ca3f435e7",
+     "rgba": "449d859b2a3f59d91896cc6f109190b2b8e00d0e2318ba91444c95fee2e22eec"
+    },
+    "newA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "08f768a1f913262636efedeaa1a2be7bc9ef3e8c0ef0ac0a88eb5ad8f9332892",
+     "rgba": "a108dc57615ffc6431098b9eca5f9f08fa98834ca311a58e5a10961fed1d0060"
+    },
+    "newB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "20c0e6aa073da82cfa24044f5423817546d3e16c5ff970afbe91a96e47e1504c",
+     "rgba": "a24102b8840224e1d32fc07ff03124a546c797d316c55cd21726e3abf028bd00"
+    },
+    "oldLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 26,
+     "tri": 272928,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "8ba57f1e9a9957ada1a51d751d88fbb560a97185af607b509ac5f19adba88a19",
+     "png": "76811bddd59d96bfda9cd946fd4aaab7a6861c2ecb34ccb519c85ac19dcf7a20",
+     "rgba": "3927d06a6add5a4ef338e42dabc8ce09d81de8b53ad761955961694f42fc72b2"
+    },
+    "oldLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 26,
+     "tri": 272928,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "8ba57f1e9a9957ada1a51d751d88fbb560a97185af607b509ac5f19adba88a19",
+     "png": "aa65aa92d2ed297c47e18279ae26d37263a644687bc8f10acad3778c39e594a8",
+     "rgba": "3036f8358fb0cd421d6c3477404041589b7c6df7e1fcd7357e89d3761b58f11d"
+    },
+    "newLowA": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "03cb379cd6f57f71dce20620560a4936bdc6a792cb7c709cba8362d85608faee",
+     "rgba": "6d1f633dcc661924b4fe133e889302e092b7fe9cef485531fd4957e8738a2784"
+    },
+    "newLowB": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "c0c841d4f94e976190688e34bd91b33f17580c287dcc894686bfc64bb9d99c17",
+     "rgba": "5e84fb1688bc553a34b99180e61cb49bd9fcd2e525a0dc07a97c95c81c7f68ec"
+    },
+    "restore": {
+     "hits": [
+      "body",
+      "upper"
+     ],
+     "calls": 27,
+     "tri": 273000,
+     "queue": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "direct": "92af5569119834fbc4ca57a5439512aee7ca03ea46637d1b6f5db403f85b8527",
+     "png": "7fb41dcadd1db25c869da7230dca603af821c8bc17d6be40c460b7f3d5abdf0d",
+     "rgba": "237e0d307eeb40792ad3e9ae8d3a5db08e9ea8858df056a42ca56a5c06e1745d"
+    }
+   },
+   "score": {
+    "changed": 114110,
+    "gt2": 102733,
+    "oldOwner": 184074,
+    "newOwner": 163376,
+    "outsideOwners": 0,
+    "outsideBox": 0,
+    "markersOutsideBox": 0,
+    "mutualOpaqueLower": 74846,
+    "mutualOpaqueLowerChanged": 10785,
+    "mutualOpaqueLowerGt2": 443,
+    "mutualOpaqueLowerMax": 19,
+    "mutualLowerPartial": 164,
+    "mutualLowerPartialSignedMax": 64,
+    "box": [
+     193,
+     215,
+     901,
+     530
+    ],
+    "alphaMatches": true,
+    "restoreMatches": true,
+    "extraDraws": 1,
+    "extraTriangles": 72
+   }
+  }
+ ],
+ "errors": [],
+ "stockTuples": {
+  "origin": [
+   88941.43916029067,
+   0,
+   8612.871930334744
+  ],
+  "out": {
+   "position": [
+    "8a03997de5db0b0d73d5bb3363bf324505a609a161c4a38dd475499a623997f3",
+    "05a381f0bfe236b2106df9ed1b9a970892bb56cec2d2e46e0a7449699c3efa80"
+   ],
+   "uv": [
+    "b7babb0ae6f5e348606ee35d2fe01ce3a80cbbdf9579d95d5558a5b99ed0bc87",
+    "91d213ac6ce4d497e388293ce26677c4a0fee3971ca7b84a43709d8789443ccc"
+   ],
+   "color": [
+    "4ba4248babf508e065caa0ca85020731170b35beeabaa3d4a84287f1dc1dc578",
+    "56f45eb1a3377a7ca619e430faf6800f927b3d5591fef6da49abed480c349c07"
+   ],
+   "topFlag": [
+    "bf594c51509b2f339afc1a9a11ee7a270abf4238a295d056da9dd6bf1a13a62a",
+    "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6"
+   ],
+   "facadeStyle": [
+    "319f107ed524dfcf12801ee7aae72c0f7b7a293f816a7a65b1d1e627e5a69ce0",
+    "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca"
+   ],
+   "normal": [
+    "cc7a05ee96236ad6d3ad496ee1b6219e9442c54d59b16e2a139e7cd0079661d2",
+    "363949236dbdd55f098de52f7de15c6c330d7cd2b8551b02759173a4b9c0a479"
+   ]
+  }
+ },
+ "delayedStock": {
+  "calls": 1,
+  "vertices": 16416,
+  "meta": {
+   "site": "elmira-station-low",
+   "mode": "dispatch",
+   "view": "Chase",
+   "t": 0,
+   "x": 87204.38107915026,
+   "y": 88.76029613793196,
+   "z": 6553.711898319881,
+   "status": "flying",
+   "base": 16416,
+   "rows": 284,
+   "loaded": 4,
+   "inflight": 0,
+   "promoted": false
+  }
+ }
+}
