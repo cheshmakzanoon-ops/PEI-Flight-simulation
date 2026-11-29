@@ -1,0 +1,57 @@
+{
+  "scope": "pre-native independently assembled expected integer words, not actual GPU",
+  "addresses": 69376,
+  "valid": 69148,
+  "padded": 228,
+  "wordAndRoleBytesSHA": "67d36736e684cf91bacb982aff0c2a8ed151f4593e53db6d6f733a7f42b4301f",
+  "cases": [
+    {
+      "case": "exact",
+      "sizeBytes": 3330048,
+      "accepted": 69148,
+      "rawSHA256": "5ca4850dbebdd20b88bbf082fbb7edf118f008bdcb384e0d1e55cb98d8a0c1e2"
+    },
+    {
+      "case": "wood",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "other-slot",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "stale-generation",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "wrong-family",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "zero-leaf",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "invalid-bit",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    },
+    {
+      "case": "oversize-leaf",
+      "sizeBytes": 3330048,
+      "accepted": 0,
+      "rawSHA256": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593"
+    }
+  ]
+}

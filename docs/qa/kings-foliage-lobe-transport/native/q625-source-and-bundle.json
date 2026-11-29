@@ -1,0 +1,17 @@
+{
+  "version": "native Q625 unchanged renderer/data modules",
+  "sourceOnlyBase": "7b75b278",
+  "originalFixture": "ae918008e58fb9080e76196c1be5b4d782e49d13ef89d36b0d83b30422312f26",
+  "recoveredFixture": "ae918008e58fb9080e76196c1be5b4d782e49d13ef89d36b0d83b30422312f26",
+  "nativeRawReceipt": "53be1710e5ea37919bd38876137b4ae8df85818181437e28ca468b224e885278",
+  "inputTable": "054df23fe6ec7cc058a9166ffa4201c436807f60186dbf60da5c287741074f00",
+  "integerControl": "67d36736e684cf91bacb982aff0c2a8ed151f4593e53db6d6f733a7f42b4301f",
+  "eightExpected": "ef7165778c659229412dd8a22023791a8071eaf8c3ec9028aaba66a682d2cd3e",
+  "firstAttempt": {
+    "outcome": "browser executable absent before launch, 0/8 cases, no context/GL",
+    "nativeReceipt": "7200aff13d7807842dbccb845b173f6da1148a1744859997739943a681a00983",
+    "originalDiagnosticLog": "3c13504438e84253ed5e51b12593da5b7ac5d0724f47ed6f3bdfae0f012ee9b6",
+    "fix": "only supported environment executable override; no shader, scope, timing or input changes",
+    "verifiedInstalledExecutable": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963"
+  }
+}

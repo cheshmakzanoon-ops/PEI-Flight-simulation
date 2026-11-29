@@ -1,0 +1,56 @@
+{
+  "scope": "Independent raw TF words only. Native isolated software-WebGL2; no framebuffer/effect/player/atlas.",
+  "receipt": "53be1710e5ea37919bd38876137b4ae8df85818181437e28ca468b224e885278",
+  "addressCount": 69376,
+  "checks": [
+    {
+      "case": "exact",
+      "sha": "5ca4850dbebdd20b88bbf082fbb7edf118f008bdcb384e0d1e55cb98d8a0c1e2",
+      "totalWords": 832512,
+      "nATIVEValid": 69148
+    },
+    {
+      "case": "wood",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "other-slot",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "stale-generation",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "wrong-family",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "zero-leaf",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "invalid-bit",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    },
+    {
+      "case": "oversize-leaf",
+      "sha": "0ad56e9dd42205f8a9c2a8ba434bf45aa3f5764228c13933af063d2395295593",
+      "totalWords": 832512,
+      "nATIVEValid": 0
+    }
+  ],
+  "complete": true
+}

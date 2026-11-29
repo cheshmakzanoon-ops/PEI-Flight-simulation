@@ -14,3 +14,7 @@ The project’s existing synthetic tree generator emitted 69,148 foliage points 
 The angular ceiling remained 0.008° in both tests. The second result uses a sampled-only 256×271 RGBA32F table, 1,110,016 bytes including padding; the fourth component is an exact original lobe identifier. Only its generation recipe and checksum are stored here. The Node recorder verified the genuine Three.js upload dispatcher handed both immutable, nearest, single-level textures the intended original words. It **did not** create WebGL or prove a device sampled those words.
 
 [What must stay unchanged](UNCHANGED-PIXEL-CONTRACT.md) describes the one possible optical lever: replace only the stock dynamic diffuse response on fully qualified foliage, never wood, alpha, depth, terrain, other vegetation, or shadow. [Transport verification and its limits](NONOPTICAL-TRANSPORT.md) distinguishes the CPU result from a possible non-rasterizing native utility. [Replay the compact study](../../../tools/qa/kings-foliage-lobe-transport/README.md).
+
+A separate [native transport check](native/) then tested the exact sampled
+table and refusal rules in WebGL2 without rendering. No real canopy filtering
+or revised woodland lighting has been qualified by that test.
