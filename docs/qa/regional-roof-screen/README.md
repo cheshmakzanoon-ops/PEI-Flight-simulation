@@ -55,9 +55,10 @@ Both stay in Standard; no Georgetown survey body was read.
 
 The [two fixed Confederation Trail Chase views](hunter-stock.md) saw both
 original roof roles in both frames. Row 217 stays out of its registered
-gable family even though it is visible. Row 24 passed the optical gate only:
-an independently sealed historical footprint and source check still
-precedes any data or model change.
+gable family even though it is visible. The [independent historical
+row 24 test](hunter-historical-core-hold.md) rejected its proposed gable
+on one held strip and the absolute gain requirement. Both original
+game roofs stay in place.
 
 ## Source custody
 

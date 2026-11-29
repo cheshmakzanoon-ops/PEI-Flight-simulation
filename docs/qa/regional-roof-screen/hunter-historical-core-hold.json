@@ -1,0 +1,173 @@
+{
+  "schema": "hunter-q03132-row24-only-historical-core-hold-1",
+  "scope": "Historical roof interior aggregate only, not a source point dump or a current shape, eave or gameplay change.",
+  "owners": {
+    "sealedLeaf": "q03132",
+    "scoredOnly": 24,
+    "otherScopedRoof": 217,
+    "otherWasNotFittedOrEvaluated": true
+  },
+  "decision": "HOLD; stock remains",
+  "source": {
+    "originalName": "pei_2020_374000_699000.copc.laz",
+    "originalBytes": 191277318,
+    "exactETag": "\"3844633bcb3dfee3343a97aea14a6221-23\"",
+    "sourceVintage": 2020,
+    "horizontalCRS": "EPSG:2961",
+    "verticalDatum": "CGVD2013 orthometric metres",
+    "license": "Open Government Licence \u2013 Canada",
+    "combinedBodyCapBytes": 8000000,
+    "exactConditional206Requests": 10,
+    "actualVerifiedBodyBytes": 2652878,
+    "compressedNodes": 7,
+    "additionalBytesForHeld": 0
+  },
+  "locks": {
+    "geometrySHA256": "0eaa4ba59f245987198e9dee40cf1e830163e452573636bef4ed0ea8aac4e69c",
+    "originalOpticsSHA256": "6122c2eb05df81961652d249e45a3263ea2ec75826fa9a64450e5e26819189cf",
+    "analyticAuthorSHA256": "a7e76a0c952a97852926aad5e3edb65cd36922f8ec0cfc5700d6c54ae2235bc9",
+    "candidateF32SHA256": "73c30634388ff3b44ad709db4ddca070df6b890b6d64ffab0295205d4280ef00",
+    "independentLocalMeshProofSHA256": "607bbb6727421a544e1e21e3f6b60024df0f1bf2b6d24c71d3ca8d186bebc626"
+  },
+  "author": {
+    "availableSlots": 39,
+    "occupied": 39,
+    "fixedOptions": 15,
+    "optionsEligible": 7,
+    "absP90M": 0.02904221126221387,
+    "absMedianM": 0.012390354260645609,
+    "oldDonorTriangles": 6,
+    "detachedFaces": 12,
+    "nativePositionOnlyRays": 1116
+  },
+  "eligible": {
+    "heldByStrip": [
+      54,
+      90,
+      72
+    ],
+    "reservedNoValues": 200
+  },
+  "frozenPhysicalChecks": {
+    "authorAbsoluteP90M": 0.35,
+    "heldMedianM": 0.17,
+    "heldP90M": 0.38,
+    "heldMagnitudeMedianErrorM": 0.14,
+    "heldStripAndSideP90M": 0.48,
+    "heldTailThresholdM": 0.65,
+    "maxHeldTailRatio": 0.08,
+    "oldAndFlatImprovementMinimumM": 0.25,
+    "oldAndFlatImprovementMinFraction": 0.35,
+    "exactGameplayReceiverRegistrationMaxM": 0.002,
+    "reliefM": [
+      0.75,
+      8.0
+    ],
+    "fullEdgeClearanceM": [
+      1.2,
+      18.0
+    ],
+    "heightVersusGameCapRangeM": [
+      -9.0,
+      5.0
+    ]
+  },
+  "frozenCoverageChecks": {
+    "authorMinimumBins": 24,
+    "authorMinRatio": 0.35,
+    "minEachAuthorPitchSide": 8,
+    "heldGlobalMinBins": 66,
+    "heldMinPerStrip": [
+      17,
+      27,
+      22
+    ],
+    "heldMinRatioPerStrip": 0.3,
+    "heldMinEachPitchSideEachStrip": 5,
+    "heldMinEachPitchSideOverall": 15
+  },
+  "oneShot": {
+    "heldBins": 216,
+    "distinctOriginalPulses": 1140,
+    "actual": {
+      "failed": [
+        "strip0 P90",
+        "aligned old typed flat baseline inequality",
+        "author flat baseline inequality"
+      ],
+      "result": "HOLD",
+      "absoluteRegistrarMaxM": 1.961164765873491e-05,
+      "errorTailCount": 15,
+      "stats": {
+        "global": {
+          "occupied": 216,
+          "absP90M": 0.29984737434923403,
+          "absMedianM": 0.02189261209441895,
+          "signedMedianM": 0.004591937132097712
+        },
+        "strip0": {
+          "occupied": 54,
+          "absP90M": 0.7206521250065847,
+          "absMedianM": 0.11258588893421262,
+          "signedMedianM": 0.11258588893421262
+        },
+        "strip1": {
+          "occupied": 90,
+          "absP90M": 0.03805409910843594,
+          "absMedianM": 0.015823030711864305,
+          "signedMedianM": -0.0031299703357774433
+        },
+        "strip2": {
+          "occupied": 72,
+          "absP90M": 0.03165422281787186,
+          "absMedianM": 0.017955347475400174,
+          "signedMedianM": -0.01077239944611108
+        },
+        "slope0": {
+          "occupied": 88,
+          "absP90M": 0.055643789552156805,
+          "absMedianM": 0.017012122635499338,
+          "signedMedianM": -0.011325140228869657
+        },
+        "slope1": {
+          "occupied": 100,
+          "absP90M": 0.07511113711296684,
+          "absMedianM": 0.024210446002570052,
+          "signedMedianM": 0.017955347475400174
+        }
+      },
+      "sideByStripCounts": {
+        "withinStripPitch": [
+          [
+            8,
+            36
+          ],
+          [
+            48,
+            33
+          ],
+          [
+            32,
+            31
+          ]
+        ],
+        "acrossAllPitch": [
+          88,
+          100
+        ],
+        "nearUnassignedButInGlobal": 28
+      },
+      "flatBaselinesP90M": {
+        "aligned old typed flat": 0.4795000000000016,
+        "author flat": 0.4795000000000016
+      }
+    },
+    "analyticFailed": [
+      "strip0 P90",
+      "aligned old typed flat baseline inequality",
+      "author flat baseline inequality"
+    ],
+    "maximumSourceVsF32AtAllScoredM": 1.9611647644524055e-05,
+    "originalAuthorFlatComparatorsAreNumericallySame": true
+  }
+}
