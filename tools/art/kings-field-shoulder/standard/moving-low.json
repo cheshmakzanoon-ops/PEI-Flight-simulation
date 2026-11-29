@@ -1,0 +1,423 @@
+{
+ "case": "post-low",
+ "states": [
+  {
+   "site": "kings-fields",
+   "mode": "dispatch",
+   "grant": false,
+   "drawCount": 1,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "loading",
+   "who": false,
+   "measured": false,
+   "held": false,
+   "time": 0,
+   "x": 63731.7276997188,
+   "y": 81.27830646539712,
+   "z": 17070.953163152968,
+   "speed": 52,
+   "status": "flying",
+   "label": "Checking the surveyed ground. Begin now to keep the original terrain and contact.",
+   "cohort": false,
+   "geometry": 12769,
+   "seam": "112:112,56,56,56",
+   "roads": false,
+   "bs": false,
+   "green": 14393,
+   "view": "Chase",
+   "ground": [
+    15.926654868181325,
+    15.296429274484034,
+    15.973576887722054
+   ]
+  },
+  {
+   "site": "kings-fields",
+   "mode": "dispatch",
+   "grant": true,
+   "drawCount": 12,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "ready",
+   "who": false,
+   "measured": false,
+   "held": false,
+   "time": 0,
+   "x": 63731.7276997188,
+   "y": 81.27830646539712,
+   "z": 17070.953163152968,
+   "speed": 52,
+   "status": "flying",
+   "label": "Surveyed Kings field shoulder: historical terrain and aircraft ground contact ready.",
+   "cohort": false,
+   "geometry": 12769,
+   "seam": "112:112,56,56,56",
+   "roads": true,
+   "bs": true,
+   "green": 15614,
+   "view": "Chase",
+   "ground": [
+    15.926654868181325,
+    15.296429274484034,
+    15.973576887722054
+   ]
+  },
+  {
+   "site": "kings-fields",
+   "mode": "flight",
+   "grant": false,
+   "drawCount": 81,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "ready",
+   "who": true,
+   "measured": true,
+   "held": false,
+   "time": 4.511111111111098,
+   "x": 63890.315928540076,
+   "y": 82.78071158200837,
+   "z": 17253.02333769265,
+   "speed": 52.04617418414163,
+   "status": "flying",
+   "label": "Surveyed Kings field shoulder: historical terrain and aircraft ground contact ready.",
+   "cohort": true,
+   "geometry": 12769,
+   "seam": "112:112,56,56,56",
+   "roads": true,
+   "bs": true,
+   "green": 14840,
+   "view": "Chase",
+   "ground": [
+    17.356389000516575,
+    16.625727498996408,
+    17.203138984420086
+   ]
+  }
+ ],
+ "errors": [],
+ "packResponses": [
+  [
+   "farm-v2.bin-Bqpqdwrw.gz",
+   200
+  ]
+ ],
+ "actual": {
+  "kind": "optical",
+  "state": {
+   "site": "kings-fields",
+   "mode": "flight",
+   "grant": false,
+   "drawCount": 59,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "ready",
+   "who": true,
+   "measured": true,
+   "held": false,
+   "time": 3.977777777777766,
+   "x": 63871.56093237176,
+   "y": 82.58656224664732,
+   "z": 17231.49100338791,
+   "speed": 52.04184902701119,
+   "status": "flying",
+   "label": "Surveyed Kings field shoulder: historical terrain and aircraft ground contact ready.",
+   "cohort": true,
+   "geometry": 15542,
+   "seam": "112:112,56,56,56",
+   "roads": true,
+   "bs": true,
+   "green": 14840,
+   "view": "Chase",
+   "ground": [
+    17.356389000516575,
+    16.625727498996408,
+    17.203138984420086
+   ]
+  },
+  "size": [
+   1080,
+   640
+  ],
+  "actual": {
+   "png": "1c789d30705cdfc251e8c58cc7506d303bc1c1330c154c4c707e3fa07c8ceb28",
+   "rgba": "ae286130732d6209c95935749d148eb0a9b3e0da1d3823e2bb9b2e827fc28876"
+  },
+  "oldImg": {
+   "triangles": 248217,
+   "draws": 144,
+   "own": 1,
+   "image": {
+    "png": "4699e3b5ee239608a2f8220dbc61be782d4b7080dd1fe5ddcab8ef6502fcf72f",
+    "rgba": "ef391cf9c624c8142246fe7c7f5fae6ff350b55004130bbd55b28b156c5a9e6e"
+   },
+   "queueSHA": "0d0d5b7f16eb3bde7106c62163a0f665f064195de6d53cf269f4f763c2022216"
+  },
+  "newImg": {
+   "triangles": 253759,
+   "draws": 144,
+   "own": 1,
+   "image": {
+    "png": "1c789d30705cdfc251e8c58cc7506d303bc1c1330c154c4c707e3fa07c8ceb28",
+    "rgba": "ae286130732d6209c95935749d148eb0a9b3e0da1d3823e2bb9b2e827fc28876"
+   },
+   "queueSHA": "0d0d5b7f16eb3bde7106c62163a0f665f064195de6d53cf269f4f763c2022216"
+  },
+  "actualGear": [
+   {
+    "x": 64392.26773499849,
+    "z": 17481.841778636768,
+    "body": 18.745093707203733,
+    "status": "stopped",
+    "notice": "Terrain contact",
+    "ground": {
+     "height": 17.345093707203734,
+     "land": true,
+     "runway": false
+    },
+    "visual": 17.345093707203734,
+    "nativeRay": 17.345093707203745
+   },
+   {
+    "x": 64286.6764141459,
+    "z": 17456.22701741374,
+    "body": 17.9920801623759,
+    "status": "stopped",
+    "notice": "Terrain contact",
+    "ground": {
+     "height": 16.5920801623759,
+     "land": true,
+     "runway": false
+    },
+    "visual": 16.5920801623759,
+    "nativeRay": 16.592080162375908
+   },
+   {
+    "x": 64337.92423004251,
+    "z": 17455.672121598396,
+    "body": 18.599234682382175,
+    "status": "stopped",
+    "notice": "Terrain contact",
+    "ground": {
+     "height": 17.199234682382176,
+     "land": true,
+     "runway": false
+    },
+    "visual": 17.199234682382176,
+    "nativeRay": 17.199234682382155
+   }
+  ],
+  "V": [
+   -0.7678456141967601,
+   0.06724813635435943,
+   -0.6370955979408944,
+   0,
+   0,
+   0.9944752755585934,
+   0.10497107364726736,
+   -0.0,
+   0.6406349293933326,
+   0.08060157851757933,
+   -0.7636034787647804,
+   0,
+   38004.32212867897,
+   -5768.082325477173,
+   53819.25167531136,
+   1.0000000000000002
+  ],
+  "P": [
+   1.1885568641534934,
+   0,
+   0,
+   0,
+   0,
+   2.0056897082590197,
+   0,
+   0,
+   0,
+   0,
+   -1.0000004571429617,
+   -1,
+   0,
+   0,
+   -0.16000003657143694,
+   0
+  ],
+  "world": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   63976.82375110042,
+   0,
+   18291.05105404871,
+   1
+  ],
+  "error": 0,
+  "pixelDelta": 7110,
+  "strong": 1652
+ },
+ "faultBefore": {
+  "kind": "post-low",
+  "flight": {
+   "x": 64391.8773069925,
+   "z": 17481.393550580553,
+   "y": 18.041521934349213,
+   "heading": 2.4481384351874063,
+   "pitch": 0.040007905582268535,
+   "bank": 0,
+   "gamma": 0.0069953810684900905,
+   "speed": 52.04697542445849,
+   "throttle": 0.56,
+   "engineOut": false,
+   "time": 4.611111111111097,
+   "vertical": 0.36408545709754553,
+   "alpha": 0.0570126057892823,
+   "stalled": false,
+   "status": "flying",
+   "notice": ""
+  },
+  "state": {
+   "site": "kings-fields",
+   "mode": "flight",
+   "grant": false,
+   "drawCount": 82,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "ready",
+   "who": true,
+   "measured": true,
+   "held": false,
+   "time": 4.611111111111097,
+   "x": 64391.8773069925,
+   "y": 18.041521934349213,
+   "z": 17481.393550580553,
+   "speed": 52.04697542445849,
+   "status": "flying",
+   "label": "Surveyed Kings field shoulder: historical terrain and aircraft ground contact ready.",
+   "cohort": true,
+   "geometry": 12769,
+   "seam": "112:112,56,56,56",
+   "roads": true,
+   "bs": true,
+   "green": 14840,
+   "view": "Chase",
+   "ground": [
+    17.356389000516575,
+    16.625727498996408,
+    17.203138984420086
+   ]
+  }
+ },
+ "heldCanvas": {
+  "before": "40bbd83dccd0365e2a20024a235222911213c71747afdd92e70c8c65e0aac0e5",
+  "after": "40bbd83dccd0365e2a20024a235222911213c71747afdd92e70c8c65e0aac0e5",
+  "size": [
+   1080,
+   640
+  ],
+  "drawsBefore": 82,
+  "drawsAfter": 82,
+  "modal": "Surveyed field terrain changed. Return to Dispatch before continuing this flight."
+ },
+ "faultEnd": {
+  "mode": "crash",
+  "flight": {
+   "x": 64391.8773069925,
+   "z": 17481.393550580553,
+   "y": 18.041521934349213,
+   "heading": 2.4481384351874063,
+   "pitch": 0.040007905582268535,
+   "bank": 0,
+   "gamma": 0.0069953810684900905,
+   "speed": 52.04697542445849,
+   "throttle": 0.56,
+   "engineOut": false,
+   "time": 4.611111111111097,
+   "vertical": 0.36408545709754553,
+   "alpha": 0.0570126057892823,
+   "stalled": false,
+   "status": "flying",
+   "notice": ""
+  },
+  "before": {
+   "x": 64391.8773069925,
+   "z": 17481.393550580553,
+   "y": 18.041521934349213,
+   "heading": 2.4481384351874063,
+   "pitch": 0.040007905582268535,
+   "bank": 0,
+   "gamma": 0.0069953810684900905,
+   "speed": 52.04697542445849,
+   "throttle": 0.56,
+   "engineOut": false,
+   "time": 4.611111111111097,
+   "vertical": 0.36408545709754553,
+   "alpha": 0.0570126057892823,
+   "stalled": false,
+   "status": "flying",
+   "notice": ""
+  },
+  "state": {
+   "site": "kings-fields",
+   "mode": "crash",
+   "grant": false,
+   "drawCount": 82,
+   "allowed": true,
+   "previous": "dispatch",
+   "phase": "stock",
+   "who": true,
+   "measured": false,
+   "held": true,
+   "time": 4.611111111111097,
+   "x": 64391.8773069925,
+   "y": 18.041521934349213,
+   "z": 17481.393550580553,
+   "speed": 52.04697542445849,
+   "status": "flying",
+   "label": "Surveyed Kings field shoulder: historical terrain and aircraft ground contact ready.",
+   "cohort": false,
+   "geometry": 12769,
+   "seam": "112:112,56,56,56",
+   "roads": true,
+   "bs": true,
+   "green": 9874,
+   "view": "Chase",
+   "ground": [
+    15.926654868181325,
+    15.296429274484034,
+    15.973576887722054
+   ]
+  },
+  "post": {
+   "x": 64392.26805744582,
+   "z": 17481.84216658539,
+   "y": 18.7450833347136,
+   "heading": 2.4481384351874063,
+   "pitch": 0.04000780087411057,
+   "bank": 0,
+   "gamma": 0.0070085398203020635,
+   "speed": 52.04707687008505,
+   "throttle": 0.56,
+   "engineOut": false,
+   "time": 4.6222222222222085,
+   "vertical": 0.36477102452088217,
+   "alpha": 0.05701241980562048,
+   "stalled": false,
+   "status": "stopped",
+   "notice": "Terrain contact"
+  },
+  "notice": null,
+  "reports": 1,
+  "uiMessage": "Surveyed field terrain changed. Return to Dispatch before continuing this flight."
+ },
+ "passed": true
+}

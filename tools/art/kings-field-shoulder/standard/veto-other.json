@@ -1,0 +1,78 @@
+{
+ "case": "other",
+ "events": [
+  {
+   "name": "initial",
+   "packRequests": 0,
+   "state": {
+    "site": "east-light",
+    "mode": "dispatch",
+    "grant": false,
+    "drawCount": 2,
+    "allowed": true,
+    "previous": "dispatch",
+    "phase": "none",
+    "who": false,
+    "measured": false,
+    "held": false,
+    "time": 0,
+    "x": 94579.19105359512,
+    "y": 57.945,
+    "z": 5480.241429066863,
+    "speed": 52,
+    "status": "flying",
+    "label": "",
+    "cohort": false,
+    "geometry": null,
+    "seam": null,
+    "roads": false,
+    "bs": false,
+    "green": 3379,
+    "view": "Chase",
+    "ground": [
+     15.926654868181325,
+     15.296429274484034,
+     15.973576887722054
+    ]
+   }
+  },
+  {
+   "name": "stable original after trusted nonqualifying launch",
+   "packRequests": 0,
+   "state": {
+    "site": "east-light",
+    "mode": "flight",
+    "grant": false,
+    "drawCount": 18,
+    "allowed": true,
+    "previous": "dispatch",
+    "phase": "none",
+    "who": false,
+    "measured": false,
+    "held": false,
+    "time": 0.3666666666666667,
+    "x": 94562.20762034837,
+    "y": 57.989942113424924,
+    "z": 5473.2265383598,
+    "speed": 52.0096016766819,
+    "status": "flying",
+    "label": "",
+    "cohort": false,
+    "geometry": null,
+    "seam": null,
+    "roads": true,
+    "bs": true,
+    "green": 3393,
+    "view": "Chase",
+    "ground": [
+     15.926654868181325,
+     15.296429274484034,
+     15.973576887722054
+    ]
+   }
+  }
+ ],
+ "errors": [],
+ "passed": true,
+ "requestNames": []
+}

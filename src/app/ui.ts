@@ -179,9 +179,13 @@ export class UI {
   button.setAttribute('aria-label',card.action??((card.status==='selected'?'Turn off ':'Preview ')+card.title));
  }
  /** This status never requests scenery; only an explicitly scoped caller may show it. */
- setLocalScenery(label:string,state:'waiting'|'ready'|'stock'|'other'){
+ isLocalSceneryReady(label:string){return this.mode==='dispatch'&&this.localSceneryState===label+'|ready'&&!$('local-scenery').hidden;}
+ setLocalScenery(label:string,state:'waiting'|'ready'|'stock'|'other',terrainContact=false){
   const key=label+'|'+state;if(this.localSceneryState===key)return;this.localSceneryState=key;
   const note=$('local-scenery');note.hidden=state==='other';
+  if(terrainContact){note.textContent=state==='ready'?label+': historical terrain and aircraft ground contact ready.':
+   state==='waiting'?'Checking the surveyed ground. Begin now to keep the original terrain and contact.':
+   state==='stock'?'This flight will use the original terrain and aircraft ground contact.':'';return;}
   note.textContent=state==='ready'?label+' preview ready.':state==='waiting'?
    'Checking '+label+'. You can begin now with the original appearance.':
    state==='stock'?'This flight will use the original appearance.':'';

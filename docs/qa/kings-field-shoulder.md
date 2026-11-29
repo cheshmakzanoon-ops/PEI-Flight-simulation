@@ -1,6 +1,10 @@
 # A field shoulder in Kings County
 
-On the existing **Kings County · fields low pass**, the ground at the left of the aircraft appears almost flat. A 2020 bare-earth survey instead resolves a shallow, broad shoulder. This study replaces the geometry under one cultivated field without changing its imagery, light direction or vegetation. **It is a detached comparison, not terrain installed in Standard.**
+One 2.56 ha cultivated field now has a broad rise under the existing **Kings County · fields low pass**. In Chase view, look left of the aircraft about four to seven simulation seconds after launch. The new terrain casts no new painted shadows: the difference comes from the shape of the ground under the same imagery and light.
+
+**To fly it:** select that departure in Standard and wait until Dispatch says **historical terrain and aircraft ground contact ready**. Click **Begin flight**. Starting earlier flies the original terrain and original contact for that entire flight. Use the supported URL `?departure=kings-fields&stockKingsFieldShoulder` to deliberately keep the original. Other departure selections and alternate scenery comparisons do not request this ground.
+
+The images below are the earlier *detached visual* test of the same measured mesh, not a photograph or a screen from every device. The [playable integration and its native checks](../../tools/art/kings-field-shoulder/standard/) are separate.
 
 ![Two unamplified pairs from a normal Chase flight over the original game surface versus a more gradual raised field shoulder](kings-field-shoulder.webp)
 
@@ -28,10 +32,12 @@ Two genuine, neutral Chase frames use the ordinary Kings fields departure, at 3.
 
 Every changed pixel fell inside the projected old-or-new terrain triangles, without a padded screen boundary. The original ordinary frame and its restored repeat matched byte-for-byte; alpha and draw order did not change. Eighteen triangles became 5,560, while the tile remained a single draw. Its vertex/index payload grew by 121,988 bytes. Keeping both geometries for rollback would retain 1,240,260 bytes of such payload, exclusive of drivers and temporary buffers. This is **not** a frame-rate benchmark.
 
-## Why it is not installed
+## Why drawing the ground alone was not enough
 
-Ground visible to the pilot and ground used for aircraft contact must agree. In a separate grid check, this candidate stood more than one metre above the old contact surface at 3,681 sampled locations. The camera evidence establishes the shape and historical agreement, not a safe flight transition, current agricultural conditions or navigation. No game option, imagery, crop or road assets, physics, or default terrain changed.
+The original terrain collision surface sat more than a metre below this mesh at 3,681 sampled positions. Simply moving the visible ground would have let the aircraft sink into it. The game now uses the actual measured triangle height in the central area, blends only the inherited physical offset through its transition, and keeps the original floor at the rim, in water, on runways and outside the field. It does not alter the flight solver.
 
-A [separate controlled flight-step rehearsal](../../tools/art/kings-field-shoulder/physical/) checks the same geometry against actual aircraft contact, rollback and a level-of-detail transition. It does not enable the terrain in Standard.
+Dispatch checks the original terrain, material, neighbours and foliage before arming this one flight. A late download cannot switch an aircraft already in the air. If the source changes at height or well outside the field, the flight returns to the original terrain without rearming. If a fault is detected before the next paint while the landing gear could reach changed ground, the simulation holds and asks the pilot to return to Dispatch instead of advancing against a different surface. A diagnostic failure after a frame has already been submitted cannot retract that image.
 
-The [replay kit](../../tools/art/kings-field-shoulder/) includes source registration, the original frozen mesh, an independent field check and a native capture recipe. Government of Canada source data: [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
+The [original native terrain comparison](../../tools/art/kings-field-shoulder/native/) and the [controlled flight-step rehearsal](../../tools/art/kings-field-shoulder/physical/) are historical, detached protocols. For their render instructions, use the linked pre-release checkout; for the playable build, use the [current player-path replay](../../tools/art/kings-field-shoulder/standard/).
+
+Historical recreational scenery, not current field conditions or real navigation. Government of Canada source data: [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).

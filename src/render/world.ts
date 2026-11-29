@@ -1,3 +1,4 @@
+import type {FieldGround,FieldSource} from './kings-field-shoulder/controller.ts';
 import {cyyg10BlockGLSL,cyyg10BlocksIntersect} from './cyyg10-white-blocks.ts';
 import type {DryContact,WoodDryPublicSource} from './wood-dry-grade-runtime.ts';
 import type {SkyRow} from './wood-sky-owner-guards.ts';
@@ -598,6 +599,15 @@ interface Patch { relief?:ActiveRelief; id:string;i:number;j:number;lod:number;s
 export class World {
  private dryWood?:DryContact;
  setWoodDryContact(contact?:DryContact){this.dryWood=contact;}
+ private kingsShoulder?:FieldGround;
+ setKingsShoulderGround(ground?:FieldGround){if(this.kingsShoulder!==ground){this.kingsShoulder=ground;this.groundVersion++;}}
+ kingsShoulderSource():FieldSource|undefined{
+  const t=this.byId.get('26-14'),m=t?.fine;
+  if(!t||!m||!t.seams||m.parent!==this.scene||!m.visible||t.coarse.visible||m.material!==t.local||
+     !(m.material instanceof THREE.ShaderMaterial)||!this.nativeRegularGroundStill(t.id,m.geometry)||t.relief||
+     m.userData.coastalRefinement||this.dryWood||this.princeLandscape?.lease.installed)return;
+  return {mesh:m as FieldSource['mesh'],seam:t.seams};
+ }
  woodDrySource():WoodDryPublicSource|undefined{
   const t=this.byId.get('21-21'),m=t?.fine,g=m?.geometry;
   if(!t||!m||!g||!m.visible||t.coarse.visible||m.parent!==this.scene||
@@ -2240,7 +2250,7 @@ export class World {
  /** Height of the submitted regular grid (including sewn tile-edge vertices).
   * Decorative roots use this, not the map or aerodynamic contact sampler. */
  visualGroundHeight(x:number,z:number){
-  return this.dryWood?.visual(x,z)??this.restoredBaywalkY(x,z)??this.provinceVisualGroundHeight(x,z);
+  return this.kingsShoulder?.visual(x,z)??this.dryWood?.visual(x,z)??this.restoredBaywalkY(x,z)??this.provinceVisualGroundHeight(x,z);
  }
  restoredBaywalkY(x:number,z:number){
   const q=this.northCourt;
@@ -2312,6 +2322,7 @@ export class World {
   }
   const stock=this.provinceFlightHeight(x,z,covered),prince=this.princeLandscape;
   if(covered&&this.dryWood)return this.dryWood.height(x,z,this.cover.distance(this.terrain,x,z),stock);
+  if(this.kingsShoulder?.contains(x,z))return this.kingsShoulder.physical(x,z,stock,covered,!!runwayAt(x,z));
   return prince?.lease.installed?prince.lease.contact(x,z,stock,covered,!!runwayAt(x,z)):stock;
  }
  private provinceFlightHeight(x:number,z:number,covered:boolean){

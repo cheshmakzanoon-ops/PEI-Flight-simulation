@@ -1,3 +1,4 @@
+import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
 import {CYYG10_GROUND_SITE,cyyg10BlocksRequested,cyyg10Registration} from './render/cyyg10-white-blocks.ts';
 import {ELMIRA_STATION_SITE,elmiraRequested} from './render/elmira-station/site.ts';
 import{mappedCrossingsRequested}from'./render/mapped-crossings.ts';
@@ -711,7 +712,30 @@ async function run(){
  let eastWallDrawn=false;
  let eastWallPreview:ReturnType<typeof makeEastPointWallPreview<THREE.Mesh>>|undefined;
  let woodDry:import('./render/wood-dry-grade-runtime.ts').WoodDryGradeRuntime|undefined;
+ let kingsShoulder:import('./render/kings-field-shoulder/controller.ts').KingsFieldShoulder|undefined;
+ const shoulderAllowed=standardKingsFieldShoulder(new URLSearchParams(location.search))&&standardLandAtlasMatches(terrain,terrainSha,cover);
+ let shoulderLoading=false,shoulderUnable=false,shoulderLabel=false,shoulderReadyDisplayed=false;
+ const clearShoulderDispatch=()=>{shoulderReadyDisplayed=false;kingsShoulder?.reset();if(shoulderLabel){
+  ui.setLocalScenery('Surveyed Kings field shoulder','other',true);shoulderLabel=false;
+ }};
+ const demandKingsShoulder=()=>{
+  if(!shoulderAllowed||shoulderLoading||kingsShoulder||shoulderUnable)return;
+  shoulderLoading=true;
+  void import('./render/kings-field-shoulder/controller.ts').then(m=>{
+   const clear=m.fieldClearance();
+   kingsShoulder=new m.KingsFieldShoulder(()=>world.kingsShoulderSource(),()=>!gl.isContextLost()&&
+    renderer.getContext()===gl&&!renderer.xr.isPresenting&&!renderer.getRenderTarget()&&!renderer.shadowMap.enabled&&!scene.overrideMaterial&&
+    !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&camera.layers.mask===1&&!camera.reversedDepth&&gl.getContextAttributes()?.depth===true&&renderer.sortObjects&&renderer.autoClear&&renderer.autoClearDepth&&renderer.capabilities.logarithmicDepthBuffer&&
+    gl.getParameter(gl.SAMPLES)===4&&roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&buildings?.sourceAtlasSha256===CANOPY_FENCE.pins.buildings&&
+    clear(vegetation.ordinarySceneryCrownRoster()),g=>world.setKingsShoulderGround(g),()=>verifyDecodedCover(cover));
+  },()=>{shoulderUnable=true;}).finally(()=>{shoulderLoading=false;});
+ };
  const start=(i:number,trustedBegin=false)=>{
+  const shoulderRoute=SITES[i]?.id==='kings-fields',shoulderFromDispatch=shoulderRoute&&trustedBegin&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&kingsShoulder?.stage==='ready'&&shoulderReadyDisplayed&&f.time===0&&
+   f.x===projectSite(SITES[i].lon,SITES[i].lat).x&&f.z===projectSite(SITES[i].lon,SITES[i].lat).z&&ui.isLocalSceneryReady('Surveyed Kings field shoulder');
+  shoulderReadyDisplayed=false;
+  if(!shoulderFromDispatch)kingsShoulder?.reset();
   const woodFromDispatch=trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&
    SITES[i]?.id===WOOD_ISLANDS_HARBOUR_DEPARTURE.id;
   if(woodDry)world.setWoodDryContact();
@@ -749,6 +773,7 @@ async function run(){
   const quayFromDispatch=i===activeSite&&quayDispatch();
   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
   reposition(i);
+  if(shoulderRoute&&kingsShoulder)kingsShoulder.begin(f,shoulderFromDispatch,world.groundHeight(f.x,f.z));
   woodDry?.beginFlight(f,woodFromDispatch);
   basinFinish?.begin(basinFrame(),basinFromDispatch);
   eastRim?.begin(eastRimFrame(),eastRimFromDispatch);
@@ -768,6 +793,7 @@ async function run(){
   practiceFailure:(out:boolean)=>setEngineOut(f,out),
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
+   if(i!==activeSite&&(shoulderLabel||kingsShoulder))clearShoulderDispatch();
    if(i!==activeSite){
     hangar9Apron?.dispatch(false);
     seawardRoof?.reset();if(basinFinishAsked)resetBasinFinish();if(eastRimAsked)resetEastRim();if(railShingleAsked)resetRailShingle();
@@ -781,6 +807,10 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'||before==='dispatch'&&after!=='flight'){
+    if(shoulderLabel||kingsShoulder)clearShoulderDispatch();
+    if(after==='dispatch'&&shoulderAllowed&&ui.selected===activeSite&&SITES[activeSite]?.id==='kings-fields'&&f.time>0)reposition(activeSite);
+   }
    if(before==='dispatch'&&after!=='flight')seawardRoof?.reset();
    if(basinFinishAsked&&(after==='dispatch'||before==='dispatch'&&after!=='flight')){
     resetBasinFinish();
@@ -804,7 +834,8 @@ async function run(){
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
  const resize=()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ window.addEventListener('pagehide',()=>kingsShoulder?.reset(),{once:true});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  const layerWarnings:string[]=[];const warn=(layer:string,e:unknown)=>{layerWarnings.push(layer);ui.setWarnings(layerWarnings);console.warn(layer+' layer unavailable',e);};
  let roads:Roads|undefined,buildings:Buildings|undefined,sidewalks:Sidewalks|undefined,parking:ParkingSurfaces|undefined;
  let basilicaSun:import('./render/basilica-local-sun.ts').BasilicaLocalSun|undefined;
@@ -1236,8 +1267,11 @@ async function run(){
    camera.fov===53&&camera.zoom===1,
    c=>world.setWoodDryContact(c),()=>verifyDecodedCover(cover),worldBase);
  }).catch(()=>{/** The literal option remains stock if loading fails. */});
+ let beforeShoulderPaint:(()=>boolean)|undefined,shoulderDrawFault:(()=>boolean)|undefined;
  let beforeWoodPaint:(()=>boolean)|undefined;
  const drawWorld=()=>{
+  if(beforeShoulderPaint&&!beforeShoulderPaint())return;
+  if(kingsShoulder?.measured){if(!kingsShoulder.draw(standardWorld,renderer,scene,camera)&&shoulderDrawFault?.())standardWorld();return;}
   if(beforeWoodPaint&&!beforeWoodPaint())return;
   if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();
  };
@@ -1254,6 +1288,33 @@ async function run(){
   }
   if(ui.mode==='dispatch'&&ui.selected!==activeSite)reposition(ui.selected);
   const dispatch=ui.mode==='dispatch',playing=ui.mode==='flight';
+  beforeShoulderPaint=undefined;shoulderDrawFault=undefined;
+  const fieldRoute=shoulderAllowed&&SITES[activeSite]?.id==='kings-fields'&&ui.selected===activeSite;
+  if(dispatch&&fieldRoute){
+   demandKingsShoulder();kingsShoulder?.dispatch(true,oldMode!=='dispatch');
+   const phase=kingsShoulder?.stage;ui.setLocalScenery('Surveyed Kings field shoulder',phase==='ready'?'ready':phase==='stock'||shoulderUnable?'stock':'waiting',true);shoulderLabel=true;
+  }else if(dispatch){
+   kingsShoulder?.dispatch(false);if(shoulderLabel){ui.setLocalScenery('Surveyed Kings field shoulder','other',true);shoulderLabel=false;}
+  }
+  const fieldRetained=fieldRoute&&(playing||ui.mode==='paused'||ui.mode==='crash'||(['map','help','credits'].includes(ui.mode)&&['flight','paused','crash'].includes(ui.previous)));
+  const fieldMode=dispatch?'stock':kingsShoulder?.before(f,fieldRetained);
+  const fieldMessage='Surveyed field terrain changed. Return to Dispatch before continuing this flight.';
+  if(fieldMode==='hold'){acc=0;time-=delta;if(playing)ui.stop(fieldMessage);return;}
+  const fieldBefore=fieldMode==='measured'?{...f}:undefined,fieldAcc=acc;
+  let fieldStop:string|undefined,fieldBlocked=false;
+  if(fieldBefore)beforeShoulderPaint=()=>{
+   if(fieldBlocked)return false;const phase=kingsShoulder?.after(fieldBefore,f);
+   if(phase==='hold'){
+    fieldBlocked=true;Object.assign(f,fieldBefore);acc=fieldAcc;time-=delta;ui.stop(fieldMessage);return false;
+   }
+   if(fieldStop)ui.stop(fieldStop);
+   return true;
+  };
+  if(fieldBefore)shoulderDrawFault=()=>{
+   if(fieldBlocked)return false;
+   if(kingsShoulder?.rejectFrame(fieldBefore,f)==='hold'){fieldBlocked=true;Object.assign(f,fieldBefore);acc=fieldAcc;time-=delta;ui.stop(fieldMessage);return false;}
+   return true;
+  };
   beforeWoodPaint=undefined;
   const woodRoute=SITES[activeSite]?.id===WOOD_ISLANDS_HARBOUR_DEPARTURE.id&&ui.selected===activeSite;
   if(woodDry&&dispatch){
@@ -1434,7 +1495,7 @@ async function run(){
    acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);acc-=FIXED_STEP;}
    if(f.status==='stopped'){
     const note=mainland?.isLand(f.x,f.z)?'Mainland scenery boundary':f.notice;
-    if(woodBefore)woodStop=note;else ui.stop(note);
+    if(fieldBefore)fieldStop=note;else if(woodBefore)woodStop=note;else ui.stop(note);
    }
    const ll=geographic(f.x,f.z),[W,S,E,N]=terrain.spec.bounds;
    if(ll.lon<W-.07||ll.lon>E+.07||ll.lat<S-.04||ll.lat>N+.04){f.status='stopped';ui.stop('Outside the survey area');}
@@ -1804,6 +1865,8 @@ async function run(){
     }
    }
   }
+  // Do not consume a promise surfacing between a click and a later frame: require one completed ready Dispatch paint.
+  shoulderReadyDisplayed=!!(dispatch&&fieldRoute&&kingsShoulder?.stage==='ready'&&ui.isLocalSceneryReady('Surveyed Kings field shoulder'));
   if(diagnostic&&woodDry)Object.assign(window,{islandAirWoodDry:{stage:woodDry.dispatchState,
    mode:woodMode,measured:woodDry.usesMeasured,denied:woodDenied}});
   if(diagnostic&&capeLightPreview)Object.assign(window,{islandAirNorthCapeLightPreview:{...capeLightPreview.state,authorityReady:capeLightSupported()}});

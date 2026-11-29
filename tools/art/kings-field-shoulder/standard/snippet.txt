@@ -1,0 +1,38 @@
+ const KF=window as any,kw=world as any,route=()=>SITES[activeSite]?.id,core=[[64391.8773069925,17481.393550580553,18.041521934349213],[64286.2859861392,17455.77878935666,17.36107838674036],[64337.53380203647,17455.223893542112,17.988357936071203]] as const;
+ const oq=()=>kw.byId.get('26-14')?.fine as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+ KF.__kc={records:[],errors:[],participating:0};const K=KF.__kc;
+ K.freezeFrame=false;K.sceneDraws=0;K.freeze=(on:boolean)=>{K.freezeFrame=on;return K.sceneDraws;};
+ const current=()=>{const m=oq(),a=(kingsShoulder as any);return{site:route(),mode:ui.mode,grant:shoulderReadyDisplayed,drawCount:K.sceneDraws,allowed:shoulderAllowed,previous:ui.previous,phase:a?.stage??(shoulderLoading?'loading':'none'),who:a?.who===f,measured:!!a?.measured,held:!!a?.held,time:f.time,x:f.x,y:f.y,z:f.z,speed:f.speed,status:f.status,
+  label:document.getElementById('local-scenery')?.textContent,cohort:!!kw.kingsShoulder,geometry:m?.geometry.attributes.position.count,seam:kw.byId.get('26-14')?.seams,roads:roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road,bs:buildings?.sourceAtlasSha256===CANOPY_FENCE.pins.buildings,green:vegetation.ordinarySceneryCrownRoster().total,view:names[view],ground:core.map(([x,z])=>world.surface(x,z).height)};};K.state=current;
+ const need=(c:unknown,s:string)=>{if(!c)throw Error('warm Kings test: '+s);};
+ const ray=(m:THREE.Mesh,x:number,z:number)=>new THREE.Raycaster(new THREE.Vector3(x,200,z),new THREE.Vector3(0,-1,0),0,400).intersectObject(m,false)[0]?.point.y;
+ const neutral={pitch:0,roll:0,yaw:0,power:0,brake:false},runGear=(m:THREE.Mesh)=>core.map(([x,z,y])=>{const test=spawn(SITES[activeSite],sceneSurface);Object.assign(test,{x,y,z});step(test,neutral,sceneSurface);return {x:test.x,z:test.z,body:test.y,status:test.status,notice:test.notice,ground:sceneSurface(test.x,test.z),visual:world.visualGroundHeight(test.x,test.z),nativeRay:ray(m,test.x,test.z)};});
+ let mutation:('pre-low'|'post-low'|'high'|undefined),priorF:typeof f|undefined;
+ const inject=()=>{const m=oq(),q=(kingsShoulder as any)?.proof;need(m&&q&&m.geometry===q.old,'truthful ordinary source before fault');const a=m!.geometry.getAttribute('normal') as THREE.BufferAttribute;K.snapshotNormal=a;
+  m!.geometry.setAttribute('normal',a.clone());};
+ K.fault=(kind:'pre-low'|'post-low'|'high')=>{need(kingsShoulder?.measured&&ui.mode==='flight'&&(kind==='pre-low'||kind==='post-low'||kind==='high'),'valid test operator');const [x,z,y]=core[0];
+  f.x=x;f.z=z;if(kind!=='high')f.y=y;else f.y=88;priorF={...f};mutation=kind;K.faultBefore={kind,flight:{...f},state:current()};if(kind!=='post-low')inject();K.freezeFrame=false;return K.faultBefore;};
+ K.repair=()=>{const m=oq(),n=K.snapshotNormal;need(m&&n,'known pre-test field attribute');m!.geometry.setAttribute('normal',n);};
+ const afterWorldFault=()=>{if(mutation==='post-low'){K.afterRealStep={...f};inject();mutation=undefined;}};
+ K.faultRead=()=>({mode:ui.mode,flight:{...f},before:priorF,state:current(),post:K.afterRealStep,notice:document.querySelector('#message')?.textContent,reports:K.records.length,uiMessage:document.querySelector('#modal h2')?.textContent});
+ K.positive=false;K.target=3.95;K.watch=(on:boolean,t=3.95)=>{K.positive=on;K.target=t;};
+ const rr=renderer.render,real=renderer.renderBufferDirect;
+ renderer.render=function(s,c){if(s!==scene||c!==camera)return rr.call(this,s,c);K.sceneDraws++;
+  const m=oq(),q=(kingsShoulder as any),hot=q?.proof,old=hot?.old,next=hot?.next,armed=q?.measured===true;
+  const collect=K.positive&&route()==='kings-fields'&&ui.mode==='flight'&&f.status==='flying'&&f.time>=K.target&&(K.records.length===0||K.records[0].kind==='phase');
+  const sample=!!(m&&armed&&ui.mode==='flight'&&!K.errors.length&&K.participating<20);
+  if(!collect&&!sample)return rr.call(this,s,c);
+  let count=0;const ordered:any[]=[];
+  renderer.renderBufferDirect=function(...r){if(r[4]===m){count++;if(armed)need(r[2]===next,'actual route draw consumed genuine measured geometry');}if(collect)ordered.push(r[4]===m?['26-14']:[r[4].uuid,r[2].uuid,r[3].uuid,r[5]?.start??0]);return real.apply(this,r);};
+  let result;try{result=rr.call(this,s,c);}finally{renderer.renderBufferDirect=real;}
+  if(sample&&count===1){K.participating++;K.lastNative={state:current(),count,active:true,ray:ray(m!,core[0][0],core[0][1]),submitted:renderer.info.render.triangles};}
+  if(!collect||!m||K.errors.length)return result;
+  try{need(q&&armed&&m.geometry===next&&count===1&&f.time<K.target+.25,'real normal measured route/camera at t4');
+   const actual=renderer.domElement.toDataURL('image/png'),actualGear=runGear(m),size=[renderer.domElement.width,renderer.domElement.height];
+   need(actualGear.every(a=>a.status==='stopped'&&a.nativeRay!==undefined&&Math.abs(a.body!-a.nativeRay!-1.4)<1e-8),'actual native terrain-stop endpoints');
+   const again=(g:THREE.BufferGeometry)=>{const entries:any[]=[];let own=0;const actualWitness=m.onAfterRender;m.onAfterRender=THREE.Object3D.prototype.onAfterRender;renderer.renderBufferDirect=function(...v){if(v[4]===m){own++;need(v[2]===g&&v[3]===m.material,'fixed owner + unchanged appearance');}entries.push(v[4]===m?['26-14']:[v[4].uuid,v[2].uuid,v[3].uuid,v[5]?.start??0]);return real.apply(this,v);};m.geometry=g;
+    try{rr.call(this,scene,camera);return{png:renderer.domElement.toDataURL('image/png'),entries,triangles:renderer.info.render.triangles,draws:renderer.info.render.calls,own};}finally{renderer.renderBufferDirect=real;m.geometry=next;m.onAfterRender=actualWitness;}};
+   const oldImg=again(old),newImg=again(next);
+   need(newImg.png===actual&&newImg.own===1&&oldImg.own===1&&newImg.triangles-oldImg.triangles===5542&&newImg.draws===oldImg.draws&&JSON.stringify(ordered)===JSON.stringify(oldImg.entries)&&JSON.stringify(ordered)===JSON.stringify(newImg.entries),'original actual native equals returned measured and same queue');
+   K.records.push({kind:'optical',state:current(),size,actual,oldImg,newImg,actualGear,V:camera.matrixWorldInverse.elements.slice(),P:camera.projectionMatrix.elements.slice(),world:m.matrixWorld.elements.slice(),error:gl.getError()});K.positive=false;
+  }catch(e){K.errors.push(String(e));}return result;};

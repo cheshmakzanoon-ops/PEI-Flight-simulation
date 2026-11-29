@@ -181,6 +181,11 @@ export function princeFieldPassRequested(q:URLSearchParams){
   q.getAll('scenery').every(v=>!v||v==='standard');
 }
 
+/** Only an ordinary Standard launch may request this local contact surface. Explicit art/review URLs remain original. */
+export function standardKingsFieldShoulder(q:URLSearchParams){
+ return [...q.keys()].every(k=>k==='departure'||k==='scenery'||k==='diagnostics')&&q.getAll('departure').length<=1&&
+  q.getAll('scenery').length<=1&&q.getAll('scenery').every(v=>!v||v==='standard')&&q.getAll('diagnostics').length<=1;
+}
 export function kingsDunesFieldPassRequested(q:URLSearchParams){
  const modes=q.getAll('scenery');
  return !q.has('stockKingsDunesFieldPass')&&!q.has('qa')&&standardComparisonQuery(q)&&
@@ -334,7 +339,7 @@ export function standardDuneGrassRequested(q:URLSearchParams){
 }
 // Comparison switches exempt only their owning feature. The flag itself
 // cannot move another Standard layer onto its historical reference path.
-const STANDARD_COMPARISON_KEYS=new Set(['departure','scenery','diagnostics','qa','quartermasterQuayStudy',
+const STANDARD_COMPARISON_KEYS=new Set(['stockKingsFieldShoulder','departure','scenery','diagnostics','qa','quartermasterQuayStudy',
  'stockSpinnakersDeck','stockStationExterior','stockCanopyLight','stockRegionalCanopy','stockOpenRipples','stockForestFloor','stockTracadieOrtho','stockCountyOrtho','stockInlandOrtho','stockConfederationTrail','stockCoastalMarsh','stockPrinceSurveyRoof','stockPrinceRoofContact','stockSourisShoreline','stockRegionalWind','stockEastPointPhaseII','stockRegionalWindLight','stockRegionalWindRotorLight','stockWoodlandVolumeCull','basilicaExteriorStudy','stockBasilicaExterior','basilicaYardSun','stockBasilicaSun','seacowExteriorStudy','stockSeacowExterior','sourisKnightExterior','stockSourisKnight','dalvayWaterOptics','stockDalvayWaterOptics','dalvayExteriorStudy','stockDalvayExterior','dalvayGlazingStudy','stockDalvayGlazing','olearyExteriorStudy','stockOlearyExterior','stockOlearyIndustrial','stockOlearyStation','olearyWarehouseStudy','stockOlearyWarehouse','summersideTerminalWallPreview','stockSummersideTerminalWalls','stockRusticoHarbourRoof','stockRusticoLighthouse','stockRusticoNeighbourRoof','stockGreenGablesHouse','stockFoundersWestWall','olearyAccessRoofReview','stockOlearyAccessRoof','sourisWestWallReview','stockSourisWestFacing','stockGeorgetownSchoolWalls','capeTryonRockReview','stockCapeTryonRock','capeTryonWaterReview','capeTryonSkySeatReview','runway03PavementReview','stockRunway03Pavement','stockSummersideRunwayPavement','stockAircraftRunwayCast','stockBordenCoast','stockIndianRiver','stockCavendishWater','stockKingsRidge','stockKingsFieldPass','stockQueensFieldPass','stockPrinceFieldPass','stockKingsDunesFieldPass','stockPrinceLowFieldPass','stockDispatchWoodland','stockQuartermasterSeawardRoof']);
 /** New admission for a manually selected route; preserve legacy, Detail,
  * separate scene comparisons and all unknown/mixed configurations. */

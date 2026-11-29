@@ -146,7 +146,7 @@ For a low offshore approach in Kings County, choose [Souris · waterfront pass](
 
 ## Detached art and material fixtures
 
-The [Kings County field shoulder](qa/kings-field-shoulder.md) compares two ordinary Chase frames with a measured 2.56 ha terrain replacement. This is a detached visual comparison, not new default scenery.
+The **Kings County · fields low pass** can fly over a [survey-based 2.56 ha field shoulder](qa/kings-field-shoulder.md). Select that departure in Standard, wait for “historical terrain and aircraft ground contact ready,” then click **Begin flight**. Starting early keeps the original ground for the entire flight. The terrain shape and aircraft contact change together; imagery, farms and other departures do not.
 
 The [Charlottetown Flight Service Station exterior study](../tools/art/charlottetown-fss-exterior/) shows the dark canted cab, pale shaft shoulders and stepped lower annex at both close and flight size. It is not a surveyed replacement and is not mounted in the simulator.
 

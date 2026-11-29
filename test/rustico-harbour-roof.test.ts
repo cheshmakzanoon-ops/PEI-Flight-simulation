@@ -98,6 +98,16 @@ test('Standard selects this alone; veto and existing optional /268 do not change
   const baseline=q(usual+extra),veto=q(usual+extra+'&stockRusticoHarbourRoof');
   for(const [key,fn] of selectors){
    const select=fn as (opts:URLSearchParams)=>unknown;
+   if(key==='standardKingsFieldShoulder'){
+    // The Kings owner has a strict raw query allowlist, not a normalized
+    // optics selector. It admits no field on this Rustico departure even
+    // when the raw query by itself is otherwise suitable for a Kings start.
+    assert.equal(select(veto),false,key+' '+extra);
+    const ownsKings=(q:URLSearchParams)=>q.get('departure')==='kings-fields'&&select(q);
+    assert.equal(ownsKings(baseline),false,key+' original Rustico');
+    assert.equal(ownsKings(veto),false,key+' stock Rustico roof');
+    continue;
+   }
    assert.deepEqual(select(veto),select(baseline),key+' '+extra);
   }
  }

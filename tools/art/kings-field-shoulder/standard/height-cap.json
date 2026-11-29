@@ -1,0 +1,18 @@
+{
+  "scope": "Continuous local height upper bounds in virtual game metres. On each old source triangle, clamp to every intersecting atlas bilinear cell; the residual maximum occurs on a polygon edge (affine or interior saddle). Solve each edge quadratic, then bound Ny + (1-weight)*(S-O) per parent. Values are conservatively rounded up. Not a real-world clearance or navigation result.",
+  "parentUpperMetres": [
+    18.247922,
+    19.136417,
+    19.257469,
+    19.231582,
+    19.054269,
+    16.069642,
+    16.933462,
+    17.741791,
+    18.555034
+  ],
+  "physicalUpperMetres": 19.257469,
+  "stockUpperMetres": 18.120001,
+  "drawnUpperMetres": 18.472636,
+  "gameDismissLimit": 20
+}

@@ -1,0 +1,78 @@
+{
+ "case": "explicit",
+ "events": [
+  {
+   "name": "initial",
+   "packRequests": 0,
+   "state": {
+    "site": "kings-fields",
+    "mode": "dispatch",
+    "grant": false,
+    "drawCount": 2,
+    "allowed": false,
+    "previous": "dispatch",
+    "phase": "none",
+    "who": false,
+    "measured": false,
+    "held": false,
+    "time": 0,
+    "x": 63731.7276997188,
+    "y": 81.27830646539712,
+    "z": 17070.953163152968,
+    "speed": 52,
+    "status": "flying",
+    "label": "",
+    "cohort": false,
+    "geometry": 12769,
+    "seam": "112:112,56,56,56",
+    "roads": false,
+    "bs": false,
+    "green": 14393,
+    "view": "Chase",
+    "ground": [
+     15.926654868181325,
+     15.296429274484034,
+     15.973576887722054
+    ]
+   }
+  },
+  {
+   "name": "stable original after trusted nonqualifying launch",
+   "packRequests": 0,
+   "state": {
+    "site": "kings-fields",
+    "mode": "flight",
+    "grant": false,
+    "drawCount": 17,
+    "allowed": false,
+    "previous": "dispatch",
+    "phase": "none",
+    "who": false,
+    "measured": false,
+    "held": false,
+    "time": 0.31111111111111106,
+    "x": 63742.66052756537,
+    "y": 81.31093926351451,
+    "z": 17083.504563789258,
+    "speed": 52.00849029885331,
+    "status": "flying",
+    "label": "",
+    "cohort": false,
+    "geometry": 12769,
+    "seam": "112:112,56,56,56",
+    "roads": true,
+    "bs": true,
+    "green": 15585,
+    "view": "Chase",
+    "ground": [
+     15.926654868181325,
+     15.296429274484034,
+     15.973576887722054
+    ]
+   }
+  }
+ ],
+ "errors": [],
+ "passed": true,
+ "requestNames": []
+}

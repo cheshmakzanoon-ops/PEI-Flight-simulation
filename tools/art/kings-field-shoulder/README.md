@@ -1,12 +1,14 @@
 # Kings fields: survey-based terrain comparison
 
-**A detached Three.js rendering proof.** Nothing here is read by the released simulator. Start with the [paired images and findings](../../../docs/qa/kings-field-shoulder.md).
+**Survey-based terrain and its evidence.** The original detached study below predates the [playable, warm-Dispatch integration](standard/). The released game reuses the authenticated geometry packet, not the study harness. Start with the [paired images and findings](../../../docs/qa/kings-field-shoulder.md).
 
 | Folder | Contents |
 | --- | --- |
 | [source](source/) | Registered source, frozen author/sample rules, exact mesh generator, rejection/repair of the original collar, independent geometry and same-campaign spatial holdout receipts. No downloaded laser points or author elevations. |
 | [geometry](geometry/) | Derived little-endian numerical mesh in an authenticated 68,699-byte gzip, its face-parent table, wire description and resource accounting. No source imagery. |
 | [native](native/) | Isolated ordinary-route build/capture, two native framebuffer receipts, projection verifier and image-plate recipe. No runtime option or mounted contact. |
+
+**Historical replay:** run the original `native` and `physical` capture recipes in the [pre-promotion checkout](https://github.com/cheshmakzanoon-ops/PEI-Flight-simulation/tree/9c7eed4e6f19f8000f7fc3baa73428026aaacfaa/tools/art/kings-field-shoulder). They deliberately compare the original application with a private mesh injection. Do not layer their injection over today's playable route. The source/geometry files remain usable independently.
 
 ### 1. Restore and check the signed mesh offline
 
@@ -42,4 +44,4 @@ python3 "$T/native/plate.py" "$W/raw" "$W/comparison.webp"
 
 The copied game boots on the normal `?departure=kings-fields` route; no production file changes. It renders both states inside a native Three.js frame after the terrain tile is ready, with separate ownership diagnostics, then restores the original. All eighteen raw PNGs, including ordinary and rollback frames, are required by the independent scorer. The SVG-free, lossless plate uses unamplified native pixels, nearest-pixel crops and DejaVu Sans. The source/build recipe was checked against main at `afbb4c1e`; the operational main and relevant terrain/flight code match the captured version. See [source geometry](source/GEOMETRIC-V2.json), [native capture](native/native-receipt.json), [un-padded independent world projection](native/NATIVE-FINAL-REVIEW.json), and the [literal acceptance rules](source/ACCEPTANCE.md).
 
-Data credit and limitations: Natural Resources Canada, [High Resolution Digital Elevation Model](https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995) and [LiDAR point clouds](https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947), [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada). This is historical soil geometry interpreted in the simulator. It is not an independent capture date, navigational surface, current field survey or released change in landing response.
+Data credit and limitations: Natural Resources Canada, [High Resolution Digital Elevation Model](https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995) and [LiDAR point clouds](https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947), [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada). This is historical soil geometry interpreted in the simulator. It is not an independent capture date, navigational surface, current field survey or released change in landing response from this detached study alone; see the [playable successor](standard/) for measured ground contact.

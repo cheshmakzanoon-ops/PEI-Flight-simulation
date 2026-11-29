@@ -10,7 +10,9 @@ Twenty-six probes tested seven unchanged boundary locations, seven blended trans
 
 Twelve more actual moving native submissions stayed coupled over 19.63 m. A **controlled distant call to the real terrain streamer**, not a flown cross-island route, then changed N112→N56→new N112; stock contact returned and the old high-detail geometry could not reinstall itself. The test does not certify a warm Dispatch activation, safe near-gear failure during flight, or current field conditions. Nothing here is read by the released game.
 
-### Replay from a checkout
+### Replay the historical controlled checkout
+
+Use [the pre-promotion code and this fixture together](https://github.com/cheshmakzanoon-ops/PEI-Flight-simulation/tree/9c7eed4e6f19f8000f7fc3baa73428026aaacfaa/tools/art/kings-field-shoulder/physical). For the newer ordinary player path, see [Standard](../standard/).
 
 Node 24, the checkout’s installed dependencies (`npm ci`), Python 3.11+ with Playwright, Pillow and NumPy, GNU patch and Chromium are required. Set `PEI_CHROME` if Chromium is not available through Playwright or the system path. Use identical displays/engine when comparing exact image hashes; timings and light state can otherwise differ.
 
