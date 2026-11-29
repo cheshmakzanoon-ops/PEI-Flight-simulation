@@ -1,3 +1,4 @@
+import type {DryContact,WoodDryPublicSource} from './wood-dry-grade-runtime.ts';
 import type {SkyRow} from './wood-sky-owner-guards.ts';
 import type {DeviceAperture} from './wood-blend-disjoint.ts';
 import type {WoodSkyUnderlay} from './wood-sky-underlay.ts';
@@ -590,6 +591,16 @@ type KingsCrownStage={owner:Patch;stock:THREE.Mesh;measured:THREE.Mesh;morph:Kin
 type StMarysProposedGround=Readonly<{mesh:THREE.Mesh;gradeId:string;bounds:readonly [number,number,number,number];inChangedSupport:(x:number,z:number)=>boolean}>;
 interface Patch { relief?:ActiveRelief; id:string;i:number;j:number;lod:number;seams?:string;local:THREE.ShaderMaterial;status:'idle'|'loading'|'ready'|'missing'|'uncovered';retryAt?:number;failures?:number;detail?:THREE.Texture;detailSince?:number;coarse:THREE.Mesh;fine?:THREE.Mesh; x0:number;z0:number;w:number;d:number; }
 export class World {
+ private dryWood?:DryContact;
+ setWoodDryContact(contact?:DryContact){this.dryWood=contact;}
+ woodDrySource():WoodDryPublicSource|undefined{
+  const t=this.byId.get('21-21'),m=t?.fine,g=m?.geometry;
+  if(!t||!m||!g||!m.visible||t.coarse.visible||m.parent!==this.scene||
+     !this.nativeRegularGroundStill('21-21',g)||m.material!==t.local||
+     !(m.material instanceof THREE.ShaderMaterial))return;
+  return {mesh:m as WoodDryPublicSource['mesh'],terrain:this.terrain};
+ }
+
  private woodOldCurtain?:THREE.Mesh;
  private woodOldOcean?:THREE.Mesh;
  private woodSkyUnderlay?:WoodSkyUnderlay;
@@ -2204,7 +2215,7 @@ export class World {
  /** Height of the submitted regular grid (including sewn tile-edge vertices).
   * Decorative roots use this, not the map or aerodynamic contact sampler. */
  visualGroundHeight(x:number,z:number){
-  return this.restoredBaywalkY(x,z)??this.provinceVisualGroundHeight(x,z);
+  return this.dryWood?.visual(x,z)??this.restoredBaywalkY(x,z)??this.provinceVisualGroundHeight(x,z);
  }
  restoredBaywalkY(x:number,z:number){
   const q=this.northCourt;
@@ -2275,6 +2286,7 @@ export class World {
    return f?baywalk+f*(this.provinceFlightHeight(x,z,true)-this.provinceVisualGroundHeight(x,z)):baywalk;
   }
   const stock=this.provinceFlightHeight(x,z,covered),prince=this.princeLandscape;
+  if(covered&&this.dryWood)return this.dryWood.height(x,z,this.cover.distance(this.terrain,x,z),stock);
   return prince?.lease.installed?prince.lease.contact(x,z,stock,covered,!!runwayAt(x,z)):stock;
  }
  private provinceFlightHeight(x:number,z:number,covered:boolean){

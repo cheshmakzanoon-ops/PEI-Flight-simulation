@@ -145,3 +145,7 @@ verified facade experiment without adding it to the player.
 The [Montague warehouse survey hold](qa/montague-warehouse.md) records a
 visible stock model and independently failed roof-shape and ground-datum
 gates. It does not change the simulation.
+
+[Wood Islands dry terrain option](qa/wood-islands-dry-flight.md) covers
+the authenticated uphill ground mesh, its linked aircraft contact and
+the stock fallback on a fresh restart.

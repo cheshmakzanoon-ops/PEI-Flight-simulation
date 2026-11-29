@@ -1,0 +1,135 @@
+{
+  "scope": "Simulator QA, no present-day geographic validation.",
+  "combinedBuild": {
+    "parentWithCapitalRoof": "3990125b5031f605a0a8aa8d967a8e1646c85729",
+    "testsLocal": 977,
+    "strictTypeScriptAndProductionBuild": true,
+    "bundleManifestSha256": "ac65041891edc8cb23040cd2583c1f8bf58dc01920f973d8e8e03d68b8d959fd",
+    "ordinaryRealBeginFlight": {
+      "status": "OPT-IN SUPPORTED PLAYABLE SMOKE PASS",
+      "scope": "Exact potential user opt-in route; no scene injection beyond draw observation, no isolated catalog QA. Private.",
+      "errors": [],
+      "external": [],
+      "cold": {
+        "defaultDefaultDraw75K": true,
+        "zeroChunkOrData": true
+      },
+      "dispatch": {
+        "stage": "ready",
+        "mode": null,
+        "measured": false,
+        "denied": false
+      },
+      "flight": {
+        "wordsSeen": 36,
+        "position": [
+          35072.96531434003,
+          61340.130683594456
+        ],
+        "status": {
+          "stage": "ready",
+          "mode": "measured",
+          "measured": true,
+          "denied": false
+        },
+        "drawingBuffer": [
+          960,
+          600
+        ]
+      }
+    }
+  },
+  "recoveryEarlierBuilds": {
+    "1200x760To1050x720": {
+      "status": "PRIVATE PRODUCT RESTART FALLBACK PASS",
+      "errors": [],
+      "external": [],
+      "scope": "Visible supported route, real dispatcher confirmation and real Restart flight after input raster changed. No flight-state injection.",
+      "dispatch": {
+        "stage": "ready",
+        "mode": null,
+        "measured": false,
+        "denied": false
+      },
+      "beforeResize": {
+        "d": {
+          "stock": 18,
+          "measured": 7
+        },
+        "w": {
+          "stage": "ready",
+          "mode": "measured",
+          "measured": true,
+          "denied": false
+        }
+      },
+      "holdBeforeRestart": {
+        "stock": 18,
+        "measured": 8
+      },
+      "visibleHold": true,
+      "afterActualRestart": {
+        "watch": {
+          "stock": 26,
+          "measured": 8
+        },
+        "mode": "flight",
+        "ground": {
+          "stage": "stock",
+          "mode": "stock",
+          "measured": false,
+          "denied": false
+        }
+      }
+    },
+    "1280x720To800x500": {
+      "status": "PRIVATE PRODUCT RESTART FALLBACK PASS",
+      "errors": [],
+      "external": [],
+      "scope": "Visible supported route, real dispatcher confirmation and real Restart flight after input raster changed. No flight-state injection.",
+      "dispatch": {
+        "stage": "ready",
+        "mode": null,
+        "measured": false,
+        "denied": false
+      },
+      "beforeResize": {
+        "d": {
+          "stock": 21,
+          "measured": 7
+        },
+        "w": {
+          "stage": "ready",
+          "mode": "measured",
+          "measured": true,
+          "denied": false
+        }
+      },
+      "holdBeforeRestart": {
+        "stock": 21,
+        "measured": 8
+      },
+      "visibleHold": true,
+      "afterActualRestart": {
+        "watch": {
+          "stock": 29,
+          "measured": 8
+        },
+        "mode": "flight",
+        "ground": {
+          "stage": "stock",
+          "mode": "stock",
+          "measured": false,
+          "denied": false
+        }
+      }
+    }
+  },
+  "controlledEarlierBuild": {
+    "notARealDepartureLanding": true,
+    "observedAtomicRollback": true,
+    "virtualSecondsDiscarded": 0.0222222222222222,
+    "pixelsStayedIdenticalWhileHeld": true,
+    "compositorSHA256": "ea653d5be3c0f9747a96f309dc1119cdaca50cc91929dd7347307b41c79bdc41"
+  }
+}

@@ -1,3 +1,4 @@
+import {woodDryGradeOption} from './app/wood-dry-grade-option.ts';
 import {tignishRoofRequested} from './render/tignish-neighbour-roofs.ts';
 import {HANGAR9_ROUTE,hangar9Consent,hangar9StockSearch} from './app/hangar9-preview-option.ts';
 import {Hangar9Preview} from './render/hangar9-preview.ts';
@@ -160,7 +161,8 @@ import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
 import './app/style.css';
 bootUI();
 async function run(){
- const woodShoreOption=woodShorePreviewOption(location.search);
+ const woodDryOption=woodDryGradeOption(location.search);
+ const woodShoreOption=woodShorePreviewOption(woodDryOption.stockSearch);
  const roofToneVeto=new URLSearchParams(location.search).has(NEW_GLASGOW_ROOF_STOCK);
  const rawScenerySearch=withoutNewGlasgowRoofStock(woodShoreOption.stockSearch);
  const eastWallOption=eastPointWallOption(rawScenerySearch),lightOption=northCapeLightOption(rawScenerySearch),
@@ -182,7 +184,7 @@ async function run(){
  const wantsPointPrim=pointPrimRequested(options);
  let woodSkyAddon:Readonly<{runtime:typeof import('./render/wood-sky-optional-runtime.ts');
   bounds:import('./render/wood-stock-shadow-bounds.ts').WoodStockShadowBounds}>|undefined;
- if(woodShoreOption.allowed)void import('./render/wood-sky-optional-runtime.ts').then(runtime=>{
+ if(woodShoreOption.allowed&&!new URLSearchParams(location.search).has('woodIslandsDryGrade'))void import('./render/wood-sky-optional-runtime.ts').then(runtime=>{
   woodSkyAddon={runtime,bounds:new runtime.WoodStockShadowBounds()};
  }).catch(()=>{/** The optional route always remains flyable with stock scenery. */});
 
@@ -693,7 +695,11 @@ async function run(){
  const resetRailShingle=()=>{railShingle?.reset();railEarly=false;ui.setLocalScenery(railLabel,'other');};
  let eastWallDrawn=false;
  let eastWallPreview:ReturnType<typeof makeEastPointWallPreview<THREE.Mesh>>|undefined;
+ let woodDry:import('./render/wood-dry-grade-runtime.ts').WoodDryGradeRuntime|undefined;
  const start=(i:number,trustedBegin=false)=>{
+  const woodFromDispatch=trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&
+   SITES[i]?.id===WOOD_ISLANDS_HARBOUR_DEPARTURE.id;
+  if(woodDry)world.setWoodDryContact();
   if(hangar9Apron)hangar9Apron.start(trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&
    SITES[i]?.id===HANGAR9_ROUTE&&!!buildings?.princeSurveyRoofActive&&!!buildings.princeRoofContactActive&&hangar9Apron.canPrepare());
   const eastRimFromDispatch=eastRimAsked&&trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&
@@ -728,6 +734,7 @@ async function run(){
   const quayFromDispatch=i===activeSite&&quayDispatch();
   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
   reposition(i);
+  woodDry?.beginFlight(f,woodFromDispatch);
   basinFinish?.begin(basinFrame(),basinFromDispatch);
   eastRim?.begin(eastRimFrame(),eastRimFromDispatch);
   railShingle?.begin(railFrame(),railFromDispatch);
@@ -782,7 +789,7 @@ async function run(){
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
  const resize=()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  const layerWarnings:string[]=[];const warn=(layer:string,e:unknown)=>{layerWarnings.push(layer);ui.setWarnings(layerWarnings);console.warn(layer+' layer unavailable',e);};
  let roads:Roads|undefined,buildings:Buildings|undefined,sidewalks:Sidewalks|undefined,parking:ParkingSurfaces|undefined;
  let basilicaSun:import('./render/basilica-local-sun.ts').BasilicaLocalSun|undefined;
@@ -1193,7 +1200,22 @@ async function run(){
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
  };
- const drawWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+ const standardWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+ if(woodDryOption.allowed)void import('./render/wood-dry-grade-runtime.ts').then(m=>{
+  woodDry=new m.WoodDryGradeRuntime(()=>world.woodDrySource(),()=>renderer.getContext()===gl&&!gl.isContextLost()&&
+   !renderer.xr.isPresenting&&renderer.getRenderTarget()===null&&!scene.overrideMaterial&&
+   roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&buildings?.sourceAtlasSha256===CANOPY_FENCE.pins.buildings&&
+   gl.getParameter(gl.SAMPLES)===4&&renderer.domElement.width>=900&&renderer.domElement.height>=550&&
+   renderer.domElement.width<=1920&&renderer.domElement.height<=1200&&
+   renderer.domElement.width/renderer.domElement.height>=1.48&&renderer.domElement.width/renderer.domElement.height<=1.85&&
+   camera.fov===53&&camera.zoom===1,
+   c=>world.setWoodDryContact(c),()=>verifyDecodedCover(cover),worldBase);
+ }).catch(()=>{/** The literal option remains stock if loading fails. */});
+ let beforeWoodPaint:(()=>boolean)|undefined;
+ const drawWorld=()=>{
+  if(beforeWoodPaint&&!beforeWoodPaint())return;
+  if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();
+ };
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
  renderer.setAnimationLoop((now:number)=>{
@@ -1207,6 +1229,29 @@ async function run(){
   }
   if(ui.mode==='dispatch'&&ui.selected!==activeSite)reposition(ui.selected);
   const dispatch=ui.mode==='dispatch',playing=ui.mode==='flight';
+  beforeWoodPaint=undefined;
+  const woodRoute=SITES[activeSite]?.id===WOOD_ISLANDS_HARBOUR_DEPARTURE.id&&ui.selected===activeSite;
+  if(woodDry&&dispatch){
+   woodDry.enterDispatch(woodRoute,oldMode!=='dispatch');
+   ui.setLocalScenery('Wood Islands dry terrain',!woodRoute?'other':woodDry.dispatchState==='ready'?'ready':
+    woodDry.dispatchState==='stock'?'stock':'waiting');
+  }
+  const woodRetained=playing||ui.mode==='paused'||ui.mode==='crash'||((ui.mode==='map'||ui.mode==='help'||ui.mode==='credits')&&
+   (ui.previous==='flight'||ui.previous==='paused'||ui.previous==='crash'));
+  const woodMode=!dispatch?woodDry?.beforeFlight(f,woodRoute,playing,woodRetained,f.x,f.z):undefined;
+  if(woodMode==='hold'){acc=0;time-=delta;if(playing)ui.stop('Measured terrain changed. Restart this departure for a new terrain check.');return;}
+  const woodBefore=woodMode==='measured'?{...f}:undefined;
+  let woodStop:string|undefined,woodDenied=false;
+  if(woodBefore)beforeWoodPaint=()=>{
+   if(woodDenied)return false;
+   if(woodDry?.checkFrame()){
+    if(woodStop){ui.stop(woodStop);woodStop=undefined;}
+    return true;
+   }
+   woodDenied=true;Object.assign(f,woodBefore);acc=0;time-=delta;
+   ui.stop('Measured terrain changed. Restart this departure for a new terrain check.');
+   return false;
+  };
   if(basinFinishAsked&&dispatch){
    const onSite=SITES[activeSite].id===BASIN_CANNERY_ROUTE&&ui.selected===activeSite;
    const phase=basinFinish?.phaseForDispatch;
@@ -1362,7 +1407,10 @@ async function run(){
   stdRustico?.before(rusticoRoute,retainRustico,playing&&f.status==='flying',dispatch,f,camera.position);
   if(playing){
    acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);acc-=FIXED_STEP;}
-   if(f.status==='stopped')ui.stop(mainland?.isLand(f.x,f.z)?'Mainland scenery boundary':f.notice);
+   if(f.status==='stopped'){
+    const note=mainland?.isLand(f.x,f.z)?'Mainland scenery boundary':f.notice;
+    if(woodBefore)woodStop=note;else ui.stop(note);
+   }
    const ll=geographic(f.x,f.z),[W,S,E,N]=terrain.spec.bounds;
    if(ll.lon<W-.07||ll.lon>E+.07||ll.lat<S-.04||ll.lat>N+.04){f.status='stopped';ui.stop('Outside the survey area');}
   }else acc=0;
@@ -1722,6 +1770,8 @@ async function run(){
     }
    }
   }
+  if(diagnostic&&woodDry)Object.assign(window,{islandAirWoodDry:{stage:woodDry.dispatchState,
+   mode:woodMode,measured:woodDry.usesMeasured,denied:woodDenied}});
   if(diagnostic&&capeLightPreview)Object.assign(window,{islandAirNorthCapeLightPreview:{...capeLightPreview.state,authorityReady:capeLightSupported()}});
   if(world.tryonRockState==='pending'&&roads&&buildings&&mainland&&world.detailState().loading===0)
    void world.prepareTryonRock(camera);
