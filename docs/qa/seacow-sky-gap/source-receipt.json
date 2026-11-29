@@ -1,0 +1,202 @@
+{
+  "scope": "Actual old native frames; no render change or new hydro measurements. The two fixed camera poses are not held independent discovery windows.",
+  "sha256": {
+    "nativeReceipt": "bcd0cd2967e9e23d2401cf3abeae0afa28dfb4e7f689cf276680c40091669935",
+    "rays": "b8be2794c11bbb9823e64c210c848acc76e237c86237090448d0cdff4d616b29",
+    "dry": "784b57a1e85013ba3406eff0dcf62f26f225cf37f4e723a7d4c9ee590e8ed458"
+  },
+  "pngSha256": {
+    "0-real.png": "91ee26b8bc10324c24ad424bb260170ee3fc99acc7547d0f154458896e9dc0ed",
+    "0-A.png": "9b0557d683cb420f25bdc3b922bbc12aea5516b402b37efe873abc4f49fa2c6c",
+    "0-B.png": "e7903a37551b8164d75e418cb348c54543b468965418d6c73cca7f2004eb6f52",
+    "0-NA.png": "397473a65c064ede39d89576259a380f3388aa9dcd8b73b60c0ad5ab7b5ebf34",
+    "0-NB.png": "4674a15253803f780caea83aeb6f73d89618e4e94e83965589fbb781c2a70434",
+    "1-real.png": "a18d58e726a62a33c55fd0ebbd8c323423315dca5eb5820e78a45170e0a5c0be",
+    "1-A.png": "7373437eaa1526187d143b8634314870c52c3c8068ffc1456d75b882bd3fbbd3",
+    "1-B.png": "433d9e18c9fd4b38676082d013616031b177a37dc645fa1b14d0707ce71cd9e9",
+    "1-NA.png": "684818d2ade3b99829e09f3814c32e0eeca6fe6d48c04eaa79202267490b3e29",
+    "1-NB.png": "ab1c8de3d7916b6c6d142f3ad97e02deb62662b6bb5fab389cb81301a6398f6c"
+  },
+  "stock": {
+    "terrain": {
+      "P": "920c97dfac152913ce2074add5b30cf4a6f9e86f4f16497b0d356a0a48ce2b0d",
+      "UV": "5b3a78d0c405710128610029ffed60435870df58bd59dbe8129acf83ef141168",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "Etype": "Uint16Array",
+      "origin": [
+        -45697.731250785546,
+        0,
+        18291.05105404871
+      ],
+      "tile": {
+        "i": 8,
+        "j": 14,
+        "lod": 112,
+        "x0": -48744.2466675046,
+        "z0": 15360.440664173511,
+        "w": 6093.03083343811,
+        "d": 5861.220779750396
+      },
+      "seam": "112:56,56,112,112"
+    },
+    "source": {
+      "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+      "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+      "coverShape": [
+        2720,
+        4096
+      ],
+      "bounds": [
+        -97488.49333500948,
+        -66696.65025233204,
+        97488.49333501002,
+        62250.20690217668
+      ]
+    },
+    "bank": {
+      "P": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+      "UV": "776f93758e4d09ee470d16c7e774cd84fece93087da6a36fca2c852183ba0abf"
+    }
+  },
+  "poses": [
+    {
+      "t": 16.022222222222172,
+      "pixelCount": 80,
+      "observedRGB": [
+        201,
+        210,
+        216
+      ],
+      "wholeMaskOverlap": 0,
+      "neighborMaskOverlap": 0,
+      "outcomes": {
+        "edge": 41,
+        "centreClear": 80,
+        "negative": 39
+      },
+      "triangleCounts": {
+        "g": 196,
+        "b": 23
+      },
+      "centreRimByOriginalQuad": {
+        "1241": 10,
+        "1232": 1,
+        "1236": 32,
+        "1221": 33,
+        "1223": 4
+      },
+      "minMedianMax": {
+        "over": [
+          0.24566671101913506,
+          0.4403006749137046,
+          1.1958264219777273
+        ],
+        "groundRimDelta": [
+          0.26346409174952967,
+          0.7988147444819687,
+          1.3149198791826024
+        ],
+        "rimCover": [
+          -0.6302709099322215,
+          0.0006863718590466306,
+          0.21893454323264905
+        ],
+        "landcover": [
+          -4.354494136697184,
+          -1.2102564158323332,
+          1.458213834448543
+        ],
+        "waterCover": [
+          18.3071725994717,
+          23.16556629461553,
+          38.05118588472004
+        ],
+        "skyRay": [
+          -0.17943386375424702,
+          -0.17724004475259042,
+          -0.16079214963109997
+        ],
+        "bankSolid": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "nativePlateCropXYXY": [
+        771,
+        351,
+        1021,
+        413
+      ]
+    },
+    {
+      "t": 18.07777777777805,
+      "pixelCount": 141,
+      "observedRGB": [
+        201,
+        210,
+        216
+      ],
+      "wholeMaskOverlap": 0,
+      "neighborMaskOverlap": 0,
+      "outcomes": {
+        "edge": 47,
+        "centreClear": 141,
+        "negative": 94
+      },
+      "triangleCounts": {
+        "g": 197,
+        "b": 23
+      },
+      "centreRimByOriginalQuad": {
+        "1241": 7,
+        "1232": 3,
+        "1236": 62,
+        "1221": 67
+      },
+      "minMedianMax": {
+        "over": [
+          0.19383927964828995,
+          0.49915331009277963,
+          1.2156150784129558
+        ],
+        "groundRimDelta": [
+          0.07313436279090091,
+          0.9379068119462968,
+          1.3096281243841656
+        ],
+        "rimCover": [
+          -0.6671132573364957,
+          -6.528675260142336e-05,
+          0.24229873427174198
+        ],
+        "landcover": [
+          -6.341613046541539,
+          -1.1502883268938149,
+          0.8386797088605817
+        ],
+        "waterCover": [
+          -0.1792764512360634,
+          17.587592238571233,
+          30.140054375612237
+        ],
+        "skyRay": [
+          -0.22434854880008032,
+          -0.22059269810485302,
+          -0.19026361689475907
+        ],
+        "bankSolid": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "nativePlateCropXYXY": [
+        881,
+        396,
+        1131,
+        458
+      ]
+    }
+  ]
+}

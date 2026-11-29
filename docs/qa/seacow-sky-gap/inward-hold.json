@@ -1,0 +1,32 @@
+{
+  "gate": "before any curve construction",
+  "locked": "921ec2ffa4a9f27003d9d141dd05c7ee5e45be3752105767bd13342029a684e7",
+  "stockCover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+  "stockCurtainP": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+  "cells": {
+    "1236": [
+      1070,
+      1839
+    ],
+    "1221": [
+      1071,
+      1838
+    ]
+  },
+  "domainIntersection": {
+    "type": "single original grid point; cells corner-adjacent, not edge-adjacent",
+    "grid": [
+      1071,
+      1839
+    ],
+    "sourceXZ": [
+      -46483.161006658425,
+      20508.402591682214
+    ],
+    "originalStoredG": 128,
+    "gameDistanceM": 0
+  },
+  "onlyPermittedPositiveG": 129,
+  "connectedWithinTwoCells": false,
+  "result": "HOLD: no one continuous strictly-positive contour can exist between these two source cells. Their single common point is zero, not positive. This obstruction applies to any strictly-positive variable-height curve in the union, not just a fixed positive isoline. No native attempt, no grade, no neighboring source cell, no relocation or new authority."
+}

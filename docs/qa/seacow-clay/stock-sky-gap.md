@@ -36,3 +36,5 @@ Both candidate repairs remain disabled. No stock land, depth, shoreline
 or aircraft contact changed. A different future repair needs independent
 source support and original native frame comparisons, including the
 same old sky, water, ground and neighboring material controls.
+
+[Reproduce both held routes and the original ray evidence](../seacow-sky-gap/).

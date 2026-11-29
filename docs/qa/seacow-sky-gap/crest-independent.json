@@ -1,0 +1,68 @@
+{
+  "scope": "Independent exact piecewise-quadratic test, no render; signed game Cover only, \u00b14 world F32 ULP, \u00b11/256 texture-index uncertainty. No empty old ocean claim from geometry alone.",
+  "stockArchiveSHA": "044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a",
+  "proof": [
+    {
+      "quad": 1236,
+      "reserveTextureIndex": [
+        0.0042344938665867474,
+        0.004071046571773265
+      ],
+      "analyticOriginalIntervals": [
+        {
+          "triangle": 22034,
+          "lockedParameter": [
+            0.0,
+            0.5828265256495013
+          ],
+          "oldLengthM": 30.992711649508603,
+          "strictPositiveHorizontalTimeIntervals": [
+            [
+              0.40519729353495754,
+              0.5828265256495013
+            ]
+          ],
+          "strictPositiveLengthM": 9.445712110159514,
+          "originalCentralSignedMetresUpper": 0.2499466932552324,
+          "allUncertaintyCornerMinimum": -0.23954821282222838,
+          "allUncertaintyCornerMaximum": 0.49132877405781894
+        }
+      ]
+    },
+    {
+      "quad": 1221,
+      "reserveTextureIndex": [
+        0.0042344938665867474,
+        0.004071046571773265
+      ],
+      "analyticOriginalIntervals": [
+        {
+          "triangle": 22035,
+          "lockedParameter": [
+            0.5488128294352888,
+            0.8555783546699418
+          ],
+          "oldLengthM": 16.029080645041674,
+          "strictPositiveHorizontalTimeIntervals": [],
+          "strictPositiveLengthM": 0,
+          "originalCentralSignedMetresUpper": -0.3370991637194072,
+          "allUncertaintyCornerMinimum": -0.9206168775663026,
+          "allUncertaintyCornerMaximum": -0.09595286832970995
+        },
+        {
+          "triangle": 22034,
+          "lockedParameter": [
+            0.8555783546699418,
+            1.0
+          ],
+          "oldLengthM": 7.546304944515343,
+          "strictPositiveHorizontalTimeIntervals": [],
+          "strictPositiveLengthM": 0,
+          "originalCentralSignedMetresUpper": -0.00015856520056489742,
+          "allUncertaintyCornerMinimum": -0.5784523249699371,
+          "allUncertaintyCornerMaximum": 0.23923108130099635
+        }
+      ]
+    }
+  ]
+}
