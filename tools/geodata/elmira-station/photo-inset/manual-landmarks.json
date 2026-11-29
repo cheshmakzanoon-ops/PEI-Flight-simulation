@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scope": "Closed manual observations in source 500 by 333 pixel edge coordinates, no software match or photo pixels entering art; both hidden far back corners and far ridge junctions are unassigned.",
+  "roofPoseControls": {
+    "E": {
+      "file": "official-2004-side-reference.jpg",
+      "sha256": "71d8e03b1fe069328158512ea374d6e38935d9b29a4fc1e2c50166f8b5c14e2d",
+      "eyeUFlag": 1,
+      "points": {
+        "trackEast": [[194, 70, 201, 77], "near east hip crease where it meets the track eave at the shingle edge, not underside fascia"],
+        "backEast": [[12, 111, 18, 119], "left short hip outer shingle/fascia sharp tip"],
+        "trackWest": [[416, 124, 427, 134], "distant track eave, possible background/fascia ambiguity; low certainty"],
+        "ridgeEast": [[194, 8, 201, 14], "visible near main hip upper junction, not chimney"]
+      },
+      "heldRidgeDirection": [[232, 20, 238, 28], "interior silhouette direction toward chimney, no assigned world parameter"],
+      "wallHorizontalCorridor": [[144, 185, 201], [168, 185, 201]],
+      "wallMeaning": "near structural return below a broad dark corner/post; actual wood-skin intersection cannot be pinpointed through the post, no candidate for far west wall corner",
+      "nearestCornerUnderTest": "trackEast"
+    },
+    "W": {
+      "file": "official-2004-west-reference.jpg",
+      "sha256": "e4b622fd03d99af77487748f8ad32e9fd119f47d020c4cd609ac614f284e9bc6",
+      "eyeUFlag": -1,
+      "points": {
+        "trackWest": [[272, 92, 284, 101], "near west hip crease at the track eave, not the black fascia bottom"],
+        "backWest": [[468, 117, 477, 126], "right short hip shingle edge meeting underside fascia at tip"],
+        "trackEast": [[45, 138, 54, 148], "distant track shingle edge; deep shade and ramp/background; low certainty"],
+        "ridgeWest": [[279, 18, 287, 25], "actual near hip apex as light/side roof division, not chimney"]
+      },
+      "heldRidgeDirection": [[249, 31, 257, 38], "interior upper silhouette as main crest heads toward chimney, no assigned metric point"],
+      "wallHorizontalCorridor": [[154, 269, 291], [177, 269, 291]],
+      "wallMeaning": "near structural return below wide corner/post and low ramp; actual wood plane line interval has independent occlusion ambiguity",
+      "nearestCornerUnderTest": "trackWest"
+    }
+  },
+  "planningNoMeasurement": [">0 setback is not a calibrated length", "wall lines are targets only", "low block heights differ across platform; no foot-height prior"]
+}

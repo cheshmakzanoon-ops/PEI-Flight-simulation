@@ -1,0 +1,2545 @@
+{
+  "conditions": [
+    "Principal point, focal and single radial grids are diagnostic only, not sufficient to bound all lenses or source changes.",
+    "Inherited roof outline identifies modeled eave controls; it is not an independently surveyed wall and many historical exact eave seams/fascia shapes are unknown.",
+    "We scored top-of-fascia silhouette, roof plane junctions, and held ridge directions against the measured 2020 training model, not exact historic construction as built.",
+    "This analysis never emits an art shape, wall offsets for production, a texture, crop image, shader, support model, navigation, present condition or physical aircraft data."
+  ],
+  "fromLockedStressFittingPossibleWallRetreatProbesNoEndTieM": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5
+  ],
+  "photoProfiles": {
+    "E": {
+      "acceptedEyeU": [
+        15.049629132986995,
+        17.861732913294716
+      ],
+      "acceptedEyeV": [
+        10.26289395264554,
+        13.251462064433836
+      ],
+      "acceptedEyeY": [
+        37.05027156760919,
+        37.99395291409306
+      ],
+      "acceptedFocalPx": [
+        343.7787115106621,
+        418.37498430980224
+      ],
+      "bestNormalizedControlRmsWithEvenUnqualifiedHeldLine": 0.11302493913398244,
+      "fitProfiles": 27,
+      "nominalCenterNoLensProfile": {
+        "acceptedBoth": true,
+        "annotationPerControlErrorsPx": {
+          "backEast": [
+            -0.08043364767127059,
+            -0.14172544342180515
+          ],
+          "ridgeEast": [
+            0.11285241020874537,
+            0.17902901796057336
+          ],
+          "trackEast": [
+            -0.00793180493749901,
+            -0.016514843740679908
+          ],
+          "trackWest": [
+            0.0688327104031714,
+            -0.30689759443851017
+          ]
+        },
+        "eyeBasisU_Y_V": [
+          16.278516045050548,
+          -2.4249364673387728,
+          11.52902382960298
+        ],
+        "focalPx": 380.8289408760084,
+        "fourRoofControlsInBoxes": true,
+        "heldMainLineInIndependentReserve": true,
+        "heldMainRidgePx": 2.9968150316515216,
+        "principal": [
+          250.0,
+          166.5
+        ],
+        "radial": 0.0,
+        "roofControlRmsPx": 0.20652025193646287,
+        "roofControlsNormalisedLInfinity": 0.06137951888770203,
+        "rootRmsDegreesOfFreedom7": 7
+      },
+      "pairedDifferentNearWallPencil": {
+        "0": {
+          "UUnion": [
+            9.918702919725606,
+            10.030563337450214
+          ],
+          "possibleFitsIfUniformInset": 26,
+          "possibleFitsPencil": 26
+        },
+        "0.25": {
+          "UUnion": [
+            9.665120783867827,
+            10.032159562757466
+          ],
+          "possibleFitsIfUniformInset": 26,
+          "possibleFitsPencil": 27
+        },
+        "0.5": {
+          "UUnion": [
+            9.411538648010051,
+            10.033755788064715
+          ],
+          "possibleFitsIfUniformInset": 26,
+          "possibleFitsPencil": 27
+        },
+        "0.75": {
+          "UUnion": [
+            9.157029349903716,
+            9.87649109510377
+          ],
+          "possibleFitsIfUniformInset": 26,
+          "possibleFitsPencil": 27
+        },
+        "1.0": {
+          "UUnion": [
+            8.899220546001516,
+            9.65519010503279
+          ],
+          "possibleFitsIfUniformInset": 24,
+          "possibleFitsPencil": 27
+        },
+        "1.25": {
+          "UUnion": [
+            8.641411742099315,
+            9.433889114961811
+          ],
+          "possibleFitsIfUniformInset": 24,
+          "possibleFitsPencil": 27
+        },
+        "1.5": {
+          "UUnion": [
+            8.383602938197113,
+            9.212588124890832
+          ],
+          "possibleFitsIfUniformInset": 24,
+          "possibleFitsPencil": 27
+        },
+        "1.75": {
+          "UUnion": [
+            8.125794134294912,
+            8.991287134819853
+          ],
+          "possibleFitsIfUniformInset": 24,
+          "possibleFitsPencil": 27
+        },
+        "2.0": {
+          "UUnion": [
+            7.86798533039271,
+            8.769986144748874
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 27
+        },
+        "2.25": {
+          "UUnion": [
+            7.610176526490507,
+            8.548685154677894
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 27
+        },
+        "2.5": {
+          "UUnion": [
+            7.352367722588307,
+            8.327384164606917
+          ],
+          "possibleFitsIfUniformInset": 22,
+          "possibleFitsPencil": 27
+        }
+      },
+      "photoSHA256": "71d8e03b1fe069328158512ea374d6e38935d9b29a4fc1e2c50166f8b5c14e2d",
+      "plusHeldRidgeLine": 27,
+      "profiles": [
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.06829722115958248,
+              0.12342746364875268
+            ],
+            "ridgeEast": [
+              -0.08771092388997204,
+              -0.14862554812592066
+            ],
+            "trackEast": [
+              0.0053165516706314975,
+              0.011093154890772894
+            ],
+            "trackWest": [
+              -0.06523977660668834,
+              0.24448216787840238
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.207493573242997,
+            -2.0145768917613864,
+            10.352285344820805
+          ],
+          "focalPx": 360.29506635029196,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.7760534001917403,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 0.16871624965867915,
+          "roofControlsNormalisedLInfinity": 0.04954184937530689,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.18843577059155336,
+              -0.35159963999703336
+            ],
+            "ridgeEast": [
+              0.25922717059677325,
+              0.42522059651741984
+            ],
+            "trackEast": [
+              -0.016963779293234893,
+              -0.03208508883800221
+            ],
+            "trackWest": [
+              0.1753997675021992,
+              -0.7088663272582494
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.131285030622116,
+            -2.0119942818588483,
+            10.311702795985465
+          ],
+          "focalPx": 351.780872587296,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.374125497133083,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 0.4852101089365287,
+          "roofControlsNormalisedLInfinity": 0.14177326545164987,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.40005755831964507,
+              -0.7666946034096611
+            ],
+            "ridgeEast": [
+              0.584783749848043,
+              0.9302245070302604
+            ],
+            "trackEast": [
+              -0.040896466020797106,
+              -0.07072602111320236
+            ],
+            "trackWest": [
+              0.3623060757180383,
+              -1.571367140352578
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.049629132986995,
+            -2.0060470859069452,
+            10.26289395264554
+          ],
+          "focalPx": 343.7787115106621,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.905194948709339,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.0679760537706056,
+          "roofControlsNormalisedLInfinity": 0.3142734280705156,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.575979277780533,
+              0.8308996334566672
+            ],
+            "ridgeEast": [
+              -0.9008310888535789,
+              -1.111579476361669
+            ],
+            "trackEast": [
+              0.10222417997300681,
+              0.10644881898815584
+            ],
+            "trackWest": [
+              -0.30198848975811643,
+              1.9698935687918606
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.530824697436671,
+            -2.1256224734566045,
+            10.633621160240937
+          ],
+          "focalPx": 366.9106855866328,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.3611224883250603,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 1.3287880536953272,
+          "roofControlsNormalisedLInfinity": 0.3939787137583721,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.32320317066981374,
+              0.4777133623338443
+            ],
+            "ridgeEast": [
+              -0.5410750235172372,
+              -0.6412443747450141
+            ],
+            "trackEast": [
+              0.06362252309801875,
+              0.06173446655574821
+            ],
+            "trackWest": [
+              -0.1545270027748984,
+              1.167327973147934
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.39983778631535,
+            -2.123639936525972,
+            10.545747057304224
+          ],
+          "focalPx": 356.43333107092644,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.0257162587116966,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 0.7795862743446309,
+          "roofControlsNormalisedLInfinity": 0.2334655946295868,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.11856335137633778,
+              0.17872792500682522
+            ],
+            "ridgeEast": [
+              -0.2106470548291668,
+              -0.24042393165154863
+            ],
+            "trackEast": [
+              0.025544897998543092,
+              0.023205558794643366
+            ],
+            "trackWest": [
+              -0.0513107237791246,
+              0.4488707618947103
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.273244216745335,
+            -2.1182376350895833,
+            10.457311455001152
+          ],
+          "focalPx": 346.85201977236864,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.60952391245567,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 0.2972732661698777,
+          "roofControlsNormalisedLInfinity": 0.08977415237894207,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              1.1506657269338803,
+              1.2755607430769516
+            ],
+            "ridgeEast": [
+              -2.0693537974181595,
+              -1.9679249604161555
+            ],
+            "trackEast": [
+              0.3073187631672454,
+              0.24250823628791807
+            ],
+            "trackWest": [
+              -0.14751171753209746,
+              3.725607607022397
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.11959162149922,
+            -2.311310102402019,
+            11.139877200470762
+          ],
+          "focalPx": 380.0147026234346,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.0551451389049555,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 2.508047419224352,
+          "roofControlsNormalisedLInfinity": 0.7451215214044794,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.936427968297437,
+              1.051101733674571
+            ],
+            "ridgeEast": [
+              -1.7925979062079875,
+              -1.628644364130082
+            ],
+            "trackEast": [
+              0.27207906305557117,
+              0.20196472543855748
+            ],
+            "trackWest": [
+              -0.05957779094723037,
+              3.205062346060572
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.977135967355682,
+            -2.3286184004848667,
+            11.044499463413638
+          ],
+          "focalPx": 368.45609718903785,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.8221334084543326,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.1353215703191766,
+          "roofControlsNormalisedLInfinity": 0.6410124692121144,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.7656998264443473,
+              0.8676242911343337
+            ],
+            "ridgeEast": [
+              -1.5463549101330898,
+              -1.3480618841647356
+            ],
+            "trackEast": [
+              0.23910383822479275,
+              0.16772290351458707
+            ],
+            "trackWest": [
+              -0.002151538991313373,
+              2.7472969485344834
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            15.846708657035471,
+            -2.3407822786288537,
+            10.954405602289821
+          ],
+          "focalPx": 358.1608538322128,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.4794266978443025,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.8152478657732847,
+          "roofControlsNormalisedLInfinity": 0.5494593897068967,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.19944271635696964,
+              -0.4121152784873061
+            ],
+            "ridgeEast": [
+              0.19883891079567206,
+              0.4771461870545295
+            ],
+            "trackEast": [
+              0.005079936477102365,
+              -0.035039886934356446
+            ],
+            "trackWest": [
+              0.2653444524152633,
+              -0.7414048454695035
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.168665719485332,
+            -2.3296672598945585,
+            11.357318376502308
+          ],
+          "focalPx": 387.55833770750183,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.80259417811191,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 0.5239666542065916,
+          "roofControlsNormalisedLInfinity": 0.1590487290181765,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.49643744930611433,
+              -1.0686696451266187
+            ],
+            "ridgeEast": [
+              0.5337205834360077,
+              1.246663544686328
+            ],
+            "trackEast": [
+              0.011650420638147807,
+              -0.09584532743947705
+            ],
+            "trackWest": [
+              0.6548201315479787,
+              -1.9502753491707523
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.332770665894042,
+            -2.4118396848011225,
+            11.581932606430277
+          ],
+          "focalPx": 385.3321309102807,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.410890703634901,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.366493505992473,
+          "roofControlsNormalisedLInfinity": 0.41555451489544265,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.7347430074185581,
+              -1.635083377182795
+            ],
+            "ridgeEast": [
+              0.8414767945538983,
+              1.9178944653176302
+            ],
+            "trackEast": [
+              0.015180972849833552,
+              -0.15293084600671136
+            ],
+            "trackWest": [
+              0.9562277280188027,
+              -3.022214398609208
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.455368719572608,
+            -2.4806245895515353,
+            11.763016136619763
+          ],
+          "focalPx": 382.5079990863785,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.9639173989280905,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 2.1018751721824773,
+          "roofControlsNormalisedLInfinity": 0.6392981551058767,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.22937675092302356,
+              0.3900978315455461
+            ],
+            "ridgeEast": [
+              -0.2978824956043695,
+              -0.49006299502261186
+            ],
+            "trackEast": [
+              0.019496549813652564,
+              0.04397577758722093
+            ],
+            "trackWest": [
+              -0.20444448915429803,
+              0.8213861328208054
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.234539792885645,
+            -2.3609122798600612,
+            11.410013688705188
+          ],
+          "focalPx": 386.7350112118874,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.352586671795973,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 0.5595695768006594,
+          "roofControlsNormalisedLInfinity": 0.16427722656416108,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.08043364767127059,
+              -0.14172544342180515
+            ],
+            "ridgeEast": [
+              0.11285241020874537,
+              0.17902901796057336
+            ],
+            "trackEast": [
+              -0.00793180493749901,
+              -0.016514843740679908
+            ],
+            "trackWest": [
+              0.0688327104031714,
+              -0.30689759443851017
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.278516045050548,
+            -2.4249364673387728,
+            11.52902382960298
+          ],
+          "focalPx": 380.8289408760084,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.9968150316515216,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 0.20652025193646287,
+          "roofControlsNormalisedLInfinity": 0.06137951888770203,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.32317635506936426,
+              -0.5856557270152791
+            ],
+            "ridgeEast": [
+              0.4838628801466882,
+              0.7421351295334375
+            ],
+            "trackEast": [
+              -0.03622275484252668,
+              -0.06986941568669636
+            ],
+            "trackWest": [
+              0.2635015466931918,
+              -1.2996518237402768
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.291810106914244,
+            -2.4755494720571525,
+            11.611244199275276
+          ],
+          "focalPx": 374.77976757400467,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.569306837682691,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 0.8655988065511484,
+          "roofControlsNormalisedLInfinity": 0.25993036474805536,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.7619144480849229,
+              1.0211742658018466
+            ],
+            "ridgeEast": [
+              -1.2039873539712573,
+              -1.4405289883820274
+            ],
+            "trackEast": [
+              0.14465829380563378,
+              0.16113762776446094
+            ],
+            "trackWest": [
+              -0.34052558619174533,
+              2.6024903233064833
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.550129335272665,
+            -2.464169493945544,
+            11.672795922722326
+          ],
+          "focalPx": 391.90753489563406,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 1.9924735608236006,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 1.7380898090311372,
+          "roofControlsNormalisedLInfinity": 0.5204980646612967,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.4760594689615232,
+              0.6529853978591973
+            ],
+            "ridgeEast": [
+              -0.8113295148589259,
+              -0.9265215804506681
+            ],
+            "trackEast": [
+              0.10127122920548004,
+              0.10541252772911491
+            ],
+            "trackWest": [
+              -0.1817386582683298,
+              1.740684980274665
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.51673873668728,
+            -2.5269832097943485,
+            11.724915600196027
+          ],
+          "focalPx": 383.1559206383714,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.7035008257172843,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.1460913109191277,
+          "roofControlsNormalisedLInfinity": 0.348136996054933,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.2582564475883373,
+              0.360460640012775
+            ],
+            "ridgeEast": [
+              -0.468521176262783,
+              -0.5128973190676902
+            ],
+            "trackEast": [
+              0.0604146482075123,
+              0.05898916769723428
+            ],
+            "trackWest": [
+              -0.0814331535308952,
+              0.9982236809314031
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.46814786822684,
+            -2.5762141853057754,
+            11.750873264866039
+          ],
+          "focalPx": 374.8911536853803,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.31118704721482,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 0.6498875951891082,
+          "roofControlsNormalisedLInfinity": 0.19964473618628062,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.3966158675008842,
+              -0.9120118442145895
+            ],
+            "ridgeEast": [
+              0.2916831969251916,
+              1.0265827950796051
+            ],
+            "trackEast": [
+              0.05041224568725511,
+              -0.07419032409703163
+            ],
+            "trackWest": [
+              0.6661183577376733,
+              -1.5236073311172333
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.061847842897667,
+            -2.6182221187311607,
+            12.27836752169229
+          ],
+          "focalPx": 410.9917949517972,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.9213624264620397,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 1.1069281410187948,
+          "roofControlsNormalisedLInfinity": 0.34219426502653505,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.728460474964777,
+              -1.7565628847810473
+            ],
+            "ridgeEast": [
+              0.5887580684798763,
+              2.000934646761351
+            ],
+            "trackEast": [
+              0.09892832922409411,
+              -0.15678789143478866
+            ],
+            "trackWest": [
+              1.2226605783542936,
+              -2.975191174204724
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.497303189248427,
+            -2.794334857047974,
+            12.800417204723633
+          ],
+          "focalPx": 415.3927791827177,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.577700395435562,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.1417034123412915,
+          "roofControlsNormalisedLInfinity": 0.666978215587117,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.9849859708638178,
+              -2.46347461338425
+            ],
+            "ridgeEast": [
+              0.8566354108503447,
+              2.830533214485783
+            ],
+            "trackEast": [
+              0.14024606873468315,
+              -0.23635868948549899
+            ],
+            "trackWest": [
+              1.6392721582628837,
+              -4.221787567435172
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.861732913294716,
+            -2.9497284323908106,
+            13.251462064433836
+          ],
+          "focalPx": 418.37498430980224,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 4.172076710849776,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 3.0154139393420785,
+          "roofControlsNormalisedLInfinity": 0.9435110714952609,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.043709453869780646,
+              -0.08469553711151434
+            ],
+            "ridgeEast": [
+              0.04564707989902672,
+              0.10188603338741586
+            ],
+            "trackEast": [
+              0.00040489711636837455,
+              -0.008715647570383567
+            ],
+            "trackWest": [
+              0.054520055345733454,
+              -0.16279347194799243
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            16.9446630634948,
+            -2.593718669542561,
+            12.177378900260182
+          ],
+          "focalPx": 404.91055382520267,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.436282794015387,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 0.11302493913398244,
+          "roofControlsNormalisedLInfinity": 0.033962011129138624,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.4029308872471802,
+              -0.8152010476440523
+            ],
+            "ridgeEast": [
+              0.4621957427493726,
+              0.9908021646505176
+            ],
+            "trackEast": [
+              0.001157001633885102,
+              -0.08955548037002359
+            ],
+            "trackWest": [
+              0.49290444612250894,
+              -1.613466598130202
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.19147480068917,
+            -2.732948447081481,
+            12.535483439721578
+          ],
+          "focalPx": 403.8362556198818,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.1232117048061427,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.1041366153103322,
+          "roofControlsNormalisedLInfinity": 0.3302673882168392,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.6724417414039863,
+              -1.4053084830020453
+            ],
+            "ridgeEast": [
+              0.8307302396565035,
+              1.7188671110740756
+            ],
+            "trackEast": [
+              -0.002847114569021869,
+              -0.16197624357245388
+            ],
+            "trackWest": [
+              0.7982745043991031,
+              -2.850736992771772
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.37372007773087,
+            -2.8495243374696644,
+            12.822885232249577
+          ],
+          "focalPx": 401.7467601704441,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.723991691194985,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.92755510300394,
+          "roofControlsNormalisedLInfinity": 0.5729557036913585,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.4273780793853348,
+              0.6672265361837617
+            ],
+            "ridgeEast": [
+              -0.580241073765194,
+              -0.8840839655470916
+            ],
+            "trackEast": [
+              0.04653096104789256,
+              0.09171282657956681
+            ],
+            "trackWest": [
+              -0.3313062460599099,
+              1.529902729401556
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.031797594458453,
+            -2.6288848207722517,
+            12.243538189069445
+          ],
+          "focalPx": 403.4587857695129,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.011301700852061,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 1.0255571654169782,
+          "roofControlsNormalisedLInfinity": 0.3059805458803112,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              0.07477235519269243,
+              0.12031263819521598
+            ],
+            "ridgeEast": [
+              -0.11152890787602132,
+              -0.16119889754995143
+            ],
+            "trackEast": [
+              0.009735469886521742,
+              0.017309109063390338
+            ],
+            "trackWest": [
+              -0.05332368519520969,
+              0.2902174155855164
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.12465112873136,
+            -2.7440023029798906,
+            12.466944784910147
+          ],
+          "focalPx": 397.4627651146502,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.735415119194025,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 0.19101947951472564,
+          "roofControlsNormalisedLInfinity": 0.05804348311710328,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backEast": [
+              -0.17956366315200967,
+              -0.29510263699823724
+            ],
+            "ridgeEast": [
+              0.28838753439464426,
+              0.39777838167083246
+            ],
+            "trackEast": [
+              -0.026952565036140186,
+              -0.043736164913127595
+            ],
+            "trackWest": [
+              0.1154358766302721,
+              -0.7421336293667764
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            17.17244402686373,
+            -2.836105736916763,
+            12.630319974501361
+          ],
+          "focalPx": 391.2684051207244,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.332936408356162,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 0.4815212209084376,
+          "roofControlsNormalisedLInfinity": 0.1484267258733553,
+          "rootRmsDegreesOfFreedom7": 7
+        }
+      ],
+      "projectiveDofAfterRemovingScale": 3,
+      "rankOfUncalibratedLinearCameraFromFourPoints": 8,
+      "sameFrozenCameraFitsZeroAndOnePointFive": {
+        "sameCurveCounterexamples": {
+          "0": {
+            "admissibleUAtThisFixedView": [
+              9.95119094825204,
+              10.030563337450214
+            ],
+            "forwardProjectedTwoCorridors": [
+              {
+                "doesNotFixWallFootY": 38.12391462547193,
+                "predictedColPxForAnUnobservedVerticalLine": 199.5120393786338,
+                "registeredImageRow": 144
+              },
+              {
+                "doesNotFixWallFootY": 37.563840433370046,
+                "predictedColPxForAnUnobservedVerticalLine": 199.78227767246761,
+                "registeredImageRow": 168
+              }
+            ]
+          },
+          "1.5": {
+            "admissibleUAtThisFixedView": [
+              8.466093700941908,
+              9.073717457662998
+            ],
+            "forwardProjectedTwoCorridors": [
+              {
+                "doesNotFixWallFootY": 38.24243064514126,
+                "predictedColPxForAnUnobservedVerticalLine": 193.03955094748403,
+                "registeredImageRow": 144
+              },
+              {
+                "doesNotFixWallFootY": 37.563549237271346,
+                "predictedColPxForAnUnobservedVerticalLine": 193.30931174643678,
+                "registeredImageRow": 168
+              }
+            ]
+          }
+        },
+        "sameEyePrincipalRadialFocalRotationForBothHypotheses": {
+          "eyeBasisU_Y_V": [
+            16.278516045050548,
+            -2.4249364673387728,
+            11.52902382960298
+          ],
+          "focalPx": 380.8289408760084,
+          "heldMainRidgePx": 2.9968150316515216,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 0.20652025193646287
+        }
+      },
+      "withinAllFourRoofBoxes": 27
+    },
+    "W": {
+      "acceptedEyeU": [
+        -20.475875893102955,
+        -17.297960066532912
+      ],
+      "acceptedEyeV": [
+        11.755144904357342,
+        14.816065456974686
+      ],
+      "acceptedEyeY": [
+        37.79301980444812,
+        38.47293793818952
+      ],
+      "acceptedFocalPx": [
+        412.01402590032063,
+        514.3014682693738
+      ],
+      "bestNormalizedControlRmsWithEvenUnqualifiedHeldLine": 0.35621597049427467,
+      "fitProfiles": 27,
+      "nominalCenterNoLensProfile": {
+        "acceptedBoth": true,
+        "annotationPerControlErrorsPx": {
+          "backWest": [
+            -2.002739042950907,
+            1.686779250422802
+          ],
+          "ridgeWest": [
+            1.6185837787784294,
+            -2.5370132993689367
+          ],
+          "trackEast": [
+            0.4192825738921613,
+            2.802787382581897
+          ],
+          "trackWest": [
+            -0.3152438579367072,
+            0.56480536289763
+          ]
+        },
+        "eyeBasisU_Y_V": [
+          -19.261206954085438,
+          -1.8874148587072752,
+          13.573368789321368
+        ],
+        "focalPx": 473.97405322849687,
+        "fourRoofControlsInBoxes": true,
+        "heldMainLineInIndependentReserve": true,
+        "heldMainRidgePx": 2.9999043879475433,
+        "principal": [
+          250.0,
+          166.5
+        ],
+        "radial": 0.0,
+        "roofControlRmsPx": 2.4679058237993505,
+        "roofControlsNormalisedLInfinity": 0.7248609426768391,
+        "rootRmsDegreesOfFreedom7": 7
+      },
+      "pairedDifferentNearWallPencil": {
+        "0": {
+          "UUnion": [
+            -10.044818909970296,
+            -9.593198807935133
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "0.25": {
+          "UUnion": [
+            -10.045710814086814,
+            -9.314582087666993
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "0.5": {
+          "UUnion": [
+            -10.009282769275101,
+            -9.035965367398855
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "0.75": {
+          "UUnion": [
+            -9.753868185832836,
+            -8.753337643093053
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "1.0": {
+          "UUnion": [
+            -9.49845360239057,
+            -8.458588977777119
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "1.25": {
+          "UUnion": [
+            -9.243039018948304,
+            -8.163840312461186
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "1.5": {
+          "UUnion": [
+            -8.987624435506037,
+            -7.869091647145252
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "1.75": {
+          "UUnion": [
+            -8.732209852063772,
+            -7.574342981829318
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "2.0": {
+          "UUnion": [
+            -8.476795268621506,
+            -7.279594316513386
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "2.25": {
+          "UUnion": [
+            -8.221380685179241,
+            -6.984845651197453
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        },
+        "2.5": {
+          "UUnion": [
+            -7.965966101736976,
+            -6.690096985881519
+          ],
+          "possibleFitsIfUniformInset": 23,
+          "possibleFitsPencil": 23
+        }
+      },
+      "photoSHA256": "e4b622fd03d99af77487748f8ad32e9fd119f47d020c4cd609ac614f284e9bc6",
+      "plusHeldRidgeLine": 23,
+      "profiles": [
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.6192692348228093,
+              1.7725006562513954
+            ],
+            "ridgeWest": [
+              0.8052933577351382,
+              -2.3260757611134437
+            ],
+            "trackEast": [
+              0.6462624844858453,
+              2.323238407772635
+            ],
+            "trackWest": [
+              0.16882633082320808,
+              0.4215427756760448
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.43421714508394,
+            -1.8927466969504436,
+            13.813969032188192
+          ],
+          "focalPx": 489.45069534803724,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.4219487997134066,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 2.1121203688245807,
+          "roofControlsNormalisedLInfinity": 0.6645930746038411,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -0.854489692286279,
+              0.9806486461464772
+            ],
+            "ridgeWest": [
+              0.4581436534139698,
+              -1.3026203051558127
+            ],
+            "trackEast": [
+              0.34469721284042976,
+              1.3015698825711866
+            ],
+            "trackWest": [
+              0.09467784303217286,
+              0.24796381158589043
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.81589341406266,
+            -1.9819805859531272,
+            14.233952746245377
+          ],
+          "focalPx": 490.89210622780064,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.6056295232970528,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.1706718094275932,
+          "roofControlsNormalisedLInfinity": 0.3721772300445179,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -0.24970295725290725,
+              0.29773169895776164
+            ],
+            "ridgeWest": [
+              0.1423541353768769,
+              -0.399257185959101
+            ],
+            "trackEast": [
+              0.10118709221245581,
+              0.39943773778884406
+            ],
+            "trackWest": [
+              0.028934782585167795,
+              0.07915796279073106
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.13428075691161,
+            -2.062745514670232,
+            14.596612408011543
+          ],
+          "focalPx": 491.22461327601224,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 1.8676156635848116,
+          "principal": [
+            225.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 0.35621597049427467,
+          "roofControlsNormalisedLInfinity": 0.11407348170260027,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.2188333653804193,
+              2.072243437558768
+            ],
+            "ridgeWest": [
+              1.3951454335828544,
+              -2.921185827923466
+            ],
+            "trackEast": [
+              0.6678128079499572,
+              3.0455219876168655
+            ],
+            "trackWest": [
+              -0.042905237788943396,
+              0.6022837534867307
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.830255880665547,
+            -1.9452211842146392,
+            14.11896892743426
+          ],
+          "focalPx": 498.8887560006797,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.8313122095473235,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 2.7286872527188946,
+          "roofControlsNormalisedLInfinity": 0.8346245222638474,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.4176311988710495,
+              1.3862875772157537
+            ],
+            "ridgeWest": [
+              0.9628839947305892,
+              -1.9714620840962311
+            ],
+            "trackEast": [
+              0.4274570480486375,
+              2.0886695848753334
+            ],
+            "trackWest": [
+              -0.038865101000112645,
+              0.42102137788084804
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.992864932356174,
+            -2.0318332531427203,
+            14.376456426614249
+          ],
+          "focalPx": 493.9740413392827,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.943974489685459,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.835027892057153,
+          "roofControlsNormalisedLInfinity": 0.5632748811703517,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -0.7931980100179317,
+              0.8049184816238721
+            ],
+            "ridgeWest": [
+              0.5742251399653924,
+              -1.1513426365417843
+            ],
+            "trackEast": [
+              0.23772323920840677,
+              1.238527352313298
+            ],
+            "trackWest": [
+              -0.028694118774751587,
+              0.25295598694219734
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.10291430000127,
+            -2.1077841759539537,
+            14.580928411164503
+          ],
+          "focalPx": 488.5032471236728,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.1642562087574526,
+          "principal": [
+            225.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.0709404334407953,
+          "roofControlsNormalisedLInfinity": 0.32895503901193834,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.879221707520742,
+              2.2304717960033145
+            ],
+            "ridgeWest": [
+              2.1744583550483867,
+              -3.4564270440612006
+            ],
+            "trackEast": [
+              0.5816210749705988,
+              3.7553619598339196
+            ],
+            "trackWest": [
+              -0.40003882607391006,
+              0.8213566344546734
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.475875893102955,
+            -2.0283568279327824,
+            14.60236359617881
+          ],
+          "focalPx": 514.3014682693738,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 4.197618846874092,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 3.3621333789027914,
+          "roofControlsNormalisedLInfinity": 0.9875505840174859,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.1177589688695093,
+              1.7027222375279365
+            ],
+            "ridgeWest": [
+              1.7307689638096804,
+              -2.6596284381035105
+            ],
+            "trackEast": [
+              0.413949671272718,
+              2.9874609218209116
+            ],
+            "trackWest": [
+              -0.3416824137294725,
+              0.6492904855197281
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.45764662084854,
+            -2.125000754079701,
+            14.730882785058578
+          ],
+          "focalPx": 503.57250948081435,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.2632319532596075,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.602304401844999,
+          "roofControlsNormalisedLInfinity": 0.7598938394581458,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.534885763206944,
+              1.270899835621492
+            ],
+            "ridgeWest": [
+              1.338615375929237,
+              -1.9934243112092815
+            ],
+            "trackEast": [
+              0.28709448800668724,
+              2.3074338559601415
+            ],
+            "trackWest": [
+              -0.2809754502801525,
+              0.4968321266654243
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.407578858058447,
+            -2.2069801955518757,
+            14.816065456974686
+          ],
+          "focalPx": 493.1759726247382,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.467911459171825,
+          "principal": [
+            225.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.9665423919848766,
+          "roofControlsNormalisedLInfinity": 0.5695498032026519,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.015447061506734,
+              1.9539081432635896
+            ],
+            "ridgeWest": [
+              1.27559829418567,
+              -2.681704492144533
+            ],
+            "trackEast": [
+              0.6198965619725811,
+              2.784636601415457
+            ],
+            "trackWest": [
+              -0.04920861890747119,
+              0.5071834990456239
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.80722540356376,
+            -1.773310902328989,
+            13.17271943088602
+          ],
+          "focalPx": 471.9472891368052,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.4455637586086065,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 2.5048255039389695,
+          "roofControlsNormalisedLInfinity": 0.7662012834698666,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.3625729341676447,
+              1.3758143681469335
+            ],
+            "ridgeWest": [
+              0.9227272433220151,
+              -1.9006508525782095
+            ],
+            "trackEast": [
+              0.4209608209132796,
+              1.9884048849166334
+            ],
+            "trackWest": [
+              -0.046256339473984553,
+              0.3661110501079037
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.75505023378824,
+            -1.784163911296965,
+            13.1741337776531
+          ],
+          "focalPx": 461.898910823567,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.6796284985285768,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 1.7663881477861574,
+          "roofControlsNormalisedLInfinity": 0.5430431007366313,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -0.8267854184673524,
+              0.8638932536229333
+            ],
+            "ridgeWest": [
+              0.5938567817333364,
+              -1.199623563609535
+            ],
+            "trackEast": [
+              0.2558183753461094,
+              1.264474517238824
+            ],
+            "trackWest": [
+              -0.036395546583094074,
+              0.23468983639003227
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.692284017357757,
+            -1.7930139903492626,
+            13.164026481680914
+          ],
+          "focalPx": 452.4518731309919,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 1.9856233073327767,
+          "principal": [
+            250.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.111574452572826,
+          "roofControlsNormalisedLInfinity": 0.3427495896027243,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.6560437488831212,
+              2.1570133820309536
+            ],
+            "ridgeWest": [
+              2.002775178663171,
+              -3.2310951592777997
+            ],
+            "trackEast": [
+              0.5660489175873806,
+              3.4946670451287503
+            ],
+            "trackWest": [
+              -0.3640121075652587,
+              0.7101404965718956
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.448782613068456,
+            -1.8660985096007214,
+            13.671413789162811
+          ],
+          "focalPx": 488.21470699281406,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.837846614547858,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 3.1356128963711254,
+          "roofControlsNormalisedLInfinity": 0.9231700455079428,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.002739042950907,
+              1.686779250422802
+            ],
+            "ridgeWest": [
+              1.6185837787784294,
+              -2.5370132993689367
+            ],
+            "trackEast": [
+              0.4192825738921613,
+              2.802787382581897
+            ],
+            "trackWest": [
+              -0.3152438579367072,
+              0.56480536289763
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.261206954085438,
+            -1.8874148587072752,
+            13.573368789321368
+          ],
+          "focalPx": 473.97405322849687,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.9999043879475433,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.4679058237993505,
+          "roofControlsNormalisedLInfinity": 0.7248609426768391,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.471922179160515,
+              1.277931441122874
+            ],
+            "ridgeWest": [
+              1.2636130285041531,
+              -1.926909192591154
+            ],
+            "trackEast": [
+              0.301660872180463,
+              2.1716491731796737
+            ],
+            "trackWest": [
+              -0.2616180873893086,
+              0.43339841899151565
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.078867094976022,
+            -1.9044556571207472,
+            13.473989350445398
+          ],
+          "focalPx": 460.9427576245767,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.2589653550353974,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.8823322115412424,
+          "roofControlsNormalisedLInfinity": 0.5505454835974726,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": false,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -3.316273341578153,
+              2.202498509449299
+            ],
+            "ridgeWest": [
+              2.863006552943091,
+              -3.6869418932533335
+            ],
+            "trackEast": [
+              0.41094026571011,
+              4.136316913112125
+            ],
+            "trackWest": [
+              -0.7987062286895821,
+              0.9452751820792429
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.332803012150038,
+            -1.9856316610846894,
+            14.342516173559954
+          ],
+          "focalPx": 510.2426018104562,
+          "fourRoofControlsInBoxes": false,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 4.184459481638146,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 3.756610238096696,
+          "roofControlsNormalisedLInfinity": 1.0534119695009525,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.7364059555062,
+              1.866373741974627
+            ],
+            "ridgeWest": [
+              2.527877535233813,
+              -3.1365563809470416
+            ],
+            "trackEast": [
+              0.3120116076627255,
+              3.6423796762975087
+            ],
+            "trackWest": [
+              -0.7365742833285935,
+              0.8147598283711517
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.06340105452289,
+            -2.0334176334525744,
+            14.18999709736661
+          ],
+          "focalPx": 492.7853843190214,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.287300529094456,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 3.231488645518942,
+          "roofControlsNormalisedLInfinity": 0.896158965984869,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.2712420782470986,
+              1.583243605753367
+            ],
+            "ridgeWest": [
+              2.223807192182562,
+              -2.6657269988818086
+            ],
+            "trackEast": [
+              0.23628921859349816,
+              3.1942129467216773
+            ],
+            "trackWest": [
+              -0.6731706309671495,
+              0.6993576326904218
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.815491871862715,
+            -2.0725466980022773,
+            14.045655136531545
+          ],
+          "focalPx": 477.2236072171714,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.517883258076506,
+          "principal": [
+            250.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 2.7801847283209615,
+          "roofControlsNormalisedLInfinity": 0.7616362853948024,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.4955011742487727,
+              2.068531622548477
+            ],
+            "ridgeWest": [
+              1.9449742645405195,
+              -3.030222008128291
+            ],
+            "trackEast": [
+              0.5223023156567592,
+              3.29678632511056
+            ],
+            "trackWest": [
+              -0.39873089556220975,
+              0.6074558917149488
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.18123526644802,
+            -1.6506314915698443,
+            12.511473506446894
+          ],
+          "focalPx": 452.81886503528443,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.3756952444577246,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 2.9639968059303587,
+          "roofControlsNormalisedLInfinity": 0.8657777166080832,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.9777251529044406,
+              1.682936816925121
+            ],
+            "ridgeWest": [
+              1.6550382824458438,
+              -2.477599173462579
+            ],
+            "trackEast": [
+              0.4058815033046699,
+              2.7428719926863323
+            ],
+            "trackWest": [
+              -0.3715069085591267,
+              0.4908197407997079
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -17.701231165237306,
+            -1.583327009863539,
+            12.099097201784181
+          ],
+          "focalPx": 430.67234896398077,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.5914524447478033,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.433532948973082,
+          "roofControlsNormalisedLInfinity": 0.7078854781321654,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -1.5414299042707853,
+              1.3410889849000682
+            ],
+            "ridgeWest": [
+              1.3748875055595136,
+              -1.983059921080013
+            ],
+            "trackEast": [
+              0.31065146552973033,
+              2.232017215959843
+            ],
+            "trackWest": [
+              -0.3314401988430973,
+              0.38886931244636
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -17.297960066532912,
+            -1.5270620618104818,
+            11.755144904357342
+          ],
+          "focalPx": 412.01402590032063,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 1.8920815481445823,
+          "principal": [
+            275.0,
+            141.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 1.9581142236656306,
+          "roofControlsNormalisedLInfinity": 0.5665885488800038,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": false,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -3.146405405717303,
+              2.147045678066263
+            ],
+            "ridgeWest": [
+              2.7713766133213085,
+              -3.500363203625369
+            ],
+            "trackEast": [
+              0.3912590996837082,
+              3.944528853414198
+            ],
+            "trackWest": [
+              -0.8029671004435954,
+              0.8337881265602505
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.13216116191104,
+            -1.7941036842531612,
+            13.261581274413631
+          ],
+          "focalPx": 477.85504457492914,
+          "fourRoofControlsInBoxes": false,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.7694723190703217,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 3.5880040891099507,
+          "roofControlsNormalisedLInfinity": 1.000103772464391,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.65930995819042,
+              1.8477085387777805
+            ],
+            "ridgeWest": [
+              2.507479679085236,
+              -3.028908755074781
+            ],
+            "trackEast": [
+              0.3067526696398204,
+              3.509877326643931
+            ],
+            "trackWest": [
+              -0.7679508119138632,
+              0.7184152212380326
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.606178468962415,
+            -1.7522349305826035,
+            12.818980043282378
+          ],
+          "focalPx": 453.8071790702966,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.9095875570809917,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 3.1411345010060883,
+          "roofControlsNormalisedLInfinity": 0.8654025014499374,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -2.252075397977137,
+              1.588048371236141
+            ],
+            "ridgeWest": [
+              2.255995540874892,
+              -2.6155780051169017
+            ],
+            "trackEast": [
+              0.24136531445196852,
+              3.110579246000782
+            ],
+            "trackWest": [
+              -0.7226930876229858,
+              0.6181327271203969
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -18.167570018708354,
+            -1.7170635133912369,
+            12.452257788170398
+          ],
+          "focalPx": 433.6602571685938,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.159530640735105,
+          "principal": [
+            275.0,
+            166.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 2.7460352891380047,
+          "roofControlsNormalisedLInfinity": 0.747308001461972,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": false,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -3.771767033074127,
+              2.0837917962056025
+            ],
+            "ridgeWest": [
+              3.6459114970048176,
+              -3.8620447701512717
+            ],
+            "trackEast": [
+              0.18629031479903801,
+              4.481971940434931
+            ],
+            "trackWest": [
+              -1.278049206945866,
+              1.0806913443433075
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -20.270149499029426,
+            -1.9521720849560371,
+            14.137879957154206
+          ],
+          "focalPx": 507.0872731593262,
+          "fourRoofControlsInBoxes": false,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 4.115708108205729,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": -0.028,
+          "roofControlRmsPx": 4.174342923314721,
+          "roofControlsNormalisedLInfinity": 1.1034413629003634,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": false,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -3.3762798292851812,
+              1.8808918045828307
+            ],
+            "ridgeWest": [
+              3.468850951133561,
+              -3.509374191222946
+            ],
+            "trackEast": [
+              0.12392480310435872,
+              4.222778620888619
+            ],
+            "trackWest": [
+              -1.2607424922051678,
+              0.9867098300720158
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.757230186527384,
+            -1.9530654147795274,
+            13.711984082888861
+          ],
+          "focalPx": 482.27006708928786,
+          "fourRoofControlsInBoxes": false,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 3.199516370907306,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 3.8631573278750126,
+          "roofControlsNormalisedLInfinity": 1.0026783403494133,
+          "rootRmsDegreesOfFreedom7": 7
+        },
+        {
+          "acceptedBoth": true,
+          "annotationPerControlErrorsPx": {
+            "backWest": [
+              -3.0485658290535866,
+              1.7094209017849806
+            ],
+            "ridgeWest": [
+              3.303431228179079,
+              -3.206924255552508
+            ],
+            "trackEast": [
+              0.07742407996710199,
+              3.987151929747313
+            ],
+            "trackWest": [
+              -1.2369565069154191,
+              0.9052519284695251
+            ]
+          },
+          "eyeBasisU_Y_V": [
+            -19.33577470108539,
+            -1.9541004472269354,
+            13.364019100120046
+          ],
+          "focalPx": 461.6619443203496,
+          "fourRoofControlsInBoxes": true,
+          "heldMainLineInIndependentReserve": true,
+          "heldMainRidgePx": 2.404314404115168,
+          "principal": [
+            275.0,
+            191.5
+          ],
+          "radial": 0.028,
+          "roofControlRmsPx": 3.593946714502629,
+          "roofControlsNormalisedLInfinity": 0.9162640730150022,
+          "rootRmsDegreesOfFreedom7": 7
+        }
+      ],
+      "projectiveDofAfterRemovingScale": 3,
+      "rankOfUncalibratedLinearCameraFromFourPoints": 8,
+      "sameFrozenCameraFitsZeroAndOnePointFive": {
+        "sameCurveCounterexamples": {
+          "0": {
+            "admissibleUAtThisFixedView": [
+              -10.044818909970296,
+              -9.62272029238143
+            ],
+            "forwardProjectedTwoCorridors": [
+              {
+                "doesNotFixWallFootY": 38.43719748228814,
+                "predictedColPxForAnUnobservedVerticalLine": 274.22522093688457,
+                "registeredImageRow": 154
+              },
+              {
+                "doesNotFixWallFootY": 37.82434436410461,
+                "predictedColPxForAnUnobservedVerticalLine": 274.99383851130136,
+                "registeredImageRow": 177
+              }
+            ]
+          },
+          "1.5": {
+            "admissibleUAtThisFixedView": [
+              -8.880533036330059,
+              -7.908737004022392
+            ],
+            "forwardProjectedTwoCorridors": [
+              {
+                "doesNotFixWallFootY": 38.484891005159646,
+                "predictedColPxForAnUnobservedVerticalLine": 279.34210387167514,
+                "registeredImageRow": 154
+              },
+              {
+                "doesNotFixWallFootY": 37.7720160538742,
+                "predictedColPxForAnUnobservedVerticalLine": 280.1109854899475,
+                "registeredImageRow": 177
+              }
+            ]
+          }
+        },
+        "sameEyePrincipalRadialFocalRotationForBothHypotheses": {
+          "eyeBasisU_Y_V": [
+            -19.261206954085438,
+            -1.8874148587072752,
+            13.573368789321368
+          ],
+          "focalPx": 473.97405322849687,
+          "heldMainRidgePx": 2.9999043879475433,
+          "principal": [
+            250.0,
+            166.5
+          ],
+          "radial": 0.0,
+          "roofControlRmsPx": 2.4679058237993505
+        }
+      },
+      "withinAllFourRoofBoxes": 23
+    }
+  },
+  "projectedRoofCoordinatesLocal3D": {
+    "backEast": [
+      11.03463077545166,
+      -0.25276634097099304,
+      2.417752265930176
+    ],
+    "backWest": [
+      -8.463083267211914,
+      -0.433888703584671,
+      7.531164646148682
+    ],
+    "ridgeEast": [
+      4.76185417175293,
+      4.181130886077881,
+      -1.1738662719726562
+    ],
+    "ridgeWest": [
+      -4.966484546661377,
+      4.14227819442749,
+      1.1845173835754395
+    ],
+    "trackEast": [
+      8.424687385559082,
+      -0.2373989224433899,
+      -7.475580215454102
+    ],
+    "trackWest": [
+      -10.996234893798828,
+      -0.0740966796875,
+      -2.473336935043335
+    ]
+  },
+  "result": "HOLD no independently repeated unobscured wall-skin corner or height-identified common belt. A fully sufficient two-view metric control cannot be claimed. Do not inset old lower geometry from these images alone.",
+  "sameIfAssumingUniformThreeSideWallRetreatUnqualifiedM": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5
+  ],
+  "scope": "Bounded 2004 distinct view calibration stress only; no manufactured correspondences or body/geometry, pixel draw or current building certification.",
+  "sealedExact108RoofPositionSHA256": "abb80bf7b5f804055a70677930ea91d4c073bcd15539915b578d8ee32c16ddba",
+  "twoDifferentWallCornersNecessaryModel": "Under straight track-parallel layer, lower wall has common v plus two different unknown U endpoints. Vertical line projection permits only one horizontal equation per view for that camera. Endpoint-only system has rank <=2 in >=3 variables, exact received wall return unknown.",
+  "uncalibratedMissingDofsEachView": 3
+}

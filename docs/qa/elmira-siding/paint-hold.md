@@ -14,3 +14,5 @@ Both views kept the already installed measured roof, aircraft, original geometry
 The older program placed the approximate wall at the footprint used to fit the roof envelope, not at a measured wall line. The current triangle rim does not provide the photographed projecting eave. Bolting a decorative bracket to that rim would require invented depth and would not fix the reference mismatch. No roof, wall placement, contact, flying conditions or map assets changed.
 
 [Registered procedure](../../../tools/qa/elmira-siding/paint/PROSPECTIVE.md) · [Recorded first refusal](paint-result.json) · [Independent frame replay](paint-independent.json) · [Original wall](README.md)
+
+A later [two-photo wall-line study](../../../tools/geodata/elmira-station/photo-inset/) confirmed the photographed overhang but could not recover its metric setback. The measured roof was held fixed, and no wall or site geometry was pushed into the game.
