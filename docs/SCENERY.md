@@ -5,10 +5,12 @@
 ## Fly the province
 
 **Borden-Carleton, Prince County:** choose **Confederation Bridge** for the
-crossing toward New Brunswick. The [deck-marking comparison](qa/confederation-deck-paint.md)
-shows both regular flight and a closer inspection. The separate [local
-shoreline repair](qa/borden-shoreline.md) leaves Standard scenery in place
-whenever the renderer cannot verify the underlying draw state.
+crossing toward New Brunswick. The [measured eastern approach](qa/confederation-east-grade.md)
+shows how the roadway, supports, and [continuous deck markings](qa/confederation-deck-paint.md)
+follow the descent toward PEI. The final land tie and flight contact are unchanged.
+In the separate [Borden shoreline pass](qa/borden-shoreline.md#ordinary-rendering-without-a-comparison-readback),
+the repair appears later in ordinary flight when the renderer can verify the underlying draw state.
+The two earlier views still use the original scenery.
 
 **Victoria and Paul’s Bluff, Queens County:** use **Victoria-by-the-Sea ·
 seaport light** to see the [museum tower](qa/victoria-seaport.md), [west timber

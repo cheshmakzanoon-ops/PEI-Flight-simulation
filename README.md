@@ -48,7 +48,7 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | --- | --- |
 | **Cavendish** | Follow PEI’s north shore and switch from Chase to Cockpit with **V**. For the detailed dunes and lake approach, choose **Cavendish Dunelands · coastal pass**. |
 | **Charlottetown waterfront · low pass** | Start over the harbour, then use the atlas (**M**) to reposition. For a runway start, use Charlottetown or Summerside and follow the [pilot guide](docs/FLIGHT.md). |
-| **Confederation Bridge** | Start over Borden-Carleton and follow the crossing toward New Brunswick. [See the bridge deck markings from Chase and road level](docs/qa/confederation-deck-paint.md). |
+| **Confederation Bridge** | Start over Borden-Carleton and follow the crossing toward New Brunswick. See the [LiDAR-fitted eastern approach](docs/qa/confederation-east-grade.md) and [continuous deck markings](docs/qa/confederation-deck-paint.md). |
 | **Victoria-by-the-Sea · seaport light** | Look right after Begin flight for the [museum tower](docs/qa/victoria-seaport.md), its [timber approach](docs/qa/victoria-timber-approach.md) and [east grove](docs/qa/victoria-east-grove.md). |
 | **Paul’s Bluff · Wrights Front Range** | Start offshore and look right for the [small timber tower and its ground shadow](docs/qa/wrights-front-bluff.md). This is a separate site from the museum. |
 | **Wood Islands · harbour pass** | Start above the strait, northwest toward the harbour. Use standard ground or enable [Wood Islands dry terrain](docs/qa/wood-islands-dry-flight.md) in Dispatch. The option changes local ground contact. |
