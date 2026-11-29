@@ -12,10 +12,14 @@ kind=ap.add_mutually_exclusive_group()
 kind.add_argument('--expect-native-owner-change',action='store_true')
 kind.add_argument('--attribute-native-retirement',action='store_true')
 kind.add_argument('--typed-woodland-rebind',action='store_true')
-a=ap.parse_args();d=a.work;port=a.port;u=f'http://127.0.0.1:{port}'
+ap.add_argument('--with-dated-bearing',action='store_true')
+a=ap.parse_args()
+if a.with_dated_bearing and not a.typed_woodland_rebind:
+ ap.error('The joint bearing/lifetime test requires --typed-woodland-rebind.')
+d=a.work;port=a.port;u=f'http://127.0.0.1:{port}'
 special=a.attribute_native_retirement or a.typed_woodland_rebind
 if special and a.base_look:ap.error('The woodland generation check uses the ordinary Chase departure.')
-key='evidence-rebind' if a.typed_woodland_rebind else 'evidence-attributed' if a.attribute_native_retirement else 'evidence-natural'
+key='evidence-rebind-dated' if a.with_dated_bearing else 'evidence-rebind' if a.typed_woodland_rebind else 'evidence-attributed' if a.attribute_native_retirement else 'evidence-natural'
 out=d/(key if a.expect_native_owner_change or special else 'evidence-base' if a.base_look else 'evidence');out.mkdir(exist_ok=True)
 site='cape-bear-private-base-look' if a.base_look else 'cape-bear-museum-low'
 view='Scenery' if a.base_look else 'Chase'
@@ -112,6 +116,7 @@ try:
    assert not any(source[x] for x in ('missing','unknown','duplicate','changedRole')),source
   if a.typed_woodland_rebind:
    assert atomic['typedSurfaceNeverReplaced'],atomic
+   if a.with_dated_bearing:assert atomic.get('relativeWindowBearing')==270,atomic
    rest=life['renewals']
    assert len(rest)>=1 and sum(x['refreshed'] for x in rows)==len(rest),rest
    assert all(x['local']==245 and x['roots']==82 and x['shadows']==113 and x['contact']==atomic['applied'] and x['to']['revision']>x['from']['revision'] for x in rest),rest

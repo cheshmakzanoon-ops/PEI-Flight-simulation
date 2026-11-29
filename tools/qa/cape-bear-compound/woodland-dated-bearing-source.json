@@ -1,0 +1,26 @@
+{
+  "beforeSHA256": "b6f85f217cab2e984a3b31442cedc97de400a4c4ca778dcfdeccfab938b5414f",
+  "afterSHA256": "6d3919fbc94afc4d89fa7903974ea6901ce762c26db5044c633c7903f5cc1567",
+  "edits": [
+    {
+      "before": "    let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined;\n",
+      "after": "    let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined,turned:THREE.BufferGeometry|undefined;\n"
+    },
+    {
+      "before": "     tower?.dispose();groundSeal?.dispose();movedCrown?.dispose();markedCrown?.dispose();withoutOwner?.dispose();\n",
+      "after": "     tower?.dispose();groundSeal?.dispose();turned?.dispose();movedCrown?.dispose();markedCrown?.dispose();withoutOwner?.dispose();\n"
+    },
+    {
+      "before": "     tower=QACapeTower();groundSeal=QACapeSeal(tower.mesh.geometry,A.seal);\n",
+      "after": "     tower=QACapeTower();turned=QATurn(tower.correctedGeometry);groundSeal=QACapeSeal(turned,A.seal);\n"
+    },
+    {
+      "before": "       tower!.mesh.geometry=model==='sealed'?groundSeal!:tower!.correctedGeometry;\n",
+      "after": "       tower!.mesh.geometry=model==='sealed'?groundSeal!:turned!;\n"
+    },
+    {
+      "before": "        scopedShadeDraws:calls,faultReached,typedSurfaceNeverReplaced:world.surface===nativeSurface,ports:ports.map(x=>x.role)};\n",
+      "after": "        scopedShadeDraws:calls,faultReached,relativeWindowBearing:270,typedSurfaceNeverReplaced:world.surface===nativeSurface,ports:ports.map(x=>x.role)};\n"
+    }
+  ]
+}

@@ -15,7 +15,10 @@ p.add_argument('--dated-bearing',action='store_true',help='Prepare the dated win
 cases=p.add_mutually_exclusive_group()
 cases.add_argument('--attribute-native-retirement',action='store_true',help='Report the exact cause and local effect of stock woodland retirement.')
 cases.add_argument('--typed-woodland-rebind',action='store_true',help='Rebind both native woodland draw roles while retaining typed World contact.')
+p.add_argument('--with-dated-bearing',action='store_true',help='Use the same dated quarter-turn in the typed woodland test.')
 a=p.parse_args()
+if a.with_dated_bearing and not a.typed_woodland_rebind:
+    p.error('The joint bearing/lifetime test requires --typed-woodland-rebind.')
 if a.attribute_native_retirement or a.typed_woodland_rebind:a.lifecycle_probe=True
 if a.dated_bearing and (a.contact_probe or a.atomic_probe or a.lifecycle_probe):
     p.error('The dated optical replay does not use the contact or lifetime probes.')
@@ -108,6 +111,10 @@ if a.attribute_native_retirement or a.typed_woodland_rebind:
     if a.typed_woodland_rebind:
         world=app/'src/render/world.ts'
         world.write_text(apply_word_patch('woodland-typed-world-source.json',world.read_text()))
+        if a.with_dated_bearing:
+            shutil.copy2(tool/'dated-window-bearing.ts',app/'src/qa-cape-dated-window-bearing.ts')
+            imports="import {capeDatedWindowBearing as QATurn} from './qa-cape-dated-window-bearing.ts';\n"+imports
+            instrument=apply_word_patch('woodland-dated-bearing-source.json',instrument)
 main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')

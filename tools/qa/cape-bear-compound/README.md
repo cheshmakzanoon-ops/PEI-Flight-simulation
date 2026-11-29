@@ -111,3 +111,15 @@ python tools/qa/cape-bear-compound/prepare.py "$REBIND" --typed-woodland-rebind
 PEI_CHROME=/path/to/chromium python "$RETIRE/qa/capture_lifecycle.py" "$RETIRE" 4753 --attribute-native-retirement
 PEI_CHROME=/path/to/chromium python "$REBIND/qa/capture_lifecycle.py" "$REBIND" 4756 --typed-woodland-rebind
 ```
+
+### Dated art and typed contact together
+
+The [joint native replay](recorded-dated-bearing-typed.json) seats the +270° corrected artwork before the same lower seal. During a normal moving Chase approach the five-role lease survives one authentic woodland rebind and then returns to stock, after **43 advancing frames over 105.78 m**. The local height query remains available while all 245 signed caster roles move to the newest submitted slot layout. The original contact, stock render and repeated stock pixels return on safe unload. The initial same-frame tower, water, woodland, shade and restoration controls passed with no external requests. Later moving frames check the typed reference and renderer ownership, not a fresh independent color mask in every image.
+
+The aircraft itself remained high above stock water on this path. This is not a terrain-contact-under-wheels test, a proof of low-altitude owner withdrawal, an independently recaptured old-vs-new bearing A/B, or a player option. The dated-bearing Chase/Scenery comparison above separately isolates the visual artwork rotation. Solid tower or tree collisions are not implemented by the height query.
+
+```sh
+BOTH=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$BOTH" --typed-woodland-rebind --with-dated-bearing
+PEI_CHROME=/path/to/chromium python "$BOTH/qa/capture_lifecycle.py" "$BOTH" 4759 --typed-woodland-rebind --with-dated-bearing
+```
