@@ -1,0 +1,944 @@
+{
+  "scope": "No native GPU, imagery, actual visibilities, improved art, new record or real roof claim. Replayed stock Three r187 generated draws + OLeary compound/tone emitters offline. Ordinary camera approximated at 90Hz with documented lag and neutral input, not actual RAF. Rays test only same signed building tile and coarse game height, not native World triangulation/depth, aircraft/trees or externally-authored actors. These are candidates for strictly frozen stock-only optical verification.",
+  "pinned": [
+    "faa0631692c1780b11f955192ddcdec5bb3a8f8a768c42f402fee1b182184a06",
+    "3ee32e3c13ca5f2df3b6c32a243a06dfcb0297fc3693205f8c85e81beff667ce",
+    "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+  ],
+  "audited": [
+    {
+      "route": "oleary-railway-low",
+      "county": "Prince County",
+      "tile": "q20213",
+      "atlasChunkSHA256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+      "rankCount": 29,
+      "requestedGroup": [
+        124,
+        180
+      ],
+      "selectedFootprintsPlanMinimumGapGameM": 14.866151277757556,
+      "registries": {
+        "tone": [],
+        "neutral": [
+          116,
+          356,
+          406,
+          469,
+          509
+        ],
+        "home": [],
+        "farm": [
+          380,
+          435,
+          443,
+          468,
+          472,
+          539
+        ],
+        "fitted": [],
+        "knownSpecial": {
+          "26": "Standard roof tone",
+          "47": "Standard measured compound near roof",
+          "150": "legacy optional warehouse",
+          "192": "Standard industrial",
+          "256": "identified stock guard, not the station",
+          "431": "Standard station"
+        }
+      },
+      "detail": [
+        {
+          "ordinal": 124,
+          "abstractGameCenterLonLat": [
+            -64.22515644,
+            46.70581744
+          ],
+          "nominatedAreaM2": 1026.28,
+          "exactRecordSHA256": "2b681e4953a3663d45e37adf6a27b6abc1a207ae7281de1aef527e522f9790ad",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            8631,
+            8769
+          ],
+          "originalBaselineSpan": [
+            8439,
+            8577
+          ],
+          "ordinaryFullPositionSHA256": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "allSixOwnedAttrsIdentical": {
+            "position": "a6513e1bda624e2978677102cd001560be12bd107f76995dd2d43cc4aaf166c2",
+            "uv": "b2787c2032c2b11311940bb3c8057981433a59a28026a07a42e156e4739bec93",
+            "color": "2ee9d69ac49cab8ab0770316b8eb7b7a2169cff62ffcb5a5378839bfdf2e3211",
+            "topFlag": "d0b5a550f545cce586065cd57db4aacac1a548cae1feeeccab5d281f11285001",
+            "facadeStyle": "486a8212c0d6860840d883981ca52daaad3bf3b2ab5be56cdc47ed9b42daba22",
+            "normal": "e808661cbf48db28b1131b30d400a3e0ec08a6dbdf91e590a578cd8d7fa099b6"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": true
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              47,
+              30.952
+            ],
+            [
+              256,
+              158.9751
+            ],
+            [
+              431,
+              162.2054
+            ],
+            [
+              192,
+              172.1289
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 56,
+              "screenInside": 56,
+              "stableStockSelfAndPeerRayHits": 56,
+              "raysAlsoClearCoarseInterpolatedTerrain": 56,
+              "unclippedProjectedTriangleAreaPx2": 474.9686,
+              "fourRayAreaWeightedSampleProxyPx2": 474.9686
+            },
+            {
+              "approxSimSeconds": 22,
+              "sameStockTileRoofRays": 56,
+              "screenInside": 56,
+              "stableStockSelfAndPeerRayHits": 56,
+              "raysAlsoClearCoarseInterpolatedTerrain": 56,
+              "unclippedProjectedTriangleAreaPx2": 3143.2232,
+              "fourRayAreaWeightedSampleProxyPx2": 3143.2232
+            }
+          ]
+        },
+        {
+          "ordinal": 180,
+          "abstractGameCenterLonLat": [
+            -64.22583733,
+            46.70585542
+          ],
+          "nominatedAreaM2": 989.08,
+          "exactRecordSHA256": "cd6f64a93fb1b0d364e53ad83ee137896c023627d9a6365aeb37dd3aec3cdbba",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            12765,
+            12867
+          ],
+          "originalBaselineSpan": [
+            12573,
+            12675
+          ],
+          "ordinaryFullPositionSHA256": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "allSixOwnedAttrsIdentical": {
+            "position": "b4cf865da6440460eaf3590a0aae7898ea61aae5b5237137db970b46e089b07b",
+            "uv": "5db2666e93447a86634dd5149e04da1a58ba2acf194b4b0a062af0cf683b256c",
+            "color": "d4e8bfe7a8b8a4b0cbbcf70ecdee29a9f67e4437776ceb79a7ebf403c139e8da",
+            "topFlag": "54a7b3c13c7b2e63f745331fd26ca92446d3e76cc53e52b99eff3d2222a39497",
+            "facadeStyle": "c419a92c7dce5225606f604f79d0d07009ebd882b5d5d41d234b71617b691774",
+            "normal": "d8a1e65ac2fa9a816c5f63e7325070d46cf766b289be253a45a2ce408b983db5"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": true
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              47,
+              14.8965
+            ],
+            [
+              431,
+              163.2655
+            ],
+            [
+              192,
+              167.1451
+            ],
+            [
+              256,
+              170.5523
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 346.5387,
+              "fourRayAreaWeightedSampleProxyPx2": 346.5387
+            },
+            {
+              "approxSimSeconds": 22,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 1908.7886,
+              "fourRayAreaWeightedSampleProxyPx2": 1908.7886
+            }
+          ]
+        },
+        {
+          "ordinal": 154,
+          "abstractGameCenterLonLat": [
+            -64.2273484,
+            46.7061798
+          ],
+          "nominatedAreaM2": 763.74,
+          "exactRecordSHA256": "3dee30c2e590a103fc1b1ce311a2053dcf665e8fe58e965739b7bb6434bbb76a",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            10962,
+            11046
+          ],
+          "originalBaselineSpan": [
+            10770,
+            10854
+          ],
+          "ordinaryFullPositionSHA256": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "allSixOwnedAttrsIdentical": {
+            "position": "10000886e3969896c950b78819aec91fa276559bb95cd5d166c44ac36b971f5e",
+            "uv": "7a913cd18b4dca1fdf636c4615a1778ec71adcc40353ac5dfdb5bf63d34f3ffc",
+            "color": "01c34dceb75b3623ce4b83aea12cd7d3458810c1d434d9154ad10071d7b442ec",
+            "topFlag": "1ba11a5b1affe4b7790be85d5dff0a7b3e9aaa301c8fd92726dc5948630c6903",
+            "facadeStyle": "4fea5e6a3ec5f5474a26d858bc77b6d7bd3ab864ea02d988683fdc648602b248",
+            "normal": "cf0d1f866ce156c763ba1ae4a9b18733508dd0528fd7cd6d07e38f84664492c6"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": true
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              47,
+              72.1297
+            ],
+            [
+              116,
+              99.541
+            ],
+            [
+              356,
+              125.5537
+            ],
+            [
+              192,
+              158.9968
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 197.2417,
+              "fourRayAreaWeightedSampleProxyPx2": 197.2417
+            },
+            {
+              "approxSimSeconds": 22,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 882.5026,
+              "fourRayAreaWeightedSampleProxyPx2": 882.5026
+            }
+          ]
+        },
+        {
+          "ordinal": 150,
+          "abstractGameCenterLonLat": [
+            -64.2255552,
+            46.7082272
+          ],
+          "nominatedAreaM2": 1215.14,
+          "exactRecordSHA256": "4151f685263dbbf4bb7387eebf11dc8ff9077d015b69913f496b2b6ff7cb3925",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            10662,
+            10746
+          ],
+          "originalBaselineSpan": [
+            10470,
+            10554
+          ],
+          "ordinaryFullPositionSHA256": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "allSixOwnedAttrsIdentical": {
+            "position": "e22351839a2b4a2ec4da535e45cd10f8a9917e789d15e6f835e1fc8de3c1d1ca",
+            "uv": "a5534eab65023302750c8d8fa6a50bde8bbc2b54a58a758585b8ed5d76293a86",
+            "color": "8175263a7ccc3959eed429a8676445c289ea1dd168bc81302169d75e10dfa9ba",
+            "topFlag": "1ba11a5b1affe4b7790be85d5dff0a7b3e9aaa301c8fd92726dc5948630c6903",
+            "facadeStyle": "4fea5e6a3ec5f5474a26d858bc77b6d7bd3ab864ea02d988683fdc648602b248",
+            "normal": "41b87642998b282fd954789f14a2f693d169275580b5ba28b999605275201078"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": true
+          },
+          "isRegisteredSpecialOrProfile": true,
+          "nearestProtectedPlanGapGameM": [
+            [
+              431,
+              24.5128
+            ],
+            [
+              256,
+              37.8781
+            ],
+            [
+              192,
+              38.9415
+            ],
+            [
+              47,
+              132.359
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 430.1259,
+              "fourRayAreaWeightedSampleProxyPx2": 430.1259
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 2376.3042,
+              "fourRayAreaWeightedSampleProxyPx2": 2376.3042
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "hunter-river-trail",
+      "county": "Queens County",
+      "tile": "q03132",
+      "atlasChunkSHA256": "6f05a776a6a6479b34a4b714f8e95cd5f2001a9a4cf2f63a040320294fb65c3d",
+      "rankCount": 2,
+      "requestedGroup": [
+        217,
+        24
+      ],
+      "selectedFootprintsPlanMinimumGapGameM": 28.684309398642867,
+      "registries": {
+        "tone": [],
+        "neutral": [
+          6,
+          141,
+          312,
+          458
+        ],
+        "home": [
+          303,
+          367,
+          372
+        ],
+        "farm": [
+          112,
+          247,
+          252,
+          277,
+          285,
+          433
+        ],
+        "fitted": [],
+        "knownSpecial": {}
+      },
+      "detail": [
+        {
+          "ordinal": 217,
+          "abstractGameCenterLonLat": [
+            -63.3360877,
+            46.3472995
+          ],
+          "nominatedAreaM2": 162.72,
+          "exactRecordSHA256": "5f56b8fa0bb8c52d21e83f221129a22f455197e106f611fabda47ded3593a045",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            14844,
+            14928
+          ],
+          "originalBaselineSpan": [
+            14844,
+            14928
+          ],
+          "ordinaryFullPositionSHA256": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+          "allSixOwnedAttrsIdentical": {
+            "position": "5519c9bb80546fffc3037c41d204cb0f33e98370fc17b67ab278a9fd19421560",
+            "uv": "fc3cd7ea69f6086e76ebef09988ce22b82832031db6a7d3e8fd3b43c6bab0935",
+            "color": "4927c014e2faa069a8d57274f988ae42b3228feff927089b88095047ec104d79",
+            "topFlag": "1ba11a5b1affe4b7790be85d5dff0a7b3e9aaa301c8fd92726dc5948630c6903",
+            "facadeStyle": "4fea5e6a3ec5f5474a26d858bc77b6d7bd3ab864ea02d988683fdc648602b248",
+            "normal": "39242e415b2409e0f158c0e89cd0af1884c27355652a4de7aa656ad35caf20ec"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              303,
+              969.9528
+            ],
+            [
+              367,
+              1021.3841
+            ],
+            [
+              6,
+              1104.9222
+            ],
+            [
+              141,
+              1236.9879
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 44.3749,
+              "fourRayAreaWeightedSampleProxyPx2": 44.3749
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 32,
+              "screenInside": 32,
+              "stableStockSelfAndPeerRayHits": 32,
+              "raysAlsoClearCoarseInterpolatedTerrain": 32,
+              "unclippedProjectedTriangleAreaPx2": 225.6111,
+              "fourRayAreaWeightedSampleProxyPx2": 225.6111
+            }
+          ]
+        },
+        {
+          "ordinal": 24,
+          "abstractGameCenterLonLat": [
+            -63.33549638,
+            46.34739325
+          ],
+          "nominatedAreaM2": 169.56,
+          "exactRecordSHA256": "0ed3f606088657b9f05696845a541a4074533589f5e0987346d574ba4c26cb92",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            1605,
+            1671
+          ],
+          "originalBaselineSpan": [
+            1605,
+            1671
+          ],
+          "ordinaryFullPositionSHA256": "2be39cd8664195c795a45ffb06896f90237684376d71f4932e2ee9aeb424de7d",
+          "allSixOwnedAttrsIdentical": {
+            "position": "a87fd9e51d19f08023795f81ce8cc39e1d5a0de7ab58d1dc7009963e2d5d1b10",
+            "uv": "a09148601d01a1e9c5d55ac3c045f35af552990e467568f9316df242915693cd",
+            "color": "c41d6df6099f0e0fda13b9efba7652fba0d7e007ac9728edf42da974ce28e486",
+            "topFlag": "b74b676650f8728134c577ea8c092cce37611f8c1c613e27aff1bfeb51ce5528",
+            "facadeStyle": "efbb03b7a7f6fd3c29391d4d0281e1830a85caadd831c3f04716faca4107a42e",
+            "normal": "da0f7eabe787f2446d29755d1720a898a21ba4fb3f4f6fd440541cb27c8115e9"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              303,
+              931.1564
+            ],
+            [
+              367,
+              982.4901
+            ],
+            [
+              6,
+              1134.4761
+            ],
+            [
+              141,
+              1258.2061
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 24,
+              "screenInside": 24,
+              "stableStockSelfAndPeerRayHits": 24,
+              "raysAlsoClearCoarseInterpolatedTerrain": 24,
+              "unclippedProjectedTriangleAreaPx2": 39.1272,
+              "fourRayAreaWeightedSampleProxyPx2": 39.1272
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 24,
+              "screenInside": 24,
+              "stableStockSelfAndPeerRayHits": 24,
+              "raysAlsoClearCoarseInterpolatedTerrain": 24,
+              "unclippedProjectedTriangleAreaPx2": 177.4406,
+              "fourRayAreaWeightedSampleProxyPx2": 177.4406
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "georgetown-low",
+      "county": "Kings County",
+      "tile": "q11220",
+      "atlasChunkSHA256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+      "rankCount": 14,
+      "requestedGroup": [
+        148,
+        130
+      ],
+      "selectedFootprintsPlanMinimumGapGameM": 43.99764018402585,
+      "registries": {
+        "tone": [],
+        "neutral": [
+          65,
+          363,
+          406
+        ],
+        "home": [],
+        "farm": [
+          109,
+          475
+        ],
+        "fitted": [],
+        "knownSpecial": {
+          "31": "Standard Georgetown school walls",
+          "67": "courthouse parked",
+          "106": "terminal plant detached",
+          "137": "two detached roof cores held",
+          "182": "Inn at Spry Point/Kent stock owner held; no identity inferred here",
+          "203": "St David’s authenticated",
+          "338": "Transit Shed A detached"
+        }
+      },
+      "detail": [
+        {
+          "ordinal": 148,
+          "abstractGameCenterLonLat": [
+            -62.53863892,
+            46.1853735
+          ],
+          "nominatedAreaM2": 239.61,
+          "exactRecordSHA256": "09b33b3c32749e493769c8d14425d78c68d51317ca4f16ec63dc8014fe26fb5b",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            10284,
+            10386
+          ],
+          "originalBaselineSpan": [
+            10284,
+            10386
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "f457de8944dbb8f931f72fe24c4b9e6bf5171b3bbe2c9fcd38ad0216048a7f18",
+            "uv": "1b525cc4030682ad2a8bf8cb41456fce8975d8ab60bbedeb4e482dac4e722ef2",
+            "color": "0fb99c06281f2f462ce34b4357fd5d73cc6835ceab6cec1e9a15d2ea7a94b185",
+            "topFlag": "54a7b3c13c7b2e63f745331fd26ca92446d3e76cc53e52b99eff3d2222a39497",
+            "facadeStyle": "c419a92c7dce5225606f604f79d0d07009ebd882b5d5d41d234b71617b691774",
+            "normal": "0d30371860c0eb374b7501cdc9bacd5c17acdefc13414e2e75d72f9acc8ae252"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              137,
+              294.7931
+            ],
+            [
+              31,
+              382.3483
+            ],
+            [
+              363,
+              384.5984
+            ],
+            [
+              67,
+              416.7185
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 68.5665,
+              "fourRayAreaWeightedSampleProxyPx2": 68.5665
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 361.337,
+              "fourRayAreaWeightedSampleProxyPx2": 361.337
+            }
+          ]
+        },
+        {
+          "ordinal": 130,
+          "abstractGameCenterLonLat": [
+            -62.53877833,
+            46.18483625
+          ],
+          "nominatedAreaM2": 119.79,
+          "exactRecordSHA256": "3ba335e5ed27c7c1be1dd88a648baf47c55543631f63f7cb07a765f8540266da",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            9096,
+            9198
+          ],
+          "originalBaselineSpan": [
+            9096,
+            9198
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "7de9d9690de0f4adb2cde6f94f011ccaac0a892a78bd0b54658de7d875265628",
+            "uv": "10a443b6b1340bce6cde857d86566f539a844f6c8d5bd88abe1b2b8d45f7321a",
+            "color": "7336df459c85ea5966ef072efecd0ef95fa2f79ed47114f4053078d960ea48a5",
+            "topFlag": "54a7b3c13c7b2e63f745331fd26ca92446d3e76cc53e52b99eff3d2222a39497",
+            "facadeStyle": "c419a92c7dce5225606f604f79d0d07009ebd882b5d5d41d234b71617b691774",
+            "normal": "e81ad450fbd78549873a760870050c43441d92e6b86f80bd78ede8f967aa5abe"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              137,
+              319.9043
+            ],
+            [
+              31,
+              356.4435
+            ],
+            [
+              363,
+              380.8071
+            ],
+            [
+              67,
+              419.1077
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 39.7844,
+              "fourRayAreaWeightedSampleProxyPx2": 39.7844
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 40,
+              "screenInside": 40,
+              "stableStockSelfAndPeerRayHits": 40,
+              "raysAlsoClearCoarseInterpolatedTerrain": 40,
+              "unclippedProjectedTriangleAreaPx2": 240.5555,
+              "fourRayAreaWeightedSampleProxyPx2": 240.5555
+            }
+          ]
+        },
+        {
+          "ordinal": 127,
+          "abstractGameCenterLonLat": [
+            -62.53766417,
+            46.18395017
+          ],
+          "nominatedAreaM2": 62.38,
+          "exactRecordSHA256": "8f0b222296e61eee886908fa7a9829c45cb4dcfc4825e37967f4ff020033b388",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            8952,
+            9000
+          ],
+          "originalBaselineSpan": [
+            8952,
+            9000
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "eaeb6b611ba73c2070d5dcd8bdf2139076fdbad2585565a07aaefb05040c690a",
+            "uv": "29dc39df609d13cd027f910ab5ed036ee1b3c344e1da1cc959dd9ae215d9aba8",
+            "color": "d76bab40ad563fd0a846aa966321120606a9cb560c7d53784da097f7ede4b52f",
+            "topFlag": "ef04ebd53bc9bd97cb34793299d2346dcfcbb967fddb9aa6b14195f1a37b3fc0",
+            "facadeStyle": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1",
+            "normal": "931171343ea373ce3944ad28f8534b7b9eba6ac46ae962c82a372abf60d9f546"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              31,
+              231.0682
+            ],
+            [
+              363,
+              281.8802
+            ],
+            [
+              406,
+              315.5536
+            ],
+            [
+              203,
+              325.4731
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 61.7917,
+              "fourRayAreaWeightedSampleProxyPx2": 61.7917
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 1215.8157,
+              "fourRayAreaWeightedSampleProxyPx2": 1215.8157
+            }
+          ]
+        },
+        {
+          "ordinal": 152,
+          "abstractGameCenterLonLat": [
+            -62.5377385,
+            46.18450167
+          ],
+          "nominatedAreaM2": 77.57,
+          "exactRecordSHA256": "9a490c10f989e39d3c1ece58f11476c1e5723b3eb3c0493c40ec79dc547819ea",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            10548,
+            10596
+          ],
+          "originalBaselineSpan": [
+            10548,
+            10596
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "c7ce8365b94af47cbde30bf73448c965a5fe7b11c76f6889bec5c0bc32373c5e",
+            "uv": "012f41c1c8a332162469776f8f9236c3ce1f969f66247f8e616bbcf989017912",
+            "color": "8cea284954074a7b850ac2c761f81bb97bef00bf21504c96d954b806c2eaf19b",
+            "topFlag": "ef04ebd53bc9bd97cb34793299d2346dcfcbb967fddb9aa6b14195f1a37b3fc0",
+            "facadeStyle": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1",
+            "normal": "4bdcff265ed709302276439d6501ff802892c1ec44b971b137506efd3ee4f8f1"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              31,
+              271.1442
+            ],
+            [
+              363,
+              294.84
+            ],
+            [
+              67,
+              335.0967
+            ],
+            [
+              406,
+              364.2482
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 47.9642,
+              "fourRayAreaWeightedSampleProxyPx2": 47.9642
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 542.0402,
+              "fourRayAreaWeightedSampleProxyPx2": 542.0402
+            }
+          ]
+        },
+        {
+          "ordinal": 28,
+          "abstractGameCenterLonLat": [
+            -62.54040862,
+            46.18410087
+          ],
+          "nominatedAreaM2": 208.59,
+          "exactRecordSHA256": "b1e4d9a18c21d7caedc869c0978bf7b6c18672cc4c02171c0981162ab5380430",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            1950,
+            2016
+          ],
+          "originalBaselineSpan": [
+            1950,
+            2016
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "437e30f699617e4e1f00f559a444ae87b7eafaf0d393af2e774fcdda1e878b78",
+            "uv": "1f472ff83b7895edb2f8a447c828d7a98a9aff9bcd981ef356c3c5426fa27678",
+            "color": "8b73310e9065ccd39df0d16b2eda7a7a150c31996042e1143bd39e350f3273dc",
+            "topFlag": "b74b676650f8728134c577ea8c092cce37611f8c1c613e27aff1bfeb51ce5528",
+            "facadeStyle": "efbb03b7a7f6fd3c29391d4d0281e1830a85caadd831c3f04716faca4107a42e",
+            "normal": "25a1f7cc53bd2a6d0cd08018ff6bfc3e036c5899554503c677387f02f115f037"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              137,
+              305.0322
+            ],
+            [
+              31,
+              424.5956
+            ],
+            [
+              363,
+              484.6647
+            ],
+            [
+              406,
+              492.6232
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 24,
+              "screenInside": 24,
+              "stableStockSelfAndPeerRayHits": 24,
+              "raysAlsoClearCoarseInterpolatedTerrain": 24,
+              "unclippedProjectedTriangleAreaPx2": 58.5428,
+              "fourRayAreaWeightedSampleProxyPx2": 58.5428
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 24,
+              "screenInside": 24,
+              "stableStockSelfAndPeerRayHits": 24,
+              "raysAlsoClearCoarseInterpolatedTerrain": 24,
+              "unclippedProjectedTriangleAreaPx2": 291.2641,
+              "fourRayAreaWeightedSampleProxyPx2": 291.2641
+            }
+          ]
+        },
+        {
+          "ordinal": 84,
+          "abstractGameCenterLonLat": [
+            -62.5404815,
+            46.184337
+          ],
+          "nominatedAreaM2": 194.82,
+          "exactRecordSHA256": "df6b60556afe9082010a0bf437c754b6be848e3172f233e2f25ee255cd2deeab",
+          "ordinaryTargetSpanBeforeForeignArt": [
+            5793,
+            5841
+          ],
+          "originalBaselineSpan": [
+            5793,
+            5841
+          ],
+          "ordinaryFullPositionSHA256": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "allSixOwnedAttrsIdentical": {
+            "position": "6da5e0c6d344c6fd55abaa0506ca8e023cae05b7e86aaa198df2d2ae234e847e",
+            "uv": "1f4ef7c546273c3bf0f5e6a9f0a2da532b96b5a60ca28e30d5065c6139ce3afc",
+            "color": "a8307706f51e744fad1b61aeb1961b180a587ab5b5e2e0e044b33836c782a139",
+            "topFlag": "ef04ebd53bc9bd97cb34793299d2346dcfcbb967fddb9aa6b14195f1a37b3fc0",
+            "facadeStyle": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1",
+            "normal": "2a88b6e30f149cdc96a1deaaeae4b51019c967cabdd847973f84ee42bcbf6bdd"
+          },
+          "localStockSuite": {
+            "olearyAccessRoof": false
+          },
+          "isRegisteredSpecialOrProfile": false,
+          "nearestProtectedPlanGapGameM": [
+            [
+              137,
+              279.5389
+            ],
+            [
+              31,
+              443.193
+            ],
+            [
+              363,
+              495.7618
+            ],
+            [
+              406,
+              515.5042
+            ]
+          ],
+          "offlineOmissionAwareBuildingAndCoarseTerrainRays": [
+            {
+              "approxSimSeconds": 14,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 46.1992,
+              "fourRayAreaWeightedSampleProxyPx2": 46.1992
+            },
+            {
+              "approxSimSeconds": 18,
+              "sameStockTileRoofRays": 16,
+              "screenInside": 16,
+              "stableStockSelfAndPeerRayHits": 16,
+              "raysAlsoClearCoarseInterpolatedTerrain": 16,
+              "unclippedProjectedTriangleAreaPx2": 208.4303,
+              "fourRayAreaWeightedSampleProxyPx2": 208.4303
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

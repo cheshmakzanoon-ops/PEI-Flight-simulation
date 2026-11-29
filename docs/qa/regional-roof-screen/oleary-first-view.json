@@ -1,0 +1,170 @@
+{
+  "scope": "Old real Standard neutral chase view from trusted keyboard/pointer only; simultaneous camera-mark enumeration, not source elevation evidence",
+  "route": "oleary-railway-low",
+  "frames": [
+    {
+      "route": "oleary-railway-low",
+      "tile": "q20213",
+      "ids": [
+        124,
+        180
+      ],
+      "spans": [
+        [
+          8631,
+          8769
+        ],
+        [
+          12765,
+          12867
+        ]
+      ],
+      "flatHeightSpreadY": [
+        0,
+        0
+      ],
+      "exactPose": {
+        "x": -78518.21355704285,
+        "z": -23275.908666201944,
+        "y": 101.20764180284088,
+        "heading": 3.857177646907468,
+        "pitch": 0.040000000000789036,
+        "bank": 0,
+        "gamma": 0.00712030492650363,
+        "speed": 52.125296892331626,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 18.04444444444471,
+        "vertical": 0.37114487214301545,
+        "alpha": 0.05687982663241536,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        -78503.99231450792,
+        105.37088315517133,
+        -23292.51953671894
+      ],
+      "eye": [
+        -0.7563727641983139,
+        -0.06887029452755619,
+        0.6505052836916007,
+        0,
+        -2.081668171172169e-17,
+        0.9944422387596301,
+        0.10528358737588282,
+        0,
+        -0.6541408423107382,
+        0.07963363800821117,
+        -0.752169024966181,
+        0,
+        -74614.8700168162,
+        -3656.5102601478147,
+        33536.25625794907,
+        1.0000000000000002
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "indexCount": 32142,
+      "before": {
+        "calls": 165,
+        "tris": 338350,
+        "pngSHA256": "389e96b69995eedf27a5f742bdaa35c764a5c594cb3787ee73d438817ac7523d",
+        "rgbaSHA256": "c537baf119b0ffab27d73f7141b3e1a4c5bed0054bac402499b0d3335446d4dc",
+        "queueSHA256": "920c37405bfb50e75be78d6532f07255620cf8ea76dd102cf40a503be51a4332"
+      },
+      "restored": {
+        "calls": 165,
+        "tris": 338350,
+        "pngSHA256": "389e96b69995eedf27a5f742bdaa35c764a5c594cb3787ee73d438817ac7523d",
+        "rgbaSHA256": "c537baf119b0ffab27d73f7141b3e1a4c5bed0054bac402499b0d3335446d4dc"
+      },
+      "pins": {
+        "P": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+        "top": "3bbcfea6d2ef1f8043cdc5297f10eb604aefd32347b17162a49ef1291572040b",
+        "index": "1f1fcf49ec32307ad886384eeee2a3e3e06b5cc1d5e9d3e66a40d3a29e89e9e9"
+      },
+      "roofRows": [
+        {
+          "row": 124,
+          "roofPixels": 534,
+          "boundsYx": [
+            412,
+            341,
+            425,
+            432
+          ],
+          "palettes": [
+            {
+              "calls": 165,
+              "tris": 338350,
+              "pngSHA256": "80568c7d325bc31f9ecb2beca4c874d06900e9f4a52a650f2250a72de4df4ac4",
+              "rgbaSHA256": "8fd2c95b59f0eb20a1e18f59ed229b2e929b04173edf99805b8e64351fe5724c"
+            },
+            {
+              "calls": 165,
+              "tris": 338350,
+              "pngSHA256": "47d45847a18352074f63bbe2dc1d599a2c0b4b908dad90002fe1d1405c92232f",
+              "rgbaSHA256": "c7d0af3083da04453c9517e620afbcc5213ea36d5773bd1e76c319625d76aa6c"
+            }
+          ]
+        },
+        {
+          "row": 180,
+          "roofPixels": 130,
+          "boundsYx": [
+            403,
+            415,
+            409,
+            476
+          ],
+          "palettes": [
+            {
+              "calls": 165,
+              "tris": 338350,
+              "pngSHA256": "36e72f2344a657152b881ca0ee48bcae34fa1f74d6a4c585ca9f588a62ad5e0b",
+              "rgbaSHA256": "fa20b1bdfbf0f74b54dd90e96277a3273f11dc5456471f3741cf923f58cc1aa2"
+            },
+            {
+              "calls": 165,
+              "tris": 338350,
+              "pngSHA256": "90e458efc020d8e38bf6af7b5fc087efe1b19a8d089bb133f9fd9e2d435fbb43",
+              "rgbaSHA256": "b677c28c6a39c41f4b7b5c1633a63e277f73e0a6cf650142ec107267ef051d0e"
+            }
+          ]
+        }
+      ],
+      "restoreExact": true,
+      "queueCostExact": true
+    }
+  ],
+  "errors": [],
+  "pass": false,
+  "dispatch": {
+    "mode": "dispatch",
+    "route": "oleary-railway-low",
+    "view": 0,
+    "time": 0,
+    "exists": true,
+    "registered": true,
+    "error": null,
+    "frames": 0
+  }
+}

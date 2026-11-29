@@ -1,0 +1,468 @@
+{
+  "meaning": "Inland clear candidate AEB profiles using fixed-step simulator positions. No proof stock meshes are flat, roofs are survey-qualifiable, or anything is visible (no native camera, occlusion or lighting). Verify exact roof and official licence/source/held samples before implementation.",
+  "atlasSHA": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "shapeIndexSHA": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+  "terrainSHA": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "coverSHA": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+  "routes": [
+    {
+      "route": "oleary-railway-low",
+      "county": "Prince County",
+      "verifiedLeafReads": 2,
+      "screenedRows": 763,
+      "nominationCount": 29,
+      "firstEight": [
+        {
+          "tile": "q20213",
+          "ordinal": 124,
+          "sourceRowSha256": "2b681e4953a3663d45e37adf6a27b6abc1a207ae7281de1aef527e522f9790ad",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 1026.28,
+          "outlineVertices": 16,
+          "aebRoofRangeM": [
+            2.05,
+            6.48
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 499.14,
+              "estimatedHorizontalDistanceM": 452.34
+            },
+            {
+              "simSeconds": 22,
+              "approxRoofPixelArea": 3437.58,
+              "estimatedHorizontalDistanceM": 259.42
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 150,
+          "sourceRowSha256": "4151f685263dbbf4bb7387eebf11dc8ff9077d015b69913f496b2b6ff7cb3925",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 1215.14,
+          "outlineVertices": 10,
+          "aebRoofRangeM": [
+            2.94,
+            7.91
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 449.22,
+              "estimatedHorizontalDistanceM": 460.74
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 2556.72,
+              "estimatedHorizontalDistanceM": 261.48
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 180,
+          "sourceRowSha256": "cd6f64a93fb1b0d364e53ad83ee137896c023627d9a6365aeb37dd3aec3cdbba",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 989.08,
+          "outlineVertices": 12,
+          "aebRoofRangeM": [
+            2.09,
+            10
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 362.89,
+              "estimatedHorizontalDistanceM": 472.79
+            },
+            {
+              "simSeconds": 22,
+              "approxRoofPixelArea": 2063.36,
+              "estimatedHorizontalDistanceM": 272.12
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 154,
+          "sourceRowSha256": "3dee30c2e590a103fc1b1ce311a2053dcf665e8fe58e965739b7bb6434bbb76a",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 763.74,
+          "outlineVertices": 10,
+          "aebRoofRangeM": [
+            2.71,
+            9.26
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 205.36,
+              "estimatedHorizontalDistanceM": 514.43
+            },
+            {
+              "simSeconds": 22,
+              "approxRoofPixelArea": 940.2,
+              "estimatedHorizontalDistanceM": 310.86
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 221,
+          "sourceRowSha256": "211c344361e7a7eb220897283b50ccab5652a99023dd5d49bfbf782a47c35f32",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 175.87,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            2.25,
+            4.2
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 153.84,
+              "estimatedHorizontalDistanceM": 353.26
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 1930.96,
+              "estimatedHorizontalDistanceM": 151.81
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 239,
+          "sourceRowSha256": "e0a34648068f963b60520adeeec47717d9b8e9eeaa18887ab5cc1956f3ee13ed",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 648.76,
+          "outlineVertices": 8,
+          "aebRoofRangeM": [
+            2.72,
+            7.22
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 130.02,
+              "estimatedHorizontalDistanceM": 604.89
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 486.9,
+              "estimatedHorizontalDistanceM": 413.15
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 269,
+          "sourceRowSha256": "b52b3ab2590087da10129ff9db7bc1993a8ffe18ad8591fe5ea1bc9812589443",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 494.49,
+          "outlineVertices": 8,
+          "aebRoofRangeM": [
+            2.08,
+            12.1
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 126.26,
+              "estimatedHorizontalDistanceM": 515.2
+            },
+            {
+              "simSeconds": 22,
+              "approxRoofPixelArea": 575.3,
+              "estimatedHorizontalDistanceM": 314.52
+            }
+          ]
+        },
+        {
+          "tile": "q20213",
+          "ordinal": 271,
+          "sourceRowSha256": "ae1a2285b59ffd1fde2a03e28f9d178b4bf466556dd37bdda9a44ee915e6d9f2",
+          "tileSha256": "288874f91b78271c99fc53fc1776cc540b0a6445f7486701d551dff01452c8b0",
+          "massingHorizontalAreaM2": 392.42,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            2.02,
+            6.63
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 117.66,
+              "estimatedHorizontalDistanceM": 505.2
+            },
+            {
+              "simSeconds": 22,
+              "approxRoofPixelArea": 556.84,
+              "estimatedHorizontalDistanceM": 301.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "hunter-river-trail",
+      "county": "Queens County",
+      "verifiedLeafReads": 1,
+      "screenedRows": 470,
+      "nominationCount": 2,
+      "firstEight": [
+        {
+          "tile": "q03132",
+          "ordinal": 217,
+          "sourceRowSha256": "5f56b8fa0bb8c52d21e83f221129a22f455197e106f611fabda47ded3593a045",
+          "tileSha256": "6f05a776a6a6479b34a4b714f8e95cd5f2001a9a4cf2f63a040320294fb65c3d",
+          "massingHorizontalAreaM2": 162.72,
+          "outlineVertices": 10,
+          "aebRoofRangeM": [
+            2.21,
+            5.7
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 46.39,
+              "estimatedHorizontalDistanceM": 531.7
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 242.74,
+              "estimatedHorizontalDistanceM": 333.85
+            }
+          ]
+        },
+        {
+          "tile": "q03132",
+          "ordinal": 24,
+          "sourceRowSha256": "0ed3f606088657b9f05696845a541a4074533589f5e0987346d574ba4c26cb92",
+          "tileSha256": "6f05a776a6a6479b34a4b714f8e95cd5f2001a9a4cf2f63a040320294fb65c3d",
+          "massingHorizontalAreaM2": 169.56,
+          "outlineVertices": 8,
+          "aebRoofRangeM": [
+            2.63,
+            4.61
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 40.83,
+              "estimatedHorizontalDistanceM": 572.83
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 189.79,
+              "estimatedHorizontalDistanceM": 378.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "georgetown-low",
+      "county": "Kings County",
+      "verifiedLeafReads": 1,
+      "screenedRows": 560,
+      "nominationCount": 14,
+      "firstEight": [
+        {
+          "tile": "q11220",
+          "ordinal": 148,
+          "sourceRowSha256": "09b33b3c32749e493769c8d14425d78c68d51317ca4f16ec63dc8014fe26fb5b",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 239.61,
+          "outlineVertices": 12,
+          "aebRoofRangeM": [
+            2.9,
+            5.64
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 71.69,
+              "estimatedHorizontalDistanceM": 467.85
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 389.06,
+              "estimatedHorizontalDistanceM": 266.26
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 127,
+          "sourceRowSha256": "8f0b222296e61eee886908fa7a9829c45cb4dcfc4825e37967f4ff020033b388",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 62.38,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            2.73,
+            4.44
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 65.83,
+              "estimatedHorizontalDistanceM": 315.19
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 1433.25,
+              "estimatedHorizontalDistanceM": 124.55
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 28,
+          "sourceRowSha256": "b1e4d9a18c21d7caedc869c0978bf7b6c18672cc4c02171c0981162ab5380430",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 208.59,
+          "outlineVertices": 8,
+          "aebRoofRangeM": [
+            2.49,
+            4.49
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 61.02,
+              "estimatedHorizontalDistanceM": 515.62
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 311.57,
+              "estimatedHorizontalDistanceM": 335.62
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 16,
+          "sourceRowSha256": "fafee03d8e11735f3e8bc295f91b6e1e174cdeb82b5f8ca08e85cef0a0947bc1",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 105.03,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            2.99,
+            4.69
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 50.9,
+              "estimatedHorizontalDistanceM": 407.29
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 407.91,
+              "estimatedHorizontalDistanceM": 212.18
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 152,
+          "sourceRowSha256": "9a490c10f989e39d3c1ece58f11476c1e5723b3eb3c0493c40ec79dc547819ea",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 77.57,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            3.78,
+            7.26
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 50.78,
+              "estimatedHorizontalDistanceM": 353.09
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 612.63,
+              "estimatedHorizontalDistanceM": 152.21
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 84,
+          "sourceRowSha256": "df6b60556afe9082010a0bf437c754b6be848e3172f233e2f25ee255cd2deeab",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 194.82,
+          "outlineVertices": 6,
+          "aebRoofRangeM": [
+            2.07,
+            5.05
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 48.08,
+              "estimatedHorizontalDistanceM": 529.89
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 221.92,
+              "estimatedHorizontalDistanceM": 345
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 55,
+          "sourceRowSha256": "5c82f76c2e00b8318ad0c5d7c12241041c2777236925300cfc62a4233aa2444e",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 84.63,
+          "outlineVertices": 8,
+          "aebRoofRangeM": [
+            3.37,
+            9.32
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 46.07,
+              "estimatedHorizontalDistanceM": 372.46
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 470.92,
+              "estimatedHorizontalDistanceM": 173.13
+            }
+          ]
+        },
+        {
+          "tile": "q11220",
+          "ordinal": 130,
+          "sourceRowSha256": "3ba335e5ed27c7c1be1dd88a648baf47c55543631f63f7cb07a765f8540266da",
+          "tileSha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+          "massingHorizontalAreaM2": 119.79,
+          "outlineVertices": 12,
+          "aebRoofRangeM": [
+            2.32,
+            7.23
+          ],
+          "estimatedScreenStages": [
+            {
+              "simSeconds": 14,
+              "approxRoofPixelArea": 41.69,
+              "estimatedHorizontalDistanceM": 439.67
+            },
+            {
+              "simSeconds": 18,
+              "approxRoofPixelArea": 260.85,
+              "estimatedHorizontalDistanceM": 239.81
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
