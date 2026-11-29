@@ -56,3 +56,23 @@ The catalogue gives historical coverage of 2010–2011; the study
 doesn't assign that exact acquisition date to a particular segment.
 Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
 No raw source shapes or basemap imagery are included here.
+
+### Chepstow geometry decision
+
+Following a separately controlled model course from **Souris waterfront**,
+a 316 m existing game curtain at Chepstow projected clearly in the stock
+camera model. That does not make it an authentic exposed rock surface.
+On the same frozen footprint the 2020 Canadian survey found 70 eligible
+bare-earth square metres, with the largest component at **69 m² over
+21.5 m of shore**, below the required **800 m² and 135 m**.
+The [dated source receipt](chepstow-geometry-hold.json) therefore holds
+that candidate out of the game. This is not a conclusion about all cliffs
+at Chepstow. The separate active Souris water correction shares this mesh
+and is protected in both its original and updated forms.
+
+The [alongshore profile helper](../../tools/geodata/cancoast-headlands/alongshore-profile-cells.ts)
+supports future sources with connected, monotonically registered
+transects. It cannot reinstate the Chepstow result. It requires actual
+land support and comparable neighboring profiles and never sums
+disconnected scraps as one continuous wall. No external image or raw
+point coordinates are bundled.

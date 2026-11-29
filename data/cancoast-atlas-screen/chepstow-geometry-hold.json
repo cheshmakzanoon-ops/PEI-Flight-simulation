@@ -1,0 +1,47 @@
+{
+  "state": "hold",
+  "playerChanged": false,
+  "description": "Historical current-stock bounded dry source check, not an inference about all current cliffs at Chepstow.",
+  "nominalStockOwner": {
+    "tile": "28-14",
+    "sidewall": "6,1",
+    "chainM": 316.172,
+    "oldStockTopM": [
+      10.72,
+      18.72
+    ],
+    "oldStockTopIsNotSurveyed": true,
+    "coOwner": "SourisWetCurtain owns this same grouped mesh; its unrelated two complete plus two partial protected pieces remain untouched."
+  },
+  "registeredTargets": {
+    "minSignedDryM": 6,
+    "minSlopeMPerM": 0.55,
+    "minDownhillTowardBothProjectedEyesMPerM": 0.2,
+    "maximumCanopyAboveGroundM": 1.1,
+    "minConnectedM2": 800,
+    "minAlongshoreSourceM": 135
+  },
+  "project": "Natural Resources Canada PEI 2020 named DTM and DSM 1 m COG; surface height is not a tidal datum.",
+  "rawCubeWindow": [
+    177796,
+    25197,
+    378,
+    310
+  ],
+  "pinnedSurveyEtags": [
+    "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+    "\"42e6d17ec9152bd7a5347d13d196dccd-133\""
+  ],
+  "authenticatedBodyBytes": 1774760,
+  "authorPrelockDigest": "6896b59fd24bdaf541e2edcf49feae880121640188a8dae4a765f88276d992cb",
+  "measured": {
+    "fullSupportSourcePixelSquares": 5140,
+    "finiteWithinFrozenHeightRange": 5140,
+    "steep": 84,
+    "steepAndFacesBoth": 77,
+    "sourceEligibleTotal": 70,
+    "strongestConnectedM2": 69,
+    "strongestAlongshoreM": 21.537372113331628
+  },
+  "wholeOriginalReceiptSHA256": "692966477e6ff9ccbe0900e49ee72de49a11fe0ca2fcadada8af32cd2e01894f"
+}
