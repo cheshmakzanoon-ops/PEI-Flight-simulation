@@ -94,6 +94,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [Kings woodland source material](qa/kings-woodland-source-material/): original atlas regeneration and the held branch-replacement feasibility test.
 - [Kings foliage direction transport](qa/kings-foliage-lobe-transport/): exact original leaf directions verified through CPU upload preparation; no new tree rendering.
 - [North Cape and Dalvay offshore water](qa/north-gulf-water/): two matched ordinary flights show less repetition in the original wind-ripple layers.
+- [Reuse live scenery texture uniforms](qa/live-material-epochs.md): three existing material preparation paths avoid discarded texture copies.
 - [Regional roof screening](qa/regional-roof-screen/): three-county stock atlas and real Chase evidence; original roofs stay when visibility or independent accuracy gates fail.
 - [Seacow stock window filter](qa/seacow-stock-openings/): detached native material comparison; no change to Standard.
 - [Access PEI O’Leary membrane tone](qa/oleary-access-roof-tone.md): one signed roof color review and ordinary departure proof.

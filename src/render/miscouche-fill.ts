@@ -1,3 +1,4 @@
+import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
 import {keepSupplementalCanopyLegacyBlend} from './canopy-coverage-alpha.ts';
 import * as T from 'three';
 import {MISCOUCHE_CROWNS,MISCOUCHE_PROOF as spec} from './miscouche-fill.generated.ts';
@@ -20,11 +21,8 @@ export function createMiscoucheFill(scene:T.Scene,base:T.ShaderMaterial,seat:Gro
  }
  const anchor='clamp((a-.30)*3.8,0.,1.)';
  if(!base.fragmentShader.includes(anchor))return;
- const mat=base.clone();
+ const mat=forkLiveShaderUniforms(base,{fillAlpha:{value:0}});
  keepSupplementalCanopyLegacyBlend(mat);
- // Use the already owned atlas texture; clone() would give this material
- // a detached sampler object that could own a second upload.
- mat.uniforms={...base.uniforms,fillAlpha:{value:0}};
  mat.fragmentShader='uniform float fillAlpha;\n'+base.fragmentShader.replace(anchor,anchor+'*fillAlpha');
  const plane=new T.PlaneGeometry(),g=new T.InstancedBufferGeometry();
  g.index=plane.index;g.setAttribute('position',plane.getAttribute('position'));g.setAttribute('uv',plane.getAttribute('uv'));

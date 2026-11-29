@@ -1,3 +1,4 @@
+import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
 import {elmiraTile} from './elmira-station/site.ts';
 import {CAPITAL_ROOF_COLLECTION} from './charlottetown-roof-cohort.ts';
 import {roofRowLocks,seatRegisteredRoof,signedRoofTile} from './registered-roof-envelope.ts';
@@ -1806,10 +1807,8 @@ export class Buildings {
     if(!this.sourisWestMat){
      const fs=patchSourisSchoolWestFragment(this.mat.fragmentShader);
      if(fs){
-      this.sourisWestMat=this.mat.clone();
+      this.sourisWestMat=forkLiveShaderUniforms(this.mat,{srsWestLive:{value:1}});
       this.sourisWestMat.fragmentShader=fs;
-      // Keep the original shared shadow/sun uniform objects, not cloned snapshots.
-      this.sourisWestMat.uniforms={...this.mat.uniforms,srsWestLive:{value:1}};
      }
     }
     if(this.sourisWestMat)this.sourisWestPending.set(mesh,attrs);

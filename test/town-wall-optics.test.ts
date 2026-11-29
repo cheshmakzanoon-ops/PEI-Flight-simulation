@@ -42,8 +42,12 @@ test('unsupported material refuses the optical variant; existing uniform objects
  }
  }`;
  const linked={value:3};
- base.uniforms={linked};
+ panorama.needsUpdate=true;
+ const sourceEpoch=panorama.source.version;
+ base.uniforms={linked,daylight:{value:panorama}};
  const optics=fittedWallMaterial(base,{panorama,gain});
+ assert.equal(panorama.source.version,sourceEpoch);
+ assert.equal(optics.uniforms.daylight,base.uniforms.daylight);
  assert.notEqual(optics,base);
  assert.equal(optics.uniforms.linked,linked);
  assert.equal(optics.uniforms.townWallGain,gain);

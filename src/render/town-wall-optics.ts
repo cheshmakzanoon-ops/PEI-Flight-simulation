@@ -1,3 +1,4 @@
+import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
 import { Material, ShaderMaterial, type Texture } from 'three';
 import { project } from '../sim/geo.ts';
 
@@ -147,7 +148,7 @@ export function fittedWallMaterial(base:ShaderMaterial,optics:TownWallOptics):Sh
  const marker=' else if(roof<.5){\n  vec2 grid=uv2d/vec2(2.62,3.08);';
  const stableEnd='  c*=1.-.11*fine*band(uv2d.y*4.5,.0,.18);c*=.81+.19*smoothstep(0.,3.8,uv2d.y);';
  if(!oldFrag.includes(marker)||!oldFrag.includes(stableEnd)||!oldVert.includes('void main(){vec4 p='))return base;
- const m=optics.eastSingleScope?borrowEastMaterial(base):base.clone();
+ const m=optics.eastSingleScope?borrowEastMaterial(base):forkLiveShaderUniforms(base);
  if(!m)return base;
  m.uniforms={...base.uniforms,townWallGain:optics.gain,townWallSky:{value:optics.panorama}};
  m.vertexShader=oldVert.replace('void main(){vec4 p=',vertexArm+'void main(){townWall=townWallFit*.01;vec4 p=');
