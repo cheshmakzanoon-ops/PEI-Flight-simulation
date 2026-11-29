@@ -1,0 +1,742 @@
+{
+  "scope": "Detached visual validation only. Stock flight, controls and terrain contact remain unchanged; not gameplay scenery.",
+  "camera": "Chase",
+  "errors": [],
+  "outsideRequests": [],
+  "captures": [
+    {
+      "glError": 0,
+      "atomic": {
+        "old": 6.7067975037479695,
+        "applied": 9.943772029769708,
+        "stockAgain": 6.7067975037479695,
+        "stablePilot": true,
+        "scopedShadeDraws": 1,
+        "faultReached": 1,
+        "ports": [
+          "ground",
+          "woodland",
+          "shade",
+          "tower",
+          "contact"
+        ],
+        "equalsPriorVisualModel": true,
+        "faultImageRestored": true,
+        "secondImageRestored": true,
+        "sameSubmissionsAsPriorVisualModel": true
+      },
+      "pose": {
+        "ready": true,
+        "mode": "flight",
+        "site": "cape-bear-museum-low",
+        "view": "Chase",
+        "x": 57061.994208246135,
+        "y": 42.22230962798431,
+        "z": 55081.40835929062,
+        "t": 1.1111111111111092,
+        "alive": "flying",
+        "revision": 2
+      },
+      "records": {
+        "gradeOld": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 255317,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "ed70d5112a755ff225728bddc5c060fdd2acd57f95bdbf668ba0e1dca2527655",
+          "rgba": "00a206354df445a64dc939044a95ce9dbd26be0110f913cc42cbcd293d3d55a1"
+        },
+        "gradeNew": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "223333713a76c80dbbe23e0c88a546ddfdb5e202b6220e88585f993517cf01a8",
+          "rgba": "a49b97d4249d9ebac46ecc925b2624ce53a35709b449a4289a8385f6f9ba9410"
+        },
+        "roots": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "9b147c20a068244121119635b5a5ac9f707b775afb0e8d2f8cf7cfa157c8a637",
+          "rgba": "b3fb25ee1a4bc52ca3fc32156337ab91ab0d38866d56748112cc5d9f4c943854"
+        },
+        "oldShadeA": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 255317,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "fc6a13e2251124e11e3ba486ac64adb14162ad40685ba43991ae796c8261bfdb",
+          "rgba": "59f02d0c70a854460bc5ba75ef46681a487766c4c1cf6a5ee64064d6ee491088"
+        },
+        "oldShadeB": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 255317,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "0e1d01a489b073f552e517b8610c0cbd1c7f34baacf6297a3bb2e4ea06c8c18d",
+          "rgba": "a6dd3934cbaf19f91f56d9220f01be6472b6f85a2e1c799f5cb94727f136ab52"
+        },
+        "newShadeA": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "becaed1871b1778bcff60a0a777bd7c85b36ddad4b17f974ff2b33ed54bebdff",
+          "rgba": "f7b2f3f491207ef93bf5abca91340b5f53bf2941fd91cd15ee822621119af379"
+        },
+        "newShadeB": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "2b0944d13fdabcd0be51aaa217798c502efb9981c617ce575ad9904287ad7ca0",
+          "rgba": "f8ea4849c6363931d25e7c6b953cee35c3981dcb0f572fd2fbc9cddeaa761744"
+        },
+        "oldCrownA": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "3346a31c288b60d31fa7efcbfa0c8bb706aa195c6af04629103c379085f8f56e",
+          "rgba": "c8de5c2c2eb195f72153b5833fdc5731e3a347634d7fb9a8364f34caf09be8fc"
+        },
+        "oldCrownB": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "80716a2c9d88acead12934cd1fbbd3a25684bd54b71f6d868d7996d513ea2596",
+          "rgba": "6a9b22addb370152270fa83fdbf68edb3c9101080a1a7b2ed0529bcd24b0655c"
+        },
+        "newCrownA": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "91b16d59946d2e4c1f5024c117125399451ab2a7d7c80a10a7b19a0b5ccf4102",
+          "rgba": "714549bace76cfd4ee77d305559094c664119b84e7cdbc42d9461edd58aa0363"
+        },
+        "newCrownB": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267820,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "0fa392b1ef4d81f15c05909ec4a1d627a9c05ea242e8de274e761f484ca4484d",
+          "rgba": "fbe35dbfcd01febc8164c226d19af03f29dd962812e671b6bf3ef36ab42b2777"
+        },
+        "without": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 137,
+          "triangles": 267806,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "2f88d17d4a00afad4d66e0fe63b55796a6961d7949c3fa41ea933b8b322c644c",
+          "rgba": "44fed8d6f45fa8f998d71b510f6632f242c57a340292589d373ebc10cda060b4"
+        },
+        "compound": {
+          "order": "c8d02c6ba223fa3932ded7ccf8a11f6867f19c2797106c047112159fad8729e7",
+          "calls": 145,
+          "triangles": 270630,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "d9af9cbaf4094b16af73c1e59f7967a0a0a055bc53fb6f817de606933d1b6f97",
+          "rgba": "e1c6b54ab77c553fb976bab38890e1d82828fe1ae2065bfbfbd2bd14a50adf18"
+        },
+        "sealed": {
+          "order": "c8d02c6ba223fa3932ded7ccf8a11f6867f19c2797106c047112159fad8729e7",
+          "calls": 145,
+          "triangles": 270666,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "d9af9cbaf4094b16af73c1e59f7967a0a0a055bc53fb6f817de606933d1b6f97",
+          "rgba": "e1c6b54ab77c553fb976bab38890e1d82828fe1ae2065bfbfbd2bd14a50adf18"
+        },
+        "wetOldA": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 251779,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "95b25f20d48493f98066681d06995036a07e976a0bfabf769ef3e3a5c83243ad",
+          "rgba": "95ee49c7fec137b1f379caa794df69d57205b7297136680e39e3a1cd21a83b18"
+        },
+        "wetOldB": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 251779,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "27c8a0c987aa484e8604bc1ae44c1b29ec0513b9d172030828d8da8e054d3ede",
+          "rgba": "1160b0d5ffd1df0c75387108f17142d5186c18d2d811641616143c11c55c4606"
+        },
+        "wetNewA": {
+          "order": "c8d02c6ba223fa3932ded7ccf8a11f6867f19c2797106c047112159fad8729e7",
+          "calls": 145,
+          "triangles": 270666,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "db445c83cd3b6b660e081c0d6fbc40c39be9a4f49f07b20c2d01557eadc62b03",
+          "rgba": "a575bb5abd634707a2a54b5701ee178ec7151104c0af0fc2a0dba61efdafca78"
+        },
+        "wetNewB": {
+          "order": "c8d02c6ba223fa3932ded7ccf8a11f6867f19c2797106c047112159fad8729e7",
+          "calls": 145,
+          "triangles": 270666,
+          "count": 1,
+          "sea": 1,
+          "shores": 2,
+          "png": "a1861e3441567fce65d1ec189be3485c255690a7fb17dc45c3f73bc136251289",
+          "rgba": "8bf925e714e98d5be4cb60c49cc59d41d838429880f4eb58a25b7906facd33ad"
+        },
+        "restore": {
+          "order": "647e283d816b1fa47efe65fcbea424eb8934b8f688595e7829dda4788a492784",
+          "calls": 136,
+          "triangles": 251779,
+          "count": 0,
+          "sea": 1,
+          "shores": 2,
+          "png": "546ab3f6a7b4084f110af969467ed34a763f8b7d717c7c11e5d4890d152267e7",
+          "rgba": "c45202bce37741e10feb0f3ab876c7a5ff5feaaa58bd1ae6dbca09233bcff26e"
+        },
+        "atomicFaultRestore": {
+          "order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "calls": 136,
+          "triangles": 251779,
+          "png": "546ab3f6a7b4084f110af969467ed34a763f8b7d717c7c11e5d4890d152267e7",
+          "rgba": "c45202bce37741e10feb0f3ab876c7a5ff5feaaa58bd1ae6dbca09233bcff26e"
+        },
+        "atomicCombined": {
+          "order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "calls": 145,
+          "triangles": 270666,
+          "png": "d9af9cbaf4094b16af73c1e59f7967a0a0a055bc53fb6f817de606933d1b6f97",
+          "rgba": "e1c6b54ab77c553fb976bab38890e1d82828fe1ae2065bfbfbd2bd14a50adf18"
+        },
+        "atomicRollback": {
+          "order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "calls": 136,
+          "triangles": 251779,
+          "png": "546ab3f6a7b4084f110af969467ed34a763f8b7d717c7c11e5d4890d152267e7",
+          "rgba": "c45202bce37741e10feb0f3ab876c7a5ff5feaaa58bd1ae6dbca09233bcff26e"
+        }
+      },
+      "live": 113,
+      "seated": 82,
+      "profile": [
+        52945.04119782914,
+        0,
+        56726.501489361995
+      ],
+      "packedVertices": 9136,
+      "candidateTriangles": 12503,
+      "pins": [
+        {
+          "key": "native shade vertex",
+          "actual": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "expected": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "exact": true
+        },
+        {
+          "key": "native shade fragment",
+          "actual": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "expected": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "exact": true
+        },
+        {
+          "key": "native crown vertex",
+          "actual": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "expected": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "exact": true
+        },
+        {
+          "key": "native crown fragment",
+          "actual": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "expected": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "exact": true
+        },
+        {
+          "key": "stock terrain index",
+          "actual": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "expected": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "exact": true
+        },
+        {
+          "key": "stock terrain position",
+          "actual": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "expected": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "exact": true
+        },
+        {
+          "key": "stock terrain normal",
+          "actual": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "expected": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "exact": true
+        },
+        {
+          "key": "stock terrain uv",
+          "actual": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "expected": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "exact": true
+        },
+        {
+          "key": "new terrain index",
+          "actual": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "expected": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "exact": true
+        },
+        {
+          "key": "new terrain position",
+          "actual": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "expected": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "exact": true
+        },
+        {
+          "key": "new terrain normal",
+          "actual": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "expected": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "exact": true
+        },
+        {
+          "key": "new terrain uv",
+          "actual": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "expected": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "exact": true
+        },
+        {
+          "key": "new terrain surveyWeight",
+          "actual": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "expected": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "exact": true
+        },
+        {
+          "key": "position full",
+          "actual": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "expected": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "exact": true
+        },
+        {
+          "key": "position owner",
+          "actual": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "expected": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "exact": true
+        },
+        {
+          "key": "uv full",
+          "actual": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "expected": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "exact": true
+        },
+        {
+          "key": "uv owner",
+          "actual": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "expected": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "exact": true
+        },
+        {
+          "key": "color full",
+          "actual": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "expected": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "exact": true
+        },
+        {
+          "key": "color owner",
+          "actual": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "expected": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "exact": true
+        },
+        {
+          "key": "topFlag full",
+          "actual": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "expected": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "exact": true
+        },
+        {
+          "key": "topFlag owner",
+          "actual": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "expected": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle full",
+          "actual": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "expected": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle owner",
+          "actual": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "expected": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "exact": true
+        },
+        {
+          "key": "normal full",
+          "actual": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "expected": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "exact": true
+        },
+        {
+          "key": "normal owner",
+          "actual": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "expected": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "exact": true
+        }
+      ],
+      "pinExact": true,
+      "lifetime": {
+        "reason": "test requested unload",
+        "rows": [
+          {
+            "t": 1.2111111111111088,
+            "x": 57060.405112400076,
+            "y": 42.25909125516817,
+            "z": 55086.33138495472,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.244444444444442,
+            "x": 57059.875408616186,
+            "y": 42.27148701195887,
+            "z": 55087.97240770984,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.2666666666666642,
+            "x": 57059.52227135114,
+            "y": 42.27978363459951,
+            "z": 55089.06642675146,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.2777777777777752,
+            "x": 57059.34570229874,
+            "y": 42.28394122081607,
+            "z": 55089.61343742587,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.2999999999999974,
+            "x": 57058.99256335851,
+            "y": 42.29227405281307,
+            "z": 55090.707461070015,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.3111111111111085,
+            "x": 57058.81599347228,
+            "y": 42.29644895519075,
+            "z": 55091.25447403535,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.3444444444444417,
+            "x": 57058.28628215789,
+            "y": 42.309005632808784,
+            "z": 55092.89551748034,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.3666666666666638,
+            "x": 57057.93313990843,
+            "y": 42.317401825601635,
+            "z": 55093.98955021651,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.3777777777777749,
+            "x": 57057.756568373516,
+            "y": 42.32160699372641,
+            "z": 55094.53656771157,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.399999999999997,
+            "x": 57057.40342448593,
+            "y": 42.330030758556575,
+            "z": 55095.63060494846,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.411111111111108,
+            "x": 57057.226852134205,
+            "y": 42.33424907971762,
+            "z": 55096.17762468769,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.4333333333333302,
+            "x": 57056.87370661704,
+            "y": 42.34269793577933,
+            "z": 55097.2716664018,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.4444444444444413,
+            "x": 57056.69713345238,
+            "y": 42.34692821491497,
+            "z": 55097.818688374566,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.4666666666666635,
+            "x": 57056.34398631259,
+            "y": 42.35539985947167,
+            "z": 55098.91273454681,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.4777777777777745,
+            "x": 57056.16741233807,
+            "y": 42.359640987629696,
+            "z": 55099.45975874462,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.4999999999999967,
+            "x": 57055.814263581124,
+            "y": 42.368133284514805,
+            "z": 55100.55380935996,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.5111111111111077,
+            "x": 57055.63768879915,
+            "y": 42.37238423328161,
+            "z": 55101.10083577623,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.5333333333333299,
+            "x": 57055.28453842919,
+            "y": 42.38089520210232,
+            "z": 55102.19489082331,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.544444444444441,
+            "x": 57055.10796284152,
+            "y": 42.385155018372956,
+            "z": 55102.74191945322,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.566666666666663,
+            "x": 57054.75481086147,
+            "y": 42.393682824375496,
+            "z": 55103.83597892397,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.5777777777777742,
+            "x": 57054.57823446929,
+            "y": 42.39795062544447,
+            "z": 55104.38300976425,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.5999999999999963,
+            "x": 57054.225080881,
+            "y": 42.40649357000152,
+            "z": 55105.47707365361,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          },
+          {
+            "t": 1.6111111111111074,
+            "x": 57054.04850368498,
+            "y": 42.410768538955374,
+            "z": 55106.024106702425,
+            "phase": "preview",
+            "shadeSubmissions": 1,
+            "contact": 9.943772029769708,
+            "fullDraws": 145,
+            "triangles": 270666,
+            "revision": 2
+          }
+        ],
+        "restoreRealTime": 1.6333333333333295,
+        "restoreContact": 6.7067975037479695,
+        "stillStock": true,
+        "repeatedStockPixelsExact": true,
+        "naturalProgress": true,
+        "actualTravelM": 20.693229911964558
+      },
+      "ordinary": {
+        "png": "546ab3f6a7b4084f110af969467ed34a763f8b7d717c7c11e5d4890d152267e7",
+        "rgba": "c45202bce37741e10feb0f3ab876c7a5ff5feaaa58bd1ae6dbca09233bcff26e"
+      },
+      "score": {
+        "gradePixels": 21836,
+        "shadowPixels": 15280,
+        "rootPixels": 54317,
+        "alwaysFullyWaterOrCurtainPixels": 249595,
+        "changedKnownFullWaterRGB": 0,
+        "visibleRootSupportPixels": 54436,
+        "visibleShadeSupportPixels": 21298,
+        "crownExteriorRGB": 0,
+        "shadeExteriorRGB": 0,
+        "oldTowerPixels": 117,
+        "newTowerPixels": 323,
+        "towerPixels": 323,
+        "towerExtent": [
+          782,
+          363,
+          812,
+          416
+        ],
+        "towerOutsideOldNew": 0,
+        "sealedTowerPixels": 323,
+        "towerPixelsRGBOver5": 323,
+        "sealOnlyPixels": 0,
+        "sameTowerDraws": true,
+        "sealTriangleDelta": 36,
+        "exactRestore": true,
+        "alphaIdentical": true,
+        "sameOtherDraws": true,
+        "drawDelta": 9,
+        "triDelta": 18851,
+        "extraShadeTris": 12503
+      }
+    }
+  ],
+  "fixtureBaseline": "211536d8468ff2020d2b9612f2d20a40e3f21140",
+  "limitation": "23 advancing real frames with one profile, then requested and exact stock restoration. Natural stream eviction and production scenery are not qualified."
+}

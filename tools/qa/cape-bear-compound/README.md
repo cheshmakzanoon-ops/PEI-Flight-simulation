@@ -55,3 +55,15 @@ ATOMIC=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$ATOMIC" --atomic-probe
 PEI_CHROME=/path/to/chromium python "$ATOMIC/qa/capture_atomic.py" "$ATOMIC" 4732
 ```
+
+## Ordinary-frame lifetime and requested unload
+
+The [native lifetime replay](recorded-lifecycle.json) keeps the same five scoped owners active across **23 ordinary advancing renderer calls**, spanning **20.69 m** of neutral virtual flight. There is exactly one scoped shade submission in each frame and the trial ground contact stays constant at the reference point. When the test requests an unload, it observes the original contact again and rerenders the restored ordinary frame exactly. The private departure runs its ordinary flight solver and Chase camera; the probe does not reset or move either during the span.
+
+The receipt proves a requested return to stock over this stable span, not an automatic eviction or a recovery during low contact. The stock and candidate still need shared lifetime checks when scene owners genuinely arrive, disappear, or change revision.
+
+```sh
+LIFE=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$LIFE" --lifecycle-probe
+PEI_CHROME=/path/to/chromium python "$LIFE/qa/capture_lifecycle.py" "$LIFE" 4733
+```

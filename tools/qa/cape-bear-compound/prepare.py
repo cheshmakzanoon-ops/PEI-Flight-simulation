@@ -1,5 +1,6 @@
 """Build a private loopback QA copy. No change is made to the checkout's app."""
 import argparse
+import hashlib
 import json
 import shutil
 import subprocess
@@ -9,7 +10,9 @@ p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('work',type=Path)
 p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, synchronous World.surface test.')
 p.add_argument('--atomic-probe',action='store_true',help='Prepare a one-frame all-owner commit and rollback test.')
+p.add_argument('--lifecycle-probe',action='store_true',help='Prepare repeated ordinary frames and a requested stock unload.')
 a=p.parse_args()
+if a.lifecycle_probe:a.atomic_probe=True
 if a.atomic_probe:a.contact_probe=True
 tool=Path(__file__).resolve().parent
 repo=tool.parents[2]
@@ -65,11 +68,20 @@ if a.contact_probe:
         if instrument.count(commit)!=1:raise SystemExit('Unknown Cape phase boundary.')
         instrument=instrument.replace(commit,(tool/'atomic-probe.txt').read_text()+commit)
         instrument=instrument.replace("const ready={before,glError,","const ready={before,glError,atomic,")
+if a.lifecycle_probe:
+    patch=json.loads((tool/'lifecycle-source.json').read_text())
+    h=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+    if h(instrument)!=patch['beforeSHA256']:raise SystemExit('Unrecognized Cape atomic starting source.')
+    for edit in patch['edits']:
+        if instrument.count(edit['before'])!=1:raise SystemExit('Ambiguous Cape stage edit.')
+        instrument=instrument.replace(edit['before'],edit['after'])
+    if h(instrument)!=patch['afterSHA256']:raise SystemExit('Unrecognized Cape lifetime source output.')
 main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
+if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')
 entry=d/'build.mjs'
 entry.write_text("import {build} from './app/node_modules/vite/dist/node/index.js';await build({root:'./app',build:{outDir:'../build',emptyOutDir:true,copyPublicDir:false}});\n")

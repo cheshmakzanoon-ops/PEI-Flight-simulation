@@ -64,3 +64,17 @@ test('native Cape frame binds art and contact, then restores both on success and
  assert.ok(p.stablePilot&&p.faultImageRestored&&p.secondImageRestored&&p.equalsPriorVisualModel&&p.sameSubmissionsAsPriorVisualModel);
  assert.ok(p.applied-p.old>3.2);assert.equal(p.stockAgain,p.old);
 });
+
+test('ordinary Cape preview advances multiple live frames before exact requested unload',()=>{
+ const record=JSON.parse(readFileSync(new URL('../tools/qa/cape-bear-compound/recorded-lifecycle.json',import.meta.url),'utf8'));
+ assert.deepEqual(record.errors,[]);assert.deepEqual(record.outsideRequests,[]);
+ const f=record.captures[0],v=f.lifetime;
+ assert.ok(f.pinExact&&f.score.exactRestore&&f.score.alphaIdentical);
+ assert.equal(v.reason,'test requested unload');assert.equal(v.rows.length,23);
+ assert.ok(v.naturalProgress&&v.stillStock&&v.repeatedStockPixelsExact);
+ assert.ok(v.actualTravelM>20.6);
+ assert.ok(v.rows.at(-1).t-v.rows[0].t>.39);
+ assert.equal(v.restoreContact,f.atomic.old);
+ assert.ok(v.rows.every((row,i)=>row.phase==='preview'&&row.shadeSubmissions===1&&row.contact===f.atomic.applied&&
+  (i===0||row.t>v.rows[i-1].t)));
+});
