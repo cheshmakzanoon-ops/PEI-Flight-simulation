@@ -13,7 +13,11 @@ woodland footprint. Their approximate stand heights come from the
 existing provincial inventory; placement, species-like shapes, bark
 and the forest floor are interpreted. The other 1,056 studio trees
 remain identical in all three views. No external imagery is rendered
-or copied into this workbench.
+or copied into this workbench. A [separate stock-only native check](../../qa/west-ordinary-crown-owner/)
+found all 191 underlying virtual rows in the real ordinary crown draw at
+both fixed checkpoints, with 25 other original regular rows in the focus.
+That ties the authored study to actual underlying inputs, not to
+per-tree visible ownership or to an approved in-game replacement.
 
 ### Visual finding
 

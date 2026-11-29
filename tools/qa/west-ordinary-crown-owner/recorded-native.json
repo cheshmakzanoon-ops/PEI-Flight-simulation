@@ -1,0 +1,231 @@
+{
+  "scope": "Read-only actual original stock native crown inputs, fixed ordinary Western Chase route. No candidate, no scenery, clock or camera change.",
+  "actualTextureTransport": [
+    [
+      "index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+    ],
+    [
+      "index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+    ],
+    [
+      "tiles.pack",
+      200,
+      "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+    ],
+    [
+      "canopy.webp",
+      200,
+      "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a"
+    ]
+  ],
+  "frames": {
+    "300": {
+      "d": 303.0968164708961,
+      "f": {
+        "x": -52929.133543157615,
+        "y": 219.6039239624724,
+        "z": -16182.455871194461,
+        "time": 6.044444444444426,
+        "heading": 4.71238898038469
+      },
+      "eye": [
+        -52907.383785889106,
+        223.77485649858338,
+        -16182.490396379893
+      ],
+      "view": [
+        -0.0005315914365314989,
+        -0.1056089857119739,
+        0.9944075922615598,
+        0,
+        -6.511989298491061e-18,
+        0.9944077327661396,
+        0.10560900063396995,
+        0,
+        -0.9999998587052623,
+        5.614084035765662e-05,
+        -0.0005286186351592724,
+        0,
+        -16210.613222029022,
+        -5809.110087392774,
+        52579.31711843564,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "stats": [
+        175,
+        287648
+      ],
+      "asset": "300-pure-old.png",
+      "rawHash": "b5ef7fae2755a8dc7cf39def6a0795a3650ab17774f7ae575604d6aac572a8f6",
+      "pngSHA256": "c0cbb02a6d464899b79940c4918bb1cd63e6f6dfb8c5e364761d6cc2e38ed649",
+      "owner": {
+        "args": [
+          4,
+          6,
+          5123,
+          0,
+          13022
+        ],
+        "lanes": [
+          {
+            "name": "index",
+            "length": 12,
+            "capacity": 12,
+            "sha": "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443"
+          },
+          {
+            "name": "position",
+            "length": 48,
+            "capacity": 48,
+            "sha": "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952"
+          },
+          {
+            "name": "uv",
+            "length": 32,
+            "capacity": 32,
+            "sha": "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189"
+          },
+          {
+            "name": "stem",
+            "length": 156264,
+            "capacity": 540000,
+            "sha": "857bbc518d10babcd14752bc0c11839b6eb2241034a38edebb400ca49c2ede56"
+          },
+          {
+            "name": "shape",
+            "length": 208352,
+            "capacity": 720000,
+            "sha": "317443fad622a62da9042cdc10efae2ee5b8a2aedf6e02272fc3728d4f74bfa6"
+          }
+        ],
+        "original": 13022,
+        "total": 13022,
+        "revision": 5
+      }
+    },
+    "650": {
+      "d": 653.4816263848604,
+      "f": {
+        "x": -53279.509841691644,
+        "y": 221.71150011455296,
+        "z": -16180.013648972503,
+        "time": 13.02222222222218,
+        "heading": 4.71238898038469
+      },
+      "eye": [
+        -53257.75676864772,
+        225.88114123391463,
+        -16180.048154379578
+      ],
+      "view": [
+        -0.000530741372274827,
+        -0.10559315816052346,
+        0.9944092735203562,
+        0,
+        2.7050844203513342e-17,
+        0.9944094135761722,
+        0.10559317303260511,
+        0,
+        -0.9999998591567881,
+        5.6042665558219116e-05,
+        -0.0005277742167644155,
+        0,
+        -16208.311970441297,
+        -5847.366293911408,
+        52927.61629896182,
+        1
+      ],
+      "projection": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "stats": [
+        174,
+        294852
+      ],
+      "asset": "650-pure-old.png",
+      "rawHash": "553af06ac1bcf54d4c385c8edb736234014c69294550cbf953d3f209a767641c",
+      "pngSHA256": "831a88552fbf8035b6a311b041054959259bba93a4131e435c06642e5a3ba4d6",
+      "owner": {
+        "args": [
+          4,
+          6,
+          5123,
+          0,
+          14855
+        ],
+        "lanes": [
+          {
+            "name": "index",
+            "length": 12,
+            "capacity": 12,
+            "sha": "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443"
+          },
+          {
+            "name": "position",
+            "length": 48,
+            "capacity": 48,
+            "sha": "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952"
+          },
+          {
+            "name": "uv",
+            "length": 32,
+            "capacity": 32,
+            "sha": "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189"
+          },
+          {
+            "name": "stem",
+            "length": 178260,
+            "capacity": 540000,
+            "sha": "a743852db8df304bad80c0363c6d24efef0afd738f9a7ec998ae08872ac1ed3d"
+          },
+          {
+            "name": "shape",
+            "length": 237680,
+            "capacity": 720000,
+            "sha": "7e9fda249f77e0ae0f404b0c895cd37cc77190f59869ec039bdfda3945a7ae89"
+          }
+        ],
+        "original": 14855,
+        "total": 14855,
+        "revision": 7
+      }
+    }
+  }
+}

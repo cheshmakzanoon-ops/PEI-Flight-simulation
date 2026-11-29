@@ -1,0 +1,36 @@
+{
+  "originalNativeReceiptSHA256": "9e423ae57dafd878eae1539b025c7907327afeb13c258c1f4cf4a9145b32c474",
+  "cuts": {
+    "300": {
+      "distance": 303.0968164708961,
+      "frameStats": [
+        175,
+        287648
+      ],
+      "inputRowsInOriginalCrown": 13022,
+      "inputRowsInOriginalWithHedges": 13022,
+      "actualRegularRowsInFocus": 216,
+      "candidateRootsLocated": 191,
+      "rootsMatchingAllSeven": 191,
+      "differingFields": {},
+      "missingKeys": [],
+      "validAsCompleteAllScopeExactRoster": true
+    },
+    "650": {
+      "distance": 653.4816263848604,
+      "frameStats": [
+        174,
+        294852
+      ],
+      "inputRowsInOriginalCrown": 14855,
+      "inputRowsInOriginalWithHedges": 14855,
+      "actualRegularRowsInFocus": 216,
+      "candidateRootsLocated": 191,
+      "rootsMatchingAllSeven": 191,
+      "differingFields": {},
+      "missingKeys": [],
+      "validAsCompleteAllScopeExactRoster": true
+    }
+  },
+  "scope": "Exact pre-raster original draw-input presence and byte equality. Not visible-pixel ownership, canopy change, lighting, terrain collision, or approval to mount art."
+}
