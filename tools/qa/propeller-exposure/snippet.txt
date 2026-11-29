@@ -1,0 +1,21 @@
+  const pdiag=window as unknown as {qaPropCapture?:boolean;qaPropResult?:unknown};
+  const disk=aircraft.shutterDisc;
+  if(pdiag.qaPropCapture&&ui.mode==='flight'&&disk.visible&&!aircraft.prop.visible){
+   pdiag.qaPropCapture=false;const prev=disk.visible;
+   const shot=(visible:boolean)=>{
+    disk.visible=visible;standardWorld();
+    return {png:renderer.domElement.toDataURL(),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};
+   };
+   try{
+    const current=shot(true),absent=shot(false),restore=shot(true);
+    const p=disk.geometry.getAttribute('position'),q=new THREE.Vector3();
+    disk.updateMatrixWorld(true);
+    const polygon=Array.from({length:p.count-2},(_,i)=>{
+     q.fromBufferAttribute(p,i+1).applyMatrix4(disk.matrixWorld).project(camera);
+     return [(q.x+1)*renderer.domElement.width*.5,(1-q.y)*renderer.domElement.height*.5];
+    });
+    pdiag.qaPropResult={current,absent,restore,polygon,view,omega:20+155*f.throttle,
+      samples:gl.getParameter(gl.SAMPLES),position:[f.x,f.y,f.z]};
+   }finally{disk.visible=prev;}
+   return;
+  }

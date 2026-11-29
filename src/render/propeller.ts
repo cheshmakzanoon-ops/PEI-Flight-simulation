@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {PROPELLER} from '../sim/propeller-spec.ts';
+import {propellerExposureTexture,propellerExposure,propellerExposurePhase} from './propeller-exposure.ts';
 
 const R=PROPELLER.diameterM*.5;
 // Radius fraction, local chord (m), tangential sweep (m), pitch angle (deg), thickness/chord.
@@ -49,24 +50,17 @@ export function propellerBlades():THREE.BufferGeometry {
   g.computeVertexNormals();g.computeBoundingSphere();return g;
 }
 
-/** A procedurally painted shutter sweep, bounded by the same radius as the working blades. */
-function motionTexture() {
-  const size=192,c=document.createElement('canvas');c.width=c.height=size;
-  const ctx=c.getContext('2d')!,im=ctx.createImageData(size,size);
-  for(let y=0;y<size;y++)for(let x=0;x<size;x++) {
-    const dx=2*(x+.5)/size-1,dy=2*(y+.5)/size-1,r=Math.hypot(dx,dy);
-    if(r<.17||r>=1)continue;
-    const ix=(y*size+x)*4;
-    const sweep=Math.pow(.5+.5*Math.cos(PROPELLER.bladeCount*(Math.atan2(dy,dx)+.20*r)),3);
-    const edge=Math.min(1,(1-r)*72,(r-.17)*24);
-    const opacity=(.023+.14*sweep)*edge*Math.min(1,.67/r);
-    const tip=r>.93,band=r>.90&&r<.923;
-    im.data[ix]=tip?214:band?215:35;im.data[ix+1]=tip?205:band?154:44;
-    im.data[ix+2]=tip?178:band?71:46;im.data[ix+3]=Math.round(opacity*255);
-  }
-  ctx.putImageData(im,0,0);
-  const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
-  return texture;
+/** The nose-on angular silhouette at each authored blade station. */
+function bladeSections(blade:THREE.BufferGeometry){
+  const points=blade.getAttribute('position');
+  return stations.map(([r],station)=>{
+    let lo=Infinity,hi=-Infinity;
+    for(let j=0;j<ring;j++){
+      const k=station*ring+j,a=Math.atan2(points.getX(k),points.getY(k));
+      lo=Math.min(a,lo);hi=Math.max(a,hi);
+    }
+    return {r,lo,hi};
+  });
 }
 
 export function makePropeller(gearHeightM:number) {
@@ -78,8 +72,8 @@ export function makePropeller(gearHeightM:number) {
     transparent:true,side:THREE.FrontSide});
   const blades=new THREE.Mesh(propellerBlades(),bladeMat);blades.name='Three twisted blades';blades.castShadow=true;
   blades.receiveShadow=true;prop.add(blades);
-  const discMat=new THREE.MeshBasicMaterial({color:0xffffff,map:motionTexture(),transparent:true,
-    depthWrite:false,side:THREE.DoubleSide});
+  const exposure=propellerExposureTexture(bladeSections(blades.geometry));
+  const discMat=new THREE.MeshBasicMaterial({map:exposure.texture,transparent:true,depthWrite:false,side:THREE.DoubleSide});
   const propDisc=new THREE.Mesh(new THREE.CircleGeometry(R,96),discMat);
   propDisc.name='Survey propeller • shutter sweep';propDisc.position.copy(prop.position);
 
@@ -107,10 +101,17 @@ export function makePropeller(gearHeightM:number) {
   }
   const packed=mergeGeometries(fittings);
   if(packed){rim.geometry=packed;for(const g of fittings)g.dispose();}
-  function setProp(amount:number) {
-    const t=THREE.MathUtils.smoothstep(amount,.10,.23);
+  function setProp(omegaRadS:number) {
+    const {span,mix:t}=propellerExposure(omegaRadS);
     bladeMat.opacity=1-t;bladeMat.depthWrite=t===0;prop.visible=t<1;
-    discMat.opacity=t;propDisc.visible=t>0;propDisc.rotation.z=prop.rotation.z*.32;
+    discMat.opacity=t;propDisc.visible=t>0;
+    if(t>0){
+      const phase=propellerExposurePhase(prop.rotation.z);
+      exposure.select(span);
+      // The conservative projected bounds still see the same stock rigid
+      // transform. A built-in UV rotation takes up the remaining shaft phase.
+      propDisc.rotation.z=phase.circle;exposure.texture.rotation=phase.texture;
+    }
   }
   setProp(0);
   return {prop,propDisc,spinner,setProp,spinnerCasters:[ogive,rim] as const};

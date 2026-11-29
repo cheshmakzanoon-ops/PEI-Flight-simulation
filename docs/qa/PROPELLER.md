@@ -6,7 +6,7 @@ Both columns use the simulator’s actual Three.js aircraft under identical
 fixture lighting. The right column uses three swept, twisted, closed blade
 meshes in **one batched draw**, a rounded spinner with a bolted metal
 backplate, and an explicitly closed cowling face. In motion, the rigid
-blades fade into a translucent shutter sweep bounded by the same disk.
+blades fade into a speed-dependent shutter sweep bounded by the same disk.
 
 | Measured in the installed aircraft fixture | Previous | Current |
 | --- | ---: | ---: |
@@ -48,3 +48,35 @@ running and Python Playwright available):
 python tools/qa/propeller-views.py --base-url http://localhost:5173 \
   --chromium /path/to/chromium --out /tmp/pei-prop-check
 ```
+
+
+## Motion exposure
+
+The blur follows the current propeller angular velocity, including the existing
+passive windmilling estimate when the engine is out. At each radial station its
+angular width is taken from the projected original blade mesh. The texture
+integrates the fraction of a virtual **1/90 s** exposure covered by the three
+moving blades, and turns with the same shaft instead of trailing at an
+unrelated rate. It is a nose-on approximation crossfaded with the original
+closed blades, not a simulated physical camera or a change to the flight model.
+
+The same built-in Three.js transparent material and 96-segment circle are used.
+There is no custom vertex shader or additional painted geometry. A 128 × 128
+texture keeps fixed RGB art; the alpha changes only with the selected speed
+band. The bands are spaced by 1/24 radian of exposure, and at most 12 cached
+alpha fields are held. None of this changes the original blade mesh, diameter,
+gear clearance, or resident scene geometry.
+
+To test the actual player’s Cockpit and Wide Chase views, install Python
+Playwright, Pillow and NumPy and run the isolated replay:
+
+```sh
+python tools/qa/propeller-exposure/replay.py --out /tmp/pei-exposure-check \
+  --chromium /path/to/chromium
+```
+
+The replay clicks **Begin flight** in ordinary Dispatch and switches cameras
+through the game. In each comparison it hides only the existing shutter disk,
+then restores the unmodified frame. It checks for byte-exact restoration and
+no changed alpha or RGB outside the projected disk. It writes captures only to
+the supplied output directory.

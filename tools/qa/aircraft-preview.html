@@ -22,7 +22,7 @@ const amount=Math.max(0,Math.min(1,Number(params.get('prop')??0)));
 const inCockpit=pose==='cockpit';
 setInterior(inCockpit);
 if(['prop','prop-side','chase','cockpit'].includes(pose))prop.rotation.z=Math.PI;
-setProp(amount);scene.add(root);
+setProp(20+155*amount);scene.add(root);
 if(inCockpit)setAltitude(Number(params.get('altitude')??0));
 if(pose==='surfaces'||pose==='rudder'){
   const roll=Number(params.get('roll')??0),pitch=Number(params.get('pitch')??0),yaw=Number(params.get('yaw')??0);

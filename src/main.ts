@@ -1435,7 +1435,7 @@ async function run(){
   if(playing||cinematic)aircraft.setControls(playing?u:{pitch:0,roll:0},delta);
   const propSpeed=f.engineOut?windmillOmegaRadS(f.speed):20+155*f.throttle;
   aircraft.prop.rotation.z+=(ui.mode==='flight'||cinematic)?delta*propSpeed:0;
-  aircraft.setProp(f.engineOut?clamp((propSpeed-20)/155,0,1):f.throttle);
+  aircraft.setProp(propSpeed);
   aircraft.needles[0].rotation.z=-dialAngle(DIALS[0],equivalentAirspeed(f.speed,f.y)*1.94384);
   aircraft.setAltitude(f.y*3.280839895);
   aircraft.needles[2].rotation.z=-dialAngle(DIALS[2],f.throttle*100);
