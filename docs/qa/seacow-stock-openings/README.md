@@ -57,3 +57,10 @@ encoded green/blue cell IDs are candidates, not geometric certification:
 the four-sample resolve can mix adjacent roles. Only an independently
 unique projected old cell counts for the stricter same-window evidence.
 This additional check does not replace the original optical gates.
+
+## Completed motion result: default unchanged
+
+The [full sixteen-frame replay](motion-complete-hold.md) traversed all
+three fade bands on seven independently matched original windows.
+Two mixed edge pixels and one ambiguous half-gain reading failed the
+unchanged motion gates. The detached cleanup stays out of Standard.

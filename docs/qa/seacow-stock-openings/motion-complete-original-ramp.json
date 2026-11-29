@@ -1,0 +1,420 @@
+{
+  "counters": {
+    "outside": 0,
+    "mixedKeptChanged": 2,
+    "fullKeptChanged": 0,
+    "darkLuma": 0,
+    "nearEndNotAnchor": 0,
+    "farEndNotStock": 0,
+    "outOfAnchors": 0,
+    "unorderedAroundHalf": 1
+  },
+  "cases": [
+    {
+      "gate": "unorderedAroundHalf",
+      "time": 20.677777777778456,
+      "screenColumnRow": [
+        275,
+        518
+      ],
+      "index": 621875,
+      "rgba": {
+        "old": [
+          137,
+          138,
+          127,
+          255
+        ],
+        "on": [
+          162,
+          160,
+          145,
+          255
+        ],
+        "gainHalf": [
+          153,
+          152,
+          137,
+          255
+        ],
+        "gainFull": [
+          162,
+          160,
+          145,
+          255
+        ],
+        "keptA": [
+          137,
+          138,
+          127,
+          255
+        ],
+        "keptB": [
+          137,
+          138,
+          127,
+          255
+        ],
+        "roleA": [
+          255,
+          20,
+          169,
+          255
+        ],
+        "roleB": [
+          0,
+          20,
+          169,
+          255
+        ]
+      },
+      "newMinusOldEncodedLuma": 22.349,
+      "newMinusHalfEncodedLuma": 8.2126
+    },
+    {
+      "gate": "mixedKeptChanged",
+      "time": 23.011111111112154,
+      "screenColumnRow": [
+        8,
+        696
+      ],
+      "index": 835208,
+      "rgba": {
+        "old": [
+          161,
+          159,
+          144,
+          255
+        ],
+        "on": [
+          165,
+          163,
+          148,
+          255
+        ],
+        "gainHalf": [
+          163,
+          161,
+          146,
+          255
+        ],
+        "gainFull": [
+          165,
+          163,
+          148,
+          255
+        ],
+        "keptA": [
+          230,
+          230,
+          35,
+          255
+        ],
+        "keptB": [
+          230,
+          39,
+          226,
+          255
+        ],
+        "roleA": [
+          186,
+          123,
+          114,
+          255
+        ],
+        "roleB": [
+          123,
+          123,
+          114,
+          255
+        ]
+      },
+      "newMinusOldEncodedLuma": 4.0,
+      "newMinusHalfEncodedLuma": 2.0
+    },
+    {
+      "gate": "mixedKeptChanged",
+      "time": 23.011111111112154,
+      "screenColumnRow": [
+        9,
+        696
+      ],
+      "index": 835209,
+      "rgba": {
+        "old": [
+          144,
+          145,
+          133,
+          255
+        ],
+        "on": [
+          169,
+          166,
+          151,
+          255
+        ],
+        "gainHalf": [
+          161,
+          158,
+          144,
+          255
+        ],
+        "gainFull": [
+          169,
+          166,
+          151,
+          255
+        ],
+        "keptA": [
+          209,
+          211,
+          20,
+          255
+        ],
+        "keptB": [
+          209,
+          20,
+          211,
+          255
+        ],
+        "roleA": [
+          191,
+          127,
+          118,
+          255
+        ],
+        "roleB": [
+          127,
+          127,
+          118,
+          255
+        ]
+      },
+      "newMinusOldEncodedLuma": 21.6338,
+      "newMinusHalfEncodedLuma": 7.9277999999999995
+    }
+  ],
+  "rows": [
+    {
+      "t": 14.05555555555551,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 223,
+      "triangles": 240312
+    },
+    {
+      "t": 14.67777777777773,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 223,
+      "triangles": 240312
+    },
+    {
+      "t": 15.21111111111106,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 223,
+      "triangles": 240312
+    },
+    {
+      "t": 15.888888888888836,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 222,
+      "triangles": 240184
+    },
+    {
+      "t": 16.411111111111122,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 222,
+      "triangles": 241620
+    },
+    {
+      "t": 17.077777777777893,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 222,
+      "triangles": 241848
+    },
+    {
+      "t": 17.61111111111131,
+      "changed": 0,
+      "strong": 0,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 0,
+      "partlyRetained": 0,
+      "restoredExactly": true,
+      "calls": 222,
+      "triangles": 241848
+    },
+    {
+      "t": 18.211111111111403,
+      "changed": 63,
+      "strong": 22,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 193,
+      "partlyRetained": 8,
+      "restoredExactly": true,
+      "calls": 220,
+      "triangles": 241392
+    },
+    {
+      "t": 18.811111111111497,
+      "changed": 103,
+      "strong": 75,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 297,
+      "partlyRetained": 31,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 239378
+    },
+    {
+      "t": 19.41111111111159,
+      "changed": 122,
+      "strong": 103,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 342,
+      "partlyRetained": 28,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 241002
+    },
+    {
+      "t": 20.011111111111685,
+      "changed": 141,
+      "strong": 128,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 394,
+      "partlyRetained": 15,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 241206
+    },
+    {
+      "t": 20.677777777778456,
+      "changed": 168,
+      "strong": 159,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 502,
+      "partlyRetained": 25,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 241206
+    },
+    {
+      "t": 21.288888888889662,
+      "changed": 216,
+      "strong": 188,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 656,
+      "partlyRetained": 59,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 241206
+    },
+    {
+      "t": 21.811111111111966,
+      "changed": 358,
+      "strong": 333,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 1088,
+      "partlyRetained": 46,
+      "restoredExactly": true,
+      "calls": 218,
+      "triangles": 241206
+    },
+    {
+      "t": 22.41111111111206,
+      "changed": 581,
+      "strong": 526,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 1749,
+      "partlyRetained": 59,
+      "restoredExactly": true,
+      "calls": 217,
+      "triangles": 242646
+    },
+    {
+      "t": 23.011111111112154,
+      "changed": 215,
+      "strong": 204,
+      "allChangedPixelsDarkerLuma": 0,
+      "allChangedPixelsSomeChannelDarkened": 0,
+      "fullRetainedPanes": 688,
+      "partlyRetained": 30,
+      "restoredExactly": true,
+      "calls": 217,
+      "triangles": 242646
+    }
+  ],
+  "rawReceiptSHA256": "255412e3367ebcd2dbde01583586023b682452c419f9c42e0cfcfd8a61877fa8",
+  "strictOriginalVerdict": "HOLD",
+  "travelM": 458.2552357698994,
+  "input": [
+    {
+      "t": 2.0888888888888837,
+      "down": true,
+      "trust": true,
+      "repeat": false
+    },
+    {
+      "t": 3.3333333333333237,
+      "down": false,
+      "trust": true,
+      "repeat": false
+    }
+  ],
+  "originalEncodedCohortIds": [
+    16,
+    17,
+    26,
+    27,
+    28,
+    51,
+    52,
+    53,
+    54,
+    55
+  ]
+}
