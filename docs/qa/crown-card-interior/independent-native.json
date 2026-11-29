@@ -1,0 +1,1710 @@
+{
+  "scope": "Independent controlled synthetic exact chart proof, no playable PEI or aesthetic claim.",
+  "rawReceiptSHA256": "5cc5eeb79f4d71cb361e8be80f2b619837c621db2d44032f981bc422f8b4ed1d",
+  "complete": true,
+  "errors": [],
+  "allNumericalNativeChecksSatisfied": true,
+  "rows": [
+    {
+      "key": "calibration-center",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 1,
+      "actualChanged": 19157,
+      "strongGT2": 18770,
+      "originalSignedAny": 192942,
+      "originalSignedFull": 187055,
+      "originalFullStrong": 18261,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109262,
+          "opaqueFull": 102230,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 15092,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "lateral-left",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 2,
+      "actualChanged": 19182,
+      "strongGT2": 18837,
+      "originalSignedAny": 194172,
+      "originalSignedFull": 188302,
+      "originalFullStrong": 18345,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 113682,
+          "opaqueFull": 106107,
+          "literalRawEndpointDeltaDifferent": 157,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 259201,
+          "opaqueFull": 209198,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 103,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8170,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46641,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 10,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 14951,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 24495,
+          "ties": 3,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            9,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 9894,
+          "ties": 2,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "lateral-step-l",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 3,
+      "controlledIntermediateOnly": true,
+      "colorCount": 19174
+    },
+    {
+      "key": "lateral-center",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 4,
+      "controlledIntermediateOnly": true,
+      "colorCount": 19157
+    },
+    {
+      "key": "lateral-step-r",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 5,
+      "controlledIntermediateOnly": true,
+      "colorCount": 19067
+    },
+    {
+      "key": "lateral-right",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 6,
+      "actualChanged": 18720,
+      "strongGT2": 18297,
+      "originalSignedAny": 193917,
+      "originalSignedFull": 187951,
+      "originalFullStrong": 17739,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 105568,
+          "opaqueFull": 98864,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 262456,
+          "opaqueFull": 213648,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 82,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 7980,
+          "opaqueFull": 7553,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 45999,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 14543,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 21516,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            9,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 11198,
+          "ties": 4,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "advance-1",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 7,
+      "controlledIntermediateOnly": true,
+      "colorCount": 21418
+    },
+    {
+      "key": "advance-2",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 8,
+      "controlledIntermediateOnly": true,
+      "colorCount": 24132
+    },
+    {
+      "key": "advance-3",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 9,
+      "controlledIntermediateOnly": true,
+      "colorCount": 26785
+    },
+    {
+      "key": "advance-4",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 10,
+      "controlledIntermediateOnly": true,
+      "colorCount": 29754
+    },
+    {
+      "key": "advance-5",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 11,
+      "controlledIntermediateOnly": true,
+      "colorCount": 33495
+    },
+    {
+      "key": "advance-6",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 12,
+      "controlledIntermediateOnly": true,
+      "colorCount": 36247
+    },
+    {
+      "key": "advance-7",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 13,
+      "controlledIntermediateOnly": true,
+      "colorCount": 38445
+    },
+    {
+      "key": "advance-8",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 14,
+      "controlledIntermediateOnly": true,
+      "colorCount": 35961
+    },
+    {
+      "key": "advance-9",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 15,
+      "controlledIntermediateOnly": true,
+      "colorCount": 26500
+    },
+    {
+      "key": "calibration-advance",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 16,
+      "actualChanged": 18026,
+      "strongGT2": 17883,
+      "originalSignedAny": 621102,
+      "originalSignedFull": 608105,
+      "originalFullStrong": 15208,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 139197,
+          "opaqueFull": 131343,
+          "literalRawEndpointDeltaDifferent": 355,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 70645,
+          "opaqueFull": 66549,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 1042,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 3928,
+          "opaqueFull": 3053,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 267,
+          "literalMaxDeltaDifference": 1
+        },
+        "shadow": {
+          "partialAny": 183,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 141,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 12649,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 27672,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            9,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            28,
+            29,
+            34,
+            35,
+            38
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 11937,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "oblique",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 17,
+      "actualChanged": 21600,
+      "strongGT2": 20879,
+      "originalSignedAny": 263069,
+      "originalSignedFull": 255829,
+      "originalFullStrong": 19697,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 154719,
+          "opaqueFull": 146244,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 46718,
+          "opaqueFull": 42498,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 740,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 970,
+          "opaqueFull": 736,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 0,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": true,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 0,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 16592,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23554,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            9,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 8745,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "foreground15",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 6,
+      "triangles": 14,
+      "actualRestorationCount": 18,
+      "actualChanged": 19057,
+      "strongGT2": 18670,
+      "originalSignedAny": 192798,
+      "originalSignedFull": 186911,
+      "originalFullStrong": 18161,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109262,
+          "opaqueFull": 102230,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "front": {
+          "partialAny": 144,
+          "opaqueFull": 144,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 15036,
+      "externalDepthControl": "front",
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "behind16",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 7,
+      "triangles": 16,
+      "actualRestorationCount": 19,
+      "actualChanged": 19157,
+      "strongGT2": 18770,
+      "originalSignedAny": 192942,
+      "originalSignedFull": 187055,
+      "originalFullStrong": 18261,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109162,
+          "opaqueFull": 102086,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "wing": {
+          "partialAny": 144,
+          "opaqueFull": 100,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "behind": {
+          "partialAny": 0,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 15092,
+      "externalDepthControl": "behind",
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "foreign12",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 20,
+      "actualChanged": 19157,
+      "strongGT2": 18770,
+      "originalSignedAny": 192942,
+      "originalSignedFull": 187055,
+      "originalFullStrong": 18261,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109262,
+          "opaqueFull": 102230,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {},
+      "signedOwnPurePrimitivePixels": 15092,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "stale-and-poison",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 26,
+      "actualChanged": 19157,
+      "strongGT2": 18770,
+      "originalSignedAny": 192942,
+      "originalSignedFull": 187055,
+      "originalFullStrong": 18261,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109262,
+          "opaqueFull": 102230,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {
+        "staleEpoch": 19157,
+        "staleGeneration": 19157,
+        "unsupportedFormat": 19157,
+        "unsupportedCamera": 19157,
+        "changedPose": 19157,
+        "noLease": 19157,
+        "failureFallback": 19157,
+        "poison": 2,
+        "falseEmpty": 2
+      },
+      "signedOwnPurePrimitivePixels": 15092,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    },
+    {
+      "key": "wrong-and-tie",
+      "realOldProgram": 10,
+      "realCandidateProgram": 18,
+      "actualFixtureShadowProgramAndVAO": [
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "calls": 5,
+      "triangles": 12,
+      "actualRestorationCount": 30,
+      "actualChanged": 19157,
+      "strongGT2": 18770,
+      "originalSignedAny": 192942,
+      "originalSignedFull": 187055,
+      "originalFullStrong": 18261,
+      "oldCandidateSupportIdentical": true,
+      "scopeExterior": 0,
+      "controls": {
+        "protectedB": {
+          "partialAny": 109262,
+          "opaqueFull": 102230,
+          "literalRawEndpointDeltaDifferent": 88,
+          "literalMaxDeltaDifference": 1,
+          "fullyMarkedIdentityExact": true
+        },
+        "ground": {
+          "partialAny": 261140,
+          "opaqueFull": 211650,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 104,
+          "literalMaxDeltaDifference": 1
+        },
+        "far": {
+          "partialAny": 8254,
+          "opaqueFull": 7990,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 0,
+          "literalMaxDeltaDifference": 0
+        },
+        "shadow": {
+          "partialAny": 46347,
+          "opaqueFull": 0,
+          "independentlyOffFrustum": false,
+          "literalRawEndpointDeltaDifferent": 16,
+          "literalMaxDeltaDifference": 1,
+          "markerDoubleSidedCloneBlendsTwice": true,
+          "literalMaximumPartialMarkerCode": 142,
+          "originalTransparentSamplePositionsUnproven": true
+        }
+      },
+      "refusals": {
+        "unknownSlot": 19157,
+        "failureFallback": 19157,
+        "tie": 100
+      },
+      "signedOwnPurePrimitivePixels": 15092,
+      "observedOldFallbackAfterThrow": true,
+      "auxMapExact": {
+        "1": {
+          "rawNonemptyTexels": 23118,
+          "ties": 0,
+          "rawPrimitiveWords": [
+            5,
+            6,
+            8,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "2": {
+          "rawNonemptyTexels": 10535,
+          "ties": 1,
+          "rawPrimitiveWords": [
+            12,
+            45,
+            46,
+            47,
+            48,
+            49,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      }
+    }
+  ],
+  "pairs": {
+    "lateral-left \u2192 lateral-right": {
+      "bothSamePhysicalAnchors": [
+        [
+          {
+            "ownTriangle": 5,
+            "actualPixelXY": [
+              450,
+              400
+            ],
+            "cameraDepth": 6.0,
+            "floatingXY": [
+              450.00000000000006,
+              400.0
+            ],
+            "possibleNativeTaps": [
+              [
+                156,
+                255
+              ],
+              [
+                156,
+                256
+              ],
+              [
+                156,
+                257
+              ],
+              [
+                157,
+                255
+              ],
+              [
+                157,
+                256
+              ],
+              [
+                157,
+                257
+              ],
+              [
+                158,
+                255
+              ],
+              [
+                158,
+                256
+              ],
+              [
+                158,
+                257
+              ]
+            ]
+          },
+          {
+            "ownTriangle": 5,
+            "actualPixelXY": [
+              630,
+              400
+            ],
+            "cameraDepth": 6.0,
+            "floatingXY": [
+              630.0,
+              400.0
+            ],
+            "possibleNativeTaps": [
+              [
+                231,
+                254
+              ],
+              [
+                231,
+                255
+              ],
+              [
+                231,
+                256
+              ],
+              [
+                232,
+                254
+              ],
+              [
+                232,
+                255
+              ],
+              [
+                232,
+                256
+              ],
+              [
+                233,
+                254
+              ],
+              [
+                233,
+                255
+              ],
+              [
+                233,
+                256
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ownTriangle": 6,
+            "actualPixelXY": [
+              590,
+              353
+            ],
+            "cameraDepth": 9.0,
+            "floatingXY": [
+              590.0,
+              353.3333333333333
+            ],
+            "possibleNativeTaps": [
+              [
+                304,
+                293
+              ],
+              [
+                304,
+                294
+              ],
+              [
+                304,
+                295
+              ],
+              [
+                305,
+                293
+              ],
+              [
+                305,
+                294
+              ],
+              [
+                305,
+                295
+              ],
+              [
+                306,
+                293
+              ],
+              [
+                306,
+                294
+              ],
+              [
+                306,
+                295
+              ]
+            ]
+          },
+          {
+            "ownTriangle": 6,
+            "actualPixelXY": [
+              710,
+              353
+            ],
+            "cameraDepth": 9.0,
+            "floatingXY": [
+              710.0,
+              353.3333333333333
+            ],
+            "possibleNativeTaps": [
+              [
+                316,
+                293
+              ],
+              [
+                316,
+                294
+              ],
+              [
+                316,
+                295
+              ],
+              [
+                317,
+                293
+              ],
+              [
+                317,
+                294
+              ],
+              [
+                317,
+                295
+              ],
+              [
+                318,
+                293
+              ],
+              [
+                318,
+                294
+              ],
+              [
+                318,
+                295
+              ]
+            ]
+          }
+        ]
+      ],
+      "actualDepthSeparationM": [
+        3.0,
+        3.0
+      ],
+      "actualDifferentialNativePixels": 59.99999999999994
+    },
+    "calibration-center \u2192 calibration-advance": {
+      "bothSamePhysicalAnchors": [
+        [
+          {
+            "ownTriangle": 5,
+            "actualPixelXY": [
+              540,
+              400
+            ],
+            "cameraDepth": 6.0,
+            "floatingXY": [
+              540.0,
+              400.0
+            ],
+            "possibleNativeTaps": [
+              [
+                193,
+                255
+              ],
+              [
+                193,
+                256
+              ],
+              [
+                194,
+                255
+              ],
+              [
+                194,
+                256
+              ],
+              [
+                195,
+                255
+              ],
+              [
+                195,
+                256
+              ]
+            ]
+          },
+          {
+            "ownTriangle": 5,
+            "actualPixelXY": [
+              240,
+              500
+            ],
+            "cameraDepth": 1.0,
+            "floatingXY": [
+              240.00000000000009,
+              500.00000000000006
+            ],
+            "possibleNativeTaps": [
+              [
+                65,
+                222
+              ],
+              [
+                65,
+                223
+              ],
+              [
+                65,
+                224
+              ],
+              [
+                66,
+                222
+              ],
+              [
+                66,
+                223
+              ],
+              [
+                66,
+                224
+              ],
+              [
+                67,
+                222
+              ],
+              [
+                67,
+                223
+              ],
+              [
+                67,
+                224
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ownTriangle": 6,
+            "actualPixelXY": [
+              650,
+              353
+            ],
+            "cameraDepth": 9.0,
+            "floatingXY": [
+              650.0,
+              353.3333333333333
+            ],
+            "possibleNativeTaps": [
+              [
+                310,
+                293
+              ],
+              [
+                310,
+                294
+              ],
+              [
+                310,
+                295
+              ],
+              [
+                311,
+                293
+              ],
+              [
+                311,
+                294
+              ],
+              [
+                311,
+                295
+              ],
+              [
+                312,
+                293
+              ],
+              [
+                312,
+                294
+              ],
+              [
+                312,
+                295
+              ]
+            ]
+          },
+          {
+            "ownTriangle": 6,
+            "actualPixelXY": [
+              712,
+              320
+            ],
+            "cameraDepth": 4.0,
+            "floatingXY": [
+              712.5,
+              320.0
+            ],
+            "possibleNativeTaps": [
+              [
+                317,
+                296
+              ],
+              [
+                317,
+                297
+              ],
+              [
+                318,
+                296
+              ],
+              [
+                318,
+                297
+              ]
+            ]
+          }
+        ]
+      ],
+      "actualDepthSeparationM": [
+        3.0,
+        3.0
+      ],
+      "actualDifferentialNativePixels": 386.24348250524264
+    }
+  }
+}

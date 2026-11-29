@@ -1,0 +1,154 @@
+{
+  "utc": "2026-11-29T11:30:38.320608+00:00",
+  "preset": "a56586479ebfa44e4853581291c94465c0b434bf037d20c34149ba12aaf6222c",
+  "scene": "c09fc7df320456500ba6f87f2464fb5fcebf67a6259b9e57b655e61f44324545",
+  "complete": true,
+  "poses": [
+    {
+      "name": "calibration-center",
+      "sha": "6e2caf92a9a3165c85f2706e4f69b99213492345fa88340d9652ee75ce785128",
+      "arms": 37,
+      "raw": 4
+    },
+    {
+      "name": "lateral-left",
+      "sha": "1c24ec4bf7591925b350a05c3dd99119b5931c2cb8afd8d307c7cb4386141694",
+      "arms": 37,
+      "raw": 4
+    },
+    {
+      "name": "lateral-step-l",
+      "sha": "3fc35ef3068edc8bbbc32b13cbb2e4dbec06861a7fa6ff75193cd8f96d7a44a2",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "lateral-center",
+      "sha": "7e1b5a51f163df3bb4a59440cbc0545270b972b961affb0f851157c01a55d744",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "lateral-step-r",
+      "sha": "0d8b3b951fc19cea311258bfc2be9f03692aac46161672f2d984d5c43be2e205",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "lateral-right",
+      "sha": "fb6b4a8a2e1920ed48d3773aadefcd117bd27280cd19e5c84e94f226c9f2b30b",
+      "arms": 37,
+      "raw": 4
+    },
+    {
+      "name": "advance-1",
+      "sha": "e4e6a55ac23c00d3964db448f4da66dac7f83f026a06a651dbf726c21b4b2148",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-2",
+      "sha": "6a768163c51bd20b834cfed02a6e36b16553d4463b3a8123ed9d759d5182f84a",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-3",
+      "sha": "9392982974285e5bc87c5dd4a1bdfc6548927ac6b77fdb3be4d0825352ec682a",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-4",
+      "sha": "4f905b7b5932ac3490889077709add251db1a595a3b9e0f2de44df32242f5366",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-5",
+      "sha": "2652a5d0af0edb372a8db3e59ea28fe9d96f83727ae4ab0e0f866363a94820ae",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-6",
+      "sha": "784da8b4da0397ca0a607fd5cd0c57e874989ecf1071ae847ba9044a85b56212",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-7",
+      "sha": "6d0ba37c66692b352a6ca3999dad5dc1a47db3cb2f8b269dc65af06daf2c004c",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-8",
+      "sha": "ca4a4db8a0a926fc4ea886ab274548ff8e3b7197ea757a23c38345261b72c8f5",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "advance-9",
+      "sha": "deb1314ca079fcfa67ac13c7b0031438da76e92672c6f3609f02857ee64ca51f",
+      "arms": 2,
+      "raw": 0
+    },
+    {
+      "name": "calibration-advance",
+      "sha": "adb581334c6eae0a0fb15480e18f94f5f10406bd4065e346b362fd4e2e037511",
+      "arms": 37,
+      "raw": 4
+    },
+    {
+      "name": "oblique",
+      "sha": "d9c5c1268baaa9be64639a146db46c82196173299c996eb948362ef470723994",
+      "arms": 37,
+      "raw": 4
+    },
+    {
+      "name": "foreground15",
+      "sha": "d618c25682bc846054ae362211e9dd8a54889cff7a09574d9febb13f1ad3525f",
+      "arms": 44,
+      "raw": 4
+    },
+    {
+      "name": "behind16",
+      "sha": "6586d2fe7df1869065fd878229f39da34579fb7a5e90597df0fd3e3e474343c4",
+      "arms": 48,
+      "raw": 4
+    },
+    {
+      "name": "foreign12",
+      "sha": "b85e99a1a0c8f98cd9557468e65027b85b61aa187d5864377df0b796e660164c",
+      "arms": 44,
+      "raw": 4
+    },
+    {
+      "name": "stale-and-poison",
+      "sha": "6d3ba09f9e1055f196e535c9ae6af2bd43215b3eb1d3f6df50b555ba1973258e",
+      "arms": 51,
+      "raw": 4
+    },
+    {
+      "name": "wrong-and-tie",
+      "sha": "0f589be8666231fdb1d4d6c0198d3cc2bbbe6d9bdb858a7d222d2eea6f605543",
+      "arms": 44,
+      "raw": 8
+    }
+  ],
+  "errors": [],
+  "start": {
+    "trustedDOMButton": true,
+    "utc": "2026-11-29T11:30:39.123525+00:00",
+    "context": {
+      "r187": "187",
+      "size": [
+        1200,
+        760
+      ],
+      "maxDrawBuffers": 8
+    }
+  },
+  "ended": "2026-11-29T11:31:25.401803+00:00"
+}

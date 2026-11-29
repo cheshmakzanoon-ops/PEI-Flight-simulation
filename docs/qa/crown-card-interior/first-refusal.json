@@ -1,0 +1,12 @@
+{
+  "scope": "V1 refused before any accepted optical frame, preserved; separate restore-only successor",
+  "initialSource": "7cfea1caa44cc40c55096f643880170790cd22620622f9549fd18afb15db365b",
+  "initialScene": "c09fc7df320456500ba6f87f2464fb5fcebf67a6259b9e57b655e61f44324545",
+  "initialRawReceiptSHA256": "c99d164f49cdb4094482f9a026233217a8435a4ae9830388d21e3977a445e09a",
+  "startUTC": "2026-11-29T11:28:15.163458+00:00",
+  "endUTC": "2026-11-29T11:28:15.505395+00:00",
+  "acceptedFrames": 0,
+  "failure": "aux state not restored",
+  "successorSource": "a56586479ebfa44e4853581291c94465c0b434bf037d20c34149ba12aaf6222c",
+  "scopeOfRepair": "Capture incoming logical clear color and alpha; compare original default vs naive auxiliary return. Reject non-cClear discrepancy. Reissue original color and recompare every signed native field. No optical geometry or source changes."
+}

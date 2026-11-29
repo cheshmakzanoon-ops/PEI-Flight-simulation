@@ -1,0 +1,413 @@
+{
+  "scope": "Native 4-sample resolved *counts*; no per-sample permutation proof. 0.33 exact original fixture shadow and component-rounding code bounds, non-authoritative where counts cannot be decoded. Raw bytes preserved.",
+  "shadowMarkerIsDoubleSidedDiagnosticNotOriginalOpacity": true,
+  "rows": [
+    {
+      "key": "calibration-center",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "lateral-left",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 10,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 157,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 103,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "lateral-right",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 0,
+        "peakRawDeltaDifference": 0
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 82,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "calibration-advance",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 0,
+        "peakRawDeltaDifference": 0
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 355,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 1042,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 267,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "oblique",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 0,
+        "peakRawDeltaDifference": 0
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 740,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "foreground15",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "front": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "behind16",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "wing": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "behind": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "foreign12",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "stale-and-poison",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    },
+    {
+      "key": "wrong-and-tie",
+      "shadow": {
+        "unknown": 0,
+        "countMismatch": 0,
+        "rawDeltaDifferent": 16,
+        "peakRawDeltaDifference": 1
+      },
+      "controls": {
+        "Root2": {
+          "rawDeltaDifferent": 88,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "ground": {
+          "rawDeltaDifferent": 104,
+          "peakRawDeltaDifference": 1,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        },
+        "far": {
+          "rawDeltaDifferent": 0,
+          "peakRawDeltaDifference": 0,
+          "unassignedPixels": 0,
+          "unassignedWithRawDifference": 0,
+          "conclusiveCoverageCountMismatch": 0,
+          "nonemptyMaskDifference": 0,
+          "fullOpposedMaskDifference": 0
+        }
+      }
+    }
+  ]
+}

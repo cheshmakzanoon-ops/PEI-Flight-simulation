@@ -86,6 +86,7 @@ the original Cavendish coastal overdraw case after two relocations.
 - [East Point cliff relief](qa/coastal-cliff.md): a browser survey census, matched views and asset failure tests.
 - [Prince woodland crown visibility](qa/prince-woodland-depth/): exact original tree roles recorded in two low Chase views, before adding any new 3D crowns.
 - [Georgetown woodland airlight](qa/georgetown-woodland-air/): detached native comparison of terrain-matched foliage depth, unchanged close trees, alpha and original draw costs.
+- [Branch depth inside the original woodland silhouette](qa/crown-card-interior/): a synthetic method check with real motion, plus the reasons it does not yet qualify for PEI scenery.
 - [Regional roof screening](qa/regional-roof-screen/): three-county stock atlas and real Chase evidence; original roofs stay when visibility or independent accuracy gates fail.
 - [Seacow stock window filter](qa/seacow-stock-openings/): detached native material comparison; no change to Standard.
 - [Access PEI O’Leary membrane tone](qa/oleary-access-roof-tone.md): one signed roof color review and ordinary departure proof.

@@ -1,0 +1,3731 @@
+{
+  "schema": "isolated-crown-front-chart/1",
+  "decision": "Detached synthetic technique, not released scenery. Full original transparent per-sample custody not demonstrated; see narrative.",
+  "sourceSeal": "a56586479ebfa44e4853581291c94465c0b434bf037d20c34149ba12aaf6222c",
+  "syntheticGeometryAndShaderPreset": "c09fc7df320456500ba6f87f2464fb5fcebf67a6259b9e57b655e61f44324545",
+  "rawNativeReceipt": "5cc5eeb79f4d71cb361e8be80f2b619837c621db2d44032f981bc422f8b4ed1d",
+  "naiveStateAndExactRestoration": {
+    "before": {
+      "target": null,
+      "fb": true,
+      "rf": true,
+      "viewport": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissor": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissorTest": false,
+      "cMask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dMask": true,
+      "dClear": 1,
+      "cClear": [
+        0.6980432868003845,
+        0.7568661570549011,
+        0.7843167781829834,
+        1
+      ],
+      "depthRange": [
+        0,
+        1
+      ],
+      "autoClear": true
+    },
+    "naive": {
+      "target": null,
+      "fb": true,
+      "rf": true,
+      "viewport": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissor": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissorTest": false,
+      "cMask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dMask": true,
+      "dClear": 1,
+      "cClear": [
+        0.44520118832588196,
+        0.533276379108429,
+        0.577580451965332,
+        1
+      ],
+      "depthRange": [
+        0,
+        1
+      ],
+      "autoClear": true
+    },
+    "corrected": {
+      "target": null,
+      "fb": true,
+      "rf": true,
+      "viewport": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissor": [
+        0,
+        0,
+        1200,
+        760
+      ],
+      "scissorTest": false,
+      "cMask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dMask": true,
+      "dClear": 1,
+      "cClear": [
+        0.6980432868003845,
+        0.7568661570549011,
+        0.7843167781829834,
+        1
+      ],
+      "depthRange": [
+        0,
+        1
+      ],
+      "autoClear": true
+    }
+  },
+  "poses": [
+    {
+      "name": "calibration-center",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18595,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187055,
+      "oppositeEndpointPixels": 102230,
+      "pureBOnlyChanged": 16024,
+      "anchors": {
+        "5": {
+          "xy": [
+            540.0,
+            400.0
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 6.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            650.0,
+            353.3333333333333
+          ],
+          "pixel": [
+            650,
+            353
+          ],
+          "cameraDepth": 9.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 23,
+          "old": [
+            86,
+            124,
+            59,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            553.333333333333,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 6.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            553.3333333333334,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 9.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "12": {
+          "xy": [
+            540.0,
+            400.0000000000004
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 5.3,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "14": {
+          "xy": [
+            583.9285714285714,
+            363.92857142857144
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 11.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            540.0,
+            400.0000000000025
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 8.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            583.9285714285714,
+            363.9285714285715
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 10.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 30,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "31338ebcadb94b79ffbb88cf361313fb6a3344fdd03f37ba587fb38f91b3266a",
+      "signedAuxLedger": "299a5216059a802ead5fb4cbbbca2b8d304e376208a9de68441e935c9fc924f4",
+      "nativeCount": 37,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "d8bc25f14653153efbd63f9f871bd80a7bb6fbb41ccddd7854b06e647f711e7f",
+        "topRGBA": "c8daaaa6a68c1ba464ea03c67d94048d70506bc0bd99ea5f95c7fdc19739ca5b",
+        "rawGLbottom": "2d7d47e0e5bd669b6d24307667e6ffd96ea8b9b8ce50209111687cbee955f8e4"
+      },
+      "candidateSHA": {
+        "png": "5d420e639eed041e42f8e29817c3b61296b2339ea1486d4f38a55d27a401bbb4",
+        "topRGBA": "f54298f0fc07ff0f80b3ad1c18437edaf7fec581acb2ad8772b4b7c36707d69a",
+        "rawGLbottom": "6f658547bef79cf5722fc33edb947d92bf4602662e78084dc8925c9e51ca933c"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "6e2caf92a9a3165c85f2706e4f69b99213492345fa88340d9652ee75ce785128"
+    },
+    {
+      "name": "lateral-left",
+      "rgb": 19182,
+      "strong": 18837,
+      "max": 106,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18669,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 157,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 188302,
+      "oppositeEndpointPixels": 106107,
+      "pureBOnlyChanged": 16354,
+      "anchors": {
+        "5": {
+          "xy": [
+            450.00000000000006,
+            400.0
+          ],
+          "pixel": [
+            450,
+            400
+          ],
+          "cameraDepth": 6.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            70,
+            107,
+            49,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            590.0,
+            353.3333333333333
+          ],
+          "pixel": [
+            590,
+            353
+          ],
+          "cameraDepth": 9.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 27,
+          "old": [
+            81,
+            120,
+            56,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            463.33333333333303,
+            340.0
+          ],
+          "pixel": [
+            463,
+            340
+          ],
+          "cameraDepth": 6.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 93,
+          "old": [
+            70,
+            112,
+            55,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            493.33333333333337,
+            340.0
+          ],
+          "pixel": [
+            493,
+            340
+          ],
+          "cameraDepth": 9.0,
+          "ID": 9,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 96,
+          "old": [
+            59,
+            98,
+            47,
+            255
+          ],
+          "new": [
+            34,
+            116,
+            143,
+            255
+          ]
+        },
+        "12": {
+          "xy": [
+            438.11320754716985,
+            400.0000000000004
+          ],
+          "pixel": [
+            438,
+            400
+          ],
+          "cameraDepth": 5.3,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            70,
+            108,
+            50,
+            255
+          ],
+          "new": [
+            70,
+            108,
+            50,
+            255
+          ]
+        },
+        "14": {
+          "xy": [
+            535.7142857142858,
+            363.92857142857144
+          ],
+          "pixel": [
+            535,
+            363
+          ],
+          "cameraDepth": 11.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            101,
+            145,
+            76,
+            255
+          ],
+          "new": [
+            101,
+            145,
+            76,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            472.50000000000006,
+            400.0000000000025
+          ],
+          "pixel": [
+            472,
+            400
+          ],
+          "cameraDepth": 8.0,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            77,
+            116,
+            55,
+            255
+          ],
+          "new": [
+            77,
+            116,
+            55,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            532.9851752021565,
+            363.9285714285715
+          ],
+          "pixel": [
+            532,
+            363
+          ],
+          "cameraDepth": 10.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            78,
+            120,
+            58,
+            255
+          ],
+          "new": [
+            78,
+            120,
+            58,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 259201,
+          "full": 209198,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8170,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46641,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 31,
+      "eye": [
+        -0.9,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "f77094fe1430fb48e358539c38637376bae77e6285853ad85398e56a9d8ff093",
+      "signedAuxLedger": "ca6419cb82c23d424f145abfffe27c82c6a9ed85a9bc5e3a3624c27f8e42fd87",
+      "nativeCount": 37,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "394e53cf0611c165e63d54ab019ecf59288b6d7f7986efabf250091b9958f031",
+        "topRGBA": "7d024aca9978579dda16ca6a4d42714638149768282b058f30607a7bf6d66054",
+        "rawGLbottom": "ac0d088eac5ef93c964b77211a485bd790d5823d2dff1dffa140e5d06c0173e8"
+      },
+      "candidateSHA": {
+        "png": "ace916eb3f599535b6134e756d1a008946fb129172900ff3e1482630183cd997",
+        "topRGBA": "24f4cd10e48db39aca8b18ac62dc5622615a830c25674916c5d69d8151b62054",
+        "rawGLbottom": "99890155078f8383c95372df4ac00122b5d0df15c780af99dfbd0c1c4a266b4a"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "1c24ec4bf7591925b350a05c3dd99119b5931c2cb8afd8d307c7cb4386141694"
+    },
+    {
+      "name": "lateral-step-l",
+      "rgb": 19174,
+      "strong": 18785,
+      "max": 110,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 32,
+      "eye": [
+        -0.45,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "7b529bb9234922e4589dc7f0b5a78f47434fca60d1e7a67a3e854001902b4bc2",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "1341a4df76c563873fff5b9f1fd795478e2d348b271738f3a609cd4a3b9462ef",
+        "topRGBA": "91e578073825c6c681534cac4c2c756c433b35ade1edba1d1055804e40150b0f",
+        "rawGLbottom": "4cf19f710291ee2f8fd799cba95c24dbc8025fa0e84cc088c6b05f7bbe0e3a93"
+      },
+      "candidateSHA": {
+        "png": "2bcb751232da26c718c60991a67c8ff7c03f6092ee26069dbc1f82e87a8579fa",
+        "topRGBA": "b3745896684b145f88280fb116a1c8bba54fbfda98b4599ec0c3c0f930d23f0f",
+        "rawGLbottom": "fa1b4caed34b02ae6a1022f9150543a5f898a709fb9c43c9c94ec4fdc97a9ab6"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "3fc35ef3068edc8bbbc32b13cbb2e4dbec06861a7fa6ff75193cd8f96d7a44a2"
+    },
+    {
+      "name": "lateral-center",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 33,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "6912f4cecc893ba70bd36303dd52c3b86abb14b57fe89d22b54ae1d018c852b0",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "d8bc25f14653153efbd63f9f871bd80a7bb6fbb41ccddd7854b06e647f711e7f",
+        "topRGBA": "c8daaaa6a68c1ba464ea03c67d94048d70506bc0bd99ea5f95c7fdc19739ca5b",
+        "rawGLbottom": "2d7d47e0e5bd669b6d24307667e6ffd96ea8b9b8ce50209111687cbee955f8e4"
+      },
+      "candidateSHA": {
+        "png": "5d420e639eed041e42f8e29817c3b61296b2339ea1486d4f38a55d27a401bbb4",
+        "topRGBA": "f54298f0fc07ff0f80b3ad1c18437edaf7fec581acb2ad8772b4b7c36707d69a",
+        "rawGLbottom": "6f658547bef79cf5722fc33edb947d92bf4602662e78084dc8925c9e51ca933c"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "7e1b5a51f163df3bb4a59440cbc0545270b972b961affb0f851157c01a55d744"
+    },
+    {
+      "name": "lateral-step-r",
+      "rgb": 19067,
+      "strong": 18657,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 34,
+      "eye": [
+        0.45,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "f32275581ea72571c56c1fc8ab067d61c21c0c1ec37c805ed90a6775ef037184",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "c372f0930a5d105c4867bef2820c36c2a4db114204b2f745db22f461c2dfc1cf",
+        "topRGBA": "49074ab7a8c2609e873305e4640d4e3697665b02cb3e9e381f232fc570346111",
+        "rawGLbottom": "c0cdfc485456a7b76f35f00ee32c4be9a5cf2e4226b641b7ac15cbb9a4132254"
+      },
+      "candidateSHA": {
+        "png": "53ed4a144a19aed18749a20f7d6907e26a266cb9872d749489c96617c02f9a0f",
+        "topRGBA": "6184cc8070f42e78e9c139dd78300f8d2fed340010c204003dcc73f16aea0aaa",
+        "rawGLbottom": "1b501dac9478663539963ab5edc4dc389049ff00a3f1c01b4092eb6d5d88b426"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "0d8b3b951fc19cea311258bfc2be9f03692aac46161672f2d984d5c43be2e205"
+    },
+    {
+      "name": "lateral-right",
+      "rgb": 18720,
+      "strong": 18297,
+      "max": 110,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18076,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorMax": 0,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187951,
+      "oppositeEndpointPixels": 98864,
+      "pureBOnlyChanged": 15879,
+      "anchors": {
+        "5": {
+          "xy": [
+            630.0,
+            400.0
+          ],
+          "pixel": [
+            630,
+            400
+          ],
+          "cameraDepth": 6.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 106,
+          "old": [
+            53,
+            93,
+            45,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            710.0,
+            353.3333333333333
+          ],
+          "pixel": [
+            710,
+            353
+          ],
+          "cameraDepth": 9.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 23,
+          "old": [
+            85,
+            124,
+            59,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            643.333333333333,
+            340.0
+          ],
+          "pixel": [
+            643,
+            340
+          ],
+          "cameraDepth": 6.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 72,
+          "old": [
+            91,
+            135,
+            71,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            613.3333333333333,
+            340.0
+          ],
+          "pixel": [
+            613,
+            340
+          ],
+          "cameraDepth": 9.0,
+          "ID": 9,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 91,
+          "old": [
+            67,
+            107,
+            52,
+            255
+          ],
+          "new": [
+            34,
+            116,
+            143,
+            255
+          ]
+        },
+        "12": {
+          "xy": [
+            641.8867924528303,
+            400.0000000000004
+          ],
+          "pixel": [
+            641,
+            400
+          ],
+          "cameraDepth": 5.3,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            54,
+            96,
+            48,
+            255
+          ],
+          "new": [
+            54,
+            96,
+            48,
+            255
+          ]
+        },
+        "14": {
+          "xy": [
+            632.1428571428571,
+            363.92857142857144
+          ],
+          "pixel": [
+            632,
+            363
+          ],
+          "cameraDepth": 11.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            68,
+            108,
+            52,
+            255
+          ],
+          "new": [
+            68,
+            108,
+            52,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            607.5,
+            400.0000000000025
+          ],
+          "pixel": [
+            607,
+            400
+          ],
+          "cameraDepth": 8.0,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            72,
+            111,
+            53,
+            255
+          ],
+          "new": [
+            72,
+            111,
+            53,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            634.8719676549866,
+            363.9285714285715
+          ],
+          "pixel": [
+            634,
+            363
+          ],
+          "cameraDepth": 10.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            70,
+            111,
+            53,
+            255
+          ],
+          "new": [
+            70,
+            111,
+            53,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 262456,
+          "full": 213648,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 7980,
+          "full": 7553,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 45999,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 35,
+      "eye": [
+        0.9,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "a8f589d29f5f97644d7e39c9fa347f29befc42dfd7222c99706e43f0009d7343",
+      "signedAuxLedger": "a0e4ee940f056a37e5e7743ee28937ae93b41dba3684d94bd2266edede28f26a",
+      "nativeCount": 37,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "0cb727a014a52d7f5129b67958251c85a163f446f05f3109f61524d1e59d27a5",
+        "topRGBA": "a8a162d495a7eb9335f85de35315dc97c3e18a024ad07b60d929153ccc56bc9b",
+        "rawGLbottom": "7592ade5e52008370aa6baa37a74d87974ebf714eeaf23375c7a6ee9034b7ef3"
+      },
+      "candidateSHA": {
+        "png": "730fa0588b7c4c751855dd2576d8d8797d6b180d176ca1d34781489e6ed74a7d",
+        "topRGBA": "b97421001edcdf3ee654cee04690a930682fc4612f162e8b0f58b30dd8b2b7ba",
+        "rawGLbottom": "fcedf5bd9d0ee350e1a5dcc0fcac903a3bf29f03493b77675b74fb4458d37890"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "fb6b4a8a2e1920ed48d3773aadefcd117bd27280cd19e5c84e94f226c9f2b30b"
+    },
+    {
+      "name": "advance-1",
+      "rgb": 21418,
+      "strong": 20988,
+      "max": 110,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 36,
+      "eye": [
+        0,
+        0,
+        -9.5
+      ],
+      "nativeFileLedger": "ba3facbd84d32aecd2b34888f35a1982864cda3dbef80bd6f4507f1bb00d6b29",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "9b0c599fbe51408aa500c2dcc72fe996f2605d86c04f5dae8dde3cd89a6ac9df",
+        "topRGBA": "a478ce7dba2c87ea40f1a4a8bfe32ce899cef0b11dc0097de3ab2d87739548ea",
+        "rawGLbottom": "434701cbb9022555d42eec16ccfa386f28169dd76e8e54b965f96edb83e262d0"
+      },
+      "candidateSHA": {
+        "png": "7bc646ee0995559361e6680991531bd831bdd4aebb901ab8a19da165e1112cc0",
+        "topRGBA": "2c12213df3af4eda85e2d9ed1b481b41d49449924363da0dc795c71f494911c2",
+        "rawGLbottom": "bc9935be25f59f652df6ec6bd7b233df61202a2a6c8d8e79fccdd127366f15d8"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "e4e6a55ac23c00d3964db448f4da66dac7f83f026a06a651dbf726c21b4b2148"
+    },
+    {
+      "name": "advance-2",
+      "rgb": 24132,
+      "strong": 23547,
+      "max": 111,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 37,
+      "eye": [
+        0,
+        0,
+        -9
+      ],
+      "nativeFileLedger": "1efef9e8f9744bed98adbcad494a03cbe6b8546182f3f93858b5a3a4b130bc92",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "64bd21b6cc8cc926cd61cca3b414ea2bba681b9f95d9b6e1e2b245192c390e38",
+        "topRGBA": "e60b9184b7d42bf44819a694dfb7efef3922365584bd93cfab4ad350ca09e05c",
+        "rawGLbottom": "9e5741d2153cc71e5a833b56cf84ff5bf60c00255eeca16171e5ff9899b9b453"
+      },
+      "candidateSHA": {
+        "png": "0c86407b05005e83b6e79a862fb667121f66d2cf40354726ea244ed3d4bd2bde",
+        "topRGBA": "6e5b4693b9b7cbf0865ef61af47ed5ae4e175e1b253221a6910a18085d4895d1",
+        "rawGLbottom": "b97f913693135e45d9c942a22edd4c4a6cb60b9d94ccbf5a550a4c14921f2302"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "6a768163c51bd20b834cfed02a6e36b16553d4463b3a8123ed9d759d5182f84a"
+    },
+    {
+      "name": "advance-3",
+      "rgb": 26785,
+      "strong": 26097,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 38,
+      "eye": [
+        0,
+        0,
+        -8.5
+      ],
+      "nativeFileLedger": "8135098d2f8d407798fa6139fb8d150e382139fe3895e50f22d57401b905e07f",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "b56b29ccb8f471dcf401839bb80258e115796f50210c199513894a34d7a3d784",
+        "topRGBA": "f0a135dde1d0b469cd6c848efde0e75134564bbb6ab63fabb45bbd3ec3d62fa5",
+        "rawGLbottom": "3f7156053c3744b6e1f2671d7872926856c2307883b20ad0a28a4040f93ab1e7"
+      },
+      "candidateSHA": {
+        "png": "68871367a9acace0f111d3f99fc61914f4935f8fdfe52307ea7f50514a9c3cab",
+        "topRGBA": "4a974b48700897a22bfad7e8688a4660636295939d80588ba4eb268d2b418c30",
+        "rawGLbottom": "c7c296f8d9ae2c8af469eae32ad27d243d262afbb76e40752825e9db3ebbeac9"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "9392982974285e5bc87c5dd4a1bdfc6548927ac6b77fdb3be4d0825352ec682a"
+    },
+    {
+      "name": "advance-4",
+      "rgb": 29754,
+      "strong": 29106,
+      "max": 112,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 39,
+      "eye": [
+        0,
+        0,
+        -8
+      ],
+      "nativeFileLedger": "d914b0c641f8589bbd92554869c48fa42fb7de9cefc860ee668096e5febd6c71",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "e6e9268cca84c1d8e6b6366aba78a4fa1ff13df0f1425fb97cf509ee8f3d8573",
+        "topRGBA": "467a0cdb55762b65ea48bc4ef666af1b46f114231112eb2f5116d04caa72a6d3",
+        "rawGLbottom": "67b5e1104826e18c70b6eaffc971554dfcdf889d39a3305c36a957ddfff6b0f2"
+      },
+      "candidateSHA": {
+        "png": "b2184bc7bb89e48d2dee6504176d5f8ab2fa6be540cfc74f8d66dd2197294b44",
+        "topRGBA": "1a815fd37d815ac9ad6d0612cd4b27547dccccfadc6341a9694972d22870ba03",
+        "rawGLbottom": "ad9806bdc691793e1d4cd3f45d52942cadbd69ef25edc8925759c25d21a8b3e3"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "4f905b7b5932ac3490889077709add251db1a595a3b9e0f2de44df32242f5366"
+    },
+    {
+      "name": "advance-5",
+      "rgb": 33495,
+      "strong": 32884,
+      "max": 119,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 40,
+      "eye": [
+        0,
+        0,
+        -7.5
+      ],
+      "nativeFileLedger": "fb743d0d7b83c0d53f728389ee63eaa6e93ae104ba81d8468ad4910153afd075",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "ce279f87329c44aceaf75c896489e8d182c504e5055794ca43faf3cb031ee391",
+        "topRGBA": "c356bd619de9204ed8af1039959a6b9671b670a9789aa57aada5890b7b15116f",
+        "rawGLbottom": "3d7b4b618171c258f8f9099962eef8739d4af900ddde7feaebb633f7619c7171"
+      },
+      "candidateSHA": {
+        "png": "3d15263cf198ae114064ffdf94dad842cbcb55e1a23f469e88779f5a8cfdcfcd",
+        "topRGBA": "91b1a8e7c4d8f83ae5b36cad1b7a7fd498cf13c1e2cdaf04b584b2e5c7bc6f55",
+        "rawGLbottom": "0dbd1c064991ea113344081c4f351547889644de25e1c8e3f69600bbe9e13903"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "2652a5d0af0edb372a8db3e59ea28fe9d96f83727ae4ab0e0f866363a94820ae"
+    },
+    {
+      "name": "advance-6",
+      "rgb": 36247,
+      "strong": 35764,
+      "max": 121,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 41,
+      "eye": [
+        0,
+        0,
+        -7
+      ],
+      "nativeFileLedger": "342a84f43684b778c10aa366f122f86251327ef49de1bd5b74d51b1fd76fe670",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "1060e4a5cace7964a3187e438c6fac53cda51bdbd71f8fef1edfce9cc40c3f27",
+        "topRGBA": "20eb3982fd5ee1cfafa35bfab3814c5af06c9b39c49d6eae8ade47a9ddb49158",
+        "rawGLbottom": "2d2a3c968ab1d494e6416475872ae3360c40271bf32983b68103d86b3a7f9b29"
+      },
+      "candidateSHA": {
+        "png": "748a2e7988282928078a594089f2bc0ff0e3316bf07f64af8ba8942158f80e99",
+        "topRGBA": "de7f664143d20aeeff5c37ed21850f2111fbabcfe1d472b0d85c40c1975ea6e4",
+        "rawGLbottom": "23cb5de4d64deb0823ecd8b422dafff2152330e6692fea070fd81796fc78d493"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "784da8b4da0397ca0a607fd5cd0c57e874989ecf1071ae847ba9044a85b56212"
+    },
+    {
+      "name": "advance-7",
+      "rgb": 38445,
+      "strong": 38102,
+      "max": 121,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 42,
+      "eye": [
+        0,
+        0,
+        -6.5
+      ],
+      "nativeFileLedger": "d763f836f58201067067c5088b87f70386c851fd89f3347ece1b9644b5081bad",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "c15b86e7ff6309092ff9b3e55f8911f02090c48a1cf90d08565f7808c128d391",
+        "topRGBA": "c082c44b816e73296195937cfda8ed59c8dcff31fadb61effc74c0cca8dfa6ac",
+        "rawGLbottom": "019d076ae697ebc6240bdec21b25eaa69773f8c55ece230e92cb32f28124e01c"
+      },
+      "candidateSHA": {
+        "png": "962ef20c31af55e5a74fc9dd23a43f3bfa7bea02f958182f1026e5bf20d96b0a",
+        "topRGBA": "b14f4ca77fb1c4772d00ca0c3f48ddb71e7571f6b5d18dbac5fd94c2e4d52ec6",
+        "rawGLbottom": "3fa7a53f9adac8a8e486ea888948b859469ab9dad4e3548f827a92084a0fc899"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "6d0ba37c66692b352a6ca3999dad5dc1a47db3cb2f8b269dc65af06daf2c004c"
+    },
+    {
+      "name": "advance-8",
+      "rgb": 35961,
+      "strong": 35665,
+      "max": 116,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 43,
+      "eye": [
+        0,
+        0,
+        -6
+      ],
+      "nativeFileLedger": "035e89f034fbf4a85e70348f842f595de9355340a64833232f8e878fe304f04b",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "eced0a140b8b5e22fb59c891bebf5f2dbe005bc8adb1afff825cae49834b5754",
+        "topRGBA": "bf76d5c444c4f5ce64fb5128c8c1aa727ebb5dae185e5d41c7dd40d64c15bada",
+        "rawGLbottom": "255b4e798b7f959e2a91342c7a35af22b0b07402b30641a169bcd963f5199c3b"
+      },
+      "candidateSHA": {
+        "png": "88196e392711d36b1a272d00441341d544af34f92d46eaa150152e08c254282b",
+        "topRGBA": "086f217f4aa8a9989da8bfedee949cb9fd8cb994cfcbeabe4ecddba9067864f2",
+        "rawGLbottom": "3dfa859253d1c48b8a33d4bd16898d26c33b8deae5ddf3a4b6e9757e81407649"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "ca4a4db8a0a926fc4ea886ab274548ff8e3b7197ea757a23c38345261b72c8f5"
+    },
+    {
+      "name": "advance-9",
+      "rgb": 26500,
+      "strong": 26330,
+      "max": 102,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 44,
+      "eye": [
+        0,
+        0,
+        -5.5
+      ],
+      "nativeFileLedger": "e6e18200d8d61a5d18ea79ef0b9f811320993b1d0a21d9aded3ba6f28b6dbfb4",
+      "signedAuxLedger": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "nativeCount": 2,
+      "auxCount": 0,
+      "originalSHA": {
+        "png": "b8712c0d3016bf57c459d16140721d768f37beca76dc6df6394014f02f164a82",
+        "topRGBA": "88d45ce7dda8daacfce089bdf481d61ec61034a054723f8e836248de40259d31",
+        "rawGLbottom": "40a6851f0afca2e9e6a195d9903e81dd0c44598dae5dd6ffd57f512b1d0751ab"
+      },
+      "candidateSHA": {
+        "png": "750e6a72e417236749ce61d0189c7fe68b61caf7c041d1a7ac5092e93aaf04c1",
+        "topRGBA": "51b7174ea19d11d5383aab94c8b1f62d16cff2e3931b2a5a6167619a3ecbfc85",
+        "rawGLbottom": "552bee8e5b9496aa2137ac7d0633c0d0ca5613cf04f7cd902b7dca07111ff6c1"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "deb1314ca079fcfa67ac13c7b0031438da76e92672c6f3609f02857ee64ca51f"
+    },
+    {
+      "name": "calibration-advance",
+      "rgb": 18026,
+      "strong": 17883,
+      "max": 112,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 15325,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 355,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 608105,
+      "oppositeEndpointPixels": 131343,
+      "pureBOnlyChanged": 39351,
+      "anchors": {
+        "5": {
+          "xy": [
+            240.00000000000009,
+            500.00000000000006
+          ],
+          "pixel": [
+            240,
+            500
+          ],
+          "cameraDepth": 1.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 107,
+          "old": [
+            52,
+            93,
+            46,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            712.5,
+            320.0
+          ],
+          "pixel": [
+            712,
+            320
+          ],
+          "cameraDepth": 4.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 28,
+          "old": [
+            100,
+            140,
+            70,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            319.99999999999807,
+            140.0
+          ],
+          "pixel": [
+            320,
+            140
+          ],
+          "cameraDepth": 1.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 91,
+          "old": [
+            72,
+            114,
+            55,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            495.00000000000006,
+            290.0
+          ],
+          "pixel": [
+            495,
+            290
+          ],
+          "cameraDepth": 4.0,
+          "ID": 9,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 96,
+          "old": [
+            62,
+            101,
+            47,
+            255
+          ],
+          "new": [
+            34,
+            116,
+            143,
+            255
+          ]
+        },
+        "12": {
+          "outsideProjection": true
+        },
+        "14": {
+          "xy": [
+            570.9677419354839,
+            350.9677419354839
+          ],
+          "pixel": [
+            570,
+            350
+          ],
+          "cameraDepth": 6.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            76,
+            117,
+            56,
+            255
+          ],
+          "new": [
+            76,
+            117,
+            56,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            440.00000000000006,
+            433.33333333334
+          ],
+          "pixel": [
+            440,
+            433
+          ],
+          "cameraDepth": 3.0,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            77,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            77,
+            115,
+            55,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            569.5790816326532,
+            349.57908163265324
+          ],
+          "pixel": [
+            569,
+            349
+          ],
+          "cameraDepth": 5.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            75,
+            117,
+            56,
+            255
+          ],
+          "new": [
+            75,
+            117,
+            56,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 70645,
+          "full": 66549,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 3928,
+          "full": 3053,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 183,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 45,
+      "eye": [
+        0,
+        0,
+        -5
+      ],
+      "nativeFileLedger": "5b6fbb6675a246c86e4829af6393fdcc66400e711ab39c3952f2ad4c2538bcf9",
+      "signedAuxLedger": "835d7224af0c5919ef491b5bd91d8b487bcd1f08a9e1844a073beec4f19eb7a7",
+      "nativeCount": 37,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "a94d526447947879fa30843441d6e357a6e06d9fb33a8030f0fd136b35a6db40",
+        "topRGBA": "6bc275c869a1ce973c35115c3bc5afe56fa573e2ad66e2e2f2978e5cc2eecefe",
+        "rawGLbottom": "4cee14f7a9e3ecb07f71af776a216d09681fb68297f3bcad6c2a574f3de26dc9"
+      },
+      "candidateSHA": {
+        "png": "0c420355aedeed921eefb1895066b7095a25be92c6cc811330d1614d9385b692",
+        "topRGBA": "52cf862c54b74ff26002b2674200635cc8dbf2465703bd8e2bef13e94dbe03b6",
+        "rawGLbottom": "6846fa7b569776b7cee0711ab36bfe26348fb43f6e6cc6f96d753930240655eb"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "adb581334c6eae0a0fb15480e18f94f5f10406bd4065e346b362fd4e2e037511"
+    },
+    {
+      "name": "oblique",
+      "rgb": 21600,
+      "strong": 20879,
+      "max": 98,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 20125,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorMax": 0,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 255829,
+      "oppositeEndpointPixels": 146244,
+      "pureBOnlyChanged": 20311,
+      "anchors": {
+        "5": {
+          "outsideProjection": true
+        },
+        "6": {
+          "xy": [
+            800.0,
+            640.0
+          ],
+          "pixel": [
+            800,
+            640
+          ],
+          "cameraDepth": 6.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 36,
+          "old": [
+            73,
+            111,
+            51,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "outsideProjection": true
+        },
+        "9": {
+          "xy": [
+            654.9999999999999,
+            620.0
+          ],
+          "pixel": [
+            655,
+            620
+          ],
+          "cameraDepth": 6.0,
+          "ID": 9,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 95,
+          "old": [
+            65,
+            103,
+            48,
+            255
+          ],
+          "new": [
+            34,
+            116,
+            143,
+            255
+          ]
+        },
+        "12": {
+          "outsideProjection": true
+        },
+        "14": {
+          "xy": [
+            669.5121951219511,
+            577.5609756097562
+          ],
+          "pixel": [
+            669,
+            577
+          ],
+          "cameraDepth": 8.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            66,
+            105,
+            49,
+            255
+          ],
+          "new": [
+            66,
+            105,
+            49,
+            255
+          ]
+        },
+        "15": {
+          "outsideProjection": true
+        },
+        "16": {
+          "xy": [
+            676.2687969924813,
+            594.4266917293235
+          ],
+          "pixel": [
+            676,
+            594
+          ],
+          "cameraDepth": 7.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            68,
+            106,
+            48,
+            255
+          ],
+          "new": [
+            68,
+            106,
+            48,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 46718,
+          "full": 42498,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 970,
+          "full": 736,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 0,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 46,
+      "eye": [
+        1.25,
+        3,
+        -7
+      ],
+      "nativeFileLedger": "b20a45a166ea44af1e42393d26eff3358d6018a06077a8902975780213fb3a90",
+      "signedAuxLedger": "a76a3deb86342f37ebcaba4c85e8609a19b38e5e0d2b0ce4f311685be8626a75",
+      "nativeCount": 37,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "1911012dbfebf461f5b057ec7e4fc93873d73e16c8fc3ba054370b91d7121ca8",
+        "topRGBA": "a8324739c1fe9d2bc8aef1354f859c39ce6df31ea4d8fe41c35e56a30eb11a61",
+        "rawGLbottom": "933197b166e80b65c7a895e9a34af27b710c001cd485e8ea7c6ddc1f74eb6798"
+      },
+      "candidateSHA": {
+        "png": "1b9bf794cac177730f852d3f7d9dc8738b01fe44d5b0b17790bcc39ac39cbeb7",
+        "topRGBA": "8ff91626e241b4418bc113401d79002631dbfe7e37da8fe5302e21f1ae28fb8c",
+        "rawGLbottom": "05db68013c61851a4267d346cd4640532c688650caad0596c88fc4687e747e26"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "d9c5c1268baaa9be64639a146db46c82196173299c996eb948362ef470723994"
+    },
+    {
+      "name": "foreground15",
+      "rgb": 19057,
+      "strong": 18670,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18495,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 186911,
+      "oppositeEndpointPixels": 102230,
+      "pureBOnlyChanged": 16024,
+      "anchors": {
+        "5": {
+          "xy": [
+            540.0,
+            400.0
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 6.0,
+          "ID": 0,
+          "fullyOldA": false,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            36,
+            80,
+            149,
+            255
+          ],
+          "new": [
+            36,
+            80,
+            149,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            650.0,
+            353.3333333333333
+          ],
+          "pixel": [
+            650,
+            353
+          ],
+          "cameraDepth": 9.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 23,
+          "old": [
+            86,
+            124,
+            59,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            553.333333333333,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 6.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            553.3333333333334,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 9.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "12": {
+          "xy": [
+            540.0,
+            400.0000000000004
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 5.3,
+          "ID": 0,
+          "fullyOldA": false,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            36,
+            80,
+            149,
+            255
+          ],
+          "new": [
+            36,
+            80,
+            149,
+            255
+          ]
+        },
+        "14": {
+          "xy": [
+            583.9285714285714,
+            363.92857142857144
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 11.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            540.0,
+            400.0000000000025
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 8.0,
+          "ID": 0,
+          "fullyOldA": false,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            36,
+            80,
+            149,
+            255
+          ],
+          "new": [
+            36,
+            80,
+            149,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            583.9285714285714,
+            363.9285714285715
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 10.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "front": {
+          "visiblePartialOrFull": 144,
+          "full": 144,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        }
+      },
+      "uncoveredSentinel": {
+        "hiddenCarrierPixels": 144,
+        "hiddenCarrierPure": 144,
+        "centerTrueWhenUncovered": true
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 6,
+      "submittedTriangles": 14,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-blocker-15",
+          48,
+          49,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 47,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "787a756446384f697f34fa67d5aea5362c16fd8c29f9afe5742f561869103f9c",
+      "signedAuxLedger": "731a092da4463239f110af81a68e6548d6f875079ce7d2d8c2aca6daa92bddc0",
+      "nativeCount": 44,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "b73044c3a81207b5474dd7adba9eccf94bd078aba07546eafd6af606a35ffd93",
+        "topRGBA": "f7216298732b6923f303ddadc2d9b4e7a4b3bf9769fd66d14e6fcc052ea4d797",
+        "rawGLbottom": "7ceb6a9602ae20853a57af2b56096adcfd967f3e1490ab98227b054c2f7ddb10"
+      },
+      "candidateSHA": {
+        "png": "8e60128ba0bce7f0cba6d21bf21426c6a5137cba6ab9b436abbead6cdd30aca5",
+        "topRGBA": "d88552524ccc899dcf2a3a5251eadea2cbfe749949f19af2fff6e559e7960fd3",
+        "rawGLbottom": "55c4bf45739a8f970ec1423990e7a30425a328b550c9812cb6a5762c9e9f598a"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "d618c25682bc846054ae362211e9dd8a54889cff7a09574d9febb13f1ad3525f"
+    },
+    {
+      "name": "behind16",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18595,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187055,
+      "oppositeEndpointPixels": 102086,
+      "pureBOnlyChanged": 16024,
+      "anchors": {
+        "5": {
+          "xy": [
+            540.0,
+            400.0
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 6.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "6": {
+          "xy": [
+            650.0,
+            353.3333333333333
+          ],
+          "pixel": [
+            650,
+            353
+          ],
+          "cameraDepth": 9.0,
+          "ID": 6,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 23,
+          "old": [
+            86,
+            124,
+            59,
+            255
+          ],
+          "new": [
+            72,
+            147,
+            78,
+            255
+          ]
+        },
+        "8": {
+          "xy": [
+            553.333333333333,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 6.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "9": {
+          "xy": [
+            553.3333333333334,
+            340.0
+          ],
+          "pixel": [
+            553,
+            340
+          ],
+          "cameraDepth": 9.0,
+          "ID": 8,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 89,
+          "old": [
+            74,
+            116,
+            58,
+            255
+          ],
+          "new": [
+            163,
+            125,
+            59,
+            255
+          ]
+        },
+        "12": {
+          "xy": [
+            540.0,
+            400.0000000000004
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 5.3,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "14": {
+          "xy": [
+            583.9285714285714,
+            363.92857142857144
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 11.2,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        },
+        "15": {
+          "xy": [
+            540.0,
+            400.0000000000025
+          ],
+          "pixel": [
+            540,
+            400
+          ],
+          "cameraDepth": 8.0,
+          "ID": 5,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 86,
+          "old": [
+            73,
+            113,
+            54,
+            255
+          ],
+          "new": [
+            159,
+            87,
+            45,
+            255
+          ]
+        },
+        "16": {
+          "xy": [
+            583.9285714285714,
+            363.9285714285715
+          ],
+          "pixel": [
+            583,
+            363
+          ],
+          "cameraDepth": 10.6,
+          "ID": 0,
+          "fullyOldA": true,
+          "fullyOldB": false,
+          "diff": 0,
+          "old": [
+            74,
+            115,
+            55,
+            255
+          ],
+          "new": [
+            74,
+            115,
+            55,
+            255
+          ]
+        }
+      },
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "behind": {
+          "visiblePartialOrFull": 0,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "wing": {
+          "visiblePartialOrFull": 144,
+          "full": 100,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        }
+      },
+      "uncoveredSentinel": {
+        "hiddenCarrierPixels": 16,
+        "hiddenCarrierPure": 16,
+        "centerTrueWhenUncovered": true
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 7,
+      "submittedTriangles": 16,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-blocker-16",
+          53,
+          54,
+          6
+        ],
+        [
+          "old-behind-visible-witness",
+          56,
+          57,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 48,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "e3ce8fe62b1b22205b69392de6bf21f02272be69f6130eee6ed85078b91a7592",
+      "signedAuxLedger": "2e813c61fdc9c938f2217b05ec91d37df86ca88ef8aecec55404b835c7b137ae",
+      "nativeCount": 48,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "c8f07f9568f8d56746843058b94d509532344d0b6330089f95cbe71037c67742",
+        "topRGBA": "085e696dce6c6191b0d2797ea76fe80664467ce946d5ce37d3397993ee5859ce",
+        "rawGLbottom": "84486dc85622da11260924f9076dd88b1d5174d0b4eca0d56919dce3586a6274"
+      },
+      "candidateSHA": {
+        "png": "155b989e9f48e3efd664ff98e118dbd607d54a11cde8b4b2e49ef6f23e23b109",
+        "topRGBA": "992a1a9ee3c0a2ae960791d9f2d03a3e176c081e550ece9ee5caf1ed5747db13",
+        "rawGLbottom": "2f6b2bd77e4331fed2accfb753b947de50d27b99fac638b58f4c60c665ba7ad8"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "6586d2fe7df1869065fd878229f39da34579fb7a5e90597df0fd3e3e474343c4"
+    },
+    {
+      "name": "foreign12",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18595,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187055,
+      "oppositeEndpointPixels": 102230,
+      "pureBOnlyChanged": 16024,
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        }
+      },
+      "faults": {},
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 49,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "27f43d1edfb06b42850fbaca11eb83bae93cde1f66bb5f7d6b7dc9de332a7969",
+      "signedAuxLedger": "91a9b6dfddbed49d99e74ca94f3c23b55338a11a16cfb4d37b00201b65ec1f7f",
+      "nativeCount": 44,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "d8bc25f14653153efbd63f9f871bd80a7bb6fbb41ccddd7854b06e647f711e7f",
+        "topRGBA": "c8daaaa6a68c1ba464ea03c67d94048d70506bc0bd99ea5f95c7fdc19739ca5b",
+        "rawGLbottom": "2d7d47e0e5bd669b6d24307667e6ffd96ea8b9b8ce50209111687cbee955f8e4"
+      },
+      "candidateSHA": {
+        "png": "5d420e639eed041e42f8e29817c3b61296b2339ea1486d4f38a55d27a401bbb4",
+        "topRGBA": "f54298f0fc07ff0f80b3ad1c18437edaf7fec581acb2ad8772b4b7c36707d69a",
+        "rawGLbottom": "6f658547bef79cf5722fc33edb947d92bf4602662e78084dc8925c9e51ca933c"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "b85e99a1a0c8f98cd9557468e65027b85b61aa187d5864377df0b796e660164c"
+    },
+    {
+      "name": "stale-and-poison",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18595,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187055,
+      "oppositeEndpointPixels": 102230,
+      "pureBOnlyChanged": 16024,
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        }
+      },
+      "staleEpochExactOld": true,
+      "staleGenerationExactOld": true,
+      "unsupportedFormatExactOld": true,
+      "unsupportedCameraExactOld": true,
+      "changedPoseExactOld": true,
+      "noLeaseExactOld": true,
+      "failureFallbackExactOld": true,
+      "afterFaultExactGood": true,
+      "poison": {
+        "actualModifiedVsGood": 2,
+        "rejectFullySigned": 2,
+        "fullyRejectedStillDiffFromOld": 0,
+        "actualChangedOutsideRejectMask": 0
+      },
+      "falseEmpty": {
+        "actualModifiedVsGood": 2,
+        "rejectFullySigned": 2,
+        "fullyRejectedStillDiffFromOld": 0,
+        "actualChangedOutsideRejectMask": 0
+      },
+      "faults": {
+        "station": {
+          "x": 193,
+          "y": 256,
+          "w": 0.4294871794871824,
+          "uv": [
+            0.375,
+            0.49679487179487186
+          ],
+          "orig": [
+            1,
+            31,
+            50,
+            5
+          ]
+        },
+        "profile": {
+          "foreignFormat": false,
+          "foreignCamera": false,
+          "changedSameCamera": false,
+          "missing": false
+        },
+        "throw": {
+          "expected": true,
+          "defaultPreserved": true,
+          "nativeRestored": true,
+          "admitted": false,
+          "ep": -1
+        }
+      },
+      "rawNativeAvailable": 4,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 50,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "2a872984b7cf8eadb86c1e7418437ca2474b030762707673d99fefde3afb2fb8",
+      "signedAuxLedger": "aab595c6771e7fdc3747d3cc4da7e1de2cfce122f930a2b039db923c5f31d792",
+      "nativeCount": 51,
+      "auxCount": 4,
+      "originalSHA": {
+        "png": "d8bc25f14653153efbd63f9f871bd80a7bb6fbb41ccddd7854b06e647f711e7f",
+        "topRGBA": "c8daaaa6a68c1ba464ea03c67d94048d70506bc0bd99ea5f95c7fdc19739ca5b",
+        "rawGLbottom": "2d7d47e0e5bd669b6d24307667e6ffd96ea8b9b8ce50209111687cbee955f8e4"
+      },
+      "candidateSHA": {
+        "png": "5d420e639eed041e42f8e29817c3b61296b2339ea1486d4f38a55d27a401bbb4",
+        "topRGBA": "f54298f0fc07ff0f80b3ad1c18437edaf7fec581acb2ad8772b4b7c36707d69a",
+        "rawGLbottom": "6f658547bef79cf5722fc33edb947d92bf4602662e78084dc8925c9e51ca933c"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "6d3ba09f9e1055f196e535c9ae6af2bd43215b3eb1d3f6df50b555ba1973258e"
+    },
+    {
+      "name": "wrong-and-tie",
+      "rgb": 19157,
+      "strong": 18770,
+      "max": 108,
+      "alpha": 0,
+      "native": true,
+      "colorspace": "srgb",
+      "originalExact": true,
+      "repeatExact": true,
+      "outsideA": 0,
+      "outsideHits": 0,
+      "pureBChanged": 0,
+      "pureAChanged": 18595,
+      "aPartialSignedVectorDiff": 0,
+      "bPartialSignedVectorDiff": 88,
+      "bPartialSignedVectorMax": 1,
+      "bNonemptyCoverageDiff": 0,
+      "bFullCoverageDiff": 0,
+      "bNearestQuarterLevelDiff": 0,
+      "ownEndpointPixels": 187055,
+      "oppositeEndpointPixels": 102230,
+      "pureBOnlyChanged": 16024,
+      "controls": {
+        "ground": {
+          "visiblePartialOrFull": 261140,
+          "full": 211650,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        },
+        "far": {
+          "visiblePartialOrFull": 8254,
+          "full": 7990,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 0,
+          "signedSupportChanged": 0
+        },
+        "shadow": {
+          "visiblePartialOrFull": 46347,
+          "full": 0,
+          "fullOrdinaryChanged": 0,
+          "signedDifferenceMax": 1,
+          "signedSupportChanged": 0
+        }
+      },
+      "failureFallbackExactOld": true,
+      "unknownSlotExactOld": true,
+      "wrongSlotVsBOnlyExact": true,
+      "afterFaultExactGood": true,
+      "tie": {
+        "actualModifiedVsGood": 100,
+        "rejectFullySigned": 100,
+        "fullyRejectedStillDiffFromOld": 0,
+        "actualChangedOutsideRejectMask": 0
+      },
+      "faults": {
+        "station": {
+          "x": 193,
+          "y": 256,
+          "w": 0.4294871794871824,
+          "uv": [
+            0.375,
+            0.49679487179487186
+          ],
+          "orig": [
+            1,
+            31,
+            51,
+            5
+          ]
+        },
+        "throw": {
+          "expected": true,
+          "defaultPreserved": true,
+          "nativeRestored": true,
+          "admitted": false,
+          "ep": -1
+        }
+      },
+      "rawNativeAvailable": 8,
+      "draws": 5,
+      "submittedTriangles": 12,
+      "oldQueue": [
+        [
+          "original-ground",
+          1,
+          2,
+          6
+        ],
+        [
+          "original-far-wall",
+          5,
+          6,
+          6
+        ],
+        [
+          "unchanged-two-card-carrier",
+          8,
+          9,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ],
+        [
+          "original-synthetic-shadow",
+          12,
+          13,
+          6
+        ]
+      ],
+      "dims": [
+        1200,
+        760
+      ],
+      "epoch": 51,
+      "eye": [
+        0,
+        0,
+        -10
+      ],
+      "nativeFileLedger": "7cebfe84b024a1c0f9d8e76c277eb4af2fd688db56367ddd26f2550e40015008",
+      "signedAuxLedger": "5790900f1249df33644cd6109f95b04af3f49058a18c9c8f7d7504362568b6a4",
+      "nativeCount": 44,
+      "auxCount": 8,
+      "originalSHA": {
+        "png": "d8bc25f14653153efbd63f9f871bd80a7bb6fbb41ccddd7854b06e647f711e7f",
+        "topRGBA": "c8daaaa6a68c1ba464ea03c67d94048d70506bc0bd99ea5f95c7fdc19739ca5b",
+        "rawGLbottom": "2d7d47e0e5bd669b6d24307667e6ffd96ea8b9b8ce50209111687cbee955f8e4"
+      },
+      "candidateSHA": {
+        "png": "5d420e639eed041e42f8e29817c3b61296b2339ea1486d4f38a55d27a401bbb4",
+        "topRGBA": "f54298f0fc07ff0f80b3ad1c18437edaf7fec581acb2ad8772b4b7c36707d69a",
+        "rawGLbottom": "6f658547bef79cf5722fc33edb947d92bf4602662e78084dc8925c9e51ca933c"
+      },
+      "separateActualPrograms": {
+        "old": 10,
+        "next": 18
+      },
+      "actualVAO": {
+        "old": 11,
+        "next": 19
+      },
+      "rawReceiptSHA": "0f589be8666231fdb1d4d6c0198d3cc2bbbe6d9bdb858a7d222d2eea6f605543"
+    }
+  ]
+}
