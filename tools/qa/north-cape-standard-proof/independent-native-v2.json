@@ -1,0 +1,169 @@
+{
+  "schema": "independent-north-cape-actual-successor-raw-1",
+  "source": "0b9328a1c5eb51d5f43c8684aee6f8e30c2341ade1f9a91d240f2c1e0e29e900",
+  "native": "20b26a9a720a9d66d6f1a9b7106610a3b9ddc79fb14466d4452c9d75d03dbaec",
+  "browserGeometry": "ad97e62873c1b5d37bde92ec38d77a700e4b8c76eb5d57fb71d8fd350bda21c5",
+  "method": "Independent bbox/closed pixel-corner edge half space clipped primitive support with both real f64 and native-oriented f32; exact generated P, owner flags+RGBA/restore, sampled GL program handles. Does not certify full unrelated queue, linked preflight-program identity, lifecycle counterfactuals, or middle LOD.",
+  "frames": {
+    "286": {
+      "travelM": 287.97300091609543,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        145,
+        258637
+      ],
+      "stockDrawsTriangles": [
+        143,
+        254713
+      ],
+      "changingRGB": 921,
+      "strong": 921,
+      "maxRGB": 165,
+      "signedRoleOverlap": 45,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {
+        "solid": {
+          "rolePixels": 918,
+          "physicalF64Support": 970,
+          "physicalF32Support": 970,
+          "nativePid": 1,
+          "warmMatches": null,
+          "markerRGBA_WB_deltas": 2754
+        },
+        "pane": {
+          "rolePixels": 48,
+          "physicalF64Support": 62,
+          "physicalF32Support": 62,
+          "nativePid": 2,
+          "warmMatches": null,
+          "markerRGBA_WB_deltas": 144
+        }
+      },
+      "foreground": null,
+      "boundsHalfOpen": [
+        764,
+        377,
+        788,
+        430
+      ],
+      "shaArms": {
+        "actual": "2ddbb4a77ea9574ef32cd6cd16f2586c03d9e28612fae6e878b39ac1b33efad9",
+        "stock": "6fe37043de306ec3d9de8a7b63a7b4aab5ecf755769864a5a271c4d0abeb9e71",
+        "normal": "2ddbb4a77ea9574ef32cd6cd16f2586c03d9e28612fae6e878b39ac1b33efad9",
+        "solidW": "9d016b4247b701beddae68038adc7fd147fffe38d6ccbc26503bc035ac94da2b",
+        "solidB": "7ce82ac75906102f5421a990db975615347dce293db94ca30d3e98abe60810df",
+        "paneW": "32df5c7a8dddaf10061ee404c34edcff6b42355a35a46e79a68ecd4cfed6ae04",
+        "paneB": "68bcfc9ea535033a9829feb6bccf82d992fe196b0eeeda6c510c3b4e210c8b50",
+        "stockRestore": "6fe37043de306ec3d9de8a7b63a7b4aab5ecf755769864a5a271c4d0abeb9e71",
+        "normalRestore": "2ddbb4a77ea9574ef32cd6cd16f2586c03d9e28612fae6e878b39ac1b33efad9"
+      }
+    },
+    "407": {
+      "travelM": 407.79912392337087,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        145,
+        261533
+      ],
+      "stockDrawsTriangles": [
+        143,
+        257609
+      ],
+      "changingRGB": 3282,
+      "strong": 3282,
+      "maxRGB": 149,
+      "signedRoleOverlap": 149,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {
+        "solid": {
+          "rolePixels": 3272,
+          "physicalF64Support": 3383,
+          "physicalF32Support": 3383,
+          "nativePid": 1,
+          "warmMatches": null,
+          "markerRGBA_WB_deltas": 9816
+        },
+        "pane": {
+          "rolePixels": 159,
+          "physicalF64Support": 214,
+          "physicalF32Support": 214,
+          "nativePid": 2,
+          "warmMatches": null,
+          "markerRGBA_WB_deltas": 477
+        }
+      },
+      "foreground": {
+        "allRGBAExact": true,
+        "stockDrawsTriangles": [
+          144,
+          257611
+        ],
+        "candidateDrawsTriangles": [
+          146,
+          261535
+        ],
+        "landmarkRolePxBlocked": 3282,
+        "blockerEdgeMinimumScreenMarginPx": 33.36766947885303,
+        "landmarkNearestDepthBehindBlockerM": 70.77705152559793,
+        "blockerScope": "controlled present synthetic opaque proxy, not new scene source"
+      },
+      "boundsHalfOpen": [
+        944,
+        464,
+        991,
+        561
+      ],
+      "shaArms": {
+        "actual": "9c1b602ba4a8c89a9ac3073091e261c94c17dead2a20dcd86342961d5d7fe910",
+        "stock": "dcc828716ed66a3a6489debb3247ae13e245c34606744f2db2f5099a5fdfe271",
+        "normal": "9c1b602ba4a8c89a9ac3073091e261c94c17dead2a20dcd86342961d5d7fe910",
+        "solidW": "ea42af6c95011bbf44ba15175121be52437317b56dfab26f4af70f9faa56ce4d",
+        "solidB": "5d7e95f59e79afc76a847af2065c5e5ae245e9c09789f0cd002081595b8ab0bc",
+        "paneW": "ed6b009789b733c2255da3fd324de3a148d26509788dcfaf855495fca24a3d11",
+        "paneB": "0999d1d49b8dc111a15b9e8373a555d03cfdff73651be26500d5749a8eaa68a1",
+        "stockRestore": "dcc828716ed66a3a6489debb3247ae13e245c34606744f2db2f5099a5fdfe271",
+        "normalRestore": "9c1b602ba4a8c89a9ac3073091e261c94c17dead2a20dcd86342961d5d7fe910",
+        "occluderStock": "adce24f7d2849d8ffe37efebc1f125ba8727dd8fabf1a0a413abffc6abe73349",
+        "occluderCandidate": "adce24f7d2849d8ffe37efebc1f125ba8727dd8fabf1a0a413abffc6abe73349",
+        "occluderRestore": "adce24f7d2849d8ffe37efebc1f125ba8727dd8fabf1a0a413abffc6abe73349"
+      }
+    },
+    "610": {
+      "travelM": 611.8576533630552,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        141,
+        257641
+      ],
+      "stockDrawsTriangles": [
+        141,
+        257641
+      ],
+      "changingRGB": 0,
+      "strong": 0,
+      "maxRGB": 0,
+      "signedRoleOverlap": 0,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {},
+      "foreground": null,
+      "boundsHalfOpen": null,
+      "shaArms": {
+        "actual": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "stock": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "normal": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "solidW": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "solidB": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "paneW": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "paneB": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "stockRestore": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8",
+        "normalRestore": "e8df7a3ca583b75d22c3a0f52fd81565faced2267106b5047db15ef355ae06a8"
+      }
+    }
+  }
+}

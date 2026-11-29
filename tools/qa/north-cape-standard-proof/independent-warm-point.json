@@ -1,0 +1,185 @@
+{
+  "schema": "independent-north-cape-actual-warm-native-fault-1",
+  "source": "0b9328a1c5eb51d5f43c8684aee6f8e30c2341ade1f9a91d240f2c1e0e29e900",
+  "native": "73c3000ccd1dd2dbb4a614809f9ee79dd82afb32d736cb11df188e6ffb5c899c",
+  "browserGeometry": "ad97e62873c1b5d37bde92ec38d77a700e4b8c76eb5d57fb71d8fd350bda21c5",
+  "method": "Independent closed projective witness plus actual GL handle equality from exact detached programs to the native pre-fault pair, previously mounted then held (see fault). Whole unrelated queue and other LOD not proved.",
+  "fault": {
+    "scope": "point",
+    "source": "c20a6776e859ad17515108c31d0b6547bb0b9b600bf744d0c0d51111e4e1f0ba",
+    "physicalGroundID": null,
+    "drawCount": [
+      143,
+      258113
+    ],
+    "rolesAtLoss": [
+      "ground"
+    ],
+    "rolesAfterRepair": [
+      "ground"
+    ],
+    "travelAfterLossM": 58.53312092623829
+  },
+  "frames": {
+    "286": {
+      "travelM": 287.97300091609543,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        145,
+        258637
+      ],
+      "stockDrawsTriangles": [
+        143,
+        254713
+      ],
+      "changingRGB": 922,
+      "strong": 922,
+      "maxRGB": 165,
+      "signedRoleOverlap": 45,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {
+        "solid": {
+          "rolePixels": 919,
+          "physicalF64Support": 970,
+          "physicalF32Support": 970,
+          "nativePid": 1,
+          "warmMatches": true,
+          "markerRGBA_WB_deltas": 2757
+        },
+        "pane": {
+          "rolePixels": 48,
+          "physicalF64Support": 62,
+          "physicalF32Support": 62,
+          "nativePid": 2,
+          "warmMatches": true,
+          "markerRGBA_WB_deltas": 144
+        }
+      },
+      "foreground": null,
+      "boundsHalfOpen": [
+        764,
+        377,
+        788,
+        430
+      ],
+      "shaArms": {
+        "actual": "fbf1a7b5098265301ce8a142f99023215ea359551f27c30f32ed1262cac9a819",
+        "stock": "73a9b4c26ba4b53e43ac1a0e7116ed0e2016cc090166bcf68aa695f6e4ed70bb",
+        "normal": "fbf1a7b5098265301ce8a142f99023215ea359551f27c30f32ed1262cac9a819",
+        "solidW": "27405f41c397bbf8011ebf6adbadf2e1b0fbee7bb5028a937d7d149da49f8035",
+        "solidB": "ee41de278def2012d1f4979868f2e34a0df417dbdeb21ae5fe775d8015a5aa8e",
+        "paneW": "0ed2308605f3853f4198191aacc35dd6ef4525e7ce682d9eb2e5b46da1972e2c",
+        "paneB": "d80ee690a8d1e690735984ea1ba0fe786e58406ca4e9c91c5b97cd24dbe1f6e1",
+        "stockRestore": "73a9b4c26ba4b53e43ac1a0e7116ed0e2016cc090166bcf68aa695f6e4ed70bb",
+        "normalRestore": "fbf1a7b5098265301ce8a142f99023215ea359551f27c30f32ed1262cac9a819"
+      }
+    },
+    "407": {
+      "travelM": 408.3565380024756,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        145,
+        262037
+      ],
+      "stockDrawsTriangles": [
+        143,
+        258113
+      ],
+      "changingRGB": 3306,
+      "strong": 3306,
+      "maxRGB": 148,
+      "signedRoleOverlap": 145,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {
+        "solid": {
+          "rolePixels": 3293,
+          "physicalF64Support": 3405,
+          "physicalF32Support": 3406,
+          "nativePid": 1,
+          "warmMatches": true,
+          "markerRGBA_WB_deltas": 9879
+        },
+        "pane": {
+          "rolePixels": 158,
+          "physicalF64Support": 213,
+          "physicalF32Support": 213,
+          "nativePid": 2,
+          "warmMatches": true,
+          "markerRGBA_WB_deltas": 474
+        }
+      },
+      "foreground": {
+        "allRGBAExact": true,
+        "stockDrawsTriangles": [
+          144,
+          258115
+        ],
+        "candidateDrawsTriangles": [
+          146,
+          262039
+        ],
+        "landmarkRolePxBlocked": 3306,
+        "blockerEdgeMinimumScreenMarginPx": 33.58315428950527,
+        "landmarkNearestDepthBehindBlockerM": 70.50011975700909,
+        "blockerScope": "controlled present synthetic opaque proxy, not new scene source"
+      },
+      "boundsHalfOpen": [
+        946,
+        465,
+        993,
+        562
+      ],
+      "shaArms": {
+        "actual": "37a2b39806241819a1e8bb2b5f6cd1c4e6fc5a7b9ce7cee1ca593ac7aac5f33f",
+        "stock": "e4865cb98522bdaf5cc8ab457dce51e0bd3b57b42a21a99239b4532c87734539",
+        "normal": "37a2b39806241819a1e8bb2b5f6cd1c4e6fc5a7b9ce7cee1ca593ac7aac5f33f",
+        "solidW": "360203b88f226af56567407c4dc192c99c83b4a0bc20fc3bd9e359de231fd3d5",
+        "solidB": "606de1a5dc67342c500999b4d7e59ec39a0986412db9825d6813bb84953ac2fd",
+        "paneW": "5fc81a3f6a13e4f5b4b2e791edcc1fbef603aa708252b349aff79ee95129e412",
+        "paneB": "81f720bdb64d28ff427d58384d995166ca6d224141a9280c0bc9fc442e5db4b6",
+        "stockRestore": "e4865cb98522bdaf5cc8ab457dce51e0bd3b57b42a21a99239b4532c87734539",
+        "normalRestore": "37a2b39806241819a1e8bb2b5f6cd1c4e6fc5a7b9ce7cee1ca593ac7aac5f33f",
+        "occluderStock": "1c02c5deab38122d429b3b74e751946c7fe99127a41f80596f733c4f010863f6",
+        "occluderCandidate": "1c02c5deab38122d429b3b74e751946c7fe99127a41f80596f733c4f010863f6",
+        "occluderRestore": "1c02c5deab38122d429b3b74e751946c7fe99127a41f80596f733c4f010863f6"
+      }
+    },
+    "610": {
+      "travelM": 611.3000036149583,
+      "groundNativeReceiverID": 1,
+      "drawsTriangles": [
+        141,
+        257637
+      ],
+      "stockDrawsTriangles": [
+        141,
+        257637
+      ],
+      "changingRGB": 0,
+      "strong": 0,
+      "maxRGB": 0,
+      "signedRoleOverlap": 0,
+      "alphaDiff": 0,
+      "signedExterior": 0,
+      "physicalExterior": 0,
+      "roles": {},
+      "foreground": null,
+      "boundsHalfOpen": null,
+      "shaArms": {
+        "actual": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "stock": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "normal": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "solidW": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "solidB": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "paneW": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "paneB": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "stockRestore": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14",
+        "normalRestore": "5f234cbfe404e813e3509625bd7eacd27a11b53298a9e0a6e271bdfcd9d74f14"
+      }
+    }
+  }
+}

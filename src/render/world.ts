@@ -2251,6 +2251,17 @@ export class World {
  rollingCanopyStill(key:string,g:THREE.BufferGeometry){
   return key!=='10-11'&&this.nativeRegularGroundStill(key,g);
  }
+ /** Exact ordinary drawn terrain owner beneath the North Cape artwork.
+  * Never adopt the near coast/relief/borrowed order or a detached mesh. */
+ northCapeLightGroundOwner(bounds:readonly [number,number,number,number]){
+  const owner=this.rollingCanopyOwner(bounds);
+  if(owner?.key!=='5-0')return;
+  const tile=this.byId.get(owner.key),mesh=tile?.fine;
+  if(!tile||!mesh||tile.coarse.visible||mesh.parent!==this.scene||!mesh.visible||mesh.geometry!==owner.geometry||
+     mesh.material!==tile.local||mesh.userData.coastalRefinement)return;
+  return {mesh,geometry:owner.geometry,material:tile.local,
+   origin:[tile.x0+tile.w/2,0,tile.z0+tile.d/2] as const};
+ }
  private nativeRegularGroundStill(key:string,g:THREE.BufferGeometry){
   const q=this.byId.get(key),m=q?.fine;
   return !!q&&q.lod===112&&!!m&&m.geometry===g&&!q.relief&&!m.userData.localGrade&&

@@ -64,7 +64,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
  const woodRoute='wood-islands-harbour';
  const paint=(cape,failAt,industrial=false,river=false,dune=false,lake=false,field=false,quay,west='ready',south='ready',roof=false,east=false)=>{
-  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'||cape==='wood-dry-ready'||cape==='wood-dry-refused'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':cape==='bridge-ready'||cape==='bridge-reserved'?'bridge':east?'east-light':field?'kings-sand-dunes':
+  const calls=[],error=new Error(failAt),route=cape==='light-preview'?'northcape-light-low':cape==='wood-ready'||cape==='wood-cold'||cape==='wood-dry-ready'||cape==='wood-dry-refused'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':cape==='bridge-ready'||cape==='bridge-reserved'?'bridge':east?'east-light':field?'kings-sand-dunes':
    quay==='foreign'?'seacow-head-coast':quay||roof?SEAWARD_ROUTE:'northcape-wind-low';
   const light=cape==='light-preview',basin=cape==='basin-finish';
   const scope={scene:{},camera:{fov:53,zoom:1,position:{x:quay==='distant'?3000:5950,y:120,z:29811}},SITES:[{id:route}],
@@ -111,8 +111,16 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
    return true;
   }};
   scope.diagnostic=light;
-  scope.capeLightPreview=light?{state:{phase:'active',solidDraws:1,paneDraws:1}}:undefined;
+  scope.capeLightPreview=light?{state:{phase:'active',solidDraws:1,paneDraws:1},render:(r,c,run)=>{
+   assert.equal(r,scope.renderer);assert.equal(c,scope.camera);
+   calls.push('begin North Cape light');try{run();}finally{calls.push('end North Cape light');}
+  }}:undefined;
+  scope.capeLightRoute=i=>scope.SITES[i]?.id==='northcape-light-low';
+  scope.lightOption={visible:light};
   scope.capeLightSupported=()=>true;
+  // These scopes omit Tryon query bootstrap and intentionally exercise only
+  // the original other paint owners, never a live Tryon Standard route.
+  scope.reviewCapeSky=false;scope.standardCapeSky=false;
   scope.window={};
   const rimFrame={route,mode:'flight'};
   scope.eastRimFrame=()=>rimFrame;
@@ -260,7 +268,8 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   'end borden','end rim',...tail]);
  assert.deepEqual(paint('east-rim-preview',undefined),[...lead,
   'begin rim','begin borden','begin east rims',...submit,'end east rims','end borden','end rim',...tail]);
- assert.deepEqual(paint('light-preview',undefined),[...lead,...wholePaint,...tail]);
+ assert.deepEqual(paint('light-preview',undefined),[...lead,'begin rim','begin borden','begin west2','begin south21',
+  'begin North Cape light','render','end North Cape light','end south21','end west2','end borden','end rim',...tail]);
  assert.deepEqual(paint('basin-finish',undefined),[...lead,'begin rim','begin borden',
   'begin west2','begin south21','begin basin','render','end basin','end south21','end west2',
   'end borden','end rim',...tail]);

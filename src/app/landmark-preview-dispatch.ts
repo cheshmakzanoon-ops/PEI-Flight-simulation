@@ -1,3 +1,5 @@
+import {NORTH_CAPE_LIGHT_ROUTE,northCapeLightComparison,withoutNorthCapeLightStock} from './north-cape-light-option.ts';
+import {withoutCapeTryonSkySeatStock} from './scenery-profile.ts';
 import {GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_TOKEN,georgetownAirOption} from '../render/georgetown-woodland-air/option.ts';
 import {SEACOW_CLAY_ROUTE,SEACOW_CLAY_TOKEN,seacowClayOptions} from '../render/seacow-clay-preview/option.ts';
 import {woodDryGradeOption} from './wood-dry-grade-option.ts';
@@ -28,14 +30,22 @@ export type LandmarkPreviewCard=Readonly<{title:string;description:string;status
 
 function pieces(q:string){return q.replace(/^\?/,'').split('&').filter(Boolean);}
 const isKey=(piece:string,key:string)=>new URLSearchParams('&'+piece).has(key);
+const peerConsent=(raw:string)=>withoutCapeTryonSkySeatStock(withoutNorthCapeLightStock(raw));
 /** Convenience controls only. Admission is still owned by each renderer's
  * original raw consent test, without adding new combinations or defaults. */
 export function landmarkPreviewCard(originalHref:string,selectedRoute:string):LandmarkPreviewCard|undefined{
+ if(selectedRoute===NORTH_CAPE_LIGHT_ROUTE){
+  const compare=northCapeLightComparison(originalHref),title='North Cape lighthouse';
+  const description='An authored lighthouse on the existing ground. Flight controls, water and turbines are unchanged.';
+  if(!compare)return {title,description,status:'blocked'};
+  return {title,description,selectedDescription:'Wait for the lighthouse to be ready, then begin in Chase. Start early for the original scenery.',
+   status:compare.original?'available':'selected',action:compare.original?'Show Standard lighthouse':'Use original scenery',url:compare.url};
+ }
  const card=CARDS.find(row=>row.route===selectedRoute);if(!card)return;
- const u=new URL(originalHref),raw=u.search,params=new URLSearchParams(raw);
+ const u=new URL(originalHref),raw=peerConsent(u.search),params=new URLSearchParams(raw);
  const describe=(status:Status,url?:string):LandmarkPreviewCard=>({title:card.title,description:card.description,status,url,
   ...('selectedDescription'in card?{selectedDescription:card.selectedDescription}:{})});
- const selected=card.accept(raw),parts=pieces(raw);
+ const selected=card.accept(raw),parts=pieces(u.search);
  if(card.flag===EAST_RIM_OPTION){
   const mode=eastRoofChoice(raw);
   if(mode!=='other'||selected){
@@ -59,7 +69,7 @@ export function landmarkPreviewCard(originalHref:string,selectedRoute:string):La
  const next=parts.filter(p=>!isKey(p,'departure'));
  next.push('departure='+encodeURIComponent(selectedRoute),card.flag+'=1');
  const candidate='?'+next.join('&');
- if(!card.accept(candidate))return describe('blocked');
+ if(!card.accept(peerConsent(candidate)))return describe('blocked');
  u.search=candidate;
  return describe('available',u.href);
 }

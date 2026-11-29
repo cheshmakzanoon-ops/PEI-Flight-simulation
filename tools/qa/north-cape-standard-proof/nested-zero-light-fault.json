@@ -1,0 +1,77 @@
+{
+  "scope": "The actual fixture inserts a zero-intensity PointLight under a new Group just after the established 407 m positive. This checks instantaneous optional role loss, staged-to-real WebGL handle equality, old ground continuing to draw and no restart on actual input-free motion after removal. It does not assert unchanged pixels in a scene artificially given a new light.",
+  "sourceScriptSHA256": "d7ef611f810051c79d1cde6d76d3081f6b917a47b092ebd2df9c21706b37ba03",
+  "phaseReceiptSHA256": "f36cbcf38e08b195850201390c83fe64be00d7d0a50d56bb00d72c22ee873361",
+  "warmActual": {
+    "286": {
+      "atM": 287.97300091609543,
+      "activeRolePrograms": [
+        1,
+        2
+      ],
+      "actualProgramsMatchWarmed": true,
+      "strong": 922
+    },
+    "407": {
+      "atM": 408.3565380024756,
+      "activeRolePrograms": [
+        1,
+        2
+      ],
+      "actualProgramsMatchWarmed": true,
+      "strong": 3306
+    }
+  },
+  "fault": [
+    {
+      "mode": "point",
+      "phase": "held",
+      "roles": [
+        "ground"
+      ],
+      "state": {
+        "phase": "held",
+        "mounted": false,
+        "y": null,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": null,
+        "exactSeatAvailable": false
+      },
+      "xyz": [
+        -61055.30447442654,
+        59.912016639298834,
+        -61906.11557370708
+      ],
+      "ordinary": "flight",
+      "oldGroundID": null,
+      "renderedGroundIDs": [
+        1
+      ],
+      "counts": [
+        143,
+        258113
+      ]
+    },
+    {
+      "phase": "held",
+      "roles": [
+        "ground"
+      ],
+      "state": {
+        "phase": "held",
+        "mounted": false,
+        "y": null,
+        "solidDraws": 0,
+        "paneDraws": 0,
+        "minimumCover": null,
+        "exactSeatAvailable": false
+      },
+      "along": [
+        -61110.491296650776,
+        -61905.73057370712
+      ],
+      "ordinary": "flight"
+    }
+  ]
+}

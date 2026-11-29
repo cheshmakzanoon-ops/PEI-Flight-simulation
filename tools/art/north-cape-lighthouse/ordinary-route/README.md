@@ -32,12 +32,14 @@ new flag onto that original wind-farm route; it added only one Dispatch
 choice and did not draw a lighthouse on that flight. This is behavior
 coverage, not rendered-pixel equality for those four routes.
 
-The art is still held from the distributed simulator. It is seated against
+At the time of this isolated capture, the art was held from the distributed
+simulator. See the [later Standard lighthouse dossier](../../../../docs/qa/north-cape-lighthouse-preview.md)
+for current availability and separate release evidence. The model is seated against
 the simulator's stock visual terrain, not a surveyed foundation position,
 angle, or elevation. The bare area immediately around the tower and absent
 ground contact lighting are visible limitations. No current survey, Google
-Maps, terrain, landscape tile, flight dynamics change, or new public
-departure are included in this change.
+Maps, terrain, landscape tile, flight dynamics change, or public departure
+was included in this historical study.
 
 ## Audit
 

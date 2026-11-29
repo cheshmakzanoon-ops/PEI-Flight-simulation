@@ -46,6 +46,8 @@ The separate [offshore ripple treatment](qa/north-gulf-water/) reduces the repea
 
 **Seacow Head · coastal pass** starts offshore facing the Bedeque Bay lighthouse. Standard now shows the [authored white octagonal tower, red gallery and glazed lantern](qa/seacow-standard/) on this route. Use `?stockSeacowExterior` to compare the old generic building. The shore and nearby building are unchanged.
 
+**North Cape, Prince County:** select **North Cape · lighthouse low pass** and wait for the [lighthouse to be ready](qa/north-cape-lighthouse-preview.md). Stay in Chase to see the original tower and lantern art on the unchanged terrain. **Use original scenery** keeps the same course. The separate wind-farm pass keeps its existing turbines and settings.
+
 The [Cape Egmont lighthouse studio](qa/cape-egmont-detached.md) is a separate Prince County model with unverified placement; it does not alter the live island.
 
 **Tracadie Bay · marsh pass** starts over one of [three mapped coastal marsh patches](qa/coastal-marsh.md). Get close to see wind-laid grasses; the patch layer is also available at Cascumpec and Morell in Standard.
@@ -65,7 +67,7 @@ In Dispatch, choose **Use detailed preview** to enable the [curated profile](qa/
 | East Point roof forms | `?departure=east-light&eastPointRimPreview=1` | [Two measured roof forms and their upper-wall joins](qa/east-point-roof-rim-preview.md). Historical two-roof comparison, separate from the walls option. Standard promotes only the independently corroborated western roof. |
 | Summerside railway roof | `?departure=spinnakers-low&railShinglePreview=1` | [Optional roof material on the original authored station](qa/summerside-rail-roof-preview.md). Standard and the station shadow comparison use their original finishes. |
 | North Cape | `?stockNorthCapeWind` | Standard streams [all 16 commercial turbines](qa/north-cape-turbines.md) near the [wind farm low pass](qa/north-cape-departure.md). The flag hides them; `?northCapeWind` retains the older shadow study. |
-| North Cape lighthouse | `?departure=northcape-light-low&northCapeLightPreview` | [Optional offshore pass and modeled lighthouse](qa/north-cape-lighthouse-preview.md). Wait for the lighthouse readiness message, then begin in Chase. |
+| North Cape lighthouse | `?departure=northcape-light-low&stockNorthCapeLight` | Keep the [Standard offshore course](qa/north-cape-lighthouse-preview.md) and compare the scene without the lighthouse. The old explicit preview link also works. |
 | North Cape woodland | `?departure=northcape-wind-low&northCapeStandReview` | [Dated spruce-and-fir appearance comparison](qa/north-cape-stand/). It only shows during the low-pass Chase view. Standard is unchanged unless you opt in. |
 | Summerside | `?spinnakersPreview&northBaywalkPreview&baywalkConcrete` | [Historical Spinnakers’ Landing integration](qa/spinnakers-landing.md), the [surveyed court and ramp](qa/baywalk-court.md), and the [mapped concrete approach](qa/baywalk-concrete.md). |
 | Inland grassland | `?stockMeadow` | Compare [the close open-ground material](qa/meadow-texture.md) on an **inland meadow pass** in Prince, Queens or Kings. |

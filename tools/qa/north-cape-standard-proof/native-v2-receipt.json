@@ -1,0 +1,1708 @@
+{
+  "286": {
+    "d": 287.97300091609543,
+    "pose": [
+      -60929.907230491764,
+      58.964374126727336,
+      -61906.990573706986,
+      4.71238898038469
+    ],
+    "camera": [
+      -60908.16019616407,
+      63.12713895603412,
+      -61907.025099591694
+    ],
+    "view": [
+      -0.000531637873427937,
+      -0.10548920968315581,
+      0.9944203055054713,
+      0,
+      1.4325021203964727e-17,
+      0.9944204460363962,
+      0.10548922459083228,
+      0,
+      -0.9999998586805758,
+      5.6082067031043574e-05,
+      -0.0005286715712240266,
+      0,
+      -61939.39743568765,
+      -6484.456726094729,
+      60528.92355287734,
+      1
+    ],
+    "prj": [
+      1.299984070167883,
+      0,
+      0,
+      0,
+      0,
+      2.0056897082590197,
+      0,
+      0,
+      0,
+      0,
+      -1.0000004571429617,
+      -1,
+      0,
+      0,
+      -0.16000003657143694,
+      0
+    ],
+    "viewport": [
+      1080,
+      700,
+      1
+    ],
+    "coverage": 4,
+    "err": 0,
+    "phase": "active",
+    "ready": {
+      "phase": "ready",
+      "mounted": false,
+      "y": 5.209488561540124,
+      "solidDraws": 0,
+      "paneDraws": 0,
+      "minimumCover": 83.83196226951168,
+      "exactSeatAvailable": true,
+      "authorityReady": true
+    },
+    "a": {
+      "actual": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "stock": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          143,
+          254713
+        ]
+      },
+      "normal": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "solidW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 3,
+            "mid": 1,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "solidB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 4,
+            "mid": 1,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "paneW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 5,
+            "mid": 2,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "paneB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 6,
+            "mid": 2,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      },
+      "stockRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          143,
+          254713
+        ]
+      },
+      "normalRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          258637
+        ]
+      }
+    },
+    "errors": [],
+    "score": {
+      "difference": 921,
+      "strong": 921,
+      "solid": 918,
+      "glass": 48,
+      "exterior": 0,
+      "alpha": 0,
+      "counts": [
+        2,
+        3924
+      ],
+      "actualExact": true,
+      "actualStats": true,
+      "stockRestored": true,
+      "scopeRestored": true
+    }
+  },
+  "407": {
+    "d": 407.79912392337087,
+    "pose": [
+      -61049.730436396676,
+      59.8697425251639,
+      -61906.154462595965,
+      4.71238898038469
+    ],
+    "camera": [
+      -61027.981922353065,
+      64.03223499454806,
+      -61906.18898817524
+    ],
+    "view": [
+      -0.0005316152179702593,
+      -0.1054831641017856,
+      0.9944209468209808,
+      0,
+      -1.3701604954785562e-17,
+      0.9944210873400192,
+      0.10548317900733727,
+      0,
+      -0.9999998586926201,
+      5.60764632001665e-05,
+      -0.0005286493831004112,
+      0,
+      -61938.62364428581,
+      -6497.628156535805,
+      60648.022573475166,
+      1.0000000000000002
+    ],
+    "prj": [
+      1.299984070167883,
+      0,
+      0,
+      0,
+      0,
+      2.0056897082590197,
+      0,
+      0,
+      0,
+      0,
+      -1.0000004571429617,
+      -1,
+      0,
+      0,
+      -0.16000003657143694,
+      0
+    ],
+    "viewport": [
+      1080,
+      700,
+      1
+    ],
+    "coverage": 4,
+    "err": 0,
+    "phase": "active",
+    "ready": {
+      "phase": "ready",
+      "mounted": false,
+      "y": 5.209488561540124,
+      "solidDraws": 0,
+      "paneDraws": 0,
+      "minimumCover": 83.83196226951168,
+      "exactSeatAvailable": true,
+      "authorityReady": true
+    },
+    "a": {
+      "actual": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "stock": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          143,
+          257609
+        ]
+      },
+      "normal": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "solidW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 3,
+            "mid": 1,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "solidB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 4,
+            "mid": 1,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "paneW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 5,
+            "mid": 2,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "paneB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 6,
+            "mid": 2,
+            "orig": false,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "stockRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          143,
+          257609
+        ]
+      },
+      "normalRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          145,
+          261533
+        ]
+      },
+      "occluderStock": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          144,
+          257611
+        ]
+      },
+      "occluderCandidate": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          },
+          {
+            "role": "solid",
+            "pid": 1,
+            "mid": 1,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 1,
+            "transparent": false,
+            "depthTest": true,
+            "depthWrite": true,
+            "side": 0,
+            "blend": 1
+          },
+          {
+            "role": "pane",
+            "pid": 2,
+            "mid": 2,
+            "orig": true,
+            "linked": true,
+            "draw": [
+              0,
+              null
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -61171.94124825946,
+              5.209488561540124,
+              -61997.00112926205,
+              1
+            ],
+            "opacity": 0.49,
+            "transparent": true,
+            "depthTest": true,
+            "depthWrite": false,
+            "side": 0,
+            "blend": 1
+          }
+        ],
+        "stats": [
+          146,
+          261535
+        ]
+      },
+      "occluderRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          144,
+          257611
+        ]
+      }
+    },
+    "errors": [],
+    "score": {
+      "difference": 3282,
+      "strong": 3282,
+      "solid": 3272,
+      "glass": 159,
+      "exterior": 0,
+      "alpha": 0,
+      "counts": [
+        2,
+        3924
+      ],
+      "actualExact": true,
+      "actualStats": true,
+      "stockRestored": true,
+      "scopeRestored": true
+    },
+    "occludedScore": {
+      "sameRGBA": true,
+      "oldRestoreRGBA": true,
+      "twoCandidateStillSubmitted": true
+    }
+  },
+  "610": {
+    "d": 611.8576533630552,
+    "pose": [
+      -61253.78400181549,
+      61.42548374449556,
+      -61904.731129262786,
+      4.71238898038469
+    ],
+    "camera": [
+      -61231.9244633801,
+      65.58673273194213,
+      -61904.76641435931
+    ],
+    "view": [
+      -0.0005418476529322621,
+      -0.10529561907726503,
+      0.9944408172456803,
+      0,
+      1.9583401740519424e-17,
+      0.994440963229067,
+      0.1052956345346063,
+      0,
+      -0.9999998532005498,
+      5.705419243658924e-05,
+      -0.000538835501905298,
+      0,
+      -61937.935701328635,
+      -6509.14360088119,
+      60851.262522368204,
+      1
+    ],
+    "prj": [
+      1.299984070167883,
+      0,
+      0,
+      0,
+      0,
+      2.0056897082590197,
+      0,
+      0,
+      0,
+      0,
+      -1.0000004571429617,
+      -1,
+      0,
+      0,
+      -0.16000003657143694,
+      0
+    ],
+    "viewport": [
+      1080,
+      700,
+      1
+    ],
+    "coverage": 4,
+    "err": 0,
+    "phase": "active",
+    "ready": {
+      "phase": "ready",
+      "mounted": false,
+      "y": 5.209488561540124,
+      "solidDraws": 0,
+      "paneDraws": 0,
+      "minimumCover": 83.83196226951168,
+      "exactSeatAvailable": true,
+      "authorityReady": true
+    },
+    "a": {
+      "actual": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "stock": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "normal": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "solidW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "solidB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "paneW": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "paneB": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "stockRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      },
+      "normalRestore": {
+        "calls": [
+          {
+            "role": "ground",
+            "id": 1,
+            "name": ""
+          }
+        ],
+        "stats": [
+          141,
+          257641
+        ]
+      }
+    },
+    "errors": [],
+    "score": {
+      "difference": 0,
+      "strong": 0,
+      "solid": 0,
+      "glass": 0,
+      "exterior": 0,
+      "alpha": 0,
+      "counts": [
+        0,
+        0
+      ],
+      "actualExact": true,
+      "actualStats": true,
+      "stockRestored": true,
+      "scopeRestored": true
+    }
+  }
+}

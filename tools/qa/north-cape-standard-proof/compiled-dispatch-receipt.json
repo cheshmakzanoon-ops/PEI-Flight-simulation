@@ -1,0 +1,386 @@
+{
+  "scope": "Same sealed compiled V2 standard with actual user-equivalent browser actions except the explicitly synthetic Begin control. No camera/raster/collision overrides.",
+  "cases": {
+    "view-reentry": {
+      "before": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "firstFlight": {
+        "light": {
+          "phase": "active",
+          "mounted": true,
+          "y": 5.209488561540124,
+          "solidDraws": 1,
+          "paneDraws": 1,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60676.46024819058,
+        "z": -61908.76001815124,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "cockpit": {
+        "light": {
+          "phase": "held",
+          "mounted": false,
+          "y": null,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": null,
+          "exactSeatAvailable": false,
+          "authorityReady": false
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Cockpit",
+        "x": -60691.49474133031,
+        "z": -61908.65501815125,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "freshDispatch": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "after": {
+        "light": {
+          "phase": "active",
+          "mounted": true,
+          "y": 5.209488561540124,
+          "solidDraws": 1,
+          "paneDraws": 1,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60662.54027843745,
+        "z": -61908.85724037345,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    },
+    "synthetic": {
+      "before": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "after": {
+        "light": {
+          "phase": "held",
+          "mounted": false,
+          "y": null,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": null,
+          "exactSeatAvailable": false,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60705.41622299837,
+        "z": -61908.55779592904,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    },
+    "delayed": {
+      "before": {
+        "light": {
+          "phase": "waiting",
+          "mounted": false,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "authorityReady": false
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "after": {
+        "light": {
+          "phase": "held",
+          "mounted": false,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60728.2486338702,
+        "z": -61908.39835148461,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    },
+    "wind": {
+      "before": {
+        "light": null,
+        "mode": "dispatch",
+        "site": "northcape-wind-low",
+        "camera": "Chase",
+        "x": -61686.69622251189,
+        "z": -61636.40874601254,
+        "wind": null
+      },
+      "after": {
+        "light": null,
+        "mode": "flight",
+        "site": "northcape-wind-low",
+        "camera": "Chase",
+        "x": -61643.4687514965,
+        "z": -61588.884069000844,
+        "wind": {
+          "registered": 16,
+          "near": 14,
+          "cruise": 2
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    "foreignAtlas": {
+      "before": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "after": {
+        "light": {
+          "phase": "idle",
+          "mounted": false,
+          "y": null,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": null,
+          "exactSeatAvailable": false,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "cavendish",
+        "camera": "Chase",
+        "x": -17046.26795539135,
+        "z": 1459.0225211604743,
+        "wind": null
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    }
+  },
+  "sameRouteAtlasAndStockControls": {
+    "from-atlas": {
+      "before": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "requestsBeforeAction": [
+        "north-cape-light-preview-COhcXM48.js"
+      ],
+      "after": {
+        "light": {
+          "phase": "held",
+          "mounted": false,
+          "y": null,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": null,
+          "exactSeatAvailable": false,
+          "authorityReady": true
+        },
+        "mode": "flight",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60715.99691913285,
+        "z": -61908.48390704016,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    },
+    "stock-card": {
+      "before": {
+        "light": {
+          "phase": "held",
+          "mounted": false,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "authorityReady": false
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": null
+      },
+      "requestsBeforeAction": [],
+      "afterButton": {
+        "light": {
+          "phase": "ready",
+          "mounted": false,
+          "y": 5.209488561540124,
+          "solidDraws": 0,
+          "paneDraws": 0,
+          "minimumCover": 83.83196226951168,
+          "exactSeatAvailable": true,
+          "authorityReady": true
+        },
+        "mode": "dispatch",
+        "site": "northcape-light-low",
+        "camera": "Chase",
+        "x": -60641.941248259536,
+        "z": -61909.001129262324,
+        "wind": {
+          "registered": 16,
+          "near": 9,
+          "cruise": 7
+        }
+      },
+      "errors": [],
+      "requests": [
+        "north-cape-light-preview-COhcXM48.js"
+      ]
+    }
+  }
+}

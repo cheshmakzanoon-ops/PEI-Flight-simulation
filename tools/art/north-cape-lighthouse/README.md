@@ -27,7 +27,7 @@ The raster does not establish a shoreline, foundation, collision surface,
 or the current condition of the entire station.
 
 The baseline exterior and lantern glazing are available in the
-[explicit North Cape low-pass preview](../../../docs/qa/north-cape-lighthouse-preview.md).
+[Standard North Cape lighthouse low pass and explicit comparison](../../../docs/qa/north-cape-lighthouse-preview.md).
 The verified stock ground seats the model; its art bearing and foundation are
 not survey measurements. The two HRDEM study rasters and the dated alternate
 details are not loaded by the playable preview. This is not a navigational aid.
