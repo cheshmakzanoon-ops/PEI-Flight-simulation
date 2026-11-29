@@ -1,0 +1,80 @@
+{
+  "scope": "CPU stock vs exact existing optional complete foundation, not new contact, visual or aviation authorization. No change in sampled neutral aircraft pose. Bare Cover/Terrain, no assertion on every live renderer owner.",
+  "referenceSite": {
+    "lon": -62.64456070469641,
+    "lat": 46.167600687826074,
+    "heading": 204.74761485126,
+    "height": 56,
+    "id": "montague-civic-bays-scout",
+    "name": "Montague · former fire hall",
+    "region": "Kings County",
+    "note": "Virtual sightseeing only, not an aviation route."
+  },
+  "start": {
+    "x": 42636.96066000538,
+    "z": 36949.86778030008,
+    "y": 68.0830274577843,
+    "heading": 3.573520014759727,
+    "pitch": 0.042,
+    "bank": 0,
+    "gamma": 0,
+    "speed": 52,
+    "throttle": 0.56,
+    "engineOut": false,
+    "time": 0,
+    "vertical": 0,
+    "alpha": 0,
+    "stalled": false,
+    "status": "flying",
+    "notice": ""
+  },
+  "time": 14.99999999999995,
+  "pack": "1fc0731870b4695526d6f82d4ee98da83c7e49f73bfb477f6fc11174a8bdacea",
+  "groundMinimum": {
+    "stock": 40.73032547184577,
+    "optional": 40.73032547184577,
+    "sweptStock": 39.9927153686022,
+    "sweptOptional": 39.9927153686022
+  },
+  "groundDeltaRange": [
+    -0.5913769460884813,
+    0.27035548573440416
+  ],
+  "newWetCenterTicks": 0,
+  "windows": [
+    {
+      "lo": 319,
+      "hi": 327,
+      "samples": 14,
+      "aglMin": [
+        70.29195724187578,
+        70.29195724187578
+      ],
+      "aglMax": [
+        70.34576323672431,
+        70.34576323672431
+      ],
+      "groundDelta": [
+        0,
+        0
+      ]
+    },
+    {
+      "lo": 376,
+      "hi": 384,
+      "samples": 14,
+      "aglMin": [
+        68.08363784675987,
+        67.89569995586209
+      ],
+      "aglMax": [
+        68.6949139449692,
+        68.4641185506615
+      ],
+      "groundDelta": [
+        0.18793789089778556,
+        0.23079539430771323
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "scope": "Source-only old/preview direct Montague primary object emissions. No normal, tiles, optical pixels or alternate ground treatment. Existing other East/West coastal packs are far outside these same footprint inputs.",
+  "measuredGradeExtent": [
+    42270.401406977144,
+    37235.35393145624,
+    42488.00965102851,
+    37444.68324501875
+  ],
+  "cases": [
+    {
+      "actor": "montague-hall",
+      "tile": "q103301",
+      "ordinal": 232,
+      "groundSamples": 14,
+      "changedGroundSamples": 14,
+      "originalToPreviewGroundDeltaM": [
+        -0.013428416024757084,
+        0.31952195598664446
+      ],
+      "oldVertices": 1935,
+      "previewVertices": 1935,
+      "unchangedRowsAtSameOrdinal": 99,
+      "orderedF32EmitterSHA": [
+        "6512891f13e43f1e82c4e21e6e939e2e267dc1a0bb2584199080f54de1c8835e",
+        "fda80411415f9784aceff8bc208f6bfa5567a29555aa82c0fa2b08b56ffab0dc"
+      ],
+      "bounds": [
+        [
+          [
+            42439.35107687804,
+            42455.394458878036
+          ],
+          [
+            8.651062932746349,
+            16.34077242193438
+          ],
+          [
+            37400.48011224863,
+            37413.93060334863
+          ]
+        ],
+        [
+          [
+            42439.35107687804,
+            42455.394458878036
+          ],
+          [
+            8.637634516721592,
+            16.34077242193438
+          ],
+          [
+            37400.48011224863,
+            37413.93060334863
+          ]
+        ]
+      ],
+      "roles": {
+        "0": {
+          "old": 222,
+          "preview": 222,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0.2511066734123215
+          ]
+        },
+        "40": {
+          "old": 96,
+          "preview": 96,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            -0.013428416024757084,
+            0.31952195598664446
+          ]
+        },
+        "41": {
+          "old": 15,
+          "preview": 15,
+          "identicalF32Words": true,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        },
+        "42": {
+          "old": 42,
+          "preview": 42,
+          "identicalF32Words": true,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        },
+        "43": {
+          "old": 84,
+          "preview": 84,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        },
+        "44": {
+          "old": 666,
+          "preview": 666,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0.2511066734123215
+          ]
+        },
+        "45": {
+          "old": 90,
+          "preview": 90,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0.2511066734123215
+          ]
+        },
+        "46": {
+          "old": 720,
+          "preview": 720,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0.2511066734123215
+          ]
+        }
+      }
+    },
+    {
+      "actor": "montague-macdonald",
+      "tile": "q103301",
+      "ordinal": 350,
+      "groundSamples": 4,
+      "changedGroundSamples": 4,
+      "originalToPreviewGroundDeltaM": [
+        0.2569898150876426,
+        0.439732672294868
+      ],
+      "oldVertices": 3657,
+      "previewVertices": 3111,
+      "unchangedRowsAtSameOrdinal": 90,
+      "orderedF32EmitterSHA": [
+        "77bbd1a1344fa275442886a64de717f0dfb553d524a4f2f3d527d9820b3bce71",
+        "aaa7984b7a099a556d074076592189ae0620e4a67fc2c111b9b5ab2748a1cf6a"
+      ],
+      "bounds": [
+        [
+          [
+            42489.16999986672,
+            42505.44366962672
+          ],
+          [
+            11.96163095292144,
+            20.76459252
+          ],
+          [
+            37410.4846097828,
+            37423.3792955028
+          ]
+        ],
+        [
+          [
+            42489.16999986672,
+            42505.44366962672
+          ],
+          [
+            12.218620768009083,
+            20.76459252
+          ],
+          [
+            37410.4846097828,
+            37423.3792955028
+          ]
+        ]
+      ],
+      "roles": {
+        "50": {
+          "old": 423,
+          "preview": 333,
+          "identicalF32Words": false,
+          "sameOrderedXZ": false,
+          "sameXZdeltaY": null
+        },
+        "51": {
+          "old": 24,
+          "preview": 24,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0.2569898150876426,
+            0.439732672294868
+          ]
+        },
+        "52": {
+          "old": 54,
+          "preview": 54,
+          "identicalF32Words": true,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        },
+        "53": {
+          "old": 12,
+          "preview": 12,
+          "identicalF32Words": true,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        },
+        "54": {
+          "old": 2142,
+          "preview": 1956,
+          "identicalF32Words": false,
+          "sameOrderedXZ": false,
+          "sameXZdeltaY": null
+        },
+        "55": {
+          "old": 108,
+          "preview": 78,
+          "identicalF32Words": false,
+          "sameOrderedXZ": false,
+          "sameXZdeltaY": null
+        },
+        "56": {
+          "old": 882,
+          "preview": 642,
+          "identicalF32Words": false,
+          "sameOrderedXZ": false,
+          "sameXZdeltaY": null
+        },
+        "57": {
+          "old": 6,
+          "preview": 6,
+          "identicalF32Words": false,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0.439732672294868,
+            0.439732672294868
+          ]
+        },
+        "58": {
+          "old": 6,
+          "preview": 6,
+          "identicalF32Words": true,
+          "sameOrderedXZ": true,
+          "sameXZdeltaY": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}
