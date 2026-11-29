@@ -58,12 +58,13 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
  assert.equal(main.split(frame).length,2);
  assert.equal(main.split(start).length,2);
  assert.equal(main.split(boundary).length,2);
- const body=main.slice(main.indexOf(dispatch),main.indexOf(frame))+main.slice(main.indexOf(start),main.indexOf(boundary));
+ const body=main.slice(main.indexOf(dispatch),main.indexOf(frame))+
+  '\nbeforeWoodPaint=fixtureWoodPrepaint;\n'+main.slice(main.indexOf(start),main.indexOf(boundary));
  assert(body.length>0);
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
  const woodRoute='wood-islands-harbour';
  const paint=(cape,failAt,industrial=false,river=false,dune=false,lake=false,field=false,quay,west='ready',south='ready',roof=false,east=false)=>{
-  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':east?'east-light':field?'kings-sand-dunes':
+  const calls=[],error=new Error(failAt),route=cape==='wood-ready'||cape==='wood-cold'||cape==='wood-dry-ready'||cape==='wood-dry-refused'?woodRoute:cape==='rail-preview'?'spinnakers-low':cape==='east-rim-preview'?'east-light':cape==='basin-finish'?'basin-head-low':east?'east-light':field?'kings-sand-dunes':
    quay==='foreign'?'seacow-head-coast':quay||roof?SEAWARD_ROUTE:'northcape-wind-low';
   const light=cape==='light-preview',basin=cape==='basin-finish';
   const scope={scene:{},camera:{fov:53,zoom:1,position:{x:quay==='distant'?3000:5950,y:120,z:29811}},SITES:[{id:route}],
@@ -82,6 +83,20 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   const woodRuntime={},woodBounds={},transparentPeer={},aperture={};
   scope.WOOD_ISLANDS_HARBOUR_DEPARTURE={id:woodRoute};
   scope.woodSkyAddon=cape==='wood-ready'||cape==='wood-foreign'?{runtime:woodRuntime,bounds:woodBounds}:undefined;
+  // The extracted body omits query bootstrap and the physics half of the
+  // frame. Do not import the optional bundle here; supply the same absent,
+  // ready, and rejected output of the checked pre-paint custody decision.
+  scope.woodDryOption={allowed:false};
+  const dryChecked=cape==='wood-dry-ready'||cape==='wood-dry-refused';
+  scope.fixtureWoodPrepaint=dryChecked?()=>{
+   calls.push('check wood dry');return cape==='wood-dry-ready';
+  }:undefined;
+  scope.woodDry=dryChecked?{
+   usesMeasured:true,draw:submit=>{
+    assert.equal(cape,'wood-dry-ready');
+    calls.push('begin wood dry');try{return submit();}finally{calls.push('end wood dry');}
+   }
+  }:undefined;
   scope.vegetation={woodShadowDisjoint:(row,c,ap,bounds)=>{
    assert.equal(row,transparentPeer);assert.equal(c,scope.camera);assert.equal(ap,aperture);assert.equal(bounds,woodBounds);
    return true;
@@ -215,6 +230,11 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   assert.deepEqual(paint('wood-ready',failAt),[...lead,'begin rim','begin borden','begin wood',
    ...submit,'end wood','end borden','end rim',...tail]);
  }
+ for(const failAt of [undefined,'render'])
+  assert.deepEqual(paint('wood-dry-ready',failAt),[...lead,'begin rim','begin borden','check wood dry',
+   'begin wood dry',...submit,'end wood dry','end borden','end rim',...tail]);
+ assert.deepEqual(paint('wood-dry-refused',undefined),[...lead,'begin rim','begin borden','check wood dry',
+  'end borden','end rim',...tail]);
  assert.deepEqual(paint('rail-preview',undefined),[...lead,'begin rim','begin borden',
   'begin west2','begin south21','begin rail finish','render','end rail finish','end south21','end west2',
   'end borden','end rim',...tail]);
