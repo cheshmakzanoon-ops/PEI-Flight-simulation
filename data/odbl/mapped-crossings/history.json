@@ -1,0 +1,58 @@
+{
+  "source": "University of PEI GeoREACH, 2020 orthophoto; separate reference-only historic check after OSM and road roster froze",
+  "serviceItem": "https://www.arcgis.com/home/item.html?id=2e9d3e4ce0c548a19cba5327607a4754",
+  "tileService": "https://tiles.arcgis.com/tiles/fRRBCludvuolCm5B/arcgis/rest/services/Ortho_2020_3857/MapServer",
+  "sourceScope": "Independently visible pattern is limited to the five listed IDs. Remaining mapped patterns are not independently verified by this older source. No imagery or image-derived textures distributed, no as-built width/current condition/legal status asserted.",
+  "held": {
+    "1035142090": "Adjoins a visibly different historical transport/vegetated boundary.",
+    "1324923054": "Older divided arterial road surface/median disagrees with the single-road ground representation.",
+    "1535934646": "Mapped 2026 way resolves over open vegetation in the 2020 reference."
+  },
+  "fiveClearlyCorroborated": [
+    1461955023,
+    1569831191,
+    1569831177,
+    1569831178,
+    1569831179
+  ],
+  "kept2026Only": [
+    703439768,
+    703439770,
+    703439771,
+    742705184,
+    742705185,
+    742705187,
+    1222375514,
+    1225333095,
+    1452747397,
+    1485172941,
+    1537278199,
+    1537465726,
+    1561841076,
+    1569831176,
+    1569831183,
+    1569831186,
+    1569831188
+  ],
+  "tileSHA256": {
+    "(84621, 92848)": "5612dc1a7656f07c0ff632612f7072d30fee5ba11773c3c41be32d0f4de8ce96",
+    "(84622, 92848)": "93ec266af71f3d59a16a5709e9622dc400eac0259e26165e1ee811dbe5f07107",
+    "(84622, 92849)": "fe06c842247b7ea3338ce7a735966fbeca6482d71127d0cd00da5cbc2774bcd5",
+    "(84624, 92850)": "c827c3b3e5d675d37994654760b71f05fd64c8cf1f1b3e7d209611198814f4b3",
+    "(84625, 92850)": "9d973b3745f8392015044b10b507eb5c020cce311d4a509686dbe092362d3c3f",
+    "(84626, 92849)": "e4f10ef926b0fd4c416ecbec7c9ae61bb07918e5c4b4c4b3760880183cce2db3",
+    "(84626, 92850)": "3eb64e3a1ec027b8c984e4391280739fc0e48cdf14307544fe3ba391d8664a9d",
+    "(84942, 92887)": "8c093c09da9d96d2137b7904f6facd961e222d0576fde83da6945ecacde58b8a",
+    "(85108, 93003)": "f6eac5d1a4752cc4b81aadbb40c02f8e7a65fff21f9f0b1a8e1ca7f98e13f107",
+    "(85109, 93003)": "be74abe7d9ac5053f8a294cfaf741b7164b6bee172bcd55c637d33b9016550d2",
+    "(85109, 93005)": "bf61147597891e3f25801c1e57bc4df32c148f614b8fe07d9f3bcf848e0f4523",
+    "(85110, 93002)": "77d0a2e019b8c7cdfcf5b04591a817a871120015a02eafb03e6d31874554232b",
+    "(85110, 93003)": "e9487392065583559a4896134e5d0825af3074d7296cd722692438689550caf6",
+    "(85110, 93004)": "5f824b290b88d50daa145aed991b124a49f07f6e71e1f63a57f3e7cbb630bd59",
+    "(85110, 93005)": "df0b53d3c2b19809bea0452ea38badac9fbf8c3593b128f2322f65b40f63828c",
+    "(85110, 93007)": "7f71be33dc0ec913e74823ac1258e585f8dad0d30aef34d187edd6446834d379",
+    "(85111, 93002)": "1bd907e0f34c7aec3f33b8e1c8b99b1766bb82e28c7b31b2f8027ec8574153a3",
+    "(85111, 93003)": "345b12d27551a730083ebb51e5693835e6ac53b220b0ba619311901b320c039c",
+    "(85111, 93007)": "546e822106dde9241d850a6310a47b1e203b049c6d94ae988315eebc3fa7e78f"
+  }
+}

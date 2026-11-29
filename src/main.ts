@@ -1,3 +1,4 @@
+import{mappedCrossingsRequested}from'./render/mapped-crossings.ts';
 import {WRIGHTS_FRONT_SITE,wrightsFront} from './render/wrights-front-seat.ts';
 import {mountVictoriaGroup} from './render/victoria-canopy/mount.ts';
 import {VICTORIA_LIGHT_SITE,victoriaAtlas,victoriaMuseum,victoriaStandard} from './render/victoria-light/mount.ts';
@@ -1032,6 +1033,13 @@ async function run(){
   if(nearWharf)v.enableStandardWharf(nearWharf);
   return buildings=v;
  }).catch(e=>{warn('Building',e);});
+ if(mappedCrossingsRequested(new URLSearchParams(location.search))&&standardLandAtlasMatches(terrain,terrainSha,cover)){
+  void Promise.all([roadReady,buildingReady,mappedSidewalks,mappedParking]).then(async([r,b,s,p])=>{
+   const pins=CANOPY_FENCE.pins;
+   if(r&&s&&p&&r.sourceGeometrySha256===pins.road&&b?.sourceAtlasSha256===pins.buildings&&
+      SIDEWALKS.sha256===pins.sidewalk&&MAPPED_PARKING.sha256===pins.parking&&await verifyDecodedCover(cover)===pins.coverDecoded)r.enableMappedCrossings();
+  }).catch(()=>{});
+ }
  if(confederationTrail)void Promise.all([roadReady,buildingReady,mappedSidewalks,mappedParking]).then(([r,b,s,p])=>{
   confederationTrail.permit(s&&p&&confederationSceneryPins(r?.sourceGeometrySha256,b?.sourceAtlasSha256,SIDEWALKS.sha256,MAPPED_PARKING.sha256)?
    ()=>verifyDecodedCover(cover):undefined);

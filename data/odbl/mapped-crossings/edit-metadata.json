@@ -1,0 +1,282 @@
+{
+  "sourceSha256": "a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7",
+  "header": {
+    "replicationSequence": 4954,
+    "replicationTimestamp": "2026-11-01T21:21:36Z",
+    "replicationBase": "https://download.geofabrik.de/north-america/canada/prince-edward-island-updates"
+  },
+  "matchingLastEditSeconds": 17,
+  "retained": 22,
+  "excludedWays": [
+    1035142090,
+    1324923054,
+    1535934646
+  ],
+  "meaning": "A record's latest edit date is not its source survey, age, edit content, or current paint validation. Matching way/node sources are not independent evidence.",
+  "edits": [
+    {
+      "way": 703439768,
+      "node": 6606071472,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      }
+    },
+    {
+      "way": 703439770,
+      "node": 6606078309,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      }
+    },
+    {
+      "way": 703439771,
+      "node": 6606078310,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-07T20:12:17Z"
+      }
+    },
+    {
+      "way": 742705184,
+      "node": 6952675690,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-05T12:35:33Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-07-06T14:38:32Z"
+      }
+    },
+    {
+      "way": 742705185,
+      "node": 6952675693,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-05T12:35:33Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-07-06T14:38:32Z"
+      }
+    },
+    {
+      "way": 742705187,
+      "node": 6952675697,
+      "wayMetadata": {
+        "version": 3,
+        "lastEdit": "2026-07-05T12:35:33Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-07-06T14:38:32Z"
+      }
+    },
+    {
+      "way": 1222375514,
+      "node": 11336967495,
+      "wayMetadata": {
+        "version": 3,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2025-12-27T00:45:20Z"
+      }
+    },
+    {
+      "way": 1225333095,
+      "node": 11363257084,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1452747397,
+      "node": 11363257082,
+      "wayMetadata": {
+        "version": 3,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1461955023,
+      "node": 11336937459,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2025-12-27T00:45:20Z"
+      }
+    },
+    {
+      "way": 1485172941,
+      "node": 1755299558,
+      "wayMetadata": {
+        "version": 2,
+        "lastEdit": "2026-06-30T22:11:18Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-06-30T22:11:18Z"
+      }
+    },
+    {
+      "way": 1537278199,
+      "node": 6606071479,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-07-10T18:25:54Z"
+      },
+      "nodeMetadata": {
+        "version": 2,
+        "lastEdit": "2026-07-10T18:25:54Z"
+      }
+    },
+    {
+      "way": 1537465726,
+      "node": 14004583788,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-07-11T13:02:55Z"
+      },
+      "nodeMetadata": {
+        "version": 1,
+        "lastEdit": "2026-07-11T13:02:55Z"
+      }
+    },
+    {
+      "way": 1561841076,
+      "node": 14210605703,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-09-24T00:53:00Z"
+      },
+      "nodeMetadata": {
+        "version": 1,
+        "lastEdit": "2026-09-24T00:53:00Z"
+      }
+    },
+    {
+      "way": 1569831176,
+      "node": 11514140314,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831177,
+      "node": 11375670737,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831178,
+      "node": 11514140312,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831179,
+      "node": 11363257135,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831183,
+      "node": 11514140320,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831186,
+      "node": 11363257080,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 3,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831188,
+      "node": 11363236844,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    },
+    {
+      "way": 1569831191,
+      "node": 11336968189,
+      "wayMetadata": {
+        "version": 1,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      },
+      "nodeMetadata": {
+        "version": 4,
+        "lastEdit": "2026-10-19T19:27:19Z"
+      }
+    }
+  ]
+}

@@ -53,7 +53,7 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | **Paul’s Bluff · Wrights Front Range** | Start offshore and look right for the [small timber tower and its ground shadow](docs/qa/wrights-front-bluff.md). This is a separate site from the museum. |
 | **Wood Islands · harbour pass** | Start above the strait, northwest toward the harbour. Use standard ground or enable [Wood Islands dry terrain](docs/qa/wood-islands-dry-flight.md) in Dispatch. The option changes local ground contact. |
 | **Tignish · neighbourhood pass** | See a [LiDAR-fitted roof](docs/qa/tignish-neighbour-roof.md) north of the church. |
-| **Charlottetown · northern rooftops** | See the [measured roofline](docs/qa/charlottetown-north-roof.md) above the existing fitted façade. |
+| **Charlottetown · northern rooftops** | See the [measured roofline](docs/qa/charlottetown-north-roof.md) above the existing fitted façade. Low passes here and in Summerside also reveal [mapped pedestrian-crossing paint](docs/qa/mapped-crossings.md). |
 | **Eastern Kings · turbine skyline** | Approach the eastern end of the island from the sea. Standard includes [both generations of the Eastern Kings turbines](docs/qa/east-point-phase-ii.md). |
 | **New Glasgow · field-edge pass** | Start 42 metres above the terrain and fly southwest across mapped farm hedges. See the [route guide](docs/qa/new-glasgow-field-edge.md). |
 | **New Glasgow · River Clyde pass** | Cross the river with the Mill site on your right. Use the [River Clyde route guide](docs/qa/new-glasgow-river-clyde.md). |

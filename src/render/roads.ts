@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {crossingBatch,crossingMaterial} from './mapped-crossings.ts';
 import {buildBaywalkRoad,type BaywalkRoad,type RoadPoint} from './baywalk-road.ts';
 import {BAYWALK_ROAD_SHA,BAYWALK_ROAD_ORDINAL,BAYWALK_ROAD_FLAGS} from '../sim/baywalk-native.ts';
 import {unpackGzip} from '../sim/compression.ts';
@@ -114,6 +115,19 @@ export class Roads {
    return this.cape?.intersects(t.x-half,t.z-half,t.x+half,t.z+half)?this.capeMaterial!:this.material;
   }
   private readonly visible = new Map<string, THREE.Mesh>();
+  private crossingsEnabled=false;
+  private readonly crossingMats=new Map<string,THREE.MeshStandardMaterial>();
+  enableMappedCrossings(){
+   if(this.crossingsEnabled||this.seat||this.nearPatches||this.sourceGeometrySha256!=='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1')return;
+   this.crossingsEnabled=true;
+   for(const [key,mesh] of this.visible){const tile=this.tiles.get(key);if(tile)this.applyCrossings(tile,key,mesh);}
+  }
+  private applyCrossings(tile:Tile,key:string,mesh:THREE.Mesh){
+   if(!this.crossingsEnabled||mesh.parent!==this.root||mesh.material!==this.tileMaterial(tile)||!mesh.visible||mesh.position.x!==tile.x||mesh.position.y!==0||mesh.position.z!==tile.z||mesh.quaternion.x!==0||mesh.quaternion.y!==0||mesh.quaternion.z!==0||mesh.quaternion.w!==1||mesh.scale.x!==1||mesh.scale.y!==1||mesh.scale.z!==1)return;
+   const base=this.tileMaterial(tile),batch=crossingBatch(mesh.geometry,key,base,this.sourceGeometrySha256);if(!batch)return;
+   const mat=this.crossingMats.get(key)??crossingMaterial(base,batch);if(!mat)return;
+   this.crossingMats.set(key,mat);mesh.geometry.setAttribute('crossingSlot',new THREE.BufferAttribute(batch.slots,1));mesh.material=mat;
+  }
   private readonly bordenVisible=new WeakSet<THREE.Mesh>();
   private readonly madeVariants=new Map<string,Map<string,THREE.BufferGeometry>>();
   private readonly previewBridge?:THREE.Group;
@@ -392,7 +406,7 @@ export class Roads {
       if(current&&current.userData.inlandMode===mode)continue;
       if(!this.nearPatches&&!this.seat){
         const mesh=this.mesh(t);mesh.userData.inlandMode='';
-        this.root.add(mesh);this.visible.set(key,mesh);this.bordenVisible.add(mesh);continue;
+        this.root.add(mesh);this.visible.set(key,mesh);this.bordenVisible.add(mesh);if(this.crossingsEnabled)this.applyCrossings(t,key,mesh);continue;
       }
       // Keep both possible meshes for these few local tiles while visible;
       // when the tile streams out both cached buffers are freed.
