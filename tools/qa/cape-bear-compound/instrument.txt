@@ -1,0 +1,201 @@
+if(Reflect.get(window,'__capeCohortQA')===true){
+ let assets:any;
+ const root='./assets/';
+ void Promise.all([fetch(root+'cape-compound.json').then(async r=>{const raw=await r.arrayBuffer();const pin=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),v=>v.toString(16).padStart(2,'0')).join('');if(pin!=='4dc618b67ecc9a97ed1fdca8d946937b8ae8bf86cfd0da76f54a47850fb49bd4')throw Error('Cape capsule changed');return JSON.parse(new TextDecoder().decode(raw));}),...['cape-grade.bin.gz','cape-shadow-packed.bin.gz','cape-seal.bin.gz'].map(key=>
+  fetch(root+key).then(r=>new Response(r.body!.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()))])
+ .then(async([j,grade,shade,seal])=>{
+  const hex=(b:ArrayBuffer)=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('');
+  if(grade.byteLength!==12675||shade.byteLength!==j.packedVertices*7*4+j.triangleCount*3*2||
+   hex(await crypto.subtle.digest('SHA-256',grade))!=='0e8204fc1d4708a5e647702bd43dbdceafeea287a11dab576d43002370a70c1b'||
+   hex(await crypto.subtle.digest('SHA-256',shade))!==j.packedSHA256||
+   hex(await crypto.subtle.digest('SHA-256',seal))!=='9d32a3554a6d6e1920ea5283e748f57315086d95458d3e6c5ee41e2bb0049dd8')throw Error('Cape input changed');
+  assets={j,grade,shade,seal:JSON.parse(new TextDecoder().decode(seal))};
+ }).catch(e=>{Reflect.set(window,'__capeCohortError',String(e));console.error(e);});
+ function asBytes(a:ArrayBufferView){return new Uint8Array(a.buffer,a.byteOffset,a.byteLength).slice();}
+ const snapshot=()=>({ready:!!assets&&!!Reflect.get(world,'byId').get('25-20')?.fine&&!!Reflect.get(buildings??{},'meshes')?.get('q1100')?.visible,mode:ui.mode,
+  site:SITES[activeSite]?.id,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,alive:f.status,revision:vegetation.stockCanopyRevision});
+ (window as any).__capeCohortState=snapshot;
+ (window as any).__capeCohortNext=()=>new Promise((resolve,reject)=>{
+  const normal=renderer.render;
+  renderer.render=function(s,c){
+   const result=normal.call(this,s,c);
+   if(s===scene&&c===camera){
+    renderer.render=normal;
+    const before=renderer.domElement.toDataURL('image/png');
+    const cell=Reflect.get(world,'byId').get('25-20');
+    const actual=cell?.fine as THREE.Mesh<THREE.BufferGeometry,THREE.Material>;
+    const stock=actual?.geometry,o=vegetation.stockBordenCanopyOwners(),shade=o?.shadow;
+    const g=shade?.geometry,m=shade?.material;
+    const submit=renderer.renderBufferDirect,extra:THREE.Material[]=[];
+    let newGrade:THREE.BufferGeometry|undefined,tagged:THREE.InstancedBufferGeometry|undefined,baked:THREE.BufferGeometry|undefined;
+    const originalCrown=o?.crown,crownStock=originalCrown?.geometry;
+    const building=Reflect.get(buildings??{},'meshes')?.get('q1100') as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+    const stockBuilding=building?.geometry;
+    let movedCrown:THREE.InstancedBufferGeometry|undefined,withoutOwner:THREE.BufferGeometry|undefined;
+    let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined;
+    let wet:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+    try{
+     const A=assets;
+     if(!A||!actual||!stock||!shade||!g||!m||cell.seams!=='112:56,112,112,56'||
+        cell.lod!==112||cell.coarse.visible||cell.relief||!actual.visible||!shade.visible||
+        g!==o?.crown.geometry||!g.index||!m.transparent||m.depthWrite||renderer.getRenderTarget()!==null)throw Error('owner unavailable');
+     const {j}=A,origin=building?.position.toArray();
+     const towerProfile=j.towerProfiles.find((q:{origin:number[]})=>origin?.every((v,i)=>v===q.origin[i]));
+     if(!towerProfile||!building?.visible||!stockBuilding||stockBuilding.index||stockBuilding.groups.length||
+        stockBuilding.getAttribute('position').count!==towerProfile.count||!originalCrown?.visible||crownStock!==g)
+       throw Error('No exact original Cape Bear building and crown profile');
+     const pins:Array<[string,Uint8Array<ArrayBuffer>,string]>=[];
+     const textBytes=(str:string)=>new TextEncoder().encode(str);
+     pins.push(['native shade vertex',textBytes(m.vertexShader),j.shadeVertex],
+      ['native shade fragment',textBytes(m.fragmentShader),j.shadeFragment],
+      ['native crown vertex',textBytes(originalCrown.material.vertexShader),'7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176'],
+      ['native crown fragment',textBytes(originalCrown.material.fragmentShader),'0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8']);
+     for(const [geo,expected]of [[stock,j.groundStock]]as const){
+      pins.push(['stock terrain index',asBytes(geo.index!.array),expected.index]);
+      for(const [k,h]of Object.entries(expected.attributes))pins.push(['stock terrain '+k,asBytes(geo.getAttribute(k).array),h as string]);
+     }
+     const offsets=new Int16Array(A.grade,0,65*65),renderWeights=new Uint8Array(A.grade,65*65*2);
+     const land=new QACapeGrid(terrain,{spec:{id:'cape-visual-only-verification',tileX:25,tileZ:20,firstX:37,firstZ:86,cellsX:4,cellsZ:4,sub:16,sha256:'0e8204fc1d4708a5e647702bd43dbdceafeea287a11dab576d43002370a70c1b',relativeToParent:true,sparseRelative:true},samples:offsets,renderWeights},
+      (x:number,z:number)=>terrain.atlasElevation(x,z));
+     const proposed=Reflect.get(world,'patch').call(world,cell.x0,cell.z0,cell.w,cell.d,112,{grid:land});
+     const q=Reflect.get(world,'rebuildPreviewRim').call(world,cell,proposed);
+     if(q!==cell.seams||!proposed.position.equals(actual.position)||proposed.geometry.index.count!==28626*3)throw Error('alternate scene');
+     const proposedGeometry:THREE.BufferGeometry=proposed.geometry;newGrade=proposedGeometry;
+     pins.push(['new terrain index',asBytes(proposedGeometry.index!.array),j.groundAmended.index]);
+     for(const [k,h]of Object.entries(j.groundAmended.attributes))pins.push(['new terrain '+k,asBytes(proposedGeometry.getAttribute(k).array),h as string]);
+     withoutOwner=stockBuilding.clone();
+     const {first,last,count}=towerProfile;
+     const fields=Object.entries(stockBuilding.attributes);
+     if(fields.length!==6)throw Error('unexpected building role stream');
+     for(const [key,raw]of fields){
+      const a=raw as THREE.BufferAttribute,N=a.itemSize,d=a.array,names=towerProfile.pins[key];
+      const facade=key==='facadeStyle';
+      if(!(facade?d instanceof Uint8Array:d instanceof Float32Array)||a.count!==count||!names||
+       N!==({position:3,normal:3,uv:2,color:3,topFlag:1,facadeStyle:1} as Record<string,number>)[key]||a.normalized)
+       throw Error('wrong building stream '+key);
+      pins.push([key+' full',asBytes(d),names.stock],[key+' owner',asBytes(d.subarray(first*N,last*N)),names.owner]);
+      const data=facade?new Uint8Array((count-(last-first))*N):new Float32Array((count-(last-first))*N);
+      data.set(d.subarray(0,first*N));data.set(d.subarray(last*N),first*N);
+      withoutOwner.setAttribute(key,new THREE.BufferAttribute(data,N,false));
+     }
+     // The existing AEB footprint initializes the display angle only. It is not evidence for historic window-side yaw.
+     tower=QACapeTower();groundSeal=QACapeSeal(tower.mesh.geometry,A.seal);
+     tower.mesh.position.fromArray(j.towerSeat.xyz);
+     const [la,lb]=j.towerSeat.edge;
+     const ta=qaCapeProject(la[0],la[1]),tb=qaCapeProject(lb[0],lb[1]);
+     tower.mesh.rotation.y=Math.atan2(ta.z-tb.z,tb.x-ta.x);
+     tower.mesh.name='Private Cape Bear reconstruction';
+     const flag=new Float32Array(g.instanceCount);
+     const src=g.getAttribute('stem'),shape=g.getAttribute('shape'),hedge=g.getAttribute('hedgeGround');
+     const expected=new Map(j.owners.map((v:number[])=>[v[0]+':'+v[1],v]));
+     const wanted=new Set(j.wanted.map((v:number[])=>v.join(':')));
+     const allowed=new Set<string>(),rootY=new Map<string,number>(j.rootSeats.map((v:number[])=>[v[0]+':'+v[1],v[2]]));
+     const stem=src.array.slice() as Float32Array;let live=0,seated=0;
+     const [X,Z,U,V]=j.region,margin=.004;
+     for(let k=0;k<g.instanceCount;k++){
+      const x=src.getX(k),z=src.getZ(k),H=shape.getX(k),W=shape.getY(k),key=x+':'+z,known=expected.get(key);
+      if(![x,z,H,W].every(Number.isFinite)||H<0||W<0)throw Error('invalid instance');
+      const hx=x+.43*H,hz=z+.21*H,rx=.71*W,rz=.595*W;
+      const overlap=x>=X-margin&&x<=U+margin&&z>=Z-margin&&z<=V+margin||
+        hx+rx>=X-margin&&hx-rx<=U+margin&&hz+rz>=Z-margin&&hz-rz<=V+margin;
+      if(!known){if(overlap)throw Error('unknown local owner '+key);continue;}
+      if(!overlap||allowed.has(key))throw Error('out-of-bounds or duplicate local owner');allowed.add(key);
+      if(rootY.has(key)){stem[3*k+1]=rootY.get(key)!;seated++;}
+      const exact=[x,z,src.getY(k),shape.getX(k),shape.getY(k),shape.getZ(k),shape.getW(k),hedge.getX(k),hedge.getY(k),hedge.getZ(k),hedge.getW(k)];
+      if(!exact.every((n,i)=>n===(known as number[])[i]))throw Error('different local roles');
+      if(wanted.has(key)){flag[k]=1;live++;}
+     }
+     if(allowed.size!==245||live!==113||seated!==82)throw Error('incomplete local role roster');
+     movedCrown=g.clone();movedCrown.setAttribute('stem',new THREE.InstancedBufferAttribute(stem,3));movedCrown.instanceCount=g.instanceCount;
+     tagged=g.clone();
+     tagged.setAttribute('qaOwnerCut',new THREE.InstancedBufferAttribute(flag,1));
+     tagged.instanceCount=g.instanceCount;
+     function temp(v:string,f:string){
+      const a=m!.clone();a.uniforms=m!.uniforms;a.vertexShader=v;a.fragmentShader=f;extra.push(a);return a;
+     }
+     const oldMain='void main(){';
+     const overlay=' gl_FragColor=vec4(.015,.021,.012,ramp*(.10+.18*mask));';
+     if(m.vertexShader.split(oldMain).length!==2||m.fragmentShader.split(overlay).length!==2||m.fragmentShader.split(oldMain).length!==2)throw Error('unknown original shade');
+     const taggedV=m.vertexShader.replace(oldMain,'attribute float qaOwnerCut;varying float qaCapeOwner;'+oldMain+'qaCapeOwner=qaOwnerCut;');
+     const omitV=taggedV.replace('qaCapeOwner=qaOwnerCut;','qaCapeOwner=qaOwnerCut;if(qaCapeOwner>.5){gl_Position=vec4(2.,2.,2.,1.);vUV=uv;param=vec3(0.);return;}');
+     function sign(v:string,owner:boolean){
+      const f=owner?m!.fragmentShader.replace(oldMain,'varying float qaCapeOwner;'+oldMain):m!.fragmentShader;
+      return !v?f:f.replace(overlay,overlay+'\n'+(owner?'if(qaCapeOwner>.5)':'')+'gl_FragColor.rgb=vec3('+v+');');
+     }
+     const discard=temp(omitV,m.fragmentShader),materials=[temp(taggedV,sign('1.,0.,1.',true)),temp(taggedV,sign('0.,1.,0.',true))];
+     const f32=new Float32Array(A.shade,0,j.packedVertices*7),positions=new Float32Array(j.packedVertices*3),uv=new Float32Array(j.packedVertices*2),shapeParam=new Float32Array(j.packedVertices*2);
+     for(let i=0;i<f32.length/7;i++){
+      positions.set(f32.subarray(i*7,i*7+3),i*3);
+      uv.set(f32.subarray(i*7+3,i*7+5),i*2);
+      shapeParam.set(f32.subarray(i*7+5,i*7+7),i*2);
+     }
+     baked=new THREE.BufferGeometry();baked.setIndex(new THREE.BufferAttribute(new Uint16Array(A.shade,j.packedVertices*7*4,j.triangleCount*3),1));baked.setAttribute('position',new THREE.BufferAttribute(positions,3));
+     baked.setAttribute('uv',new THREE.BufferAttribute(uv,2));baked.setAttribute('capeShape',new THREE.BufferAttribute(shapeParam,2));
+     const directV=`
+     varying vec2 vUV;varying vec3 param;attribute vec2 capeShape;
+     #include <common>
+     #include <logdepthbuf_pars_vertex>
+     void main(){gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);vUV=uv;param=vec3(capeShape.x,0.,capeShape.y);
+     #include <logdepthbuf_vertex>
+     }`;
+     const actualV=temp(directV,m.fragmentShader),colorA=temp(directV,sign('1.,0.,1.',false)),colorB=temp(directV,sign('0.,1.,0.',false));
+     wet=new THREE.Mesh(baked,actualV);wet.frustumCulled=false;
+     // Isolated prep renders no intended color or depth, but gives Three's real
+     // WebGLObjects stage the candidate attributes before any direct replay.
+     wet.name='private QA Cape raised shadow';actualV.colorWrite=false;scene.add(wet);
+     try{normal.call(this,scene,camera);}finally{scene.remove(wet);actualV.colorWrite=true;}
+     const records:any={};
+     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'='')=>{
+      actual.geometry=terrainChanged?newGrade!:stock!;shade.geometry=originalMat===m?g:tagged!;shade.material=originalMat;
+      originalCrown.geometry=crown?movedCrown!:crownStock;
+      building.geometry=model?withoutOwner!:stockBuilding;
+      if(model==='with'||model==='sealed'){
+       tower!.mesh.geometry=model==='sealed'?groundSeal!:tower!.correctedGeometry;
+       scene.add(tower!.mesh);
+      }
+      const order:string[]=[];let count=0;
+      renderer.renderBufferDirect=function(...a){
+       order.push(a[4]===tower?.mesh?("tower:"+a[5]?.materialIndex):a[4].uuid);
+       const out=submit.apply(this,a);
+       if(newMat&&a[4]===shade){
+        wet!.material=newMat;
+        wet!.modelViewMatrix.multiplyMatrices(camera.matrixWorldInverse,wet!.matrixWorld);
+        wet!.normalMatrix.getNormalMatrix(wet!.modelViewMatrix);
+        submit.call(renderer,camera,scene,baked!,newMat,wet!,a[5]);count++;
+       }
+       return out;
+      };
+      try{normal.call(this,scene,camera);records[k]={png:renderer.domElement.toDataURL('image/png'),order,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,count};}
+      finally{renderer.renderBufferDirect=submit;if(tower!.mesh.parent===scene)scene.remove(tower!.mesh);}
+     };
+     replay('gradeOld',true,m);
+     replay('gradeNew',true,discard,actualV);
+     replay('roots',true,discard,actualV,true);
+     replay('without',true,discard,actualV,true,'without');
+     replay('compound',true,discard,actualV,true,'with');
+     replay('sealed',true,discard,actualV,true,'sealed');
+     replay('restore',false,m);
+     const gl=renderer.getContext(),glError=gl.getError();
+     if(glError!==gl.NO_ERROR||gl.isContextLost())throw Error('the full native frame did not pass WebGL '+glError);
+     const ready={before,glError,pose:snapshot(),records,live,seated,profile:origin,
+      packedVertices:baked.getAttribute('position').count,candidateTriangles:baked.index!.count/3};
+     void Promise.all(pins.map(async([k,b,e])=>{
+      const d=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+      return {key:k,actual:d,expected:e,exact:d===e};
+     })).then(pins=>resolve({...ready,pins,pinExact:pins.every(p=>p.exact)}),reject);
+    }catch(e){reject(e);}
+    finally{
+     renderer.renderBufferDirect=submit;if(actual&&stock)actual.geometry=stock;
+     if(shade&&g&&m){shade.geometry=g;shade.material=m;}
+     if(wet?.parent===scene)scene.remove(wet);
+     if(originalCrown&&crownStock)originalCrown.geometry=crownStock;
+     if(building&&stockBuilding)building.geometry=stockBuilding;
+     if(tower?.mesh.parent===scene)scene.remove(tower.mesh);
+     tower?.dispose();groundSeal?.dispose();movedCrown?.dispose();withoutOwner?.dispose();
+     newGrade?.dispose();tagged?.dispose();baked?.dispose();for(const x of extra)x.dispose();
+    }
+   }
+   return result;
+  };
+ });
+}

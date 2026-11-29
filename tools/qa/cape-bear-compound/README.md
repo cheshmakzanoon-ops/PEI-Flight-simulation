@@ -1,0 +1,24 @@
+# Cape Bear: compound render qualification
+
+This is a developer-only replay of the relocated museum lighthouse. It is **not** a new departure, stock scenery change, aircraft contact change, or model of the separate operating light. The replay builds a private copy of the simulator. It follows the [stock sightline](../cape-bear-sightline/README.md) using an ordinary Standard Chase flight and temporarily compares the available art and terrain on the same frame.
+
+## What the test checks
+
+- **Source ownership.** A sealed capsule checks the exact index and vertex data of both terrain surfaces, all six full stock building streams and their 42-vertex subject range, and the original canopy and shadow shaders. One independently reproduced JavaScript projection variant changes the building's X origin by two representable position steps and only the *full* UV digest; the subject UV and all five other streams stay exact. The exact transform selects the matching profile, rather than weakening the digest checks.
+- **Ground and woodland.** The detached [dated 2020 elevation study](../../art/cape-bear-study/README.md) supplies the local terrain. The replay allows exactly 245 unchanged original woodland owner tuples, moves the stems of 82 (not any shade inputs), and resubmits only the 113 original intersecting shade roles. Its 9,136-vertex, U16-indexed replacement preserves every corner attribute and the 12,503 triangle sequence of the unindexed study. This concerns the original generated tree layer, not a literal tree survey or opt-in woodland volumes.
+- **Tower and lower strip.** The reconstructed exterior is original Three.js geometry; no source pixels are used. The recorded footprint supports location, not compass orientation. A small neutral strip follows the proposed surface with no wider footprint. It retains 2,820 old triangles; four underside triangles are exchanged for 40, with the original eight material groups. This is an inferred model-to-ground seal, **not** a surveyed foundation or claim about hidden contemporary features.
+- **Rendered comparison.** In the [recorded private replay](recorded-native.json), two real Chase samples 52.31 m apart show **320 and 1,111** tower pixels differing by more than 5 RGB levels against the same frame without the tower. Alpha and immediate restoration are exact, with no WebGL errors. The early view mainly shows the red lantern. Both views obscure the bottom of the tower and do not independently qualify the visible seal. The work adds 9 draws and 18,887 submitted triangles in these test frames, not an FPS result.
+
+The same-frame test does not independently certify foreground canopy or water coverage, ordering across different streaming cohorts, present building dimensions, the lower courses' appearance, or live contact. It does not switch the simulator's collision surface. Those are separate gates before any scenery installation.
+
+## Reproduce
+
+With Node and `npm ci` already complete, plus Python Playwright, Pillow, NumPy, and a WebGL2 Chromium executable, run from the repository:
+
+```sh
+WORK=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$WORK"
+PEI_CHROME=/path/to/chromium python "$WORK/qa/capture.py" "$WORK" 4729
+```
+
+It uses loopback, never requests external imagery, and writes reports and frames to `$WORK/evidence`. The recorded run used PEI Flight Sim commit `f74b1af`. Later changes to the protected owners may require a new reference rather than automatically passing.

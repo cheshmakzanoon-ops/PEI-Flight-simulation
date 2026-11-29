@@ -1,0 +1,75 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {makeCapeBearLanternV2} from '../tools/art/cape-bear-study/cape-bear-lantern-v2.ts';
+import {capeGroundSeal} from '../tools/qa/cape-bear-compound/ground-seal.ts';
+
+const load=(name:string)=>readFileSync(new URL('../tools/qa/cape-bear-compound/'+name,import.meta.url));
+const sha=(b:Buffer)=>createHash('sha256').update(b).digest('hex');
+const bins=load('cape-compound.json'),capsule=JSON.parse(bins.toString());
+
+test('detached Cape compound keeps exact two source profiles and one subject',()=>{
+ assert.equal(sha(bins),'4dc618b67ecc9a97ed1fdca8d946937b8ae8bf86cfd0da76f54a47850fb49bd4');
+ const [a,b]=capsule.towerProfiles;
+ assert.deepEqual([a.origin,b.origin],[[52945.04119782912,0,56726.501489361995],[52945.04119782914,0,56726.501489361995]]);
+ for(const k of ['tile','ordinal','first','last','count'])assert.equal(a[k],b[k]);
+ assert.equal(a.tile,'q1100');assert.equal(a.ordinal,447);assert.equal(a.first,25827);
+ assert.equal(a.last,25869);assert.equal(a.count,29889);
+ assert.deepEqual(Object.keys(a.pins).sort(),['color','facadeStyle','normal','position','topFlag','uv']);
+ for(const key of Object.keys(a.pins)){
+  assert.equal(a.pins[key].owner,b.pins[key].owner);
+  if(key==='uv')assert.notEqual(a.pins[key].stock,b.pins[key].stock);
+  else assert.equal(a.pins[key].stock,b.pins[key].stock);
+ }
+ const key=(p:number[])=>p[0]+':'+p[1];
+ const sets=['owners','wanted','rootSeats'].map(k=>new Set<string>(capsule[k].map(key)));
+ const [whole,shade,tree]=sets;
+ assert.deepEqual(sets.map(s=>s.size),[245,113,82]);
+ assert.ok([...shade].every(v=>whole.has(v)));
+ assert.ok([...tree].every(v=>shade.has(v)));
+});
+
+test('detached Cape shade stream uses bounded U16 indices and finite exact record words',()=>{
+ const p=gunzipSync(load('cape-shadow-packed.bin.gz')),N=capsule.packedVertices,D=capsule.triangleCount;
+ assert.equal(sha(p),capsule.packedSHA256);
+ assert.equal(N,9136);assert.equal(D,12503);assert.equal(p.length,N*28+3*D*2);
+ for(let i=0;i<N*7;i++)assert.ok(Number.isFinite(p.readFloatLE(i*4)),'nonfinite packed attribute');
+ const seen=new Set<number>();
+ for(let i=N*28;i<p.length;i+=2){
+  const index=p.readUInt16LE(i);assert.ok(index<N,'index escapes known vertex range');
+  seen.add(index);
+ }
+ assert.equal(seen.size,N);
+});
+
+test('detached Cape mount deletes only four hidden cap triangles, leaving every other authored word',()=>{
+ const input=gunzipSync(load('cape-seal.bin.gz'));
+ assert.equal(sha(input),'9d32a3554a6d6e1920ea5283e748f57315086d95458d3e6c5ee41e2bb0049dd8');
+ const scope=JSON.parse(input.toString()),model=makeCapeBearLanternV2();
+ const stock=model.correctedGeometry,clone=capeGroundSeal(stock,scope);
+ try{
+  assert.throws(()=>capeGroundSeal(stock,{...scope,sides:scope.sides.slice(1)}));
+  const flipped=structuredClone(scope);flipped.sides[0].reverse();
+  assert.throws(()=>capeGroundSeal(stock,flipped));
+  assert.deepEqual(clone.boundingBox!.max,stock.boundingBox!.max);
+  assert.equal(clone.boundingBox!.min.y,-.19728130102157593);
+  assert.equal(clone.groups.length,8);
+  const channels=['position','uv','normal'];
+  for(const [i,g]of stock.groups.entries()){
+   const a=clone.groups[i];assert.equal(a.materialIndex,g.materialIndex);
+   assert.equal(a.count,g.count+(i===2?108:0));
+   for(const key of channels){
+    const old=stock.getAttribute(key),next=clone.getAttribute(key),dim=old.itemSize;
+    const omitted=i===2?12:0;
+    const inherited=old.array.subarray(dim*(g.start+omitted),dim*(g.start+g.count));
+    const retained=next.array.subarray(dim*a.start,dim*(a.start+g.count-omitted));
+    assert.deepEqual(retained,inherited);
+   }
+  }
+  assert.equal(stock.getAttribute('position').count,2824*3);
+  assert.equal(clone.getAttribute('position').count,2860*3);
+  assert.equal(model.mesh.geometry,stock);
+ }finally{clone.dispose();model.dispose();}
+});

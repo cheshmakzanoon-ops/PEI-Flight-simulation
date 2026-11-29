@@ -1,0 +1,541 @@
+{
+  "scope": "Detached visual validation only. Stock flight, controls and terrain contact remain unchanged; not gameplay scenery.",
+  "errors": [],
+  "outsideRequests": [],
+  "captures": [
+    {
+      "glError": 0,
+      "pose": {
+        "ready": true,
+        "mode": "flight",
+        "site": "cape-bear-museum-low",
+        "view": "Chase",
+        "x": 57062.52390156939,
+        "y": 42.210204680282,
+        "z": 55079.767365275846,
+        "t": 1.077777777777776,
+        "alive": "flying",
+        "revision": 4
+      },
+      "records": {
+        "gradeOld": {
+          "order": "658a0b35d0e7ec29fa1b518351ab47d02a55dc2a9c79fbb0e7e8dc43ba1a5482",
+          "calls": 136,
+          "triangles": 255345,
+          "count": 0,
+          "png": "eb7c1141c131f733298c354830b3bd200eb625895d1bb53f08b6df70c4c69946",
+          "rgba": "ad752ee3c2508c24986a064d5bfa6c74c43151b45bb493eeb5b3bc3d9f1312a6"
+        },
+        "gradeNew": {
+          "order": "658a0b35d0e7ec29fa1b518351ab47d02a55dc2a9c79fbb0e7e8dc43ba1a5482",
+          "calls": 137,
+          "triangles": 267848,
+          "count": 1,
+          "png": "dbbc92ebbe81edd0a1e4dc8609604337f712682dd92164d2bed270da2adc2a5a",
+          "rgba": "767485d811c0d37add04d7896f139c64a115366106f86f487847be2fa222a0e8"
+        },
+        "roots": {
+          "order": "658a0b35d0e7ec29fa1b518351ab47d02a55dc2a9c79fbb0e7e8dc43ba1a5482",
+          "calls": 137,
+          "triangles": 267848,
+          "count": 1,
+          "png": "b403cf3399d18390d02d1a6b5cb14c531fc6911af415370fc541d69c5ead748c",
+          "rgba": "bd7d56e14b5ceaafaa5b2d034d636d4688fe03ace83588cb70259c007d4d9740"
+        },
+        "without": {
+          "order": "658a0b35d0e7ec29fa1b518351ab47d02a55dc2a9c79fbb0e7e8dc43ba1a5482",
+          "calls": 137,
+          "triangles": 267834,
+          "count": 1,
+          "png": "fd14ca88213cd436893fe3f66eb3795843139411665e3d155a620b7c0236be94",
+          "rgba": "4c03cddb7b1d33686d15b6048a6ed5bb203b1fa6b1820f52cbae753e7e4124c9"
+        },
+        "compound": {
+          "order": "2651ff2419ff53f149dc568f5b11fa85102e45c3f343d2500207057351ba6ecf",
+          "calls": 145,
+          "triangles": 270658,
+          "count": 1,
+          "png": "d3b62725c1936b745b30fa52838a6ef2697db8c020a8645fc8b6d89c6633991f",
+          "rgba": "04f10ec16c05547e2a863f07269d26be2220672499559df39877aa5f2f56d401"
+        },
+        "sealed": {
+          "order": "2651ff2419ff53f149dc568f5b11fa85102e45c3f343d2500207057351ba6ecf",
+          "calls": 145,
+          "triangles": 270694,
+          "count": 1,
+          "png": "d3b62725c1936b745b30fa52838a6ef2697db8c020a8645fc8b6d89c6633991f",
+          "rgba": "04f10ec16c05547e2a863f07269d26be2220672499559df39877aa5f2f56d401"
+        },
+        "restore": {
+          "order": "658a0b35d0e7ec29fa1b518351ab47d02a55dc2a9c79fbb0e7e8dc43ba1a5482",
+          "calls": 136,
+          "triangles": 251807,
+          "count": 0,
+          "png": "74d79e04ed404a43f08fbf54acf9feae461ab0dd90ac42d903633bc65c30c0ee",
+          "rgba": "b5cef576595f315f00d797666654548e171c6382bb464e0dc1272f966ce1eb75"
+        }
+      },
+      "live": 113,
+      "seated": 82,
+      "profile": [
+        52945.04119782914,
+        0,
+        56726.501489361995
+      ],
+      "packedVertices": 9136,
+      "candidateTriangles": 12503,
+      "pins": [
+        {
+          "key": "native shade vertex",
+          "actual": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "expected": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "exact": true
+        },
+        {
+          "key": "native shade fragment",
+          "actual": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "expected": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "exact": true
+        },
+        {
+          "key": "native crown vertex",
+          "actual": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "expected": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "exact": true
+        },
+        {
+          "key": "native crown fragment",
+          "actual": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "expected": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "exact": true
+        },
+        {
+          "key": "stock terrain index",
+          "actual": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "expected": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "exact": true
+        },
+        {
+          "key": "stock terrain position",
+          "actual": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "expected": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "exact": true
+        },
+        {
+          "key": "stock terrain normal",
+          "actual": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "expected": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "exact": true
+        },
+        {
+          "key": "stock terrain uv",
+          "actual": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "expected": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "exact": true
+        },
+        {
+          "key": "new terrain index",
+          "actual": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "expected": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "exact": true
+        },
+        {
+          "key": "new terrain position",
+          "actual": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "expected": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "exact": true
+        },
+        {
+          "key": "new terrain normal",
+          "actual": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "expected": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "exact": true
+        },
+        {
+          "key": "new terrain uv",
+          "actual": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "expected": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "exact": true
+        },
+        {
+          "key": "new terrain surveyWeight",
+          "actual": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "expected": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "exact": true
+        },
+        {
+          "key": "position full",
+          "actual": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "expected": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "exact": true
+        },
+        {
+          "key": "position owner",
+          "actual": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "expected": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "exact": true
+        },
+        {
+          "key": "uv full",
+          "actual": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "expected": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "exact": true
+        },
+        {
+          "key": "uv owner",
+          "actual": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "expected": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "exact": true
+        },
+        {
+          "key": "color full",
+          "actual": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "expected": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "exact": true
+        },
+        {
+          "key": "color owner",
+          "actual": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "expected": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "exact": true
+        },
+        {
+          "key": "topFlag full",
+          "actual": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "expected": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "exact": true
+        },
+        {
+          "key": "topFlag owner",
+          "actual": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "expected": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle full",
+          "actual": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "expected": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle owner",
+          "actual": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "expected": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "exact": true
+        },
+        {
+          "key": "normal full",
+          "actual": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "expected": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "exact": true
+        },
+        {
+          "key": "normal owner",
+          "actual": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "expected": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "exact": true
+        }
+      ],
+      "pinExact": true,
+      "ordinary": {
+        "png": "74d79e04ed404a43f08fbf54acf9feae461ab0dd90ac42d903633bc65c30c0ee",
+        "rgba": "b5cef576595f315f00d797666654548e171c6382bb464e0dc1272f966ce1eb75"
+      },
+      "score": {
+        "gradePixels": 22318,
+        "shadowPixels": 15516,
+        "rootPixels": 54100,
+        "oldTowerPixels": 122,
+        "newTowerPixels": 320,
+        "towerPixels": 320,
+        "towerExtent": [
+          779,
+          362,
+          808,
+          414
+        ],
+        "towerOutsideOldNew": 0,
+        "sealedTowerPixels": 320,
+        "towerPixelsRGBOver5": 320,
+        "sealOnlyPixels": 0,
+        "sameTowerDraws": true,
+        "sealTriangleDelta": 36,
+        "exactRestore": true,
+        "alphaIdentical": true,
+        "sameOtherDraws": true,
+        "drawDelta": 9,
+        "triDelta": 18851,
+        "extraShadeTris": 12503
+      }
+    },
+    {
+      "glError": 0,
+      "pose": {
+        "ready": true,
+        "mode": "flight",
+        "site": "cape-bear-museum-low",
+        "view": "Chase",
+        "x": 57046.45542934939,
+        "y": 42.59585130479019,
+        "z": 55129.547228152245,
+        "t": 2.0888888888888837,
+        "alive": "flying",
+        "revision": 4
+      },
+      "records": {
+        "gradeOld": {
+          "order": "efd66926e6706b45de065595d486406eda1397074682b42b3d318f90e7d30e8b",
+          "calls": 134,
+          "triangles": 253129,
+          "count": 0,
+          "png": "568f2241f41e3529d2790c9e659e97764e1ad55468f09a2c23f2e0a123ad93bd",
+          "rgba": "53394c677926f65e50590efb7419cb6501948faf2c4384df46568d1d7d287aa7"
+        },
+        "gradeNew": {
+          "order": "efd66926e6706b45de065595d486406eda1397074682b42b3d318f90e7d30e8b",
+          "calls": 135,
+          "triangles": 265632,
+          "count": 1,
+          "png": "a8eb8f6575941b2563208e8a0b8ef8d643c6bdb3304bcdc401df7e468f3dbe58",
+          "rgba": "1add0e930a2d6b0fcd9c015c6eecedfbdafd67b58fab70b94b92f1b6f72eeb0c"
+        },
+        "roots": {
+          "order": "efd66926e6706b45de065595d486406eda1397074682b42b3d318f90e7d30e8b",
+          "calls": 135,
+          "triangles": 265632,
+          "count": 1,
+          "png": "b4315e9ffa636021cdbf7e11c3e25f9398f23b588b517cca58b4146a8803d278",
+          "rgba": "40670fa937f2aa56a45554bb0300c86c4c8d0ff54c1a68587dc32db95052b637"
+        },
+        "without": {
+          "order": "efd66926e6706b45de065595d486406eda1397074682b42b3d318f90e7d30e8b",
+          "calls": 135,
+          "triangles": 265618,
+          "count": 1,
+          "png": "2af996adcdb1cfdbce0fcb54feb9a46d0ff23f48c344a1e1476bb30cb82fc778",
+          "rgba": "27bd7dc1fc716ec427e0afa01dd0a17a62e3e45a4d66fa71247b233d0ea06020"
+        },
+        "compound": {
+          "order": "22fadfff1a45b945dc1581be032b1b03bb31f87b7081770739c87016a0ab3b4c",
+          "calls": 143,
+          "triangles": 268442,
+          "count": 1,
+          "png": "d0d46ce59f5980ffb075eed6590f15051e5b9747e3f0c83e286230216deb02a0",
+          "rgba": "4ceebd14bc50ebb9181f77c7d42ccf21a4015c0cb535f16af9d16d6284e8453a"
+        },
+        "sealed": {
+          "order": "22fadfff1a45b945dc1581be032b1b03bb31f87b7081770739c87016a0ab3b4c",
+          "calls": 143,
+          "triangles": 268478,
+          "count": 1,
+          "png": "d0d46ce59f5980ffb075eed6590f15051e5b9747e3f0c83e286230216deb02a0",
+          "rgba": "4ceebd14bc50ebb9181f77c7d42ccf21a4015c0cb535f16af9d16d6284e8453a"
+        },
+        "restore": {
+          "order": "efd66926e6706b45de065595d486406eda1397074682b42b3d318f90e7d30e8b",
+          "calls": 134,
+          "triangles": 249591,
+          "count": 0,
+          "png": "6e86d283e24afd2d6891fe77ebcdb871c0e7f6bf424fab984b753622c67a9f1a",
+          "rgba": "3f8c871ab714373b248f5bec3ebf1662492743c54b4516a6de70237fa5bfe588"
+        }
+      },
+      "live": 113,
+      "seated": 82,
+      "profile": [
+        52945.04119782914,
+        0,
+        56726.501489361995
+      ],
+      "packedVertices": 9136,
+      "candidateTriangles": 12503,
+      "pins": [
+        {
+          "key": "native shade vertex",
+          "actual": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "expected": "1f0a1ec8670b21e67d24f6847bfa427b25ea0f0dbdeefb17a0f79afafad8f481",
+          "exact": true
+        },
+        {
+          "key": "native shade fragment",
+          "actual": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "expected": "db2362b1e5d3b32f487bd66f0dc30ad0755845b6d3188f35af80d3e43a93b293",
+          "exact": true
+        },
+        {
+          "key": "native crown vertex",
+          "actual": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "expected": "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+          "exact": true
+        },
+        {
+          "key": "native crown fragment",
+          "actual": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "expected": "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8",
+          "exact": true
+        },
+        {
+          "key": "stock terrain index",
+          "actual": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "expected": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "exact": true
+        },
+        {
+          "key": "stock terrain position",
+          "actual": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "expected": "a66ccba0517226fbc6435009779ada5e1e05332900e50da88249fc80722a6b74",
+          "exact": true
+        },
+        {
+          "key": "stock terrain normal",
+          "actual": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "expected": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "exact": true
+        },
+        {
+          "key": "stock terrain uv",
+          "actual": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "expected": "d50782ae3822690d4b17921b40bc8190675e441f0f0a63138cf1781957a0a753",
+          "exact": true
+        },
+        {
+          "key": "new terrain index",
+          "actual": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "expected": "1d19cf7ba1a8e067e98384aae99f9f0d5957c3b873ffe3b8863f37231996e8f2",
+          "exact": true
+        },
+        {
+          "key": "new terrain position",
+          "actual": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "expected": "b2a4f5e61b9a23259c1fc3eb37c612ef957e8c998d1b0bc8fdb282ab6551a7ce",
+          "exact": true
+        },
+        {
+          "key": "new terrain normal",
+          "actual": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "expected": "76ff66678ec3c8151aff67ad1a3d5b9d11c1c39b154a45cf84e2ef8b204d6791",
+          "exact": true
+        },
+        {
+          "key": "new terrain uv",
+          "actual": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "expected": "0ca72790015ded517aabef68e3ab7e99b78a770b759652f3a540b076bfcf72ae",
+          "exact": true
+        },
+        {
+          "key": "new terrain surveyWeight",
+          "actual": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "expected": "3b5bc3a33f2b24e049708cf3bb9c8b7ed3ddd875913cc94de0e6f0e8f1e8e667",
+          "exact": true
+        },
+        {
+          "key": "position full",
+          "actual": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "expected": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+          "exact": true
+        },
+        {
+          "key": "position owner",
+          "actual": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "expected": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+          "exact": true
+        },
+        {
+          "key": "uv full",
+          "actual": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "expected": "4b953601cccd3f01ec2cdb110f84754678f2f84f46d07a39040f91562bfc45d6",
+          "exact": true
+        },
+        {
+          "key": "uv owner",
+          "actual": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "expected": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324",
+          "exact": true
+        },
+        {
+          "key": "color full",
+          "actual": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "expected": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+          "exact": true
+        },
+        {
+          "key": "color owner",
+          "actual": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "expected": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd",
+          "exact": true
+        },
+        {
+          "key": "topFlag full",
+          "actual": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "expected": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+          "exact": true
+        },
+        {
+          "key": "topFlag owner",
+          "actual": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "expected": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle full",
+          "actual": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "expected": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+          "exact": true
+        },
+        {
+          "key": "facadeStyle owner",
+          "actual": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "expected": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "exact": true
+        },
+        {
+          "key": "normal full",
+          "actual": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "expected": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+          "exact": true
+        },
+        {
+          "key": "normal owner",
+          "actual": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "expected": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1",
+          "exact": true
+        }
+      ],
+      "pinExact": true,
+      "ordinary": {
+        "png": "6e86d283e24afd2d6891fe77ebcdb871c0e7f6bf424fab984b753622c67a9f1a",
+        "rgba": "3f8c871ab714373b248f5bec3ebf1662492743c54b4516a6de70237fa5bfe588"
+      },
+      "score": {
+        "gradePixels": 19079,
+        "shadowPixels": 12249,
+        "rootPixels": 54063,
+        "oldTowerPixels": 425,
+        "newTowerPixels": 1111,
+        "towerPixels": 1118,
+        "towerExtent": [
+          920,
+          427,
+          970,
+          508
+        ],
+        "towerOutsideOldNew": 0,
+        "sealedTowerPixels": 1111,
+        "towerPixelsRGBOver5": 1111,
+        "sealOnlyPixels": 0,
+        "sameTowerDraws": true,
+        "sealTriangleDelta": 36,
+        "exactRestore": true,
+        "alphaIdentical": true,
+        "sameOtherDraws": true,
+        "drawDelta": 9,
+        "triDelta": 18851,
+        "extraShadeTris": 12503
+      }
+    }
+  ],
+  "flightBaseline": "f74b1afbf9b9e0f51a5cd2cd899e9ae9af7e7555",
+  "signedTwoProfileCapsuleSHA256": "4dc618b67ecc9a97ed1fdca8d946937b8ae8bf86cfd0da76f54a47850fb49bd4",
+  "poseGroundDistanceM": 52.308991076849075,
+  "evidenceLimit": "True replay visibility, isolated rollback and alpha only. No stock contact, interactive departure, optical proof of the base or production performance claim."
+}
