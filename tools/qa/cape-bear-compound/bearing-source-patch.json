@@ -1,0 +1,30 @@
+{
+  "beforeSHA256": "06da6ff5e3ab73650faf8f215f48092342d9d60f64dc38626176a9e6a87433c3",
+  "afterSHA256": "f7de6814055b5545c9a888046eaca041eddd5b82ebadbdf6d0a3b2cf81cf2377",
+  "edits": [
+    {
+      "before": "    let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined;\n",
+      "after": "    let tower:ReturnType<typeof QACapeTower>|undefined,groundSeal:THREE.BufferGeometry|undefined,priorSeal:THREE.BufferGeometry|undefined,turn:THREE.BufferGeometry|undefined;\n"
+    },
+    {
+      "before": "     tower=QACapeTower();groundSeal=QACapeSeal(tower.mesh.geometry,A.seal);\n",
+      "after": "     tower=QACapeTower();\n     priorSeal=QACapeSeal(tower.mesh.geometry,A.seal);\n     turn=QATurn(tower.correctedGeometry);\n     groundSeal=QACapeSeal(turn,A.seal);\n     const originalTowerMaterial=tower.mesh.material;\n     const paintOwners=(color:string)=>originalTowerMaterial.map(old=>{\n      const clone=old.clone();extra.push(clone);\n      clone.onBeforeCompile=function(program,backend){\n       old.onBeforeCompile.call(this,program,backend);\n       const line='#include <colorspace_fragment>';\n       if(program.fragmentShader.split(line).length!==2)throw Error('unexpected Cape narrow orientation marker');\n       program.fragmentShader=program.fragmentShader.replace(line,line+'\\n gl_FragColor.rgb=vec3('+color+');');\n      };\n      clone.customProgramCacheKey=()=>old.customProgramCacheKey()+':cape-bearing:'+color;\n      return clone;\n     });\n     const cutA=paintOwners('1.,0.,1.'),cutB=paintOwners('0.,1.,0.');\n"
+    },
+    {
+      "before": "     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'='',crownMark?:THREE.ShaderMaterial,whitenWater?:'0.'|'1.')=>{\n",
+      "after": "     const replay=(k:string,terrainChanged:boolean,originalMat:THREE.ShaderMaterial,newMat?:THREE.ShaderMaterial,crown=false,model:''|'without'|'with'|'sealed'|'sealed-prior'='',crownMark?:THREE.ShaderMaterial,whitenWater?:'0.'|'1.',markTower?:THREE.MeshStandardMaterial[])=>{\n"
+    },
+    {
+      "before": "      if(model==='with'||model==='sealed'){\n       tower!.mesh.geometry=model==='sealed'?groundSeal!:tower!.correctedGeometry;\n",
+      "after": "      if(model==='with'||model==='sealed'||model==='sealed-prior'){\n       tower!.mesh.geometry=model==='sealed'?groundSeal!:model==='sealed-prior'?priorSeal!:turn!;\n       tower!.mesh.material=markTower??originalTowerMaterial;\n"
+    },
+    {
+      "before": "     replay('wetOldA',false,m,undefined,false,'',undefined,'0.');\n",
+      "after": "     replay('bearingPrior',true,discard,actualV,true,'sealed-prior');\n     replay('bearingPriorA',true,discard,actualV,true,'sealed-prior',undefined,undefined,cutA);\n     replay('bearingPriorB',true,discard,actualV,true,'sealed-prior',undefined,undefined,cutB);\n     replay('bearingNowA',true,discard,actualV,true,'sealed',undefined,undefined,cutA);\n     replay('bearingNowB',true,discard,actualV,true,'sealed',undefined,undefined,cutB);\n     replay('wetOldA',false,m,undefined,false,'',undefined,'0.');\n"
+    },
+    {
+      "before": "     tower?.dispose();groundSeal?.dispose();movedCrown?.dispose();markedCrown?.dispose();withoutOwner?.dispose();\n",
+      "after": "     tower?.dispose();groundSeal?.dispose();priorSeal?.dispose();turn?.dispose();movedCrown?.dispose();markedCrown?.dispose();withoutOwner?.dispose();\n"
+    }
+  ]
+}

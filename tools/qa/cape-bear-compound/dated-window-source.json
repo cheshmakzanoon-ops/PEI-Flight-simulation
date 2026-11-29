@@ -1,0 +1,75 @@
+{
+  "scope": "Single dated geotagged source, qualitative narrow windowed and broad blank faces, and existing archived footprint axis. Discrete relative quadrant inference, not an exact survey transform, in-game angle, as-built body or finish history.",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Cape_Bear_Lighthouse_and_Marconi_Station.jpg",
+    "license": "CC BY 4.0",
+    "creator": "Hayden Soloviev",
+    "date": "2025-07-01",
+    "sha1": "6cb353ff5711917b971a3b907aaf3d35b78a2e1e"
+  },
+  "cameraLonLat": [
+    -62.45999722222222,
+    46.00255833333333
+  ],
+  "cameraGameXZ": [
+    56804.532180533904,
+    55296.15477100625
+  ],
+  "groundDistanceM": 205.69319102984875,
+  "relativeFootprintYawDegrees": 18.10742236647738,
+  "cases": [
+    {
+      "addYawDegrees": 0,
+      "localFaceCosines": [
+        -0.3219160703268723,
+        -0.9467682101049358,
+        0.32191607032687225,
+        0.946768210104936
+      ],
+      "broadVisibleFace": 3,
+      "narrowVisibleFace": 2
+    },
+    {
+      "addYawDegrees": 90,
+      "localFaceCosines": [
+        0.9467682101049357,
+        -0.3219160703268723,
+        -0.9467682101049358,
+        0.32191607032687225
+      ],
+      "broadVisibleFace": 0,
+      "narrowVisibleFace": 3
+    },
+    {
+      "addYawDegrees": 180,
+      "localFaceCosines": [
+        0.3219160703268724,
+        0.9467682101049357,
+        -0.3219160703268723,
+        -0.9467682101049358
+      ],
+      "broadVisibleFace": 1,
+      "narrowVisibleFace": 0
+    },
+    {
+      "addYawDegrees": 270,
+      "localFaceCosines": [
+        -0.9467682101049357,
+        0.3219160703268724,
+        0.9467682101049357,
+        -0.3219160703268723
+      ],
+      "broadVisibleFace": 2,
+      "narrowVisibleFace": 1
+    }
+  ],
+  "perturbationCount": 125,
+  "agreements": [
+    0,
+    0,
+    0,
+    125
+  ],
+  "inferredAdditionalYawDegrees": 270,
+  "materialNote": "Reference opened and viewed locally; no pixels baked into scenery, no calibration to a paint colour."
+}

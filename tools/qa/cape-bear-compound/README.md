@@ -79,3 +79,18 @@ PEI_CHROME=/path/to/chromium python "$LIFE/qa/capture_lifecycle.py" "$LIFE" 4734
 ```
 
 It writes `$LIFE/evidence-natural` without replacing the requested-unload evidence.
+
+### Dated window-face bearing
+
+[Hayden Soloviev's 1 July 2025 photograph](https://commons.wikimedia.org/wiki/File:Cape_Bear_Lighthouse_and_Marconi_Station.jpg) (CC BY 4.0) shows a narrow window-bearing face beside a broad blank face. The original detached art presented two blank faces at that source bearing. Using the image's camera coordinate and the mapped lighthouse seat, only the +270° relative quarter-turn matches the visible face pair in the [four-way source check](dated-window-source.json). This is an inference about face orientation, not a survey of absolute yaw or of today's finishes. No source-photo pixels are used in the model or included here.
+
+![Same in-game Scenery camera frame cropped to compare the prior and corrected art bearing](native-bearing-close.webp)
+
+The art quarter-turn preserves glazing, UVs, material order, elevation, and topology. The site transform and lower seal stay in their original frame. The artist model is still detached from the playable map. In [two ordinary Chase frames](recorded-bearing-chase.json) and [a near Scenery frame](recorded-bearing-scenery.json), the art bearing changed 126, 204 and 566 RGB pixels respectively. All changed pixels were on independently marked old or corrected tower coverage. Water and curtains, alpha, render submission order and counts, and restored stock pixels passed the same-frame checks. The photo angle and Scenery camera angle differ; the latter is not a reconstruction of the photograph.
+
+```sh
+BEARING=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$BEARING" --dated-bearing
+PEI_CHROME=/path/to/chromium python "$BEARING/qa/capture_bearing_flight.py" "$BEARING" 4752
+PEI_CHROME=/path/to/chromium python "$BEARING/qa/capture_bearing_flight.py" "$BEARING" 4751 --base-look
+```

@@ -11,7 +11,10 @@ p.add_argument('work',type=Path)
 p.add_argument('--contact-probe',action='store_true',help='Prepare a separate, synchronous World.surface test.')
 p.add_argument('--atomic-probe',action='store_true',help='Prepare a one-frame all-owner commit and rollback test.')
 p.add_argument('--lifecycle-probe',action='store_true',help='Prepare repeated ordinary frames and a requested stock unload.')
+p.add_argument('--dated-bearing',action='store_true',help='Prepare the dated window-face bearing replay, without contact changes.')
 a=p.parse_args()
+if a.dated_bearing and (a.contact_probe or a.atomic_probe or a.lifecycle_probe):
+    p.error('The dated optical replay does not use the contact or lifetime probes.')
 if a.lifecycle_probe:a.atomic_probe=True
 if a.atomic_probe:a.contact_probe=True
 tool=Path(__file__).resolve().parent
@@ -52,6 +55,16 @@ import {project as qaCapeProject} from './sim/geo.ts';
 import {CoastalGrid as QACapeGrid} from './sim/coastal-terrain.ts';
 """
 instrument=(tool/'instrument.txt').read_text()
+if a.dated_bearing:
+    shutil.copy2(tool/'dated-window-bearing.ts',app/'src/qa-cape-dated-window-bearing.ts')
+    imports="import {capeDatedWindowBearing as QATurn} from './qa-cape-dated-window-bearing.ts';\n"+imports
+    patch=json.loads((tool/'bearing-source-patch.json').read_text())
+    h=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+    if h(instrument)!=patch['beforeSHA256']:raise SystemExit('Unrecognized Cape bearing starting source.')
+    for edit in patch['edits']:
+        if instrument.count(edit['before'])!=1:raise SystemExit('Ambiguous Cape bearing edit.')
+        instrument=instrument.replace(edit['before'],edit['after'])
+    if h(instrument)!=patch['afterSHA256']:raise SystemExit('Unrecognized Cape bearing output.')
 if a.contact_probe:
     c=tool/'contact-field.ts';source=c.read_text();tag="from '../../../src/sim/coastal-terrain.ts';"
     if source.count(tag)!=1:raise SystemExit('Unknown contact module location.')
@@ -79,6 +92,7 @@ if a.lifecycle_probe:
 main.write_text(imports+s[:i+1]+instrument+s[i+1:])
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
+if a.dated_bearing:shutil.copy2(tool/'capture_bearing_flight.py',qa/'capture_bearing_flight.py')
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
