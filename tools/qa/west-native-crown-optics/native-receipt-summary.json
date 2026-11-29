@@ -1,0 +1,1434 @@
+{
+  "scope": "Exact old role app evidence retained as hash-addressed references; only the labeled PNG crops shown here.",
+  "nativeReceiptSHA256": "6c76d1fc7eacfe89ee2555ef57846d78ea4c4cf25f57eaec8e364bb525a623cc",
+  "transport": [
+    [
+      "index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+    ],
+    [
+      "index.json",
+      200,
+      "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+    ],
+    [
+      "tiles.pack",
+      200,
+      "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+    ],
+    [
+      "canopy.webp",
+      200,
+      "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a"
+    ]
+  ],
+  "cuts": {
+    "300": {
+      "distance": 303.0968164708961,
+      "camera": {
+        "P": [
+          1.299984070167883,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          -0.0005315915486721038,
+          -0.1056089837969429,
+          0.9944075924648818,
+          0,
+          -1.0401564592282807e-17,
+          0.9944077329695208,
+          0.10560899871894497,
+          0,
+          -0.9999998587052027,
+          5.614085118272127e-05,
+          -0.0005286187467807845,
+          0,
+          -16210.613227964122,
+          -5809.109985892031,
+          52579.317127352966,
+          1
+        ],
+        "eye": [
+          -52907.3837854241,
+          223.77485649587823,
+          -16182.49039638314
+        ]
+      },
+      "nativeStats": [
+        175,
+        287648
+      ],
+      "physicalRootCount": 191,
+      "nativeOldLanes": [
+        {
+          "name": "index",
+          "length": 12,
+          "capacity": 12,
+          "sha": "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443"
+        },
+        {
+          "name": "position",
+          "length": 48,
+          "capacity": 48,
+          "sha": "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952"
+        },
+        {
+          "name": "uv",
+          "length": 32,
+          "capacity": 32,
+          "sha": "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189"
+        },
+        {
+          "name": "stem",
+          "length": 156264,
+          "capacity": 540000,
+          "sha": "857bbc518d10babcd14752bc0c11839b6eb2241034a38edebb400ca49c2ede56"
+        },
+        {
+          "name": "shape",
+          "length": 208352,
+          "capacity": 720000,
+          "sha": "317443fad622a62da9042cdc10efae2ee5b8a2aedf6e02272fc3728d4f74bfa6"
+        }
+      ],
+      "originalInstances": 13022,
+      "exactR8OwnerLutSHA256": "90cdd60f89ed586f53b25536f167ede067287270cded0a1b4b5fddf4f4df18cb",
+      "cropBounds": [
+        624,
+        432,
+        832,
+        520
+      ],
+      "cropPNGsha256": "5b162b36cd4d729ee8d18f701b5052794e4a72442359c624657e9fb38405f1ea",
+      "old": {
+        "asset": "300-old.png",
+        "hash": "898bcf827a95ee538b3c9a6dadc38883e3e645a649333de44e3a55c7376d762a",
+        "pngSHA256": "84948bcf16ceddb516339ec43b6c1df6e35af5b16ffd3a0e6d8713d093a3f15e"
+      },
+      "arms": {
+        "nativeOld": {
+          "hash": "898bcf827a95ee538b3c9a6dadc38883e3e645a649333de44e3a55c7376d762a",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ]
+            ],
+            "mode": -2,
+            "opposition": 0,
+            "which": "old",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": false
+          },
+          "asset": "300-nativeOld.png",
+          "pngSHA256": "84948bcf16ceddb516339ec43b6c1df6e35af5b16ffd3a0e6d8713d093a3f15e"
+        },
+        "neutral": {
+          "hash": "898bcf827a95ee538b3c9a6dadc38883e3e645a649333de44e3a55c7376d762a",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": -1,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-neutral.png",
+          "pngSHA256": "84948bcf16ceddb516339ec43b6c1df6e35af5b16ffd3a0e6d8713d093a3f15e"
+        },
+        "unionA": {
+          "hash": "137df0ed5f121b17d6f850e58bb82c94607b9394956cf91c4c5f407aad64c0a5",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 3,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-unionA.png",
+          "pngSHA256": "0876bb0f679ec2adc435fa854f8cdbd53f2bc1d6bfd969ca99b5d28ebf73d03e"
+        },
+        "unionB": {
+          "hash": "e2d9bf445dff9a6efd0c5b5881b0ef2c3dfc216d1a629590b5a00b088f3fa349",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 3,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-unionB.png",
+          "pngSHA256": "66902cd8124082ad9b0f113e9027f50fc372b7730b1eb1d8f7d3137086924b3d"
+        },
+        "i0A": {
+          "hash": "42c302c8e3d57fbd4aeac276bd576b946f926de96b9e967b98ad4a845ffcd85e",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 0,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i0A.png",
+          "pngSHA256": "2cd26914482f12e46ff47b15e2e7288f649c4d8b11c4dfbabc8fd67babda06f8"
+        },
+        "i0B": {
+          "hash": "05512223bba3ed84268ed87deb20cdbe63fe3434fa0b8676f0c920a2595bfd8a",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 0,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i0B.png",
+          "pngSHA256": "f3d68b96e63d42d65fdd2695e49a9067eb2db92ef12d0078213fa8ec36bc6784"
+        },
+        "i1A": {
+          "hash": "0b9fd0bef1f3519d3a79f965ed5c540ab261de700e16cd3c285602728dfc011d",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 1,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i1A.png",
+          "pngSHA256": "4799fb02be020d7c41db6932325bc5e3d4ed6c1d60aff822eb25b89e3fcc5f95"
+        },
+        "i1B": {
+          "hash": "b4f1e3a5ef8aa5a3ba8a12732aff7c3cffc697ba71bda7d5dfc87845f1c1bf99",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 1,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i1B.png",
+          "pngSHA256": "d77c50050eabe8437c70733066d9ea285c2d6a431383b37a5f8c5bcadec1b3b8"
+        },
+        "i2A": {
+          "hash": "5c685440c20a3de82318550e09b0fcbb6f2af1dc6162d363f095a1286799ecf0",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 2,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i2A.png",
+          "pngSHA256": "4fa751344b3df8fba5c88f84bf391a2ed78378d25875317464b28ac70ebaf43d"
+        },
+        "i2B": {
+          "hash": "2e15b329163356d96cff84e02479ffe056ff810564998b178a74f1f6d50e2a13",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 2,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "300-i2B.png",
+          "pngSHA256": "c54e1aeff9546a0b583c5ebf541e037e8f3598b3aa6f69b09ce68feb6c7d88ec"
+        },
+        "restore": {
+          "hash": "898bcf827a95ee538b3c9a6dadc38883e3e645a649333de44e3a55c7376d762a",
+          "stats": [
+            175,
+            287648
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              13022
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ]
+            ],
+            "mode": -2,
+            "opposition": 0,
+            "which": "old",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": false
+          },
+          "asset": "300-restore.png",
+          "pngSHA256": "84948bcf16ceddb516339ec43b6c1df6e35af5b16ffd3a0e6d8713d093a3f15e"
+        }
+      }
+    },
+    "650": {
+      "distance": 650.690361685306,
+      "camera": {
+        "P": [
+          1.299984070167883,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          -0.0005359082095672041,
+          -0.1055046973720056,
+          0.9944186601401002,
+          0,
+          -1.301042606982605e-18,
+          0.994418802937462,
+          0.10550471252235727,
+          0,
+          -0.999999856401185,
+          5.6540841588764536e-05,
+          -0.0005329172002420318,
+          0,
+          -16208.605241523095,
+          -5842.334289056277,
+          52925.24938848068,
+          1
+        ],
+        "eye": [
+          -53254.93562020117,
+          225.86384817811015,
+          -16180.06780776282
+        ]
+      },
+      "nativeStats": [
+        174,
+        294780
+      ],
+      "physicalRootCount": 191,
+      "nativeOldLanes": [
+        {
+          "name": "index",
+          "length": 12,
+          "capacity": 12,
+          "sha": "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443"
+        },
+        {
+          "name": "position",
+          "length": 48,
+          "capacity": 48,
+          "sha": "790d89949ccfb2fa2c3a7bb089a2ee773bc38e58b93ddacf647fa0896b103952"
+        },
+        {
+          "name": "uv",
+          "length": 32,
+          "capacity": 32,
+          "sha": "f3a0a46301c6859e5b64beadee234c4eeec1dec8c4735dc7bf40ea09e762e189"
+        },
+        {
+          "name": "stem",
+          "length": 178044,
+          "capacity": 540000,
+          "sha": "ddcbd9368fa3b052e55ee328626eb9b73ad00d774dfe20195e5227e9276f8114"
+        },
+        {
+          "name": "shape",
+          "length": 237392,
+          "capacity": 720000,
+          "sha": "3e9180ec9b5604bb18fba8bb687e7f1053131a7258cea1ff51e7009d570187f0"
+        }
+      ],
+      "originalInstances": 14837,
+      "exactR8OwnerLutSHA256": "527f36d7cce999a7fc169dacc776068716ad2e310235781ce0a753d7b7f54e4a",
+      "cropBounds": [
+        701,
+        553,
+        1080,
+        700
+      ],
+      "cropPNGsha256": "7a54ba2230d82b9c66bca72730fa10655dfa4cafa1045343e63ab9d39c35fba3",
+      "old": {
+        "asset": "650-old.png",
+        "hash": "0e0a6fb5cd4f64acc5c256f703131b55eca54ceaddf22a2a38e83adbb39395ba",
+        "pngSHA256": "07b2b08cfd74990ba240607cbfd0da683f07978aff7ef064ec14c3cf40dd7f0b"
+      },
+      "arms": {
+        "nativeOld": {
+          "hash": "0e0a6fb5cd4f64acc5c256f703131b55eca54ceaddf22a2a38e83adbb39395ba",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ]
+            ],
+            "mode": -2,
+            "opposition": 0,
+            "which": "old",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": false
+          },
+          "asset": "650-nativeOld.png",
+          "pngSHA256": "07b2b08cfd74990ba240607cbfd0da683f07978aff7ef064ec14c3cf40dd7f0b"
+        },
+        "neutral": {
+          "hash": "0e0a6fb5cd4f64acc5c256f703131b55eca54ceaddf22a2a38e83adbb39395ba",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": -1,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-neutral.png",
+          "pngSHA256": "07b2b08cfd74990ba240607cbfd0da683f07978aff7ef064ec14c3cf40dd7f0b"
+        },
+        "unionA": {
+          "hash": "2bda96fe2fd262da6b1add6fe583fa050648d6d1d301d50df9dbeaed100cf978",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 3,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-unionA.png",
+          "pngSHA256": "c32a34d136b6ee6a1bf3311cddd4ebb30193fff947413fc3df6fe1138ca026e9"
+        },
+        "unionB": {
+          "hash": "52097af908c015c48348ad5b7a96725a8b38e57273409af12e60b4315127fa63",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 3,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-unionB.png",
+          "pngSHA256": "7779949d3f64296072e9c48c98409fe1ce65f1c7f3b35210934735802ccce093"
+        },
+        "i0A": {
+          "hash": "49c7b4e7fa1636c3e80239c7129550aff3ebc06f9003d61eb86248bc02b4f93b",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 0,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i0A.png",
+          "pngSHA256": "d80077b320be02bf120880a754a297ece0b672b3abfd063fcdf93010bebc7092"
+        },
+        "i0B": {
+          "hash": "07c3fbff18e927bdd99c56cadf7cc2d92ab453380520eb3026726fc6c5bc8c6d",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 0,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i0B.png",
+          "pngSHA256": "293bc1f9f8a6a7fba55b0895eb872802cf4c12cc7ac6298c255f777ef75df1f2"
+        },
+        "i1A": {
+          "hash": "01d9b3c2776216fbe18da0aadb2f175459d7ca0d9b7f89dd4350e75c11598a33",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 1,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i1A.png",
+          "pngSHA256": "1b9160223e98a79abd16163647fc8cf657ecc0bed1c8fc6d830728db2a85f72f"
+        },
+        "i1B": {
+          "hash": "b0c8a7dc300e736ecc8a8aa8db53971fe9fc4c82f2813e1fee6e77200efe40ca",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 1,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i1B.png",
+          "pngSHA256": "beea1d69254c4d977ffec7304f151d8ef24de740ebfd7bdc0346a56527b2559c"
+        },
+        "i2A": {
+          "hash": "dddd825cb9c679d27b673efbc6ba47ac2465221c2e191bb62f776d31e4d6101e",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 2,
+            "opposition": 0,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i2A.png",
+          "pngSHA256": "7dcc2f959b35b1d1aca8a09281a006bab2c70642322e8fe578ec1ce94c6cafe1"
+        },
+        "i2B": {
+          "hash": "e344ab579a028eabcb0bd8a2c3149213edd00d4235b389336a17ca6c9d5d7a95",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ],
+              [
+                "gl_InstanceID",
+                1,
+                5124,
+                -1
+              ]
+            ],
+            "mode": 2,
+            "opposition": 1,
+            "which": "marked",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": true
+          },
+          "asset": "650-i2B.png",
+          "pngSHA256": "517f6474ac98c19d23abf9dce512ac141a0a34ed553a50a9ac066a9a547d50a2"
+        },
+        "restore": {
+          "hash": "0e0a6fb5cd4f64acc5c256f703131b55eca54ceaddf22a2a38e83adbb39395ba",
+          "stats": [
+            174,
+            294780
+          ],
+          "nativeFirst": {
+            "args": [
+              4,
+              6,
+              5123,
+              0,
+              14837
+            ],
+            "attrs": [
+              [
+                "position",
+                1,
+                35665,
+                0
+              ],
+              [
+                "uv",
+                1,
+                35664,
+                2
+              ],
+              [
+                "stem",
+                1,
+                35665,
+                3
+              ],
+              [
+                "shape",
+                1,
+                35666,
+                4
+              ]
+            ],
+            "mode": -2,
+            "opposition": 0,
+            "which": "old",
+            "keptNativeBuffers": true,
+            "atlas": true,
+            "exactNativeOwnerLut": false
+          },
+          "asset": "650-restore.png",
+          "pngSHA256": "07b2b08cfd74990ba240607cbfd0da683f07978aff7ef064ec14c3cf40dd7f0b"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -124,0 +125 @@
++import {recordWestOptical} from './render/west-stock-crown-optical.ts';
+@@ -163 +164 @@
+-import { CAPE_EGMONT_COASTAL_DEPARTURE } from './sim/places.ts';
++import { CAPE_EGMONT_COASTAL_DEPARTURE,WEST_SIGNED_RELIEF } from './sim/places.ts';
+@@ -266 +267 @@
+-  CAPE_EGMONT_COASTAL_DEPARTURE:SITES.find(q=>q.id===bookmark);
++  CAPE_EGMONT_COASTAL_DEPARTURE:bookmark===WEST_SIGNED_RELIEF.id?WEST_SIGNED_RELIEF:SITES.find(q=>q.id===bookmark);
+@@ -388 +389 @@
+- SITES.push(CAPE_EGMONT_COASTAL_DEPARTURE);
++ SITES.push(CAPE_EGMONT_COASTAL_DEPARTURE,WEST_SIGNED_RELIEF);
+@@ -2256 +2257,5 @@
+-        drawWorld();
++        if(diagnostic&&route==='west-signed-rise-audit'&&ui.mode==='flight'&&view===0&&
++           !options.has('surveyRelief')&&options.size===2){
++         const here=SITES[activeSite];
++         recordWestOptical(drawWorld,renderer,scene,camera,vegetation,projectSite(here.lon,here.lat),f);
++        }else drawWorld();
+@@ -2291,0 +2297,17 @@
++  if(diagnostic&&ui.mode==='flight'&&view===0&&SITES[activeSite].id==='west-signed-rise-audit'){
++   const site=SITES[activeSite],origin=projectSite(site.lon,site.lat),d=Math.hypot(f.x-origin.x,f.z-origin.z),web=renderer.getContext();
++   const q=((window as any).__oldGrassScope??={frames:{},next:{},error:null});
++   for(const cut of [300,650]){
++    if(q.error)break;
++    const primary=q.frames[cut],right=q.next[cut];
++    if(primary&&(right||f.time<=primary.t))continue;
++    if(!primary&&d<cut)continue;
++    if((!primary&&d>=cut+8)||(primary&&d>=primary.distance+9.5)){q.error={d,cut,after:!!primary};break;}
++    if(web.getParameter(web.SAMPLES)!==4||web.drawingBufferWidth!==1080||web.drawingBufferHeight!==700){q.error='unexpected render output';break;}
++    const raw=new Uint8Array(web.drawingBufferWidth*web.drawingBufferHeight*4);web.readPixels(0,0,1080,700,web.RGBA,web.UNSIGNED_BYTE,raw);
++    (primary?q.next:q.frames)[cut]={dpr:renderer.getPixelRatio(),t:f.time,distance:d,app:{x:f.x,z:f.z,y:f.y,heading:f.heading,b:f.bank,s:f.speed},
++     position:camera.position.toArray(),view:camera.matrixWorldInverse.elements.slice(),projection:camera.projectionMatrix.elements.slice(),
++     data:renderer.domElement.toDataURL(),hash:crypto.subtle.digest('SHA-256',raw).then(x=>Array.from(new Uint8Array(x),v=>v.toString(16).padStart(2,'0')).join('')),
++     context:[web.getParameter(web.SAMPLES),web.drawingBufferWidth,web.drawingBufferHeight],lod:world.detailState(),adaptive:(window as any).islandAirDiagnostics?.adaptiveTerrain,stats:[renderer.info.render.calls,renderer.info.render.triangles]};
++   }
++  }
+--- a/src/sim/places.ts
++++ b/src/sim/places.ts
+@@ -144,0 +145,3 @@
++
++/** Private existing terrain observer; no production addition. */
++export const WEST_SIGNED_RELIEF:Site={"id": "west-signed-rise-audit", "name": "Western Prince · surveyed rise check", "region": "Prince County", "lon": -63.88556886800829, "lat": 46.6455956606413, "heading": 270, "height": 218, "note": "Detached virtual scenery check. It does not validate aviation clearances or protect any real navigation."};

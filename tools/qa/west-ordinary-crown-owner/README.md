@@ -23,7 +23,9 @@ the simulator's existing inferred inputs, not a survey of real trees.
 Both measurements used a genuine Begin from the fixed West virtual
 departure and the ordinary Chase camera, without the optional survey
 relief mode. This says neither how many individual roots are visible
-from these views nor whether a proposed model may replace them.
+from these views nor whether a proposed model may replace them. A [separate optical test](../west-native-crown-optics/)
+records which original crowns were actually visible at two flight views;
+it is not an art or product approval.
 
 See the [native receipt excerpt](recorded-native.json) and the
 [independent byte/roster summary](stock-owner-readback.json).
