@@ -1,0 +1,230 @@
+{
+  "scope": "Two ordinary Standard flights frames from private Cape Bear route only; stock lighthouse marker; no proposed art or grade.",
+  "errors": [],
+  "external": [],
+  "captures": [
+    {
+      "pose": {
+        "site": "cape-bear-museum-low",
+        "mode": "flight",
+        "view": "Chase",
+        "x": 57064.112964998785,
+        "y": 42.1744552622495,
+        "z": 55074.8444286758,
+        "t": 0.9777777777777763,
+        "ready": true,
+        "loaded": 29889
+      },
+      "cameraPin": {
+        "eye": [
+          57071.42484165571,
+          46.341845039126994,
+          55054.20627823279
+        ],
+        "q": [
+          -0.00907534759231377,
+          0.9836883520659883,
+          0.05190593630357308,
+          0.17199022603691347
+        ],
+        "view": [
+          -0.9406740004277004,
+          -0.03570925487003668,
+          0.3374274352152978,
+          0,
+          6.938893903907231e-18,
+          0.9944468236850562,
+          0.10524027205733913,
+          0,
+          -0.33931169287153545,
+          0.09899678772227671,
+          -0.9354502718484418,
+          0,
+          72366.141447875,
+          -3458.2960172806834,
+          32238.13069259098,
+          1
+        ],
+        "projection": [
+          1.1885568641534934,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ]
+      },
+      "frozen": {
+        "origin": [
+          52945.04119782914,
+          0,
+          56726.501489361995
+        ],
+        "expected": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+        "actualBodyPositionSHA256": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+        "matchesExactStockOwner": true
+      },
+      "frames": {
+        "pink": {
+          "calls": 136,
+          "triangles": 251779,
+          "file": "0-pink.png",
+          "png": "eb0fcaf16e469c356b80c27edae3e776d296700069a2f9ae121aeb67f1937431",
+          "rgba": "ce53fc85c0fe817108a2dc044fa83afef11e8a8633e2e0abc1c4250ce8cf8876"
+        },
+        "green": {
+          "calls": 136,
+          "triangles": 251779,
+          "file": "0-green.png",
+          "png": "2e70275846282874acafbf0bf986406cbc5ca0e5965fa3c6b3ef2699f5643392",
+          "rgba": "3f2478777ed8dd5311d58faca5ad41234b46a24f01ecebfe3e896915ba0bd9f0"
+        },
+        "restore": {
+          "calls": 136,
+          "triangles": 251779,
+          "file": "0-restore.png",
+          "png": "61880894c0109ce3bf9073f3d4a21791cb8dbc2e77412a715c7f12ca93cfe4bf",
+          "rgba": "420c01692d8f5ff07f20fc99efc774f2ec3657bc961cbb08648bb139632a9631"
+        }
+      },
+      "nativeExactRestore": true,
+      "chosenVisibleStockPixels": 499,
+      "bbox": [
+        772,
+        367,
+        796,
+        422
+      ],
+      "nativeAlpha": true,
+      "sameTriangleAndCallCounts": true,
+      "ordinary": {
+        "file": "0-ordinary.png",
+        "png": "61880894c0109ce3bf9073f3d4a21791cb8dbc2e77412a715c7f12ca93cfe4bf",
+        "rgba": "420c01692d8f5ff07f20fc99efc774f2ec3657bc961cbb08648bb139632a9631"
+      }
+    },
+    {
+      "pose": {
+        "site": "cape-bear-museum-low",
+        "mode": "flight",
+        "view": "Chase",
+        "x": 57051.04665032941,
+        "y": 42.48372186039624,
+        "z": 55115.323781242834,
+        "t": 1.7999999999999956,
+        "ready": true,
+        "loaded": 29889
+      },
+      "cameraPin": {
+        "eye": [
+          57058.431667915174,
+          46.64406394813357,
+          55094.45910939445
+        ],
+        "q": [
+          -0.0090162970553589,
+          0.9837204999647705,
+          0.05159615797612711,
+          0.1719026492482707
+        ],
+        "view": [
+          -0.9407363711376712,
+          -0.0354780649885142,
+          0.337277907553099,
+          0,
+          0,
+          0.9945130857390243,
+          0.1046122473415253,
+          0,
+          -0.33913873270201095,
+          0.09841254594062299,
+          -0.9355746313270572,
+          0,
+          72361.6069913441,
+          -3444.051373288531,
+          32295.550287864673,
+          1
+        ],
+        "projection": [
+          1.1885568641534934,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ]
+      },
+      "frozen": {
+        "origin": [
+          52945.04119782914,
+          0,
+          56726.501489361995
+        ],
+        "expected": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+        "actualBodyPositionSHA256": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1",
+        "matchesExactStockOwner": true
+      },
+      "frames": {
+        "pink": {
+          "calls": 135,
+          "triangles": 250109,
+          "file": "1-pink.png",
+          "png": "20d9dc7cefc812f9bb7c640270d750cf5110f7f76ff13d0aa4691ddeccd3db2c",
+          "rgba": "f858b2ebae7c53a264794cac7bf5a712e900f733cd550f5008e37c9f0dd7f65c"
+        },
+        "green": {
+          "calls": 135,
+          "triangles": 250109,
+          "file": "1-green.png",
+          "png": "233a340516977db4f56c143182068e0c43cbefbd912f61e6f33957f553c5e9a8",
+          "rgba": "9f5214dc0472335ea20563251462002b7c0ebbc249f1151b6f7e38312e8e6fe8"
+        },
+        "restore": {
+          "calls": 135,
+          "triangles": 250109,
+          "file": "1-restore.png",
+          "png": "eac4227388fabe5347bebaf761e21a69dd96db3aca9b838e2942a0f8934010f1",
+          "rgba": "6064af11eb2a53cf5f46a4300014b07fd11e2b0a1b13389d1d085d1b176a129d"
+        }
+      },
+      "nativeExactRestore": true,
+      "chosenVisibleStockPixels": 957,
+      "bbox": [
+        864,
+        415,
+        907,
+        471
+      ],
+      "nativeAlpha": true,
+      "sameTriangleAndCallCounts": true,
+      "ordinary": {
+        "file": "1-ordinary.png",
+        "png": "eac4227388fabe5347bebaf761e21a69dd96db3aca9b838e2942a0f8934010f1",
+        "rgba": "6064af11eb2a53cf5f46a4300014b07fd11e2b0a1b13389d1d085d1b176a129d"
+      }
+    }
+  ],
+  "pairedActualFlightDistanceM": 42.53594436809011,
+  "modelNotLoaded": true,
+  "baselineProduction": "44a28da18efcc4b79448efcfd61164093a3c8761"
+}

@@ -1,0 +1,42 @@
+if(Reflect.get(window,'__capeBearSurveyQA')===true){
+ const QA=__PINS__;
+ const owner=()=>Reflect.get(buildings??{},'meshes')?.get(QA.tile) as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>|undefined;
+ (window as any).__capeBearStatus=()=>({site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,
+   ready:!!owner()?.visible,loaded:owner()?.geometry.getAttribute('position').count});
+ (window as any).__capeBearNext=()=>new Promise((resolve,reject)=>{
+  const ordinary=renderer.render;
+  renderer.render=function(s,c){
+   const out=ordinary.call(this,s,c);
+   if(s===scene&&c===camera){
+    renderer.render=ordinary;
+    const o=owner(),g=o?.geometry,m=o?.material,signs:THREE.ShaderMaterial[]=[];
+    let shape:THREE.BufferGeometry|undefined;
+    try{
+     if(!o?.visible||!g||!m?.isShaderMaterial||g.index||g.getAttribute('position').count!==QA.count)throw Error('actual Cape Bear stock owner unsupported');
+     const p=g.getAttribute('position').array as Float32Array;
+     const words=p.slice(QA.first*3,QA.last*3);
+     shape=g.clone();const tags=new Float32Array(QA.count);tags.fill(1,QA.first,QA.last);
+     shape.setAttribute('qaCapeKey',new THREE.BufferAttribute(tags,1));
+     const frame=renderer.domElement.toDataURL('image/png');
+     const pose=(window as any).__capeBearStatus();const cameraPin={eye:camera.position.toArray(),q:camera.quaternion.toArray(),view:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray()};
+     const data:any={};
+     const vc='void main(){',end='#include <colorspace_fragment>';
+     if(m.vertexShader.split(vc).length!==2||m.fragmentShader.split(vc).length!==2||m.fragmentShader.split(end).length!==2)throw Error('original shader not known');
+     function tag(value:string){
+      const a=m!.clone();a.uniforms=m!.uniforms;
+      a.vertexShader=m!.vertexShader.replace(vc,'attribute float qaCapeKey; varying float qaCapeMark;\n'+vc+'qaCapeMark=qaCapeKey;');
+      a.fragmentShader=m!.fragmentShader.replace(vc,'varying float qaCapeMark;\n'+vc).replace(end,end+'\nif(qaCapeMark>.5)gl_FragColor=vec4('+value+',1.);');
+      signs.push(a);return a;
+     }
+     for(const [key,sign] of [['pink','1.,0.,1.'],['green','0.,1.,0.'],['restore','']]){
+      o.geometry=sign?shape:g;o.material=sign?tag(sign):m;
+      ordinary.call(this,scene,camera);data[key]={png:renderer.domElement.toDataURL('image/png'),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};
+     }
+     const frozen={origin:o.position.toArray(),words:[...words],expected:QA.pins.position.owner};
+     resolve({frame,pose,cameraPin,frozen,frames:data});
+    }catch(e){reject(e);}finally{if(o&&g&&m){o.geometry=g;o.material=m;}shape?.dispose();for(const q of signs)q.dispose();}
+   }
+   return out;
+  };
+ });
+}

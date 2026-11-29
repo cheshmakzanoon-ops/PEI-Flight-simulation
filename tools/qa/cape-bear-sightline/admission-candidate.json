@@ -1,0 +1,128 @@
+{
+  "scope": "CPU projected silhouette and stock terrain-only line of sight, not ordinary browser coverage.",
+  "route": {
+    "id": "cape-bear-museum-low",
+    "name": "Cape Bear \u00b7 museum light pass",
+    "region": "Kings County",
+    "lon": -62.45641323410053,
+    "lat": 46.004982203469844,
+    "heading": 200,
+    "height": 42
+  },
+  "normalNeutralPairMovingDistanceM": 37.362205707337374,
+  "stockSource": {
+    "tile": "q1100",
+    "ordinal": 447,
+    "first": 25827,
+    "last": 25869,
+    "pins": {
+      "position": {
+        "stock": "212b851e4f1147b41e0a4da0ea192900294eec6ba04bd0f698f271c2637e2870",
+        "owner": "5a4c4123d4eb122b7344b08a084463c9a05627daf52118de6a6b24b96625d7c1"
+      },
+      "uv": {
+        "stock": "1ff68e9fea4ef1fdf1073ee5181b525b138019b5d70ab3c7295c46ba60736094",
+        "owner": "e9e0a71ed90c62937416527fb67093aae52709683c27eccbbec399f6eef2d324"
+      },
+      "color": {
+        "stock": "a0414cb594f81084f0840c2d8e0247af8c2f576c622404751e84fbe31a31f024",
+        "owner": "4c5dfda48384ab27e27ff42c66d4077fae2ed7f7c4c4810bd994f1ffc64401bd"
+      },
+      "topFlag": {
+        "stock": "fa8e2c9636ab1c8d8965e709b1e5dfbd55f525939898b8082dcb8de93e1b58b6",
+        "owner": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6"
+      },
+      "facadeStyle": {
+        "stock": "09cc13f0de6709880456478705cd9dc80855cb81b84dafeb5fc93a8636f9714f",
+        "owner": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca"
+      },
+      "normal": {
+        "stock": "80d45639dc7ed8a9ef6216be8c2ac0316325875cb13d414f80aaefea2970d5aa",
+        "owner": "aafb4b4de53c21f9c0c386758a46ddad67d61f5bd1eb721b55b7ab5129c9cfe1"
+      }
+    },
+    "origin": [
+      52945.04119782912,
+      0,
+      56726.501489361995
+    ],
+    "count": 29889
+  },
+  "selectedPair": [
+    {
+      "timeS": 0.933333333333332,
+      "stockGeometryProjectedAreaPx2": 1478.0628603964578,
+      "actualDetachedGeometryProjectedAreaPx2": [
+        1242.864050177423,
+        1148.0347806309098,
+        1058.9159643032726,
+        1242.9711567983204
+      ],
+      "sampledStockTerrainLoSClearanceM": [
+        2.248441292774575,
+        3.7067746261079035,
+        5.165107959441239,
+        6.623441292774575,
+        8.081774626107908,
+        9.540107959441237,
+        10.998441292774572
+      ],
+      "boundingBox": [
+        756.4045082201662,
+        366.21954940454987,
+        793.2180580070191,
+        422.994553372669
+      ]
+    },
+    {
+      "timeS": 1.6555555555555517,
+      "stockGeometryProjectedAreaPx2": 2579.2458678883127,
+      "actualDetachedGeometryProjectedAreaPx2": [
+        2298.819663535922,
+        2019.9671474770917,
+        2076.459457301521,
+        2298.6141917662467
+      ],
+      "sampledStockTerrainLoSClearanceM": [
+        2.2919730606901743,
+        3.75030639402351,
+        5.2086397273568386,
+        6.666973060690174,
+        8.12530639402351,
+        9.583639727356847,
+        11.041973060690179
+      ],
+      "boundingBox": [
+        831.0818779169264,
+        403.1871470329599,
+        882.9149784141176,
+        480.4606432105196
+      ]
+    }
+  ],
+  "lateFrameEdgeControl": {
+    "timeS": 2.3888888888888826,
+    "stockGeometryProjectedAreaPx2": 5676.99616244644,
+    "actualDetachedGeometryProjectedAreaPx2": [
+      5661.919268979733,
+      4569.397637432854,
+      5567.135261992441,
+      5658.155953000632
+    ],
+    "sampledStockTerrainLoSClearanceM": [
+      2.3369859458055435,
+      3.7953192791388792,
+      5.253652612472215,
+      6.7119859458055435,
+      8.17031927913888,
+      9.628652612472216,
+      11.086985945805548
+    ],
+    "boundingBox": [
+      977.1966772426646,
+      475.30623954719266,
+      1063.5243260696768,
+      596.6722325409048
+    ]
+  }
+}

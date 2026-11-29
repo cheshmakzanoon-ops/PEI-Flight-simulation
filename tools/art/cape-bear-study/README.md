@@ -59,7 +59,7 @@ only 76 strong RGB pixels in that pose. A different prelocked stock
 approach from offshore saw 113, 225 and 386 subject pixels in its three
 primary frames; only one met the 250-pixel floor, rather than the required
 two. Neither lens qualifies the feature for the live map. Woodland shapes,
-camera and scope thresholds remain unchanged.
+camera and scope thresholds remain unchanged. A later [stock-only sightline replay](../../qa/cape-bear-sightline/README.md) gave two positive ordinary views of the generic owner. It did not test or enable the archival artwork or ground.
 
 Run the [archive integrity and geometry test](../../../test/cape-bear-study.test.mjs)
 with `node --experimental-strip-types --test test/cape-bear-study.test.mjs`.
