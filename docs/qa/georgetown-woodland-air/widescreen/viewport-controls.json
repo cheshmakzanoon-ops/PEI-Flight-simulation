@@ -1,0 +1,65 @@
+{
+  "scope": "Real viewer only, third exact viewport prospectively; no shader override or browser camera posing",
+  "pass": true,
+  "cases": {
+    "plainHasNoOptionalController": true,
+    "manualCardNavigation": true,
+    "requestedExactViewer": [
+      1280,
+      720,
+      1,
+      1280,
+      720
+    ],
+    "deviceReadyNoPaintInDispatch": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0,
+      "activeRoots": 208,
+      "scans": 1
+    },
+    "trustObservedOnBegin": true,
+    "liveAfterRealReady": {
+      "phase": "ready",
+      "admitted": true,
+      "draws": 4,
+      "activeRoots": 208,
+      "scans": 2
+    },
+    "onePixelResizeRetires": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "returnCannotRearm": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "anotherSupportedProfileStillRetiresThisFlight": {
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "wideLiveDeviceRatioMismatchRetires": {
+      "devicePixelRatio": 1.25,
+      "rendererWidth": 1280,
+      "phase": "ready",
+      "admitted": false,
+      "draws": 0
+    },
+    "unsupportedDialogUsesStock": {
+      "phase": "stock",
+      "admitted": false,
+      "draws": 0
+    },
+    "sameCssAtWrongStartDprUsesStock": {
+      "devicePixelRatio": 1.25,
+      "rendererWidth": 1600,
+      "phase": "stock",
+      "admitted": false,
+      "draws": 0
+    }
+  },
+  "errors": []
+}

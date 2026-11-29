@@ -1,0 +1,9 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -143,0 +144 @@
++import {foliageStudy,installForestObserver} from './render/woodland-air-witness.ts';
+@@ -222,0 +224 @@
++ installForestObserver(renderer);
+@@ -1374 +1376 @@
+-    else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
++    else if(forestPreview){const direct=()=>renderer.render(scene,camera);if(!foliageStudy.take(renderer,scene,camera,vegetation,SITES[activeSite].id,ui.mode,view,f,forestPreview,direct))forestPreview.render(direct);}

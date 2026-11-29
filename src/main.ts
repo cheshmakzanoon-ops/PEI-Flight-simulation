@@ -1,5 +1,5 @@
 import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
-import {forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
 import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
 import type {GeorgetownWoodlandAir} from './render/georgetown-woodland-air/controller.ts';
 import {seacowClayOptions,SEACOW_CLAY_ROUTE,SEACOW_CLAY_LABEL} from './render/seacow-clay-preview/option.ts';
@@ -925,7 +925,9 @@ async function run(){
     !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&!renderer.shadowMap.enabled&&!renderer.xr.enabled&&
     !renderer.xr.isPresenting&&!renderer.getScissorTest()&&!scene.overrideMaterial&&!scene.fog&&
     renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&renderer.outputColorSpace===THREE.SRGBColorSpace&&
-    requestedViewport!==undefined&&forestViewportMode(w,h,renderer.getPixelRatio())===requestedViewport&&q.x===0&&q.y===0&&
+    requestedViewport!==undefined&&forestViewportMode(w,h,renderer.getPixelRatio())===requestedViewport&&
+    forestViewportDeviceStillMatches(requestedViewport,innerWidth,innerHeight,window.devicePixelRatio)&&
+    (requestedViewport!=='wide-1280x720-1x'||q.z===w&&q.w===h&&g.drawingBufferWidth===w&&g.drawingBufferHeight===h)&&q.x===0&&q.y===0&&
     Math.floor(q.z*renderer.getPixelRatio())===w&&Math.floor(q.w*renderer.getPixelRatio())===h&&
     camera.parent===null&&camera.layers.mask===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
     camera.far===350000&&camera.zoom===1&&camera.aspect===q.z/q.w&&camera.view===null&&camera.filmOffset===0;
