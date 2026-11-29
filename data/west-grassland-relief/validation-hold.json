@@ -1,0 +1,51 @@
+{
+  "scope": "One historical detached western tile 7-8 archived geometry and one predeclared original point validation attempt. No player scenery, contact, paint, source geometry fit or hold locations changed.",
+  "decision": "HOLD: independent raw-return validation incomplete under fixed combined transfer budget; no height-error adjudication.",
+  "independentGeometryQualified": {
+    "localSourceCaseCount": 2472,
+    "projectedUnionOverlapM2": 0.0,
+    "slopeMPerM": 0.41205257962440467,
+    "closedTwoMetreHeightDeviationM": 4.7257216695214166e-07,
+    "continuousSourceRaisedGameSquareMetres": 13637.783537886562
+  },
+  "source": {
+    "name": "Natural Resources Canada / CanElevation, PEI 2020 point clouds",
+    "catalogue": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+    "datumAuthority": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/CanElevation-LiDARPointClouds_products_specs_EN.pdf",
+    "documentSHA256": "02dc0c513c824a107abb3e37cf3806ca3df15b5c3957f98c692a30a60b81dae0",
+    "sourceReference": "Projected LAS EPSG2961, publisher declares orthometric CGVD2013 metres; native sampling EPSG3979.",
+    "authorizedObjects": [
+      {
+        "baseName": "pei_2020_330000_733000.copc.laz",
+        "wholeSizeBytes": 167610463,
+        "etag": "\"4168eaf8acfa146804869fe563db720e-20\"",
+        "prefixAndVLRSha256": "3669e269ef328425da6f458f31b374fc6c76b462aa9ed10c99960ef25b96686b"
+      },
+      {
+        "baseName": "pei_2020_331000_733000.copc.laz",
+        "wholeSizeBytes": 135726864,
+        "etag": "\"383e36217f75dfae0f7fe4c86f09eab4-17\"",
+        "prefixAndVLRSha256": "6b9d1b0ccc9128e4c63112b8aeb5275587d1a3403e812b58ed05f1871765bb73"
+      }
+    ]
+  },
+  "sealedImmutableGeometrySHA256": "5aeacec374d8e259b7ac87c37f0d0b21426416262df14fc73111cbeb98ec479f",
+  "geometryReviewSha256": "7f84d0a7d3d44a176bc0bd20bcc647836487187ebc89a1b2cb800986fceda054",
+  "prelockedSpatialAndAbsoluteThresholdsSHA256": "5f4bf0dedc2c8a1fd31b28fef007955bfd49f9ddc8f7e01a7671d2cef357470f",
+  "pinnedObjectMetadataSHA256": "acb43f71f7d20bc36e5850a0205d5bf987601fa9007b2c61d172c34c78e7bc55",
+  "transportAttempt": {
+    "plannedFixedWindows": 8,
+    "completedBeforeHardStop": 7,
+    "sizesNativeM": [
+      16,
+      16
+    ],
+    "fixedActualCombinedCOPCBodyByteCap": 8000000,
+    "limitIncludes": "metadata authorization bodies, header revalidation, local hierarchy, and point phases across both objects",
+    "limitOutcome": "At the final fixed window the exact requested next bounded range would exceed the approved total body cap; the client refused before that request. No fallback source, retake, full-object download or partial pooled error score.",
+    "completeSourceBodyTransferVerified": false,
+    "partialStatisticsPublished": false,
+    "individualDataPersisted": false
+  },
+  "next": "Preserve and report the transport HOLD; no new optics, accelerated survey interpretation, adjusted numerical bound, or reuse of partial raw observations."
+}
