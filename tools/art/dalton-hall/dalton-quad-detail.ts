@@ -1,11 +1,12 @@
 import * as THREE from 'three';
 import {makeDaltonMaterials} from './dalton-material.ts';
 type XZ=readonly [number,number];
+export type MappedEntry={lower:XZ;upper:XZ;groundM:number};
 type Plane=readonly [number,number,number];
 const U: XZ=[.29094165,.95674080], V:XZ=[-.95674080,.29094165];
 const dot=(a:XZ,b:XZ)=>a[0]*b[0]+a[1]*b[1];
 /** Draft exterior features from three UPEI views. No photo pixels or official marks. */
-export function daltonQuadDetails(ring:readonly XZ[],planes:readonly Plane[],floor:readonly number[],m=makeDaltonMaterials()) {
+export function daltonQuadDetails(ring:readonly XZ[],planes:readonly Plane[],floor:readonly number[],m=makeDaltonMaterials(),entry?:MappedEntry) {
  const g=new THREE.Group();g.name='Dalton Heritage Quad façade, authored';
  g.rotation.y=Math.atan2(-U[1],U[0]);
  const uv=ring.map(p=>[dot(p,U),dot(p,V)] as const);
@@ -70,15 +71,27 @@ export function daltonQuadDetails(ring:readonly XZ[],planes:readonly Plane[],flo
   pane(x-.43,y+1.04,z+.133,.69,1.48);pane(x+.43,y+1.04,z+.133,.69,1.48);
  }
  // Major period cue: a restrained central masonry portal and stone stair.
- const doorXs=-.82, d=wallAt(doorXs);
+ const doorXs=entry?.upper[0]??-.82, d=wallAt(doorXs);
  const nearby=uv.map((p,i)=>[Math.abs(p[0]-doorXs)+Math.abs(p[1]-d)*2,floor[i]]).sort((a,b)=>a[0]-b[0]).slice(0,2);
- const base=(nearby[0][1]+nearby[1][1])*.5+.61;
- const rise=1.46,steps=9,tread=.265;
+ const base=entry?.groundM??((nearby[0][1]+nearby[1][1])*.5+.61);
+ const rise=1.46,steps=entry?10:9;
+ const topZ=entry?.upper[1]??d+.2, lowerZ=entry?.lower[1]??d+.2+steps*.265;
+ const tread=entry?(lowerZ-topZ)/steps:.265;
+ const stepX=(z:number)=>doorXs+((entry?.lower[0]??doorXs)-doorXs)*(z-topZ)/(lowerZ-topZ);
+ if(!(topZ>d&&tread>.18&&tread<.51&&topZ-d<2.4))throw Error('unseated mapped stair');
+ const deckY=base+rise-.09;
+ const landing=topZ-d;
+ if(entry){
+  box('stone',doorXs,deckY,d+landing*.5,2.52,.18,landing+.01);
+  for(const side of [-1,1])box('brick',doorXs+side*1.12,base+rise*.48,d+landing*.5,.27,rise*.96,landing);
+ }else box('stone',doorXs,deckY,d+.08,2.52,.18,.36);
+
  for(let j=0;j<steps;j++){
   const y=rise*(j+1)/steps;
-  box('stone',doorXs,base+y*.5,d+.2+(steps-j-.5)*tread,2.51,y,tread+.007);
+  const z=topZ+(steps-j-.5)*tread;
+  box('stone',stepX(z),base+y*.5,z,2.51,y,tread+.007);
  }
- box('stone',doorXs,base+rise-.09,d+.08,2.52,.18,.36);
+
  box('frame',doorXs,base+rise+1.23,d+.064,1.65,2.46,.128);
  pane(doorXs-.38,base+rise+1.37,d+.135,.61,1.5);pane(doorXs+.38,base+rise+1.37,d+.135,.61,1.5);
  for(const i of [-1,1]){
@@ -87,16 +100,16 @@ export function daltonQuadDetails(ring:readonly XZ[],planes:readonly Plane[],flo
   box('stone',x,base+rise+2.65,d+.32,.54,.16,.66);
   box('stone',x,base+rise+.116,d+.31,.51,.245,.65);
   for(let j=0;j<steps;j++){
-   const y=rise*(j+1)/steps+.16, z=d+.20+(steps-j-.5)*tread;
-   box('brick',doorXs+i*1.27,base+y*.5,z,.24,y,tread+.007);
-   box('stone',doorXs+i*1.27,base+y,z,.30,.105,tread+.009);
+   const y=rise*(j+1)/steps+.16, z=topZ+(steps-j-.5)*tread;
+   box('brick',stepX(z)+i*1.27,base+y*.5,z,.24,y,tread+.007);
+   box('stone',stepX(z)+i*1.27,base+y,z,.30,.105,tread+.009);
   }
  }
  box('stone',doorXs,base+rise+2.79,d+.29,2.62,.28,.61);
  box('stone',doorXs,base+rise+2.96,d+.31,2.75,.095,.62);
  // Outward geometric volume, not a painted dark square: three angular,
  // two-storey bays with masonry surrounds, dark reveals, sills and brackets.
- const bayStations=[-9.1,-.9,9.2];
+ const bayStations=[-9.1,entry?doorXs:-.9,9.2];
  for(const [index,x]of bayStations.entries()){
   const a=wallAt(x), width=index===1?2.52:2.37, y=base+4.82, y2=base+11.61;
   const pL: XZ=[x-width*.5,a-.17],qL:XZ=[x-width*.5+.39,a+.63];
@@ -174,10 +187,10 @@ export function daltonQuadDetails(ring:readonly XZ[],planes:readonly Plane[],flo
  skirt.computeVertexNormals();g.add(new THREE.Mesh(skirt,m.slate));
  // Same entrance outlined in historical and current imagery: painted iron
  // posts and angled handrail on the left and right edges of the stair.
- const near=d+.28, far=d+steps*tread+.21;
+ const near=entry?topZ+.08:d+.28,far=entry?lowerZ+.01:d+steps*tread+.21;
  const railMat=m.frame;
  const rail=(x:number,y:number,z:number,yy:number,zz:number,r:number)=>{
-  const P=new THREE.Vector3(x,y,z),Q=new THREE.Vector3(x,yy,zz),axis=Q.clone().sub(P);
+  const P=new THREE.Vector3(x+stepX(z)-doorXs,y,z),Q=new THREE.Vector3(x+stepX(zz)-doorXs,yy,zz),axis=Q.clone().sub(P);
   const obj=new THREE.Mesh(new THREE.CylinderGeometry(r,r,axis.length(),5,1),railMat);
   obj.position.copy(P).lerp(Q,.5);obj.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),axis.normalize());g.add(obj);
  };

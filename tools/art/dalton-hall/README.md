@@ -13,6 +13,8 @@ An original Three.js architectural study of Dalton Hall at the University of Pri
 - The Heritage Quad-facing WSW elevation derives its visible silhouette from public campus reference photographs. The dormers, splayed bays, brick, slate, stone surrounds, steps, and railings are original interpreted geometry and procedural finishes. The oriels and entry steps project beyond the underlying plan. The other elevations remain schematic. Future work includes the east and end elevations, more accurate window profiles, and a verified, unobstructed in-game mount.
 - The review views show an isolated model under studio daylight, not an actual flight or lighting benchmark. Detail meshes are merged into five opaque material lanes. No changes to Standard lighting, navigation, collision, streaming, or app bundles.
 
+The [Heritage Quad ground and entrance study](quad/README.md) adds an independently measured terrain crop and mapped paths to the studio. It remains separate from gameplay.
+
 ## Reproduce
 
 From the repository root, install the pinned project dependencies. `npm test` verifies the shell, all 86 reserved samples and the authored detail budget. To open the isolated studio on localhost, run:

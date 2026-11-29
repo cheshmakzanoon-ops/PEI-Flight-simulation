@@ -1,0 +1,46 @@
+{
+  "scope": "Detached studio art, no game integration or current survey claim",
+  "nativeRecordedTerrainSHA": "bed19a9f74553dd677286fa17a3f43ac43ac50eb7e695012e9baa7027554b78a",
+  "groundCoverage": [
+    95,
+    88
+  ],
+  "supportedPaths": [
+    "1568692025",
+    "1568338915",
+    "1568338914",
+    "258637450"
+  ],
+  "mappedStepRun": "1568692024",
+  "pathGeometryMeasured3D": false,
+  "joinedProjectedPathM2": 266.00909839753035,
+  "exactDTMToPathClearanceM": [
+    0.051999187,
+    0.052000831
+  ],
+  "unmeasuredApronShares362BoundaryVertices": true,
+  "modellingCanopyReadAsHistoricalPeakInterpretation": true,
+  "authoredBranchTrunkJoins": 68,
+  "frames": [
+    {
+      "file": "mapped-quad.webp",
+      "mode": "anchored",
+      "role": "reading of path and entrance",
+      "originalPngSha256": "32d03dc1683c4c07c87d7af10caa4e41bc14c4ec8d744afdfb8ed70c6b4caf59",
+      "archivedWebpSha256": "279cbcf862133026a1d5c0f56873c2ffb2305ba72576f8535b5115b484e95425",
+      "samples": 4,
+      "width": 1000,
+      "height": 680
+    },
+    {
+      "file": "authored-canopy-context.webp",
+      "mode": "canopy",
+      "role": "illustrative studio canopy/sky outside game",
+      "originalPngSha256": "7548edf3ede3094cb3426251dc96e8f4e1126c1c9145f4d1e42d43920b5a132d",
+      "archivedWebpSha256": "7bf241cef36897830f9cd7d2805b9ae067d09bd70ae6bd5cd681d44b1daac1ea",
+      "samples": 4,
+      "width": 1000,
+      "height": 680
+    }
+  ]
+}
