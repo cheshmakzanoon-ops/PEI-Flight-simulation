@@ -1,0 +1,124 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,7 @@
++import {prepareSeacowTill} from './seacow-clay-receiver.ts';
++import {drawSeacowControlled,type Prepared as SeacowPrepared} from './seacow-native.ts';
++import seacowLocalPin from './seacow-owner-local.json';
++import {SEACOW_WITNESS} from './render/seacow-stock-witness.ts';
+ import {standardKingsFieldShoulder} from './app/scenery-profile.ts';
+ import {CYYG10_GROUND_SITE,cyyg10BlocksRequested,cyyg10Registration} from './render/cyyg10-white-blocks.ts';
+ import {ELMIRA_STATION_SITE,elmiraRequested} from './render/elmira-station/site.ts';
+@@ -573,7 +577,7 @@
+   ()=>import('./render/woodland-bark.ts').then(m=>m.loadWoodlandBark(import.meta.env.BASE_URL)):undefined;
+  if(options.has('woodland3D')&&glCanopy.getParameter(glCanopy.SAMPLES)>=2){
+   void import('./render/woodland-volume.ts').then(({WoodlandVolume})=>
+-     vegetation.attachVolume(new WoodlandVolume(scene,45000,crownStream?(x,z,h,slot)=>vegetation.crownBaseLift(crownStream,x,z,h,slot):undefined,barkLoader,!options.has('stockWoodlandVolumeCull'),supportsOpaqueCanopyCoverage(glCanopy)),world,scene)).catch(()=>{});
++     vegetation.attachVolume(new WoodlandVolume(scene,45000,crownStream?(x,z,h,slot)=>(vegetation as any).crownBaseLift(crownStream,x,z,h,slot):undefined,barkLoader,!options.has('stockWoodlandVolumeCull'),supportsOpaqueCanopyCoverage(glCanopy)),world,scene)).catch(()=>{});
+  }
+  let quartermasterDocks:ReturnType<typeof addQuartermasterDocks>;
+  void dockPack.then(p=>quartermasterDocks=addQuartermasterDocks(scene,cover,world.sun,p));
+@@ -582,6 +586,86 @@
+  scene.add(aircraft.root);const audio=new EngineSound();
+  let activeSite=0,f=spawn(SITES[0],sceneSurface),acc=0,view=0,time=0,last=performance.now(),snap=true;
+  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
++ const scQA=window as any;scQA.__scTakes=[];scQA.__scSeals=[];const scErrors:string[]=[],scSite='seacow-head-coast';
++ const scRows=SEACOW_WITNESS.quads.map(q=>q.id as number);let scIx=0,scLive=0,scEnd=-1;
++ const scTile=()=>(world as any).byId.get('8-14'),scCurtain=()=>((world as any).shoreFaces as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>[]).filter(o=>o.name==='shore-to-sea surface'&&o.geometry.getAttribute('position')?.count===SEACOW_WITNESS.vertices&&Math.floor(o.geometry.getAttribute('position').getX(0)/12000)===-4&&Math.floor(o.geometry.getAttribute('position').getZ(0)/12000)===1);
++ const scOld=scCurtain();if(scOld.length!==1)throw Error('true historic regular curtain cardinality: '+scOld.length);
++ const scO=scOld[0],scM=scO.material,scG=scO.geometry,scP=scG.getAttribute('position') as THREE.BufferAttribute,scUV=scG.getAttribute('uv') as THREE.BufferAttribute;
++ for(const row of SEACOW_WITNESS.quads){const words=(scP.array as Float32Array).subarray(row.id*18,(row.id+1)*18);if(!row.p.every((v,i)=>words[i]===v))throw Error('changed old curtain '+row.id);}
++ let seacowPaint:SeacowPrepared|undefined;
++ void prepareSeacowTill(scO,{...seacowLocalPin,
++  rectangle:seacowLocalPin.rectangle as [number,number,number,number],
++  horizontalFacing:seacowLocalPin.horizontalFacing as [number,number],
++ }).then(v=>{if(!v)throw Error('Provisional art owner failed exact original source pins');seacowPaint=v;}).catch(e=>scErrors.push(String(e)));
++ const scQ=(i:number)=>Array.from((scP.array as Float32Array).subarray(i*18,(i+1)*18));
++ const scEnds=(a:number[])=>[a[0]+','+a[2],a[3]+','+a[5]];const scKeys=new Map<string,number>();
++ for(const r of scRows)for(const v of scEnds(scQ(r)))scKeys.set(v,(scKeys.get(v)??0)+1);
++ const scTail=[...scKeys.keys()].filter(v=>scKeys.get(v)===1);const scNeg:number[]=[];
++ for(let i=0;i<scP.count/6;i++)if(!scRows.includes(i)&&scEnds(scQ(i)).some(x=>scTail.includes(x)))scNeg.push(i);
++ if(scTail.length!==2||scNeg.length!==2)throw Error('unexpected coast adjacency '+JSON.stringify([scTail,scNeg]));
++ const scSha=async(v:ArrayBufferView|string)=>{const ar=typeof v==='string'?new TextEncoder().encode(v):new Uint8Array(v.buffer,v.byteOffset,v.byteLength);return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',ar as Uint8Array<ArrayBuffer>)),x=>('0'+x.toString(16)).slice(-2)).join('');};
++ let scRegistered=false;const scPins=Promise.all([scSha(scP.array),scSha(scUV.array),scSha(scM.vertexShader),scSha(scM.fragmentShader)]).then(([P,UV,V,F])=>{if(P!==SEACOW_WITNESS.position||UV!==SEACOW_WITNESS.uv)throw Error('unmatched real shore source '+JSON.stringify({P,UV}));scRegistered=true;return {P,UV,V,F};}).catch(e=>{scErrors.push(String(e));return null;});scQA.__scPins=scPins;
++ const scState=()=>{const t=scTile();return{mode:ui?.mode??'boot',route:SITES[activeSite].id,view:names[view],t:f.time,x:f.x,y:f.y,z:f.z,heading:f.heading,roll:f.bank,speed:f.speed,status:f.status,
++  captures:scQA.__scTakes.length,errors:scErrors,registered:scRegistered,artReady:!!seacowPaint,detail:t?.local.uniforms.hasDetail.value,detailBound:!!t?.detail&&t?.local.uniforms.detailMap.value===t?.detail,detailClock:t?.detailSince===undefined?null:(world as any).detailClock.value-t.detailSince,
++  lod:t?.lod,seam:t?.seams,tower:buildings?.seacowExteriorActive??false,road:roads?.sourceGeometrySha256,live:scLive,webgl:!gl.isContextLost(),canvas:[renderer.domElement.width,renderer.domElement.height]};};scQA.__scState=scState;
++ const stockDraw=renderer.render,stockRd=renderer.renderBufferDirect;
++ const scPaint=(which:'primary'|'neighbours',phase:boolean)=>{
++  const s=new THREE.ShaderMaterial().copy(Object.create(scM,{uniforms:{value:{}}}) as THREE.ShaderMaterial);s.uniforms=scM.uniforms;s.onBeforeCompile=scM.onBeforeCompile;s.customProgramCacheKey=scM.customProgramCacheKey;
++  const rows=which==='primary'?scRows:scNeg,roles=rows.map((id,j)=>'if(gl_VertexID>='+id*6+'&&gl_VertexID<'+(id+1)*6+')scOrdinal='+((j+1))+'.;').join('\n');
++  const hinge='void main(){';if(s.vertexShader.split(hinge).length!==2||s.fragmentShader.split('#include <tonemapping_fragment>').length!==2)throw Error('stock shore GLSL hinge');
++  s.vertexShader='flat varying highp float scOrdinal;\n'+s.vertexShader.replace(hinge,hinge+'\nscOrdinal=0.;'+roles);
++  // The second bank of diagnostic red codes marks the unchanged wet/lateral margin, not different source geometry.
++  const [x0,z0,x1,z1]=SEACOW_WITNESS.rect;const dry='(p.y>1.30&&min(min(p.x-('+x0+'),p.z-('+z0+')),min(('+x1+')-p.x,('+z1+')-p.z))>.30)';
++  const role=which==='primary'?'(scOrdinal+('+dry+'?0.:8.))/16.':'scOrdinal/8.';
++  s.fragmentShader='flat varying highp float scOrdinal;\n'+s.fragmentShader.replace('#include <tonemapping_fragment>','if(scOrdinal>0.){gl_FragColor=vec4('+role+','+(phase?'0.,1.':'1.,0.')+',1.);return;}\n#include <tonemapping_fragment>');
++  return s;
++ };
++ renderer.render=function(s,c){
++  if(s!==scene||c!==camera||ui?.mode!=='flight')return stockDraw.call(this,s,c);
++  const target=[16,18][scIx],now=f.time;scLive++;
++  if(target===undefined||scErrors.length)return stockDraw.call(this,s,c);
++  if(now<target-.011112)return stockDraw.call(this,s,c);
++  if(now>target+.16){scErrors.push('missed registered flight '+target+' at '+now);return stockDraw.call(this,s,c);}
++  const plane={x:f.x,y:f.y,z:f.z,t:now,bank:f.bank,heading:f.heading};
++  const marks:THREE.ShaderMaterial[]=[],oldQueue:string[]=[],oldGroups:Record<string,number>={},scObj=(o:THREE.Object3D)=>{
++   if(o===scO)return 'selected regular curtain';if(o===(world as any).woodOldOcean)return 'ocean';if(o===scTile()?.fine)return 'ground 8-14';
++   if(o.name.startsWith('Seacow ·'))return 'tower: '+o.name;
++   if(o===(vegetation as any).crown||o===(vegetation as any).shade)return o.name;
++   if(o.name==='shore-to-sea surface')return 'other curtain';
++   if(o===(buildings as any)?.seacow?.owner)return 'separate original building tile (includes keeper area)';
++   if([...(roads as any)?.visible?.values()??[]].includes(o))return 'road';return '';};
++  let nTargets=0,stockCost:{calls:number;tri:number}|undefined;
++  const bind=(queue:string[],groups:Record<string,number>,mark?:THREE.Material)=>{renderer.renderBufferDirect=function(...a){const obj=a[4];const role=scObj(obj);if(role)groups[role]=(groups[role]??0)+1;
++   queue.push([obj.uuid,a[2].uuid,a[3].uuid,a[5]?.start??0,a[5]?.count??0].join(':'));
++   if(obj===scO){if(a[2]!==scG||a[3]!==scM)throw Error('registered shore pointer mismatch');nTargets++;if(mark)a[3]=mark;}
++   return stockRd.apply(this,a);};};
++  let result:any;
++  try{
++   const st=scState();if(st.route!==scSite||st.view!=='Chase'||f.status!=='flying'||!scRegistered||scG!==scO.geometry||scM!==scO.material||scO.parent!==scene||!scO.visible||scG.index||scG.groups.length||Object.keys(scG.attributes).sort().join('/')!=='position/uv'||scG.drawRange.start!==0||scG.drawRange.count!==Infinity||!scM.depthTest||!scM.depthWrite||scM.transparent||scM.side!==THREE.DoubleSide||scO.matrixWorld.elements.toString()!=='1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1'||renderer.getScissorTest()||renderer.getRenderTarget()||scene.overrideMaterial||!st.detailBound||st.lod!==112)throw Error('invalid stock owner/scene '+JSON.stringify(st));
++   bind(oldQueue,oldGroups);result=stockDraw.call(this,s,c);renderer.renderBufferDirect=stockRd;
++   stockCost={calls:renderer.info.render.calls,tri:renderer.info.render.triangles};
++   if(nTargets!==1||!oldGroups['ground 8-14']||!oldGroups.ocean)throw Error('missing submitted owner '+JSON.stringify(oldGroups));
++   const immediate=renderer.domElement.toDataURL('image/png');const frames:Record<string,unknown>={};
++   const textures=()=>Object.entries(scM.uniforms).filter(([,u]:any)=>u.value?.isTexture).map(([name,u]:any)=>[name,u.value.uuid,u.value.version,u.value.source.version]),before=JSON.stringify(textures());
++   for(const [kind,k]of [['primary',false],['primary',true],['neighbours',false],['neighbours',true]] as const)marks.push(scPaint(kind,k));
++   for(const [ix,tag]of ['old','A','B','NA','NB','restore'].entries()){
++    const qq:string[]=[],gg:Record<string,number>={};nTargets=0;
++    const marker=ix>0&&ix<5?marks[ix-1]:undefined;
++    bind(qq,gg,marker);stockDraw.call(this,s,c);renderer.renderBufferDirect=stockRd;
++    frames[tag]={png:renderer.domElement.toDataURL('image/png'),sameQueue:JSON.stringify(qq)===JSON.stringify(oldQueue),sameNamed:JSON.stringify(gg)===JSON.stringify(oldGroups),nTarget:nTargets,calls:renderer.info.render.calls,tri:renderer.info.render.triangles};
++   }
++   const v=scTile().fine.geometry;const vb:Record<string,ArrayBufferView|string>={};for(const [k,a]of Object.entries(v.attributes) as [string,THREE.BufferAttribute][])vb[k]=a.array;vb.index=v.index.array;vb.groundV=scTile().local.vertexShader;vb.groundF=scTile().local.fragmentShader;const publicTerrain=(terrain as any).spec,publicCover=cover.sourceSha;
++   scQA.__scSeals.push(Promise.all(Object.entries(vb).map(async([k,b])=>[k,await scSha(b)] )).then(q=>({groundSources:Object.fromEntries(q),terrain:publicTerrain.file,cover:publicCover})));
++   const art=seacowPaint&&drawSeacowControlled(renderer,camera,()=>stockDraw.call(this,s,c),seacowPaint);
++   if(!art)throw Error('Provisional art failed its frozen live hold');
++   scQA.__scTakes.push({art,pose:st,plane,view:camera.matrixWorldInverse.elements.slice(),projection:camera.projectionMatrix.elements.slice(),model:scO.matrixWorld.elements.slice(),eye:camera.position.toArray(),whole:scG.getAttribute('position').count,
++     real:immediate,frames,cost:stockCost,draws:oldQueue.length,submitted:oldGroups,textureStable:before===JSON.stringify(textures()),materialUniforms:Object.keys(scM.uniforms),registeredRows:[...scRows],negatives:scNeg.map(id=>({id,p:scQ(id)})),allPrimary:SEACOW_WITNESS.quads,samples:gl.getParameter(gl.SAMPLES),glError:gl.getError(),paused:false});
++   for(const m of marks)m.dispose();scEnd=now;scIx++;
++  }catch(e){scErrors.push(String(e));if(result===undefined&&oldQueue.length===0){renderer.renderBufferDirect=stockRd;result=stockDraw.call(this,s,c);}}
++  finally{renderer.renderBufferDirect=stockRd;}
++  return result;
++ };
++
+  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
+  const cameraCycle=()=>{view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+  const input=new Input(code=>{if(!ui)return;
+@@ -1665,7 +1749,7 @@
+    }
+    if(standReady&&canStart&&miscoucheDef&&!miscoucheArt&&!miscoucheRejected){
+     try{
+-     miscoucheArt=miscoucheDef.createMiscoucheFill(scene,vegetation.crownFillMaterial(),(x,z)=>
++     miscoucheArt=miscoucheDef.createMiscoucheFill(scene,(vegetation as any).crownFillMaterial(),(x,z)=>
+       cover.distance(terrain,x,z)>=125&&world.surface(x,z).land?world.visualGroundHeight(x,z):undefined,chooseMiscoucheStandard);
+     }catch{/** The isolated optional art may remain absent. */}
+     if(!miscoucheArt)miscoucheRejected=true;
+@@ -1896,7 +1980,7 @@
+    Object.assign(window,{islandAirDiagnostics:{woodShoreJoin:world.woodSeamState,eastPointWallAvailable:eastWallPreview?.available??false,eastPointWallSubmitted:eastWallDrawn,eastPointWalls:eastWallPreview?{phase:eastWallPreview.phase,gain:eastWallDrawn?1:0}:null,seawardRoof:seawardRoof?.state??{phase:'inactive',submitted:false},regularNorthRim:world.regularNorthRimState,west2Rim:world.west2RimState,south21Rim:world.south21RimState,foundersWestWall:buildings?.foundersWestActive??false,georgetownSchoolWallStage:buildings?.georgetownSchoolWallStage,georgetownSchoolWalls:buildings?.georgetownSchoolWallsActive??false,olearyWarehouse150:buildings?.olearyWarehouseActive?'authored':'stock',olearyIndustrial192:buildings?.standardIndustrialDrawn||buildings?.olearyIndustrialActive?'authored':'stock',olearyIndustrialStandard:standardIndustrial,olearyIndustrialReady:buildings?.standardIndustrialReady??false,olearyExterior:buildings?.olearyExteriorActive||buildings?.standardOlearyStationDrawn?'authored':'stock',olearyStationReady:buildings?.standardOlearyStationReady??false,olearyStationUnavailable:buildings?.standardOlearyStationUnavailable??false,dalvayExterior:buildings?.dalvayExteriorActive?'authored':'stock',dalvayGlazing:buildings?.dalvayExteriorActive&&dalvayGlazingActive?'reflected':'stock',dalvayWaterOptics:endLake?{active:true,visualOnly:true,receivers:['17-12','17-13']}:dalvayVisual?.state??null,dalvayWaterAdmission:dalvayOpticsAdmission,dalvayWaterStandard:standardLake,dalvayWaterReady:standardLakeSeat?.ready??false,standardKnight:knightStandard,standardKnightReady:buildings?.knightExteriorReady??false,standardKnightUnavailable:knightDispatch()&&buildings?.knightExteriorUnavailable===true,sourisKnightExterior:buildings?.knightExteriorActive?'authored':'stock',seacowExterior:buildings?.seacowExteriorActive?'authored':'stock',basilicaSun:basilicaSun?.state??null,basilicaExterior,regionalWind:regionalWind?.diagnostics()??null,sourisShoreline:sourisShoreline?.state??null,panmurePasture:panmurePasture?.state??null,standardMeadow:standardMeadow?.state??null,regionalCanopy:regionalCanopy?.state??null,pointPrim:pointPrim?.state??null,hogPhoto:world.hogPhoto?.opacity.value===1,hogWestAerial:world.westDuneOptics?.gain.value===1,duneSand:duneSand?.note()??null,grassCoast:grassCoast?.diagnostics()??null,basinSandStandard:basinSandStandard?.state??null,indianRiver:buildings?.indianRiverActive??false,indianRiverLocalLens:localRiverLens,indianRiverStandard:standardRiver,indianRiverStandardReady:standardRiverSeat?.ready??false,kingsRidgePreview:ridgePreview,kingsRidgeStandard:standardRidge,kingsRidgeAuthority:!!(ridgePreview?crownGround:standardRidgeGround)&&buildings?.kingsRidgeOwnerLive===true,kingsRidgeContact:world.kingsRidgeContactActive,princeLandscape:world.princeLandscapeActive,princeLandscapeReady:world.princeLandscapeReady,indianRiverSun:churchCohort?.groundSun.live.value===1||!!endRiver,indianRiverDetail:churchCohort?.art.detail??standardRiverSeat?.activeCohort?.detail()??null,indianRiverPrepared:buildings?.indianRiverPrepared??false,indianRiverShadowReceivers:endRiver?4:vegetation.stMarysShadowReceivers,indianRiverShadowTriangles:riverReceiver?.triangles??vegetation.stMarysShadowTriangles,indianRiverReceiverState:riverReceiver??null,provinceGrass:grass?.stream.state??null,provinceFields:fieldStudy?.stream.state??null,cropRowsReview:!!world.fieldPilot,beaconsfieldReview:buildings?.beaconsfieldPreviewActive??false,beaconsfieldGrade:!!museumShadow?.live,beaconsfieldGradeShadows:museumShadow?.count??0,beaconsfieldGradeShadowTriangles:museumShadow?.triangles??0,greenGablesReview:buildings?.greenGablesPreviewActive??false,greenGablesBarnReview:buildings?.greenGablesBarnPreviewActive??false,summersideStation:buildings?.summersideStationActive??false,stDavids:buildings?.stDavidsActive??false,stDavidsGroundSun:georgetownGroundSun?.live.value===1,site:SITES[activeSite].id,mode:ui.mode,camera:names[view],x:f.x,z:f.z,altitude:f.y,heading:f.heading,bank:f.bank,speed:f.speed,throttle:f.throttle,engineOut:f.engineOut,
+     summersideTerminalWallPreview:buildings?.terminalWallActive??false,summersideTerminalWallDrawn:buildings?.terminalWallDrawn??false,
+     newGlasgowRoofTone:buildings?.newGlasgowRoofToneActive??false,
+-    legacyShore:world.legacyShoreState,openCoast:world.openCoastState,panmureCoast:world.panmureCoastState,tryonCoast:world.tryonCoastState,tryonRockPreview:world.tryonRockActive,tryonRockState:world.tryonRockState,capeWetState:world.capeWetState,...(world.capeTryonSkySeat?{capeTryonSkySeat:world.capeTryonSkySeat.state}:{}),shoreFoamDetail:standardBreakers,openRipples,hangar9ApronPhase:hangar9Apron?.phase??null,hangar9ApronDrawn:hangar9Apron?.active??false,princeRoofContact:buildings?.princeRoofContactActive??false,princeSurveyRoof:buildings?.princeSurveyRoofActive??false,townWallStudy:buildings?.townWallReview??false,townWallProfile:buildings?.townWallProfile??null,nearshoreStandard:nearshoreStandard?.state??null,nearshoreFoamStudy:world.nearshoreFoamArmed&&world.nearshoreFoamMode.value>=1.5&&world.nearshoreLocalGain.value>0,canopyLight:directionalCanopy,northCape:(northCape??streamedCape?.art)?.counts??null,adaptiveTerrain:world.adaptiveState,forestFloor:world.floorState,dispatchStandHeight:dispatchStand?{state:dispatchStand.state,adjusted:vegetation.dispatchStandAdjusted}:null,buildingShadows:world.buildingShadows?.state??null,hedgerows:{...hedgeStream.state,visible:vegetation.hedgeCount},woodlandStream:forestStream.state,miscoucheFill:miscoucheArt?.mesh.visible?miscoucheArt.total:0,miscoucheFillGain:miscoucheArt?.gain??0,woodlandVolume:vegetation.volumeCount,woodlandCull:vegetation.woodlandCull,woodlandBark:barkLoader?vegetation.woodlandBark:null,woodlandCrown:crownStream?{...crownStream.state,rosterEligible:vegetation.crownBaseCount}:null,woodlandGroundedShadows:vegetation.groundedShadowCount,rollingForestShadows:vegetation.rollingShadowState,rollingForestPreflight:rollingPreflight,woodlandHeights:forestHeights?.ids??[],mappedLaneCanopy:tryMappedLaneCanopy?vegetation.openRoadLaneState:null,summersideOpenGround:frontageArmed?vegetation.openRoadLaneState:null,aerialPerspective:daylight?.armed&&daylight.gain.value>0,orthophotoSeams:ortho?.diagnostics(),marsh:marsh?.diagnostics(),marshFoliage:foliage?.diagnostics(),rudderAngle:aircraft.rudderAngle(),altitudeAngles:aircraft.altitudeAngles(),controlAngles:aircraft.controlAngles(),inlandSurveys:terrain.inlandGrids.map(g=>g.spec.id),coastalSurveys:terrain.coastalSurveys,coastalRefinements:terrain.coastalRefinements,coastalBenches:world.coastalBenches,shelteredWater:world.shelteredWater,bowleyPond:world.bowleyPond,cavendishWaterCore:world.hasFreshwaterSource(DUNELANDS.id)?DUNELANDS.id:null,standardCavendishWater:standardDunelands,standardCavendishReady:cavendishSeat?.ready??false,standardCavendishUnavailable:cavendishSeat?.unavailable??false,
++    legacyShore:world.legacyShoreState,openCoast:world.openCoastState,panmureCoast:world.panmureCoastState,tryonCoast:world.tryonCoastState,tryonRockPreview:world.tryonRockActive,tryonRockState:world.tryonRockState,capeWetState:world.capeWetState,...(world.capeTryonSkySeat?{capeTryonSkySeat:world.capeTryonSkySeat.state}:{}),shoreFoamDetail:standardBreakers,openRipples,hangar9ApronPhase:hangar9Apron?.phase??null,hangar9ApronDrawn:hangar9Apron?.active??false,princeRoofContact:buildings?.princeRoofContactActive??false,princeSurveyRoof:buildings?.princeSurveyRoofActive??false,townWallStudy:buildings?.townWallReview??false,townWallProfile:buildings?.townWallProfile??null,nearshoreStandard:nearshoreStandard?.state??null,nearshoreFoamStudy:world.nearshoreFoamArmed&&world.nearshoreFoamMode.value>=1.5&&world.nearshoreLocalGain.value>0,canopyLight:directionalCanopy,northCape:(northCape??streamedCape?.art)?.counts??null,adaptiveTerrain:world.adaptiveState,forestFloor:world.floorState,dispatchStandHeight:dispatchStand?{state:dispatchStand.state,adjusted:vegetation.dispatchStandAdjusted}:null,buildingShadows:world.buildingShadows?.state??null,hedgerows:{...hedgeStream.state,visible:vegetation.hedgeCount},woodlandStream:forestStream.state,miscoucheFill:miscoucheArt?.mesh.visible?miscoucheArt.total:0,miscoucheFillGain:miscoucheArt?.gain??0,woodlandVolume:vegetation.volumeCount,woodlandCull:vegetation.woodlandCull,woodlandBark:barkLoader?vegetation.woodlandBark:null,woodlandCrown:crownStream?{...crownStream.state,rosterEligible:(vegetation as any).crownBaseCount}:null,woodlandGroundedShadows:vegetation.groundedShadowCount,rollingForestShadows:vegetation.rollingShadowState,rollingForestPreflight:rollingPreflight,woodlandHeights:forestHeights?.ids??[],mappedLaneCanopy:tryMappedLaneCanopy?vegetation.openRoadLaneState:null,summersideOpenGround:frontageArmed?vegetation.openRoadLaneState:null,aerialPerspective:daylight?.armed&&daylight.gain.value>0,orthophotoSeams:ortho?.diagnostics(),marsh:marsh?.diagnostics(),marshFoliage:foliage?.diagnostics(),rudderAngle:aircraft.rudderAngle(),altitudeAngles:aircraft.altitudeAngles(),controlAngles:aircraft.controlAngles(),inlandSurveys:terrain.inlandGrids.map(g=>g.spec.id),coastalSurveys:terrain.coastalSurveys,coastalRefinements:terrain.coastalRefinements,coastalBenches:world.coastalBenches,shelteredWater:world.shelteredWater,bowleyPond:world.bowleyPond,cavendishWaterCore:world.hasFreshwaterSource(DUNELANDS.id)?DUNELANDS.id:null,standardCavendishWater:standardDunelands,standardCavendishReady:cavendishSeat?.ready??false,standardCavendishUnavailable:cavendishSeat?.unavailable??false,
+     ...(quaySeat?{quartermasterQuay:{ready:quaySeat.ready,unavailable:quaySeat.unavailable,
+      admitted:quayAdmitted,submitted:(quayCandidate?.draws??0)>quayDraws}}:{}),
+     standardPrinceLowField:!!princeLowFieldSeat,standardPrinceLowFieldReady:princeLowFieldSeat?.ready??false,

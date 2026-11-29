@@ -1,0 +1,10 @@
+{
+  "scope": "Detached, material-only scene comparison on authenticated existing Seacow Head coastal sidewall. No new rock geology, date, land class, water physics, collision, native terrain, spectrum source or current erosion claim.",
+  "originalRoute": "seacow-head-coast",
+  "historicalMaterialSource": {"record":76706,"class":"Thick and continuous till","heritageContext":"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=16732"},
+  "lane": {"country":"Canada","stockTerrainTile":"8-14","sidewallGroup":"-4,1","confirmedSourceQuadIds":[1232,1233,1234,1235,1236,1240,1241],"exactP":"044ec5bd8e06296167344e6b40498b7fd7c9189c2df7a5eb0b56fe848165550a","exactUv":"776f93758e4d09ee470d16c7e774cd84fece93087da6a36fca2c852183ba0abf"},
+  "camera": {"view":"Chase","viewport":[1200,760],"nominalModelSeconds":[16,18],"noPilotOverride":true,"minimumMovementM":60},
+  "featureLimits": {"useOnlyPosUvPinAndLiveShaderHash":true,"bladeStartFadeM":12,"bladeTerminalFadeM":12,"minimumArtHeightAboveGameDatumM":1.30,"noWetOwnerTint":true,"sameWorldPositionAndUv":true,"sameNativeQueueAndDrawCallsAndTriangleCounts":true,"sameAlphaAndOrdinaryRestore":true},
+  "acceptance": {"eachFrameNativeMarkerMinimum":1200,"eachFrameChangedRgbGreaterThanTwo":600,"eachFrameChangedRgbGreaterThanSix":175,"zeroCodeAnyOutsideUndilatedNativeMarker":true,"noGroundWaterOrPeerChanges":true,"independentArtReviewRequired":true},
+  "limits": "Provisional material can only make existing terrain visually more varied, not put a thick continuous measured bank in the world. Do not promote if native shore is masked, patchiness looks synthetic, dark material changes wet strips, or the existing landmark/canopy fails restoration."
+}

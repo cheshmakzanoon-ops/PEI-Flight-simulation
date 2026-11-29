@@ -1,0 +1,33 @@
+# Seacow Head: detached red-clay coast study
+
+![Two actual neutral Chase poses with the stock bank and the original V1 material in matched views](moving-clay-comparison.webp)
+
+This first material study passed the technical isolation check but did
+**not** pass art review. The more red and darker bank is a real native
+game image, not a composited background. Its regular vertical pattern
+still looks like a retaining wall at flight size. No new bank, shoreline
+or material is available in the playable build.
+
+The seven exact stock quads follow about **317 m** of the old game bank
+near the Seacow Head Lighthouse. The [Parks Canada heritage record](https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=16732)
+describes red clay soil banks at this site. Historical CanCoast record
+76706 records till, not a claim of exposed sandstone or present-day
+sediment at each metre. The palette and surface pattern are original
+and contain no borrowed pixels. The broader dated shape screen did
+not qualify a continuous model reconstruction. Do not treat the existing
+geometry as a surveyed or modern cliff.
+
+| Ordinary Chase pose | Material pixels changed above six RGB levels | Any changes outside the independently projected signed face |
+| --- | ---: | ---: |
+| 16.022 s | 3,292 | 0 |
+| 18.044 s | 5,945 | 0 |
+
+The aircraft moved **102.4 m** between samples. All marked wet/margin
+and true neighboring pixels were unchanged. Ocean, original ground,
+lighthouse, existing building, roads, and foliage submitted in the same
+order. The candidate added no draw or triangle to those frames. Stock
+and restoration were byte-identical, including alpha. The old pale
+line is still present; it was not repaired by changing colors.
+
+Read the [independent projection and appearance receipt](independent-review.json)
+or [rebuild the detached comparison](../../../tools/art/seacow-clay-study/).
