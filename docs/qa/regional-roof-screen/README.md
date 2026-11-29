@@ -35,9 +35,11 @@ frame reproduced the exact original bytes.
 
 This is [one completed viewport comparison](oleary-first-view.json).
 The process wall cap ended that initial run before a second finished
-image. A fresh run keeps the same simulation-time windows and source,
-with only a longer wall-clock allowance. Do not treat this as two
-confirmed viewports or a new asset.
+image. The [completed recovered replay](oleary-native-pair.md) preserves the
+same two simulation-time windows and source, with an actual second
+frame and independent original-shape checks. The first incomplete
+run is kept separately and is not substituted for either finished
+frame.
 
 ## Source custody
 

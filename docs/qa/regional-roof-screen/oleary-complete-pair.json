@@ -1,0 +1,272 @@
+{
+  "receipt": {
+    "scope": "Actual stock O\u2019Leary Standard Chase, diagnostic colors only; this does not measure real-world roof height",
+    "frames": [
+      {
+        "route": "oleary-railway-low",
+        "ids": [
+          124,
+          180
+        ],
+        "spans": [
+          [
+            8631,
+            8769
+          ],
+          [
+            12765,
+            12867
+          ]
+        ],
+        "flatHeightSpreadY": [
+          0,
+          0
+        ],
+        "indexCount": 32142,
+        "exactPose": {
+          "x": -78519.29010562437,
+          "z": -23274.58571539247,
+          "y": 101.22001377409663,
+          "heading": 3.857177646907468,
+          "pitch": 0.0400000000007581,
+          "bank": 0,
+          "gamma": 0.007120698863693309,
+          "speed": 52.125417405822944,
+          "throttle": 0.56,
+          "engineOut": false,
+          "time": 18.07777777777805,
+          "vertical": 0.37116626384846024,
+          "alpha": 0.05687943232668619,
+          "stalled": false,
+          "status": "flying",
+          "notice": ""
+        },
+        "camera": [
+          -78504.91242340837,
+          105.38145561791454,
+          -23291.388831262822
+        ],
+        "eye": [
+          -0.7564026966964492,
+          -0.06875556944193768,
+          0.6504826147569619,
+          0,
+          -1.3877787807814454e-17,
+          0.9944602033903741,
+          0.10511376633332004,
+          0,
+          -0.6541062302335449,
+          0.07950833631444373,
+          -0.7522123796017783,
+          0,
+          -74616.3700063057,
+          -3650.5880450217333,
+          33534.9326457488,
+          1
+        ],
+        "projection": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "seal": {
+          "P": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "top": "3bbcfea6d2ef1f8043cdc5297f10eb604aefd32347b17162a49ef1291572040b",
+          "index": "1f1fcf49ec32307ad886384eeee2a3e3e06b5cc1d5e9d3e66a40d3a29e89e9e9",
+          "match": true
+        },
+        "originalAperture": "e5f98117b4e2920eea49e470635cac0833634d6b1d77f097503e4ff29bde1f4b",
+        "roleRows": [
+          {
+            "row": 124,
+            "roofPixels": 550,
+            "A": {
+              "calls": 165,
+              "tris": 338034,
+              "pngSHA256": "120cb93e48d11ca432a04eae62412bb245a3fc0f78d00856766e17c0f5d2a660",
+              "rgbaSHA256": "b831a8fc4b6a55c8aa16679cf9550fd5757f75744ae4a2423bc5e22b3fcd8bc3"
+            },
+            "B": {
+              "calls": 165,
+              "tris": 338034,
+              "pngSHA256": "52b0a721c68025c5355d80e03d54b69bd88ec49d26760555b0c23cb5c2a1bb8e",
+              "rgbaSHA256": "4ba3a54254414e2e8f0586535e8c29b32ed6d038e18222a90d62df24df450f44"
+            }
+          },
+          {
+            "row": 180,
+            "roofPixels": 266,
+            "A": {
+              "calls": 165,
+              "tris": 338034,
+              "pngSHA256": "7c7158735a93bc4f6e9bc629985b812782efe2d1b6b2c156e7a4a216e4cc4b09",
+              "rgbaSHA256": "b2b9ff4c33dde7c1b56fb03a4097eff92848b1fb964cc644aa02d592c75d8ce0"
+            },
+            "B": {
+              "calls": 165,
+              "tris": 338034,
+              "pngSHA256": "53f1ea1c47b00e86d9182ea0840b9e5a8a40516e8155d83af343fd0124977441",
+              "rgbaSHA256": "4493912be20b2ab354feaa3e79621d074c3975d14c4d6f23fac8ee1866b571db"
+            }
+          }
+        ],
+        "exactRestore": true,
+        "queueSha256": "8738a56edf91e00f57273cce70335ca49634bed1c5995996bb8a576ff3baa30c",
+        "calls": 165,
+        "triangles": 338034
+      },
+      {
+        "route": "oleary-railway-low",
+        "ids": [
+          124,
+          180
+        ],
+        "spans": [
+          [
+            8631,
+            8769
+          ],
+          [
+            12765,
+            12867
+          ]
+        ],
+        "flatHeightSpreadY": [
+          0,
+          0
+        ],
+        "indexCount": 32142,
+        "exactPose": {
+          "x": -78648.13459788394,
+          "z": -23116.252456601946,
+          "y": 102.70513700304105,
+          "heading": 3.857177646907468,
+          "pitch": 0.04000000000000632,
+          "bank": 0,
+          "gamma": 0.0071605298825974184,
+          "speed": 52.13817577041346,
+          "throttle": 0.56,
+          "engineOut": false,
+          "time": 22.06666666666756,
+          "vertical": 0.3733337752735912,
+          "alpha": 0.0568395626550249,
+          "stalled": false,
+          "status": "flying",
+          "notice": ""
+        },
+        "camera": [
+          -78633.92574284057,
+          106.86831162098211,
+          -23132.84803836904
+        ],
+        "eye": [
+          -0.7563628473985824,
+          -0.06890464895748016,
+          0.65051317621333,
+          0,
+          0,
+          0.9944368727092573,
+          0.10533425936623117,
+          0,
+          -0.6541523087745763,
+          0.07967092034286344,
+          -0.7521551046005155,
+          0,
+          -74608.18592981412,
+          -3681.501545690615,
+          33741.65816263674,
+          1
+        ],
+        "projection": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "seal": {
+          "P": "2b7bf5ba37218c6c8ab7948228607be25f95cb91054fa8158c7bf1b3bb7600f9",
+          "top": "3bbcfea6d2ef1f8043cdc5297f10eb604aefd32347b17162a49ef1291572040b",
+          "index": "1f1fcf49ec32307ad886384eeee2a3e3e06b5cc1d5e9d3e66a40d3a29e89e9e9",
+          "match": true
+        },
+        "originalAperture": "e972898a4ab8aedc1b40b900cd67d27108276507a4fd1255e40981cd18736496",
+        "roleRows": [
+          {
+            "row": 124,
+            "roofPixels": 3463,
+            "A": {
+              "calls": 164,
+              "tris": 328262,
+              "pngSHA256": "c3500a4f73dd535d67d6ae860afa403ecb3b11c4e4efb900d6cbc5555e89952a",
+              "rgbaSHA256": "df8901a40fa58ec83b7548754f5c04d039e0065e3ceb5ed01ddd0f7c0fac1029"
+            },
+            "B": {
+              "calls": 164,
+              "tris": 328262,
+              "pngSHA256": "4228204b61f45627705de8ca2e1032db5363180c68b9d89fba50a8382091c1eb",
+              "rgbaSHA256": "b227dd1d2ddbbe9982964f9e8bfac8c2f057acb1fb2b093db42469cb0d4481c4"
+            }
+          },
+          {
+            "row": 180,
+            "roofPixels": 2087,
+            "A": {
+              "calls": 164,
+              "tris": 328262,
+              "pngSHA256": "f10ec58b9fa95ef5155d65086000464d59a99bad81b2a77992c0de3de2ee981b",
+              "rgbaSHA256": "a00360eb98723a124642c84006459e4cae3a29245b5a6452d105ececf0e50222"
+            },
+            "B": {
+              "calls": 164,
+              "tris": 328262,
+              "pngSHA256": "7177686c18a60c9a069de979b1bf43d13615be4d4c583973d07349ef9d34fae4",
+              "rgbaSHA256": "5b4e3eae2790ecb9577a05482a69a4587a05cba5d986e748772faaece983f9cd"
+            }
+          }
+        ],
+        "exactRestore": true,
+        "queueSha256": "1a0bb01803d6909c0d1772d4b52f4d472db65ed806ad0ed2dd6fad6c91939a39",
+        "calls": 164,
+        "triangles": 328262
+      }
+    ],
+    "errors": [],
+    "pass": true,
+    "dispatch": {
+      "route": "oleary-railway-low",
+      "mode": "dispatch",
+      "view": 0,
+      "t": 0,
+      "exists": true,
+      "frames": 0,
+      "error": null
+    },
+    "travelM": 204.133103696712
+  },
+  "capsuleSHA256": "594978a3749c95794dbcd58ccbdfd5771fbb9a10f1451702abe390aa6806017d"
+}

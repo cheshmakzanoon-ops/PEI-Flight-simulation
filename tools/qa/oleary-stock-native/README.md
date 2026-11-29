@@ -32,6 +32,18 @@ PEI_CHROME=/path/to/chromium python qa/capture.py 4836 raw
 Use the pinned Node dependencies, Chromium, Python with Playwright,
 NumPy, and Pillow. On command-emulated WebGL let the host test run
 longer than its 22 *simulated* seconds. The code stores the two actual
-background frames with run-compressed lossless diagnostic differences
+background frames with sparse lossless diagnostic differences
 and itemized source/queue proof. No renderer benchmark or user FPS is
 inferred.
+
+
+To verify the archived paired stock pixel counts without opening
+Chromium, run from the project root:
+
+```sh
+python tools/qa/oleary-stock-native/capsule.py check docs/qa/regional-roof-screen
+```
+
+The compact archive carries original-size context and full-viewport
+sparse differences. It does not reconstruct the unchanged full-screen
+background.

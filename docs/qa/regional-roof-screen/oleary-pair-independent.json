@@ -1,0 +1,55 @@
+{
+  "scope": "Independent saved native old aliases and unpadded source triangle matching, no art/height/current roof or environment claim.",
+  "route": "oleary-railway-low",
+  "complete": true,
+  "travelM": 204.133103696712,
+  "rawReceiptSHA256": "beabd74a113ca324de7b921166b31be15a60b9b67ec7ada0fbb6aebd9c0ded19",
+  "rows": [
+    {
+      "t": 18.07777777777805,
+      "counts": [
+        {
+          "qOrdinal": 124,
+          "markedVisiblePixels": 550,
+          "rgbaSameArmScope": true,
+          "exactClosedTriangleSpill": 0,
+          "projectedRoofAreaPx2": 494.10278743719215
+        },
+        {
+          "qOrdinal": 180,
+          "markedVisiblePixels": 266,
+          "rgbaSameArmScope": true,
+          "exactClosedTriangleSpill": 0,
+          "projectedRoofAreaPx2": 359.48448684195205
+        }
+      ],
+      "draws": 165,
+      "triangles": 338034,
+      "activeIndexCount": 32142,
+      "sameStockQueueAlphaRestore": true
+    },
+    {
+      "t": 22.06666666666756,
+      "counts": [
+        {
+          "qOrdinal": 124,
+          "markedVisiblePixels": 3463,
+          "rgbaSameArmScope": true,
+          "exactClosedTriangleSpill": 0,
+          "projectedRoofAreaPx2": 3370.1951377110636
+        },
+        {
+          "qOrdinal": 180,
+          "markedVisiblePixels": 2087,
+          "rgbaSameArmScope": true,
+          "exactClosedTriangleSpill": 0,
+          "projectedRoofAreaPx2": 2028.177683683526
+        }
+      ],
+      "draws": 164,
+      "triangles": 328262,
+      "activeIndexCount": 32142,
+      "sameStockQueueAlphaRestore": true
+    }
+  ]
+}
