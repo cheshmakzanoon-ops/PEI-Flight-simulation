@@ -1,0 +1,13 @@
+{
+  "scope":"Detached terrain-candidate feasibility only, assessed against author source. Not a passed independent validation or game mesh.",
+  "supportDilationMetres":8,
+  "edgeTransitionMetres":4.25,
+  "minimumSignedDryMetres":6,
+  "minimumSurfaceDatumHeightMetres":1.25,
+  "maximumDSMHeightAboveGroundMetres":0.8,
+  "minimumInboardAuthorityOnCoreM2":250,
+  "nativeAllPeerClearanceExtraMetres":2.71,
+  "maximumPreparedSlopeMPerM":1.75,
+  "targetOnStrongCoreMaximumAuthorP90ErrorM":0.85,
+  "notes":"This supports modelling feasibility only. A layer is not an admitted current source or current cliff. Independent original point-cloud controls, exact external beta geometry/draw/sea/lens, and actual render visibility remain required."
+}

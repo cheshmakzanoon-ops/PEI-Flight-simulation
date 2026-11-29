@@ -1,0 +1,9 @@
+{
+  "scope": "Geometry-only analytical check after the frozen detached Cape blend failed. It cannot approve a mesh.",
+  "usesAllOriginalCohortCentres": 502,
+  "maximumSlopeMPerM": 1.75,
+  "maximumAuthorP90M": 0.85,
+  "requiredConformingFraction": 0.90,
+  "publishedGameAreaMustRemainUnchanged": true,
+  "method": "Bound every scoped centre by all immutable surveyed-window exterior samples through a Euclidean Lipschitz interval. Ruling out enough centres rules out this support. Passing a necessary bound cannot qualify an alternative, as interior-interior constraints and exact mesh tests are not included."
+}

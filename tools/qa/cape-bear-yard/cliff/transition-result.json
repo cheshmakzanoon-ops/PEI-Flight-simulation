@@ -1,0 +1,55 @@
+{
+  "status": "hold",
+  "changesPlayableBuild": false,
+  "notIndependentTerrainValidation": true,
+  "method": "Necessary slope bound against immutable exterior; matched Python and TypeScript to within 1e-12 m.",
+  "survey": {
+    "slug": "PEI-Prince_Edward_Island_2020-1m",
+    "year": 2020,
+    "epsg": 3979,
+    "etags": [
+      "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+      "\"42e6d17ec9152bd7a5347d13d196dccd-133\""
+    ],
+    "sourceWindow": [
+      180972,
+      67466,
+      494,
+      485
+    ],
+    "largestDryConnectedCohortM2": 502,
+    "sourceSlopeMPerMMinMedianMax": [
+      0.4533197581768036,
+      0.7300205826759338,
+      1.4104020595550537
+    ]
+  },
+  "basis": {
+    "exactPlaneSHA256": "f1e2947c80f15af5c0e104e87ecc086413ca97163c545fa17f2ab63cb671ea83",
+    "activeHistoricalMesh": "detached Cape R2",
+    "publishedStockMaximumSlopeMPerM": 0.05220413901796087,
+    "detachedR2MaximumSlopeOnCohortMPerM": 0.21065727503378803,
+    "detachedR2MaximumSlopeInWholeArchivedBasisMPerM": 0.2469542658532429,
+    "all84By55LocalOldSurfaceCentersFinite": true
+  },
+  "locked": {
+    "sourceScreenSHA256": "9ef0ff5dff9070d0472f3fa7555ee5e178fe658445346e4acfa635b0545e60eb",
+    "blendSHA256": "d6f613c62ca5a5aeb542d7abe87f1c9937467c66ceffb6e8ac4ceea6ae59aace",
+    "necessaryCheckSHA256": "171d177606f82554524a5aaeacc98c6aa18571e94f9cf4d4cecc5fe62b702f24",
+    "supportRadiusM": 8,
+    "minimumSignedDryM": 6,
+    "signedWindowCells": 1000,
+    "treesAndShadowsExcluded": true,
+    "outsideWitnesses": 3620,
+    "slopeCapMPerM": 1.75,
+    "p90TargetM": 0.85
+  },
+  "outcome": {
+    "blendedAuthorP90M": 3.4356871482082014,
+    "optimisticUnavoidableP90M": 1.4960673081660014,
+    "maximumUnavoidableErrorM": 3.398971177856412,
+    "numberOfTargetsUnavoidablyOutsideTolerance": 72,
+    "fittingSupportRejected": true,
+    "nativeCandidateBuilt": false
+  }
+}

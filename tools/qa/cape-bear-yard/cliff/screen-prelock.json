@@ -1,0 +1,24 @@
+{
+  "scope": "Separate historical coastal exposure screen. Not a modern cliff chart, copied colour or material assignment. Do not paint an almost-flat mesh as a surveyed cliff.",
+  "gameBounds": [56860, 55070, 57220, 55410],
+  "knownCameraRoughlySeaward": [56804.532180533904, 55296.15477100625],
+  "referenceLighthouseCentre": [56969.05147606667, 55172.691860650775],
+  "sourceAuthority": "2020 official PEI 1m bare earth and surface COGs (same epoch), regional coarse dry mask, DFO regional clay/sandstone and Parks Canada historic red soil.",
+  "sourceReferences": [
+    "https://publications.gc.ca/collections/collection_2026/mpo-dfo/Fs74-50-2026-5-eng.pdf",
+    "https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14953",
+    "https://commons.wikimedia.org/wiki/File:Cape_Bear_Lighthouse_and_Marconi_Station.jpg"
+  ],
+  "screen": {
+    "minimumSignedDryM": 6,
+    "maximumSignedDryM": 50,
+    "minimumBareEarthM": 1.5,
+    "maximumBareEarthM": 12.6,
+    "minimumSlopeMPerM": 0.45,
+    "minimumSlopeTowardsKnownSeawardMPerM": 0.22,
+    "maximumSurfaceAboveBareEarthM": 0.8,
+    "minimumDistanceFromLighthouseCentreM": 11,
+    "minimumSingleConnectedAreaM2": 400
+  },
+  "afterScreen": "Compare against actual native ground, curtain visibility and unchanged wet/road/building guards. An old coarse cross section does not qualify a current surface or certify land height or tides. Use original material only on supported exposed faces."
+}
