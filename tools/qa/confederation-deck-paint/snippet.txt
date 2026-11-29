@@ -1,0 +1,41 @@
+(window as any).__bridgePaintReady=()=>({site:SITES[activeSite]?.id,mode:ui.mode,view:names[view],x:f.x,y:f.y,z:f.z,t:f.time,mainland:(window as any).islandAirDiagnostics?.mainland});
+(window as any).__bridgePaintFrame=(kind:string)=>{
+ const g=scene.getObjectByName('Confederation Bridge');if(!g||g.parent!==scene)throw Error('bridge absent');
+ const deck=g.children[0] as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,legacy=g.children[3] as typeof deck;
+ if(!deck?.material.customProgramCacheKey().endsWith(':continuous-paint-v1')||legacy.visible)throw Error('expected installed strip optics');
+ const dm=deck.material,old=dm.clone(),oldL=legacy.material,link=renderer.renderBufferDirect;QAstockAsphalt(old);const mats=new Map<string,THREE.Material>();
+ function marker(m:THREE.Material,k:string,sg:number){
+  const key=k+sg;if(mats.has(key))return mats.get(key)!;const clone=m.clone(),prev=m.onBeforeCompile;
+  clone.onBeforeCompile=(s,r)=>{prev.call(m,s,r);const close='#include <dithering_fragment>';if(s.fragmentShader.split(close).length!==2)throw Error('unknown marker point');
+   const rgb=sg>0?'vec3(1.,0.,1.)':'vec3(0.,1.,0.)',edge=sg>0?'vec3(0.,0.,1.)':'vec3(1.,1.,0.)';
+   s.fragmentShader=s.fragmentShader.replace(close,close+'\n'+(k==='dash'?'gl_FragColor=vec4('+rgb+',1.);':'if(bridgePaintY+bridgePaintW>0.)gl_FragColor=vec4(bridgePaintY>=bridgePaintW?'+rgb+':'+edge+',1.);'));};
+  clone.customProgramCacheKey=()=>m.customProgramCacheKey()+':audition:'+key;mats.set(key,clone);return clone;
+ }
+ const frames:any={};const owner=(o:THREE.Object3D)=> o===deck?'deck':o===legacy?'dash':o.uuid;
+ function shot(name:string,newPaint:boolean,mark=0,queueDash=true){
+  legacy.visible=queueDash;
+  const order:string[]=[],hit:any[]=[];
+  renderer.renderBufferDirect=function(...a){
+   const [cam,ss,geom,m,o]=a;if(cam!==camera||ss!==scene)throw Error('wrong scene');
+   const role=owner(o);order.push(role+':'+m.uuid+':'+geom.uuid);
+   if(o===deck||o===legacy){hit.push([role,(geom.getIndex()?.count??geom.getAttribute('position').count)/3]);
+    if(o===legacy&&newPaint)return;
+    if(o===deck&&!newPaint)a[3]=old;
+    else if(mark&&o===deck&&newPaint)a[3]=marker(dm,'paint',mark);
+    else if(mark&&o===legacy)a[3]=marker(oldL,'dash',mark);
+   }return link.apply(this,a);
+  };
+  try{renderer.render(scene,camera);frames[name]={png:renderer.domElement.toDataURL('image/png'),hit,order,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}
+  finally{renderer.renderBufferDirect=link;}
+ }
+ const orig=camera.position.clone(),rot=camera.quaternion.clone(),up=camera.up.clone();const pose=(window as any).__bridgePaintReady();
+ if(kind==='close'||kind==='shift'){
+  const h=QAat(QAlen-898),look=QAat(QAlen-805),s=kind==='shift'?.019:0.;
+  camera.position.set(h.x-h.dz*(1.34+s)+h.dx*s,h.y+3.9,h.z+h.dx*(1.34+s)+h.dz*s);camera.up.set(0,1,0);
+  camera.lookAt(look.x-look.dz*1.22,look.y+.2,look.z+look.dx*1.22);camera.updateMatrixWorld();
+ }else if(kind!=='flight')throw Error('unknown pose');
+ const actual={position:camera.position.toArray(),quaternion:camera.quaternion.toArray(),matrix:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),w:renderer.domElement.width,h:renderer.domElement.height};
+ try{shot('native',true,0,false);shot('new',true);shot('stock',false);shot('oldPink',false,1);shot('oldGreen',false,-1);shot('newPink',true,1);shot('newGreen',true,-1);shot('restore',true,0,false);}
+ finally{legacy.visible=false;renderer.renderBufferDirect=link;camera.position.copy(orig);camera.quaternion.copy(rot);camera.up.copy(up);camera.updateMatrixWorld();old.dispose();for(const m of mats.values())m.dispose();}
+ return {pose,actual,kind,frames};
+};

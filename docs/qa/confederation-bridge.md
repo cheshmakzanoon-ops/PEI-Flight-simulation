@@ -1,5 +1,7 @@
 # Confederation Bridge approach and span geometry
 
+[Ordinary flight now shows continuous double-yellow centre and white shoulder markings.](confederation-deck-paint.md) The historical geometry and material development notes follow.
+
 ![Fixed New Brunswick approach before and after, cropped from the simulator](confederation-approach-comparison.webp)
 
 The original road centreline and approximate deck elevations are unchanged.

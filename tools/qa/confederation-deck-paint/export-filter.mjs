@@ -1,0 +1,4 @@
+import {Scene,ShaderLib}from'three';import{addConfederationBridge}from'../../../src/render/confederation.ts';import{writeFileSync}from'node:fs';
+const args=process.argv.slice(2),b=addConfederationBridge(new Scene()),m=b.children[0].material,s={vertexShader:ShaderLib.standard.vertexShader,fragmentShader:ShaderLib.standard.fragmentShader};if(b.children[3].visible)throw Error('unexpected fallback');m.onBeforeCompile(s,null);
+const f=s.fragmentShader;let a=f.indexOf('float bridgePaintCDF'),e=f.indexOf('varying vec2 deckMetric;',a);if(a<0||e<0)throw Error('missing actual GLSL helper');const p=f.indexOf('float bridgePaintY=0.'),q=f.indexOf('float coverage=clamp',p);if(p<0||q<0)throw Error('missing real optical mask');const h=f.slice(a,e).trim();if(!h.endsWith('}'))throw Error('inexact shader splice');
+writeFileSync(args[0],JSON.stringify({helpers:h,actualMask:f.slice(p,q),cache:m.customProgramCacheKey(),revision:187}));

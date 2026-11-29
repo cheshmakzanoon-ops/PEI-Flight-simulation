@@ -1,0 +1,857 @@
+{
+ "errors": [],
+ "captures": [
+  {
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39346.74693474027,
+    "y": 264.9530404810163,
+    "z": 28574.477539488395,
+    "t": 0.16666666666666663,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39331.795081521646,
+     269.148361182028,
+     28559.8622993651
+    ],
+    "quaternion": [
+     -0.02155811846902557,
+     0.919313125656204,
+     0.05086537026083759,
+     0.38962974556946217
+    ],
+    "matrix": [
+     -0.6954478177911032,
+     -0.07927464509210654,
+     0.7141903551400794,
+     0,
+     -1.3877787807814454e-17,
+     0.9938959232726067,
+     0.11032177347238695,
+     0,
+     -0.7185766018522953,
+     0.07672303661621595,
+     -0.6912027509514082,
+     0,
+     -6830.762258803819,
+     -5576.718915805685,
+     47801.35116115055,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "kind": "flight",
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "58584f693e1174acffb041d655ac2747f4660f573ce0758986187c982518cfeb",
+     "rgba": "4b4be4166df0e51cb15d598be089d417850dd7b706f04ac57829ce6d39132982"
+    },
+    "new": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "58584f693e1174acffb041d655ac2747f4660f573ce0758986187c982518cfeb",
+     "rgba": "4b4be4166df0e51cb15d598be089d417850dd7b706f04ac57829ce6d39132982"
+    },
+    "stock": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "c3eb54c409ab92c49ca262c1c99eb0421fa1a47187192cf495014b61b3704be4",
+     "rgba": "bd2f9d9da181c65b9a79362f4a6193c7309f956c517ff94b386249c317d85561"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "84d4fdc0dc904a28d36b8c26bbddc9b659c66ba59529948fa6cbf889957ec9bb",
+     "rgba": "04038010a55b02e245416531da1857143bc995e70a3e40d57a09a9a512bd952b"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "f82e9897213974113ed43d1b6f8e258cf2e4528e18701dbc337dbdb59147d0e4",
+     "rgba": "32e3ac17cd77dbceb97720ab43313ae07da36259d39ca2a5b188df30b8104d21"
+    },
+    "newPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "7bce6efc0ee6f35525769af65e60ef2e58e97210051eb1ca09e7b38d9816cf35",
+     "rgba": "40541b9c5f15f0b47625ade4276a813d6082c920369c951b0db5e6bd64ecefc8"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "e6ce39ac1d8f2553b33f7fbecbaa691443b5d3dca33babc43b8f196d92c68479",
+     "rgba": "e0ad5d0877a1b719a2067131666bdfdb2a2daa9b44b74ff31081aa3d9b8f307e"
+    },
+    "restore": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "58584f693e1174acffb041d655ac2747f4660f573ce0758986187c982518cfeb",
+     "rgba": "4b4be4166df0e51cb15d598be089d417850dd7b706f04ac57829ce6d39132982"
+    }
+   },
+   "score": {
+    "nativePx": 1443,
+    "newPaint": 1497,
+    "newCentre": 547,
+    "newEdges": 945,
+    "priorDash": 58,
+    "outside": 0,
+    "alphaIdentical": true,
+    "restore": true,
+    "sameOtherOwners": true
+   }
+  },
+  {
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39394.103941186564,
+    "y": 265.2457074662379,
+    "z": 28623.122747251546,
+    "t": 1.4999999999999967,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39378.30435276542,
+     269.41804047170234,
+     28607.636796456758
+    ],
+    "quaternion": [
+     -0.020638942858959244,
+     0.9196621850753994,
+     0.0487786399919588,
+     0.3891222734058552
+    ],
+    "matrix": [
+     -0.696315780754247,
+     -0.07592342114926713,
+     0.7137086013168084,
+     0,
+     2.0816681711721694e-17,
+     0.9943893566363993,
+     0.10578188601196577,
+     0,
+     -0.7177355595709355,
+     0.07365759654807871,
+     -0.6924090012399876,
+     0,
+     -6887.016536067243,
+     -5364.811786797308,
+     47884.320195463995,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "kind": "flight",
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "1b9cfab74ba2d8243edd537ec531a11612956a6e32ce65893d316fbdc898e9a7",
+     "rgba": "1012c26dc9945ce361a9f1c2c4af9d502ba0f3551fc33d7846d3052f2e7b6e88"
+    },
+    "new": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "1b9cfab74ba2d8243edd537ec531a11612956a6e32ce65893d316fbdc898e9a7",
+     "rgba": "1012c26dc9945ce361a9f1c2c4af9d502ba0f3551fc33d7846d3052f2e7b6e88"
+    },
+    "stock": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "195264e8839ffa0487c4513efd53a84fd2c928bcd4ea6abaf3a97a39e28f17a2",
+     "rgba": "5c28ad69d1359e0cc21ecf8ab512ff6e72a08fa8a611744fb735a84075943724"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "c8220307253e8e8f82cf1ac483f1fea5824b5eefe3f436449cdcc24b4bd91f09",
+     "rgba": "d0730186a8fff91c707c34f373a122aa3d7f07a58221df5ef14324d911e814a4"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 136,
+     "triangles": 189011,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "4c8e3b23e77f00130a260d2c8925ff3750a73fab64fd6e6cb3465befecf2a2b0",
+     "rgba": "dd61056d6fbde33320fd58a2ae252ad76ee978b2e10defcb4ed195c7ad8e318d"
+    },
+    "newPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "f99ef1ced7e291730a84b9cc1efd14250b57dbd1c71d8dc9bce71c3b4b5e11f8",
+     "rgba": "9ee8eb1b50e5659fd260527c1fc3ce86d7e5b32ca2a37bbc3c54235d321e7402"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "e18905b08125558d8642dde84afc286fb55e31e53a52550824d4b1d56cf297cd",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "e2e976bf89f363dce0696c114d5f53e0e86a072a9e9222ddb17ab5f8149ad6b4",
+     "rgba": "0440d7528f9acf2dd15a3a36f6d521cdf4f130712b687cc8f71cce213dddf631"
+    },
+    "restore": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 135,
+     "triangles": 187651,
+     "queue": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "protected": "8387642c8d8459979ccfc357e5d02ca077ea2eef1ad9f1377f5d777b86305393",
+     "png": "1b9cfab74ba2d8243edd537ec531a11612956a6e32ce65893d316fbdc898e9a7",
+     "rgba": "1012c26dc9945ce361a9f1c2c4af9d502ba0f3551fc33d7846d3052f2e7b6e88"
+    }
+   },
+   "score": {
+    "nativePx": 1462,
+    "newPaint": 1497,
+    "newCentre": 557,
+    "newEdges": 936,
+    "priorDash": 74,
+    "outside": 0,
+    "alphaIdentical": true,
+    "restore": true,
+    "sameOtherOwners": true
+   }
+  },
+  {
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39416.99971448327,
+    "y": 265.41952149172465,
+    "z": 28646.64092632566,
+    "t": 2.144444444444439,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39329.54675171072,
+     44.699999999999996,
+     28361.500134748396
+    ],
+    "quaternion": [
+     -0.018808159604755067,
+     -0.3238948792242373,
+     -0.006440393774890353,
+     0.9458841798405465
+    ],
+    "matrix": [
+     0.7901012570806821,
+     0.024367466334449295,
+     -0.61249182047107,
+     0,
+     3.469446951953614e-18,
+     0.9992095489206129,
+     0.03975270237185697,
+     -0.0,
+     0.6129763482872124,
+     -0.03140866011635841,
+     0.7894767206891976,
+     0,
+     13689.395544394743,
+     1804.4934577070744,
+     -46481.54675426078,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "kind": "close",
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 112,
+     "triangles": 260710,
+     "queue": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "1561b5a226d0e2fe311b8303b8ed398ea170695e835ef550a27b5b79cef41af3",
+     "rgba": "82bee78049ee1612fe8caaaa124c1fcdde8829ca6d5ef676647313ca1c6896ff"
+    },
+    "new": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 260710,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "1561b5a226d0e2fe311b8303b8ed398ea170695e835ef550a27b5b79cef41af3",
+     "rgba": "82bee78049ee1612fe8caaaa124c1fcdde8829ca6d5ef676647313ca1c6896ff"
+    },
+    "stock": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 113,
+     "triangles": 262070,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "d711b8e6dc8597cc5dc213e137eb07de3d956f2061e8be3950725fbe32c0ce30",
+     "rgba": "cb6805aae1dfbcd35fb6f9af21e004438c2185172ee0ddd19163f0b15e7557ed"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 113,
+     "triangles": 262070,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "e7b87384018c500eb9218ba25e4aefe592fab28e7f18f92d5c7cac663f805626",
+     "rgba": "339457c47c03c21c54d87d67bb70351440298290dada20c00aff701d85e38426"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 113,
+     "triangles": 262070,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "9c99d881c983fb1e17c155d09988cb79030cc7b088cd92ee330c94908c64eb77",
+     "rgba": "da3b76ef4edfd4bc323c368441925d453c8063729fbf8f3c0ede734a969d79cc"
+    },
+    "newPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 260710,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "a47f7cac02a2ee702bbc7326db27f0570012f72d9d8fcd211d68b792ec0e2e58",
+     "rgba": "49330fc9b3dced630e6e9eac24a1102c010619fd1fbcef9d7064cd9baab3f6c1"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 260710,
+     "queue": "ea25562df1c2c3be03365a0900477d3aafaceba413639d1b4969f4726ae8a3f4",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "ec8ccf0a297d17a084d9bcc9e62d0d864f383f4e44c8852bbc062b908a732e6f",
+     "rgba": "612345036b96290b891947ad72a96470265678649d06ac5dfecdfab55fdb5b0c"
+    },
+    "restore": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 112,
+     "triangles": 260710,
+     "queue": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "protected": "502ce9817d57167176ad07d6259562ea93d0dc13eac0c4074e78a6855073ddbf",
+     "png": "1561b5a226d0e2fe311b8303b8ed398ea170695e835ef550a27b5b79cef41af3",
+     "rgba": "82bee78049ee1612fe8caaaa124c1fcdde8829ca6d5ef676647313ca1c6896ff"
+    }
+   },
+   "score": {
+    "nativePx": 10809,
+    "newPaint": 10439,
+    "newCentre": 4844,
+    "newEdges": 5595,
+    "priorDash": 1765,
+    "outside": 0,
+    "alphaIdentical": true,
+    "restore": true,
+    "sameOtherOwners": true
+   }
+  },
+  {
+   "pose": {
+    "site": "bridge",
+    "mode": "flight",
+    "view": "Chase",
+    "x": -39442.268854786045,
+    "y": 265.61059509955646,
+    "z": 28672.596693187486,
+    "t": 2.8555555555555476,
+    "mainland": true
+   },
+   "actual": {
+    "position": [
+     -39329.52008794738,
+     44.699999999999996,
+     28361.496811538364
+    ],
+    "quaternion": [
+     -0.018812650899267765,
+     -0.32379805837573183,
+     -0.00643978094126763,
+     0.9459172430924796
+    ],
+    "matrix": [
+     0.7902266932270691,
+     0.024365999336333474,
+     -0.6123300346935083,
+     0,
+     6.938893903907227e-18,
+     0.9992092267751413,
+     0.03976079887808824,
+     -0.0,
+     0.6128146320963717,
+     -0.03142004461749823,
+     0.7896018031164966,
+     0,
+     13698.896371040948,
+     1804.7579031619598,
+     -46478.71272911516,
+     1
+    ],
+    "projection": [
+     1.1885568641534934,
+     0,
+     0,
+     0,
+     0,
+     2.0056897082590197,
+     0,
+     0,
+     0,
+     0,
+     -1.0000004571429617,
+     -1,
+     0,
+     0,
+     -0.16000003657143694,
+     0
+    ],
+    "w": 1080,
+    "h": 640
+   },
+   "kind": "shift",
+   "frames": {
+    "native": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 111,
+     "triangles": 260368,
+     "queue": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "fd6261eaffdd2380c52352cb844a21f9793abf66f313062dd5543c8f151ce4b8",
+     "rgba": "08f24910bf507bff40592bb2637c656b5c4e632d60b21b7f2b41135700b8c390"
+    },
+    "new": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 111,
+     "triangles": 260368,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "fd6261eaffdd2380c52352cb844a21f9793abf66f313062dd5543c8f151ce4b8",
+     "rgba": "08f24910bf507bff40592bb2637c656b5c4e632d60b21b7f2b41135700b8c390"
+    },
+    "stock": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 261728,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "b925f6c74ec0d19a2c563dbcd4ac964b49ad0de7cd5b3a830c69ba4b900b65ec",
+     "rgba": "0cc032cb13a67ee71b9f06c3ccf177c3324f50722eb86f45509b26e482d545c5"
+    },
+    "oldPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 261728,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "783363d372a47c2ef5794d05641ff5f723f676b40c06f8fad67e3a2d49a689f2",
+     "rgba": "d8fb992e59f507127df8c23167d13effb532bbbf574ee7ddad19461ef1dad010"
+    },
+    "oldGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 112,
+     "triangles": 261728,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "726c72727c68a8dab6d53fe911b05a1ad6825d603501ddbacfabaf516d7a1cf4",
+     "rgba": "d5159ea5c1cd9a2eea359b11f457852733ad8c518ac72934bcf9564ec2e96307"
+    },
+    "newPink": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 111,
+     "triangles": 260368,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "8655d68949da54aa17585d44b5abe00d39db9ae077367aeded127a92bd65492f",
+     "rgba": "d496602f9b7f5a19c76ee04f882e880712c6064f8e732df4cdbfbafd1bf40101"
+    },
+    "newGreen": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ],
+      [
+       "dash",
+       1360
+      ]
+     ],
+     "calls": 111,
+     "triangles": 260368,
+     "queue": "c02e1346b5103b754d7e1e170da718308d0adf08c24de5b6759e3611117551ff",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "4ac284c29b789b042d4fc2bd77fa749f0fee148ad76e28762f9878ab9dd6c2d8",
+     "rgba": "ca64a7ecd2a04e5179977bf90cbd12eb6635cf44debcf6688633d073e3b74460"
+    },
+    "restore": {
+     "hit": [
+      [
+       "deck",
+       1308
+      ]
+     ],
+     "calls": 111,
+     "triangles": 260368,
+     "queue": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "protected": "822d1571e171711eb0c10295d604164628b978b20b08e4a9ac3255ba5f3e5353",
+     "png": "fd6261eaffdd2380c52352cb844a21f9793abf66f313062dd5543c8f151ce4b8",
+     "rgba": "08f24910bf507bff40592bb2637c656b5c4e632d60b21b7f2b41135700b8c390"
+    }
+   },
+   "score": {
+    "nativePx": 10816,
+    "newPaint": 10446,
+    "newCentre": 4851,
+    "newEdges": 5595,
+    "priorDash": 1761,
+    "outside": 0,
+    "alphaIdentical": true,
+    "restore": true,
+    "sameOtherOwners": true
+   }
+  }
+ ]
+}

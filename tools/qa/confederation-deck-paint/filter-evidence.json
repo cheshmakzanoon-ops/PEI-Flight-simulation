@@ -1,0 +1,27 @@
+{
+  "case": "confederation-deck-paint-subpixel",
+  "gpuProfile": "Three r187 installed shader fragments; WebGL2 RGBA32F",
+  "nCapturedComparisons": 925696,
+  "nonemptyReferencePixels": 27935,
+  "gradientFamilies": 13,
+  "phaseSweeps": {
+    "0.26": {
+      "phases": 16,
+      "maxIntegratedWidthErrorM": 1.6891956329256885e-06,
+      "maxPhaseVariationM": 1.9371509552001953e-06
+    },
+    "0.55": {
+      "phases": 16,
+      "maxIntegratedWidthErrorM": 3.4770369529701917e-06,
+      "maxPhaseVariationM": 3.851950168609619e-06
+    },
+    "1.43": {
+      "phases": 16,
+      "maxIntegratedWidthErrorM": 7.551014423345936e-06,
+      "maxPhaseVariationM": 7.628500461598353e-06
+    }
+  },
+  "maxAbs": 1.4901161166314125e-05,
+  "p99Abs": 7.677078240897472e-07,
+  "filterSHA256": "236cf30d7c98fe7ae3e3f3acd107a34c42d0a3ecc40283bcf5f3dfedeee32483"
+}

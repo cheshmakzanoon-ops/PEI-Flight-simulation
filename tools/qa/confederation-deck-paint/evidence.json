@@ -1,0 +1,107 @@
+{
+  "ordinaryHorizontalTravelM": 67.8899278087272,
+  "supplementaryCameraNudgeM": 0.026870057691434055,
+  "evidence": [
+    {
+      "kind": "flight",
+      "pixels": 1443,
+      "overTwoCodes": 1337,
+      "newSupport": 1497,
+      "centreSupport": 547,
+      "edgeSupport": 945,
+      "legacySupport": 58,
+      "outside": 0,
+      "otherOwnersExact": true,
+      "fullRestore": true,
+      "alphaEqual": true,
+      "fewerDraws": 1,
+      "fewerTriangles": 1360,
+      "box": [
+        468,
+        262,
+        671,
+        640
+      ],
+      "flightTime": 0.16666666666666663,
+      "plateCrop": [
+        350,
+        280,
+        850,
+        626
+      ]
+    },
+    {
+      "kind": "flight",
+      "pixels": 1462,
+      "overTwoCodes": 1381,
+      "newSupport": 1497,
+      "centreSupport": 557,
+      "edgeSupport": 936,
+      "legacySupport": 74,
+      "outside": 0,
+      "otherOwnersExact": true,
+      "fullRestore": true,
+      "alphaEqual": true,
+      "fewerDraws": 1,
+      "fewerTriangles": 1360,
+      "box": [
+        468,
+        265,
+        657,
+        640
+      ],
+      "flightTime": 1.4999999999999967
+    },
+    {
+      "kind": "close",
+      "pixels": 10809,
+      "overTwoCodes": 10662,
+      "newSupport": 10439,
+      "centreSupport": 4844,
+      "edgeSupport": 5595,
+      "legacySupport": 1765,
+      "outside": 0,
+      "otherOwnersExact": true,
+      "fullRestore": true,
+      "alphaEqual": true,
+      "fewerDraws": 1,
+      "fewerTriangles": 1360,
+      "box": [
+        84,
+        304,
+        761,
+        640
+      ],
+      "flightTime": 2.144444444444439,
+      "plateCrop": [
+        160,
+        273,
+        967,
+        640
+      ]
+    },
+    {
+      "kind": "shift",
+      "pixels": 10816,
+      "overTwoCodes": 10653,
+      "newSupport": 10446,
+      "centreSupport": 4851,
+      "edgeSupport": 5595,
+      "legacySupport": 1761,
+      "outside": 0,
+      "otherOwnersExact": true,
+      "fullRestore": true,
+      "alphaEqual": true,
+      "fewerDraws": 1,
+      "fewerTriangles": 1360,
+      "box": [
+        82,
+        304,
+        759,
+        640
+      ],
+      "flightTime": 2.8555555555555476
+    }
+  ],
+  "limits": "The two extra camera poses are fixed inspection, not piloting. Pixel counts are capture evidence, not frame time or motion guarantees."
+}

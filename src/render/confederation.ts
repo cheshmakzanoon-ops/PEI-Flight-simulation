@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {attachBridgeDeckPaint} from './bridge-deck-paint.ts';
 import {addBridgeAsphalt} from './bridge-asphalt.ts';
 import { addBridgeConcrete } from './bridge-concrete.ts';
 import { mainBridgeShaftGeometry } from './confederation-shaft.ts';
@@ -40,7 +41,7 @@ export function addConfederationBridge(scene: THREE.Scene) {
     geom.setAttribute('position',new THREE.Float32BufferAttribute(arr,3));
     if(metric)geom.setAttribute('uv',new THREE.Float32BufferAttribute(metric,2));
     geom.computeVertexNormals();geom.computeBoundingSphere();
-    const mesh=new THREE.Mesh(geom,mat);bridge.add(mesh);
+    const mesh=new THREE.Mesh(geom,mat);bridge.add(mesh);return mesh;
   }
   const asphalt:number[]=[], roadMetric:number[]=[], edges:number[]=[], stripe:number[]=[], under:number[]=[];
   const n=Math.ceil(BRIDGE_LENGTH/22);
@@ -67,7 +68,8 @@ export function addConfederationBridge(scene: THREE.Scene) {
     const a=bridgeAt(s),b=bridgeAt(s+8);
     push(stripe,verts(a,-.11,.045),verts(b,-.11,.045),verts(b,.11,.045),verts(a,.11,.045));
   }
-  paint(asphalt,deck,roadMetric);paint(edges,concrete);paint(under,dark);paint(stripe,line);
+  const surface=paint(asphalt,deck,roadMetric);paint(edges,concrete);paint(under,dark);const oldDash=paint(stripe,line);
+  attachBridgeDeckPaint(surface,oldDash);
   // Original visible shapes. No underwater footing survey or bridge collision.
   const m=new THREE.Matrix4(),q=new THREE.Quaternion(),v=new THREE.Vector3(),scale=new THREE.Vector3();
   const up=new THREE.Vector3(0,1,0);
