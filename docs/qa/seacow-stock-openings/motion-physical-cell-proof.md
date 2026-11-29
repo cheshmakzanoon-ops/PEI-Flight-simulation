@@ -66,3 +66,7 @@ in each qualifying exposure, at least three qualifying exposures per
 band, and all original ramp, retained-window, alpha, isolation, queue
 and restoration gates. This geometric witness cannot replace those
 checks, determine source acquisition, or authorize live deployment.
+
+For a **new** diagnostic, the [opposed binary role helper](../../../tools/qa/signed-msaa-roles/)
+shows how to refuse arithmetic mixtures of otherwise valid role codes.
+Its fixtures are synthetic; they do not change either captured run.
