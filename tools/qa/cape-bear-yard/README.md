@@ -42,3 +42,5 @@ COMPOUND=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$COMPOUND" --dated-bearing --compose-historic-yard
 PEI_CHROME=/path/to/chromium python "$COMPOUND/qa/capture_compound_yard.py" "$COMPOUND" 4762 --base-look --all-frames
 ```
+
+The [grass material comparison](turf/) keeps this same graded scene but tests two original, geographically bounded matte treatments without adding any geometry. It remains a detached study.

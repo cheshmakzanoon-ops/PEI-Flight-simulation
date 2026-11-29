@@ -1,0 +1,16 @@
+{
+  "scope": "Private interpretation of a historically mapped grass yard. No assumption that every low pixel was turf, no claim of present growing conditions or authorisation to change gameplay.",
+  "source_field": 1780396,
+  "min_source_boundary_m": 5,
+  "min_geodetic_ground_m": 3,
+  "max_ground_slope_m_per_m": 0.23,
+  "max_local_surface_over_ground_m": 0.20,
+  "local_vegetation_cell_radius": 1,
+  "four_connected_minimum_m2": 1200,
+  "must_check_further": [
+    "Same signed dry native ground and full-voltage renderer masks",
+    "No modeled paths, buildings or authoritative shore owners",
+    "No RGB changes outside continuously tapered mask",
+    "Current dated photo as qualitative reference only; original custom materials, no photo pixels"
+  ]
+}

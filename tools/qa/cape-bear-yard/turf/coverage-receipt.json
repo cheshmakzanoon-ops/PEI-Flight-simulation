@@ -1,0 +1,51 @@
+{
+  "scope": "Source-only historical candidate footprint. Colour not tuned, no actual renderer or green proof yet.",
+  "prelockSHA256": "bd662fc2750d3f3e02f3baad39607dbe92846ab0cb1691231b8813ed2ccaed02",
+  "affine": [
+    2261621.0,
+    1.0,
+    0.0,
+    371370.0,
+    0.0,
+    -1.0
+  ],
+  "window": [
+    181026,
+    67637,
+    148,
+    160
+  ],
+  "sourceAttributePolygonPixels": 7533,
+  "sourceSupportedDryOpenCandidatePixels": 2296,
+  "largestSourceComponentsM2": [
+    2237,
+    49,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "passesAreaOnly": true,
+  "mask": {
+    "groundOrder": "Game metres, minimum X column and minimum Z row first. Grid values are weights only.",
+    "bounds": [
+      56903,
+      55150,
+      56997,
+      55224
+    ],
+    "size": [
+      94,
+      74
+    ],
+    "selectedTexels": 1050,
+    "sha256": "af2e4540e0c63ce6d90fcf7bba31e9b62c5245a482e693b46d1e29f35943daf8",
+    "minExactContinuousDistanceToOriginalSourceEdge": 1.5408733701060764,
+    "amplitude": "every complete rotated 2m bilinear support square inside a 1.53m eroded original connected admitted source area; 3m visual taper entirely inside the safe texel sample set"
+  }
+}

@@ -1,5 +1,6 @@
 """Build a private loopback QA copy. No change is made to the checkout's app."""
 import argparse
+import base64
 import hashlib
 import json
 import shutil
@@ -20,7 +21,10 @@ p.add_argument('--with-dated-bearing',action='store_true',help='Use the same dat
 p.add_argument('--test-low-owner-loss',action='store_true',help='Prepare the private controlled pre-solver/presentation owner-loss test.')
 p.add_argument('--test-historic-yard',action='store_true',help='Prepare a detached Cape four-crown historical scenery replay.')
 p.add_argument('--compose-historic-yard',action='store_true',help='Render the historic yard draft alongside graded terrain and the dated tower.')
+p.add_argument('--with-yard-turf',action='store_true',help='Compare the two archival grass materials over the detached compound scene.')
 a=p.parse_args()
+if a.with_yard_turf and not a.compose_historic_yard:
+    p.error('The grass material compares the exact compound historic yard; pass --compose-historic-yard as well.')
 if a.compose_historic_yard and (not a.dated_bearing or a.test_historic_yard):
     p.error('Composition requires the dated bearing and does not use the stock-only yard probe.')
 if a.test_historic_yard and not a.dated_bearing:
@@ -147,6 +151,20 @@ if a.compose_historic_yard:
         if prepared_main.count(edit['before'])!=1:raise SystemExit('Ambiguous combined historical yard edit.')
         prepared_main=prepared_main.replace(edit['before'],edit['after'])
     if sha(prepared_main)!=patch['afterSHA256']:raise SystemExit('Unrecognized composed historical yard program.')
+if a.with_yard_turf:
+    turf=tool.parent/'cape-bear-yard'/'turf'
+    recipe=json.loads((turf/'program-patch.json').read_text())
+    sha=lambda src:hashlib.sha256(src.encode('utf-8')).hexdigest()
+    if sha(prepared_main)!=recipe['beforeSHA256']:raise SystemExit('Unrecognized composed Cape yard for grass material comparison.')
+    footprint=(turf/'coverage.u8').read_bytes()
+    mask=json.loads((turf/'coverage-receipt.json').read_text())['mask']
+    if hashlib.sha256(footprint).hexdigest()!=mask['sha256'] or len(footprint)!=94*74:
+        raise SystemExit('Unexpected authored grass coverage.')
+    for step in recipe['edits']:
+        if prepared_main.count(step['before'])!=1:raise SystemExit('Ambiguous archival grass material edit.')
+        insert=step['after'].replace('__CAPE_TURF_BYTES__',base64.b64encode(footprint).decode('ascii'))
+        prepared_main=prepared_main.replace(step['before'],insert)
+    if sha(prepared_main)!=recipe['afterSHA256']:raise SystemExit('Unrecognized authored grass material program.')
 main.write_text(prepared_main)
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
@@ -154,6 +172,7 @@ if a.dated_bearing:shutil.copy2(tool/'capture_bearing_flight.py',qa/'capture_bea
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
+if a.with_yard_turf:shutil.copy2(tool.parent/'cape-bear-yard'/'turf'/'capture.py',qa/'capture_turf_material.py')
 if a.compose_historic_yard:shutil.copy2(tool.parent/'cape-bear-yard'/'capture_compound.py',qa/'capture_compound_yard.py')
 if a.test_historic_yard:shutil.copy2(tool.parent/'cape-bear-yard/capture.py',qa/'capture_yard.py')
 if a.test_low_owner_loss:shutil.copy2(tool/'capture_owner_loss.py',qa/'capture_owner_loss.py')
