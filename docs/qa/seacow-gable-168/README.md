@@ -12,3 +12,6 @@ The dark roof of one coastal house already had a pitched shape in the original g
 
 The [closer, piloted follow-up](piloted/) preserves the first test and
 shows the same fitted shape at two more legible distances.
+
+The [independent outer-edge check](eave-hold.md) held the frozen model
+back from gameplay. The inner-roof and detached comparisons still stand.

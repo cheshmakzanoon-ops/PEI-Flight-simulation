@@ -1,0 +1,173 @@
+{
+  "schema": "pei-seacow-historical-eave-aggregate-1",
+  "scope": "One frozen dated sampled rim; detached artwork and central/flight evidence unchanged. No game files, current measurements, field calibration, eave/wall finish, pulse or home identification data.",
+  "decision": "HOLD; historical roof remains a detached art study",
+  "immutableInternalProtocolSHA256": "a99e4646f686e5ad9f177dc171be0aac0693ea6c47841c0946b142c9e69d1539",
+  "eligibility": {
+    "pointDatum": "EPSG:2961 XY; CGVD2013 orthometric Z metres per original publisher",
+    "sameHistoricalAcquisitionAsInterior": true,
+    "positiveOriginalReturn": "class 6, unchanged authentic first and single",
+    "inwardStripM": [
+      0.15,
+      0.4
+    ],
+    "cornerClearanceM": 0.65,
+    "secondEdgeReserveM": 0.05,
+    "quantizationHalfM": 0.01,
+    "oldHalfMetreSlotsExcluded": 217,
+    "oldSlotExtraReserveM": 0.02,
+    "tangentBinM": 0.25,
+    "tangentBlockM": 2,
+    "endTangentAbsRangeM": [
+      0.3,
+      1.05
+    ],
+    "endTransverseAbsMinM": 0.2
+  },
+  "gate": {
+    "globalOccupiedBinsMin": 24,
+    "edgeOccupiedBinsMin": 5,
+    "edgeTwoMetreBlockMin": 3,
+    "edgeAtLeastOneOccupiedBinCenteredInEachHalf": true,
+    "eachCreaseEndSideOccupiedBinsMin": 2,
+    "globalMedianAbsMMax": 0.18,
+    "globalP90AbsMMax": 0.38,
+    "globalMedianSignedAbsMMax": 0.15,
+    "edgeMedianAbsMMax": 0.25,
+    "edgeP90AbsMMax": 0.5,
+    "eachEndP90AbsMMax": 0.45,
+    "eachEndPerBinAbsMMax": 0.55,
+    "eachComparatorGlobalP90ReductionMinM": 0.25,
+    "eachComparatorGlobalP90RelativeReductionMin": 0.35,
+    "nativePacketVsImmutableMathematicalSurfaceMMax": 0.002
+  },
+  "authenticatedLocalCoverage": {
+    "complete": true,
+    "intersectingOriginalPackedNodes": 4,
+    "closedTwoMetreQueriesByEdge": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "completeQueriesByEdge": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "wireBytesPreviouslyRead": 3208217,
+    "wireBytesAdded": 0,
+    "originalStudyMaxWireBytes": 8000000
+  },
+  "distinctEligiblePulses": 44,
+  "occupiedTangentBins": 43,
+  "aggregateNativePacketToLockedAnalyticMaxM": 3.55593e-05,
+  "allRim": {
+    "immutablePacket": {
+      "medianSignedM": -0.047004378,
+      "medianAbsM": 0.136784554,
+      "P90AbsM": 0.520456555
+    },
+    "literalStockUnshifted": {
+      "medianSignedM": -0.072052591,
+      "medianAbsM": 0.493529184,
+      "P90AbsM": 0.77702649
+    },
+    "authorAlignedLiteralStock": {
+      "medianSignedM": -0.198404441,
+      "medianAbsM": 0.568950942,
+      "P90AbsM": 0.896401361
+    },
+    "authorOnlyFlat": {
+      "medianSignedM": 0.669,
+      "medianAbsM": 0.873,
+      "P90AbsM": 1.1258
+    }
+  },
+  "edges": [
+    {
+      "edge": 0,
+      "bins": 12,
+      "blocks": 5,
+      "binsInPerimeterHalves": [
+        5,
+        7
+      ],
+      "frozenRoof": {
+        "medianSignedM": -0.519473888,
+        "medianAbsM": 0.519473888,
+        "P90AbsM": 0.553084835
+      }
+    },
+    {
+      "edge": 1,
+      "bins": 11,
+      "blocks": 5,
+      "binsInPerimeterHalves": [
+        7,
+        4
+      ],
+      "frozenRoof": {
+        "medianSignedM": -0.047004378,
+        "medianAbsM": 0.096404298,
+        "P90AbsM": 0.263617898
+      }
+    },
+    {
+      "edge": 2,
+      "bins": 10,
+      "blocks": 4,
+      "binsInPerimeterHalves": [
+        1,
+        9
+      ],
+      "frozenRoof": {
+        "medianSignedM": 0.124990042,
+        "medianAbsM": 0.124990042,
+        "P90AbsM": 0.154300132
+      }
+    },
+    {
+      "edge": 3,
+      "bins": 10,
+      "blocks": 5,
+      "binsInPerimeterHalves": [
+        6,
+        4
+      ],
+      "frozenRoof": {
+        "medianSignedM": 0.013583716,
+        "medianAbsM": 0.093849214,
+        "P90AbsM": 0.264307947
+      }
+    }
+  ],
+  "ends": [
+    {
+      "edge": 1,
+      "occupiedBinsBySignedSide": [
+        2,
+        0
+      ],
+      "auditedErrorBoundsWithinLimit": true
+    },
+    {
+      "edge": 3,
+      "occupiedBinsBySignedSide": [
+        1,
+        1
+      ],
+      "auditedErrorBoundsWithinLimit": true
+    }
+  ],
+  "failedGates": [
+    "global P90 absolute error",
+    "edge 0 median absolute error",
+    "edge 0 P90 absolute error",
+    "edge 1 end side 1 occupied bins",
+    "edge 3 end side -1 occupied bins",
+    "edge 3 end side 1 occupied bins"
+  ],
+  "dataCustody": "No per-pulse/binned observations, grid or roof coordinates, source ranges, end-side residuals or data for any new address. The signed fit and original camera methods were unchanged; this archive rechecks the aggregate HOLD only."
+}
