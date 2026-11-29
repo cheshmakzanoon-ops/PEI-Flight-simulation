@@ -1,0 +1,574 @@
+{
+  "scope": "Original signed 29 m Prince low woodland actual stock only, planner prospective render-inactive. No candidate, geometry/opacity change, asset or survey.",
+  "disposition": "Proceed to a stock ORIGINAL role-only pixel marker; explicitly withhold new branch geometry/material and any photoreal or performance claim.",
+  "prelockSHA256": "71dc9be5ae309a59c06e487d348c3816cd5b1c17d16d8bc3269d0e6911fb5f60",
+  "fixedStockSwRendererReceiptSHA256": "c910b257027e063e839e354fbcce2f16d2c92cff09347146fdaafe51a7c3c829",
+  "offlineForecastSourceSHA256": "919204a971a10359d0500fa8172f19a10f93196334a3e0df8ee4841c3a252586",
+  "unchangedPlannerSHA256": "edb59f8494ff4452468bf52f4186098939f5bfcbc6b79adfc41616dc65fc2766",
+  "verifiedStockNoEdits": true,
+  "actualNeutralNative": [
+    {
+      "time": 2.444444444444438,
+      "distanceM": 122.51059229265196,
+      "flying": true,
+      "stockFullFrameSha256": "cbc60f1b7a73db0cd682e180a1e1cf494fd76e5e9d0162192527bc6285182f99",
+      "archivalNativeStockPngSha256": "bfdbe3e59b35b59da05c0f166b5a88292801f07bed9b2d8b466c9c86c5087c2f",
+      "actualF32SevenWordRawCensusCount": 408,
+      "actualOriginalCount": 26386,
+      "totalCount": 26998,
+      "nativeStockFramebufferSamples": 4,
+      "sameExpectedActualStockCrownShadowRoleCounts": [
+        1,
+        1
+      ],
+      "nativeDrawsAndTriangles": [
+        151,
+        370121
+      ],
+      "revision": 3
+    },
+    {
+      "time": 4.877777777777763,
+      "distanceM": 244.50839511551544,
+      "flying": true,
+      "stockFullFrameSha256": "01e4ecfa7ff3c45ea080ed4ab34e40c8a7896f0b105989bf0e132f11c9e8210b",
+      "archivalNativeStockPngSha256": "fda7d7590aec30340860c2508fd596a1437c9a331caa34c781bbd00d2d7d8d3d",
+      "actualF32SevenWordRawCensusCount": 410,
+      "actualOriginalCount": 25446,
+      "totalCount": 26116,
+      "nativeStockFramebufferSamples": 4,
+      "sameExpectedActualStockCrownShadowRoleCounts": [
+        1,
+        1
+      ],
+      "nativeDrawsAndTriangles": [
+        151,
+        367333
+      ],
+      "revision": 4
+    }
+  ],
+  "exactStockCrownSource": [
+    "e6681333c21d3bedc5c5d4ea4503e8acc5b95e8d8e2aabffd97d12425a145443",
+    "7cdc5727c9ddd750358ff213f6f2f6c9e07cfb3f927eb0ac2744d799795f0176",
+    "0b87f025c69132184c76a824fe86163d202cce3b3f0f50d54c0350f1ad2fc2d8"
+  ],
+  "exactTemplateStockGeometry": [
+    {
+      "type": 0,
+      "triangles": 1888,
+      "radius": 0.49514581502922417,
+      "ymin": -0.0005380004877224565,
+      "ymax": 1.09773588180542,
+      "originalP": "61732d9bac0692a4593264144e4d76ae6c18925965b4eabb54eff4bebf9096a4",
+      "originalE": "212103009f8b2cece10159fb013ed10921a3e7ccb28879a315f6c9ea90a8194b"
+    },
+    {
+      "type": 1,
+      "triangles": 1808,
+      "radius": 0.5307532822093818,
+      "ymin": -0.0008637331775389612,
+      "ymax": 1.0752774477005005,
+      "originalP": "57c6009e59e57988a532e23ffd2aa45b45eca9ecac908da5e30a74ab471c82c8",
+      "originalE": "d00df717bdb84ae0b1328ded66660b99bbf5744a14e5cbf75733cf13e214e49d"
+    },
+    {
+      "type": 2,
+      "triangles": 1762,
+      "radius": 0.3920750041838589,
+      "ymin": -0.00023328812676481903,
+      "ymax": 0.9567567706108093,
+      "originalP": "9b613b8226e1fb35ca417a962f50e92db82805b511a4022b906620392b7a2d21",
+      "originalE": "9da3adc8828bf1272a78846cd604213e68eabb7b4744841c6a24f4fc0a1aa1bf"
+    },
+    {
+      "type": 3,
+      "triangles": 1500,
+      "radius": 0.3240991757769729,
+      "ymin": -0.00027630425756797194,
+      "ymax": 0.9501585960388184,
+      "originalP": "366d9f82e1e24d629d155a9c13a956cc8c34b7b21d7eb45b88850db8c358b369",
+      "originalE": "354aab82b56d20b5f33a4e6f4d1c8ef0013f0b122608a9ccb4f39a9d421cfbcd"
+    }
+  ],
+  "knownProtectedOtherOwnerDistanceM": [
+    [
+      "Queens stand 0911576",
+      71715.97728891516
+    ],
+    [
+      "Kings stand 1900486",
+      160613.61706390834
+    ],
+    [
+      "Miscouche",
+      34911.21927177946
+    ]
+  ],
+  "slotsNotStableAcrossEpochs": true,
+  "selected13SevenWordOrderSha256": "bd9924b80a7dabbc8cfaea7d4e614826abbe2758f5855ed213679d88d4b64fa5",
+  "selectionPlanWithoutVisibility": {
+    "assessment": "projection candidate only",
+    "fixedViews": 2,
+    "candidatesByView": [
+      14,
+      14
+    ],
+    "noncoveredProjectedProxiesByView": [
+      6,
+      7
+    ],
+    "worstCaseOriginalTemplateTriangles": 23218,
+    "budget": 30208,
+    "positiveNativeVisibilityProven": false,
+    "thisChangesGame": false
+  },
+  "eligibleActualNativeListedSignedRows": [
+    {
+      "id": "b19ee249682e0b8051fd5e79",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79624.8671875,
+        22.005586624145508,
+        -19357.87109375,
+        17.647024154663086,
+        20.45554542541504,
+        0,
+        1.1721020936965942
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 10.128477711534448,
+        "vertical": [
+          21.99609251654345,
+          41.377358245806136
+        ]
+      },
+      "templateTriangleCost": 1888,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 9405,
+          "plotBoundsEstimate": [
+            108.57144143955668,
+            444.526129206246,
+            456.06716038165087,
+            758.6281514663648
+          ],
+          "crownCenterSlantM": 70.77309834019893,
+          "rootXZHorizontalM": 67.18678520297642
+        }
+      ]
+    },
+    {
+      "id": "bfd8581fa20e4059608a1d68",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79506.515625,
+        21.50023651123047,
+        -19355.619140625,
+        16.561330795288086,
+        17.630619049072266,
+        1,
+        0.9320718050003052
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 9.357508927678355,
+        "vertical": [
+          21.48593194035838,
+          39.30826201931154
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 9953,
+          "plotBoundsEstimate": [
+            115.92436036417355,
+            450.29001166381545,
+            423.616227056829,
+            720.1507245082155
+          ],
+          "crownCenterSlantM": 75.1504557645351,
+          "rootXZHorizontalM": 71.70191330313418
+        }
+      ]
+    },
+    {
+      "id": "0d89590296738ff0832250fd",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79514.4921875,
+        21.749225616455078,
+        -19406.650390625,
+        19.65597915649414,
+        18.681453704833984,
+        0,
+        0.8862218856811523
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 9.250043620610743,
+        "vertical": [
+          21.73865069008222,
+          43.32629922855813
+        ]
+      },
+      "templateTriangleCost": 1888,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 7151,
+          "plotBoundsEstimate": [
+            725.6133130963503,
+            400.4255855285922,
+            979.6531611631781,
+            667.8487395253094
+          ],
+          "crownCenterSlantM": 80.38252273357844,
+          "rootXZHorizontalM": 77.775603246972
+        }
+      ]
+    },
+    {
+      "id": "4ae3c9931cb261be84e8a729",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79621.8828125,
+        22.84568214416504,
+        -19409.865234375,
+        18.995683670043945,
+        21.537038803100586,
+        2,
+        0.8849583268165588
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 8.444134578833593,
+        "vertical": [
+          22.841250676705037,
+          41.01993110786077
+        ]
+      },
+      "templateTriangleCost": 1762,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 6711,
+          "plotBoundsEstimate": [
+            804.859508836805,
+            458.22523461053714,
+            1123.8814251966135,
+            758.6174874456007
+          ],
+          "crownCenterSlantM": 68.76931908136,
+          "rootXZHorizontalM": 65.62597158970203
+        }
+      ]
+    },
+    {
+      "id": "8a4ad0ef9f3ad321ce527d0b",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79511.5859375,
+        21.68826675415039,
+        -19379.49609375,
+        19.892812728881836,
+        21.503250122070312,
+        2,
+        1.1758099794387817
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 8.430886881577281,
+        "vertical": [
+          21.683625997132786,
+          40.72085001900098
+        ]
+      },
+      "templateTriangleCost": 1762,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 9921,
+          "plotBoundsEstimate": [
+            455.6259762296713,
+            429.4593790505314,
+            656.6757549070073,
+            679.980388085288
+          ],
+          "crownCenterSlantM": 74.15782080695105,
+          "rootXZHorizontalM": 71.34881102605284
+        }
+      ]
+    },
+    {
+      "id": "49c755796f6726dd98f51838",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79507.796875,
+        21.608627319335938,
+        -19422.69140625,
+        15.725281715393066,
+        13.823566436767578,
+        1,
+        1.1378041505813599
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 7.336903258153841,
+        "vertical": [
+          21.595044871792204,
+          38.51766810663514
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 7136,
+          "plotBoundsEstimate": [
+            915.1953724130321,
+            459.6262075682213,
+            1181.1588169369352,
+            697.2728844167506
+          ],
+          "crownCenterSlantM": 81.45968892479397,
+          "rootXZHorizontalM": 78.16809841006534
+        }
+      ]
+    },
+    {
+      "id": "ca6f3a54b2ccb4b82882bb81",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79627.21875,
+        22.5109806060791,
+        -19386.65234375,
+        16.369577407836914,
+        17.001604080200195,
+        1,
+        1.232764482498169
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 9.02365716839067,
+        "vertical": [
+          22.49684165896966,
+          40.11281802111375
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 9373,
+          "plotBoundsEstimate": [
+            537.4018280141556,
+            454.79984732962583,
+            777.9316205822871,
+            725.9076101907701
+          ],
+          "crownCenterSlantM": 68.8547149380016,
+          "rootXZHorizontalM": 65.05993830680231
+        }
+      ]
+    },
+    {
+      "id": "c3c211d0990eb8ec4098fe42",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79521.9921875,
+        21.89279556274414,
+        -19398.251953125,
+        18.598678588867188,
+        19.234188079833984,
+        1,
+        1.0747648477554321
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 10.208608454004453,
+        "vertical": [
+          21.876731266988553,
+          41.891535206383196
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 7167,
+          "plotBoundsEstimate": [
+            639.2768393463622,
+            402.9305032898969,
+            866.3838262674393,
+            634.2771482833141
+          ],
+          "crownCenterSlantM": 85.60512535179068,
+          "rootXZHorizontalM": 83.03275684022621
+        }
+      ]
+    },
+    {
+      "id": "1c01d5e98080b53adf918ba4",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79641.4765625,
+        22.517641067504883,
+        -19372.11328125,
+        18.984773635864258,
+        20.869335174560547,
+        1,
+        1.0615381002426147
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 11.076468141425712,
+        "vertical": [
+          22.50124328864752,
+          42.93154000784875
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 9388,
+          "plotBoundsEstimate": [
+            365.0574762965834,
+            403.8605247386288,
+            609.607701312209,
+            653.0702495798253
+          ],
+          "crownCenterSlantM": 82.52298715882056,
+          "rootXZHorizontalM": 79.83553556390349
+        }
+      ]
+    },
+    {
+      "id": "fd924e10225f912d9cd6cc57",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79518.0078125,
+        21.823095321655273,
+        -19369.984375,
+        18.619054794311523,
+        20.14881706237793,
+        1,
+        1.0450202226638794
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 10.694050788493481,
+        "vertical": [
+          21.80701342629501,
+          41.843745039478335
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 0,
+          "observedOriginalSlot": 9920,
+          "plotBoundsEstimate": [
+            332.1212366998169,
+            407.3641032826558,
+            579.2835780159521,
+            656.1982679137495
+          ],
+          "crownCenterSlantM": 81.5124964374646,
+          "rootXZHorizontalM": 78.79160099805222
+        }
+      ]
+    },
+    {
+      "id": "57d8097620ef06f68b01b6b6",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79636.09375,
+        21.854406356811523,
+        -19339.521484375,
+        15.877887725830078,
+        17.25543785095215,
+        1,
+        1.0871080160140991
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 9.158380275352854,
+        "vertical": [
+          21.840692098393486,
+          38.927540945517194
+        ]
+      },
+      "templateTriangleCost": 1808,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 9436,
+          "plotBoundsEstimate": [
+            0.308080491444529,
+            448.75912501711196,
+            302.0860495634085,
+            678.0504395182794
+          ],
+          "crownCenterSlantM": 88.5035347355387,
+          "rootXZHorizontalM": 85.32407492139964
+        }
+      ]
+    },
+    {
+      "id": "0b2fa6fd08f2121eba67f3f2",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79635.1328125,
+        22.836339950561523,
+        -19407.923828125,
+        19.373075485229492,
+        22.189680099487305,
+        2,
+        1.1349036693572998
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 8.700018917844975,
+        "vertical": [
+          22.8318204420719,
+          41.37166108860913
+        ]
+      },
+      "templateTriangleCost": 1762,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 6710,
+          "plotBoundsEstimate": [
+            752.5387630002513,
+            429.15547910904354,
+            1000.7842013454572,
+            670.3553863440341
+          ],
+          "crownCenterSlantM": 79.82056956649447,
+          "rootXZHorizontalM": 77.18943934574922
+        }
+      ]
+    },
+    {
+      "id": "bdf496da6250068ea86c1e30",
+      "rootAndUnmodifiedH_WFamilyTone": [
+        -79643.5390625,
+        22.697717666625977,
+        -19390.474609375,
+        16.52652931213379,
+        16.642807006835938,
+        3,
+        1.1578035354614258
+      ],
+      "worldTemplateAfterSpinBoundingCylinder": {
+        "r": 5.393920033530756,
+        "vertical": [
+          22.693151316214212,
+          38.400541555237396
+        ]
+      },
+      "templateTriangleCost": 1500,
+      "registeredOriginalRootProjections": [
+        {
+          "view": 1,
+          "observedOriginalSlot": 9372,
+          "plotBoundsEstimate": [
+            623.5734378306232,
+            447.0825123769067,
+            733.7988904833082,
+            616.7657464334984
+          ],
+          "crownCenterSlantM": 84.62235699952176,
+          "rootXZHorizontalM": 81.64289750370965
+        }
+      ]
+    }
+  ],
+  "maximumSelectedTemplateRadiusM": 11.076468141425712,
+  "maximumSelectedTemplateWorldY": 43.32629922855813,
+  "rawPerRootOpticalRolesRecoded": false,
+  "nativePerRootVisibilityMeasured": false
+}

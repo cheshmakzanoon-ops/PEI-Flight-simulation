@@ -22,6 +22,11 @@ image.
   conifer region still needs a visual veto if it reads as flat tint
   rather than coherent canopy depth.
 
+The [later detached native check](actual-lobe-hold/) completed one exact
+comparison. The largest shadow flattened an already dark crown. The
+second old role guard stopped before making a comparison, so the
+appearance and two-view release criteria both remain on hold.
+
 The tools use the previously signed virtual crown data and historical
 native samples; the original frame bytes are **not** stored here.
 Each directory includes its own evidence boundaries, locked source

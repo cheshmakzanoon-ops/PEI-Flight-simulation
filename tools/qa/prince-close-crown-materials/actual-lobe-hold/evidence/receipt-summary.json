@@ -1,0 +1,2385 @@
+{
+  "source": "4b43f89a99de9781f2cdd9c52c427729fba53d3047f8ea75835d2c120b072ef1",
+  "compiled": "0a724546c7eb013567207a85450deb200156861448446787e700dad8afd4abc0",
+  "nativeReceiptSHA256": "832d1a04a9373708de872ed7bddb3e1e36bba57de89dc96f889d7f3c8df1fa0b",
+  "disposition": "HOLD. One exact first comparison; second stock enrollment stopped all alternative submits; qualitative hold at first.",
+  "first": {
+    "distanceM": 120.83968539192598,
+    "scored": {
+      "unionAny": 42673,
+      "unionFull": 39744,
+      "pureRoleTotal": 39701,
+      "allSignedChangesOutsideOriginalCardUnion": 0,
+      "unionOutsideOriginalCardUnion": 0,
+      "protectedPureAndSignedIntersections": {
+        "near": [
+          107612,
+          0
+        ],
+        "far": [
+          131628,
+          0
+        ],
+        "aircraft": [
+          12507,
+          0
+        ]
+      },
+      "legibleCount": 6,
+      "roles": [
+        {
+          "role": 1,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 2,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 4154,
+          "largest8Connected": 4074,
+          "extent": [
+            161,
+            180
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 3,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 5454,
+          "largest8Connected": 5400,
+          "extent": [
+            155,
+            79
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 4,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 5,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 10281,
+          "largest8Connected": 9258,
+          "extent": [
+            122,
+            192
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 6,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 5530,
+          "largest8Connected": 5461,
+          "extent": [
+            133,
+            140
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 7,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 8,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 6049,
+          "largest8Connected": 5988,
+          "extent": [
+            124,
+            126
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 9,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 10,
+          "expected": true,
+          "admitted": true,
+          "purePixels": 8233,
+          "largest8Connected": 8143,
+          "extent": [
+            162,
+            175
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": true
+        },
+        {
+          "role": 11,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 12,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        },
+        {
+          "role": 13,
+          "expected": false,
+          "admitted": false,
+          "purePixels": 0,
+          "largest8Connected": 0,
+          "extent": [
+            0,
+            0
+          ],
+          "outsideOwnClosedCard": 0,
+          "legible": false
+        }
+      ],
+      "pass": true
+    },
+    "independentLobe": {
+      "strong": 11568,
+      "changes": 15606,
+      "spill": 0,
+      "alpha": 0,
+      "bright": 0,
+      "max": 13,
+      "p99": 11,
+      "group": {
+        "2": {
+          "count": 5,
+          "largest": 2,
+          "w": 2,
+          "h": 2
+        },
+        "3": {
+          "count": 31,
+          "largest": 12,
+          "w": 3,
+          "h": 6
+        },
+        "5": {
+          "count": 7526,
+          "largest": 7070,
+          "w": 81,
+          "h": 137
+        },
+        "6": {
+          "count": 831,
+          "largest": 209,
+          "w": 25,
+          "h": 15
+        },
+        "8": {
+          "count": 1278,
+          "largest": 1073,
+          "w": 86,
+          "h": 28
+        },
+        "10": {
+          "count": 1897,
+          "largest": 1473,
+          "w": 75,
+          "h": 46
+        }
+      },
+      "qualified": 4,
+      "pass": true
+    },
+    "native": {
+      "old": {
+        "rawNativeSHA": "b93a809b3df12970a0950ac215f94dafcad3a4603d955541ffc692ab6a8f095d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "2b8977717f686d1f502a844a4a447f3644c749f2ad43206d21a9e9467b173345",
+        "RGBA": "67fdff3a530c11985746c90e5fbd7636360f48a47c07bcf9705ba39245d814dd"
+      },
+      "off": {
+        "rawNativeSHA": "b93a809b3df12970a0950ac215f94dafcad3a4603d955541ffc692ab6a8f095d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "2b8977717f686d1f502a844a4a447f3644c749f2ad43206d21a9e9467b173345",
+        "RGBA": "67fdff3a530c11985746c90e5fbd7636360f48a47c07bcf9705ba39245d814dd"
+      },
+      "unionA": {
+        "rawNativeSHA": "6df28379912ea9bfe6f666167137942ae2d67905b6068aa8bc746c4b42797c12",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "cb71cc03c6191cd035946a90422109b22d9116051c6741772916300145a5e07f",
+        "RGBA": "ad42fad3c8ac67c86ae4c764d17bad588696418d811cc28f2766a998ea360d82"
+      },
+      "unionB": {
+        "rawNativeSHA": "1da3a44fa023ee86018026fb1722d602730868a0f22eb0bbc0c1ae066e5a90b1",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "1e8fdd739e4e6c688ccd25638fb34c91240edc7e14518b70e01373c2c810d9a9",
+        "RGBA": "0e78c77fad204192fa01ef17ebe0fc0791644d7aca9e727ce0081c01b904c706"
+      },
+      "id0A": {
+        "rawNativeSHA": "cdaeab879ca46eb00c80ba2c686d61994fcde7bcdc10ade79acfc23810471ea4",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "45facf2945d6219e8b3b5328183e59de796936cedc5406817a76d665b0aebfac",
+        "RGBA": "90d6cea55818f4b43b749949f6e84c168c763bf6a95e65d7ae3174de1dcd445a"
+      },
+      "id0B": {
+        "rawNativeSHA": "db087db38e64d838125c4f2c13dfcb9a34ff07049b4def04836de109e891fb45",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "e0721b43b058a874d365bbc0a8d0b1f2f45995be70478bd3b04f30cc8242c2f8",
+        "RGBA": "34fb7d551e2be01cad2c08c2a957ff5166e4615d6e8bc513c76b05fc641de679"
+      },
+      "id1A": {
+        "rawNativeSHA": "1ee9e596b9f4a4a0f3ddf8b8f7e5e0cf2290781ff33000b7f0572044ffd012c0",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "9acf6d8ae9a7cf763f3e8ac94e4bd3c3fcd9a37cd7c2202c251c08eb579c69c2",
+        "RGBA": "2f8f2a760f87191654f0b1792f54a8b2f9d562854e52adfeb08144a8028ff9a0"
+      },
+      "id1B": {
+        "rawNativeSHA": "af34a901f79590be6ebf9e43185435f6381357328b5fae78f08f0542b76e871e",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "825379aab472a621bec6b5156b26bc00281941c057cdc13a880c82bea49a166e",
+        "RGBA": "ee034ecd8e001984cebe1c2a0c0413dd7d147e29cbca1a4689c4e813e0c5f20c"
+      },
+      "nearA": {
+        "rawNativeSHA": "551d8615f41a6d06690c3e677210761d101f5c64bec2bfcc6220add1fc351ba8",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "95b352478a631af3ca48352561142fb40ee19d38d385c03fd066459f1a597f33",
+        "RGBA": "0a22a9b6c8599099e0a685e3194e070e1f95d960c1e4aec84a63f6a569cd95b2"
+      },
+      "nearB": {
+        "rawNativeSHA": "d42c8a4559328df7fae4b8825e58bdd0da0ff3de10182dd0ab099504ab84ac3f",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "f04cf44814217ad47f45e3307aa5aee81ebbcc8624ba4cb07809b7d76d9b35ee",
+        "RGBA": "195e8ffbdb1fa7f5e07b61c121ae7e6a237444a2c07e1a2f143b571ec1eaa3cb"
+      },
+      "farA": {
+        "rawNativeSHA": "b643b8db426419133753fc271f351270c36a6c759b034b39588c2c85906c55cd",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "8b85f6fa48c3d0eb9d57a743114a72083849ee5506776a4245a7ce67b1559f83",
+        "RGBA": "bd6488c055d55f42ff65834e2dff0c018f177ed9f1cdc712a7eee5774a469284"
+      },
+      "farB": {
+        "rawNativeSHA": "00ef8e8f07f6f3bf4bf6568b7b576ea12dd54d81be59d8344cc1465db404652c",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "d3e7d52279d9d6734899bf87d8f5557f9be77729111b004774eed39b2d1d3c2e",
+        "RGBA": "1f8b8c125a761214646b9b4f387bcc20007a78ba609ac7c76fce342ce53bea40"
+      },
+      "aircraftA": {
+        "rawNativeSHA": "233d2afadb4e653cad438185ebad249b0c097cb61ac0c28dd8454eb316fdecc8",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "c3ebba75a2b1a56c5d928a03b7ea34f03e9beff6d786b05407a3cd990c1789bd",
+        "RGBA": "21f65cd29d4fe0658ce4a9e4229b6e2108ec87a9e799cd45f585a7646e9b3c86"
+      },
+      "aircraftB": {
+        "rawNativeSHA": "704f5e1f1aae5e38d55f97a20891b80454fd609a3eca54145647256cddc6963d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "59ac1bfb41d95b550994997060c59cb64916d0de609e797a8cb029166d2f49ec",
+        "RGBA": "2aeb92a4d8e276ac23244e6b562deb71e13279ee99784c66a65761383e46fb45"
+      },
+      "restored": {
+        "rawNativeSHA": "b93a809b3df12970a0950ac215f94dafcad3a4603d955541ffc692ab6a8f095d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "2b8977717f686d1f502a844a4a447f3644c749f2ad43206d21a9e9467b173345",
+        "RGBA": "67fdff3a530c11985746c90e5fbd7636360f48a47c07bcf9705ba39245d814dd"
+      },
+      "lobeOff": {
+        "rawNativeSHA": "b93a809b3df12970a0950ac215f94dafcad3a4603d955541ffc692ab6a8f095d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "2b8977717f686d1f502a844a4a447f3644c749f2ad43206d21a9e9467b173345",
+        "RGBA": "67fdff3a530c11985746c90e5fbd7636360f48a47c07bcf9705ba39245d814dd"
+      },
+      "lobeActive": {
+        "rawNativeSHA": "edf4febe21ed915de1203a2a1b910f5373f04245acb1d4a7b56941b91979cbe1",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "83f020655d5423cadfe795b0f8cb28e23e4ddd52d6b253727a140dde05a0bba1",
+        "RGBA": "010f01f7178ad965363302196885b26db1bcc06342b90873980e7be657d6f79c"
+      },
+      "lobeRepeat": {
+        "rawNativeSHA": "edf4febe21ed915de1203a2a1b910f5373f04245acb1d4a7b56941b91979cbe1",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "83f020655d5423cadfe795b0f8cb28e23e4ddd52d6b253727a140dde05a0bba1",
+        "RGBA": "010f01f7178ad965363302196885b26db1bcc06342b90873980e7be657d6f79c"
+      },
+      "lobeRestore": {
+        "rawNativeSHA": "b93a809b3df12970a0950ac215f94dafcad3a4603d955541ffc692ab6a8f095d",
+        "queue": "37bd1881592a93b690b1198878ee8ee425c0d04e4c7e46f6440af79be310224c",
+        "calls": 151,
+        "triangles": 370181,
+        "crown": 1,
+        "shade": 1,
+        "planeDraws": 119,
+        "planeRefs": 117,
+        "planeRoster": "5fe23302d64beb76a6f94d89c0efb7830f58f59452a4d3b598ca55fb33026c95",
+        "png": "2b8977717f686d1f502a844a4a447f3644c749f2ad43206d21a9e9467b173345",
+        "RGBA": "67fdff3a530c11985746c90e5fbd7636360f48a47c07bcf9705ba39245d814dd"
+      }
+    },
+    "lobe": {
+      "old": {
+        "controls": {
+          "near": 107612,
+          "far": 131628,
+          "aircraft": 12507
+        },
+        "facts": {
+          "2": {
+            "size": 4154,
+            "largest": 4074,
+            "w": 160,
+            "h": 59
+          },
+          "3": {
+            "size": 5454,
+            "largest": 5400,
+            "w": 155,
+            "h": 78
+          },
+          "5": {
+            "size": 10281,
+            "largest": 9258,
+            "w": 112,
+            "h": 149
+          },
+          "6": {
+            "size": 5530,
+            "largest": 5461,
+            "w": 133,
+            "h": 79
+          },
+          "8": {
+            "size": 6049,
+            "largest": 5988,
+            "w": 102,
+            "h": 114
+          },
+          "10": {
+            "size": 8233,
+            "largest": 8143,
+            "w": 153,
+            "h": 98
+          }
+        },
+        "marked": 42673
+      },
+      "chart": {
+        "authorized": 17270,
+        "contributors": [
+          2,
+          3,
+          5,
+          6,
+          8,
+          10
+        ]
+      },
+      "chartHash": "bdabfa30cf321dc45a4b601fd867cfb2d7641a36767266287a5cceaf883bf4bf",
+      "score": {
+        "strong": 11568,
+        "changes": 15606,
+        "spill": 0,
+        "alpha": 0,
+        "bright": 0,
+        "max": 13,
+        "p99": 11,
+        "group": {
+          "2": {
+            "count": 5,
+            "largest": 2,
+            "w": 2,
+            "h": 2
+          },
+          "3": {
+            "count": 31,
+            "largest": 12,
+            "w": 3,
+            "h": 6
+          },
+          "5": {
+            "count": 7526,
+            "largest": 7070,
+            "w": 81,
+            "h": 137
+          },
+          "6": {
+            "count": 831,
+            "largest": 209,
+            "w": 25,
+            "h": 15
+          },
+          "8": {
+            "count": 1278,
+            "largest": 1073,
+            "w": 86,
+            "h": 28
+          },
+          "10": {
+            "count": 1897,
+            "largest": 1473,
+            "w": 75,
+            "h": 46
+          }
+        },
+        "qualified": 4,
+        "pass": true
+      },
+      "trace": [
+        {
+          "name": "old",
+          "phase": "stock",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "old",
+          "phase": "stock",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "off",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "off",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "unionA",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "unionA",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "unionB",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "unionB",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id0A",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id0A",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id0B",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id0B",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id1A",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id1A",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id1B",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "id1B",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "nearA",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "nearA",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "nearB",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "nearB",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "farA",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "farA",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "farB",
+          "phase": "marker",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "farB",
+          "phase": "marker",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "aircraftA",
+          "phase": "stock",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "aircraftA",
+          "phase": "stock",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "aircraftB",
+          "phase": "stock",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "aircraftB",
+          "phase": "stock",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "restored",
+          "phase": "stock",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "restored",
+          "phase": "stock",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "lobeOff",
+          "phase": "lobe",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": true
+        },
+        {
+          "name": "lobeOff",
+          "phase": "lobe",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "lobeActive",
+          "phase": "lobe",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": true
+        },
+        {
+          "name": "lobeActive",
+          "phase": "lobe",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "lobeRepeat",
+          "phase": "lobe",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "gl_InstanceID",
+              "location": -1,
+              "size": 1,
+              "type": 5124
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": true
+        },
+        {
+          "name": "lobeRepeat",
+          "phase": "lobe",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "lobeRestore",
+          "phase": "stock",
+          "role": "crown",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        },
+        {
+          "name": "lobeRestore",
+          "phase": "stock",
+          "role": "shadow",
+          "attrs": [
+            {
+              "name": "position",
+              "location": 0,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "uv",
+              "location": 2,
+              "size": 1,
+              "type": 35664
+            },
+            {
+              "name": "stem",
+              "location": 3,
+              "size": 1,
+              "type": 35665
+            },
+            {
+              "name": "shape",
+              "location": 4,
+              "size": 1,
+              "type": 35666
+            },
+            {
+              "name": "hedgeGround",
+              "location": 5,
+              "size": 1,
+              "type": 35666
+            }
+          ],
+          "indexedInstancing": [
+            4,
+            6,
+            5123,
+            0,
+            27013
+          ],
+          "originalLanePtrs": true,
+          "stockAtlas": true,
+          "stampedLiveChart": false
+        }
+      ]
+    }
+  },
+  "errors": [
+    "{'departure': 'prince-woodland-view', 'mode': 'flight', 'view': 0, 't': 4.866666666666652, 'd': 243.95123084451689, 'begin': {'id': 'start', 'trusted': True}, 'available': True, 'fault': 'Error: new rank or root11, no substitute', 'frames': 1}"
+  ],
+  "partial": {
+    "departure": "prince-woodland-view",
+    "mode": "flight",
+    "view": 0,
+    "t": 4.977777777777763,
+    "d": 249.52291244069644,
+    "begin": {
+      "id": "start",
+      "trusted": true
+    },
+    "available": true,
+    "fault": "Error: new rank or root11, no substitute",
+    "frames": 1
+  }
+}
