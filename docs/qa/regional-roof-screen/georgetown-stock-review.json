@@ -1,0 +1,115 @@
+{
+  "scope": "Two ordinary existing stock flight observations. Color-only role markers, no survey, geometry, placement or flight change. The crop shows original game art, not a completed reconstruction.",
+  "bothRowsVisibleInBothFrames": false,
+  "rawReceiptSHA256": "9be88474499b98f93356b1c909f6fdc43c1f4d13928733a58a432fefd3e435aa",
+  "signedEmittedStockSHA256": "b8bc9d32b3749a7ad3aea9f3e90660d303061a135185a072f46fc8037ae23e13",
+  "travelM": 204.46415945958032,
+  "frames": [
+    {
+      "time": 14.022222222222176,
+      "roles": [
+        {
+          "qOrdinal": 148,
+          "pixels": 0,
+          "xRange": [],
+          "yRange": [],
+          "projectedBounds": [
+            609.6164300158797,
+            384.16223841085224,
+            645.1142321016778,
+            387.4750321714127
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 69.92880539,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        },
+        {
+          "qOrdinal": 130,
+          "pixels": 0,
+          "xRange": [],
+          "yRange": [],
+          "projectedBounds": [
+            524.1538940543394,
+            386.9076253886175,
+            550.5895352345692,
+            389.8126623183336
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 40.62233648,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        }
+      ],
+      "exactPngAndRgbaRestore": true,
+      "originalCamera": [
+        51122.85866332308,
+        70.26230088596951,
+        35284.75971418703
+      ],
+      "draws": 334,
+      "triangles": 324377,
+      "coowners": {
+        "church": true,
+        "schoolWalls": true,
+        "schoolStage": "linked"
+      },
+      "acceptedStockIndexEntries": 31113
+    },
+    {
+      "time": 18.07777777777805,
+      "roles": [
+        {
+          "qOrdinal": 148,
+          "pixels": 18,
+          "xRange": [
+            652,
+            656
+          ],
+          "yRange": [
+            452,
+            459
+          ],
+          "projectedBounds": [
+            607.1117716175714,
+            450.0441795599772,
+            669.2111520508311,
+            460.48490271609234
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 385.45934758,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        },
+        {
+          "qOrdinal": 130,
+          "pixels": 56,
+          "xRange": [
+            472,
+            498
+          ],
+          "yRange": [
+            463,
+            469
+          ],
+          "projectedBounds": [
+            448.8576792644824,
+            462.64481322222287,
+            498.35692843068927,
+            472.70746781333594
+          ],
+          "potentialUnoccludedTriangleAreaPx2": 258.44988864,
+          "signedClosedPixelBoxesOutsideExactOldRole": 0
+        }
+      ],
+      "exactPngAndRgbaRestore": true,
+      "originalCamera": [
+        50966.34408206306,
+        71.82533556062683,
+        35153.19626974791
+      ],
+      "draws": 335,
+      "triangles": 356181,
+      "coowners": {
+        "church": true,
+        "schoolWalls": true,
+        "schoolStage": "linked"
+      },
+      "acceptedStockIndexEntries": 31113
+    }
+  ]
+}

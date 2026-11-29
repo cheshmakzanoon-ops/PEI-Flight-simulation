@@ -1,0 +1,341 @@
+{
+  "scope": "Actual stock Georgetown Standard Chase, diagnostic colors only; this does not measure real-world roof height",
+  "frames": [
+    {
+      "route": "georgetown-low",
+      "ids": [
+        148,
+        130
+      ],
+      "spans": [
+        [
+          10284,
+          10386
+        ],
+        [
+          9096,
+          9198
+        ]
+      ],
+      "flatHeightSpreadY": [
+        0,
+        0
+      ],
+      "indexCount": 31113,
+      "exactPose": {
+        "x": 51105.99491680661,
+        "z": 35270.986430847566,
+        "y": 66.10019129252224,
+        "heading": 5.3930673886624785,
+        "pitch": 0.04000000009846948,
+        "bank": 0,
+        "gamma": 0.007372358092400051,
+        "speed": 52.097854722002566,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 14.022222222222176,
+        "vertical": 0.38408056159811366,
+        "alpha": 0.05662779760848556,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        51122.85866332308,
+        70.26230088596951,
+        35284.75971418703
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        51377.24199477867,
+        0,
+        35951.55096605661,
+        1
+      ],
+      "currentCoowners": {
+        "church": true,
+        "schoolWalls": true,
+        "schoolStage": "linked"
+      },
+      "eye": [
+        0.6304104978529582,
+        -0.08184435991747124,
+        0.7719352984198126,
+        -0.0,
+        -1.387778780781446e-17,
+        0.9944263084786216,
+        0.10543394617286189,
+        0,
+        -0.7762619430300483,
+        -0.06646666649743585,
+        0.626896784206087,
+        0,
+        -4838.1706465287325,
+        6459.5073203208085,
+        -61590.849586304124,
+        1
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "seal": {
+        "attributes": {
+          "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+          "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+          "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+          "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+          "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69"
+        },
+        "P": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+        "top": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+        "index": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be",
+        "stockProgram": "e14a860d68f9be8081d805c70df776f6b330ac4bdfdc02b570d660c7454b5783",
+        "stockTuple": 1,
+        "match": true
+      },
+      "originalAperture": "cc196aeb55393e7689220543609706d8d955f70d9fa3cc7f6cfa3cc991e23c98",
+      "originalRGBASHA": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581",
+      "restoreRGBASHA": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581",
+      "roleRows": [
+        {
+          "row": 148,
+          "roofPixels": 0,
+          "A": {
+            "calls": 334,
+            "tris": 324377,
+            "pngSHA256": "cc196aeb55393e7689220543609706d8d955f70d9fa3cc7f6cfa3cc991e23c98",
+            "rgbaSHA256": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581"
+          },
+          "B": {
+            "calls": 334,
+            "tris": 324377,
+            "pngSHA256": "cc196aeb55393e7689220543609706d8d955f70d9fa3cc7f6cfa3cc991e23c98",
+            "rgbaSHA256": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581"
+          }
+        },
+        {
+          "row": 130,
+          "roofPixels": 0,
+          "A": {
+            "calls": 334,
+            "tris": 324377,
+            "pngSHA256": "cc196aeb55393e7689220543609706d8d955f70d9fa3cc7f6cfa3cc991e23c98",
+            "rgbaSHA256": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581"
+          },
+          "B": {
+            "calls": 334,
+            "tris": 324377,
+            "pngSHA256": "cc196aeb55393e7689220543609706d8d955f70d9fa3cc7f6cfa3cc991e23c98",
+            "rgbaSHA256": "d9e4d8163446492dcf8c697b15dc6db49d4f0a4a4619689fe2157d5a6db71581"
+          }
+        }
+      ],
+      "exactRestore": true,
+      "queueSha256": "b06223bc91c79e6bd421505f34fb48fd7f9dd83f6b57b7d1e8f599af5bc467cd",
+      "calls": 334,
+      "triangles": 324377
+    },
+    {
+      "route": "georgetown-low",
+      "ids": [
+        148,
+        130
+      ],
+      "spans": [
+        [
+          10284,
+          10386
+        ],
+        [
+          9096,
+          9198
+        ]
+      ],
+      "flatHeightSpreadY": [
+        0,
+        0
+      ],
+      "indexCount": 31113,
+      "exactPose": {
+        "x": 50949.48062053968,
+        "z": 35139.423261352524,
+        "y": 67.66347301166289,
+        "heading": 5.3930673886624785,
+        "pitch": 0.0400000000007581,
+        "bank": 0,
+        "gamma": 0.007420478452880425,
+        "speed": 52.112722241102674,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 18.07777777777805,
+        "vertical": 0.38669778366598145,
+        "alpha": 0.0565796317955466,
+        "stalled": false,
+        "status": "flying",
+        "notice": ""
+      },
+      "camera": [
+        50966.34408206306,
+        71.82533556062683,
+        35153.19626974791
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        51377.24199477867,
+        0,
+        35951.55096605661,
+        1
+      ],
+      "currentCoowners": {
+        "church": true,
+        "schoolWalls": true,
+        "schoolStage": "linked"
+      },
+      "eye": [
+        0.6304096829613478,
+        -0.08184471285411017,
+        0.7719359264902763,
+        0,
+        1.3877787807814457e-17,
+        0.9944262698031545,
+        0.10543431094944414,
+        0,
+        -0.7762626048113956,
+        -0.06646681053888723,
+        0.6268959494750422,
+        0,
+        -4841.56511067159,
+        6436.421632398966,
+        -61387.72124617924,
+        1.0000000000000002
+      ],
+      "projection": [
+        1.270270148564046,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "seal": {
+        "attributes": {
+          "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+          "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+          "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+          "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+          "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69"
+        },
+        "P": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+        "top": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+        "index": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be",
+        "stockProgram": "e14a860d68f9be8081d805c70df776f6b330ac4bdfdc02b570d660c7454b5783",
+        "stockTuple": 1,
+        "match": true
+      },
+      "originalAperture": "fd00518dd39e660974423af8efb289094fe0f66a7b142238be8a153999f19b65",
+      "originalRGBASHA": "e103bf6d9097da4d51853c9d952eb23793dfae8d0354bf4ecac357033f3dc599",
+      "restoreRGBASHA": "e103bf6d9097da4d51853c9d952eb23793dfae8d0354bf4ecac357033f3dc599",
+      "roleRows": [
+        {
+          "row": 148,
+          "roofPixels": 18,
+          "A": {
+            "calls": 335,
+            "tris": 356181,
+            "pngSHA256": "1ca9f3a3ef053282bf219dedc2fc2704908c35af6a466377219b9f7355f9948b",
+            "rgbaSHA256": "54a4e6722cd4c55f14f5c599721bc73cd8894a4e27c48e4deb70925a26d3bbca"
+          },
+          "B": {
+            "calls": 335,
+            "tris": 356181,
+            "pngSHA256": "573f5fda4b6f2198a6791222c0e0f1681c8cb7d4d5dee688afa1974b0a880fc2",
+            "rgbaSHA256": "53eb46f97f2efddd3a79afabc95cec366d44dcab41a9d262a58d8adc3eab85f8"
+          }
+        },
+        {
+          "row": 130,
+          "roofPixels": 56,
+          "A": {
+            "calls": 335,
+            "tris": 356181,
+            "pngSHA256": "738b6b33842146516c0ba773e9bdf192aee13c07312f7a3259600eda6d9c1b4c",
+            "rgbaSHA256": "85f06e4737de746b93ebb5050a16d76645fb7a3640ac3755fba6ca6036895b0e"
+          },
+          "B": {
+            "calls": 335,
+            "tris": 356181,
+            "pngSHA256": "6ff87258ad8307c632ffb3910d4f3563d0de93d43a6a2227e36954bc0246553e",
+            "rgbaSHA256": "aa5ebfb1617eb15815c4a616a70cde771602c7135b703b85793534a2537e9f3a"
+          }
+        }
+      ],
+      "exactRestore": true,
+      "queueSha256": "7d0258ef93bcc4db77044efc13683fb3a239421ff5f8eb5ec78425f645fb4333",
+      "calls": 335,
+      "triangles": 356181
+    }
+  ],
+  "errors": [
+    ""
+  ],
+  "pass": false,
+  "dispatch": {
+    "route": "georgetown-low",
+    "mode": "dispatch",
+    "view": 0,
+    "t": 0,
+    "exists": true,
+    "frames": 0,
+    "error": null
+  },
+  "travelM": 204.46415945958032
+}

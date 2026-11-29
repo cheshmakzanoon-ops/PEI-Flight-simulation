@@ -45,6 +45,12 @@ The [independent historical roof check](oleary-historical-core-hold.md)
 kept both stock roofs. The better candidate did not meet the
 predeclared whole-roof accuracy limits.
 
+## Georgetown: an actual visibility veto
+
+The [fixed Georgetown pair](georgetown-stock.md) found no visible stock
+roof pixels in the first view and partial coverage only in the second.
+Both stay in Standard; no Georgetown survey body was read.
+
 ## Source custody
 
 The [coordinate possibilities](candidate-tile-locators.json) only guide
