@@ -21,15 +21,29 @@ const casterF=`
  }`;
 
 type Casters=(x:number,z:number,r:number,out:THREE.Mesh[])=>void;
-type CasterSnapshot={mesh:THREE.Mesh;index:THREE.BufferGeometry['index'];indexVersion:number;start:number;count:number};
+type CasterInput=THREE.BufferAttribute|THREE.InterleavedBufferAttribute|undefined;
+type CasterSnapshot={mesh:THREE.Mesh;index:THREE.BufferGeometry['index'];indexVersion:number;start:number;count:number;
+ position:CasterInput;positionData?:THREE.InterleavedBuffer;positionVersion:number;
+ facade:CasterInput;facadeData?:THREE.InterleavedBuffer;facadeVersion:number};
+function inputData(a:CasterInput){
+ return a instanceof THREE.InterleavedBufferAttribute?a.data:undefined;
+}
+function inputVersion(a:CasterInput){
+ return a instanceof THREE.InterleavedBufferAttribute?a.data.version:a?.version??0;
+}
 function sameGeometry(q:CasterSnapshot,source:THREE.Mesh){
- const g=source.geometry;
+ const g=source.geometry,position=g.getAttribute('position'),facade=g.getAttribute('facadeStyle');
  return q.mesh.geometry===g&&q.index===g.index&&q.indexVersion===(g.index?.version??0)&&
-   q.start===g.drawRange.start&&q.count===g.drawRange.count;
+   q.start===g.drawRange.start&&q.count===g.drawRange.count&&
+   q.position===position&&q.positionData===inputData(position)&&q.positionVersion===inputVersion(position)&&
+   q.facade===facade&&q.facadeData===inputData(facade)&&q.facadeVersion===inputVersion(facade);
 }
 function sealCaster(mesh:THREE.Mesh):CasterSnapshot{
- const {index,drawRange:{start,count}}=mesh.geometry;
- return {mesh,index,indexVersion:index?.version??0,start,count};
+ const g=mesh.geometry,{index,drawRange:{start,count}}=g;
+ const position=g.getAttribute('position'),facade=g.getAttribute('facadeStyle');
+ // These are the two attribute streams the real caster shader consumes.
+ return {mesh,index,indexVersion:index?.version??0,start,count,position,positionData:inputData(position),positionVersion:inputVersion(position),
+   facade,facadeData:inputData(facade),facadeVersion:inputVersion(facade)};
 }
 export class BuildingShadows{
  private readonly c=new THREE.OrthographicCamera(-reach,reach,reach,-reach,nearDepth,farDepth);
@@ -103,7 +117,7 @@ export class BuildingShadows{
     const copy=this.copies.get(src);
     if(copy){
      if(!sameGeometry(copy,src)){
-      // A stable mesh object can still change which rows it submits.
+      // A stable caster can change its submitted rows or its shader inputs.
       copy.mesh.geometry=src.geometry;
       this.copies.set(src,sealCaster(copy.mesh));
      }

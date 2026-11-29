@@ -50,7 +50,33 @@ window.casterProof = async () => {
  source.geometry=stock;signal(); const restored=await grab();
  const restoredUpdates=shadow.state.updates;
  signal(); const noExtraUpdate=shadow.state.updates===restoredUpdates;
- return {ref,mask,clipped,restored,sameIdentityRefresh:after===before+1,noExtraUpdate,error:gl.getError()};
+ // The real caster shaders use position and facadeStyle even when the
+ // Three.js mesh, BufferGeometry, index and draw range stay unchanged.
+ const p=stock.getAttribute('position'), position=p.array.slice();
+ const withWidth=(gain)=>{const xyz=position.slice();for(let i=0;i<xyz.length;i+=3)xyz[i]*=gain;return xyz;};
+ p.array.set(withWidth(.5));p.needsUpdate=true;signal();const editedPosition=await grab();
+ const rebound=new T.Float32BufferAttribute(withWidth(.25),3);
+ stock.setAttribute('position',rebound);signal();const reboundPosition=await grab();
+ stock.setAttribute('position',p);p.array.set(position);p.needsUpdate=true;signal();const restoredPosition=await grab();
+ const facade=new T.Uint8BufferAttribute(new Uint8Array(p.count),1);
+ stock.setAttribute('facadeStyle',facade);signal();
+ facade.array.fill(6);facade.needsUpdate=true;signal();const editedStyle=await grab();
+ stock.setAttribute('facadeStyle',new T.Uint8BufferAttribute(new Uint8Array(p.count),1));signal();const reboundStyle=await grab();
+ const makeData=(gain)=>{
+  const xyz=withWidth(gain), bytes=new Float32Array(p.count*4);
+  for(let k=0;k<p.count;k++)bytes.set(xyz.subarray(k*3,k*3+3),k*4);
+  return new T.InterleavedBuffer(bytes,4);
+ };
+ const interleave=new T.InterleavedBufferAttribute(makeData(.5),3,0);
+ stock.setAttribute('position',interleave);signal();const interleaved=await grab();
+ const reusedVersion=interleave.data.version;
+ interleave.data=makeData(.25);if(interleave.data.version!==reusedVersion)throw Error('not a same-version buffer test');
+ signal();const reboundInterleaved=await grab();
+ stock.setAttribute('position',p);signal();const restoredInterleaved=await grab();
+ const stable=shadow.state.updates;signal();
+ return {ref,mask,clipped,restored,sameIdentityRefresh:after===before+1,noExtraUpdate,error:gl.getError(),
+  attributes:{editedPosition,reboundPosition,restoredPosition,editedStyle,reboundStyle,interleaved,reboundInterleaved,restoredInterleaved,
+   noExtraUpdate:stable===shadow.state.updates}};
 };
 """
 with TemporaryDirectory(prefix='pei-caster-swap-') as d:
@@ -86,6 +112,12 @@ with TemporaryDirectory(prefix='pei-caster-swap-') as d:
             assert proof['sameIdentityRefresh'] and proof['noExtraUpdate'] and not proof['error'] and not errors, (proof,errors)
             assert proof['ref']['count']>proof['mask']['count']>0 and proof['clipped']['count']==0, proof
             assert proof['ref']==proof['restored'], proof
+            attrs=proof['attributes']
+            assert 0<attrs['reboundPosition']['count']<attrs['editedPosition']['count']<proof['ref']['count'], proof
+            assert attrs['editedStyle']['count']==0 and attrs['noExtraUpdate'], proof
+            assert attrs['reboundStyle']==attrs['restoredPosition']==proof['ref'], proof
+            assert attrs['interleaved']==attrs['editedPosition'] and attrs['reboundInterleaved']==attrs['reboundPosition'], proof
+            assert attrs['restoredInterleaved']==proof['ref'], proof
             a.out.parent.mkdir(parents=True,exist_ok=True)
             a.out.write_text(json.dumps(proof,indent=2)+'\n')
             print(json.dumps(proof,indent=2))

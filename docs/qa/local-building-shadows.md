@@ -59,17 +59,23 @@ Python Playwright, Pillow, NumPy and SciPy.
 
 ### Same-object caster changes
 
-A streamed building mesh can retain its identity while its submitted geometry,
-index or draw range changes. The depth cache now notices those changes as well
-as additions and removals. A throttled change disables stale shade until a
-refresh; a confirmed owner transition refreshes immediately. An unchanged
-owner retains the existing cache and does not incur an extra depth draw.
+A streamed building mesh can keep the same identity while its submitted geometry,
+index or draw range changes. Even when those objects stay the same, its uploaded
+positions or façade-style attribute can change. Both streams feed the actual
+depth shader, so rebinding an attribute or its interleaved backing buffer, or
+uploading a new version, invalidates the cached map. If the refresh is still throttled, the old silhouette no longer
+shades the scene. A stable owner still does not incur an extra depth draw.
 
 A direct Three.js / Chromium SwiftShader test of the real depth pass read
 2,735 covered depth texels for the stock caster and 1,034 for its replacement
 on the **same** mesh. A zero-triangle draw range cleared the map, and restoring
-stock reproduced the original depth bytes exactly. This verifies cache
-invalidation, not gameplay frame rate or a change to Standard lighting.
+stock reproduced the original depth bytes exactly. In a second test on the same
+caster, editing and then rebinding its position attribute reduced the covered
+texels from 2,735 to 1,653 and 1,129. Editing the style attribute cleared the
+shadow for the excluded style; rebinding the original style restored the depth
+map byte for byte. The prior cache left all 2,735 original texels in each of
+these changed states. This fixes the optional preview, not Standard lighting
+or actual device frame rate.
 
 ```sh
 python tools/qa/building-shadow-caster-swap.py --checkout . \
