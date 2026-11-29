@@ -78,3 +78,17 @@ test('ordinary Cape preview advances multiple live frames before exact requested
  assert.ok(v.rows.every((row,i)=>row.phase==='preview'&&row.shadeSubmissions===1&&row.contact===f.atomic.applied&&
   (i===0||row.t>v.rows[i-1].t)));
 });
+
+test('Cape native ownership retirement returns to the verified old frame and contact',()=>{
+ const record=JSON.parse(readFileSync(new URL('../tools/qa/cape-bear-compound/recorded-natural-retirement.json',import.meta.url),'utf8'));
+ assert.deepEqual(record.errors,[]);assert.deepEqual(record.outsideRequests,[]);
+ assert.equal(record.captures.length,1);
+ const f=record.captures[0],p=f.lifetime;
+ assert.ok(f.pinExact&&f.score.exactRestore&&f.score.alphaIdentical);
+ assert.equal(f.glError,0);assert.equal(f.pins.length,25);
+ assert.equal(p.reason,'native owner generation changed');assert.equal(p.rows.length,34);
+ assert.ok(p.actualTravelM>77&&p.restoreRealTime>p.rows.at(-1).t&&p.stillStock&&p.repeatedStockPixelsExact&&p.naturalProgress);
+ assert.equal(p.restoreContact,f.atomic.old);
+ assert.ok(p.rows.every((k,i)=>k.phase==='preview'&&k.shadeSubmissions===1&&k.contact===f.atomic.applied&&
+  (i===0||k.t>p.rows[i-1].t)));
+});

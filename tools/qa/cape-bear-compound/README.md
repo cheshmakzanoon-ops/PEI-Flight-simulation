@@ -67,3 +67,15 @@ LIFE=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$LIFE" --lifecycle-probe
 PEI_CHROME=/path/to/chromium python "$LIFE/qa/capture_lifecycle.py" "$LIFE" 4733
 ```
+
+### Native owner retirement
+
+In the [separate ordinary-flight retirement check](recorded-natural-retirement.json), the preview remains active for **34 naturally advancing frames and 77.03 m**. The ownership check then stops accepting the live scene during the ordinary update. Without a requested unload or a synthetic mutation, the replay returns to the original ground contact and the repeated restored framebuffer is byte-for-byte exact. This receipt does not identify the exact owner sub-condition that retired, cover near-ground handoff, or enable the preview.
+
+Run this opt-in check as a separate test against the same private build:
+
+```sh
+PEI_CHROME=/path/to/chromium python "$LIFE/qa/capture_lifecycle.py" "$LIFE" 4734 --expect-native-owner-change
+```
+
+It writes `$LIFE/evidence-natural` without replacing the requested-unload evidence.

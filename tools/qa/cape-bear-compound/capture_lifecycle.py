@@ -10,7 +10,7 @@ ap.add_argument('--base-look',action='store_true',help='Use the separate optiona
 ap.add_argument('--all-frames',action='store_true',help='Save all signed marker PNGs as well as the ordinary comparisons.')
 ap.add_argument('--expect-native-owner-change',action='store_true')
 a=ap.parse_args();d=a.work;port=a.port;u=f'http://127.0.0.1:{port}'
-out=d/('evidence-base' if a.base_look else 'evidence');out.mkdir(exist_ok=True)
+out=d/('evidence-natural' if a.expect_native_owner_change else 'evidence-base' if a.base_look else 'evidence');out.mkdir(exist_ok=True)
 site='cape-bear-private-base-look' if a.base_look else 'cape-bear-museum-low'
 view='Scenery' if a.base_look else 'Chase'
 server=subprocess.Popen([sys.executable,str(d/'qa/serve.py'),'--port',str(port)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
