@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import {RUNWAYS} from '../sim/places.ts';
+import {cyyg10PaintSwatches} from './cyyg10-white-blocks.ts';
 export const mainRunwayIndex=RUNWAYS.findIndex(r=>r.id==='CYYG03');
 export const mainRunwaySwatch=[mainRunwayIndex*128+60,1024] as const;
 export const princeRunwayIndex=RUNWAYS.findIndex(r=>r.id==='CYSU05');
@@ -47,5 +48,5 @@ export function runwayAtlas(){
    return [65,69,70,255,65,69,70,255].every((v,i)=>q[i]===v);
   }catch{return false;}
  };
- return {map:tex,mainSwatchReady:()=>swatchReady(mainRunwayIndex,0,mainRunwaySwatch),princeSwatchReady:()=>swatchReady(princeRunwayIndex,2,princeRunwaySwatch),orig:RUNWAYS.map(r=>new THREE.Vector4(r.p.x,r.p.z,r.dx,r.dz)),size:RUNWAYS.map(r=>new THREE.Vector2(r.length,r.width))};
+ return {map:tex,cyyg10SwatchesReady:()=>cyyg10PaintSwatches((x,y)=>g.getImageData(x,y,1,1).data,RUNWAYS,c.width,c.height),mainSwatchReady:()=>swatchReady(mainRunwayIndex,0,mainRunwaySwatch),princeSwatchReady:()=>swatchReady(princeRunwayIndex,2,princeRunwaySwatch),orig:RUNWAYS.map(r=>new THREE.Vector4(r.p.x,r.p.z,r.dx,r.dz)),size:RUNWAYS.map(r=>new THREE.Vector2(r.length,r.width))};
 }

@@ -55,6 +55,7 @@ Open the local address printed by Vite. The simulator loads its geographic asset
 | **Tignish · neighbourhood pass** | See a [LiDAR-fitted roof](docs/qa/tignish-neighbour-roof.md) north of the church. |
 | **Charlottetown · northern rooftops** | See the [measured roofline](docs/qa/charlottetown-north-roof.md) above the existing fitted façade. Low passes here and in Summerside also reveal [mapped pedestrian-crossing paint](docs/qa/mapped-crossings.md). |
 | **Elmira · passenger station** | Fly past the station’s [LiDAR-fitted hipped roof and dormer](docs/qa/elmira-station-flight.md). The lower façade is still approximate. |
+| **Charlottetown · runway 10** | Roll east along the crosswind strip to see its [paired white blocks from the 2020 survey](docs/qa/cyyg10-white-blocks.md). |
 | **Eastern Kings · turbine skyline** | Approach the eastern end of the island from the sea. Standard includes [both generations of the Eastern Kings turbines](docs/qa/east-point-phase-ii.md). |
 | **New Glasgow · field-edge pass** | Start 42 metres above the terrain and fly southwest across mapped farm hedges. See the [route guide](docs/qa/new-glasgow-field-edge.md). |
 | **New Glasgow · River Clyde pass** | Cross the river with the Mill site on your right. Use the [River Clyde route guide](docs/qa/new-glasgow-river-clyde.md). |

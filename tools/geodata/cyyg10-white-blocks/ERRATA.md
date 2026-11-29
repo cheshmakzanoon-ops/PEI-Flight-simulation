@@ -1,0 +1,3 @@
+# Stock render observation
+
+This clarification was recorded before looking at the fitting or held returns or the aerial reference for this study. The [stock atlas at the study baseline](https://github.com/cheshmakzanoon-ops/PEI-Flight-simulation/blob/f74b1afbf9b9e0f51a5cd2cd899e9ae9af7e7555/src/render/runway-paint.ts) already draws generic paired marks at stations 225–261 m in columns 27–35 and 94–102 of every 128-pixel strip/end frame. The design decision is a *replacement* only where the two source modalities support a different rectangle pair, not double paint. The locked candidate, registration, spatial holdout and rejection gates did not change.

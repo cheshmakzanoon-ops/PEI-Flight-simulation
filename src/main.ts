@@ -1,3 +1,4 @@
+import {CYYG10_GROUND_SITE,cyyg10BlocksRequested,cyyg10Registration} from './render/cyyg10-white-blocks.ts';
 import {ELMIRA_STATION_SITE,elmiraRequested} from './render/elmira-station/site.ts';
 import{mappedCrossingsRequested}from'./render/mapped-crossings.ts';
 import {WRIGHTS_FRONT_SITE,wrightsFront} from './render/wrights-front-seat.ts';
@@ -148,7 +149,7 @@ import { EngineSound } from './app/sound.ts';
 import { UI, bootUI, loadMsg, failUI } from './app/ui.ts';
 import {windmillOmegaRadS} from './sim/windmilling.ts';
 import { spawn, step, setEngineOut, FIXED_STEP } from './sim/flight.ts';
-import { CAPITAL_NORTH_ROOFS_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, KINGS_MAPPED_FARMLAND_DEPARTURE, PRINCE_MAPPED_FARMLAND_DEPARTURE, WOOD_ISLANDS_HARBOUR_DEPARTURE, MONTAGUE_BRIDGE_DEPARTURE, NEW_GLASGOW_FIELD_EDGE_DEPARTURE, NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, SITES as STOCK_SITES } from './sim/places.ts';
+import { CAPITAL_NORTH_ROOFS_DEPARTURE, TIGNISH_NEIGHBOUR_ROOF_DEPARTURE, KINGS_MAPPED_FARMLAND_DEPARTURE, PRINCE_MAPPED_FARMLAND_DEPARTURE, WOOD_ISLANDS_HARBOUR_DEPARTURE, MONTAGUE_BRIDGE_DEPARTURE, NEW_GLASGOW_FIELD_EDGE_DEPARTURE, NEW_GLASGOW_RIVER_CLYDE_DEPARTURE, RUNWAYS, SITES as STOCK_SITES } from './sim/places.ts';
 import { clamp, RAD, geographic } from './sim/geo.ts';
 import {observerView} from './sim/observer-view.ts';
 import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
@@ -345,6 +346,8 @@ async function run(){
  if(useVictoria)SITES.push(VICTORIA_LIGHT_SITE,WRIGHTS_FRONT_SITE);
  const useElmira=elmiraRequested(options)&&standardLandAtlasMatches(terrain,terrainSha,cover)&&await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
  if(useElmira)SITES.push(ELMIRA_STATION_SITE);
+ const useCyyg10Blocks=cyyg10BlocksRequested(options)&&cyyg10Registration(RUNWAYS)&&standardLandAtlasMatches(terrain,terrainSha,cover);
+ if(useCyyg10Blocks)SITES.push(CYYG10_GROUND_SITE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -451,7 +454,7 @@ async function run(){
   new AircraftRunwayDepth(renderer,aircraft.root,aircraft.runwayCasters):undefined;
  const world=new World(scene,terrain,img,renderer,cover,sky,bench,southLake,sourisLighting,
    showBuildingShadows,floor,useBasinBank,basinSand??basinSandStandard?.uniforms,bankGround,options.has('montagueReachOptics'),options.has('legacyShoreArcs'),cover.wharfToe&&!options.has('noBasinWharf'),standardBreakers,!!CapeArt,bowley,options.has('meadowTexture'),options.has('cropRowsReview')&&!fieldStudy?cropFields:undefined,fieldStudy,dunelands?[dunelands]:[],groundCohorts.length?groundCohorts:undefined,useGravel,fairway,useTrail,rusticoSoil,grass,churchCohort?.groundSun,hog,hogGround?.optics,duneSand,grassCoast,daylight,orbyClosureRequested(options),ortho,shoreToneRequested(options),tryNearshoreFoam,standardMeadow?.tiles,!!nearshoreStandard,standardOpenCoastRequested(options),pastureEligible,openRipples,marsh,capeTryonRockRequested(options)?terrainSha:undefined,options.has('capeTryonWaterReview')?terrainSha:undefined,runway03PavementRequested(options),bowleyDefaultCore,
-   standardLandAtlasMatches(terrain,terrainSha,cover)?terrainSha:undefined,summersideRunwayPavementRequested(options),aircraftDepth,bordenCoastRequested(options),capeTryonSkySeatRequested(options)?terrainSha:undefined);
+   standardLandAtlasMatches(terrain,terrainSha,cover)?terrainSha:undefined,summersideRunwayPavementRequested(options),aircraftDepth,bordenCoastRequested(options),capeTryonSkySeatRequested(options)?terrainSha:undefined,useCyyg10Blocks);
  const dalvayAllowed=dalvayWaterRequested(options)&&standardLandAtlasMatches(terrain,terrainSha,cover)&&renderer.capabilities.maxTextures>=16;
  const standardLake=standardDalvayWaterRequested(new URLSearchParams(standardSearch))&&standardLandAtlasMatches(terrain,terrainSha,cover)&&
   renderer.capabilities.maxTextures>=16&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;

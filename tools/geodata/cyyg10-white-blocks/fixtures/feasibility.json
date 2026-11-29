@@ -1,0 +1,298 @@
+{
+ "ordinaryStock": "Generic paired blocks on all six current ends: 225\u2013261m / 8 of 128 transverse texels. Neither old generic nor dated correction marks a present operational runway.",
+ "source": "NRCan CanElevation 2020 Prince Edward Island; separate 2020 UPEI GeoPEI visual corroboration (reference-only)",
+ "pointCount": 1157174,
+ "sourceFiles": [
+  {
+   "tile": "pei_2020_335000_709000",
+   "size": 91288196,
+   "etag": "\"66accde3cb66eb4acf6888c878bf5b4a-11\"",
+   "rangeBytes": 14480004,
+   "rangeCount": 111,
+   "rangesReceiptSha256": "de53921e641f5486450217597089b79f09ba488b1c9d5b345eb607c8b4941ecb"
+  },
+  {
+   "tile": "pei_2020_336000_710000",
+   "size": 42990183,
+   "etag": "\"55b96713bdf66843221224324dd03370-6\"",
+   "rangeBytes": 4717159,
+   "rangeCount": 36,
+   "rangesReceiptSha256": "fe9f9f2426ca4bed2f582d3ff63890ebe19af546df983d03cf523d327f617f8e"
+  },
+  {
+   "tile": "pei_2020_336000_711000",
+   "size": 50848832,
+   "etag": "\"5f0c3bfb900ff34f6c5bddf436ce8cf2-7\"",
+   "rangeBytes": 5366848,
+   "rangeCount": 41,
+   "rangesReceiptSha256": "127f6bede5bf84c8d0af166d80f4b61ef89395ecd747a056f199fe915f2d6aa4"
+  },
+  {
+   "tile": "pei_2020_390000_692000",
+   "size": 46437993,
+   "etag": "\"5aad68d7d3a840e10b5818e0697dbfec-6\"",
+   "rangeBytes": 7509609,
+   "rangeCount": 58,
+   "rangesReceiptSha256": "97b9ce14f2d9df534d807bf30304bbb3ee8a176bd8e16932ff0c75a755d79d27"
+  },
+  {
+   "tile": "pei_2020_390000_693000",
+   "size": 44147257,
+   "etag": "\"893a491abc518c168cfd5419f25b2be3-6\"",
+   "rangeBytes": 8757817,
+   "rangeCount": 67,
+   "rangesReceiptSha256": "eea9b34f119cde6dfe705f4da2face0002dc8d986f59621bc582349a6c280db6"
+  },
+  {
+   "tile": "pei_2020_390000_694000",
+   "size": 54675248,
+   "etag": "\"c3d4d80b4e5df90de2b1d208965292e1-7\"",
+   "rangeBytes": 3950384,
+   "rangeCount": 31,
+   "rangesReceiptSha256": "ea964575e1ffddc1ab878ad8afb45ea01ca56c344b458568c1aa00259c8c825c"
+  },
+  {
+   "tile": "pei_2020_391000_694000",
+   "size": 72740348,
+   "etag": "\"e8f4942930c0b2f002fc3dbf6f0c81cd-9\"",
+   "rangeBytes": 5893628,
+   "rangeCount": 45,
+   "rangesReceiptSha256": "bc7926a0298d9a7c5d325ae784d0dc816224f885b43b18c2a9729c4f10bd472f"
+  },
+  {
+   "tile": "pei_2020_392000_694000",
+   "size": 47280044,
+   "etag": "\"e2b724ce0841747006603c667dee117e-6\"",
+   "rangeBytes": 2453420,
+   "rangeCount": 19,
+   "rangesReceiptSha256": "7e02b038f43a45c5592e79107921c2114768e3fe3cc292c7ede1e12957724c36"
+  }
+ ],
+ "replays": {
+  "LOCK.md": "2b435d7cb618e598aae7737c2ee609dda71cdc83a04e0bbb611ae5eb4f11c31f",
+  "ERRATA.md": "dd608404d0f5e0fe964e2351e562d7ceccd9061f4c567e10b2b66b27419e14df",
+  "tiles.py": "4a791e42cc2e737ccddd53d269ab8980b60d6d6ba8404d5f858bc9b91ed14117",
+  "read.py": "b47dbcd45d41625c38c1fcd29869dc8704ac410e95ade5d6cdacfe51acd9cac5",
+  "split.py": "9f678e0521ef017cdfc25f92cf5d6f24d2463fef50a2c095af90f902196094d0",
+  "fit.py": "068e3dd57bba7dca20b2c75f0e89aeec6f918fb90ac8199eaed181bcb9416def",
+  "held.py": "1445a29b0d441162795551b73b56ffbb7fb19f3444addca1034284304bc0d675",
+  "ortho.py": "ebd91a812d218c207896b6bce5a69d3227ab3a8fe14dc10f7aa9c82fcb01a8ff",
+  "runtime.json": "c31b956cdbe56715f400c71615d3c9d6a9592f40b77b71b28f274883d69e0edf",
+  "tiles.json": "b252e4821d1b7157964f35736fb9f50737615e29b0ee24758da0483fffc7fa47",
+  "FIT.json": "569c38ee968147fd322ca6736d650e831cfad9ca830f33fbf78beaaa71bf996d",
+  "blind.json": "870c84cf286cd9ff3d0fbceb5de8d795328981d308501550e44da9cce109afa1",
+  "ortho.json": "af826728139905ccf6f1604eee93de48ee682e992644fbf0bd86088ceaeee7db",
+  "quarters.json": "c4b0098f5c91a78a9aabf50a4f0b3a26cf3adfafdcfff2da694687b56370022d",
+  "quarter-lock.py": "a8bad04c9648e98a109ed573e13e86a6dec8fe0098c6dc1e988501931901c14c",
+  "runtime-geometry.py": "15a13192f5452a41da07783279de1b78d5c70f314b024933b04b201208f335cf",
+  "runtime-geometry.json": "da93ad15968c50b3c1bbefcb910588caf7beb58ceb91d71d3353ffd1ea13f9d9",
+  "split-log.json": "cc1a32dcaff92a2c095304c1c3d67992fbd6bf6cebe9148cbdefb6a236930399"
+ },
+ "rows": [
+  {
+   "end": "CYYG03",
+   "rawSplit": {
+    "totalUnique": 175038,
+    "author": 104676,
+    "held": 70362,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.008374805263699159,
+    "cellsAuthor": 11193,
+    "cellsHeld": 7529
+   },
+   "trainComponents": 8,
+   "qualifiedSingleBoxes": 3,
+   "paired": [],
+   "acceptedHistoricPairIndices": []
+  },
+  {
+   "end": "CYYG21",
+   "rawSplit": {
+    "totalUnique": 138078,
+    "author": 82568,
+    "held": 55510,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.008379061388481546,
+    "cellsAuthor": 11232,
+    "cellsHeld": 7536
+   },
+   "trainComponents": 4,
+   "qualifiedSingleBoxes": 4,
+   "paired": [],
+   "acceptedHistoricPairIndices": []
+  },
+  {
+   "end": "CYYG10",
+   "rawSplit": {
+    "totalUnique": 136544,
+    "author": 82065,
+    "held": 54479,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.020997336918753717,
+    "cellsAuthor": 11274,
+    "cellsHeld": 7449
+   },
+   "trainComponents": 4,
+   "qualifiedSingleBoxes": 4,
+   "paired": [
+    {
+     "candidate": [
+      [
+       299.0,
+       344.0,
+       -18.75,
+       -9.75
+      ],
+      [
+       299.0,
+       344.0,
+       8.0,
+       17.0
+      ]
+     ],
+     "heldPavementPass": true,
+     "heldWorstQuarterFraction": 1.0,
+     "heldInteriorCells": [
+      161,
+      147
+     ],
+     "heldMedianIQR": [
+      18.91,
+      17.71
+     ],
+     "heldFractionBeatingAsphaltP80": [
+      1.0,
+      1.0
+     ],
+     "sameScanSourceIDs": [
+      [
+       27575
+      ],
+      [
+       27575
+      ]
+     ],
+     "heldRejection": [
+      [],
+      []
+     ],
+     "independent2020Ortho": {
+      "matched": true,
+      "medianGrayDeltaAboveAdjacentPavement": [
+       69.4,
+       72.9
+      ],
+      "fractionAboveAdjacentP90": [
+       0.875,
+       0.972
+      ]
+     }
+    },
+    {
+     "candidate": [
+      [
+       448.0,
+       471.0,
+       -13.75,
+       -9.5
+      ],
+      [
+       448.0,
+       471.0,
+       7.5,
+       11.5
+      ]
+     ],
+     "heldPavementPass": false,
+     "heldWorstQuarterFraction": 0.0,
+     "heldInteriorCells": [
+      33,
+      27
+     ],
+     "heldMedianIQR": [
+      19.0,
+      22.5
+     ],
+     "heldFractionBeatingAsphaltP80": [
+      1.0,
+      1.0
+     ],
+     "sameScanSourceIDs": [
+      [
+       27575
+      ],
+      [
+       27575
+      ]
+     ],
+     "heldRejection": [
+      [
+       "nonrectangular-width"
+      ],
+      [
+       "nonrectangular-width"
+      ]
+     ],
+     "independent2020Ortho": null
+    }
+   ],
+   "acceptedHistoricPairIndices": [
+    0
+   ]
+  },
+  {
+   "end": "CYYG28",
+   "rawSplit": {
+    "totalUnique": 140850,
+    "author": 83299,
+    "held": 57551,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.02099775701857709,
+    "cellsAuthor": 11102,
+    "cellsHeld": 7666
+   },
+   "trainComponents": 6,
+   "qualifiedSingleBoxes": 4,
+   "paired": [],
+   "acceptedHistoricPairIndices": []
+  },
+  {
+   "end": "CYSU05",
+   "rawSplit": {
+    "totalUnique": 377262,
+    "author": 227331,
+    "held": 149931,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.02136812617391115,
+    "cellsAuthor": 15213,
+    "cellsHeld": 10024
+   },
+   "trainComponents": 3,
+   "qualifiedSingleBoxes": 2,
+   "paired": [],
+   "acceptedHistoricPairIndices": []
+  },
+  {
+   "end": "CYSU23",
+   "rawSplit": {
+    "totalUnique": 189402,
+    "author": 113158,
+    "held": 76244,
+    "ambiguousPulses": 0,
+    "rejectedReturns": 0,
+    "maxMetricQueryLinearizationErrorM": 0.021376981172323894,
+    "cellsAuthor": 15090,
+    "cellsHeld": 10159
+   },
+   "trainComponents": 7,
+   "qualifiedSingleBoxes": 3,
+   "paired": [],
+   "acceptedHistoricPairIndices": []
+  }
+ ]
+}
