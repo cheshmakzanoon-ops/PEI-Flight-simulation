@@ -123,3 +123,19 @@ BOTH=$(mktemp -d)
 python tools/qa/cape-bear-compound/prepare.py "$BOTH" --typed-woodland-rebind --with-dated-bearing
 PEI_CHROME=/path/to/chromium python "$BOTH/qa/capture_lifecycle.py" "$BOTH" 4759 --typed-woodland-rebind --with-dated-bearing
 ```
+
+### Controlled owner loss near the ground
+
+The [low-clearance fixture](recorded-low-owner-loss.json) starts from the ordinary moving Cape test, then explicitly places a reproducible **virtual** near-gear witness over the measured terrain. The source authority is withdrawn by replacing the actual leased terrain geometry pointer with the retained original pointer. This is not a claim that the private departure naturally descends to this point.
+
+- **Before the fixed solver:** the original pointer mismatch blocks the new frame. Across 211 held cycles, no fixed flight step occurs and pilot state, clock, and accumulated time stay unchanged.
+- **Before presentation:** one speculative fixed step occurs before the late mismatch is observed. The tested pilot state, clock and accumulator are restored; no potentially mixed frame is presented.
+- At both phases, two compositor captures of the held canvas match byte-for-byte in RGBA. The test restores only its own known pointer, moves back to the previous witness flight state, checks normal drawing again and verifies exact stock contact and image on safe unload.
+
+The late test does **not** promise a full rollback of every subsystem update (for example, cameras, vegetation streams or transient offscreen resources). Natural low-altitude ownership loss, arbitrary foreign-pointer replacement, a user-facing restart flow, and a hard device benchmark are still open. The fixture is isolated from every playable build.
+
+```sh
+LOW=$(mktemp -d)
+python tools/qa/cape-bear-compound/prepare.py "$LOW" --typed-woodland-rebind --with-dated-bearing --test-low-owner-loss
+PEI_CHROME=/path/to/chromium python "$LOW/qa/capture_owner_loss.py" "$LOW" 4758 --typed-woodland-rebind
+```

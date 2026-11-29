@@ -16,7 +16,10 @@ cases=p.add_mutually_exclusive_group()
 cases.add_argument('--attribute-native-retirement',action='store_true',help='Report the exact cause and local effect of stock woodland retirement.')
 cases.add_argument('--typed-woodland-rebind',action='store_true',help='Rebind both native woodland draw roles while retaining typed World contact.')
 p.add_argument('--with-dated-bearing',action='store_true',help='Use the same dated quarter-turn in the typed woodland test.')
+p.add_argument('--test-low-owner-loss',action='store_true',help='Prepare the private controlled pre-solver/presentation owner-loss test.')
 a=p.parse_args()
+if a.test_low_owner_loss and not (a.with_dated_bearing and a.typed_woodland_rebind):
+    p.error('The owner-loss fixture requires both typed rebind and dated bearing.')
 if a.with_dated_bearing and not a.typed_woodland_rebind:
     p.error('The joint bearing/lifetime test requires --typed-woodland-rebind.')
 if a.attribute_native_retirement or a.typed_woodland_rebind:a.lifecycle_probe=True
@@ -115,13 +118,16 @@ if a.attribute_native_retirement or a.typed_woodland_rebind:
             shutil.copy2(tool/'dated-window-bearing.ts',app/'src/qa-cape-dated-window-bearing.ts')
             imports="import {capeDatedWindowBearing as QATurn} from './qa-cape-dated-window-bearing.ts';\n"+imports
             instrument=apply_word_patch('woodland-dated-bearing-source.json',instrument)
-main.write_text(imports+s[:i+1]+instrument+s[i+1:])
+prepared_main=imports+s[:i+1]+instrument+s[i+1:]
+if a.test_low_owner_loss:prepared_main=apply_word_patch('fence-main-source.json',prepared_main)
+main.write_text(prepared_main)
 qa=d/'qa';qa.mkdir()
 shutil.copy2(tool/'capture.py',qa/'capture.py')
 if a.dated_bearing:shutil.copy2(tool/'capture_bearing_flight.py',qa/'capture_bearing_flight.py')
 if a.contact_probe:shutil.copy2(tool/'capture_contact.py',qa/'capture_contact.py')
 if a.atomic_probe:shutil.copy2(tool/'capture_atomic.py',qa/'capture_atomic.py')
 if a.lifecycle_probe:shutil.copy2(tool/'capture_lifecycle.py',qa/'capture_lifecycle.py')
+if a.test_low_owner_loss:shutil.copy2(tool/'capture_owner_loss.py',qa/'capture_owner_loss.py')
 shutil.copy2(repo/'tools/qa/confederation-east-grade/serve.py',qa/'serve.py')
 entry=d/'build.mjs'
 entry.write_text("import {build} from './app/node_modules/vite/dist/node/index.js';await build({root:'./app',build:{outDir:'../build',emptyOutDir:true,copyPublicDir:false}});\n")

@@ -1,0 +1,78 @@
+{
+  "beforeSHA256": "e44f51abfc6447c3963d4814944c9bd2df5b6cdd2058ab700929ac7736eb1ba0",
+  "afterSHA256": "11bee4f598631b65c0c91107cd31f963678c56f3bef72d8685c7cf1a93b5660a",
+  "edits": [
+    {
+      "before": "if(Reflect.get(window,'__capeCohortQA')===true){\n",
+      "after": "// Private fence inside the real game scheduler. The enabled QA variant does not add a player route.\n let qaCapeFence:undefined|{before:()=>boolean;paint:()=>boolean;denied:(phase:'before'|'paint')=>void;account:(n:number)=>void};\nif(Reflect.get(window,'__capeCohortQA')===true){\n"
+    },
+    {
+      "before": "         let seen=originGeneration;\n",
+      "after": "         let seen=originGeneration,paintedRenewals=0;\n"
+    },
+    {
+      "before": "         const clear=()=>{\n",
+      "after": "         let guardFault:'before'|'paint'|'none'='none',revoked=false,fenceError='';\n         const denied={before:0,paint:0},steps={ordinary:0};\n         const proofEnabled=Reflect.get(window,'__capeFenceQA')===true;\n         let report:ReturnType<typeof setTimeout>|undefined;\n         const clear=()=>{\n"
+    },
+    {
+      "before": "          if(done)return false;\n",
+      "after": "          if(done||!checkSwitch())return false;\n          if(!lease.restore(true)||world.surface!==nativeSurface||world.qaCapeContactOwned)\n           throw Error('Could not safely return to stock');\n"
+    },
+    {
+      "before": "          renderer.render=normal;\n          if(!lease.restore(checkSwitch())||world.surface!==nativeSurface)throw Error('Could not safely return to stock');\n",
+      "after": "          qaCapeFence=undefined;renderer.render=normal;\n"
+    },
+    {
+      "before": "         };\n         try{\n",
+      "after": "         };\n         const readFrame=()=>({f:JSON.stringify(f),time,acc,canvasFrame:rows.length,rendererFrame:renderer.info.render.frame,\n           before:denied.before,paint:denied.paint,steps:steps.ordinary,terrainRole:actual.geometry===newGrade,contact:world.qaCapeContactOwned,uiMode:ui.mode,\n           height:sceneSurface(point.x,point.z).height,flight:f.status});\n         const current=()=>{\n          try{\n           if(!sceneOwns()||!world.qaCapeContactOwned)return false;\n           if(!still()&&!refreshWoodland())return false;\n           return still();\n          }catch(e){fenceError=String(e);return false;}\n         };\n         const revokeForProof=(phase:'before'|'paint')=>{\n          if(guardFault===phase&&!revoked){\n           if(!stock||actual.geometry!==newGrade){fenceError='Revocation did not take the exact current terrain owner';return false;}\n           actual.geometry=stock;revoked=true;\n          }\n          return current();\n         };\n         const undoProofRevocation=()=>{\n          if(revoked){\n           if(actual.geometry!==stock||cell.fine!==actual||lease.state!=='preview')\n            throw Error('Proof cannot replace independent scene ownership');\n           actual.geometry=newGrade!;revoked=false;\n          }\n         };\n         const proof=(_phase:'before'|'paint',manual=false)=>{\n          if(!proofEnabled||done||report!==undefined)throw Error('Fence proof is not active');\n          if(_phase!=='before'&&_phase!=='paint')throw Error('Unknown Cape fault phase');\n          const f0=structuredClone(f),t0=time;\n          f.x=point.x;f.z=point.z;\n          f.y=(atomic.old+atomic.applied)*.5+1.4;\n          f.speed=18;f.gamma=-.05;f.pitch=0;\n          acc=0;guardFault=_phase;fenceError='';\n          const first=readFrame();\n          return new Promise((pass,fail)=>{\n           const finish=()=>{\n            if(report===undefined)return;\n            clearTimeout(report);report=undefined;\n            Reflect.deleteProperty(window,'__qaCapeFenceFinish');\n            const last=readFrame();\n            try{\n             if(last.f!==first.f||Math.abs(last.time-t0)>1e-9||last.acc!==0||last.canvasFrame!==first.canvasFrame||\n                !first.terrainRole||last.terrainRole||!revoked||fenceError||!last.contact||last.uiMode!==first.uiMode||last.height!==atomic.applied||last[_phase]===first[_phase]||checkSwitch())\n               throw Error('Unsafe Cape simulation did not preserve the last coherent presented frame '+JSON.stringify({first,last}));\n             if(_phase==='before'&&last.steps!==first.steps)throw Error('Unsafe contact reached the actual fixed-step loop');\n             // Explicit test-only witness reposition to resume ordinary movement. Never a gameplay recovery.\n             undoProofRevocation();guardFault='none';Object.assign(f,f0);acc=0;\n             pass({phase:_phase,first,last,originalHeight:atomic.old,trialHeight:atomic.applied});\n            }catch(e){try{undoProofRevocation();}catch{}guardFault='none';Object.assign(f,f0);acc=0;fail(e);}\n           };\n           report=setTimeout(finish,manual?25000:340);\n           if(manual)Reflect.set(window,'__qaCapeFenceFinish',finish);\n          });\n         };\n\n         try{\n"
+    },
+    {
+      "before": "          renderer.render=function(observedCameraScene,observedCamera){\n",
+      "after": "          if(proofEnabled){\n           qaCapeFence={before:()=>revokeForProof('before'),paint:()=>revokeForProof('paint'),\n            denied:phase=>{denied[phase]++;},account:n=>{steps.ordinary+=n;}};\n           Reflect.set(window,'__qaCapeFenceWitness',proof);\n           Reflect.set(window,'__qaCapeFenceRead',readFrame);\n          }\n          renderer.render=function(observedCameraScene,observedCamera){\n"
+    },
+    {
+      "before": "           const lastRenewal=renewals.at(-1);\n",
+      "after": "           refreshed=refreshed||renewals.length!==paintedRenewals;\n           const lastRenewal=renewals.at(-1);\n"
+    },
+    {
+      "before": "           const target=first&&(natural?\n",
+      "after": "           const target=first&&(!proofEnabled||denied.before>0&&denied.paint>0)&& (natural?\n"
+    },
+    {
+      "before": "           if(reason||!optical){\n",
+      "after": "           if(reason||!optical&&!proofEnabled){\n"
+    },
+    {
+      "before": "             if(!clear())return normal.call(this,observedCameraScene,observedCamera);\n",
+      "after": "             if(!clear()){if(proofEnabled)return;throw Error('Actively visible probe may not release at this clearance');}\n"
+    },
+    {
+      "before": "           if(!still()||calls!==1||height!==atomic.applied){\n",
+      "after": "           paintedRenewals=renewals.length;\n           if(!still()||calls!==1||height!==atomic.applied){\n"
+    },
+    {
+      "before": " const drawWorld=()=>{\n",
+      "after": " let beforeCapePaint:(()=>boolean)|undefined;\n const drawWorld=()=>{\n"
+    },
+    {
+      "before": "  if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();\n",
+      "after": "  if(beforeCapePaint&&!beforeCapePaint())return;\n  if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();\n"
+    },
+    {
+      "before": "  const u=input.poll(pause);\n",
+      "after": "  beforeCapePaint=undefined;\n  const cape=qaCapeFence;\n  let capeStop:string|undefined;\n  if(cape){\n   if(!cape.before()){acc=0;time-=delta;cape.denied('before');return;}\n   const saved=structuredClone(f);\n   let blocked=false;\n   beforeCapePaint=()=>{\n    if(blocked)return false;\n    if(cape.paint()){if(capeStop){ui.stop(capeStop);capeStop=undefined;}return true;}\n    blocked=true;Object.assign(f,saved);time-=delta;acc=0;cape.denied('paint');return false;\n   };\n  }\n  const u=input.poll(pause);\n"
+    },
+    {
+      "before": "   acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);acc-=FIXED_STEP;}\n",
+      "after": "   acc+=delta;let n=0;while(acc>=FIXED_STEP&&n++<12){step(f,u,sceneSurface);cape?.account(1);acc-=FIXED_STEP;}\n"
+    },
+    {
+      "before": "    if(woodBefore)woodStop=note;else ui.stop(note);\n",
+      "after": "    if(cape)capeStop=note;else if(woodBefore)woodStop=note;else ui.stop(note);\n"
+    },
+    {
+      "before": "   if(ll.lon<W-.07||ll.lon>E+.07||ll.lat<S-.04||ll.lat>N+.04){f.status='stopped';ui.stop('Outside the survey area');}\n",
+      "after": "   if(ll.lon<W-.07||ll.lon>E+.07||ll.lat<S-.04||ll.lat>N+.04){f.status='stopped';if(cape)capeStop='Outside the survey area';else ui.stop('Outside the survey area');}\n"
+    }
+  ]
+}
