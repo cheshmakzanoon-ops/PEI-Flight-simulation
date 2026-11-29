@@ -1,0 +1,167 @@
+{
+  "protocol": "montague-bound-stock-sky-only-v1",
+  "base": "5a841eb85242500eda1282fbbc3a9cf20672b144",
+  "review": "97a41ba4a1d6ab14d0d0157fd925fd128533010e2fdcdc2fd2127cfab96af103",
+  "manifests": {
+    "SOURCE.sha256": "d0809cd2e2ff0227a15eb57f82095cde00814fbb92aadcf94d5340b3fdc0e23d",
+    "BUILD.sha256": "567dd078c24f1974a3795b4d133d0e63beec759dbadee8fb0fc27594e92ad127",
+    "BOUND-PRELOCK.md": "f593682f4c5b25897d1f955bdc17cd08190c3872b298e3ee762c940452b19b8c"
+  },
+  "errors": [
+    "incomplete/held original renderer trial, preserve every captured arm"
+  ],
+  "transport": {
+    "cover.bin.gz": {
+      "count": 1,
+      "n": 965943,
+      "bodySHA": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+      "status": 200
+    },
+    "height.bin.gz": {
+      "count": 1,
+      "n": 1387075,
+      "bodySHA": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4",
+      "status": 200
+    },
+    "roads.bin.gz": {
+      "count": 1,
+      "n": 364088,
+      "bodySHA": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0",
+      "status": 200
+    },
+    "terrain.json": {
+      "count": 1,
+      "n": 2177,
+      "bodySHA": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98",
+      "status": 200
+    },
+    "cover.json": {
+      "count": 2,
+      "n": 1733,
+      "bodySHA": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab",
+      "status": 200
+    },
+    "buildings/index.json": {
+      "count": 2,
+      "n": 56569,
+      "bodySHA": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "status": 200
+    },
+    "buildings/tiles.pack": {
+      "count": 1,
+      "n": 3844984,
+      "bodySHA": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+      "status": 200
+    }
+  },
+  "arms": [
+    {
+      "cut": 0,
+      "arm": "old",
+      "rawSHA": "20209abd431b63740d48238ca131eaa76c53810a8a148c380c19a61eafdae1ee",
+      "imageSHA": "735f4391e9512156d461ba8dfb9ef9ad51f61f6cb0f27d0866ca74988b1e11fa",
+      "topRGBASHA": "1508286ad105db939d0fac0f128bb5561eabc982466380b3b82b1ad0660025a9"
+    },
+    {
+      "cut": 0,
+      "arm": "neutral",
+      "rawSHA": "20209abd431b63740d48238ca131eaa76c53810a8a148c380c19a61eafdae1ee",
+      "imageSHA": "735f4391e9512156d461ba8dfb9ef9ad51f61f6cb0f27d0866ca74988b1e11fa",
+      "topRGBASHA": "1508286ad105db939d0fac0f128bb5561eabc982466380b3b82b1ad0660025a9"
+    },
+    {
+      "cut": 0,
+      "arm": "skyA",
+      "rawSHA": "acef1bbcf746a23c87ed82ab212f467ff532041aa6431358fea46966d2f10a1a",
+      "imageSHA": "2d884500ef66631dff8c2fe005ebd900d3560adae32652c6b05b6b9d79a50331",
+      "topRGBASHA": "481efdb42ceb5fdb8537ec994719cc771aee7aeab2baf9c1e1dad307a4a1ad14"
+    },
+    {
+      "cut": 0,
+      "arm": "skyB",
+      "rawSHA": "e3273d2b19be087519f2222630a23f14149a5182a7e694ff2adaa1a6ea105443",
+      "imageSHA": "9601025c615f2b2882bcaaffd0b0d0fc2f9b0d9cb028d6203f4191b4cb13f859",
+      "topRGBASHA": "5dbcaa083d8b2ed69bea9ea120e1042ce7c5c67226689e374078a5035e99cd43"
+    },
+    {
+      "cut": 0,
+      "arm": "clearA",
+      "rawSHA": "20209abd431b63740d48238ca131eaa76c53810a8a148c380c19a61eafdae1ee",
+      "imageSHA": "735f4391e9512156d461ba8dfb9ef9ad51f61f6cb0f27d0866ca74988b1e11fa",
+      "topRGBASHA": "1508286ad105db939d0fac0f128bb5561eabc982466380b3b82b1ad0660025a9"
+    },
+    {
+      "cut": 0,
+      "arm": "clearB",
+      "rawSHA": "20209abd431b63740d48238ca131eaa76c53810a8a148c380c19a61eafdae1ee",
+      "imageSHA": "735f4391e9512156d461ba8dfb9ef9ad51f61f6cb0f27d0866ca74988b1e11fa",
+      "topRGBASHA": "1508286ad105db939d0fac0f128bb5561eabc982466380b3b82b1ad0660025a9"
+    },
+    {
+      "cut": 0,
+      "arm": "landA",
+      "rawSHA": "07844d9138471b0a7557da9e3cf6600abac4e34dfc7f20aa38784df8ae1ed24a",
+      "imageSHA": "574efda0138a873c2c2c39b6edb84c8b5229975b2868013c797ef15bdd37f50b",
+      "topRGBASHA": "1aa97eb1ebe7fd25add1e5d903926b2a20f27963d9b78279c352806083db87a4"
+    },
+    {
+      "cut": 0,
+      "arm": "landB",
+      "rawSHA": "5c0b697e2413e45d229d926af0a0b34bc7923769a4c54d738bb819ee795dc56e",
+      "imageSHA": "2de10b780ba509eb477e84cefc2a9833340217a6ed23c4b4484c9e8c3fb31171",
+      "topRGBASHA": "308eb7b4f77032a404c7baa651e8eaec01bb5e0c985911267434866f5e792551"
+    },
+    {
+      "cut": 0,
+      "arm": "waterA",
+      "rawSHA": "60f41c6dcb84e57df3821904c77e4f74216fc140aed2aee88b1b996f521065d4",
+      "imageSHA": "ac3af38ff93c38235f59d764b5be56c53ed7291eceff6bb53f4cfbfc849a9c5c",
+      "topRGBASHA": "011ca9cf84f7f7d3b24f7e0f71e339324a5d81d66eb4464d335d45021fe7798a"
+    },
+    {
+      "cut": 0,
+      "arm": "waterB",
+      "rawSHA": "5f44da8dad52ee9ed2cfb7e39bea6b7d5425db1047d91b75537ea9d10ed9ceb4",
+      "imageSHA": "b6373c9d78b43146e51477739c7bb9f7f59f8cc2a4c66ddad6f229025744898f",
+      "topRGBASHA": "b5c42ff335add5aac13af859877cf282f992f6539799298532d61519036ac5ed"
+    },
+    {
+      "cut": 0,
+      "arm": "curtainA",
+      "rawSHA": "e89feb9c5c44b824526b2f053b3f0ca88dd90a066d138e93f9a30f2c5a4df30f",
+      "imageSHA": "e2ca79a87539367a0c7f3b078c9d3fe56f66a95687c14f0badb53632454496b4",
+      "topRGBASHA": "ebcbcbd10a981e59942539ab8f87bfe956737b155ef689ba46746cfa5a2ae2a8"
+    },
+    {
+      "cut": 0,
+      "arm": "curtainB",
+      "rawSHA": "ef714f486a34258a6078109bbfaae6ce82faa7d3771277d0bb51283421de7ada",
+      "imageSHA": "682cffda30165fb186f6e3dd4519ecb2ad3878cda4dc6f5034ee9328bd73aacc",
+      "topRGBASHA": "2bf1a71836434227036b5f2261f5f36ba980009c11237a4e0df971d63dc57b26"
+    },
+    {
+      "cut": 0,
+      "arm": "restore",
+      "rawSHA": "20209abd431b63740d48238ca131eaa76c53810a8a148c380c19a61eafdae1ee",
+      "imageSHA": "735f4391e9512156d461ba8dfb9ef9ad51f61f6cb0f27d0866ca74988b1e11fa",
+      "topRGBASHA": "1508286ad105db939d0fac0f128bb5561eabc982466380b3b82b1ad0660025a9"
+    }
+  ],
+  "frames": [],
+  "state": {
+    "phase": "hold",
+    "i": 0,
+    "time": 6.266666666666647,
+    "distance": 323.28951830291,
+    "why": "Error: literal old, neutral, both actual clear, or restore changed RGB/alpha",
+    "ready": false,
+    "notes": [
+      {
+        "prep": true,
+        "hallWire": "9328d7a65c09a8524cea35200205b08985a3589e2ee137d070e404e774981bfa",
+        "oldUV": "3830a9f20782b99fa123a47ded49afc74fcb3c9c4103b0e26609d3361bb93347",
+        "oldE": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+      }
+    ]
+  }
+}
