@@ -1,0 +1,153 @@
+{
+  "studyJoinId": "prince-field-10-14-v3",
+  "scope": "Historical bare-earth terrain research only; detached, no game or camera changed. Aggregate metrics only; no raw points, author points, sampled elevations, raw ranges, window coordinates, or unmasked rasters.",
+  "decision": "HOLD",
+  "failedGate": "P90 absolute error >0.35 m on the one unchanged blind fold",
+  "stockSite": {
+    "route": "prince-mapped-farmland-pass",
+    "terrainTile": "10-14",
+    "plannedParents": 11,
+    "terrainStockConstructorPositionSHA256": "74fcda357295ea70dacfd968945d5046c8b9adbc5112e0be32766973de31a0a6",
+    "nativeStockTwoSightlineSeconds": [
+      131.9888888888686,
+      134.98888888887097
+    ],
+    "nativeStockOnlyReceiptSHA256": "b165afef39491873f8ace85fa5c0fd5542818d93d70a9164f656a418fa460375"
+  },
+  "method": {
+    "dtmAuthorFiniteOriginalPixelCentres": 2082,
+    "holdBoxes": 11,
+    "boxSideNativeM": 12,
+    "wholeAuthorPixelToHoldoutClosedMoatM": 6,
+    "nativeHorizontalRasterEPSG": 3979,
+    "rawPointHorizontalEPSG": 2961,
+    "declaredVerticalReference": "CGVD2013 metres (publisher project/product metadata; file WKT certifies horizontal only)",
+    "sameRegional2020SurveyCampaign": true,
+    "distinctOriginalGroundSingles": 4995,
+    "distinctPairedWholeMetreBins": 1487,
+    "parentsWithAtLeast30PairedBins": 11,
+    "minBinRule": 1000,
+    "errorCalculation": "Actual point XY scored against exact old/candidate indexed triangles, after subtracting original 0.12 m rendering lift from both; median signed error per 1 m native cell, equal-weight cell quantiles across fold; no fitted vertical bias."
+  },
+  "oneShotScore": {
+    "oldMedianAbsErrorM": 2.1157623348357895,
+    "candidateMedianAbsErrorM": 0.11198809888217198,
+    "oldP90AbsErrorM": 2.819216476255062,
+    "candidateP90AbsErrorM": 0.4274650510604879,
+    "frozenAbsoluteP90LimitM": 0.35,
+    "absoluteP90ExcessM": 0.0774650510604879,
+    "relativeP90Reduction": 0.8483745201332266,
+    "candidateMedianSignedErrorM": 0.0593083435123134,
+    "frozenAbsMedianSignedLimitM": 0.1,
+    "perParentP90Improved": 11
+  },
+  "otherFrozenGates": {
+    "gte1000Unique": true,
+    "gte8OriginalParentsWith30Each": true,
+    "gte70pcHeldBoxesWith15Each": true,
+    "oldP90Gte1m": true,
+    "newP90LteHalfStock": true,
+    "newAbsSignedMedianLte10cm": true,
+    "oldPositiveUnder8IndividuallyRepresentedParents": true,
+    "newP90InEveryRepresentedParentAtLeastAsGoodAsOld": true,
+    "contiguousUnfeatheredLoweringAreaAtLeast4000m2": true,
+    "exactOldRimAndContinuous2mStockCollar": true
+  },
+  "perParentOrder": "Anonymized labels sorted by increasing stock P90; no original parent ordinal, bounding coordinates, or mapping released. Each row aggregates one whole 12 m blind box with at least 108 separate bins.",
+  "perParentAggregate": [
+    {
+      "label": "P01",
+      "bins": 134,
+      "stockP90M": 1.0395692748868832,
+      "candidateP90M": 0.11324987178827685
+    },
+    {
+      "label": "P02",
+      "bins": 140,
+      "stockP90M": 1.3991516468246041,
+      "candidateP90M": 0.11252497007481663
+    },
+    {
+      "label": "P03",
+      "bins": 144,
+      "stockP90M": 1.6830873147157857,
+      "candidateP90M": 0.20584841986903088
+    },
+    {
+      "label": "P04",
+      "bins": 134,
+      "stockP90M": 1.733075727846183,
+      "candidateP90M": 0.17254509333646803
+    },
+    {
+      "label": "P05",
+      "bins": 138,
+      "stockP90M": 2.364976506630046,
+      "candidateP90M": 0.17770244696572915
+    },
+    {
+      "label": "P06",
+      "bins": 144,
+      "stockP90M": 2.4138047819269914,
+      "candidateP90M": 0.3341095948309765
+    },
+    {
+      "label": "P07",
+      "bins": 142,
+      "stockP90M": 2.421419370397163,
+      "candidateP90M": 0.4927407845714264
+    },
+    {
+      "label": "P08",
+      "bins": 108,
+      "stockP90M": 2.6668529494552953,
+      "candidateP90M": 0.3964227349373452
+    },
+    {
+      "label": "P09",
+      "bins": 144,
+      "stockP90M": 2.764847560172897,
+      "candidateP90M": 0.0939901900326099
+    },
+    {
+      "label": "P10",
+      "bins": 144,
+      "stockP90M": 2.9184494935858782,
+      "candidateP90M": 0.3434554340392307
+    },
+    {
+      "label": "P11",
+      "bins": 115,
+      "stockP90M": 3.7657534816320566,
+      "candidateP90M": 0.8810830968069916
+    }
+  ],
+  "independentGeometry": {
+    "candidateVariant": "V3",
+    "hardClosedTwoMetreCollarDeviationLimitM": 2e-06,
+    "maxTrueClosedTwoMetreCollarDeviationM": 1.921471831423105e-06,
+    "measuredWholeMeshSlopeMPerM": 0.4490001221433867,
+    "frozenSlopeLimitMPerM": 0.45,
+    "connectedUnfeatheredLoweringAreaGameSquareMetresConservative": 15423.724117476639,
+    "lockedLoweredAreaGameSquareMetres": 4000
+  },
+  "sourceCustody": {
+    "owner": "Natural Resources Canada / CanElevation",
+    "historicCollection": "PEI 2020",
+    "dtmProject": "https://open.canada.ca/data/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+    "copcProject": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+    "licence": "https://open.canada.ca/en/open-government-licence-canada",
+    "objectName": "pei_2020_352000_697000.copc.laz",
+    "copcETag": "\"22c4fd871dcec8cba040c0fc4f9e9315-7\"",
+    "completePublishedObjectBytes": 53817648,
+    "copcFormat": "LAS 1.4 COPC PDRF6",
+    "uniqueValidatedRangeReads": 71,
+    "partialPointPhaseWireBytes": 4535953,
+    "officialObjectPinReceiptSHA256": "739010c83874a5f402786f60c0c6a06919ac8c835581a78c4f669eda511e0cfb",
+    "preregisteredFoldSHA256": "775a743045dd5516d543b0d0eeab2e96f74f6894e55d1862bd70935713304d49",
+    "oneShotCustodyReceiptSHA256": "e6634d52e096f48ce9cfd194cd37578b6c0e73809f30a5749d31ca73df14351b",
+    "independentV3GeometryVerificationSHA256": "20118f4e9faf41c76da40f1420df7240ab9f2cc12965000cc48a63f06fb237f6",
+    "sealedCandidateSHA256": "e89a6a75f34b7992a7090264737a4ddc2bee6900a1281c5f8dfef854a3b96a0d",
+    "sealedMeshMetadataSHA256": "0b01f94c58d59690dc72984d88a8109207f06e1533789bf9236ec48418eb1cbf"
+  }
+}
