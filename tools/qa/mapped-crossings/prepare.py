@@ -6,8 +6,9 @@ pa=argparse.ArgumentParser();pa.add_argument('work',type=Path);pa.add_argument('
 d.mkdir(exist_ok=True,parents=True)
 if any(d.iterdir()):raise SystemExit('Use an empty scratch destination.')
 app=d/'app';app.mkdir();shutil.copytree(repo/'src',app/'src');(app/'tools').mkdir()
-# Vite must resolve Three from this checkout's locked dependency tree, including the optional hangar loader.
-shutil.copytree(repo/'tools/art/hangar9-nw-finish',app/'tools/art/hangar9-nw-finish')
+# Copy the four external-to-src Vite imports into this checkout so Three resolves in its locked dependency tree.
+for rel in ['tools/art/north-cape-lighthouse/north-cape-lens-draft.ts', 'tools/art/hangar9-nw-finish/hangar9-nw-cladding.ts', 'tools/art/summerside-station/roof-finish/rail-roof-finish.ts', 'tools/art/basin-head-cannery-finish/basin-waterfront-finish.ts']:
+ dst=app/rel;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(repo/rel,dst)
 for f in ['index.html','vite.config.ts','package.json','package-lock.json','tsconfig.json']:shutil.copy2(repo/f,app/f)
 for f in ['public','node_modules']:(app/f).symlink_to(repo/f,target_is_directory=True)
 p=app/'src/main.ts';s=p.read_text();rows=json.loads((repo/'data/odbl/mapped-crossings/selected.json').read_text());rows=[{k:r[k]for k in ('way','tileOwner','art','corners','style')}for r in rows];marker=' const names=options.has(';assert s.count(marker)==1
