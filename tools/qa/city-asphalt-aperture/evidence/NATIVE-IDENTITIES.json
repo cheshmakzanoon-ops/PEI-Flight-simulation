@@ -1,0 +1,211 @@
+{
+  "nativeReceiptSha256": "9b884a8a9c6897e2d66387a1cd11fb1706bd1339dc5f328b4cf59b1154449183",
+  "base": "c8e8f43d9c52a7af86410a77c9e25c3b6adb2e03",
+  "candidatePlayback": false,
+  "sourceManifestSha256": "fef1af622867202457d11114916a96c43f61374bb268f70827ab42cc1f72c3eb",
+  "buildManifestSha256": "6625c56d52cfd63ff7a42c0e4824a67115a85c5bbc200b971b1d9a6edcb89dbc",
+  "windows": [
+    [
+      0.277777,
+      0.422223
+    ],
+    [
+      1.688888,
+      1.833334
+    ]
+  ],
+  "dispatch": {
+    "mode": "dispatch",
+    "site": "charlottetown-north-roofs",
+    "camera": "Chase",
+    "buildingTiles": {
+      "wanted": 53,
+      "ready": 53,
+      "loading": 0,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "transport": {
+    "world/roads.bin.gz": {
+      "status": 200,
+      "sha256": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0",
+      "copies": 1
+    },
+    "art/canopy.webp": {
+      "status": 200,
+      "sha256": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+      "copies": 1
+    }
+  },
+  "masks": {
+    "0.277777": {
+      "flight": {
+        "distance": 16.368710629801168,
+        "priorDistance": 11.288495053744496,
+        "time": 0.3222222222222222,
+        "priorTime": 0.22222222222222213,
+        "agl": 51.69135770332973,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "actualRaster": {
+        "original": [
+          "a6df890ae5d8e1cc245f323f881dd646256d2acc2a6d75143d49b5b2886fb237",
+          "f607eb17081aa3f0c8b7183c6ca73c7329619b19b68d158becfb87732e55734b",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "neutral": [
+          "a6df890ae5d8e1cc245f323f881dd646256d2acc2a6d75143d49b5b2886fb237",
+          "f607eb17081aa3f0c8b7183c6ca73c7329619b19b68d158becfb87732e55734b",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "roleA": [
+          "e9eb374a3964d38c5dab95850ef95142ae5ea56a89505292cc8e66a32419f4ea",
+          "176a62e3c80154578da674be95d0d84ef186a9c768dba36646cf002b7f3da48a",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "roleB": [
+          "fe600f06b6fd53ffe8391636108d9e84a3c6f602ea35a8953856353edfe61b8f",
+          "59f0ba411eb12f2d1ac35f1e473cb55ef10b49f6d6d1de8cbfcc84c2ec4a1f8e",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "negativeA": [
+          "b50bd0d27222e3a6108f200c6f572b1f1a5d6f8533b02a69e537dad726c588c7",
+          "d48c741758290b6d180934b2bac249517a57767dea38f398460dbca13011d914",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "negativeB": [
+          "039bf3503c221098c9985bc543901b343e3929ce77e000b10ccadf1cc68cc4c6",
+          "73aa82ab0b456ba8cb0c3dd3587314530910485df5eb55ca95de76c17d1158fd",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "restore": [
+          "a6df890ae5d8e1cc245f323f881dd646256d2acc2a6d75143d49b5b2886fb237",
+          "f607eb17081aa3f0c8b7183c6ca73c7329619b19b68d158becfb87732e55734b",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "1.688888": {
+      "flight": {
+        "distance": 89.19755887355304,
+        "priorDistance": 84.1159648628328,
+        "time": 1.7555555555555513,
+        "priorTime": 1.6555555555555517,
+        "agl": 51.06648752157675,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "actualRaster": {
+        "original": [
+          "bd5e6f9be7eb44ed216acfd4e3c106023a1e9cb3c39106dd35d3a15297e10f8b",
+          "7d0ed7e360b67223156a09105d2513959bbe5b237481a8c14aa9e4860ab3dfa7",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "neutral": [
+          "bd5e6f9be7eb44ed216acfd4e3c106023a1e9cb3c39106dd35d3a15297e10f8b",
+          "7d0ed7e360b67223156a09105d2513959bbe5b237481a8c14aa9e4860ab3dfa7",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "roleA": [
+          "2bc4c0918c79cc2024b5d555ff7ac5bf3aa56a6668f81dee8436d40cfa1803c5",
+          "7afece98d14a8acff6b593c43c3fd847a906d95c48fb20606194b0ad60d9a87f",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "roleB": [
+          "fd1a3e28394a6154c785542d6c5e080f90d3e94d158d6799e8a2061bc4c85e2b",
+          "63a2994541e7e4d026528f27fe0d6c996f40aa437d14a000285fc4ac99b64473",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "negativeA": [
+          "f1a2ca410620e0d5b2346c44e1380af6ac25667fc14cd8a654790082c0c047db",
+          "fca5bf528ba1a9a1083dd190414e4652e2abe847288fe2837011c3255254984c",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "negativeB": [
+          "85ac73629147ad2e9d4a9281d753be321cef2ebc1c9f171707b860a0f0c7261f",
+          "71f414517b9137baae6b7ff021fb80b3243d0eb92f95d0d854b0ff7c875b51be",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "restore": [
+          "bd5e6f9be7eb44ed216acfd4e3c106023a1e9cb3c39106dd35d3a15297e10f8b",
+          "7d0ed7e360b67223156a09105d2513959bbe5b237481a8c14aa9e4860ab3dfa7",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

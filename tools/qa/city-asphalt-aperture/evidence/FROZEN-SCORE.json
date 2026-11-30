@@ -1,0 +1,31 @@
+{
+  "oldOnly": true,
+  "installed": false,
+  "qualified": false,
+  "samples": [
+    {
+      "time": 0.3222222222222222,
+      "meters": 16.368710629801168,
+      "exact": 10518,
+      "pre": 14833,
+      "protectedPure": 2916,
+      "compact": {
+        "largest": 2550,
+        "box5x12": 60
+      },
+      "admitted": true
+    },
+    {
+      "time": 1.7555555555555513,
+      "meters": 89.19755887355304,
+      "exact": 1179,
+      "pre": 7320,
+      "protectedPure": 355,
+      "compact": {
+        "largest": 103,
+        "box5x12": 0
+      },
+      "admitted": false
+    }
+  ]
+}

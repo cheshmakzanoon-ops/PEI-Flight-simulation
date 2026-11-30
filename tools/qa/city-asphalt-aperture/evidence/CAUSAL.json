@@ -1,0 +1,235 @@
+{
+  "scope": "Independent CPU provenance-only. No receipt content used beyond a custody checksum; no frame, renderer, or candidate input. Restore the exact Standard source tuple, not native oracle training.",
+  "roads": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "rawTransportSHA": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0",
+  "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "oldStockAttemptReceipt": "fb8c1275c99b6cd0792f0dc86ce61da93113d5bc2b12e42af9a0509713be1b5d",
+  "three": "187",
+  "variants": [
+    {
+      "case": "old CPU exemplar, no standard look supplied",
+      "instances": 37260,
+      "baseCache": "pei-road-surface-v3-pavement-victoria",
+      "crossingCount": 0,
+      "hashes": {
+        "position": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+        "color": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+        "roadSurface": "762315797123f4e17d0dbdebf4831e8cd068f8da92454d9f16fe4d2da48cf409",
+        "normal": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801"
+      }
+    },
+    {
+      "case": "ordinary default, exact zero-gain look present",
+      "instances": 37260,
+      "baseCache": "pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1",
+      "crossingCount": 9,
+      "hashes": {
+        "position": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+        "color": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+        "roadSurface": "6a0c5df4fd78702ef02f7400dd7172bbe85a7bd9a4d9e3e5a08861155d5159d8",
+        "normal": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801",
+        "crossingSlot": "6a7be4b0c97e7826e4d207025268d6c7ff0e8a49dd002ed1b4c1e249d5fe6430"
+      }
+    }
+  ],
+  "exactIdentical": [
+    "position",
+    "normal",
+    "color",
+    "crossingSlot (actual linked City batch hash pinned to old forecast)"
+  ],
+  "changedLane": "roadSurface",
+  "changedKind": "0→16, never a regular paved 64, paver 84 or signed crossing",
+  "differentUint8Words": 600,
+  "affectedTriangles": 200,
+  "affectedOldQuads": 100,
+  "slotRangeHalfOpen": [
+    [
+      20424,
+      20448
+    ],
+    [
+      24348,
+      24426
+    ],
+    [
+      30168,
+      30174
+    ],
+    [
+      30984,
+      31002
+    ],
+    [
+      31860,
+      32040
+    ],
+    [
+      32100,
+      32118
+    ],
+    [
+      32280,
+      32460
+    ],
+    [
+      34404,
+      34452
+    ],
+    [
+      36600,
+      36648
+    ]
+  ],
+  "routeSegments": [
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        6687.557117595765,
+        27559.0558842636,
+        6662.993087778908,
+        27666.88213550513
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        8578.987413481154,
+        25089.05660325255,
+        8697.20180697389,
+        25413.646967813456
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        8460.005394056405,
+        28605.081682387958,
+        8468.449279305847,
+        28627.313899138684
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        8267.331285181632,
+        29146.436160269033,
+        8196.709699458579,
+        29166.445155344765
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        8987.364409183527,
+        28437.22844591923,
+        9123.61801207317,
+        28829.071266151655
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        9123.61801207317,
+        28829.071266151655,
+        9259.87161496281,
+        29220.91408638408
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        9276.759385461695,
+        29275.3830174234,
+        9335.86658220779,
+        29245.3695248098
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        9335.86658220779,
+        29245.3695248098,
+        9684.752568198059,
+        29063.621152872165
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        9684.752568198059,
+        29063.621152872165,
+        10033.63855418833,
+        28881.87278093453
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        6331.37868525353,
+        25637.080746158605,
+        6308.349907300159,
+        25588.169869307163
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        6308.349907300159,
+        25588.169869307163,
+        6306.814655436674,
+        25577.05376093141
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        6306.814655436674,
+        25577.05376093141,
+        6309.1175332321745,
+        25569.272485069323
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        6309.1175332321745,
+        25569.272485069323,
+        6383.577248613668,
+        25527.03127324287
+      ]
+    },
+    {
+      "without": 1,
+      "with": 129,
+      "xz": [
+        9120.16369538019,
+        25019.025120487488,
+        9185.411899580773,
+        25213.557017056926
+      ]
+    }
+  ],
+  "ordinals": [
+    1278,
+    1499,
+    11205,
+    11406,
+    11631,
+    17280,
+    18504
+  ]
+}

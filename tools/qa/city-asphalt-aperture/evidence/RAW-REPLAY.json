@@ -1,0 +1,83 @@
+{
+  "scope": "Read-only independently projected original endpoints, not the separate frozen shadow-filtered admission or an actual art result",
+  "receiptSHA": "9b884a8a9c6897e2d66387a1cd11fb1706bd1339dc5f328b4cf59b1154449183",
+  "nativeCompleted": true,
+  "state": {
+    "state": "ready",
+    "reason": null
+  },
+  "errors": [],
+  "cuts": [
+    {
+      "window": 0.277777,
+      "present": true,
+      "completed": true,
+      "flight": {
+        "distance": 16.368710629801168,
+        "priorDistance": 11.288495053744496,
+        "time": 0.3222222222222222,
+        "priorTime": 0.22222222222222213,
+        "agl": 51.69135770332973,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "nativeCalls": 289,
+      "positiveRawChanged": 19577,
+      "negativeRawChanged": 3686,
+      "terminalPure": 17447,
+      "terminalPureNegative": 3251,
+      "fullRadiusPureBeforeBlendHud": 14824,
+      "fullRadiusPureNegativeBeforeBlendHud": 2916,
+      "fullRadiusPureNoHudBeforeBlend": 11747,
+      "largestBeforeBlend": 2550,
+      "independentOutside": 0,
+      "outsideXY": [],
+      "independentNegOutside": 0,
+      "negOutsideXY": [],
+      "positiveAndNegativeEndpointCollision": false,
+      "equalOldNeutralRestore": true,
+      "nativePeerQueueAndShaderExact": true,
+      "alphaExact": true,
+      "vertices": 37260,
+      "originalV": "c97e0f3e391f0e0853f9c68387ffa81daa4739bd96ff5b8293dcb699dfe488fe"
+    },
+    {
+      "window": 1.688888,
+      "present": true,
+      "completed": true,
+      "flight": {
+        "distance": 89.19755887355304,
+        "priorDistance": 84.1159648628328,
+        "time": 1.7555555555555513,
+        "priorTime": 1.6555555555555517,
+        "agl": 51.06648752157675,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "nativeCalls": 289,
+      "positiveRawChanged": 10334,
+      "negativeRawChanged": 458,
+      "terminalPure": 8889,
+      "terminalPureNegative": 398,
+      "fullRadiusPureBeforeBlendHud": 7320,
+      "fullRadiusPureNegativeBeforeBlendHud": 355,
+      "fullRadiusPureNoHudBeforeBlend": 3013,
+      "largestBeforeBlend": 586,
+      "independentOutside": 0,
+      "outsideXY": [],
+      "independentNegOutside": 0,
+      "negOutsideXY": [],
+      "positiveAndNegativeEndpointCollision": false,
+      "equalOldNeutralRestore": true,
+      "nativePeerQueueAndShaderExact": true,
+      "alphaExact": true,
+      "vertices": 37260,
+      "originalV": "c97e0f3e391f0e0853f9c68387ffa81daa4739bd96ff5b8293dcb699dfe488fe"
+    }
+  ],
+  "dependencies": {
+    "numpy": "2.2.4"
+  }
+}
