@@ -1,0 +1,63 @@
+{
+  "w": 512,
+  "h": 544,
+  "localU": [
+    -4.45,
+    4.45
+  ],
+  "absoluteY": [
+    12.58,
+    21.69
+  ],
+  "localStreetwardZ": [
+    -0.755,
+    0.045
+  ],
+  "scope": "Original model lower two tiers only; not an observed photo, original roof, stairs, side or rear, current paint, or new street geometry. No imported image.",
+  "layers": [
+    "wall",
+    "trim",
+    "wood",
+    "glass",
+    "shadow",
+    "foundation"
+  ],
+  "hits": {
+    "trim": 63054,
+    "wall": 141946,
+    "wood": 16423,
+    "glass": 40503,
+    "shadow": 2166
+  },
+  "covered": 264092,
+  "source": {
+    "wall": {
+      "originalTriangles": 172,
+      "rasterWrites": 201834
+    },
+    "trim": {
+      "originalTriangles": 2144,
+      "rasterWrites": 65164
+    },
+    "wood": {
+      "originalTriangles": 818,
+      "rasterWrites": 16715
+    },
+    "shadow": {
+      "originalTriangles": 80,
+      "rasterWrites": 42669
+    },
+    "glass": {
+      "originalTriangles": 94,
+      "rasterWrites": 40503
+    },
+    "foundation": {
+      "originalTriangles": 56,
+      "rasterWrites": 0
+    }
+  },
+  "bytes": {
+    "rgba": "a602f3f04e822ac835cd6502535c281107047390e3753b90257c635ee3a1884d",
+    "roles": "fba49449caefbc02277b4fd3c96f7afd8e71bc892b08a514fa239cb243c015b6"
+  }
+}

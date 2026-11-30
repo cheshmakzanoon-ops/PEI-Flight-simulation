@@ -1,0 +1,749 @@
+{
+  "scope": "Detached native appearance only of literal original q130331/72 Main Street face. No geometry, roof, recess physics, stair, or current condition claim.",
+  "errors": [],
+  "frames": {
+    "520": {
+      "old": {
+        "d": 523.3631717929501,
+        "cut": 520,
+        "prior": {
+          "d": 518.2116019216678,
+          "time": 10.066666666666634
+        },
+        "owner": "q130331/72",
+        "f": {
+          "x": 72587.94095270889,
+          "z": 16253.484332094615,
+          "y": 101.44099081850852,
+          "time": 10.166666666666634
+        },
+        "rows": [
+          4902,
+          4905,
+          4908,
+          4911
+        ],
+        "xyz": [
+          887.145263671875,
+          27.310401916503906,
+          -786.353515625,
+          884.5353393554688,
+          27.310401916503906,
+          -787.1316528320312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          889.14111328125,
+          27.310401916503906,
+          -770.902099609375,
+          892.7489624023438,
+          27.310401916503906,
+          -783.1298217773438,
+          886.6846923828125,
+          27.310401916503906,
+          -784.9083862304688,
+          887.145263671875,
+          27.310401916503906,
+          -786.353515625,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          892.7489624023438,
+          27.310401916503906,
+          -783.1298217773438,
+          886.6846923828125,
+          27.310401916503906,
+          -784.9083862304688
+        ],
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          71652.8143997415,
+          0,
+          16878.58779610625,
+          1
+        ],
+        "P": [
+          1.299984070167883,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.9911232015289217,
+          -0.013993674616551563,
+          0.13220808016829488,
+          -0.0,
+          6.938893903907228e-18,
+          0.9944449625229125,
+          0.10525785724972399,
+          0,
+          -0.13294660353337429,
+          -0.10432350446342069,
+          0.9856174750000177,
+          0,
+          -69782.62656784023,
+          2608.6783464446034,
+          -25649.31738293667,
+          1
+        ],
+        "eye": [
+          72590.73225979973,
+          105.60514718157563,
+          16275.19871373088
+        ],
+        "existingMask": "Crockett exact disjoint 6957:7005",
+        "native": {
+          "lanes": [
+            {
+              "name": "index",
+              "bytes": 68406,
+              "sha": "0c77660bb3d009ed83d18c28328a1c8535e6d43fa8ad8fe1b61c3092f771e731"
+            },
+            {
+              "name": "position",
+              "bytes": 411012,
+              "sha": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd"
+            },
+            {
+              "name": "topFlag",
+              "bytes": 137004,
+              "sha": "5ccbd1960a79bb3063f462165e58d6f1bc31f6e2c51cb422b7e17543fb5cf5bc"
+            }
+          ],
+          "args": [
+            4,
+            34203,
+            5123,
+            0
+          ]
+        },
+        "drawCount": 165,
+        "triangleCount": 311470,
+        "sha": "11323d7704a8db63bfca543e0bfe423e85064362f2a0f14548d43cccc6ce53c3",
+        "file": "520-original.png",
+        "pngSHA256": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf"
+      },
+      "arms": {
+        "neutral": {
+          "sha": "11323d7704a8db63bfca543e0bfe423e85064362f2a0f14548d43cccc6ce53c3",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": -1,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "520-neutral.png",
+          "pngSHA256": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf"
+        },
+        "frontA": {
+          "sha": "488f4c0fc21e63849b0221d753a225c9df8566c73a2f2e3b0a1a316d4b374034",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": 0,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "520-frontA.png",
+          "pngSHA256": "60379342d193a49974781f30931e435e2a791c09eaec457ee93c1057222f135a"
+        },
+        "frontB": {
+          "sha": "2ed185cac12190db129f5c49e3bf5d14cd2ea1322bcfaa2dfb9d7b550d0a358a",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": 1,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "520-frontB.png",
+          "pngSHA256": "d729518c3c3ef18590f881921b5084560c642cc812c69128fc5f5edf89b30e8c"
+        },
+        "restore": {
+          "sha": "11323d7704a8db63bfca543e0bfe423e85064362f2a0f14548d43cccc6ce53c3",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": -2,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "520-restore.png",
+          "pngSHA256": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf"
+        },
+        "paintNeutral": {
+          "sha": "11323d7704a8db63bfca543e0bfe423e85064362f2a0f14548d43cccc6ce53c3",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 0,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "520-paintNeutral.png",
+          "pngSHA256": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf"
+        },
+        "paint": {
+          "sha": "62831b04d3ed27f7f3f2333fc74bca4cdb23f3bc31e109abcaef995df6cc3e6e",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "520-paint.png",
+          "pngSHA256": "a68770339b49fbd598c7fecf2b59eda319b51fe740a13c7a2c0c95fb61c1c038"
+        },
+        "paintRepeat": {
+          "sha": "62831b04d3ed27f7f3f2333fc74bca4cdb23f3bc31e109abcaef995df6cc3e6e",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "520-paintRepeat.png",
+          "pngSHA256": "a68770339b49fbd598c7fecf2b59eda319b51fe740a13c7a2c0c95fb61c1c038"
+        },
+        "paintRestored": {
+          "sha": "11323d7704a8db63bfca543e0bfe423e85064362f2a0f14548d43cccc6ce53c3",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": -1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": true
+          },
+          "file": "520-paintRestored.png",
+          "pngSHA256": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf"
+        }
+      },
+      "ranges": [
+        4890,
+        4896
+      ],
+      "hud": [
+        {
+          "id": "bar",
+          "rect": [
+            34.546875,
+            17,
+            1045.453125,
+            54.03125
+          ]
+        },
+        {
+          "id": "telemetry",
+          "rect": [
+            34.546875,
+            592.6875,
+            390.96875,
+            655.90625
+          ]
+        },
+        {
+          "id": "inflight",
+          "rect": [
+            961.578125,
+            620.71875,
+            1045.453125,
+            655.90625
+          ]
+        },
+        {
+          "id": "FOOTER",
+          "rect": [
+            0,
+            677.8125,
+            1080,
+            700
+          ]
+        }
+      ],
+      "closed": true,
+      "paintSubmissions": 2,
+      "errors": []
+    },
+    "534": {
+      "old": {
+        "d": 534.2389051481088,
+        "cut": 534,
+        "prior": {
+          "d": 529.0872088097223,
+          "time": 10.277777777777745
+        },
+        "owner": "q130331/72",
+        "f": {
+          "x": 72586.84967095628,
+          "z": 16242.663487384965,
+          "y": 101.51755743026479,
+          "time": 10.377777777777744
+        },
+        "rows": [
+          4902,
+          4905,
+          4908,
+          4911
+        ],
+        "xyz": [
+          887.145263671875,
+          27.310401916503906,
+          -786.353515625,
+          884.5353393554688,
+          27.310401916503906,
+          -787.1316528320312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          889.14111328125,
+          27.310401916503906,
+          -770.902099609375,
+          892.7489624023438,
+          27.310401916503906,
+          -783.1298217773438,
+          886.6846923828125,
+          27.310401916503906,
+          -784.9083862304688,
+          887.145263671875,
+          27.310401916503906,
+          -786.353515625,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          880.4669189453125,
+          27.310401916503906,
+          -773.4588012695312,
+          892.7489624023438,
+          27.310401916503906,
+          -783.1298217773438,
+          886.6846923828125,
+          27.310401916503906,
+          -784.9083862304688
+        ],
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          71652.8143997415,
+          0,
+          16878.58779610625,
+          1
+        ],
+        "P": [
+          1.299984070167883,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.9911164456052308,
+          -0.01402173292472582,
+          0.13225574564698955,
+          -0.0,
+          1.734723475976807e-18,
+          0.99442683569299,
+          0.10542897350172477,
+          0,
+          -0.1329969595549219,
+          -0.10449238948083753,
+          0.985592790806493,
+          0,
+          -69781.67528714758,
+          2612.2396812789307,
+          -25641.55831498155,
+          1
+        ],
+        "eye": [
+          72589.637520621,
+          105.68193180724923,
+          16264.343540644137
+        ],
+        "existingMask": "Crockett exact disjoint 6957:7005",
+        "native": {
+          "lanes": [
+            {
+              "name": "index",
+              "bytes": 68406,
+              "sha": "0c77660bb3d009ed83d18c28328a1c8535e6d43fa8ad8fe1b61c3092f771e731"
+            },
+            {
+              "name": "position",
+              "bytes": 411012,
+              "sha": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd"
+            },
+            {
+              "name": "topFlag",
+              "bytes": 137004,
+              "sha": "5ccbd1960a79bb3063f462165e58d6f1bc31f6e2c51cb422b7e17543fb5cf5bc"
+            }
+          ],
+          "args": [
+            4,
+            34203,
+            5123,
+            0
+          ]
+        },
+        "drawCount": 165,
+        "triangleCount": 311470,
+        "sha": "358d589690b9d0947c8af6b9d635fb93c0eba7dae991ce6fa0045fe5cac9f31c",
+        "file": "534-original.png",
+        "pngSHA256": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088"
+      },
+      "arms": {
+        "neutral": {
+          "sha": "358d589690b9d0947c8af6b9d635fb93c0eba7dae991ce6fa0045fe5cac9f31c",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": -1,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "534-neutral.png",
+          "pngSHA256": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088"
+        },
+        "frontA": {
+          "sha": "e4fbf541cff237fd52317bbf5d54327fb781b5c0b6288faba4c76eba75e4ad97",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": 0,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "534-frontA.png",
+          "pngSHA256": "86dc03b3682afc18b6e0e8fda407b2bd71ceb2a7c141ac084acf799b33ef138d"
+        },
+        "frontB": {
+          "sha": "ae5324eeac10ef0c8566d02a445b64bad8323a1b5899e074b2c24eb8080bbb3e",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": 1,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "534-frontB.png",
+          "pngSHA256": "38834eca9236d4c4b583425737f223d43ae3ab80ca8a927f65a67a9a62b7ecf3"
+        },
+        "restore": {
+          "sha": "358d589690b9d0947c8af6b9d635fb93c0eba7dae991ce6fa0045fe5cac9f31c",
+          "actual": {
+            "w": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "mode": -2,
+            "names": [
+              "color",
+              "facadeStyle",
+              "normal",
+              "position",
+              "topFlag",
+              "townWallFit",
+              "uv"
+            ],
+            "sameOriginalGpuBuffers": true
+          },
+          "file": "534-restore.png",
+          "pngSHA256": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088"
+        },
+        "paintNeutral": {
+          "sha": "358d589690b9d0947c8af6b9d635fb93c0eba7dae991ce6fa0045fe5cac9f31c",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 0,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "534-paintNeutral.png",
+          "pngSHA256": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088"
+        },
+        "paint": {
+          "sha": "acf03b8d9d649b3ad7b3a116db6ba2c8923d0452944d04ced8cfbcac8dea3fd1",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "534-paint.png",
+          "pngSHA256": "d80981aa4f754b5168645ad8b4c814686bb25dc6cb7bd3e6000311714e1c7d5b"
+        },
+        "paintRepeat": {
+          "sha": "acf03b8d9d649b3ad7b3a116db6ba2c8923d0452944d04ced8cfbcac8dea3fd1",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": 1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": false
+          },
+          "file": "534-paintRepeat.png",
+          "pngSHA256": "d80981aa4f754b5168645ad8b4c814686bb25dc6cb7bd3e6000311714e1c7d5b"
+        },
+        "paintRestored": {
+          "sha": "358d589690b9d0947c8af6b9d635fb93c0eba7dae991ce6fa0045fe5cac9f31c",
+          "proof": {
+            "nativeIndex": true,
+            "originalGPUData": true,
+            "gain": -1,
+            "draw": [
+              4,
+              34203,
+              5123,
+              0
+            ],
+            "originalProgram": true
+          },
+          "file": "534-paintRestored.png",
+          "pngSHA256": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088"
+        }
+      },
+      "ranges": [
+        4890,
+        4896
+      ],
+      "hud": [
+        {
+          "id": "bar",
+          "rect": [
+            34.546875,
+            17,
+            1045.453125,
+            54.03125
+          ]
+        },
+        {
+          "id": "telemetry",
+          "rect": [
+            34.546875,
+            592.6875,
+            390.96875,
+            655.90625
+          ]
+        },
+        {
+          "id": "inflight",
+          "rect": [
+            961.578125,
+            620.71875,
+            1045.453125,
+            655.90625
+          ]
+        },
+        {
+          "id": "FOOTER",
+          "rect": [
+            0,
+            677.8125,
+            1080,
+            700
+          ]
+        }
+      ],
+      "closed": true,
+      "paintSubmissions": 4,
+      "errors": []
+    }
+  },
+  "transport": {
+    "world/buildings/index.json": {
+      "sha256": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "bytes": 56569
+    },
+    "world/buildings/tiles.pack": {
+      "sha256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+      "bytes": 3844984
+    },
+    "art/souris-town-front.webp": {
+      "sha256": "96ffd6946cec9c34da093c78b75af257c3579e4b5f593361e96de64075c36f25",
+      "bytes": 220774
+    }
+  },
+  "dispatch": [
+    "ready",
+    null
+  ],
+  "paintSubmissions": 4
+}

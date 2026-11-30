@@ -1,0 +1,53 @@
+{
+  "scope": "Original source only. Fixed documentary early windows. Uses complete original q E except exact subject, 334 actual original Crockett authored triangles with double-side inclusive and neutral airframe conservatively projected full inflated 3D box; no exact stochastic tree/other streamed terrain/HUD CSS availability/GL sample proof. No candidate chrome/render or new course.",
+  "inputs": {
+    "early-poses.json": "552aea8f9f6f7b6d140b480d09408f8be1c138a8cb62856170126898af2e36c2",
+    "early-review.json": "7234e6779725cb09b27c89ba5a85d243d2cc8d6f118d4d7aaf450c1ca8c7cce1",
+    "occupancy-source.json": "29b85d08011bcc627ce4199cbc0cd5012f1862ce3dba1190df9d6693b19d1e41",
+    "q-stock-P.bin": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd",
+    "q-stock-E.bin": "0c77660bb3d009ed83d18c28328a1c8535e6d43fa8ad8fe1b61c3092f771e731",
+    "crockett-P-world-f64.bin": "b8e90cbcd20daa8168dda26bdd9257bf12d7b9852e7a1ce0b053cddfac52af92"
+  },
+  "results": {
+    "520": {
+      "total": 63,
+      "beltMin": 622,
+      "fourOuterMin": [
+        6,
+        5,
+        6,
+        6
+      ],
+      "maxMaybeOccluder": {
+        "qCandidates": 58,
+        "CrockettCandidates": 235,
+        "qMayOcclude": 0,
+        "crockettMayOcclude": 0,
+        "aircraftMayOcclude": 0,
+        "aircraftBottomMax": 522.9186492462301
+      },
+      "beltTopMin": 590.8990176254507,
+      "minimumFrontDistance": 143.98028365749786
+    },
+    "534": {
+      "total": 64,
+      "beltMin": 715,
+      "fourOuterMin": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "maxMaybeOccluder": {
+        "qCandidates": 41,
+        "CrockettCandidates": 235,
+        "qMayOcclude": 0,
+        "crockettMayOcclude": 0,
+        "aircraftMayOcclude": 0,
+        "aircraftBottomMax": 522.9163488544185
+      },
+      "beltTopMin": 615.8133761217025,
+      "minimumFrontDistance": 131.25923597052918
+    }
+  }
+}

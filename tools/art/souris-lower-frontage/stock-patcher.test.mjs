@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import {readFileSync}from'node:fs';
+import {gunzipSync}from'node:zlib';
+import {fileURLToPath,pathToFileURL}from'node:url';
+import {registerHooks,createRequire}from'node:module';
+import {resolve}from'node:path';
+import {test}from'node:test';
+const here=resolve(fileURLToPath(new URL('./app',import.meta.url)));
+const require=createRequire(resolve(here,'package.json'));
+const three=await import(pathToFileURL(require.resolve('three').replace(/three\.cjs$/,'three.module.js')).href);
+const url=pathToFileURL(here+'/src/').href;
+registerHooks({load(u,c,n){const v=n(u,c);return u.startsWith(url)&&v.source?{...v,source:Buffer.from(v.source).toString().replaceAll('import.meta.env.BASE_URL',"'/'")}:v;}});
+const get=(s)=>import(pathToFileURL(resolve(here,'src',s)).href);
+const [{Terrain},{Buildings},{patchSourisCivicFront,makeSourisCivicFront,readSourisCivicPlate,issueSourisFront,SOURIS_CIVIC_FRONT:K}]
+ =await Promise.all(['sim/terrain.ts','render/buildings.ts','render/souris-civic-front.ts'].map(get));
+const files=(p)=>readFileSync(resolve(here,'public/world',p));
+const M=JSON.parse(files('terrain.json')), raw=gunzipSync(files(M.file));
+const terrain=new Terrain(M,new Int16Array(raw.buffer,raw.byteOffset,raw.byteLength/2));
+const scene=new three.Scene(),sky=new three.Texture();sky.mapping=three.EquirectangularReflectionMapping;scene.environment=sky;
+const a=JSON.parse(files('buildings/index.json')),tile=a.tiles.find(r=>r.id===K.tile);
+const b=Reflect.construct(Buildings,[scene,terrain,[tile],{read(){throw Error('no calls');}},a.sha256]);
+const stock=b.mat;assert(stock instanceof three.ShaderMaterial);
+test('one material program changes only the registered original 6 vertex addresses and preserves the original source',()=>{
+ const origV=stock.vertexShader,origF=stock.fragmentShader;
+ const s=patchSourisCivicFront(origV,origF);
+ assert(s);
+ assert(s.vertexShader.includes('gl_VertexID>=4890 && gl_VertexID<4896'));
+ assert(s.fragmentShader.includes('textureGrad(sourisCivicPlate'));
+ assert(s.fragmentShader.includes('#include <colorspace_fragment>'));
+ assert(s.fragmentShader.indexOf('sourisCivicPaint(wp,')<s.fragmentShader.indexOf('float mist='));
+ const x=makeSourisCivicFront(stock,new three.Texture());
+ assert(x);assert.equal(x.gain.value,0);x.release();
+ assert.equal(stock.vertexShader,origV);assert.equal(stock.fragmentShader,origF);
+});
+test('multiply substituted or unknown original families fail closed',()=>{
+ const V=stock.vertexShader,F=stock.fragmentShader;
+ assert.equal(patchSourisCivicFront(V.replace('gl_Position=projectionMatrix*viewMatrix*p;',''),F),undefined);
+ assert.equal(patchSourisCivicFront(V,F+'\n void main(){'),undefined);
+ assert.equal(patchSourisCivicFront(V,F+'\n }else{c*=1.-.11*fine*band(uv2d.x*1.8,.0,.17);}'),undefined);
+});
+test('foreign geometry, fake source token, and corrupt texture transport never acquire paint',async()=>{
+ const mesh=new three.Mesh(new three.BufferGeometry(),stock);scene.add(mesh);
+ const s=new AbortController();
+ assert.equal(await issueSourisFront(mesh,scene,{atlas:K.atlas,tile:K.tile,ordinal:K.ordinal,wire:K.wire,row:K.row},s.signal),undefined);
+ let requested=0;
+ assert.equal(await readSourisCivicPlate('http://not-used.local/',s.signal,async()=>{requested++;return new Response(new Uint8Array(K.bytes));}),undefined);
+ assert.equal(requested,1);
+ s.abort();
+ assert.equal(await readSourisCivicPlate('',s.signal,async()=>{throw Error('not called');}),undefined);
+});
