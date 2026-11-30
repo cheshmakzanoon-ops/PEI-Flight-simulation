@@ -1,0 +1,89 @@
+{
+  "decision": "ARTIFACT_ONLY_NO_APP_ADMISSION",
+  "site": "McLean House Inn, 16 Washington Street, Souris, PEI",
+  "sourceBase": "a5a7268d99c2a960fbccdcc5614489a5a61da467",
+  "build": {
+    "node": "24.22.3",
+    "three": "0.187.0",
+    "typescript": "5.9.3",
+    "strictNoEmit": "PASS",
+    "byteIdenticalIndependentRebuild": "PASS",
+    "trueSectionSVGWellFormed": "PASS"
+  },
+  "digestManifests": {
+    "SOURCE.sha256": "1d2704a567c318ebf7cd85c4840155b9bf9e34f6bf371b61924b11818bd578f7",
+    "ARTIFACTS.sha256": "5bb4684a3fe6bd8ca50d902cf94a1a7f82bf34b82296bcee1f1a677c9262986b",
+    "Q807-CANONICAL-SOURCES.sha256": "653c1d2af554447e5cbcba1fcdf4c89f53f7ce2d2dd39fa99c1409af03a51c98"
+  },
+  "preservedFit": {
+    "archivedGeneratedSHA256": "40e5b8bb4f031cb06a1e7d7b1017aaf683225a1cbf15eb0db166b4df036f68d7",
+    "visibleSixTrianglePositionsSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+    "absoluteAnalyticalCutM": 23.8,
+    "preservedFittedUpperFacets": 6,
+    "selectedSurveyResidualM": {
+      "n": 460,
+      "median": 0.028,
+      "p90": 0.091,
+      "sameAcquisitionOnly": true
+    }
+  },
+  "geometryChecks": [
+    {
+      "lod": "near",
+      "closedOppositeDirectedBody": 1,
+      "joinedTriangles": 1176,
+      "joinedStructuralTriangles": 784,
+      "sameExactGlazingHitsWithOldHiddenBellAndBackRemoved": 114,
+      "minPinnedMouthToBackingM": 0.11599987490179631,
+      "joinedStructuralSingleFanVertices": 394,
+      "glbSHA256": "bfaccc0465c4a3d9c03a2f12e0c5ec2e9cf25c24da69a5ac0890c483ed232d23"
+    },
+    {
+      "lod": "mid",
+      "closedOppositeDirectedBody": 1,
+      "joinedTriangles": 688,
+      "joinedStructuralTriangles": 456,
+      "sameExactGlazingHitsWithOldHiddenBellAndBackRemoved": 66,
+      "minPinnedMouthToBackingM": 0.11599987490179631,
+      "joinedStructuralSingleFanVertices": 230,
+      "glbSHA256": "9e0a74b80e4f041123cb4e5cc1661c863a6d91e3c72c92c22ba7a59f33decfd1"
+    }
+  ],
+  "offlineMatchedComparison": [
+    {
+      "view": "whole near roof",
+      "shapePixels": [
+        327,
+        552
+      ],
+      "anyRgbChange": 295,
+      "anyDeltaAtLeast4": 69,
+      "maxRgbChange": 14
+    },
+    {
+      "view": "oblique near first case",
+      "shapePixels": [
+        286,
+        552
+      ],
+      "anyRgbChange": 1155,
+      "anyDeltaAtLeast4": 622,
+      "maxRgbChange": 28
+    }
+  ],
+  "excluded": {
+    "productWrite": true,
+    "appMount": true,
+    "browserOrNativeFlight": true,
+    "downloadsOrNewPhotos": true,
+    "surveyedDormerBodyAndOrientation": true,
+    "worldPositionTerrainFoundation": true,
+    "eastSunroomWestAdditions": true,
+    "publish": true,
+    "photorealismOrPerformanceClaim": true
+  },
+  "preserveUnresolvedVisibleFootAboveLegacyTerrainM": [
+    1.36,
+    1.76
+  ]
+}

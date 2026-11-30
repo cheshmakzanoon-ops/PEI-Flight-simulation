@@ -1,0 +1,183 @@
+{
+  "method": "Deterministic Float32 weld, directed indexed topology, single incident fan per structural vertex, identical 6 sourced hip face bytes and CPU analytic first/oblique glass-layer rays. No GL or renderer work.",
+  "tiers": [
+    {
+      "quality": "near",
+      "originalTotalTriangles": 936,
+      "joinedTotalTriangles": 1176,
+      "oldStructural": {
+        "vertexCount": 278,
+        "edgeCount": 816,
+        "faceCount": 544,
+        "connectedBodies": 3,
+        "openEdges": [],
+        "nonOpposedOrManifoldEdges": [],
+        "euler": 6,
+        "signedVolumeM3": 166.9623347668727
+      },
+      "joinedStructural": {
+        "vertexCount": 394,
+        "edgeCount": 1176,
+        "faceCount": 784,
+        "connectedBodies": 1,
+        "openEdges": [],
+        "nonOpposedOrManifoldEdges": [],
+        "euler": 2,
+        "signedVolumeM3": 166.2936962647602
+      },
+      "manifoldVertexLinks": {
+        "exactSingleCycleVertices": 394,
+        "valence": [
+          3,
+          19
+        ]
+      },
+      "auxiliaryClosedBodies": 10,
+      "fullArtifactNonOpposedOrManifoldEdges": 0,
+      "measuredSixTriangleLANES": "9cbb5eedcd2abe898eeec459a705daca72019c52088b4be00d820194bbf2bc6b",
+      "joinedF32LANES": "d085d8ac274dcafa39c7bb6ddba304c7e2532a5e0c018418dcdc917be14fa92b",
+      "oldOverlayF32LANES": "fcb42fca34ad38f0f817d8cc50a4c844663f9cc4af3a0be393ad9465a497c687",
+      "oldRoofProtectedFaces": 77,
+      "removedOldFrontFaces": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "exactOldArchCaseBackAndSidesRetired": 114,
+      "fullSignedChartHoleAreaM2": 2.1903753787611007,
+      "joins": [
+        {
+          "id": 1,
+          "archEdges": 19,
+          "exactSharedRoofEdges": 39,
+          "flashingTriangles": 78,
+          "cheekTriangles": 58,
+          "minimumOldSkinToFrontD": 0.08953927686066065,
+          "maximumOldSkinToFrontD": 0.6751013811026237,
+          "oldCaseSillY": -1.5202682
+        },
+        {
+          "id": 2,
+          "archEdges": 19,
+          "exactSharedRoofEdges": 39,
+          "flashingTriangles": 78,
+          "cheekTriangles": 58,
+          "minimumOldSkinToFrontD": 0.08953936209516955,
+          "maximumOldSkinToFrontD": 0.6751011013264929,
+          "oldCaseSillY": -1.5202682
+        }
+      ],
+      "recessedPane": {
+        "minimumArchivedMouthToBackingDepthM": 0.11599987490179631,
+        "sameLiteralGlazingRays": 114,
+        "exactFirstHitsRetained": 114,
+        "withOldUnderlyingRoofLayer": 114,
+        "withOldBlindBackCap": 114,
+        "oldHiddenLayerRemovedInJoined": 114
+      },
+      "panelCenters": [
+        [
+          5.817966143290202,
+          -1.09074338277181,
+          1.7560286521911619
+        ]
+      ],
+      "mountingOrAsBuilt": false
+    },
+    {
+      "quality": "mid",
+      "originalTotalTriangles": 552,
+      "joinedTotalTriangles": 688,
+      "oldStructural": {
+        "vertexCount": 166,
+        "edgeCount": 480,
+        "faceCount": 320,
+        "connectedBodies": 3,
+        "openEdges": [],
+        "nonOpposedOrManifoldEdges": [],
+        "euler": 6,
+        "signedVolumeM3": 167.71195697876652
+      },
+      "joinedStructural": {
+        "vertexCount": 230,
+        "edgeCount": 684,
+        "faceCount": 456,
+        "connectedBodies": 1,
+        "openEdges": [],
+        "nonOpposedOrManifoldEdges": [],
+        "euler": 2,
+        "signedVolumeM3": 167.01080264788172
+      },
+      "manifoldVertexLinks": {
+        "exactSingleCycleVertices": 230,
+        "valence": [
+          3,
+          15
+        ]
+      },
+      "auxiliaryClosedBodies": 8,
+      "fullArtifactNonOpposedOrManifoldEdges": 0,
+      "measuredSixTriangleLANES": "9cbb5eedcd2abe898eeec459a705daca72019c52088b4be00d820194bbf2bc6b",
+      "joinedF32LANES": "6ffca631772cd9145c88c7690caef66c892bf5aab9e23824fee8dfc36e52c430",
+      "oldOverlayF32LANES": "3750b828c73b7663ec6651ba2a20724a635a827a25335c8ea16418eac41c15f1",
+      "oldRoofProtectedFaces": 49,
+      "removedOldFrontFaces": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "exactOldArchCaseBackAndSidesRetired": 66,
+      "fullSignedChartHoleAreaM2": 2.180488826234676,
+      "joins": [
+        {
+          "id": 1,
+          "archEdges": 11,
+          "exactSharedRoofEdges": 21,
+          "flashingTriangles": 42,
+          "cheekTriangles": 32,
+          "minimumOldSkinToFrontD": 0.08673421174850404,
+          "maximumOldSkinToFrontD": 0.6763120908863614,
+          "oldCaseSillY": -1.5202682
+        },
+        {
+          "id": 2,
+          "archEdges": 11,
+          "exactSharedRoofEdges": 23,
+          "flashingTriangles": 46,
+          "cheekTriangles": 34,
+          "minimumOldSkinToFrontD": 0.08673404701179854,
+          "maximumOldSkinToFrontD": 0.6763122911602953,
+          "oldCaseSillY": -1.5202682
+        }
+      ],
+      "recessedPane": {
+        "minimumArchivedMouthToBackingDepthM": 0.11599987490179631,
+        "sameLiteralGlazingRays": 66,
+        "exactFirstHitsRetained": 66,
+        "withOldUnderlyingRoofLayer": 66,
+        "withOldBlindBackCap": 66,
+        "oldHiddenLayerRemovedInJoined": 66
+      },
+      "panelCenters": [
+        [
+          5.817966143290202,
+          -1.1163127024968467,
+          1.7560286521911619
+        ]
+      ],
+      "mountingOrAsBuilt": false
+    }
+  ]
+}

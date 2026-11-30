@@ -1,0 +1,271 @@
+{
+  "verdict": "PASS_DETACHED_STRUCTURAL_AND_HISTORIC_SHAPE_PROGRESS__HOLD_PHOTOREALISM_AND_NO_APP_ADMISSION",
+  "site": "McLean House Inn, 16 Washington Street, Souris, PEI (not Matthew & McLean, Main Street)",
+  "reviewedSealSHA256": "4aaedb440c6eda0b26f59d2edf59b1682a75ae55498e0dde357599aa29fb2135",
+  "verifiedManifests": {
+    "SOURCE.sha256": "1d2704a567c318ebf7cd85c4840155b9bf9e34f6bf371b61924b11818bd578f7",
+    "ARTIFACTS.sha256": "5bb4684a3fe6bd8ca50d902cf94a1a7f82bf34b82296bcee1f1a677c9262986b",
+    "Q807-CANONICAL-SOURCES.sha256": "653c1d2af554447e5cbcba1fcdf4c89f53f7ce2d2dd39fa99c1409af03a51c98"
+  },
+  "independentGLBSourceScriptSHA256": "1e152810763659e86be864b8c44ac7d32ba33f17fccbc97a67a3406632ee4440",
+  "independentRawEvidenceSHA256": "779b6f75219c5ee522fc5bf16d34d8d10be6dec35fe482d225d30011042a5cdb",
+  "tiers": [
+    {
+      "tier": "near",
+      "gltfSHA256": "bfaccc0465c4a3d9c03a2f12e0c5ec2e9cf25c24da69a5ac0890c483ed232d23",
+      "structural": {
+        "V": 394,
+        "E": 1176,
+        "F": 784,
+        "chi": 2,
+        "orientedVolumeM3": 166.29369626,
+        "badEdges": 0,
+        "sameBodyCrossingsOrCoplanarSurfaceOverlapsAtAuditFloor": 0
+      },
+      "sourceF32Hip": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "embedded128Tile": {
+        "sha256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+        "size": [
+          128,
+          128
+        ],
+        "min": 224,
+        "max": 249,
+        "mean": 240.362,
+        "grayscale": true
+      },
+      "collar": {
+        "perimeterVertices": 78,
+        "min": 0.03199978561955799,
+        "max": 0.032000269077402166
+      },
+      "exactSeamEdges": {
+        "0+2": 78,
+        "1+2": 78
+      },
+      "inheritedIdenticalClosedAuxiliaryBodies": 10,
+      "auxiliaryHoodIntersectionsWithNewFlashing": {
+        "pairs": 16,
+        "longestSegmentM": 0.03081548
+      },
+      "samePlaneSashCapOnlyInherited": [
+        {
+          "pair": [
+            610,
+            628
+          ],
+          "areaM2": 0.00018107,
+          "components": [
+            5,
+            6
+          ],
+          "twoSRGB": [
+            [
+              154,
+              159,
+              138
+            ],
+            [
+              154,
+              159,
+              138
+            ]
+          ],
+          "normalDot": 1.0,
+          "triangles": [
+            [
+              [
+                5.815967,
+                -1.002258,
+                1.755972
+              ],
+              [
+                5.824829,
+                -1.020586,
+                1.446098
+              ],
+              [
+                5.807105,
+                -1.020586,
+                2.065845
+              ]
+            ],
+            [
+              [
+                5.815967,
+                -1.185539,
+                1.755972
+              ],
+              [
+                5.815624,
+                -1.012869,
+                1.767967
+              ],
+              [
+                5.81631,
+                -1.012869,
+                1.743976
+              ]
+            ]
+          ]
+        },
+        {
+          "pair": [
+            958,
+            976
+          ],
+          "areaM2": 0.00018107,
+          "components": [
+            9,
+            10
+          ],
+          "twoSRGB": [
+            [
+              154,
+              159,
+              138
+            ],
+            [
+              154,
+              159,
+              138
+            ]
+          ],
+          "normalDot": 1.0,
+          "triangles": [
+            [
+              [
+                5.706285,
+                -1.002258,
+                5.591259
+              ],
+              [
+                5.715147,
+                -1.020586,
+                5.281385
+              ],
+              [
+                5.697423,
+                -1.020586,
+                5.901132
+              ]
+            ],
+            [
+              [
+                5.706285,
+                -1.185539,
+                5.591259
+              ],
+              [
+                5.705942,
+                -1.012869,
+                5.603254
+              ],
+              [
+                5.706628,
+                -1.012869,
+                5.579264
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "mid",
+      "gltfSHA256": "9e0a74b80e4f041123cb4e5cc1661c863a6d91e3c72c92c22ba7a59f33decfd1",
+      "structural": {
+        "V": 230,
+        "E": 684,
+        "F": 456,
+        "chi": 2,
+        "orientedVolumeM3": 167.01080265,
+        "badEdges": 0,
+        "sameBodyCrossingsOrCoplanarSurfaceOverlapsAtAuditFloor": 0
+      },
+      "sourceF32Hip": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "embedded128Tile": {
+        "sha256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+        "size": [
+          128,
+          128
+        ],
+        "min": 224,
+        "max": 249,
+        "mean": 240.362,
+        "grayscale": true
+      },
+      "collar": {
+        "perimeterVertices": 44,
+        "min": 0.03199978561955799,
+        "max": 0.032000269077402166
+      },
+      "exactSeamEdges": {
+        "0+2": 44,
+        "1+2": 44
+      },
+      "inheritedIdenticalClosedAuxiliaryBodies": 8,
+      "auxiliaryHoodIntersectionsWithNewFlashing": {
+        "pairs": 16,
+        "longestSegmentM": 0.02963098
+      },
+      "samePlaneSashCapOnlyInherited": []
+    }
+  ],
+  "section": {
+    "SVG": "b31f266a360ee86223864398f49978022a9d5bd5a47cbdef40bf4ac7f81cb209",
+    "OfflineRaster": "63f94df46cf9a845fa774f959ec6999382da02f7b5548be0a40530feb6c1244e",
+    "trueGLBMatches": [
+      {
+        "mode": "control",
+        "sameProjectedSegments": 67,
+        "maxPlotPixelDelta": 0
+      },
+      {
+        "mode": "joined",
+        "sameProjectedSegments": 59,
+        "maxPlotPixelDelta": 0
+      }
+    ],
+    "controlProfile": {
+      "sourceSectionLines": 67,
+      "GLBIndependentSegments": 67,
+      "maxSourcedDeltaM": 8.881784197001252e-16,
+      "olderBackCapSegments": 7,
+      "flash32MMSegments": 0
+    },
+    "joinedProfile": {
+      "sourceSectionLines": 59,
+      "GLBIndependentSegments": 59,
+      "maxSourcedDeltaM": 8.881784197001252e-16,
+      "olderBackCapSegments": 0,
+      "flash32MMSegments": 3
+    },
+    "result": "Same top, same glass and trim, original bell and separate blind backing gone beneath each case opening. Approximately 116 mm reveal measured from the existing mouth to the opaque pane; it is not true optical glazing or an interior."
+  },
+  "literalStaticComparison": {
+    "PNG": "a49e467d8219fe602bb29925024ffeb0bb641759b82caad56cfb615cffb46e4f",
+    "verifiedPanelDeltas": [
+      {
+        "view": "whole",
+        "anyRgb": 295,
+        "atLeast4": 69,
+        "maxRgb": 14
+      },
+      {
+        "view": "oblique",
+        "anyRgb": 1155,
+        "atLeast4": 622,
+        "maxRgb": 28
+      }
+    ],
+    "assessment": "Very restrained change appropriate to fixing a construction seam. Bell/eave and twin arched painted hoods read plausibly for a historic profile; dark, slightly irregular staggered shingle courses are subdued. No obvious doubled roof surface or gap in the two offline views. Close up the uniform opaque glazing, matte uniform cheeks, tiled tone and clean repeated trim still read as crafted/stylized rather than photographic; no historical cladding/material accuracy is proven."
+  },
+  "intersectionsBound": "No material-area duplicate or proper nonadjacent crossing in the welded main shell at the tested 5 micrometre signed-plane, 0.2 mm crossing-length and 2 mm² coplanar-area thresholds. The archived closed hoods intentionally enter the rear assembly and now cross the collar; unchanged near sash bars meet in tiny equal-tone areas. Do not claim this is a Boolean union of every decorative solid.",
+  "nonAdmission": [
+    "No app import, mount, browser/flight evidence, downloads, repo edit or publication by reviewer.",
+    "Six surveyed-fit faces verified to archived fit only: no new survey, precise dormer/material identification, native whole-building identity or placement.",
+    "Ground/body registration and the documented illustrative footprint floating 1.36–1.76 m above old terrain remain unresolved.",
+    "No claim of native visual performance, broad PEI coverage or production readiness."
+  ]
+}

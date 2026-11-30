@@ -1,0 +1,15 @@
+{
+  "name": "pei-detached-mclean-joined-roof",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "verify:geometry": "node --experimental-strip-types validate.mjs",
+    "emit": "node --experimental-strip-types emit.mjs",
+    "verify:glb": "node verify-glb.mjs",
+    "preview": "python preview.py"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "@types/three": "0.183.1", "typescript": "5.9.3" }
+}

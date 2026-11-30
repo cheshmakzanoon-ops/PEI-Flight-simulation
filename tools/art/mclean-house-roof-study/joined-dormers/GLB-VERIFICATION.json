@@ -1,0 +1,139 @@
+{
+  "method": "four binary container, model, sampled position/min/max, exact index/hip reconstruction, embedded PNG, no scene transform and scope checks",
+  "originalFitFileSHA256": "40e5b8bb4f031cb06a1e7d7b1017aaf683225a1cbf15eb0db166b4df036f68d7",
+  "originalFitVisibleLocalPositionSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+  "rows": [
+    {
+      "name": "near-overlay-control",
+      "bytes": 102484,
+      "artifactSHA256": "a614c3d8a79af0fe3d1b3af085faac810ed6f47096a16f351f3a13289626df3b",
+      "exactSixHipPositionSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "identicalGeneratedImageSHA256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+      "primitives": [
+        {
+          "material": 0,
+          "faces": 78,
+          "shadedVertices": 94,
+          "uv": true
+        },
+        {
+          "material": 1,
+          "faces": 820,
+          "shadedVertices": 2205,
+          "uv": false
+        },
+        {
+          "material": 3,
+          "faces": 38,
+          "shadedVertices": 106,
+          "uv": false
+        }
+      ],
+      "triangles": 936,
+      "minAreaM2": 0.00028799900098874787,
+      "maxNormalDrift": 3.5925088015531514e-8
+    },
+    {
+      "name": "near-joined",
+      "bytes": 122676,
+      "artifactSHA256": "bfaccc0465c4a3d9c03a2f12e0c5ec2e9cf25c24da69a5ac0890c483ed232d23",
+      "exactSixHipPositionSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "identicalGeneratedImageSHA256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+      "primitives": [
+        {
+          "material": 0,
+          "faces": 160,
+          "shadedVertices": 172,
+          "uv": true
+        },
+        {
+          "material": 1,
+          "faces": 822,
+          "shadedVertices": 2294,
+          "uv": false
+        },
+        {
+          "material": 2,
+          "faces": 156,
+          "shadedVertices": 314,
+          "uv": false
+        },
+        {
+          "material": 3,
+          "faces": 38,
+          "shadedVertices": 106,
+          "uv": false
+        }
+      ],
+      "triangles": 1176,
+      "minAreaM2": 0.0001268588295366239,
+      "maxNormalDrift": 3.5934406228399496e-8
+    },
+    {
+      "name": "mid-overlay-control",
+      "bytes": 63044,
+      "artifactSHA256": "bd73b28aacca187e4bbb66597ec3576ce07563de25fdefca0f30d564e7800636",
+      "exactSixHipPositionSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "identicalGeneratedImageSHA256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+      "primitives": [
+        {
+          "material": 0,
+          "faces": 46,
+          "shadedVertices": 62,
+          "uv": true
+        },
+        {
+          "material": 1,
+          "faces": 484,
+          "shadedVertices": 1261,
+          "uv": false
+        },
+        {
+          "material": 3,
+          "faces": 22,
+          "shadedVertices": 58,
+          "uv": false
+        }
+      ],
+      "triangles": 552,
+      "minAreaM2": 0.0006964659745924223,
+      "maxNormalDrift": 3.342921761628759e-8
+    },
+    {
+      "name": "mid-joined",
+      "bytes": 74988,
+      "artifactSHA256": "9e0a74b80e4f041123cb4e5cc1661c863a6d91e3c72c92c22ba7a59f33decfd1",
+      "exactSixHipPositionSHA256": "aafc8f84082f0e5f46ef451b5efe2af00b045772730a87f4f73c719882053735",
+      "identicalGeneratedImageSHA256": "4fe10836fa854eaa754a5a66ce30368bc9ad033fb9ae9e554064965f6fec5714",
+      "primitives": [
+        {
+          "material": 0,
+          "faces": 94,
+          "shadedVertices": 106,
+          "uv": true
+        },
+        {
+          "material": 1,
+          "faces": 484,
+          "shadedVertices": 1312,
+          "uv": false
+        },
+        {
+          "material": 2,
+          "faces": 88,
+          "shadedVertices": 182,
+          "uv": false
+        },
+        {
+          "material": 3,
+          "faces": 22,
+          "shadedVertices": 58,
+          "uv": false
+        }
+      ],
+      "triangles": 688,
+      "minAreaM2": 0.00007321024137348648,
+      "maxNormalDrift": 3.342921761628759e-8
+    }
+  ]
+}

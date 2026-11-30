@@ -1,0 +1,29 @@
+{
+  "scope": "Neutral matched authoring plate from fixed CPU orthographic frames; no real player route, optical or performance qualification.",
+  "comparedModes": [
+    "near-overlay-control",
+    "near-joined"
+  ],
+  "reviews": [
+    {
+      "view": "whole near roof",
+      "shapePixels": [
+        327,
+        552
+      ],
+      "anyRgbChange": 295,
+      "anyDeltaAtLeast4": 69,
+      "maxRgbChange": 14
+    },
+    {
+      "view": "oblique near first case",
+      "shapePixels": [
+        286,
+        552
+      ],
+      "anyRgbChange": 1155,
+      "anyDeltaAtLeast4": 622,
+      "maxRgbChange": 28
+    }
+  ]
+}
