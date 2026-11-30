@@ -1,0 +1,122 @@
+{
+  "scope": "Analytic illustrated center-field face-on footprint at FOV53/V760, no raster, arbitrary screen-DPR or real art guarantee.",
+  "projectionFocalFactorPx": 762.1620891384275,
+  "materials": [
+    {
+      "material": 0,
+      "coveredOriginalTriangles": 1536,
+      "actualSourceTexelPerMetreSingularRange": [
+        34.008768754078005,
+        34.575665924389085
+      ],
+      "modeledFaceOnNominal": [
+        {
+          "distanceM": 100,
+          "metresPerPixel": 0.13120568632985039,
+          "sourceTexelsPerPixel": [
+            4.462143845611976,
+            4.5365239779210915
+          ],
+          "fullAssetMipRange": [
+            2.15773702232388,
+            2.1815872841712958
+          ],
+          "derivativeAssetMipRange": [
+            1.15773702232388,
+            1.1815872841712958
+          ]
+        },
+        {
+          "distanceM": 250,
+          "metresPerPixel": 0.328014215824626,
+          "sourceTexelsPerPixel": [
+            11.155359614029939,
+            11.341309944802727
+          ],
+          "fullAssetMipRange": [
+            3.4796651172112423,
+            3.503515379058658
+          ],
+          "derivativeAssetMipRange": [
+            2.4796651172112423,
+            2.503515379058658
+          ]
+        },
+        {
+          "distanceM": 500,
+          "metresPerPixel": 0.656028431649252,
+          "sourceTexelsPerPixel": [
+            22.310719228059877,
+            22.682619889605455
+          ],
+          "fullAssetMipRange": [
+            4.479665117211242,
+            4.503515379058658
+          ],
+          "derivativeAssetMipRange": [
+            3.4796651172112423,
+            3.5035153790586584
+          ]
+        }
+      ]
+    },
+    {
+      "material": 1,
+      "coveredOriginalTriangles": 8,
+      "actualSourceTexelPerMetreSingularRange": [
+        28.024088122789692,
+        28.034045575055245
+      ],
+      "modeledFaceOnNominal": [
+        {
+          "distanceM": 100,
+          "metresPerPixel": 0.13120568632985039,
+          "sourceTexelsPerPixel": [
+            3.6769197159188303,
+            3.678226190277429
+          ],
+          "fullAssetMipRange": [
+            1.8784976762120664,
+            1.879010200129895
+          ],
+          "derivativeAssetMipRange": [
+            0.8784976762120664,
+            0.879010200129895
+          ]
+        },
+        {
+          "distanceM": 250,
+          "metresPerPixel": 0.328014215824626,
+          "sourceTexelsPerPixel": [
+            9.192299289797077,
+            9.195565475693574
+          ],
+          "fullAssetMipRange": [
+            3.2004257710994293,
+            3.2009382950172576
+          ],
+          "derivativeAssetMipRange": [
+            2.2004257710994293,
+            2.2009382950172576
+          ]
+        },
+        {
+          "distanceM": 500,
+          "metresPerPixel": 0.656028431649252,
+          "sourceTexelsPerPixel": [
+            18.384598579594154,
+            18.391130951387147
+          ],
+          "fullAssetMipRange": [
+            4.200425771099429,
+            4.200938295017258
+          ],
+          "derivativeAssetMipRange": [
+            3.200425771099429,
+            3.2009382950172576
+          ]
+        }
+      ]
+    }
+  ]
+}

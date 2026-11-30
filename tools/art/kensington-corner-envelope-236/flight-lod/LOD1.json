@@ -1,0 +1,177 @@
+{
+  "scope": "Texture-only derivative of the signed detached whole /236 studio GLB. No projection fit/placement, hardware/mip measurement, scene or appearance claim.",
+  "originalSHA256": "464af9f68b2cdce5e14c3839acd0a287954d1281446f1767f3f3c9e3bc44eca3",
+  "flightLOD1SHA256": "d9fbb529b4504568c30731c5217a96204fbfc661d351a9e129fc5affd54ded8f",
+  "originalBytes": 3145964,
+  "flightLOD1Bytes": 1329188,
+  "nonImageBufferViewsExact": 52,
+  "nonImageOrderedBytesSHA256": "9881b44d69178c6e8a1f961a2023d1807a4165eb694049cc82d8defbe63855b8",
+  "same13OpaqueMaterialsNodesPrimitiveAndAccessors": true,
+  "triangles": 5236,
+  "primitiveCount": 13,
+  "memoryEstimate": {
+    "assumption": "Six unique complete uncompressed RGBA8 sRGB-or-linear texture mip chains (one upload per unique entry, shared ORM); no driver alignment/caches.",
+    "oldBytes": 35326968,
+    "newBytes": 8828232,
+    "reductionPercent": 75.00993575219928,
+    "nativeMeasured": false
+  },
+  "pngCases": [
+    {
+      "role": "srgb",
+      "texture": 0,
+      "bufferView": 0,
+      "source": [
+        1536,
+        1188
+      ],
+      "lod1": [
+        768,
+        594
+      ],
+      "sourcePNG": "9929ede131da00165ed068762473610268ed0683e255b6df779dcbbf484f5f4a",
+      "sourceDecodedRGB": "37caf43ae03b789f781f54b275371ed76110c8f654a2953959ef2bd4e2c8d244",
+      "lodPNG": "b95d9ba2f24555cbef67d77e3866dd5fdca8c2795ca021b8b844fbec226fa25e",
+      "lodDecodedRGB": "71d763e17bb3e683b4d18eab212d211fecd5fc498f89f6651490652edaa55ec3",
+      "mipCountOriginal": 11,
+      "mipCountNew": 10,
+      "oldMipRGBA8Bytes": 9731500,
+      "newMipRGBA8Bytes": 2432428,
+      "requantizeLinearMaxError": 0.002976731485849149,
+      "allPadding2x2Blocks": 138996,
+      "mixedPadding2x2Blocks": 396
+    },
+    {
+      "role": "linear-packed",
+      "texture": 1,
+      "bufferView": 1,
+      "source": [
+        1536,
+        1188
+      ],
+      "lod1": [
+        768,
+        594
+      ],
+      "sourcePNG": "ef344814d04d43f9560ea1d5cce8861360d5baa5db073406b79d617d865fa2de",
+      "sourceDecodedRGB": "7705921db3a5cd874d0a867488882480e212e6311040044d7f80fc385f5ed9b7",
+      "lodPNG": "5915e657d1cd9374f565c85879f5e88cb673ec1fe67f095ee2a3aa35577cc017",
+      "lodDecodedRGB": "0b44345cb70e5add6d24705edbd9aac02e84db2241201e0eb94490e787a72355",
+      "mipCountOriginal": 11,
+      "mipCountNew": 10,
+      "oldMipRGBA8Bytes": 9731500,
+      "newMipRGBA8Bytes": 2432428,
+      "requantizeNativeLinear8MaxErrorCodes": 0.5,
+      "metallicChannelAllZero": true,
+      "allPadding2x2Blocks": 138996,
+      "mixedPadding2x2Blocks": 396
+    },
+    {
+      "role": "unit-normal",
+      "texture": 2,
+      "bufferView": 2,
+      "source": [
+        1536,
+        1188
+      ],
+      "lod1": [
+        768,
+        594
+      ],
+      "sourcePNG": "004dfad9db2cbc537b892d42b8bf5c6fb478cea82457b7d489d5a870bee17b3b",
+      "sourceDecodedRGB": "971798d801a8f40d5b6885100907d59c108a14fa2a7d5d38a3f202c4815e8457",
+      "lodPNG": "3e0f665a81a358747415b2eef7145cae9ac10b8cbf725981959fe9908a70c5e8",
+      "lodDecodedRGB": "72565bca06835ca08eae789f5703fdd47989f0a0c79ad47b819c94a53cd1f4e7",
+      "mipCountOriginal": 11,
+      "mipCountNew": 10,
+      "oldMipRGBA8Bytes": 9731500,
+      "newMipRGBA8Bytes": 2432428,
+      "newUnitNormalMagnitudeMaxError": 0.003392936800391766,
+      "normalQuantizationAngularMaxDegrees": 0.31775544206983286,
+      "normalQuantizationAngularP99Degrees": 0.31775544206983286,
+      "allPadding2x2Blocks": 138996,
+      "mixedPadding2x2Blocks": 396,
+      "wholeActiveUVBoxSafeExtraTexelsPastBilinearFootprintLOD1AtLeast": 4,
+      "activeUVFaceCount": 1536
+    },
+    {
+      "role": "srgb",
+      "texture": 3,
+      "bufferView": 7,
+      "source": [
+        770,
+        498
+      ],
+      "lod1": [
+        385,
+        249
+      ],
+      "sourcePNG": "3e2a24066e2fac3400b4ad956ff23bd6347679c1c403c50c3fddf7f87d341a4d",
+      "sourceDecodedRGB": "d17e5d0e962849b43d88b761a95c240f50cfbe7ef4f85b465ef1265943e361a3",
+      "lodPNG": "46a09a5d6b6396f356ee4b36d3e4704515dce7e6f6aed98461695155c141351e",
+      "lodDecodedRGB": "00a85feceb4c4416e97e6ffd16815cf32035abd2f1f8fdeaef12b40b3c0b6a2e",
+      "mipCountOriginal": 10,
+      "mipCountNew": 9,
+      "oldMipRGBA8Bytes": 2044156,
+      "newMipRGBA8Bytes": 510316,
+      "requantizeLinearMaxError": 0.001235358529303135,
+      "allPadding2x2Blocks": 0,
+      "mixedPadding2x2Blocks": 0
+    },
+    {
+      "role": "linear-packed",
+      "texture": 4,
+      "bufferView": 8,
+      "source": [
+        770,
+        498
+      ],
+      "lod1": [
+        385,
+        249
+      ],
+      "sourcePNG": "5f65329e28af77ab144690ab8ed527ab65644841cd0a609e5e315eaf06391b5e",
+      "sourceDecodedRGB": "69ab09a0e37dd1d793cbf0316ad50f7bc99e073e5fec9801a9cc6a966f53cb86",
+      "lodPNG": "6b5274c37680bbc0d4d43b3d17f868075fbe0ed9780a003e9f357af6400bac90",
+      "lodDecodedRGB": "ee2f4c4dab28a4af9b03c963626d439d97f7d421d00bcd5418fdee4a77c049fa",
+      "mipCountOriginal": 10,
+      "mipCountNew": 9,
+      "oldMipRGBA8Bytes": 2044156,
+      "newMipRGBA8Bytes": 510316,
+      "requantizeNativeLinear8MaxErrorCodes": 0.5,
+      "metallicChannelAllZero": true,
+      "allPadding2x2Blocks": 0,
+      "mixedPadding2x2Blocks": 0
+    },
+    {
+      "role": "unit-normal",
+      "texture": 5,
+      "bufferView": 9,
+      "source": [
+        770,
+        498
+      ],
+      "lod1": [
+        385,
+        249
+      ],
+      "sourcePNG": "6bc190b60bb8d0fed2a7de52a3a8b0a8fd2a4bb31952576ece42679e3f629f8d",
+      "sourceDecodedRGB": "3dcff54ca33389a45467bef55be947d57b2d1b99cd8dc51aeef19d3238ee21a5",
+      "lodPNG": "7557bf9d054a44fbc61aa33f357610b81132906681280f5efc54f614272eb59c",
+      "lodDecodedRGB": "d187e8f8cffbe6c24b288dcd5aca8576543de6a4defba4fe63eb598752f9c05d",
+      "mipCountOriginal": 10,
+      "mipCountNew": 9,
+      "oldMipRGBA8Bytes": 2044156,
+      "newMipRGBA8Bytes": 510316,
+      "newUnitNormalMagnitudeMaxError": 0.00019990312586770642,
+      "normalQuantizationAngularMaxDegrees": 0.31775544206983286,
+      "normalQuantizationAngularP99Degrees": 0.31775544206983286,
+      "allPadding2x2Blocks": 0,
+      "mixedPadding2x2Blocks": 0,
+      "wholeActiveUVBoxSafeExtraTexelsPastBilinearFootprintLOD1AtLeast": 16,
+      "activeUVFaceCount": 8
+    }
+  ],
+  "Pillow": "13.0.0",
+  "NumPy": "2.3.5"
+}
