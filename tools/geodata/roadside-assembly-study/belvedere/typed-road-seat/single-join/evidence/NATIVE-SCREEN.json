@@ -1,0 +1,58 @@
+{
+  "scope": "Neutral one-triangle bench only, never gameplay or a texture judgment",
+  "run": "native-frame-comparison",
+  "positionSHA": "040c5e29e65bb542121cdefe6523cb7cb6c9023a0b057a0c4b2b17f72ff2c58a",
+  "rows": [
+    {
+      "view": "model-190",
+      "baseSHA": "ce97b9931923ef7b55793e85a4ac62157c9953fd8d9a2106ddecd05812b2bf08",
+      "potentialPixelBoxes": 35,
+      "strictPureGroundBoxes": 6,
+      "minPureGroundBoxesReplaced": 4,
+      "repeatRestoreAndQ796BaseExact": true,
+      "opaqueAlphaExact": true,
+      "outsideOneTriangleChanged": 0,
+      "pureGroundBoxesReplaced": 6,
+      "rgbDifferences1_4_10": [
+        29,
+        29,
+        29
+      ],
+      "patchSHA": "f9edaf21da1806994d82862d016e37dfdd97de162253e6d21c931ebe110c51a3"
+    },
+    {
+      "view": "model-240",
+      "baseSHA": "33479180d1da657b6c2a88495b00659bf0757598bf1fa0d789e53e88e5310b52",
+      "potentialPixelBoxes": 110,
+      "strictPureGroundBoxes": 41,
+      "minPureGroundBoxesReplaced": 24,
+      "repeatRestoreAndQ796BaseExact": true,
+      "opaqueAlphaExact": true,
+      "outsideOneTriangleChanged": 0,
+      "pureGroundBoxesReplaced": 41,
+      "rgbDifferences1_4_10": [
+        91,
+        91,
+        91
+      ],
+      "patchSHA": "e57a3d4ddd061fd89f0169ed415c7e7226e5ccf2534b7bfead19ab9f17f0f262"
+    },
+    {
+      "view": "desk-lateral",
+      "baseSHA": "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+      "potentialPixelBoxes": 144,
+      "strictPureGroundBoxes": 59,
+      "minPureGroundBoxesReplaced": 35,
+      "repeatRestoreAndQ796BaseExact": true,
+      "opaqueAlphaExact": true,
+      "outsideOneTriangleChanged": 0,
+      "pureGroundBoxesReplaced": 59,
+      "rgbDifferences1_4_10": [
+        131,
+        131,
+        131
+      ],
+      "patchSHA": "ba1456843553d8c6f1e9a15e9ee680f583d2386079e1157842813a2bed9ff569"
+    }
+  ]
+}

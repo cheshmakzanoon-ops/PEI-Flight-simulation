@@ -1,0 +1,76 @@
+{
+  "status": "PASS exact previous-fit vs one-triangle detached neutral comparison, never flight/scene realism or mounting",
+  "receipt": "4481dc5e454597b68bc6fe05d783b28881c8d89af0befc303d5c73960fe0930d",
+  "neutralMaterialOnly": true,
+  "exactScopeReview": "d616c59c33323269782f21af22d7df9628c405e36944eccf2d8fffd4f3673369",
+  "result": [
+    {
+      "id": "model-190",
+      "expectedPotential": 35,
+      "strictOldPureGround": 6,
+      "fullyReplacedNewDark": 6,
+      "needed": 4,
+      "totalNativeChange": 29,
+      "outside": 0,
+      "controlsExact": true,
+      "alphaOpaque": true,
+      "before": "ce97b9931923ef7b55793e85a4ac62157c9953fd8d9a2106ddecd05812b2bf08",
+      "patched": "f9edaf21da1806994d82862d016e37dfdd97de162253e6d21c931ebe110c51a3"
+    },
+    {
+      "id": "model-240",
+      "expectedPotential": 110,
+      "strictOldPureGround": 41,
+      "fullyReplacedNewDark": 41,
+      "needed": 24,
+      "totalNativeChange": 91,
+      "outside": 0,
+      "controlsExact": true,
+      "alphaOpaque": true,
+      "before": "33479180d1da657b6c2a88495b00659bf0757598bf1fa0d789e53e88e5310b52",
+      "patched": "e57a3d4ddd061fd89f0169ed415c7e7226e5ccf2534b7bfead19ab9f17f0f262"
+    },
+    {
+      "id": "desk-lateral",
+      "expectedPotential": 144,
+      "strictOldPureGround": 59,
+      "fullyReplacedNewDark": 59,
+      "needed": 35,
+      "totalNativeChange": 131,
+      "outside": 0,
+      "controlsExact": true,
+      "alphaOpaque": true,
+      "before": "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+      "patched": "ba1456843553d8c6f1e9a15e9ee680f583d2386079e1157842813a2bed9ff569"
+    }
+  ],
+  "actualOwnerObjects": {
+    "floor": [
+      9,
+      0,
+      5,
+      [
+        6,
+        7
+      ]
+    ],
+    "fit": [
+      10,
+      3,
+      12,
+      [
+        13,
+        14
+      ]
+    ],
+    "wedge": [
+      10,
+      4,
+      15,
+      [
+        16,
+        17
+      ]
+    ]
+  }
+}

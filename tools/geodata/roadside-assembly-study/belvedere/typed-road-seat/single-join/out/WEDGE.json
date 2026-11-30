@@ -1,0 +1,462 @@
+{
+  "scope": "Detached signed one-triangle virtual road cap join, no mount, survey, image, or native approval.",
+  "source": {
+    "ordinal": 796,
+    "rawRecordByteOffset": 21830,
+    "sourceVertex": 2,
+    "raw": [
+      186880,
+      125491
+    ],
+    "xz": [
+      5281.266410589742,
+      27244.470017239768
+    ],
+    "flags": 11,
+    "renderedKindSNORM8": 64
+  },
+  "oldQuads": [
+    12768,
+    12774
+  ],
+  "oldCapIntersections": [
+    0.4999099583259972,
+    0.4999173631514926
+  ],
+  "centerlineNodeToFrozenCapIntersectionM": 0.0008271201456447494,
+  "centerlineNodeToBothF32CapMidpointsM": [
+    0.00006890663983879854,
+    0.00005382572479078325
+  ],
+  "virtualRoadOwner": "1,5",
+  "worldFromLocal": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    7500,
+    0,
+    27500,
+    1
+  ],
+  "floor": {
+    "owner": "16-16 N112",
+    "face": 866,
+    "indices": [
+      436,
+      549,
+      437
+    ],
+    "worldXYZ": [
+      [
+        5277.0000358599555,
+        23.1200008392334,
+        27239.879088158872
+      ],
+      [
+        5277.0000358599555,
+        22.379741668701172,
+        27292.211607690122
+      ],
+      [
+        5331.4018913287055,
+        23.1200008392334,
+        27239.879088158872
+      ]
+    ],
+    "affineLiftNominalM": 0.062,
+    "actualWedgeVertexSupport": [
+      {
+        "weights": [
+          0.833873924800884,
+          0.08771269675984651,
+          0.07841337843926956
+        ],
+        "liftM": 0.062000440648589006
+      },
+      {
+        "weights": [
+          0.9597022738805855,
+          0.01289632990874972,
+          0.02740139621066479
+        ],
+        "liftM": 0.06200062123213712
+      },
+      {
+        "weights": [
+          0.9565232063573391,
+          0.0070730189371793276,
+          0.036403774705481465
+        ],
+        "liftM": 0.06200046979272855
+      }
+    ]
+  },
+  "before": {
+    "oldWholeFaceCount": 12420,
+    "fittedWholeFaceCount": 12454,
+    "pivotWorldXZ": [
+      5281.2659796246035,
+      27244.46931126754
+    ],
+    "connections": [
+      {
+        "face": 4281,
+        "rows": [
+          37353,
+          37354,
+          37355
+        ],
+        "cap": [
+          37353,
+          37355
+        ],
+        "upv": [
+          4.258460830125947e-8,
+          -0.014145519409023755
+        ],
+        "range": [
+          5.616426186350054e-7,
+          0,
+          -2.39264412726925e-7
+        ],
+        "originalCapXYZ": [
+          [
+            5278.49072265625,
+            23.500019073486328,
+            27240.553985595703
+          ],
+          [
+            5284.042236328125,
+            23.500019073486328,
+            27248.38604736328
+          ]
+        ],
+        "fittedCapXYZ": [
+          [
+            5278.49072265625,
+            23.172454833984375,
+            27240.553985595703
+          ],
+          [
+            5284.042236328125,
+            23.06166648864746,
+            27248.38604736328
+          ]
+        ],
+        "fitFaceWorldXYZ": [
+          [
+            5278.49072265625,
+            23.172454833984375,
+            27240.553985595703
+          ],
+          [
+            5277,
+            22.991056442260742,
+            27253.377716064453
+          ],
+          [
+            5284.042236328125,
+            23.06166648864746,
+            27248.38604736328
+          ]
+        ],
+        "tipDisagreementM": 5.148494075513099e-7
+      },
+      {
+        "face": 4283,
+        "rows": [
+          37359,
+          37360,
+          37361
+        ],
+        "cap": [
+          37359,
+          37360
+        ],
+        "upv": [
+          -3.314788061227324e-8,
+          -0.014145447274372277
+        ],
+        "range": [
+          6.695722696292705e-7,
+          1.8019179037764843e-7,
+          0
+        ],
+        "originalCapXYZ": [
+          [
+            5278.98046875,
+            23.500019073486328,
+            27240.249237060547
+          ],
+          [
+            5283.55224609375,
+            23.500019073486328,
+            27248.69078063965
+          ]
+        ],
+        "fittedCapXYZ": [
+          [
+            5278.98046875,
+            23.17676544189453,
+            27240.249237060547
+          ],
+          [
+            5283.55224609375,
+            23.057355880737305,
+            27248.69078063965
+          ]
+        ],
+        "fitFaceWorldXYZ": [
+          [
+            5278.98046875,
+            23.17676544189453,
+            27240.249237060547
+          ],
+          [
+            5283.55224609375,
+            23.057355880737305,
+            27248.69078063965
+          ],
+          [
+            5291.45361328125,
+            23.18199920654297,
+            27239.87921142578
+          ]
+        ],
+        "tipDisagreementM": 6.227876632181051e-7
+      }
+    ],
+    "wedgeFaces": 0
+  },
+  "after": {
+    "newWedgeFaces": 1,
+    "upwardNormalF32": [
+      2.3447225316886033e-7,
+      0.9998999834060669,
+      0.014143764972686768
+    ],
+    "xyz32Storage": [
+      [
+        -2218.734130859375,
+        23.1170711517334,
+        -255.5306854248047
+      ],
+      [
+        -2221.01953125,
+        23.17676544189453,
+        -259.7507629394531
+      ],
+      [
+        -2221.50927734375,
+        23.172454833984375,
+        -259.4460144042969
+      ]
+    ],
+    "worldXYZ": [
+      [
+        5281.265869140625,
+        23.1170711517334,
+        27244.469314575195
+      ],
+      [
+        5278.98046875,
+        23.17676544189453,
+        27240.249237060547
+      ],
+      [
+        5278.49072265625,
+        23.172454833984375,
+        27240.553985595703
+      ]
+    ],
+    "lateralRadiiM": [
+      4.799148503321933,
+      4.7992276743718865
+    ],
+    "roundedRadiiM": [
+      4.79917796868487,
+      4.7990873119157005
+    ],
+    "legacyRailNormalRowOrder": [
+      37359,
+      37353
+    ],
+    "legacyRailNormalDeltaToNewPlane": [
+      3.3507802178724987e-7,
+      4.3820808108962337e-7
+    ],
+    "idealWorldXYZ": [
+      [
+        5281.2659796246035,
+        23.11707075787259,
+        27244.46931126754
+      ],
+      [
+        5278.49072265625,
+        23.17245421275224,
+        27240.553985595703
+      ],
+      [
+        5278.98046875,
+        23.176764972101804,
+        27240.249237060547
+      ]
+    ],
+    "idealPlanAreaM2": 1.3816354746644506,
+    "roundedPlanAreaM2": 1.3816194497048855,
+    "gradient": [
+      -2.3449571494781915e-7,
+      -0.014145179570121518
+    ],
+    "previousPeerGradientError": [
+      4.38479172829065e-7,
+      3.349724112008629e-7
+    ],
+    "idealOld": {
+      "faceCount": 12420,
+      "boundsChecked": 3,
+      "areaM2": 0,
+      "intersections": []
+    },
+    "idealFitted": {
+      "faceCount": 12454,
+      "boundsChecked": 5,
+      "areaM2": 0,
+      "intersections": []
+    },
+    "storedOld": {
+      "faceCount": 12420,
+      "boundsChecked": 3,
+      "areaM2": 0.00022084230759490325,
+      "intersections": [
+        {
+          "triangle": 4257,
+          "areaM2": 0.00022084230759490325
+        }
+      ]
+    },
+    "storedFitted": {
+      "faceCount": 12454,
+      "boundsChecked": 5,
+      "areaM2": 0.00022084230759490325,
+      "intersections": [
+        {
+          "triangle": 4281,
+          "areaM2": 0.00022084230759490325
+        }
+      ]
+    },
+    "representationAreaBudgetM2": 0.000221,
+    "roadSurfaceSNORM8": [
+      0,
+      64,
+      127,
+      64,
+      127,
+      64
+    ],
+    "stockLinearColorF32": [
+      0.1119324266910553,
+      0.10461648553609848,
+      0.08437620848417282
+    ],
+    "appendIndices": [
+      37410,
+      37411,
+      37412
+    ],
+    "preservedPrefix": {
+      "vertices": 37410,
+      "indices": 37362
+    },
+    "standaloneIndices": [
+      0,
+      1,
+      2
+    ],
+    "fittedCandidateResult": {
+      "vertices": 37413,
+      "indices": 37365
+    }
+  },
+  "firstNativeBenchIsContextOnly": "a33d464129cabeb766607f4413a9ec2332f29eb26182aa5d57345252761cbe32",
+  "contactPlan": "3711afaeb621f144683ee4366e41dc141717400203e31e34a89994511e629c46",
+  "lanes": {
+    "position": {
+      "file": "wedge-position.bin",
+      "scalar": "Float32Array",
+      "bytes": 36,
+      "sha256": "040c5e29e65bb542121cdefe6523cb7cb6c9023a0b057a0c4b2b17f72ff2c58a",
+      "normalized": false
+    },
+    "normal": {
+      "file": "wedge-normal.bin",
+      "scalar": "Float32Array",
+      "bytes": 36,
+      "sha256": "0750fbe7ce269bcd778eecb0c0e5c8a2610a9cb5784cb5938db15d4ef303f733",
+      "normalized": false
+    },
+    "color": {
+      "file": "wedge-color.bin",
+      "scalar": "Float32Array",
+      "bytes": 36,
+      "sha256": "9c3088bf46eb88e2217c73e25beed4cc42fa40c474a511306a73f187a9a4780b",
+      "normalized": false
+    },
+    "roadSurface": {
+      "file": "wedge-roadSurface.bin",
+      "scalar": "Int8Array",
+      "bytes": 6,
+      "sha256": "24d9ad017afaf1b072e27de6c57edfbeb9e817df6dc2a4de746ce84ec9f0c909",
+      "normalized": true
+    },
+    "index": {
+      "file": "wedge-index.bin",
+      "scalar": "Uint16Array",
+      "bytes": 6,
+      "sha256": "90c2698921ca9fd02950be353f721888760e33ab5095a21e50f1e4360b6de1a0",
+      "normalized": false
+    }
+  },
+  "combinedRecord": {
+    "position": {
+      "count": 37413,
+      "scalar": "Float32Array",
+      "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714",
+      "normalized": false
+    },
+    "normal": {
+      "count": 37413,
+      "scalar": "Float32Array",
+      "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee",
+      "normalized": false
+    },
+    "color": {
+      "count": 37413,
+      "scalar": "Float32Array",
+      "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7",
+      "normalized": false
+    },
+    "roadSurface": {
+      "count": 37413,
+      "scalar": "Int8Array",
+      "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f",
+      "normalized": true
+    },
+    "index": {
+      "count": 37365,
+      "scalar": "Uint16Array",
+      "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335",
+      "normalized": false
+    }
+  }
+}
