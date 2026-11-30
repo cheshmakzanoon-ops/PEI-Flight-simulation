@@ -1,0 +1,159 @@
+{
+  "supportReceiptSHA256": "a7e147bf230dc314014461549931f611d47633ce2728fbc1e28b21d8e1c42334",
+  "originalSharedQualified": false,
+  "noOutputsOrGeometry": true,
+  "usedRawZ": false,
+  "proof": "Any allowed core contains all integer cross rows -3 through 2, with contiguous columns crossing 0. The computed maximal such run is a hard width upper bound (and if \u22655m, a direct witness at the shortest allowed depth).",
+  "cases": [
+    {
+      "planLabel": 109783,
+      "registrationCageAreaM2": 137.25970757915636,
+      "selectedFractionOfModernPlanNotActualRoof": 0.4954112259111805,
+      "selectedFractionOfEligibleHorizontalCells": 0.7705382436260623,
+      "cellRejectCountsByFirstApplicableReason": {
+        "own-reserve": 180,
+        "neighbor-separation": 0,
+        "signed-XY-witness": 55,
+        "eligible": 353
+      },
+      "actualContinuousCenterWidthAtFixedMinimumDepthM": 8.0,
+      "actualCenterCellColumnSpan": [
+        -12,
+        4
+      ],
+      "ownAndNeighborOnlyUpperWidthAtFixedMinimumDepthM": 12.0,
+      "onlyPlanUpperColumnSpan": [
+        -12,
+        12
+      ],
+      "failingMandatoryCenterCells": [],
+      "firstLeftBeyondContiguousRun": [
+        {
+          "localCellIndex": [
+            -13,
+            -3
+          ],
+          "ownLineReserveM": 0.2098326993092665,
+          "otherPlanSupportLineReserveM": 7.588531422506415,
+          "worstWitnessM": 0.5613869852893637,
+          "reason": "own-reserve"
+        },
+        {
+          "localCellIndex": [
+            -13,
+            -2
+          ],
+          "ownLineReserveM": 0.20983164950396893,
+          "otherPlanSupportLineReserveM": 7.0885686556100085,
+          "worstWitnessM": 0.5613869852893637,
+          "reason": "own-reserve"
+        },
+        {
+          "localCellIndex": [
+            -13,
+            -1
+          ],
+          "ownLineReserveM": 0.20983060056503566,
+          "otherPlanSupportLineReserveM": 6.588605889064011,
+          "worstWitnessM": 0.5772043173640286,
+          "reason": "own-reserve"
+        },
+        {
+          "localCellIndex": [
+            -13,
+            0
+          ],
+          "ownLineReserveM": 0.2098295516261024,
+          "otherPlanSupportLineReserveM": 6.088643122518016,
+          "worstWitnessM": 0.561294318181253,
+          "reason": "own-reserve"
+        },
+        {
+          "localCellIndex": [
+            -13,
+            1
+          ],
+          "ownLineReserveM": 0.20982850182080504,
+          "otherPlanSupportLineReserveM": 5.58868035562161,
+          "worstWitnessM": 0.672644953854221,
+          "reason": "own-reserve"
+        },
+        {
+          "localCellIndex": [
+            -13,
+            2
+          ],
+          "ownLineReserveM": 0.20982745288187177,
+          "otherPlanSupportLineReserveM": 5.088717589075615,
+          "worstWitnessM": 0.6686670357387073,
+          "reason": "own-reserve"
+        }
+      ],
+      "firstRightBeyondContiguousRun": [
+        {
+          "localCellIndex": [
+            4,
+            -1
+          ],
+          "ownLineReserveM": 4.209826497279343,
+          "otherPlanSupportLineReserveM": 6.484875338628676,
+          "worstWitnessM": 0.45462233047294365,
+          "reason": "signed-XY-witness"
+        },
+        {
+          "localCellIndex": [
+            4,
+            0
+          ],
+          "ownLineReserveM": 4.209828857422551,
+          "otherPlanSupportLineReserveM": 5.984912572082681,
+          "worstWitnessM": 0.45462233047294365,
+          "reason": "signed-XY-witness"
+        }
+      ]
+    },
+    {
+      "planLabel": 109784,
+      "registrationCageAreaM2": 101.41993945507234,
+      "selectedFractionOfModernPlanNotActualRoof": 0.0,
+      "selectedFractionOfEligibleHorizontalCells": 0.0,
+      "cellRejectCountsByFirstApplicableReason": {
+        "own-reserve": 152,
+        "neighbor-separation": 0,
+        "signed-XY-witness": 40,
+        "eligible": 248
+      },
+      "actualContinuousCenterWidthAtFixedMinimumDepthM": 0,
+      "actualCenterCellColumnSpan": [],
+      "ownAndNeighborOnlyUpperWidthAtFixedMinimumDepthM": 9.0,
+      "onlyPlanUpperColumnSpan": [
+        -9,
+        9
+      ],
+      "failingMandatoryCenterCells": [
+        {
+          "localCellIndex": [
+            -1,
+            2
+          ],
+          "ownLineReserveM": 2.7528370849180988,
+          "otherPlanSupportLineReserveM": 3.930496035357089,
+          "worstWitnessM": 0.6546041930348904,
+          "reason": "signed-XY-witness"
+        },
+        {
+          "localCellIndex": [
+            0,
+            2
+          ],
+          "ownLineReserveM": 2.7528370849464903,
+          "otherPlanSupportLineReserveM": 3.936597832476712,
+          "worstWitnessM": 0.6546041930348904,
+          "reason": "signed-XY-witness"
+        }
+      ],
+      "firstLeftBeyondContiguousRun": [],
+      "firstRightBeyondContiguousRun": []
+    }
+  ]
+}

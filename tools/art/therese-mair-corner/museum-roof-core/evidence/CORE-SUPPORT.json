@@ -1,0 +1,79 @@
+{
+  "schema": "isolated-georgetown-2020-roof-interior-cores-v1",
+  "detached": true,
+  "sourceEpoch": 2020,
+  "originalRelativeOnly": true,
+  "units": "metres",
+  "localSpace": "each owner separately: X along fitted ridge, Z across from ridge, Y up; joint Y=0 only at neighbor modeled ridge center",
+  "worldAnchors": false,
+  "usesRawHeights": false,
+  "sourcePointOrPolygonExport": false,
+  "axisOrGeometryPlacement": false,
+  "capsNotVolume": true,
+  "groundOrStockOwnershipChange": false,
+  "independentDates": false,
+  "sourceAuthority": {
+    "supportPrelock": "58a6f62b616bfc4e8a40b742478afbb0e34fc68a2dcd5f0d1095c12a6a1b3427",
+    "pitchReceipt": "c80667f80169e081511b856ea9ab9a7d2148d0bc3cb21c6c4a14d22825aa25d8",
+    "originalFitPrelock": "0c81260d595d3bc63b3cc22e8ae75e47b459291ce8fc51fb3c3dd9bd16a9e8b3",
+    "independentRecheck": "386fc7311ebbb3317e1f47242f3c0be3eb7feb96ac276b3ee123f2121abfecf2",
+    "copc2020": "9eccdbe1ab87cc26aff7be6c940dfd7ba11a343d360779ae63044c9721babbb1",
+    "modernPlan2026": "7f4a48aeb47e11719cfc2cfbe4a54e704c99ea3277f0489fa5764f5f1ceae176",
+    "stockQ11220": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+    "stockAtlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557"
+  },
+  "fixedCellM": 0.5,
+  "qualified": false,
+  "cases": [
+    {
+      "planLabel": 109783,
+      "alone": true,
+      "sourcePoints": 773,
+      "crossPlanPoints": 0,
+      "pointSourceId": 36875,
+      "relativeRidgeYAtLocalCenterM": 2.695982456083726,
+      "riseAlongLocalX": 0.0100884098730569,
+      "downslopeByCrossSign": [
+        0.9082260579053918,
+        1.0385572370480247
+      ],
+      "status": "separate sampled historical roof-core passed",
+      "cellSpan": [
+        -12,
+        4,
+        -8,
+        9
+      ],
+      "horizontalCells": 272,
+      "qualifiedCells": 353,
+      "qualifyingRectangles": 924,
+      "chartedAreaM2": 68.0,
+      "ridgeSpanM": 8.0,
+      "twoCrossSpansM": [
+        4.0,
+        4.5
+      ],
+      "minOwnFullSquareReserveM": 0.7098211574948912,
+      "minNeighborFullSquareSupportLineReserveM": 1.991312235649353,
+      "maxXYWitnessErrorM": 0.3680461273331523,
+      "maxContinuousNearestAdmittedXYM": 0.5448228226297892,
+      "negativePlanSourcePoints": 322,
+      "positivePlanSourcePoints": 451
+    },
+    {
+      "planLabel": 109784,
+      "alone": true,
+      "sourcePoints": 546,
+      "crossPlanPoints": 0,
+      "pointSourceId": 36875,
+      "relativeRidgeYAtLocalCenterM": 0.0,
+      "riseAlongLocalX": -0.011143026818968138,
+      "downslopeByCrossSign": [
+        0.9090044776360959,
+        0.7875702479880261
+      ],
+      "status": "HOLD no complete prospective rectangle",
+      "qualifiedCells": 248
+    }
+  ]
+}

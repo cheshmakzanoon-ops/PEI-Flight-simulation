@@ -1,0 +1,39 @@
+{
+  "scope": "Detached historical recorded-geometry display of one roof core, no placement",
+  "authorSource": "ef6edb7d7becc8ea37a28de20a1056004f61a8b48678bac21df360b54b48bebd",
+  "dist": {
+    "index.html": "dca22313cd5db02c3b41f84431f19355644eae49aa4693d37f6a66fbf92d5d33",
+    "assets/index-Du77-NT3.js": "fb0e82a288a0d4e4ef47c38cfd94e5da1a00b9e49e03ced916e14665dcdf64f1"
+  },
+  "views": [
+    {
+      "v": "oblique",
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "triangles": 8,
+      "exactRoles": [
+        "negative-cross-fall",
+        "positive-cross-fall"
+      ],
+      "unplaced": true,
+      "file": "oblique.png",
+      "sha256": "2918c56bcb2191f51e4c0c76315013038600486256ec6a33e5915e61b0914f65"
+    },
+    {
+      "v": "hinge",
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "triangles": 8,
+      "exactRoles": [
+        "negative-cross-fall",
+        "positive-cross-fall"
+      ],
+      "unplaced": true,
+      "file": "hinge.png",
+      "sha256": "8eff7044204bf91a64d54d13587a2eda734281785c69cbdea1ea8f6c88513f5c"
+    }
+  ],
+  "errors": []
+}

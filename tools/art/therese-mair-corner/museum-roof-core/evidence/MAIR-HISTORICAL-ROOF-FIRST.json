@@ -1,0 +1,135 @@
+{
+  "scope": "Predeclared historical support only; no current geometry, seat or game outputs",
+  "prelock": "0c81260d595d3bc63b3cc22e8ae75e47b459291ce8fc51fb3c3dd9bd16a9e8b3",
+  "rawSource": "9eccdbe1ab87cc26aff7be6c940dfd7ba11a343d360779ae63044c9721babbb1",
+  "modernPlanSource": "7f4a48aeb47e11719cfc2cfbe4a54e704c99ea3277f0489fa5764f5f1ceae176",
+  "old": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+  "results": {
+    "109783": {
+      "status": "historical pitched study passes fixed screen",
+      "originalPoints": 773,
+      "groupedSpatial": 414,
+      "longShortPlanEdgeApprox": [
+        13.419673539985286,
+        10.228207057549506
+      ],
+      "publicFootprintProjectedRing": 4,
+      "planeHeld": {
+        "p50": 1.136316038831767,
+        "p90": 2.0639884387528835,
+        "p99": 2.236983764526842
+      },
+      "pitch": {
+        "ridgeAxis": "long",
+        "relAxisDegrees": 164.50369394400042,
+        "cutRelativeFraction": 0.4749999999999999,
+        "modeledRidgeElevationAtCenter": 18.753718185517673,
+        "alongSlope": 0.0100884098730569,
+        "twoDownslopes": [
+          0.9082260579053918,
+          1.0385572370480247
+        ],
+        "train": {
+          "p50": 0.04529192620493738,
+          "p90": 0.12048788457755427,
+          "p99": 0.2565686712055906
+        },
+        "selectedTrainSupport": 240,
+        "heldCount": 119,
+        "heldSideCount": [
+          59,
+          60
+        ],
+        "held": {
+          "p50": 0.08630437342357311,
+          "p90": 0.15368558667053095,
+          "p99": 0.19264897757878707
+        },
+        "sideError": [
+          {
+            "p50": 0.11516259998323619,
+            "p90": 0.16781820553187643,
+            "p99": 0.21806977441895947
+          },
+          {
+            "p50": 0.04157935683498781,
+            "p90": 0.1044994300904584,
+            "p99": 0.12251641735295275
+          }
+        ],
+        "pass": true
+      },
+      "crossOwnerInteriorRoofPoints": 0,
+      "groundNearSeparateFlatOnly": {
+        "count": 286,
+        "median": 6.702
+      },
+      "pointSourceIds": {
+        "36875": 773
+      }
+    },
+    "109784": {
+      "status": "historical pitched study passes fixed screen",
+      "originalPoints": 546,
+      "groupedSpatial": 286,
+      "longShortPlanEdgeApprox": [
+        10.731485744383813,
+        9.450652299949706
+      ],
+      "publicFootprintProjectedRing": 4,
+      "planeHeld": {
+        "p50": 1.040126180140744,
+        "p90": 1.8972352989774848,
+        "p99": 2.5249833211765393
+      },
+      "pitch": {
+        "ridgeAxis": "long",
+        "relAxisDegrees": 165.2029257416773,
+        "cutRelativeFraction": 0.5499999999999999,
+        "modeledRidgeElevationAtCenter": 16.057735729433947,
+        "alongSlope": -0.011143026818968138,
+        "twoDownslopes": [
+          0.9090044776360959,
+          0.7875702479880261
+        ],
+        "train": {
+          "p50": 0.046121143496193895,
+          "p90": 0.1209467738840555,
+          "p99": 0.20274670564180627
+        },
+        "selectedTrainSupport": 165,
+        "heldCount": 82,
+        "heldSideCount": [
+          47,
+          35
+        ],
+        "held": {
+          "p50": 0.09021171862090949,
+          "p90": 0.22393206734484555,
+          "p99": 0.30196611120195466
+        },
+        "sideError": [
+          {
+            "p50": 0.057660550034118074,
+            "p90": 0.09581609917429965,
+            "p99": 0.12501722613646601
+          },
+          {
+            "p50": 0.1925966066005742,
+            "p90": 0.2642723839349842,
+            "p99": 0.3152941626229633
+          }
+        ],
+        "pass": true
+      },
+      "crossOwnerInteriorRoofPoints": 0,
+      "groundNearSeparateFlatOnly": {
+        "count": 322,
+        "median": 6.946
+      },
+      "pointSourceIds": {
+        "36875": 546
+      }
+    }
+  }
+}

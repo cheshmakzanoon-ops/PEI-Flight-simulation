@@ -66,3 +66,8 @@ python3 tools/art/therese-mair-corner/historical-roofs/mair-refit.py /path/to/sc
 
 Sources are pinned by SHA-256. If a provider returns different bytes do not
 silently change the fit inputs. The routine writes a numeric report only.
+
+The [museum-only roof core](../museum-roof-core/) turns one frozen,
+68 m² supported patch into two joined open slopes and a portable model.
+It remains unplaced. A separate neighboring core failed continuous
+point support; that does not negate the earlier fitted roof samples.

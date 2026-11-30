@@ -1,0 +1,71 @@
+{
+  "study": "museum-only detached Q715 unchanged modeled specimen",
+  "localTypedBoundsM": [
+    [
+      -6,
+      -2.038055658340454,
+      -4
+    ],
+    [
+      2,
+      2.7161593437194824,
+      4.5
+    ]
+  ],
+  "maximumFloat32YQuantizationM": 8.846972754383842e-8,
+  "parts": [
+    {
+      "role": "negative-cross-fall",
+      "axis": "X hinge / Y relative / Z cross-slope",
+      "vertices": 6,
+      "triangles": 4,
+      "segmentXLocalM": [
+        -6,
+        0,
+        2
+      ],
+      "crossRangeLocalM": [
+        -4,
+        0
+      ],
+      "splitIsTriangulationOnly": true,
+      "hasSideOrUndersideSurface": false,
+      "relativeHingeAtCenterY": 2.695982456083726,
+      "alongRisePerM": 0.0100884098730569,
+      "crossRisePerM": 0.9082260579053918,
+      "pitchMagnitudeDegrees": 42.246546866976075,
+      "acrossSlopeFallOverLocalClipM": 3.632904231621567,
+      "chartAreaM2": 32,
+      "slopeAreaM2": 43.22933934992144
+    },
+    {
+      "role": "positive-cross-fall",
+      "axis": "X hinge / Y relative / Z cross-slope",
+      "vertices": 6,
+      "triangles": 4,
+      "segmentXLocalM": [
+        -6,
+        0,
+        2
+      ],
+      "crossRangeLocalM": [
+        0,
+        4.5
+      ],
+      "splitIsTriangulationOnly": true,
+      "hasSideOrUndersideSurface": false,
+      "relativeHingeAtCenterY": 2.695982456083726,
+      "alongRisePerM": 0.0100884098730569,
+      "crossRisePerM": -1.0385572370480247,
+      "pitchMagnitudeDegrees": 46.0835622047029,
+      "acrossSlopeFallOverLocalClipM": 4.673507566716111,
+      "chartAreaM2": 36,
+      "slopeAreaM2": 51.90374718830633
+    }
+  ],
+  "pairedStudyStillHeld": true,
+  "worldAnchor": false,
+  "rawZRead": false,
+  "glbReexportByteExact": true,
+  "rendered": false
+}

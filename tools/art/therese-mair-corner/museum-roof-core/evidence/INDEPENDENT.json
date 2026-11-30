@@ -1,0 +1,63 @@
+{
+  "replayedReceipt": "c80667f80169e081511b856ea9ab9a7d2148d0bc3cb21c6c4a14d22825aa25d8",
+  "sourceArchive": "9eccdbe1ab87cc26aff7be6c940dfd7ba11a343d360779ae63044c9721babbb1",
+  "sourceCode": "e039bffd021aacc1a26cf904d43559b0bacd6b1047ffe8c27a37976156537375",
+  "copc": {
+    "version": "1.4",
+    "xyzScale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "mentionsCGVD2013": false,
+    "mentionsVertical": false,
+    "epsg2961": true
+  },
+  "status": "Historical fit reproduces on exactly same source. Folds split labeled sub-bin medians, not independent pulses/surveys: some raw subbins straddle 0.95m assignment. Observed exact distinct support quantified without changing the frozen fold, no validation of site ground/building physics/current registry.",
+  "cases": [
+    {
+      "footprintLabel": 109783,
+      "points": 773,
+      "roundHalfMGridTrainMedians": 240,
+      "roundHalfMGridHeldMedians": 119,
+      "distinct95cmTrainCells": 80,
+      "distinct95cmHeldCells": 36,
+      "distinct95cmHeldCellPerSideCountingAnyMedians": [
+        19,
+        18
+      ],
+      "trainMediansFromSomeRawHeldFoldRows": 2,
+      "heldMediansFromSomeRawTrainFoldRows": 28,
+      "trainMediansWithin160mmOfAtLeastOneActualNonemptyClosedHeldGridCell": 3,
+      "singlePlaneSameHeldP90": 2.063988438752885,
+      "ridgeTwoPlaneSameHeldP90": 0.15368558667053875,
+      "relativeGridRidgeAxisDegrees": 164.50369394400042,
+      "sourceIds": {
+        "36875": 773
+      },
+      "currentCrossPlanSampleOverlap": 0
+    },
+    {
+      "footprintLabel": 109784,
+      "points": 546,
+      "roundHalfMGridTrainMedians": 165,
+      "roundHalfMGridHeldMedians": 82,
+      "distinct95cmTrainCells": 60,
+      "distinct95cmHeldCells": 26,
+      "distinct95cmHeldCellPerSideCountingAnyMedians": [
+        14,
+        13
+      ],
+      "trainMediansFromSomeRawHeldFoldRows": 1,
+      "heldMediansFromSomeRawTrainFoldRows": 20,
+      "trainMediansWithin160mmOfAtLeastOneActualNonemptyClosedHeldGridCell": 2,
+      "singlePlaneSameHeldP90": 1.8972352989774972,
+      "ridgeTwoPlaneSameHeldP90": 0.22393206734485763,
+      "relativeGridRidgeAxisDegrees": 165.2029257416773,
+      "sourceIds": {
+        "36875": 546
+      },
+      "currentCrossPlanSampleOverlap": 0
+    }
+  ]
+}
