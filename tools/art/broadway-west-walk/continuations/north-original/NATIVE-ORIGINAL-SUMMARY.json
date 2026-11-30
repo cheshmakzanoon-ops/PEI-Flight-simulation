@@ -1,0 +1,643 @@
+{
+  "scope": "Original north virtual Scenery only; no candidate raster, visibility proof, current street survey or product change.",
+  "rawReceiptSHA256": "c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832",
+  "source": "f01a24d3cbff203212587776ecc9b7f03259d2410fdcc96725e7d3724bdb22ee",
+  "build": "25740fb230fcef7926d138f10666840a69244fddc8d144328760b3d5e569819a",
+  "lock": "b3ea52303162192bdcc821203788f4487a7604fe51bb5ca88fed8cddf35ffe50",
+  "transport": {
+    "world/terrain.json": [
+      {
+        "status": 200,
+        "bytes": 2177,
+        "sha256": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98"
+      }
+    ],
+    "world/height.bin.gz": [
+      {
+        "status": 200,
+        "bytes": 1387075,
+        "sha256": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4"
+      }
+    ],
+    "world/cover.json": [
+      {
+        "status": 200,
+        "bytes": 1733,
+        "sha256": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab"
+      },
+      {
+        "status": 200,
+        "bytes": 1733,
+        "sha256": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab"
+      }
+    ],
+    "world/cover.bin.gz": [
+      {
+        "status": 200,
+        "bytes": 965943,
+        "sha256": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+      }
+    ],
+    "world/roads.json": [
+      {
+        "status": 200,
+        "bytes": 783,
+        "sha256": "e41b1c3b361d3ebd29a296a90e401de8e6574b7f479475d4d0e2a1ced782d388"
+      }
+    ],
+    "world/roads.bin.gz": [
+      {
+        "status": 200,
+        "bytes": 364088,
+        "sha256": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0"
+      }
+    ],
+    "world/buildings/index.json": [
+      {
+        "status": 200,
+        "bytes": 56569,
+        "sha256": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+      },
+      {
+        "status": 200,
+        "bytes": 56569,
+        "sha256": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0"
+      }
+    ],
+    "world/color.webp": [
+      {
+        "status": 200,
+        "bytes": 599872,
+        "sha256": "a1ad586e9d166bc5fcd2935942642bdbf493b26436ce6f7047536a655615f89a"
+      },
+      {
+        "status": 200,
+        "bytes": 599872,
+        "sha256": "a1ad586e9d166bc5fcd2935942642bdbf493b26436ce6f7047536a655615f89a"
+      }
+    ],
+    "art/canopy.webp": [
+      {
+        "status": 200,
+        "bytes": 142788,
+        "sha256": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a"
+      }
+    ],
+    "aeb:q032122": {
+      "status": 206,
+      "range": "bytes 1025140-1047065/3844984",
+      "bytes": 21926,
+      "sha256": "f85f4770827eb4dafbef690ce3b4bb6d47d59418676a09d6188f45bd4d187daa",
+      "observations": 1
+    },
+    "otherObserved": {
+      "world/buildings/tiles.pack": [
+        {
+          "status": 206,
+          "length": "21926",
+          "contentRange": "bytes 1025140-1047065/3844984"
+        },
+        {
+          "status": 206,
+          "length": "15498",
+          "contentRange": "bytes 1047066-1062563/3844984"
+        },
+        {
+          "status": 206,
+          "length": "16480",
+          "contentRange": "bytes 1088586-1105065/3844984"
+        },
+        {
+          "status": 206,
+          "length": "6201",
+          "contentRange": "bytes 1013737-1019937/3844984"
+        },
+        {
+          "status": 206,
+          "length": "5202",
+          "contentRange": "bytes 1019938-1025139/3844984"
+        },
+        {
+          "status": 206,
+          "length": "25950",
+          "contentRange": "bytes 970858-996807/3844984"
+        },
+        {
+          "status": 206,
+          "length": "15510",
+          "contentRange": "bytes 1073076-1088585/3844984"
+        },
+        {
+          "status": 206,
+          "length": "7279",
+          "contentRange": "bytes 996808-1004086/3844984"
+        },
+        {
+          "status": 206,
+          "length": "20625",
+          "contentRange": "bytes 1105066-1125690/3844984"
+        },
+        {
+          "status": 206,
+          "length": "10512",
+          "contentRange": "bytes 1062564-1073075/3844984"
+        },
+        {
+          "status": 206,
+          "length": "9650",
+          "contentRange": "bytes 1004087-1013736/3844984"
+        },
+        {
+          "status": 206,
+          "length": "6019",
+          "contentRange": "bytes 889946-895964/3844984"
+        },
+        {
+          "status": 206,
+          "length": "9133",
+          "contentRange": "bytes 1125691-1134823/3844984"
+        }
+      ],
+      "world/coastal/v1/east-point.i16.gz": [
+        {
+          "status": 200,
+          "length": "15562",
+          "contentRange": null
+        }
+      ],
+      "world/coastal/v1/west-point.i16.gz": [
+        {
+          "status": 200,
+          "length": "11598",
+          "contentRange": null
+        }
+      ],
+      "world/coastal/v2/east-point-cliff.i16.gz": [
+        {
+          "status": 200,
+          "length": "15810",
+          "contentRange": null
+        }
+      ],
+      "world/coastal/v3/east-point-bench.r8.gz": [
+        {
+          "status": 200,
+          "length": "1414",
+          "contentRange": null
+        }
+      ],
+      "world/detail/index.json": [
+        {
+          "status": 200,
+          "length": "41987",
+          "contentRange": null
+        },
+        {
+          "status": 200,
+          "length": "41987",
+          "contentRange": null
+        }
+      ],
+      "world/detail/sentinel-00.pack": [
+        {
+          "status": 206,
+          "length": "41200",
+          "contentRange": "bytes 1246974-1288173/1498414"
+        },
+        {
+          "status": 206,
+          "length": "25284",
+          "contentRange": "bytes 1221690-1246973/1498414"
+        },
+        {
+          "status": 206,
+          "length": "40436",
+          "contentRange": "bytes 1288174-1328609/1498414"
+        },
+        {
+          "status": 206,
+          "length": "30852",
+          "contentRange": "bytes 1058082-1088933/1498414"
+        },
+        {
+          "status": 206,
+          "length": "16188",
+          "contentRange": "bytes 1041894-1058081/1498414"
+        },
+        {
+          "status": 206,
+          "length": "16806",
+          "contentRange": "bytes 1088934-1105739/1498414"
+        },
+        {
+          "status": 206,
+          "length": "9712",
+          "contentRange": "bytes 1211978-1221689/1498414"
+        },
+        {
+          "status": 206,
+          "length": "22914",
+          "contentRange": "bytes 1328610-1351523/1498414"
+        }
+      ],
+      "world/detail/sentinel-01.pack": [
+        {
+          "status": 206,
+          "length": "43198",
+          "contentRange": "bytes 135934-179131/1491896"
+        },
+        {
+          "status": 206,
+          "length": "40364",
+          "contentRange": "bytes 653790-694153/1491896"
+        },
+        {
+          "status": 206,
+          "length": "37468",
+          "contentRange": "bytes 730404-767871/1491896"
+        },
+        {
+          "status": 206,
+          "length": "45962",
+          "contentRange": "bytes 1405012-1450973/1491896"
+        },
+        {
+          "status": 206,
+          "length": "29892",
+          "contentRange": "bytes 32736-62627/1491896"
+        },
+        {
+          "status": 206,
+          "length": "45770",
+          "contentRange": "bytes 90164-135933/1491896"
+        },
+        {
+          "status": 206,
+          "length": "36250",
+          "contentRange": "bytes 694154-730403/1491896"
+        },
+        {
+          "status": 206,
+          "length": "27536",
+          "contentRange": "bytes 62628-90163/1491896"
+        },
+        {
+          "status": 206,
+          "length": "43146",
+          "contentRange": "bytes 179132-222277/1491896"
+        },
+        {
+          "status": 206,
+          "length": "39596",
+          "contentRange": "bytes 1365416-1405011/1491896"
+        },
+        {
+          "status": 206,
+          "length": "40922",
+          "contentRange": "bytes 1450974-1491895/1491896"
+        },
+        {
+          "status": 206,
+          "length": "31804",
+          "contentRange": "bytes 621986-653789/1491896"
+        },
+        {
+          "status": 206,
+          "length": "32848",
+          "contentRange": "bytes 767872-800719/1491896"
+        }
+      ],
+      "world/greenwich/v0/bowley-2020-water.r8.gz": [
+        {
+          "status": 200,
+          "length": "49467",
+          "contentRange": null
+        }
+      ],
+      "world/ground/odbl/v1/parking-surfaces.bin.gz": [
+        {
+          "status": 200,
+          "length": "200124",
+          "contentRange": null
+        }
+      ],
+      "world/harbour/odbl/v1/quartermaster-coast.rg.gz": [
+        {
+          "status": 200,
+          "length": "24853",
+          "contentRange": null
+        }
+      ],
+      "world/harbour/odbl/v1/quartermaster-docks.json.gz": [
+        {
+          "status": 200,
+          "length": "4265",
+          "contentRange": null
+        }
+      ],
+      "world/mainland/color.webp": [
+        {
+          "status": 200,
+          "length": "90456",
+          "contentRange": null
+        }
+      ],
+      "world/mainland/context.json": [
+        {
+          "status": 200,
+          "length": "8653",
+          "contentRange": null
+        }
+      ],
+      "world/mainland/height.bin.gz": [
+        {
+          "status": 200,
+          "length": "356340",
+          "contentRange": null
+        }
+      ],
+      "world/maritime-sky.webp": [
+        {
+          "status": 200,
+          "length": "214798",
+          "contentRange": null
+        }
+      ],
+      "world/pedestrian/odbl/v1/sidewalks.bin.gz": [
+        {
+          "status": 200,
+          "length": "53470",
+          "contentRange": null
+        }
+      ],
+      "world/trails/odbl/v1/confederation-main.bin.gz": [
+        {
+          "status": 200,
+          "length": "25034",
+          "contentRange": null
+        }
+      ],
+      "world/water/v1/south-lake.r8.gz": [
+        {
+          "status": 200,
+          "length": "9229",
+          "contentRange": null
+        }
+      ],
+      "world/woodland/hedgerows-v1/hedge-01.pack": [
+        {
+          "status": 206,
+          "length": "21614",
+          "contentRange": "bytes 177221-198834/532044"
+        },
+        {
+          "status": 206,
+          "length": "21614",
+          "contentRange": "bytes 177221-198834/532044"
+        },
+        {
+          "status": 206,
+          "length": "21911",
+          "contentRange": "bytes 488825-510735/532044"
+        },
+        {
+          "status": 206,
+          "length": "9376",
+          "contentRange": "bytes 167845-177220/532044"
+        },
+        {
+          "status": 206,
+          "length": "25795",
+          "contentRange": "bytes 33000-58794/532044"
+        },
+        {
+          "status": 206,
+          "length": "31129",
+          "contentRange": "bytes 198835-229963/532044"
+        }
+      ],
+      "world/woodland/hedgerows-v1/index.json": [
+        {
+          "status": 200,
+          "length": "33000",
+          "contentRange": null
+        }
+      ],
+      "world/woodland/stream-v1/heights-02.pack": [
+        {
+          "status": 206,
+          "length": "15612",
+          "contentRange": "bytes 365494-381105/540091"
+        },
+        {
+          "status": 206,
+          "length": "8313",
+          "contentRange": "bytes 357181-365493/540091"
+        },
+        {
+          "status": 206,
+          "length": "17086",
+          "contentRange": "bytes 381106-398191/540091"
+        },
+        {
+          "status": 206,
+          "length": "9475",
+          "contentRange": "bytes 233298-242772/540091"
+        },
+        {
+          "status": 206,
+          "length": "2040",
+          "contentRange": "bytes 231258-233297/540091"
+        },
+        {
+          "status": 206,
+          "length": "7020",
+          "contentRange": "bytes 242773-249792/540091"
+        },
+        {
+          "status": 206,
+          "length": "4608",
+          "contentRange": "bytes 352573-357180/540091"
+        }
+      ],
+      "world/woodland/stream-v1/heights-03.pack": [
+        {
+          "status": 206,
+          "length": "14177",
+          "contentRange": "bytes 92791-106967/530952"
+        },
+        {
+          "status": 206,
+          "length": "7853",
+          "contentRange": "bytes 84938-92790/530952"
+        },
+        {
+          "status": 206,
+          "length": "14603",
+          "contentRange": "bytes 106968-121570/530952"
+        },
+        {
+          "status": 206,
+          "length": "6067",
+          "contentRange": "bytes 78871-84937/530952"
+        },
+        {
+          "status": 206,
+          "length": "26466",
+          "contentRange": "bytes 121571-148036/530952"
+        }
+      ],
+      "world/woodland/stream-v1/heights-04.pack": [
+        {
+          "status": 206,
+          "length": "10524",
+          "contentRange": "bytes 162878-173401/520308"
+        },
+        {
+          "status": 206,
+          "length": "9832",
+          "contentRange": "bytes 153046-162877/520308"
+        },
+        {
+          "status": 206,
+          "length": "12809",
+          "contentRange": "bytes 173402-186210/520308"
+        },
+        {
+          "status": 206,
+          "length": "7623",
+          "contentRange": "bytes 145423-153045/520308"
+        }
+      ],
+      "world/woodland/stream-v1/heights-05.pack": [
+        {
+          "status": 206,
+          "length": "13996",
+          "contentRange": "bytes 297034-311029/538413"
+        },
+        {
+          "status": 206,
+          "length": "14985",
+          "contentRange": "bytes 282049-297033/538413"
+        },
+        {
+          "status": 206,
+          "length": "15324",
+          "contentRange": "bytes 311030-326353/538413"
+        }
+      ],
+      "world/woodland/stream-v1/index.json": [
+        {
+          "status": 200,
+          "length": "41620",
+          "contentRange": null
+        }
+      ],
+      "world/woodland/v1/efi-dominant-heights.r8.gz": [
+        {
+          "status": 200,
+          "length": "2098",
+          "contentRange": null
+        }
+      ]
+    }
+  },
+  "flightFrames": [
+    {
+      "windowM": 190,
+      "actualM": 193.13629924414712,
+      "aglM": 62.62569713909489,
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 30
+      },
+      "nativeDrawTraceCount": 178,
+      "groundSeam": "112:56,56,56,56",
+      "stockOriginalPNG": "a0f4df59caa31610bc53484fb8622040f663e60ae911c17733a7546ee2211e93"
+    },
+    {
+      "windowM": 235,
+      "actualM": 237.33165282632058,
+      "aglM": 63.21213563500486,
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 30
+      },
+      "nativeDrawTraceCount": 178,
+      "groundSeam": "112:56,56,56,56",
+      "stockOriginalPNG": "606c9265a00596827bdc7d5905f5159447d947fc0e7f357c5249231feae99245"
+    },
+    {
+      "windowM": 330,
+      "actualM": 334.24290941015045,
+      "aglM": 63.29653926670591,
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 30
+      },
+      "nativeDrawTraceCount": 178,
+      "groundSeam": "112:56,56,56,56",
+      "stockOriginalPNG": "0615462e4a13a34606965e565e9d0c488c7c141cddea589c663893bfe426385b"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "scope": "exact first original north raw + independent no-pad geometric aperture only",
+  "qualifiedFutureSiteGeometry": true,
+  "oldKnowsCurrentAsBuiltOrOptical": false,
+  "noCandidate": true,
+  "allFullGeometryZeroAtExit": true,
+  "cuts": {
+    "190": {
+      "scenarioDistance": 193.13629924414712,
+      "allFullRibbonsOutside": false,
+      "projection": [
+        {
+          "run": 1,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 2,
+          "continuousTriangleAreaBeforeOcclusionPX2": 2465.0447758299706,
+          "capTrianglesClipped": 8,
+          "entireRunTrianglesAtLeastTouchingFrustum": 26,
+          "unoccludedPossibleClosedPixels": 2720,
+          "sameTriangleFullyClosedPixels": 1895,
+          "maskSHA256": "6a7833026e68125d347713e12f6edb0f5d74375b9390573c72c9534083dddceb",
+          "entireRunOutside": false,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 3,
+          "continuousTriangleAreaBeforeOcclusionPX2": 2079.514939491288,
+          "capTrianglesClipped": 6,
+          "entireRunTrianglesAtLeastTouchingFrustum": 22,
+          "unoccludedPossibleClosedPixels": 2399,
+          "sameTriangleFullyClosedPixels": 1490,
+          "maskSHA256": "d670e34385d2a0d5068e49cc03f82a44933db310362d8c12c8342c1511e286d4",
+          "entireRunOutside": false,
+          "onlyHypotheticalGeometry": true
+        }
+      ],
+      "continuousVirtualOldSeat": {
+        "untouchedOldFloorSourceIdentity": "10-12",
+        "freshFloorPSha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+        "actualNearRoadDraws": 1,
+        "actualOldVBOAndEBO": true,
+        "traces": [
+          {
+            "kernel": "f64-scene",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.4187549136841,
+                "largestCellCoverageErrorM2": 2.2737367544323206e-13,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08199858891037587,
+                  0.08200210850590456
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.01580899094597,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08199838608021537,
+                  0.08200187173758196
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.96791412425227,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199841569223308,
+                  0.08200095211900527
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          },
+          {
+            "kernel": "float32-world-vs-float32-world",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.43463706970215,
+                "largestCellCoverageErrorM2": 5.684341886080802e-14,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08197093111602974,
+                  0.08203583858414287
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.1387014389038,
+                "largestCellCoverageErrorM2": 9.094947017729282e-13,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08193785659638934,
+                  0.08212440263408856
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.91855812072754,
+                "largestCellCoverageErrorM2": 0.0,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199085261068945,
+                  0.08210394344838035
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          }
+        ]
+      },
+      "oldDrawOnly": true,
+      "unresolvedWhetherVisibleUnderTreesOrAircraft": true
+    },
+    "235": {
+      "scenarioDistance": 237.33165282632058,
+      "allFullRibbonsOutside": false,
+      "projection": [
+        {
+          "run": 1,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 2,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 3,
+          "continuousTriangleAreaBeforeOcclusionPX2": 4078.5574311489763,
+          "capTrianglesClipped": 6,
+          "entireRunTrianglesAtLeastTouchingFrustum": 20,
+          "unoccludedPossibleClosedPixels": 4571,
+          "sameTriangleFullyClosedPixels": 3175,
+          "maskSHA256": "e94291726882c96c589f4e64461346ff10a232a09ac5be023b316e6fb4311639",
+          "entireRunOutside": false,
+          "onlyHypotheticalGeometry": true
+        }
+      ],
+      "continuousVirtualOldSeat": {
+        "untouchedOldFloorSourceIdentity": "10-12",
+        "freshFloorPSha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+        "actualNearRoadDraws": 1,
+        "actualOldVBOAndEBO": true,
+        "traces": [
+          {
+            "kernel": "f64-scene",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.4187549136841,
+                "largestCellCoverageErrorM2": 2.2737367544323206e-13,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08199858891037587,
+                  0.08200210850590456
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.01580899094597,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08199838608021537,
+                  0.08200187173758196
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.96791412425227,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199841569223308,
+                  0.08200095211900527
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          },
+          {
+            "kernel": "float32-world-vs-float32-world",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.43463706970215,
+                "largestCellCoverageErrorM2": 5.684341886080802e-14,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08197093111602974,
+                  0.08203583858414287
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.1387014389038,
+                "largestCellCoverageErrorM2": 9.094947017729282e-13,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08193785659638934,
+                  0.08212440263408856
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.91855812072754,
+                "largestCellCoverageErrorM2": 0.0,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199085261068945,
+                  0.08210394344838035
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          }
+        ]
+      },
+      "oldDrawOnly": true,
+      "unresolvedWhetherVisibleUnderTreesOrAircraft": true
+    },
+    "330": {
+      "scenarioDistance": 334.24290941015045,
+      "allFullRibbonsOutside": true,
+      "projection": [
+        {
+          "run": 1,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 2,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        },
+        {
+          "run": 3,
+          "continuousTriangleAreaBeforeOcclusionPX2": 0.0,
+          "capTrianglesClipped": 0,
+          "entireRunTrianglesAtLeastTouchingFrustum": 0,
+          "unoccludedPossibleClosedPixels": 0,
+          "sameTriangleFullyClosedPixels": 0,
+          "maskSHA256": "a5537c0179e492598f8f0fba38f77f3fd0ab561f82811457e624e2d15e2a6ec5",
+          "entireRunOutside": true,
+          "onlyHypotheticalGeometry": true
+        }
+      ],
+      "continuousVirtualOldSeat": {
+        "untouchedOldFloorSourceIdentity": "10-12",
+        "freshFloorPSha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+        "actualNearRoadDraws": 1,
+        "actualOldVBOAndEBO": true,
+        "traces": [
+          {
+            "kernel": "f64-scene",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.4187549136841,
+                "largestCellCoverageErrorM2": 2.2737367544323206e-13,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08199858891037587,
+                  0.08200210850590456
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.01580899094597,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08199838608021537,
+                  0.08200187173758196
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.96791412425227,
+                "largestCellCoverageErrorM2": 1.8189894035458565e-12,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199841569223308,
+                  0.08200095211900527
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          },
+          {
+            "kernel": "float32-world-vs-float32-world",
+            "underlyingPhysicalFaceCount": 18,
+            "runs": [
+              {
+                "run": 1,
+                "capTriangles": 10,
+                "capAreaM2": 123.43463706970215,
+                "largestCellCoverageErrorM2": 5.684341886080802e-14,
+                "receiverFaceCount": 5,
+                "signedVirtualGapM": [
+                  0.08197093111602974,
+                  0.08203583858414287
+                ]
+              },
+              {
+                "run": 2,
+                "capTriangles": 24,
+                "capAreaM2": 249.1387014389038,
+                "largestCellCoverageErrorM2": 9.094947017729282e-13,
+                "receiverFaceCount": 12,
+                "signedVirtualGapM": [
+                  0.08193785659638934,
+                  0.08212440263408856
+                ]
+              },
+              {
+                "run": 3,
+                "capTriangles": 6,
+                "capAreaM2": 92.91855812072754,
+                "largestCellCoverageErrorM2": 0.0,
+                "receiverFaceCount": 3,
+                "signedVirtualGapM": [
+                  0.08199085261068945,
+                  0.08210394344838035
+                ]
+              }
+            ],
+            "notVisualAuthority": true,
+            "maxVirtualClearanceErrorM": 0.00025
+          }
+        ]
+      },
+      "oldDrawOnly": true,
+      "unresolvedWhetherVisibleUnderTreesOrAircraft": true
+    }
+  }
+}
