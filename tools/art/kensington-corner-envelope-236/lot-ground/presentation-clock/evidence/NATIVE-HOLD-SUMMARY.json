@@ -1,0 +1,58 @@
+{
+  "source": "14ec69dd746acf683611874f1f91bd975d1fe0ac844b2d372a04dfe73ce47c92",
+  "build": "b7b4d40d5ded71696fc101176f6bf99110ef48a57ba6e81efccd4b6a87acf636",
+  "assets": "e4658f2ded4b1b14ec52495a2379c37b09d873b08742a890eb211a942b92d0e7",
+  "observer": "733fd004ac15734a0ed93602517566c378c63be567871be93d8637fbe69ac654",
+  "browser": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "raster": "1200x760",
+  "complete": false,
+  "grantSHA256": "965becc5622474438a414c8061132ecc79d2b2427508104e6bf67079e79d9ff9",
+  "failedRequests": [],
+  "frames": {
+    "original": {
+      "file": "original.rgba.gz",
+      "sha256": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff"
+    },
+    "gain-zero": {
+      "file": "gain-zero.rgba.gz",
+      "sha256": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff"
+    },
+    "restore": {
+      "file": "restore.rgba.gz",
+      "sha256": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff"
+    },
+    "active-original": {
+      "file": "active-original.rgba.gz",
+      "sha256": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff"
+    },
+    "active-restore": {
+      "file": "active-restore.rgba.gz",
+      "sha256": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff"
+    }
+  },
+  "originalReceiptSHA256": "59bb39f0c1b6f98fa2190d83a6975f43291e26f8cf2348b3c12c221608d1ea22",
+  "mode": "hold",
+  "cause": "Error: old scene differs from the current neutral seal",
+  "everPositive": false,
+  "independentlyConcernedUniform": "detailClock",
+  "clockByPhase": {
+    "dispatch-old": [
+      2.0501999855041504
+    ],
+    "original": [
+      6.98330020904541
+    ],
+    "gain-zero": [
+      6.98330020904541
+    ],
+    "restore": [
+      6.98330020904541
+    ],
+    "active-original": [
+      39.83319854736328
+    ],
+    "active-restore": [
+      39.83319854736328
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "receipt": "59bb39f0c1b6f98fa2190d83a6975f43291e26f8cf2348b3c12c221608d1ea22",
+  "neutral": "eb9864f30d377f75b0338cbae766e33134e1a6f240994edbbf7d97db46e050b8",
+  "scope": "Technical HOLD, archived consumed context; no effect submitted and no eligibility from result.",
+  "exactFiveOpaqueRGBA": "b93e002efbc359cbfa37a1375cb2e601246adb29caf2c55b2bd5d5cacbd517ff",
+  "exactConservedOldQueueLength": 181,
+  "soleArchivedFirstOldVsCurrentOldChangedScalar": "detailClock",
+  "clockNativeF32": [
+    6.98330020904541,
+    39.83319854736328
+  ],
+  "detailReadyAndEightNeighbors": [
+    1.5500999689102173,
+    0.7001000046730042,
+    0.7001000046730042,
+    1.5500999689102173,
+    1.5500999689102173,
+    1.8667999505996704,
+    1.8667999505996704,
+    0.7333999872207642,
+    1.8667999505996704
+  ],
+  "latestF32CompletionDeadline": 2.246799945831299,
+  "minimumSaturationMargin": 4.736500263214111,
+  "selectedExactStockLinkTerminal01Coefficients": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "semanticQualification": "Only at the authenticated selected receiver, both times are past all actual ready+0.38 transition ends. Linked shader sole clock use is arrival() and produces exactly nine 1s at both clocks. This is explanatory given exact whole-frame raw equality, not broader timing/peer equivalence or an exception to locked comparisons. Raw uniform mismatch is still a correct pre-submit veto.",
+  "positiveNativeSubmissions": 0,
+  "authorQualityObserved": false
+}
