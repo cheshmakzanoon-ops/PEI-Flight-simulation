@@ -191,10 +191,11 @@ function makeRenderer(){
  return renderer;
 }
 import {envelopeRoute as ORDINARY_V2_SITE,observeEnvelopeOption} from './ordinary-flight/product-option.ts';
+import {pickGeorgetownPreviewViewport} from './ordinary-flight/preview-viewport.ts';
 async function run(){
  const productProfile=observeEnvelopeOption(location.search);
- const intendedView=innerWidth===1200&&innerHeight===760&&devicePixelRatio===1;
- const enabledModules=productProfile.chosen&&intendedView?await Promise.all([
+ const ordinaryViewport=pickGeorgetownPreviewViewport(innerWidth,innerHeight,devicePixelRatio);
+ const enabledModules=productProfile.chosen&&ordinaryViewport?await Promise.all([
   import('./ordinary-flight/owner.ts'),import('./ordinary-flight/product-seat.ts')
  ]).catch(()=>undefined):undefined;
  const ordinaryGrant=!!enabledModules;
@@ -1690,7 +1691,7 @@ async function run(){
  };
  const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
  let envelopeInputNeutral=true;
- const envelopeStudy=enabledModules?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,()=>buildings?.qaOrdinaryOwner(),()=>{
+ const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
   const peers=buildings?.stDavidsActive===true&&buildings.georgetownSchoolWallsActive===true&&
    buildings.georgetownSchoolWallStage==='linked'&&!!mainland&&!world.buildingShadows&&terrainSha===CANOPY_FENCE.pins.terrain&&

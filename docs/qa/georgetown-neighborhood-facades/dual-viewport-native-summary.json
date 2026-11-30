@@ -1,0 +1,200 @@
+{
+  "scope": "Unmodified optional Georgetown art on two exact startup desktop sizes. Genuine ordinary Begin at the second size stays original. Local regular copied-public Vite build, Chromium software WebGL 2 only.",
+  "regularReceiptSHA256": "c8bbe82d8ea6bccdf3fcfcbf45c62ab62d8ce63d5eee92b94e22e8d85ba9db9b",
+  "regularNativeManifest": {
+    "REGULAR-DIST.sha256": "d4412734a634c450c4230f4f092c37d9df2852e75f1dc8fe36ea0dddb91ac669",
+    "REGULAR-PROBE.sha256": "48f44cb4fc9ae6a979f79b0def607414b8c529fdd5d8e67b0e16edbd11ae9e71"
+  },
+  "independentNormalNativeReplaySHA256": "06b1526ec484d96aa5b47b6911d251fc9ab3f56f2f5d6944a5f117d82e739bfd",
+  "priorDetachedReceiptSHA256": "974c087cf3e067e877a2c31192cf932733d8d39cb199c2ef8e21bc4b3defd58a",
+  "reports": [
+    {
+      "viewport": [
+        1200,
+        760
+      ],
+      "dpr": 1,
+      "trustedDedicatedStartReady": true,
+      "sourceHTTP": {
+        "status": 206,
+        "bytes": 24504,
+        "sha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849"
+      },
+      "active": {
+        "noDiagnostics": true,
+        "rows": {
+          "look1": 26,
+          "old": 21,
+          "warm": 1
+        },
+        "epochKey": "flight/1200/760/0/2/Chase V",
+        "sourcePosition": null,
+        "stockEpoch": null
+      },
+      "transitions": {
+        "Cockpit": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 23,
+            "warm": 1
+          },
+          "epochKey": "flight/1200/760/0/3/Cockpit V",
+          "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "stockEpoch": {
+            "key": "flight/1200/760/0/3/Cockpit V",
+            "firstOld": 22,
+            "gainAtFirstOld": 27,
+            "nativeTime": 53178.19999998808,
+            "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+          }
+        },
+        "Wide chase": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 23,
+            "warm": 1
+          },
+          "epochKey": "flight/1200/760/0/4/Wide chase V",
+          "sourcePosition": null,
+          "stockEpoch": null
+        },
+        "Chase": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 25,
+            "warm": 1
+          },
+          "epochKey": "flight/1200/760/0/5/Chase V",
+          "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "stockEpoch": {
+            "key": "flight/1200/760/0/5/Chase V",
+            "firstOld": 24,
+            "gainAtFirstOld": 27,
+            "nativeTime": 54800.39999999106,
+            "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+          }
+        },
+        "final": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 33,
+            "warm": 1
+          },
+          "epochKey": "flight/1200/760/0/5/Chase V",
+          "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "stockEpoch": {
+            "key": "flight/1200/760/0/5/Chase V",
+            "firstOld": 24,
+            "gainAtFirstOld": 27,
+            "nativeTime": 54800.39999999106,
+            "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+          }
+        }
+      }
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "trustedDedicatedStartReady": true,
+      "sourceHTTP": {
+        "status": 206,
+        "bytes": 24504,
+        "sha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849"
+      },
+      "active": {
+        "noDiagnostics": true,
+        "rows": {
+          "look1": 26,
+          "old": 24,
+          "warm": 1
+        },
+        "epochKey": "flight/1280/720/0/2/Chase V",
+        "sourcePosition": null,
+        "stockEpoch": null
+      },
+      "transitions": {
+        "size_1200": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 32,
+            "warm": 1
+          },
+          "epochKey": "flight/1200/760/1/2/Chase V",
+          "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "stockEpoch": {
+            "key": "flight/1200/760/1/2/Chase V",
+            "firstOld": 25,
+            "gainAtFirstOld": 27,
+            "nativeTime": 53415,
+            "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+          }
+        },
+        "size_1280": {
+          "noDiagnostics": true,
+          "rows": {
+            "look1": 27,
+            "old": 40,
+            "warm": 1
+          },
+          "epochKey": "flight/1280/720/2/2/Chase V",
+          "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+          "stockEpoch": {
+            "key": "flight/1280/720/2/2/Chase V",
+            "firstOld": 33,
+            "gainAtFirstOld": 27,
+            "nativeTime": 63422.60000000894,
+            "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+          }
+        }
+      }
+    }
+  ],
+  "ready1280OrdinaryBegin": {
+    "before": {
+      "noDiagnostics": true,
+      "rows": {
+        "look1": 0,
+        "old": 23,
+        "warm": 1
+      },
+      "epochKey": "dispatch/1280/720/0/2/Chase V",
+      "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+      "stockEpoch": {
+        "key": "dispatch/1280/720/0/2/Chase V",
+        "firstOld": 1,
+        "gainAtFirstOld": 0,
+        "nativeTime": 23049.5,
+        "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+      }
+    },
+    "after": {
+      "noDiagnostics": true,
+      "rows": {
+        "look1": 0,
+        "old": 33,
+        "warm": 1
+      },
+      "epochKey": "flight/1280/720/0/2/Chase V",
+      "sourcePosition": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+      "stockEpoch": {
+        "key": "flight/1280/720/0/2/Chase V",
+        "firstOld": 24,
+        "gainAtFirstOld": 0,
+        "nativeTime": 33216.79999999702,
+        "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6"
+      }
+    },
+    "verifiedDistinctNativeOrdinaryClick": true,
+    "requestedPreviewButton": false,
+    "gainDrawsAfterStart": 0
+  },
+  "notes": "No hosted deployment, device certification, performance or additional art."
+}

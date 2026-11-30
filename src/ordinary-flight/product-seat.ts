@@ -6,6 +6,7 @@ import {forkVariants,originalChurchIndex,ownedAlternate,type ReadyOwner} from '.
 import {supportsOpaqueCoverage} from '../render/opaque-coverage-alpha.ts';
 import {boundNativeMatrices} from './matrix-words.ts';
 import {canProvePreviewWarm,isBoundPreviewDispatch,mayAcceptPreviewStart,type GeorgetownIdle as Actual} from './dispatch-ready.ts';
+import {GEORGETOWN_PREVIEW_VIEWPORTS,type GeorgetownPreviewViewport} from './preview-viewport.ts';
 type Install={
  q:ReadyOwner; stock:BufferGeometry; alt:BufferGeometry; original:ShaderMaterial; coat:ShaderMaterial; gain:{value:number};
  stable:()=>boolean; reset:()=>void; stockNative?:{program:WebGLProgram;vao:WebGLVertexArrayObject;ebo:WebGLBuffer;position:WebGLBuffer};
@@ -13,7 +14,9 @@ type Install={
 };
 const exact=(q:Mesh,g:BufferGeometry,m:ShaderMaterial,s:Scene)=>
   q.geometry===g&&q.material===m&&q.parent===s&&q.visible&&q.onBeforeRender===Object3D.prototype.onBeforeRender&&q.onAfterRender===Object3D.prototype.onAfterRender;
-export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:PerspectiveCamera,owner:()=>ReadyOwner|undefined,frame:()=>Actual){
+export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:PerspectiveCamera,viewport:GeorgetownPreviewViewport,owner:()=>ReadyOwner|undefined,frame:()=>Actual){
+ if(!GEORGETOWN_PREVIEW_VIEWPORTS.includes(viewport))return;
+ const {width:W,height:H,dpr:D}=viewport;
  const g=r.getContext();
  if(!(g instanceof WebGL2RenderingContext))return;
  const gl=g;
@@ -23,9 +26,9 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
   const b=r.domElement.getBoundingClientRect(),a=gl.getContextAttributes(),v=gl.getParameter(gl.VIEWPORT);
   return REVISION==='187'&&r.getRenderTarget()===null&&!r.xr.isPresenting&&!s.overrideMaterial&&!gl.isContextLost()&&
    r.capabilities.logarithmicDepthBuffer&&!c.reversedDepth&&!r.shadowMap.enabled&&c.layers.mask===1&&
-   c.fov===53&&c.zoom===1&&c.near===.08&&c.far===350000&&c.aspect===1200/760&&
-   r.getPixelRatio()===1&&devicePixelRatio===1&&b.x===0&&b.y===0&&b.width===1200&&b.height===760&&
-   gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&v[0]===0&&v[1]===0&&v[2]===1200&&v[3]===760&&
+   c.fov===53&&c.zoom===1&&c.near===.08&&c.far===350000&&c.aspect===W/H&&
+   r.getPixelRatio()===D&&devicePixelRatio===D&&b.x===0&&b.y===0&&b.width===W&&b.height===H&&
+   gl.drawingBufferWidth===W&&gl.drawingBufferHeight===H&&v[0]===0&&v[1]===0&&v[2]===W&&v[3]===H&&
    gl.getParameter(gl.DEPTH_BITS)===24&&gl.getParameter(gl.ALPHA_BITS)===8&&gl.getParameter(gl.SAMPLES)===4&&
    gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null&&gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null&&
    a?.alpha===true&&a.depth&&a.antialias&&r.autoClear&&r.autoClearDepth&&r.autoClearColor&&r.sortObjects&&
