@@ -1,0 +1,36 @@
+{
+  "chromeHeadlessShell": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "decision": "go-one-static-studio-inspection-only",
+  "driver": "3dfe9659a139b3dfed103454a27f618adc50d280aa0632ec5950eba82df5f784",
+  "fixture": {
+    "BUILD.sha256": "fb2dad32da9f7c54081d542805bfb324d489cfa70ca348bce764aad70b241243",
+    "SOURCE.sha256": "037a8c34580eda52a7f11917ced0b0d127965f0b7238f154739614d8e09ab8a5",
+    "arms": [
+      "base",
+      "patch",
+      "repeat",
+      "restore"
+    ],
+    "models": {
+      "model/east-193-inset.glb": "13482211c9d56637b438b6f37e3323ccc261fddb2acd6f65fbd9f23e39f6cfcd",
+      "model/east-193-neutral.glb": "3d8238d7deef0c4c7fb0e3caada2f7df82ba972a59b0f79a170a60a441848bb2"
+    },
+    "raster": [
+      1200,
+      760,
+      4
+    ],
+    "shots": [
+      "corner",
+      "main",
+      "return"
+    ]
+  },
+  "limits": "One standalone exact instrumented studio run only. Matte geometry styling at fixed desk views, not photoreal, current site, terrain lighting, original AEB material, survey, genuine-flight optics, activation, mount, build, deployment or an advance artistic pass.",
+  "review": [
+    "All eight signed source members, all four physical memory-served files, executable and both standalone indexed-free opaque GLB raw binaries verified unchanged; primitive node transforms exactly identity. No app/flight dependencies or external route.",
+    "Independent binary typed position decode confirms 1x14 old triangles, 10 retained plus 220 new triangles and identical local AABB for both. Same one studio floor, direction/hemisphere light, display and angle per arm; fixed poses and source projection finite, subject uncut for all three nominal cameras.",
+    "Default framebuffer validation, four samples, real readPixels plus SHA and PNG decode, exact active repeat/original restore, alpha 255, no changed pixel outside whole-model screen-space four-rounding support, >=2500 Delta4 per shot before illustrative review. Renderer.info submission counts only; this is not per-role native ABI, preservation of a game material, or proof of old-scene visibility."
+  ],
+  "scope": "static East Point Q801 portable-artwork comparison, this exact detached fixture only"
+}

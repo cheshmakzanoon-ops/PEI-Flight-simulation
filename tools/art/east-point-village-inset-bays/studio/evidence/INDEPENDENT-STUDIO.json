@@ -1,0 +1,148 @@
+{
+  "scope": "Read-only actual static studio model optics, not flight or physical-site accuracy.",
+  "native_receipt": "d7fcb64e42091f9f8c6f991a026f994e991e42216a25096e2aa7ab775cb83f7f",
+  "one_shot_review": "c22d21caa14b7ec2561ecbb5cec047ee2ad44cce40be2770e39c5af3461d2934",
+  "selector": {
+    "old_replaced_face_triangles": 4,
+    "author_new_triangles": 220,
+    "exact_retained": 10
+  },
+  "cameras": {
+    "corner": {
+      "scoped_support_pixels": 28559,
+      "whole_support": 46159,
+      "outside_4old_plus_220new": 0,
+      "raw_delta_1_4_10": [
+        28410,
+        28336,
+        27857
+      ],
+      "all_four_opaque": true,
+      "exact_original_restore": true,
+      "exact_patch_repeat": true,
+      "changed_bbox": [
+        418,
+        318,
+        729,
+        458
+      ],
+      "subject_bbox": [
+        418,
+        263,
+        729,
+        459
+      ],
+      "top_left_closed_open_xyxy_crop": [
+        380,
+        235,
+        767,
+        494
+      ],
+      "one_to_one_crops": {
+        "base": {
+          "png": "corner-base-1x.png",
+          "sha256": "82cb1cf88640e0a87a5e3845916372c8173830bc0409df171905b289b7a383d0",
+          "rgbaSHA": "08d26d1d22bf4cea4e1f52886abb8827ef81869929eb85b3a6a95e00a6068ac5",
+          "sourcePNG": "a2b613b7cbadede449a0caf54c826f3ec4101c9f8c1e3224479b9471ccaded45"
+        },
+        "patch": {
+          "png": "corner-patch-1x.png",
+          "sha256": "62467b36a469f5c02c67ca17534805f01b35500f81e470c8461abdfabbc41e47",
+          "rgbaSHA": "1581fd1d31bf9a31c8d5f7807a7a20d2f4ab3b16277c07982017df287742d2ac",
+          "sourcePNG": "9dc5426336cdc6584c319841a55ae585497aa0095bce8eb4b6ace06997648167"
+        }
+      }
+    },
+    "main": {
+      "scoped_support_pixels": 54967,
+      "whole_support": 88080,
+      "outside_4old_plus_220new": 0,
+      "raw_delta_1_4_10": [
+        54499,
+        54364,
+        53269
+      ],
+      "all_four_opaque": true,
+      "exact_original_restore": true,
+      "exact_patch_repeat": true,
+      "changed_bbox": [
+        397,
+        310,
+        826,
+        443
+      ],
+      "subject_bbox": [
+        397,
+        227,
+        826,
+        443
+      ],
+      "top_left_closed_open_xyxy_crop": [
+        359,
+        199,
+        864,
+        478
+      ],
+      "one_to_one_crops": {
+        "base": {
+          "png": "main-base-1x.png",
+          "sha256": "b6a2c6389676e43f2600764ffe73c38562b54aa71e9c26372093413a2fbef274",
+          "rgbaSHA": "f0c957a8f592829d13838f0fa1969824d0db5f64945476f27b903c6ff5b87d7c",
+          "sourcePNG": "f3478cd13673943558f4d7131725bb46d80a0592b6f25481ae7f022cf343a996"
+        },
+        "patch": {
+          "png": "main-patch-1x.png",
+          "sha256": "dacc1bb592805efcb68784df9fd2edae4beb6ad98689f25cf72f91286a8084ee",
+          "rgbaSHA": "1727aa189adb57d208cf5f5f139ac6bd4a1633ee6e5f7d4dae33ce40773353a9",
+          "sourcePNG": "5c0851976bac32e32a3320b371c41095a685fdc8979e8d6579f87560f7d7df0e"
+        }
+      }
+    },
+    "return": {
+      "scoped_support_pixels": 55113,
+      "whole_support": 74831,
+      "outside_4old_plus_220new": 0,
+      "raw_delta_1_4_10": [
+        54741,
+        54598,
+        54158
+      ],
+      "all_four_opaque": true,
+      "exact_original_restore": true,
+      "exact_patch_repeat": true,
+      "changed_bbox": [
+        426,
+        297,
+        788,
+        461
+      ],
+      "subject_bbox": [
+        426,
+        188,
+        788,
+        461
+      ],
+      "top_left_closed_open_xyxy_crop": [
+        388,
+        160,
+        826,
+        496
+      ],
+      "one_to_one_crops": {
+        "base": {
+          "png": "return-base-1x.png",
+          "sha256": "0eee4e4eb9d56524ab14ddf3d72021305239890a07ee2157e2551374745b1fff",
+          "rgbaSHA": "c6a6f6ce1d2454ea115af06f21f3c53a891eee8d910f7b06f5aea9692b8820d3",
+          "sourcePNG": "90a137d00cca34b6725c540ed874b41ecb72022309559a65be04d634744eefb5"
+        },
+        "patch": {
+          "png": "return-patch-1x.png",
+          "sha256": "ae2084ef0f1a9e30ff4519039a79b0a468f7c2bcfdd5aa970c17893180d94c87",
+          "rgbaSHA": "bf4e6ca0c1b72fb1028c6e748cc82014bb59155e8d3610ee499f932eda45bf60",
+          "sourcePNG": "a8f0075a36b9415754a929b8eb72d3e6f2179471d7cd080188fb278ed1badd8a"
+        }
+      }
+    }
+  },
+  "masks": "Independently decoded original four displaced triangles only + whole typed 220 new. F64 sequential, separated/fused F32 sequential, separated/fused F32 combined. Closed all-edge SAT plus rectangle axes. No pixel-padding."
+}
