@@ -33,3 +33,6 @@ dependencies first and run `bash tools/art/ordinary-envelope-lab-v2/replay-from-
 from the player directory. The script uses scratch, checks the pinned files,
 rebuilds the sealed output, and runs the offline tests. It is not a game
 launcher or a WebGL test.
+
+[Actual Georgetown matched-flight comparison](evidence/georgetown/README.md),
+archived separately from the synthetic lab and not installed in the game.
