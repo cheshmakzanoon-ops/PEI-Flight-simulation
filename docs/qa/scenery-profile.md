@@ -47,6 +47,11 @@ This reloads the project while keeping the departure and unrelated URL
 options. Opening the panel alone does not load new assets. These studies
 are separate from the Detailed preview preset.
 
+The separate **Local building shadows** button opens an alternate preview
+for low flights. It keeps the selected shared departure, adds GPU work and
+skips some other scenery effects. Use **Turn off** before changing other
+scenery settings. See [local shadows and their limits](local-building-shadows.md).
+
 Select **Green Gables House** and **Dunelands freshwater** together for the
 **Cavendish Dunelands · coastal pass**. Existing terrain and shadow exclusions
 still apply; the panel distinguishes a saved but inactive study from a

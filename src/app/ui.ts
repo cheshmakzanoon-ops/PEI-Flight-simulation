@@ -2,6 +2,7 @@ import {landmarkPreviewCard} from './landmark-preview-dispatch.ts';
 import { departureBriefing } from './departure-briefing.ts';
 import {dispatchStandPlan} from '../render/dispatch-stand-height.ts';
 import {PRINCE_LANDSCAPE_ROUTE,princeLandscapeState,switchPrinceLandscape,standardPrinceLandscapeRequested,switchStandardPrinceLandscapeURL,STOCK_PRINCE_LANDSCAPE,KINGS_RIDGE_ROUTE,kingsRidgeLensState,standardKingsRidgeRequested,switchStandardKingsRidgeURL,switchKingsRidgeLens,INDIAN_RIVER_ROUTE,STOCK_INDIAN_RIVER,indianRiverLensState,standardIndianRiverRequested,switchStandardIndianRiverURL,switchIndianRiverLens,BASIN_HEAD_DEPARTURE,basinHeadDispatchState,switchBasinHeadDispatchURL,SCENERY_REVIEWS,CAVENDISH_PACKAGE_FLAGS,cavendishPackageState,switchCavendishPackageURL,CAPE_TRYON_DEPARTURE,capeTryonRockState,switchCapeTryonRockURL,applyReviewSceneryURL,isDetailScenery,sceneryReviewBlock,reviewedScenery,sceneryDeparture,sceneryOptions,switchSceneryURL,type ScenicReview} from './scenery-profile.ts';
+import {localBuildingShadowControl,localBuildingShadowOption} from './local-building-shadow-option.ts';
 import { equivalentAirspeed } from '../sim/aerodynamics.ts';
 import { SITES, type Site } from '../sim/places.ts';
 import { geographic, DEG } from '../sim/geo.ts';
@@ -10,6 +11,17 @@ import type { Terrain } from '../sim/terrain.ts';
 import type { Input } from './input.ts';
 const $=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id)! as T;
 const logo='<svg viewBox="0 0 56 38" aria-hidden="true"><path fill="currentColor" d="M1 13 54 4 36 34l-9-13-13 2 8-8z"/><path fill="#153734" d="m30 19 17-10-13 15z"/></svg>';
+const shadowHelp={
+ available:'An alternate, low-flight preview. Buildings cast shadows on nearby ground, paving and buildings. It adds GPU work and turns off some other scenery effects.',
+ selected:'Alternate preview selected. Some other scenery effects are off. Turn off this preview to change other scenery settings.',
+ held:'This link did not enable the local shadow preview. Remove the shadow switch to use the other scenery controls.',
+ 'unsupported-selected':'This graphics device cannot run the shadow preview. Standard scenery is in use. Remove the shadow switch to change settings.',
+ legacy:'This link already requests legacy building shadows. This control does not change that setting.',
+ settings:'Available with Standard and no other scenery options. This preview does not remove your current settings.',
+ departure:'Choose a departure available in both Standard and the shadow preview.',
+ unsupported:'This graphics device cannot run the shadow preview.',
+ pending:'Apply or undo your other study changes before switching the shadow preview.',
+} as const;
 export type Mode='dispatch'|'flight'|'paused'|'map'|'help'|'crash'|'credits';
 export function bootUI(){
  $('ui').innerHTML=`<div class="loading" role="status"><span class="brandmark">${logo}</span><div><span class="eyebrow">PEI FLIGHT SIM / SYSTEMS</span><h1>Preparing the island</h1><p id="load-msg">Opening the flight atlas…</p></div></div>`;
@@ -28,12 +40,24 @@ export class UI {
  private lakeState='';
  private localSceneryState='';
  private localSceneryExtra='';
+ private readonly localShadowSelected:boolean;
+ private readonly localShadowActive:boolean;
+ private refreshSceneryControls=()=>{};
  constructor(t:Terrain,input:Input,private actions:{start:(i:number,trustedBegin?:boolean)=>void;resume:()=>void;view:()=>void;sound:()=>void;pause:()=>void;restart:()=>void;engineState:()=>{out:boolean;airborne:boolean};practiceFailure:(out:boolean)=>void;chooseDeparture?:(i:number)=>void;modeChanged?:(from:Mode,to:Mode)=>void;},private readonly sites:readonly Site[]=SITES,
-  private readonly scenerySource:{search:string;url:string;landmarkURL?:string;reloadFallback?:Readonly<Record<string,string>>}
+  private readonly scenerySource:{search:string;url:string;landmarkURL?:string;reloadFallback?:Readonly<Record<string,string>>;
+   shadowPreview?:Readonly<{url:string;supported:boolean}>}
     ={search:location.search,url:location.href}) {
   this.terrain=t;this.input=input;
   this.selected=sceneryDeparture(this.scenerySource.search,this.sites.map(x=>x.id));
   const detail=isDetailScenery(this.scenerySource.search);
+  const shadowSource=this.scenerySource.shadowPreview??{url:this.scenerySource.url,supported:false};
+  const shadowOption=localBuildingShadowOption(new URL(shadowSource.url).search);
+  this.localShadowSelected=shadowOption.selected;
+  this.localShadowActive=shadowOption.requested&&shadowSource.supported;
+  const profileNote=detail?'Detailed preview · more local detail':'Standard atlas';
+  const sceneryNote=shadowOption.requested?
+   shadowSource.supported?'Local building shadows · alternate preview':'Standard atlas · shadow preview unavailable':
+   shadowOption.selected?'Current scenery · shadow preview not enabled':profileNote;
   const cavePack=cavendishPackageState(this.scenerySource.search),capeRock=capeTryonRockState(this.scenerySource.search);
   const basin=basinHeadDispatchState(this.scenerySource.search),river=indianRiverLensState(this.scenerySource.search);
   const standardRiver=standardIndianRiverRequested(this.scenerySource.search),stockRiver=new URLSearchParams(this.scenerySource.search).has(STOCK_INDIAN_RIVER);
@@ -53,14 +77,14 @@ export class UI {
     blocked==='terrain'?(item.flag==='coastalOptics'?
      'Unavailable with the selected imagery, terrain or shoreline options.':'Unavailable with the current terrain or shadow options.'):item.scope;
    const scope=(blocked&&saved?'Saved · ':'')+status;
-   return `<label class="review-choice"><input type="checkbox" name="scenery-review" value="${item.flag}"${saved||insidePack?' checked':''}${insidePack||(blocked&&!saved)?' disabled':''}><span><b>${item.name}</b><small>${scope}</small></span></label>`;
+   return `<label class="review-choice"><input type="checkbox" name="scenery-review" value="${item.flag}"${saved||insidePack?' checked':''}${shadowOption.selected||insidePack||(blocked&&!saved)?' disabled':''}><span><b>${item.name}</b><small>${scope}</small></span></label>`;
   }).join('');
   const opts=this.sites.map((s,i)=>`<option value="${i}">${s.name}</option>`).join('');
   $('ui').innerHTML=`<header class="bar"><div class="brand"><span class="brandmark">${logo}</span><div><strong>PEI FLIGHT SIM</strong><small>ATLANTIC FLIGHT ATLAS</small></div></div><div class="topnav"><button id="nav-map" title="Flight atlas (M)">Atlas <kbd>M</kbd></button><button id="nav-help" title="Controls (H)">Controls <kbd>H</kbd></button><button id="nav-sound" aria-label="Enable engine sound">Sound off</button><button id="nav-pause" hidden>Pause</button></div></header>
   <div class="scrim" id="scrim"></div>
   <section id="dispatch" class="dispatch panel" aria-labelledby="dispatch-title"><span class="eyebrow"><i></i> CANADA &nbsp; / &nbsp; ATLANTIC</span><h1 id="dispatch-title">Prince Edward<br><em>Island</em></h1><p class="standfirst">Free flight across the province, from red sandstone shores to patchwork farmland.</p>
   <div class="rule"></div><label class="eyebrow" for="site">DEPARTURE POINT</label><select id="site">${opts}</select><p id="site-note" class="sitenote"></p><p id="oleary-survey" class="sitenote" role="status" hidden></p><p id="oleary-station" class="sitenote" role="status" hidden></p><p id="dalvay-water" class="sitenote" role="status" hidden></p><p id="cavendish-freshwater" class="sitenote" role="status" hidden></p><p id="prince-low-field" class="sitenote" role="status" hidden></p><p id="knight-exterior" class="sitenote" role="status" hidden></p><p id="rustico-neighbour-roof" class="sitenote" role="status" hidden></p><p id="dispatch-woodland" class="sitenote" role="status" hidden></p><p id="local-scenery" class="sitenote" role="status" hidden></p>
-  <div class="scenery-option"><div><span class="eyebrow">SCENERY</span><p id="scenery-note">${detail?'Detailed preview · more local detail':'Standard atlas'}</p></div>
+  <div class="scenery-option"><div><span class="eyebrow">SCENERY</span><p id="scenery-note">${sceneryNote}</p></div>
   <button type="button" id="switch-scenery" class="scenery-switch" aria-describedby="scenery-note" title="Reload the atlas without changing the selected departure">${detail?'Use standard':'Use detailed preview'}</button></div>
   <section class="regional-detail" id="landmark-preview" aria-labelledby="landmark-preview-title" hidden>
     <div><span class="eyebrow" id="landmark-preview-title"></span><small id="landmark-preview-info"></small></div>
@@ -97,8 +121,10 @@ export class UI {
     <button type="button" id="prince-landscape-switch" aria-describedby="prince-landscape-info"
      ${!prince.compatible&&!prince.selected&&!stockPrince&&!normalPrince?'disabled':''}>${princeTitle}</button>
   </section>
-  <details class="scenery-reviews"><summary>Optional scenery studies <span id="scenery-review-count">${reviewCount?reviewCount+' selected':''}</span></summary><div class="scenery-review-list">${reviewOptions}
-  <p class="review-note">Apply reloads the map and keeps your departure.</p><button type="button" id="apply-scenery-reviews" disabled>Apply studies</button></div></details><div class="brief-meta"><span>Aircraft <b>Survey 01</b></span><span>Conditions <b>Late summer</b></span></div><button class="gold" id="start">Begin flight <span aria-hidden="true">→</span></button></section>
+  <details class="scenery-reviews"><summary>Optional scenery studies <span id="scenery-review-count">${reviewCount?reviewCount+' selected':''}</span></summary>
+  <section class="regional-detail" aria-labelledby="local-building-shadows-title"><div><span class="eyebrow" id="local-building-shadows-title">Local building shadows</span><small id="local-building-shadows-info" role="status"></small></div><button type="button" id="local-building-shadows-toggle" aria-describedby="local-building-shadows-info" disabled>Preview shadows</button></section>
+  <div class="scenery-review-list">${reviewOptions}
+  <p class="review-note">${shadowOption.selected?'Remove the shadow preview switch to change other scenery settings.':'Apply reloads the map and keeps your departure.'}</p><button type="button" id="apply-scenery-reviews" disabled>Apply studies</button></div></details><div class="brief-meta"><span>Aircraft <b>Survey 01</b></span><span>Conditions <b>Late summer</b></span></div><button class="gold" id="start">Begin flight <span aria-hidden="true">→</span></button></section>
   <div class="location" id="location"><span class="eyebrow"><i></i> ON LOCATION</span><strong id="loc-name"></strong><small id="loc-county"></small></div>
   <section id="telemetry" aria-label="Flight instruments"><div class="flight-strip"><span><small>AIRSPEED</small><b id="kt">0</b><em>KT</em></span><span><small>ALTITUDE</small><b id="ft">0</b><em>FT MSL</em></span><span><small>HEADING</small><b id="hdg">000</b><em>°T</em></span><span><small>THROTTLE</small><b id="pwr">0</b><em>%</em></span></div><div id="annun"></div></section>
   <div id="inflight" class="flightbtns"><button id="view">Chase <kbd>V</kbd></button><span id="controller"></span><small id="ridge-flight-status" role="status" hidden></small><small id="prince-flight-status" role="status" hidden></small></div>
@@ -107,46 +133,68 @@ export class UI {
   <footer><span id="layer-alert" hidden role="status"></span><button id="credits">Map credits</button><span>Contains modified Copernicus Sentinel data 2025 · NRCan · Statistics Canada</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a></footer>`;
   this.chartImage=new Image();this.chartImage.src=import.meta.env.BASE_URL+'world/color.webp';
   const reopenRoute=()=>{const id=this.sites[this.selected].id;return this.scenerySource.reloadFallback?.[id]??id;};
+  let sceneryReloadPending=false;
+  const reloadScenery=(url:string,shadowControl=false)=>{
+   if(sceneryReloadPending||(!shadowControl&&this.localShadowSelected))return;
+   sceneryReloadPending=true;this.refreshSceneryControls();
+   try{location.assign(url);}catch(error){sceneryReloadPending=false;this.refreshSceneryControls();throw error;}
+  };
+  window.addEventListener('pageshow',e=>{
+   if(e.persisted){sceneryReloadPending=false;this.refreshSceneryControls();}
+  });
+  if(this.localShadowSelected)for(const id of ['switch-scenery','cavendish-package-switch','cape-rock-switch','basin-inlet-switch',
+   'indian-river-lens-switch','kings-ridge-lens-switch','prince-landscape-switch']){
+   const button=$<HTMLButtonElement>(id);button.disabled=true;button.title='Turn off the Local building shadows preview first.';
+  }
   $('site').onchange=()=>{const next=Number(($('site') as HTMLSelectElement).value);
    if(next!==this.selected)this.setDispatchWoodland('other');
    this.selected=next;this.actions.chooseDeparture?.(this.selected);this.showSite();};
   $('start').onclick=e=>this.actions.start(this.selected,e.isTrusted);$('view').onclick=()=>this.actions.view();
   $('landmark-preview-switch').onclick=()=>{
    const card=this.landmarkCard();
-   if(card?.url&&this.mode==='dispatch')location.assign(card.url);
+   if(card?.url&&this.mode==='dispatch')reloadScenery(card.url);
   };
   $('basin-inlet-switch').onclick=()=>{
-   location.assign(switchBasinHeadDispatchURL(this.scenerySource.url,!basin.selected,reopenRoute()));
+   reloadScenery(switchBasinHeadDispatchURL(this.scenerySource.url,!basin.selected,reopenRoute()));
   };
   $('indian-river-lens-switch').onclick=()=>{
    const route=reopenRoute();
    const after=river.selected?switchIndianRiverLens(this.scenerySource.url,false,route):this.scenerySource.url;
-   location.assign(river.selected||standardRiver||stockRiver?
+   reloadScenery(river.selected||standardRiver||stockRiver?
     switchStandardIndianRiverURL(after,!stockRiver||river.selected,route):switchIndianRiverLens(after,true,route));
   };
   $('kings-ridge-lens-switch').onclick=()=>{
    const route=reopenRoute();
    const after=ridge.selected?switchKingsRidgeLens(this.scenerySource.url,false,route):this.scenerySource.url;
-   location.assign(ridge.selected||normalRidge||stockRidge?
+   reloadScenery(ridge.selected||normalRidge||stockRidge?
     switchStandardKingsRidgeURL(after,!stockRidge||ridge.selected,route):switchKingsRidgeLens(after,true,route));
   };
   $('prince-landscape-switch').onclick=()=>{
    const route=reopenRoute();
    const after=prince.selected?switchPrinceLandscape(this.scenerySource.url,false,route):this.scenerySource.url;
-   location.assign(prince.selected||normalPrince||stockPrince?
+   reloadScenery(prince.selected||normalPrince||stockPrince?
     switchStandardPrinceLandscapeURL(after,!stockPrince||prince.selected,route):switchPrinceLandscape(after,true,route));
   };
-  $('cavendish-package-switch').onclick=()=>location.assign(switchCavendishPackageURL(this.scenerySource.url,!cavePack.selected,reopenRoute()));
-  $('cape-rock-switch').onclick=()=>location.assign(switchCapeTryonRockURL(this.scenerySource.url,!capeRock.selected,reopenRoute()));
-  $('switch-scenery').onclick=()=>location.assign(switchSceneryURL(this.scenerySource.url,!detail,reopenRoute()));
+  $('cavendish-package-switch').onclick=()=>reloadScenery(switchCavendishPackageURL(this.scenerySource.url,!cavePack.selected,reopenRoute()));
+  $('cape-rock-switch').onclick=()=>reloadScenery(switchCapeTryonRockURL(this.scenerySource.url,!capeRock.selected,reopenRoute()));
+  $('switch-scenery').onclick=()=>reloadScenery(switchSceneryURL(this.scenerySource.url,!detail,reopenRoute()));
   const choices=[...document.querySelectorAll<HTMLInputElement>('input[name="scenery-review"]')];
   const apply=$<HTMLButtonElement>('apply-scenery-reviews');
   const currentReviews=()=>new Set(choices.filter(i=>i.checked&&(!i.disabled||selectedReviews.has(i.value as ScenicReview))).map(i=>i.value as ScenicReview));
-  for(const field of choices)field.onchange=()=>{
-   const candidate=currentReviews();
-   apply.disabled=SCENERY_REVIEWS.every(v=>candidate.has(v.flag)===selectedReviews.has(v.flag));
+  const shadowToggle=$<HTMLButtonElement>('local-building-shadows-toggle'),shadowInfo=$('local-building-shadows-info');
+  const reviewChanges=()=>{const draft=currentReviews();return SCENERY_REVIEWS.some(v=>draft.has(v.flag)!==selectedReviews.has(v.flag));};
+  const currentShadow=()=>localBuildingShadowControl(shadowSource.url,this.sites[this.selected].id,shadowSource.supported,reviewChanges());
+  this.refreshSceneryControls=()=>{
+   apply.disabled=sceneryReloadPending||this.localShadowSelected||!reviewChanges();
+   const shadow=currentShadow(),label=shadow.state==='held'?'Remove switch':this.localShadowSelected?'Turn off':'Preview shadows';
+   shadowToggle.disabled=sceneryReloadPending||!shadow.href;
+   shadowToggle.textContent=label;
+   shadowToggle.setAttribute('aria-label',label==='Preview shadows'?'Preview local building shadows':label==='Turn off'?'Turn off local building shadows':'Remove local building shadow switch');
+   if(shadowInfo.textContent!==shadowHelp[shadow.state])shadowInfo.textContent=shadowHelp[shadow.state];
   };
-  apply.onclick=()=>location.assign(applyReviewSceneryURL(this.scenerySource.url,currentReviews(),reopenRoute()));
+  for(const field of choices)field.onchange=this.refreshSceneryControls;
+  apply.onclick=()=>reloadScenery(applyReviewSceneryURL(this.scenerySource.url,currentReviews(),reopenRoute()));
+  shadowToggle.onclick=()=>{const next=currentShadow();if(this.mode==='dispatch'&&next.href)reloadScenery(next.href,true);};
   $('nav-map').onclick=()=>this.toggle('map');$('nav-help').onclick=()=>this.toggle('help');$('credits').onclick=()=>this.toggle('credits');
   $('nav-pause').onclick=()=>this.actions.pause();$('nav-sound').onclick=()=>this.actions.sound();
   const stick=$('stick'),knob=stick.querySelector('i')!;const stickMove=(e:PointerEvent)=>{
@@ -157,8 +205,8 @@ export class UI {
   for(const [id,delta] of [['upPower',1],['dnPower',-1]] as const){const b=$(id);b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);this.input.touch.power=delta;};b.onlostpointercapture=()=>this.input.touch.power=0;}
   this.showSite();this.set('dispatch');
  }
- showSite(){const s=this.sites[this.selected];if(!dispatchStandPlan(s))this.setDispatchWoodland('other');if(s.id!=='north-rustico-harbour-low')this.setRusticoNeighbourRoof('other');if(s.id!=='dalvay-lake-coastal-pass')this.setDalvayWater('other');if(s.id!=='prince-fields')this.setPrinceLowField('other');$('site-note').textContent=departureBriefing(s,this.scenerySource.search);$('loc-name').textContent=s.name;$('loc-county').textContent=s.region;($('site') as HTMLSelectElement).value=''+this.selected;$('cavendish-package').hidden=s.id!=='cavendish-dunelands-low'&&!cavendishPackageState(this.scenerySource.search).selected;$('cape-rock').hidden=s.id!==CAPE_TRYON_DEPARTURE;
-  this.showLandmarkPreview();
+ showSite(){const s=this.sites[this.selected];if(!dispatchStandPlan(s))this.setDispatchWoodland('other');if(s.id!=='north-rustico-harbour-low')this.setRusticoNeighbourRoof('other');if(s.id!=='dalvay-lake-coastal-pass')this.setDalvayWater('other');if(s.id!=='prince-fields')this.setPrinceLowField('other');$('site-note').textContent=departureBriefing(s,this.scenerySource.search,this.localShadowActive);$('loc-name').textContent=s.name;$('loc-county').textContent=s.region;($('site') as HTMLSelectElement).value=''+this.selected;$('cavendish-package').hidden=s.id!=='cavendish-dunelands-low'&&!cavendishPackageState(this.scenerySource.search).selected;$('cape-rock').hidden=s.id!==CAPE_TRYON_DEPARTURE;
+  this.showLandmarkPreview();this.refreshSceneryControls();
   const basin=basinHeadDispatchState(this.scenerySource.search);
   $('basin-inlet').hidden=basin.detail||(s.id!==BASIN_HEAD_DEPARTURE&&!basin.selected);
   const river=indianRiverLensState(this.scenerySource.search);
@@ -181,7 +229,7 @@ export class UI {
     (card.selectedDescription??'Selected. Wait for the preview-ready message before beginning.'):
     card.status==='blocked'?'Unavailable with the current scenery settings.':card.description;
   const button=$<HTMLButtonElement>('landmark-preview-switch');
-  button.disabled=card.status==='blocked';
+  button.disabled=this.localShadowSelected||card.status==='blocked';
   button.textContent=card.action??(card.status==='selected'?'Use original':'Preview');
   button.setAttribute('aria-label',card.action??((card.status==='selected'?'Turn off ':'Preview ')+card.title));
  }

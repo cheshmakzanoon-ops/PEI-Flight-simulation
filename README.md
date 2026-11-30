@@ -89,6 +89,10 @@ flight controls. Select **East Point · lighthouse pass** or **Summerside waterf
 in Dispatch to see the optional roof preview for that route.
 At **Summerside runway**, the **Hangar 9 apron finish** offers a separate
 Chase-view comparison of one wall on the takeoff route.
+For a low town flight, open **Optional scenery studies** and select
+[**Preview shadows**](docs/qa/local-building-shadows.md). This alternate
+profile turns off some usual scenery layers. Select **Turn off** to
+return to your original profile.
 
 ### Essential controls
 

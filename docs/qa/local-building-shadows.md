@@ -1,10 +1,23 @@
 # Optional terrain, road and building shadows
 
-Append `?buildingShadows` to the simulator URL (or `&buildingShadows`
-if it already has a query string). Refresh without that flag to return
-to standard rendering. This is an **opt-in scenery preview** until it
-has broader GPU testing. It does not require new downloads or data from
-the player.
+In Dispatch, open **Optional scenery studies → Local building shadows**
+and select **Preview shadows**. This reloads the simulator with the same
+departure. **Turn off** reloads the original profile. Try a low flight
+like **Charlottetown waterfront · low pass** to see nearby buildings cast
+shadows onto the ground and paving.
+
+This is an **alternate Standard-based preview**, not an add-on to other
+studies. It skips some of the usual ground, coast, tree and landmark
+effects and adds GPU work. It is offered only for departures shared
+by both profiles and with no other scenery options. Apply or undo pending
+study changes first; while in the preview, turn it off before changing
+other scenery settings. No existing settings are removed by the control.
+
+Bookmarks created by this control use `localBuildingShadows` (for example,
+`?departure=harbour-low&localBuildingShadows`). The original
+`?buildingShadows` link, including its existing combinations and values,
+still works as before and is not edited by the new control. The preview
+does not load additional scenery assets or request data from the player.
 
 ![Matched views over Charlottetown and Summerside with building shadows off and on, including a close-up of shadow crossing paving](local-building-shadows-comparison.webp)
 

@@ -1,0 +1,177 @@
+{
+  "scope": "Compiled ordinary player with genuine Dispatch controls, cloud software Chromium; no user-GPU performance claim.",
+  "errors": [],
+  "steps": {
+    "stock": {
+      "diagnostics": {
+        "site": "charlottetown-north-roofs",
+        "mode": "dispatch",
+        "camera": "Chase",
+        "x": 6274.931320037143,
+        "z": 28532.74557468605,
+        "altitude": 54.61872711238833,
+        "heading": 5.777039824101231,
+        "ground": 2.618727112388329,
+        "draw": 314,
+        "triangles": 564744,
+        "scenery": null,
+        "buildingTiles": {
+          "wanted": 53,
+          "ready": 53,
+          "loading": 0,
+          "pending": 0,
+          "failed": 0
+        },
+        "issues": []
+      },
+      "selector": "Preview shadows",
+      "image": {
+        "name": "stock-dispatch.png",
+        "sha256": "0f363a319b919e11e011c008cc9210dfb9e5320d45c07ab1ed149666eb47f6b7"
+      }
+    },
+    "applied": {
+      "diagnostics": {
+        "site": "charlottetown-north-roofs",
+        "mode": "dispatch",
+        "camera": "Chase",
+        "x": 6274.931320037143,
+        "z": 28532.74557468605,
+        "altitude": 54.61872711238833,
+        "heading": 5.777039824101231,
+        "ground": 2.618727112388329,
+        "draw": 314,
+        "triangles": 564724,
+        "scenery": {
+          "active": true,
+          "strength": 1,
+          "updates": 3,
+          "depthDraws": 4,
+          "depthTriangles": 34381
+        },
+        "buildingTiles": {
+          "wanted": 53,
+          "ready": 53,
+          "loading": 0,
+          "pending": 0,
+          "failed": 0
+        },
+        "issues": []
+      },
+      "selector": "Turn off",
+      "image": {
+        "name": "new-preview-dispatch.png",
+        "sha256": "b3936ed45b8fd2ea4e331420a7899e20e345315c11aca383216f63ee54956626"
+      }
+    },
+    "flown": {
+      "diagnostics": {
+        "site": "charlottetown-north-roofs",
+        "mode": "flight",
+        "camera": "Chase",
+        "x": 6217.931079418718,
+        "z": 28422.39117452951,
+        "altitude": 55.39452601600718,
+        "heading": 5.77703982410123,
+        "ground": 5.0665339673491605,
+        "draw": 284,
+        "triangles": 575543,
+        "scenery": {
+          "active": true,
+          "strength": 1,
+          "updates": 4,
+          "depthDraws": 5,
+          "depthTriangles": 39527
+        },
+        "buildingTiles": {
+          "wanted": 53,
+          "ready": 53,
+          "loading": 0,
+          "pending": 0,
+          "failed": 0
+        },
+        "issues": []
+      },
+      "image": {
+        "name": "new-preview-flight.png",
+        "sha256": "3f17f412d7ed85df731f2c9699fe8db5e09378d8c5ac658107728ca68582766b"
+      }
+    },
+    "removed": {
+      "diagnostics": {
+        "site": "charlottetown-north-roofs",
+        "mode": "dispatch",
+        "camera": "Chase",
+        "x": 6274.931320037143,
+        "z": 28532.74557468605,
+        "altitude": 54.61872711238833,
+        "heading": 5.777039824101231,
+        "ground": 2.618727112388329,
+        "draw": 314,
+        "triangles": 564744,
+        "scenery": null,
+        "buildingTiles": {
+          "wanted": 53,
+          "ready": 53,
+          "loading": 0,
+          "pending": 0,
+          "failed": 0
+        },
+        "issues": []
+      },
+      "preservedDeparture": true,
+      "image": {
+        "name": "stock-restored-dispatch.png",
+        "sha256": "939f27d455fb76d9fdee240a504c1a697968fbbca586e80266d4d9d0b0608199"
+      }
+    },
+    "legacy": {
+      "configuration": {
+        "departure": [
+          "charlottetown-north-roofs"
+        ],
+        "diagnostics": [
+          ""
+        ],
+        "buildingShadows": [
+          "legacy"
+        ]
+      },
+      "diagnostics": {
+        "site": "charlottetown-north-roofs",
+        "mode": "dispatch",
+        "camera": "Chase",
+        "x": 6274.931320037143,
+        "z": 28532.74557468605,
+        "altitude": 54.61872711238833,
+        "heading": 5.777039824101231,
+        "ground": 2.618727112388329,
+        "draw": 309,
+        "triangles": 554434,
+        "scenery": {
+          "active": true,
+          "strength": 1,
+          "updates": 3,
+          "depthDraws": 4,
+          "depthTriangles": 34381
+        },
+        "buildingTiles": {
+          "wanted": 53,
+          "ready": 53,
+          "loading": 0,
+          "pending": 0,
+          "failed": 0
+        },
+        "issues": []
+      }
+    },
+    "conflict": {
+      "preservedExplicitStudy": true,
+      "previewNotMounted": true,
+      "image": {
+        "name": "conflict-mobile.png",
+        "sha256": "ea0af0ac89b9135a4b22f3062e464b0ed9669e9da37ed5266673fe68dc5fca5e"
+      }
+    }
+  }
+}

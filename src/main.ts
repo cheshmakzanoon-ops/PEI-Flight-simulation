@@ -178,10 +178,24 @@ import {standardGreenGablesHouseRequested} from './app/scenery-profile.ts';
 import {bowleyCoreRequested} from './app/scenery-profile.ts';
 import {woodShorePreviewOption} from './app/wood-shore-preview-option.ts';
 import {MONTAGUE_CIVIC_SITE,MONTAGUE_CIVIC_LABEL,montagueCivicRasterDimensions,montagueCivicRequested,montagueCivicSiteAdmitted} from './app/montague-civic-option.ts';
+import {localBuildingShadowOption,localBuildingShadowRuntimeSearch,localBuildingShadowSupported} from './app/local-building-shadow-option.ts';
 import './app/style.css';
 bootUI();
+function makeRenderer(){
+ let renderer:THREE.WebGLRenderer;
+ try{renderer=new THREE.WebGLRenderer({canvas:document.querySelector<HTMLCanvasElement>('#world')!,antialias:true,alpha:false,logarithmicDepthBuffer:true,powerPreference:'high-performance'});}
+ catch{throw Error('WebGL 2 is required. Enable hardware acceleration or open this page in a WebGL 2 browser.');}
+ renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));
+ return renderer;
+}
 async function run(){
- const originalSearch=location.search,capeVisitorOption=northCapeVisitorOption(originalSearch),
+ const originalSearch=location.search,localShadow=localBuildingShadowOption(originalSearch);
+ // Probe the same renderer early only for an admitted UI preview. Stock and
+ // legacy retain their existing setup order; all old selectors see one profile.
+ const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+ const incomingSearch=localBuildingShadowRuntimeSearch(localShadow,shadowRenderer?.capabilities.maxTextureSize??0);
+ const capeVisitorOption=northCapeVisitorOption(incomingSearch),
   basinCoastOption=basinStandardCoastOption(capeVisitorOption.peerSearch);
  const daltonAsked=daltonCampusRequested(originalSearch),civicAsked=montagueCivicRequested(originalSearch);
  const tryonSearch=withoutNorthCapeLightStock(basinCoastOption.peerSearch),seatQuery=new URLSearchParams(tryonSearch);
@@ -202,7 +216,7 @@ async function run(){
  const standardSearch=hangar9StockSearch(railShingleStockSearch(eastRimStockSearch(withoutBasinCanneryToken(withoutNorthCapeLightTokens(eastWallOption.stockSearch)))));
  const standardURL=new URL(location.href),landmarkURL=new URL(location.href);
  if(basinCoastOption.selected||capeVisitorOption.requested)landmarkURL.search=basinCoastOption.peerSearch;
- if(standardSearch!==location.search)standardURL.search=standardSearch;
+ if(!localShadow.requested&&standardSearch!==originalSearch)standardURL.search=standardSearch;
  if(roofToneVeto)standardURL.searchParams.set(NEW_GLASGOW_ROOF_STOCK,'');
  if(seatStock)standardURL.searchParams.set(CAPE_TRYON_SKY_SEAT_STOCK,'');
  const withLightStock=retainNorthCapeLightStock(standardURL.search,originalSearch);
@@ -235,11 +249,7 @@ async function run(){
  const frontageAllowed=summersideFrontageCompatible(options);
  let frontageProbe=false,frontageArmed=false;
  const tryMappedLaneCanopy=mappedLaneCanopyRequested(options),tryNearshoreFoam=nearshoreFoamRequested(options);
- let renderer:THREE.WebGLRenderer;
- try{renderer=new THREE.WebGLRenderer({canvas:document.querySelector<HTMLCanvasElement>('#world')!,antialias:true,alpha:false,logarithmicDepthBuffer:true,powerPreference:'high-performance'});}
- catch{throw Error('WebGL 2 is required. Enable hardware acceleration or open this page in a WebGL 2 browser.');}
- renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
- renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));
+ const renderer=shadowRenderer??makeRenderer();
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(53,innerWidth/innerHeight,.08,350000),cameraUp=new THREE.Vector3(0,1,0);
  const hangar9Apron=hangar9Asked?new Hangar9Preview(renderer,scene,camera,olearyLinkPrograms(renderer,camera,scene,1,false,7400)):undefined;
  if(hangar9Apron)renderer.domElement.addEventListener('webglcontextlost',()=>hangar9Apron.invalidate());
@@ -1123,7 +1133,8 @@ async function run(){
      reposition(activeSite);
    }
   }},SITES,
-  {search:standardSearch,url:standardURL.href,landmarkURL:landmarkURL.href,reloadFallback:daltonCampusReloadFallback(lightOption.explicit?{[NORTH_CAPE_LIGHT_ROUTE]:'northcape-wind-low'}:undefined,daltonAsked)});
+  {search:standardSearch,url:standardURL.href,landmarkURL:landmarkURL.href,reloadFallback:daltonCampusReloadFallback(lightOption.explicit?{[NORTH_CAPE_LIGHT_ROUTE]:'northcape-wind-low'}:undefined,daltonAsked),
+   shadowPreview:{url:location.href,supported:localBuildingShadowSupported(renderer.capabilities.maxTextureSize)}});
  if(seacowClayOption.requested){
   const native=renderer.renderBufferDirect,g=renderer.getContext(),cleanURL=location.href;
   const caps=renderer.capabilities,attr=g.getContextAttributes(),

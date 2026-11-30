@@ -1,12 +1,18 @@
 import { regionalCanopyRequested, standardRegionalCanopyRequested, explicitDuneGrassRequested, sceneryOptions, standardBasinSandRequested, standardDuneGrassRequested, queensFieldPassRequested, princeFieldPassRequested, seacowExteriorRequested, princeLandscapeState, standardPrinceLandscapeRequested, PRINCE_LANDSCAPE_ROUTE, kingsRidgeLensState, KINGS_RIDGE_ROUTE, indianRiverLensState, INDIAN_RIVER_ROUTE, standardSeacowExteriorRequested, SEACOW_ROUTE, dalvayWaterRequested, standardDalvayWaterRequested, olearyExteriorRequested } from './scenery-profile.ts';
 import { pointPrimRequested } from '../render/point-prim/admit.ts';
-import type { Site } from '../sim/places.ts';
+import {CAPITAL_NORTH_ROOFS_DEPARTURE,TIGNISH_NEIGHBOUR_ROOF_DEPARTURE,type Site} from '../sim/places.ts';
 
 const coastalGrass = new Set(['prince-coastal-grass', 'queens-coastal-grass', 'kings-coastal-grass']);
 
 /** Describe the selected settings, not the actual success of streamed data.
  * A missing source may still leave the stock scenery in the running game. */
-export function departureBriefing(site: Site, search: string): string {
+export function departureBriefing(site: Site, search: string, localBuildingShadows = false): string {
+  if (localBuildingShadows && site.id === CAPITAL_NORTH_ROOFS_DEPARTURE.id) {
+    return 'Cross northwest over the northern neighbourhoods. The shadow preview uses the original roof shapes, without the measured roof detail. Virtual sightseeing only.';
+  }
+  if (localBuildingShadows && site.id === TIGNISH_NEIGHBOUR_ROOF_DEPARTURE.id) {
+    return 'Fly northwest across Tignish. The shadow preview uses the original roof shapes, without the measured roof detail. Virtual sightseeing only.';
+  }
   const options = sceneryOptions(search);
   if (site.id === 'prince-mapped-farmland-pass' && princeFieldPassRequested(options)) {
     return site.note + ' Look for close furrows as the verified field detail streams in.';
