@@ -1,0 +1,47 @@
+{
+  "scope": "Offline source-bound topology index of possible older generic wall improvements, not in game",
+  "originalAtlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "exactCpuEngine": "d7437c1992c6eb48aa20db1991a23f9fd1f6500bbccb747dc598ebecba8809a5",
+  "exactClassifier": "3da6417cfaeaea1c3cf9dd2c306a9e812ca97769de5552772bf9348012daecd1",
+  "cpuCensusRows": 40859,
+  "tiles": 288,
+  "indexBytes": 504748,
+  "sha256": "9023f2831c261da4dee6a4e10e34debf87d21805a4adfc172a811cdf4f080f0a",
+  "regions": {
+    "west": {
+      "selectedShells": 13282,
+      "selectedFaces": 67015,
+      "kinds": [
+        8840,
+        3835,
+        607
+      ],
+      "candidateTiles": 100
+    },
+    "center": {
+      "selectedShells": 21669,
+      "selectedFaces": 109587,
+      "kinds": [
+        14131,
+        6040,
+        1498
+      ],
+      "candidateTiles": 150
+    },
+    "east": {
+      "selectedShells": 5908,
+      "selectedFaces": 28636,
+      "kinds": [
+        4230,
+        1456,
+        222
+      ],
+      "candidateTiles": 38
+    }
+  },
+  "limitations": [
+    "Classes describe generic envelope geometry only, not occupancy or measured wall layout.",
+    "Offsets are exact for the pinned CPU generation only; never use for alternate/live modules without native ownership and fallback.",
+    "No raw building coordinates are copied, and no renderer or player reads this file."
+  ]
+}

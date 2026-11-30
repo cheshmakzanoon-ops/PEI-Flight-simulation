@@ -37,3 +37,7 @@ Original output geometry is from the PEI 2020 [Automatically Extracted
 Buildings](https://open.canada.ca/data/en/dataset/7a5cda52-c7df-427f-9ced-26f19a8a64d6)
 atlas, with information licensed under the [Open Government Licence –
 Canada](https://open.canada.ca/en/open-government-licence-canada).
+
+The [offline shape index and route triage](index/) preserve those exact
+counts as validated whole-shell records. The index is deliberately
+overinclusive and must not be used as a list of eligible live subjects.

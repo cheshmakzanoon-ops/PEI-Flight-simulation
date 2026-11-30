@@ -1,0 +1,1031 @@
+{
+  "scope": "Detached static projected centroid triage along authentic starting bearings. No native visibility, approach, viable aircraft, co-owner/authored styling, or photorealism claim.",
+  "sourceIndex": "9023f2831c261da4dee6a4e10e34debf87d21805a4adfc172a811cdf4f080f0a",
+  "originalSites": "1d1b57c2304216b3f2dba589c6592b3a01b067d5e0c06956e893a83e324f28e4",
+  "math": {
+    "halfWidthMetres": 175,
+    "narrowHalfWidthMetres": 85,
+    "initialAlongMetres": [
+      50,
+      780
+    ],
+    "firstBinsM": [
+      50,
+      295,
+      540,
+      780
+    ],
+    "longAlongMetres": [
+      50,
+      1050
+    ],
+    "scopeHeightM": [
+      45,
+      130
+    ]
+  },
+  "conditionalOffLimits": [
+    "Six independently scoped authored source tiles omitted entirely in the source index, including Georgetown even though separately measured.",
+    "Road, roof, ground/other survey, canopy/peer attribution, optical boundaries and actual dynamic flight camera concerns require separate evidence. Do not install from these rankings."
+  ],
+  "provinces": {
+    "Prince County": [
+      {
+        "id": "tignish-rooftops",
+        "county": "Prince County",
+        "sourceStartingHeightM": 52,
+        "firstBandTypes": [
+          6,
+          10,
+          1
+        ],
+        "fullBandTypes": [
+          8,
+          10,
+          1
+        ],
+        "bandCounts": [
+          5,
+          12,
+          0
+        ],
+        "firstNarrowCenter85M": 6,
+        "firstCount": 17,
+        "emittedCandidateTileCounts": [
+          [
+            "q22301",
+            14
+          ],
+          [
+            "q221232",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "indian-river-country-pass",
+        "county": "Prince County",
+        "sourceStartingHeightM": 80,
+        "firstBandTypes": [
+          6,
+          0,
+          1
+        ],
+        "fullBandTypes": [
+          7,
+          0,
+          1
+        ],
+        "bandCounts": [
+          1,
+          2,
+          4
+        ],
+        "firstNarrowCenter85M": 6,
+        "firstCount": 7,
+        "emittedCandidateTileCounts": [
+          [
+            "q03230",
+            7
+          ]
+        ]
+      },
+      {
+        "id": "oleary-railway-low",
+        "county": "Prince County",
+        "sourceStartingHeightM": 65,
+        "firstBandTypes": [
+          1,
+          2,
+          0
+        ],
+        "fullBandTypes": [
+          19,
+          5,
+          0
+        ],
+        "bandCounts": [
+          0,
+          1,
+          2
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 3,
+        "emittedCandidateTileCounts": [
+          [
+            "q20213",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "miscouche-woodlot-pass",
+        "county": "Prince County",
+        "sourceStartingHeightM": 96,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "northcape-wind-low",
+        "county": "Prince County",
+        "sourceStartingHeightM": 122,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-coastal-grass",
+        "county": "Prince County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-fields",
+        "county": "Prince County",
+        "sourceStartingHeightM": 62,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-grassland",
+        "county": "Prince County",
+        "sourceStartingHeightM": 78,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-meadow-low",
+        "county": "Prince County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-open-shore-pass",
+        "county": "Prince County",
+        "sourceStartingHeightM": 72,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "prince-sand-dunes",
+        "county": "Prince County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "seacow-head-coast",
+        "county": "Prince County",
+        "sourceStartingHeightM": 78,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "spinnakers-low",
+        "county": "Prince County",
+        "sourceStartingHeightM": 82,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "west-light",
+        "county": "Prince County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      }
+    ],
+    "Queens County": [
+      {
+        "id": "charlottetown-north-roofs",
+        "county": "Queens County",
+        "sourceStartingHeightM": 52,
+        "firstBandTypes": [
+          45,
+          15,
+          6
+        ],
+        "fullBandTypes": [
+          45,
+          15,
+          6
+        ],
+        "bandCounts": [
+          33,
+          28,
+          5
+        ],
+        "firstNarrowCenter85M": 35,
+        "firstCount": 66,
+        "emittedCandidateTileCounts": [
+          [
+            "q120010",
+            36
+          ],
+          [
+            "q12000133",
+            30
+          ]
+        ]
+      },
+      {
+        "id": "north-rustico-harbour-low",
+        "county": "Queens County",
+        "sourceStartingHeightM": 72,
+        "firstBandTypes": [
+          7,
+          1,
+          1
+        ],
+        "fullBandTypes": [
+          7,
+          1,
+          1
+        ],
+        "bandCounts": [
+          0,
+          0,
+          9
+        ],
+        "firstNarrowCenter85M": 5,
+        "firstCount": 9,
+        "emittedCandidateTileCounts": [
+          [
+            "q03330",
+            9
+          ]
+        ]
+      },
+      {
+        "id": "new-glasgow-river-clyde",
+        "county": "Queens County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          3,
+          2,
+          4
+        ],
+        "fullBandTypes": [
+          4,
+          2,
+          4
+        ],
+        "bandCounts": [
+          3,
+          3,
+          3
+        ],
+        "firstNarrowCenter85M": 4,
+        "firstCount": 9,
+        "emittedCandidateTileCounts": [
+          [
+            "q03310",
+            9
+          ]
+        ]
+      },
+      {
+        "id": "cape-tryon-coast",
+        "county": "Queens County",
+        "sourceStartingHeightM": 82,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "cavendish-dunelands-low",
+        "county": "Queens County",
+        "sourceStartingHeightM": 130,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "cavendish-low",
+        "county": "Queens County",
+        "sourceStartingHeightM": 130,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "dalvay-lake-coastal-pass",
+        "county": "Queens County",
+        "sourceStartingHeightM": 110,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "harbour-low",
+        "county": "Queens County",
+        "sourceStartingHeightM": 115,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "hunter-river-trail",
+        "county": "Queens County",
+        "sourceStartingHeightM": 95,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "queens-coastal-grass",
+        "county": "Queens County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "queens-fields",
+        "county": "Queens County",
+        "sourceStartingHeightM": 62,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "queens-grassland",
+        "county": "Queens County",
+        "sourceStartingHeightM": 78,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "queens-meadow-low",
+        "county": "Queens County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          1,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "queens-sand-dunes",
+        "county": "Queens County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      }
+    ],
+    "Kings County": [
+      {
+        "id": "souris-waterfront-pass",
+        "county": "Kings County",
+        "sourceStartingHeightM": 98,
+        "firstBandTypes": [
+          9,
+          12,
+          8
+        ],
+        "fullBandTypes": [
+          26,
+          15,
+          9
+        ],
+        "bandCounts": [
+          0,
+          7,
+          22
+        ],
+        "firstNarrowCenter85M": 16,
+        "firstCount": 29,
+        "emittedCandidateTileCounts": [
+          [
+            "q130331",
+            29
+          ]
+        ]
+      },
+      {
+        "id": "montague-bridge-low",
+        "county": "Kings County",
+        "sourceStartingHeightM": 64,
+        "firstBandTypes": [
+          8,
+          7,
+          10
+        ],
+        "fullBandTypes": [
+          24,
+          12,
+          10
+        ],
+        "bandCounts": [
+          4,
+          11,
+          10
+        ],
+        "firstNarrowCenter85M": 8,
+        "firstCount": 25,
+        "emittedCandidateTileCounts": [
+          [
+            "q103301",
+            22
+          ],
+          [
+            "q103310",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "basin-head-low",
+        "county": "Kings County",
+        "sourceStartingHeightM": 96,
+        "firstBandTypes": [
+          3,
+          1,
+          0
+        ],
+        "fullBandTypes": [
+          3,
+          1,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          4
+        ],
+        "firstNarrowCenter85M": 4,
+        "firstCount": 4,
+        "emittedCandidateTileCounts": [
+          [
+            "q1330",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "kings-grassland",
+        "county": "Kings County",
+        "sourceStartingHeightM": 78,
+        "firstBandTypes": [
+          1,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          1,
+          0,
+          0
+        ],
+        "bandCounts": [
+          1,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 1,
+        "firstCount": 1,
+        "emittedCandidateTileCounts": [
+          [
+            "q10333",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "kings-coastal-ridge",
+        "county": "Kings County",
+        "sourceStartingHeightM": 126,
+        "firstBandTypes": [
+          0,
+          0,
+          1
+        ],
+        "fullBandTypes": [
+          10,
+          1,
+          1
+        ],
+        "bandCounts": [
+          0,
+          0,
+          1
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 1,
+        "emittedCandidateTileCounts": [
+          [
+            "q12303",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "panmure-head-coast",
+        "county": "Kings County",
+        "sourceStartingHeightM": 78,
+        "firstBandTypes": [
+          1,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          1,
+          0,
+          1
+        ],
+        "bandCounts": [
+          0,
+          0,
+          1
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 1,
+        "emittedCandidateTileCounts": [
+          [
+            "q1120",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "east-light",
+        "county": "Kings County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "georgetown-low",
+        "county": "Kings County",
+        "sourceStartingHeightM": 61,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "kings-coastal-grass",
+        "county": "Kings County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "kings-fields",
+        "county": "Kings County",
+        "sourceStartingHeightM": 62,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "kings-meadow-low",
+        "county": "Kings County",
+        "sourceStartingHeightM": 55,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      },
+      {
+        "id": "kings-sand-dunes",
+        "county": "Kings County",
+        "sourceStartingHeightM": 58,
+        "firstBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "fullBandTypes": [
+          0,
+          0,
+          0
+        ],
+        "bandCounts": [
+          0,
+          0,
+          0
+        ],
+        "firstNarrowCenter85M": 0,
+        "firstCount": 0,
+        "emittedCandidateTileCounts": []
+      }
+    ]
+  }
+}

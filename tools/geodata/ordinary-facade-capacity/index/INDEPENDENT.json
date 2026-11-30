@@ -1,0 +1,226 @@
+{
+  "wire": "9023f2831c261da4dee6a4e10e34debf87d21805a4adfc172a811cdf4f080f0a",
+  "byteLength": 504748,
+  "basePinned": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "exactCpuEngine": "d7437c1992c6eb48aa20db1991a23f9fd1f6500bbccb747dc598ebecba8809a5",
+  "exactClassifier": "3da6417cfaeaea1c3cf9dd2c306a9e812ca97769de5552772bf9348012daecd1",
+  "indexedTiles": 288,
+  "notIndexed": [
+    "q032001",
+    "q03200300",
+    "q10230",
+    "q11220",
+    "q1200031",
+    "q1200120",
+    "q1333"
+  ],
+  "dedicatedHomeModelRowsExcluded": 928,
+  "census": {
+    "shells": 40859,
+    "acceptedWallPairs": 205238,
+    "wholeFeatureSpanVerticesNotEligibleWallRanges": 2167794
+  },
+  "perShapeCounts": {
+    "1": 27201,
+    "2": 11331,
+    "3": 2327
+  },
+  "regionsAsEastingBandsNotCounties": {
+    "west": {
+      "selectedShells": 13282,
+      "selectedFaces": 67015,
+      "kinds": [
+        8840,
+        3835,
+        607
+      ],
+      "candidateTiles": 100
+    },
+    "center": {
+      "selectedShells": 21669,
+      "selectedFaces": 109587,
+      "kinds": [
+        14131,
+        6040,
+        1498
+      ],
+      "candidateTiles": 150
+    },
+    "east": {
+      "selectedShells": 5908,
+      "selectedFaces": 28636,
+      "kinds": [
+        4230,
+        1456,
+        222
+      ],
+      "candidateTiles": 38
+    }
+  },
+  "exactSameReportedProjectedCohortsAll40": "2fc6805baa5e68835f9501cf5e1e5a79288b22a68d7711742c929eab23e09d51",
+  "countyLeads": {
+    "Prince County": {
+      "id": "tignish-rooftops",
+      "county": "Prince County",
+      "sourceStartingHeightM": 52,
+      "firstBandTypes": [
+        6,
+        10,
+        1
+      ],
+      "fullBandTypes": [
+        8,
+        10,
+        1
+      ],
+      "bandCounts": [
+        5,
+        12,
+        0
+      ],
+      "firstNarrowCenter85M": 6,
+      "firstCount": 17,
+      "emittedCandidateTileCounts": [
+        [
+          "q22301",
+          14
+        ],
+        [
+          "q221232",
+          3
+        ]
+      ]
+    },
+    "Queens County": {
+      "id": "charlottetown-north-roofs",
+      "county": "Queens County",
+      "sourceStartingHeightM": 52,
+      "firstBandTypes": [
+        45,
+        15,
+        6
+      ],
+      "fullBandTypes": [
+        45,
+        15,
+        6
+      ],
+      "bandCounts": [
+        33,
+        28,
+        5
+      ],
+      "firstNarrowCenter85M": 35,
+      "firstCount": 66,
+      "emittedCandidateTileCounts": [
+        [
+          "q120010",
+          36
+        ],
+        [
+          "q12000133",
+          30
+        ]
+      ]
+    },
+    "Kings County": {
+      "id": "souris-waterfront-pass",
+      "county": "Kings County",
+      "sourceStartingHeightM": 98,
+      "firstBandTypes": [
+        9,
+        12,
+        8
+      ],
+      "fullBandTypes": [
+        26,
+        15,
+        9
+      ],
+      "bandCounts": [
+        0,
+        7,
+        22
+      ],
+      "firstNarrowCenter85M": 16,
+      "firstCount": 29,
+      "emittedCandidateTileCounts": [
+        [
+          "q130331",
+          29
+        ]
+      ]
+    }
+  },
+  "counterexamplesToAnyActiveOrUnqualifiedSafeCandidateList": [
+    {
+      "tile": "q130331",
+      "ordinal": 72,
+      "existingScope": "Souris explicit Hall finish",
+      "shape": 3,
+      "acceptedWallPairs": 4,
+      "wholeFeatureSpan": [
+        4866,
+        4914
+      ],
+      "countedInInitialStaticCohorts": [
+        "souris-waterfront-pass"
+      ]
+    },
+    {
+      "tile": "q130331",
+      "ordinal": 38,
+      "existingScope": "protected Crockett co-owner",
+      "shape": 2,
+      "acceptedWallPairs": 5,
+      "wholeFeatureSpan": [
+        2520,
+        2559
+      ],
+      "countedInInitialStaticCohorts": []
+    },
+    {
+      "tile": "q130331",
+      "ordinal": 170,
+      "existingScope": "Souris McLean surface",
+      "shape": 3,
+      "acceptedWallPairs": 12,
+      "wholeFeatureSpan": [
+        11655,
+        11793
+      ],
+      "countedInInitialStaticCohorts": [
+        "souris-waterfront-pass"
+      ]
+    },
+    {
+      "tile": "q103301",
+      "ordinal": 232,
+      "existingScope": "existing independently scoped Montague Hall",
+      "shape": 3,
+      "acceptedWallPairs": 6,
+      "wholeFeatureSpan": [
+        17412,
+        17469
+      ],
+      "countedInInitialStaticCohorts": [
+        "montague-bridge-low"
+      ]
+    },
+    {
+      "tile": "q103301",
+      "ordinal": 350,
+      "existingScope": "existing independently scoped Croft studio",
+      "shape": 1,
+      "acceptedWallPairs": 4,
+      "wholeFeatureSpan": [
+        25626,
+        25668
+      ],
+      "countedInInitialStaticCohorts": []
+    }
+  ],
+  "containsGeographicCoordinatesOnWire": false,
+  "packedTileOrdinalPointersAreJoinableToShippedPublicAtlas": true,
+  "sceneDrawOrInstallationAuthority": false
+}
