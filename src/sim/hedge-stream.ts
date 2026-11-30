@@ -58,6 +58,73 @@ export function decodeHedgeChunk(raw:ArrayBuffer,count:number,ox:number,oz:numbe
  }
  return positions;
 }
+// This policy belongs only to the four optional JSON metadata reads below.
+// Do not share its delays/decisions with a binary PackedBytes reader.
+const catalogueBackoff=[180,480] as const;
+const catalogueTransientStatus=new Set([408,500,502,503,504]);
+class InterruptedHedgeCatalogue extends Error {}
+const ownsDeadline=(signal:AbortSignal)=>signal.aborted&&signal.reason instanceof DOMException&&signal.reason.name==='TimeoutError';
+const interrupted=(e:unknown,signal:AbortSignal)=>ownsDeadline(signal)&&e instanceof DOMException&&(e.name==='TimeoutError'||e.name==='AbortError');
+type CatalogueTiming=Readonly<{timeout:(ms:number)=>AbortSignal;sleep:(ms:number)=>Promise<void>}>;
+const nativeCatalogueTiming:CatalogueTiming={timeout:ms=>AbortSignal.timeout(ms),sleep:ms=>new Promise(resolve=>setTimeout(resolve,ms))};
+const hasSigned=(data:unknown,key:string,hash:string)=>!!data&&typeof data==='object'&&(data as Record<string,unknown>)[key]===hash;
+
+async function readHedgeCatalogue(base:string,path:string,fetcher:typeof fetch,timing:CatalogueTiming){
+ const root=base+'world/';
+ const sources=[path+'index.json',root+'cover.json',root+'roads.json',root+'buildings/index.json'] as const;
+ const read=async (i:number)=>{
+  const signal=timing.timeout(8000);
+  let response:Response;
+  try{response=await fetcher(sources[i],{signal});}
+  catch(e){
+   if((e instanceof TypeError&&(!signal.aborted||ownsDeadline(signal)))||interrupted(e,signal))throw new InterruptedHedgeCatalogue('Metadata request interrupted',{cause:e});
+   throw e;
+  }
+  if(!response.ok){
+   if(!catalogueTransientStatus.has(response.status))throw Error('No hedgerow source: '+response.status);
+   // A failed transient response may still own a body. Finish canceling
+   // it before starting any replacement request. Permanent errors keep
+   // the old prompt fallback instead of waiting for siblings.
+   try{await response.body?.cancel();}catch{/** Already stopped or failed. */}
+   throw new InterruptedHedgeCatalogue('Metadata HTTP '+response.status);
+  }
+  let data:unknown;
+  try{data=await response.json();}
+  catch(e){
+   // A disrupted body is retryable. JSON syntax, encoding and arbitrary
+   // TypeError from a consumed/invalid body are not promoted to transport.
+   if(interrupted(e,signal))throw new InterruptedHedgeCatalogue('Metadata body interrupted',{cause:e});
+   throw e;
+  }
+  if(i===0){
+   const m=data as Catalogue;
+   if(!validHedgeCatalogue(m))throw Error('Invalid hedgerow catalogue');
+   return m;
+  }
+  const good=i===1?hasSigned(data,'compressedSha256',coastSHA):i===2?hasSigned(data,'sha256',roadSHA):hasSigned(data,'sha256',buildingSHA);
+  if(!good)throw Error('Invalid hedgerow source');
+  return undefined;
+ };
+ // Start the exact four original requests together. Successful sources are
+ // kept for this bootstrap; any permanent sibling vetoes further recovery.
+ let pending=[0,1,2,3],catalogue:Catalogue|undefined;
+ for(let attempt=0;;attempt++){
+  const settled=await Promise.all(pending.map(i=>read(i).catch((e:unknown)=>{
+   if(e instanceof InterruptedHedgeCatalogue)return e;
+   throw e;
+  }))),retry:number[]=[];
+  for(let j=0;j<settled.length;j++){
+   const result=settled[j];
+   if(result instanceof InterruptedHedgeCatalogue)retry.push(pending[j]);
+   else if(result)catalogue=result;
+  }
+  if(!retry.length&&catalogue)return catalogue;
+  if(!retry.length||attempt>=catalogueBackoff.length)throw Error('Hedgerow metadata unavailable');
+  await timing.sleep(catalogueBackoff[attempt]);
+  pending=retry;
+ }
+}
+
 export class HedgeStream {
  private readonly loaded=new Map<Tile,Float32Array>();
  private readonly inflight=new Set<Tile>();
@@ -66,7 +133,7 @@ export class HedgeStream {
  private x=Infinity;private z=Infinity;
  private version=0;private unavailable=false;
  private hold=Promise.resolve();
- constructor(base:string,fetcher:typeof fetch=fetch){
+ constructor(base:string,fetcher:typeof fetch=fetch,catalogueTiming:CatalogueTiming=nativeCatalogueTiming){
   this.hold=(async()=>{
    const path=base+'world/woodland/hedgerows-v1/';
    const req:typeof fetch=async(url,init)=>{
@@ -81,11 +148,7 @@ export class HedgeStream {
    try{
     // Decline outdated derived exclusions after replacing any shipped
     // source layer, rather than putting woody art through new roads/roofs.
-    const root=base+'world/';
-    const read=async(url:string)=>{const r=await req(url);if(!r.ok)throw Error('No hedgerow source');return await r.json();};
-    const [m,c,r,b]=await Promise.all([read(path+'index.json'),read(root+'cover.json'),
-      read(root+'roads.json'),read(root+'buildings/index.json')]) as [Catalogue,{compressedSha256?:string},{sha256?:string},{sha256?:string}];
-    if(!validHedgeCatalogue(m)||c.compressedSha256!==coastSHA||r.sha256!==roadSHA||b.sha256!==buildingSHA)throw Error('Invalid hedgerow source');
+    const m=await readHedgeCatalogue(base,path,fetcher,catalogueTiming);
     this.packs=m.packs.map(a=>new PackedBytes(path+a.file,a.bytes,req));
     this.tiles=m.tiles.map(t=>{const [i,j]=t.id.split('-').map(Number);return {...t,x:nw.x+i*dx,z:nw.z+j*dz};});
     this.schedule();
