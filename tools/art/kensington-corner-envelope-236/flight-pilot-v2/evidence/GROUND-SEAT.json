@@ -1,0 +1,492 @@
+{
+  "scope": "signed stock virtual regular floor + locally placed LOD1 appearance only; no physics changes or real survey",
+  "sourceNative": "c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832",
+  "stockPosition": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+  "GLB": "d9fbb529b4504568c30731c5217a96204fbfc661d351a9e129fc5affd54ded8f",
+  "fitCPU": {
+    "orientationColumns": [
+      [
+        0.9038294158664552,
+        0.0,
+        0.42789296209975514
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        -0.42789296209975514,
+        0.0,
+        0.9038294158664552
+      ]
+    ],
+    "position": [
+      -33794.8851309443,
+      31.21458625793457,
+      6476.467054227784
+    ],
+    "nominalCapAndWallToeExact": true
+  },
+  "actualModelAABB": {
+    "min": [
+      -33802.4143559052,
+      31.21458625793457,
+      6462.794233276447
+    ],
+    "max": [
+      -33771.1655270879,
+      42.134952545166016,
+      6477.698353364509
+    ]
+  },
+  "proofBoxXZ20mm": [
+    [
+      -33802.4343559052,
+      6462.7742332764465
+    ],
+    [
+      -33771.1455270879,
+      6477.718353364509
+    ]
+  ],
+  "sideMarginToTileM": 2755.7506447231717,
+  "boundToF64AndF32": true,
+  "surfaceProof": [
+    {
+      "mode": "F64",
+      "facets": [
+        {
+          "triangle": 11973,
+          "u16": [
+            6152,
+            6153,
+            6040
+          ],
+          "patchAreaM2": 21.954036420001266
+        },
+        {
+          "triangle": 11974,
+          "u16": [
+            6040,
+            6153,
+            6041
+          ],
+          "patchAreaM2": 0.7122544858492285
+        },
+        {
+          "triangle": 11975,
+          "u16": [
+            6153,
+            6154,
+            6041
+          ],
+          "patchAreaM2": 13.960527209921331
+        },
+        {
+          "triangle": 12196,
+          "u16": [
+            6152,
+            6265,
+            6153
+          ],
+          "patchAreaM2": 159.70849576943067
+        },
+        {
+          "triangle": 12197,
+          "u16": [
+            6265,
+            6266,
+            6153
+          ],
+          "patchAreaM2": 98.60632621899333
+        },
+        {
+          "triangle": 12198,
+          "u16": [
+            6153,
+            6266,
+            6154
+          ],
+          "patchAreaM2": 172.64237515634764
+        }
+      ],
+      "copyVertexIDs": [
+        6040,
+        6041,
+        6152,
+        6153,
+        6154,
+        6265,
+        6266
+      ],
+      "patchAreaM2": 467.5840152605434,
+      "toeEdges": [
+        {
+          "sourceEdge": 0,
+          "facet": [
+            11973,
+            12196,
+            12197
+          ],
+          "oldToeBurialM": [
+            0.6477697386365975,
+            0.7332090703999512
+          ]
+        },
+        {
+          "sourceEdge": 1,
+          "facet": [
+            12197,
+            12198
+          ],
+          "oldToeBurialM": [
+            0.5456499193089996,
+            0.6477697386365975
+          ]
+        },
+        {
+          "sourceEdge": 2,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.43057048463551695,
+            0.5456499193089996
+          ]
+        },
+        {
+          "sourceEdge": 3,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.43057048463551695,
+            0.508191693535629
+          ]
+        },
+        {
+          "sourceEdge": 4,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.508191693535629,
+            0.6193359168779082
+          ]
+        },
+        {
+          "sourceEdge": 5,
+          "facet": [
+            12197,
+            12198
+          ],
+          "oldToeBurialM": [
+            0.6193359168779082,
+            0.7663059480749226
+          ]
+        },
+        {
+          "sourceEdge": 6,
+          "facet": [
+            12197
+          ],
+          "oldToeBurialM": [
+            0.7663059480749226,
+            0.7771095400860446
+          ]
+        },
+        {
+          "sourceEdge": 7,
+          "facet": [
+            12196,
+            12197
+          ],
+          "oldToeBurialM": [
+            0.7771095400860446,
+            0.8117844246289394
+          ]
+        },
+        {
+          "sourceEdge": 8,
+          "facet": [
+            12196
+          ],
+          "oldToeBurialM": [
+            0.7539768094431807,
+            0.8117844246289394
+          ]
+        },
+        {
+          "sourceEdge": 9,
+          "facet": [
+            11973,
+            12196
+          ],
+          "oldToeBurialM": [
+            0.7199992576921872,
+            0.7539768094431807
+          ]
+        }
+      ],
+      "minimumStockToeBurialM": 0.43057048463551695,
+      "thresholdFacet": 12196,
+      "thresholdHeightRangeAbsoluteVirtualM": [
+        32.65195155799192,
+        32.67681558230349
+      ],
+      "thresholdTopMinAboveM": 0.10277073285153904,
+      "thresholdLipBurialLowerBoundM": 0.019365317223488887,
+      "thresholdAllEightCornersRelativeFloor": [
+        -0.06069214460706718,
+        -0.04422934153505764,
+        -0.038365251419961055,
+        -0.022471480435065416,
+        0.10277073285153904,
+        0.12430779817247384,
+        0.12452859395153126,
+        0.14663469135957996
+      ]
+    },
+    {
+      "mode": "worldF32-sequential",
+      "facets": [
+        {
+          "triangle": 11973,
+          "u16": [
+            6152,
+            6153,
+            6040
+          ],
+          "patchAreaM2": 21.95404496103277
+        },
+        {
+          "triangle": 11974,
+          "u16": [
+            6040,
+            6153,
+            6041
+          ],
+          "patchAreaM2": 0.7122398831294049
+        },
+        {
+          "triangle": 11975,
+          "u16": [
+            6153,
+            6154,
+            6041
+          ],
+          "patchAreaM2": 13.960134764652711
+        },
+        {
+          "triangle": 12196,
+          "u16": [
+            6152,
+            6265,
+            6153
+          ],
+          "patchAreaM2": 159.71034951498723
+        },
+        {
+          "triangle": 12197,
+          "u16": [
+            6265,
+            6266,
+            6153
+          ],
+          "patchAreaM2": 98.60762238307917
+        },
+        {
+          "triangle": 12198,
+          "u16": [
+            6153,
+            6266,
+            6154
+          ],
+          "patchAreaM2": 172.63962375366222
+        }
+      ],
+      "copyVertexIDs": [
+        6040,
+        6041,
+        6152,
+        6153,
+        6154,
+        6265,
+        6266
+      ],
+      "patchAreaM2": 467.58401526054354,
+      "toeEdges": [
+        {
+          "sourceEdge": 0,
+          "facet": [
+            11973,
+            12196,
+            12197
+          ],
+          "oldToeBurialM": [
+            0.6478648782527117,
+            0.7332764108422047
+          ]
+        },
+        {
+          "sourceEdge": 1,
+          "facet": [
+            12197,
+            12198
+          ],
+          "oldToeBurialM": [
+            0.5457180969786428,
+            0.6478648782527117
+          ]
+        },
+        {
+          "sourceEdge": 2,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.4306741339678837,
+            0.5457180969786428
+          ]
+        },
+        {
+          "sourceEdge": 3,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.4306741339678837,
+            0.5082533325356664
+          ]
+        },
+        {
+          "sourceEdge": 4,
+          "facet": [
+            12198
+          ],
+          "oldToeBurialM": [
+            0.5082533325356664,
+            0.6193447205019638
+          ]
+        },
+        {
+          "sourceEdge": 5,
+          "facet": [
+            12197,
+            12198
+          ],
+          "oldToeBurialM": [
+            0.6193447205019638,
+            0.7663760714947969
+          ]
+        },
+        {
+          "sourceEdge": 6,
+          "facet": [
+            12197
+          ],
+          "oldToeBurialM": [
+            0.7663760714947969,
+            0.7771350529822811
+          ]
+        },
+        {
+          "sourceEdge": 7,
+          "facet": [
+            12196,
+            12197
+          ],
+          "oldToeBurialM": [
+            0.7771350529822811,
+            0.8118616710805853
+          ]
+        },
+        {
+          "sourceEdge": 8,
+          "facet": [
+            12196
+          ],
+          "oldToeBurialM": [
+            0.7540252815592439,
+            0.8118616710805853
+          ]
+        },
+        {
+          "sourceEdge": 9,
+          "facet": [
+            11973,
+            12196
+          ],
+          "oldToeBurialM": [
+            0.7200573702266375,
+            0.7540252815592439
+          ]
+        }
+      ],
+      "minimumStockToeBurialM": 0.4306741339678837,
+      "thresholdFacet": 12196,
+      "thresholdHeightRangeAbsoluteVirtualM": [
+        32.65202976632449,
+        32.67688448473104
+      ],
+      "thresholdTopMinAboveM": 0.10270230726114704,
+      "thresholdLipBurialLowerBoundM": 0.01944352555605633,
+      "thresholdAllEightCornersRelativeFloor": [
+        -0.06069815253147226,
+        -0.044297051869712334,
+        -0.038443340543238946,
+        -0.02253821556696778,
+        0.10270230726114704,
+        0.12430322075954336,
+        0.1244611435638916,
+        0.14655803274777668
+      ]
+    }
+  ],
+  "compactScope": {
+    "orderedVertexIDs": [
+      6040,
+      6041,
+      6152,
+      6153,
+      6154,
+      6265,
+      6266
+    ],
+    "orderedFaceIDs": [
+      11973,
+      11974,
+      11975,
+      12196,
+      12197,
+      12198
+    ],
+    "PrawSHA256": "97aa0836a2d5d64b1203bfbe28c949b021261cb0cf40afea64f41c0bd2af4c55",
+    "UVrawSHA256": "bc02adeabbe24c7649b410218ae1ca811ad832bca102fbc9711a1ce7743cf373",
+    "ErawSHA256": "8a9ef20fe39d277a2b013f6c71a932b7e57eb2ab32e8f230188f2bb36ad84b23"
+  },
+  "signedCover": {
+    "compressed": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "decoded": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "CRangeMinMax": [
+      10,
+      50
+    ],
+    "GRangeMinMax": [
+      255,
+      255
+    ],
+    "usedTapCount": 9,
+    "tapInclusiveXZ": [
+      [
+        1337,
+        1542
+      ],
+      [
+        1339,
+        1544
+      ]
+    ]
+  }
+}

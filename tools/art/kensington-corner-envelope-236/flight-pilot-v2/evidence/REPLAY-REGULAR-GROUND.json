@@ -1,0 +1,108 @@
+{
+  "scope": "exact canonical World.patch/stitch reconstruction against historical native three fixed cuts; neither accesses nor alters a current GL tag",
+  "sourceReceipt": "c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832",
+  "baseCompressed": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4",
+  "baseDecoded": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "three": "187",
+  "worldTile": "10-12",
+  "originHistoricLiveCPU": [
+    -33511.66958390932,
+    0,
+    6568.609494547921
+  ],
+  "replayedCPURecipe": [
+    -33511.669583909315,
+    0,
+    6568.609494547921
+  ],
+  "CPUOriginResidualM": 7.275957614183426e-12,
+  "originNativeF32": [
+    -33511.66796875,
+    0,
+    6568.609375
+  ],
+  "worldExtentsXZ": [
+    -36558.18500062837,
+    3637.9991046727228,
+    -30465.154167190263,
+    9499.219884423119
+  ],
+  "stepXZ": [
+    54.40206101284025,
+    52.33232839062854
+  ],
+  "regularNoSurvey": true,
+  "seam": "112:56,56,56,56",
+  "cpuPositionVersionReference": 2,
+  "baseUnstitchedPositionSHA256": "77698ce3c799477102770da2fb986831d1222cadce214f5dcf60e659b2dcbb77",
+  "typed": {
+    "position": {
+      "bytes": 153228,
+      "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+    },
+    "uv": {
+      "bytes": 102152,
+      "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+    },
+    "index": {
+      "bytes": 150528,
+      "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    }
+  },
+  "inactiveCPUNormal": {
+    "bytes": 153228,
+    "sha256": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+    "note": "CPU Three plane reconstruction only, original GLSL SURVEY_LIGHT disabled, reflected linked cases do not bind it"
+  },
+  "nativeLink": {
+    "35632": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046",
+    "35633": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+  },
+  "old": [
+    {
+      "cut": 190,
+      "d": 193.13629924414712,
+      "object": 600,
+      "geometry": 1477,
+      "material": 226,
+      "programHistoricalHandle": 152,
+      "vaoHistoricalHandle": 227,
+      "native": [
+        4,
+        75264,
+        5123,
+        0
+      ]
+    },
+    {
+      "cut": 235,
+      "d": 237.33165282632058,
+      "object": 600,
+      "geometry": 1477,
+      "material": 226,
+      "programHistoricalHandle": 152,
+      "vaoHistoricalHandle": 227,
+      "native": [
+        4,
+        75264,
+        5123,
+        0
+      ]
+    },
+    {
+      "cut": 330,
+      "d": 334.24290941015045,
+      "object": 600,
+      "geometry": 1477,
+      "material": 226,
+      "programHistoricalHandle": 152,
+      "vaoHistoricalHandle": 227,
+      "native": [
+        4,
+        75264,
+        5123,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "scope": "private detached actual browser, default frame pair/restore only; V status app-level; no native exit signed queue, no product clearance",
+  "receipt": "979489e757bb99752a1b15713c7c6571197bd493cb8e1f2cd71b59e4904bc8a3",
+  "observer": "a0a84e7a07fb5382b5f3af40e114fafae93e9de11a608928a7c162f8668ca72c",
+  "raster": [
+    1280,
+    720
+  ],
+  "complete": true,
+  "physicalAdmitted": true,
+  "camera": [
+    -33752.18371618571,
+    99.13167587992452,
+    6573.44365773707
+  ],
+  "distance": 238.46495011369254,
+  "simTime": 4.677777777777764,
+  "deltas": {
+    "changed": 12356,
+    "outside": 0,
+    "strong4": 12283,
+    "strong16": 9379,
+    "alpha": false,
+    "opaque": true,
+    "deltaBBox": [
+      610,
+      297,
+      778,
+      398
+    ],
+    "closedSupportBBox": [
+      610,
+      297,
+      778,
+      400
+    ],
+    "portions": [
+      12965,
+      12991,
+      12994
+    ],
+    "oldEqualsRestore": true,
+    "p10p50p90p99": [
+      11.0,
+      36.0,
+      63.0,
+      124.0
+    ]
+  },
+  "drawObservations": {
+    "oldArrays": 1,
+    "residual": 1,
+    "artPrimitiveCount": 13,
+    "sameRestoreOrder": true,
+    "totalObservedGroundTupleIn3": [
+      1,
+      1,
+      1
+    ],
+    "exactThirteenAndResidual": true,
+    "removedOnlyOne": true,
+    "actualReportedCalls": [
+      182,
+      195,
+      182
+    ],
+    "actualReportedTriangles": [
+      252996,
+      258204,
+      252996
+    ]
+  },
+  "pairRawMeetsIndependentScope": true,
+  "appViewRetire": [
+    {
+      "phase": "stock",
+      "admitted": false,
+      "choice": "art",
+      "drawn": false,
+      "mode": "flight",
+      "ground": "ready",
+      "route": "kensington-broadway-low",
+      "selected": "kensington-broadway-low",
+      "view": 0,
+      "d": 277.56618697139896,
+      "simTime": 5.444444444444428,
+      "count": 75,
+      "probeConsumed": true,
+      "ownerNear": 65.04664015070584
+    },
+    {
+      "phase": "stock",
+      "admitted": false,
+      "choice": "art",
+      "drawn": false,
+      "mode": "flight",
+      "ground": "ready",
+      "route": "kensington-broadway-low",
+      "selected": "kensington-broadway-low",
+      "view": 3,
+      "d": 277.56618697139896,
+      "simTime": 5.444444444444428,
+      "count": 75,
+      "probeConsumed": true,
+      "ownerNear": 65.04664015070584
+    }
+  ],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:34295/world/detail/index.json",
+      "why": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:34295/world/woodland/hedgerows-v1/hedge-01.pack",
+      "why": "net::ERR_ABORTED"
+    }
+  ]
+}
