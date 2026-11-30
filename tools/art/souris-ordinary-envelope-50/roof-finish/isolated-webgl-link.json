@@ -1,0 +1,138 @@
+{
+  "scope": "isolated exact archive geometry and current source shader; no town optics claim",
+  "info": {
+    "untouched": {
+      "draws": [
+        {
+          "args": [
+            4,
+            34197,
+            5123,
+            0
+          ],
+          "realProgram": true,
+          "linked": true,
+          "E": true,
+          "P": {
+            "k": 0,
+            "bound": true,
+            "on": true
+          },
+          "mark": {
+            "k": -1,
+            "bound": false,
+            "on": false
+          },
+          "town": {
+            "k": 6,
+            "bound": true,
+            "on": true
+          }
+        }
+      ],
+      "errors": 0,
+      "shaderErrors": []
+    },
+    "neutral": {
+      "draws": [
+        {
+          "args": [
+            4,
+            34197,
+            5123,
+            0
+          ],
+          "realProgram": true,
+          "linked": true,
+          "E": true,
+          "P": {
+            "k": 0,
+            "bound": true,
+            "on": true
+          },
+          "mark": {
+            "k": 6,
+            "bound": true,
+            "on": true
+          },
+          "town": {
+            "k": 7,
+            "bound": true,
+            "on": true
+          }
+        }
+      ],
+      "errors": 0,
+      "shaderErrors": []
+    },
+    "roof": {
+      "draws": [
+        {
+          "args": [
+            4,
+            34197,
+            5123,
+            0
+          ],
+          "realProgram": true,
+          "linked": true,
+          "E": true,
+          "P": {
+            "k": 0,
+            "bound": true,
+            "on": true
+          },
+          "mark": {
+            "k": 6,
+            "bound": true,
+            "on": true
+          },
+          "town": {
+            "k": 7,
+            "bound": true,
+            "on": true
+          }
+        }
+      ],
+      "errors": 0,
+      "shaderErrors": []
+    },
+    "restore": {
+      "draws": [
+        {
+          "args": [
+            4,
+            34197,
+            5123,
+            0
+          ],
+          "realProgram": true,
+          "linked": true,
+          "E": true,
+          "P": {
+            "k": 0,
+            "bound": true,
+            "on": true
+          },
+          "mark": {
+            "k": -1,
+            "bound": false,
+            "on": false
+          },
+          "town": {
+            "k": 6,
+            "bound": true,
+            "on": true
+          }
+        }
+      ],
+      "errors": 0,
+      "shaderErrors": []
+    }
+  },
+  "baselineNeutralEqual": true,
+  "baselineRestoreEqual": true,
+  "shadedChanges": true,
+  "samples": 4,
+  "browserErrors": []
+}
