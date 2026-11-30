@@ -1,0 +1,50 @@
+{
+  "scope": "Full r187 source expansion on a no-GL sink; symmetric ES310/stock average() rename for shaderc compatibility only. No WebGL linkage or optics.",
+  "libSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "fourCases": [
+    {
+      "case": "ordinary pbr reference",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "db8cc837281cc0b68b4164b660f61ccf0b5a1cef993fbed69df2b955d44d3a9b",
+      "compatibilityES310SHA256": "2c3525a4060bcb448af1453d20974856fe5ccc3a00e900c8f1f4cf1622c4e819"
+    },
+    {
+      "case": "ordinary pbr reference",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "c098da59519b83a89bef08eb11bbbff956f596a0129688874bff06196d93b9b1",
+      "compatibilityES310SHA256": "880de40ecff4050ed38eb2be85c27bd054c3d41611620cef77fb26eca0317aff"
+    },
+    {
+      "case": "authored port",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "d4071061a4b6c5253fcdaf508bb5521f9582d240c5fb9521f89eeeddbdad2c5d",
+      "compatibilityES310SHA256": "9cb7b5f70aa7429c7317f74c36bd335c93d124e6f2a8e3caea130aa69b161f50"
+    },
+    {
+      "case": "authored port",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "c33223c2276ef6fb7d4f2dd7c45ce8d188c86d573a4642fbbfabd8c6810ae91a",
+      "compatibilityES310SHA256": "535b4a63e04a26503782dfa5a46a14b3d98ba8a5dad3c0be50b79c9cbb1bfbf4"
+    }
+  ],
+  "negative": {
+    "case": "reserved-keyword negative",
+    "stage": "fragment",
+    "status": 2,
+    "notes": [
+      "port-wall-grammar.glsl:3145: error: 'patch' : Reserved word.",
+      "port-wall-grammar.glsl:3145: error: '' :  syntax error, unexpected PATCH, expecting COMMA or SEMICOLON"
+    ],
+    "expandedES300SHA256": null,
+    "compatibilityES310SHA256": "52ca41ad2f0f729a7abcbc085d9be0a186568d16489db8bd8f262575fde29fd5"
+  },
+  "native": false
+}
