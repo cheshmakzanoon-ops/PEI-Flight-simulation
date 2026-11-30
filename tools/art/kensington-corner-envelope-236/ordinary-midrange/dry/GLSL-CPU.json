@@ -1,0 +1,50 @@
+{
+  "scope": "Full r187 source expansion on a no-GL sink; symmetric ES310/stock average() rename for shaderc compatibility only. No WebGL linkage or optics.",
+  "libSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "fourCases": [
+    {
+      "case": "signed old AEB",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "5525932130cc7d2aa34bf5b58f83fb48b956fad3f60c6f617b39ca96e857875d",
+      "compatibilityES310SHA256": "680b8f3f0bbd0d9372e9b4110ff1a2f235665ce0d22d515e261682934864adf3"
+    },
+    {
+      "case": "signed old AEB",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "3f9e34cf6b5792411a4e7452dc984a1870239cf5e75ed07b775ef2bd25745c92",
+      "compatibilityES310SHA256": "c9b5c39d329ea15dcda66c67ef31aa8984b1c4244fae7191ab121c8f8083deaa"
+    },
+    {
+      "case": "packed mid AEB",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "a81e794708fd2f9914f243a2fd080799f473256e1606bb3274cc28f6ae3bb23a",
+      "compatibilityES310SHA256": "c8dde639b7fab05fc586ca4a062fb7657da719948131e011ac61764111202da5"
+    },
+    {
+      "case": "packed mid AEB",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "1b715da45503807a3427f1c49fdb504c6f4207328fca8b1f7f6b3ac23ba52322",
+      "compatibilityES310SHA256": "1d1df702c2a38f1bf3dc011423c31f31171ccf52174a5952382c257856edefa8"
+    }
+  ],
+  "negative": {
+    "case": "reserved-keyword negative",
+    "stage": "fragment",
+    "status": 2,
+    "notes": [
+      "mid-wall-grammar.glsl:454: error: 'patch' : Reserved word.",
+      "mid-wall-grammar.glsl:454: error: '' :  syntax error, unexpected PATCH, expecting COMMA or SEMICOLON"
+    ],
+    "expandedES300SHA256": null,
+    "compatibilityES310SHA256": "053abdffdd9827795065bb0e9d3c8e96f7a95716f589ed56f39b6687d34700b4"
+  },
+  "native": false
+}
