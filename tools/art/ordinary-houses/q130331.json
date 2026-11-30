@@ -1,0 +1,116 @@
+{
+  "scope": "Development-only plans on nominal walls. No current property/use/opening/road access or visual/install claim.",
+  "tile": "q130331",
+  "atlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "tileWire": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+  "sourceRoad": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "totals": {
+    "candidates": 166,
+    "mappedFacing": 92,
+    "doors": 79,
+    "openings": 1385
+  },
+  "compactRosterSHA256": "ea02302bdc9299490f31a65c8ab5319f2ec5b265efeb85be322401fa2605df5f",
+  "wallPlanExamples": [
+    {
+      "ordinal": 10,
+      "row": "597cfcdc50050ca384557960df1db737099f4bef3650449ea2cac18036ad3491",
+      "areaM2": 126.92856907844543,
+      "eaveM": 5.0545,
+      "front": {
+        "side": 7,
+        "road": {
+          "distanceM": 10.397295203200475,
+          "outwardCosine": 0.9986807648809799,
+          "mapped": true,
+          "merit": 10.402572143676554,
+          "ordinal": 12874,
+          "part": 0
+        }
+      },
+      "wallFinish": "painted clapboard",
+      "openingCount": 11,
+      "illustratedDoors": 1
+    },
+    {
+      "ordinal": 25,
+      "row": "cdd68e00850a8645f0ffdc905b66aaaf40e922ac817aac83e3c68aef4c88499a",
+      "areaM2": 138.5206674337387,
+      "eaveM": 5.6925,
+      "front": {
+        "side": 3,
+        "road": {
+          "distanceM": 8.016993860746787,
+          "outwardCosine": 0.9993147879139387,
+          "mapped": true,
+          "merit": 8.019734709091033,
+          "ordinal": 12874,
+          "part": 0
+        }
+      },
+      "wallFinish": "vertical siding",
+      "openingCount": 21,
+      "illustratedDoors": 1
+    },
+    {
+      "ordinal": 32,
+      "row": "bfbe531371999a8f055d4ecc23783ab18735c2fdb618f074ed09f0f06211379d",
+      "areaM2": 86.87033927440643,
+      "eaveM": 4.158,
+      "front": {
+        "side": 0,
+        "road": {
+          "distanceM": 11.15390208437015,
+          "outwardCosine": 0.9999430348726357,
+          "mapped": true,
+          "merit": 11.154129944879607,
+          "ordinal": 12889,
+          "part": 0
+        }
+      },
+      "wallFinish": "vertical siding",
+      "openingCount": 9,
+      "illustratedDoors": 1
+    },
+    {
+      "ordinal": 82,
+      "row": "539389b26279105b829f0465c30699c1e2dda142116fad439d1582e1f0244813",
+      "areaM2": 141.89120745658875,
+      "eaveM": 3.1,
+      "front": {
+        "side": 0,
+        "road": {
+          "distanceM": 16.176143815902016,
+          "outwardCosine": 0.9995893989928639,
+          "mapped": true,
+          "merit": 16.17778621993056,
+          "ordinal": 12836,
+          "part": 0
+        }
+      },
+      "wallFinish": "smooth plaster",
+      "openingCount": 13,
+      "illustratedDoors": 1
+    },
+    {
+      "ordinal": 103,
+      "row": "d5803b74f623c8ddfc0d6e8395de93318d8b259143c9984aa9fc9a42ebd0a5c2",
+      "areaM2": 80.37244999408722,
+      "eaveM": 4.697,
+      "front": {
+        "side": 0,
+        "road": {
+          "distanceM": 14.643045435407808,
+          "outwardCosine": 0.9998052659032238,
+          "mapped": true,
+          "merit": 14.643824371794913,
+          "ordinal": 12858,
+          "part": 0
+        }
+      },
+      "wallFinish": "smooth plaster",
+      "openingCount": 8,
+      "illustratedDoors": 1
+    }
+  ]
+}

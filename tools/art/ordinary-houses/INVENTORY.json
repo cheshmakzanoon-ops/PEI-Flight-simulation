@@ -1,0 +1,38 @@
+{
+  "scope": "Exact ordinary signed model atlas census; spatial dimensional groups only, not current site/architectural type or actual production coverage.",
+  "atlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "index": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+  "tileCount": 295,
+  "total": {
+    "rows": 85866,
+    "dimensionalDetachedCandidates": 41112,
+    "homeTable": 928,
+    "farmTable": 929,
+    "roofToneTable": 59,
+    "noThreeListedTables": 83950
+  },
+  "heightBins": {
+    "taller": 8006,
+    "low": 19685,
+    "medium": 13421
+  },
+  "knownSample": {
+    "kensington": {
+      "rows": 528,
+      "dimensionalDetachedCandidates": 265,
+      "homeTable": 0,
+      "farmTable": 0,
+      "roofToneTable": 0,
+      "noThreeListedTables": 528
+    },
+    "souris": {
+      "rows": 374,
+      "dimensionalDetachedCandidates": 186,
+      "homeTable": 0,
+      "farmTable": 2,
+      "roofToneTable": 0,
+      "noThreeListedTables": 372
+    }
+  },
+  "caveat": "Named facade, fitted roofs, partial masks, and edge cases are not excluded by these three tables. This is a coarse screening cohort, not the number of placeholder houses or a measured geography statistic."
+}
