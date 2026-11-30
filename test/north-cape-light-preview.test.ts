@@ -104,7 +104,10 @@ test('actual Dispatch handoff borrows Chase only for the registered course, rest
  const impl=new Script(ts.transpile(`(function(){${fragment}
    return {procedure:capeLightDispatchCamera,read:()=>[view,snap]};})()`,{target:ts.ScriptTarget.ES2022}));
  assert(text.includes("if(after==='dispatch'){\n     capeLightDispatchCamera(ui.selected);"));
- assert(text.includes("const start=(i:number,trustedBegin=false)=>{\n  capeLightDispatchCamera(i,true);"));
+ const start=text.indexOf("const start=(i:number,trustedBegin=false)=>{");
+ const restore=text.indexOf("capeLightDispatchCamera(i,true);",start);
+ const firstGuard=text.indexOf("if(civicSite",start);
+ assert(start>=0&&restore>start&&firstGuard>restore,'restore Chase before any early departure exit');
  assert(text.includes("capeLightDispatchCamera(i);\n   if(i!==activeSite"));
  for(const old of [1,2]){
   const changes:string[]=[],ui={mode:'dispatch',setCamera:(v:string)=>changes.push(v)};

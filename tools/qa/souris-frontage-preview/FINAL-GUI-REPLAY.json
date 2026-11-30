@@ -1,0 +1,127 @@
+{
+  "classification": "Selectable Souris Main Street lower-frontage lifecycle only. Not a new optics comparison, default/other profile, geometry, or renderer benchmark.",
+  "sourceSeal": "733b038dcae88ba84f346a2501947a0a596fa802e52a9f0a88a123f80b75bdf1",
+  "builtSeal": "da9e571f1f3a591634195e917d21af66d9700035d91bdd3abf081332e0c1ccae",
+  "receiptSha256": "2a790a4465c4e0855d6571d91104a0d37b7243e61bef1160eb599beda53c00eb",
+  "manifestEntries": [
+    8,
+    82
+  ],
+  "caseCoverage": {
+    "optIn": [
+      "afterViewLoss",
+      "assetRequests",
+      "dispatch",
+      "entryCard",
+      "errors",
+      "guiFreshReady",
+      "guiOptOff",
+      "native",
+      "returnToChase",
+      "screenshotSHA256",
+      "source",
+      "windows"
+    ],
+    "ordinary": [
+      "assetRequests",
+      "dispatch",
+      "errors"
+    ],
+    "unsupported": [
+      "assetRequests",
+      "dispatch",
+      "errors"
+    ],
+    "earlyBegin": [
+      "assetRequests",
+      "attempted",
+      "dispatch",
+      "errors",
+      "neverReArmed",
+      "windows"
+    ]
+  },
+  "readyNative": {
+    "stock": 1,
+    "prelinked": 2,
+    "stockEBO": 3,
+    "stockVAO": 4,
+    "plate": 5,
+    "last": null
+  },
+  "activeWindows": [
+    {
+      "cut": 520,
+      "distance": 522.2183732791783,
+      "previousDistance": 517.0668168201023,
+      "time": 10.144444444444412,
+      "previousTime": 10.044444444444412,
+      "nativeAlternateSubmitted": true,
+      "native": {
+        "alt": 2,
+        "oldIndex": 3,
+        "vao": 6,
+        "plate": 5,
+        "args": [
+          4,
+          34203,
+          5123,
+          0
+        ]
+      }
+    },
+    {
+      "cut": 534,
+      "distance": 537.6734023474686,
+      "previousDistance": 532.5216664264626,
+      "time": 10.444444444444411,
+      "previousTime": 10.344444444444411,
+      "nativeAlternateSubmitted": true,
+      "native": {
+        "alt": 2,
+        "oldIndex": 3,
+        "vao": 6,
+        "plate": 5,
+        "args": [
+          4,
+          34203,
+          5123,
+          0
+        ]
+      }
+    }
+  ],
+  "lateDeniedWindows": [
+    {
+      "cut": 520,
+      "distance": 522.2183732791783,
+      "previousDistance": 517.0668168201023,
+      "time": 10.144444444444412,
+      "previousTime": 10.044444444444412,
+      "nativeAlternateSubmitted": false,
+      "native": null
+    },
+    {
+      "cut": 534,
+      "distance": 537.6734023474686,
+      "previousDistance": 532.5216664264626,
+      "time": 10.444444444444411,
+      "previousTime": 10.344444444444411,
+      "nativeAlternateSubmitted": false,
+      "native": null
+    }
+  ],
+  "ordinaryAssetRequests": 0,
+  "unsupportedAssetRequests": 0,
+  "heldTransportAttempts": 1,
+  "trustedGuiEnableDisableFreshReady": true,
+  "cameraReturnedWithoutResurrection": true,
+  "gameScreenshotSHA256": "fd58e7ee8ba680d217633be26c8d59d39f784c1475a004290f8b5580eb49c087",
+  "notes": [
+    "The positive native handles are cross-checked against authenticated in-app GL telemetry, not independent driver interception.",
+    "The withheld negative exercised early Begin with transport pending; this output does not claim its late bytes successfully enrolled.",
+    "The context screenshot is an actual post-window ordinary browser screenshot, not a registered matched pair.",
+    "No perceptual rerender, wider viewport/DPR qualification, controlled resize, or unlock in stock/default/foreign profiles is inferred."
+  ],
+  "verdict": "PASS selectable lower-frontage preview at exact registered profile only"
+}

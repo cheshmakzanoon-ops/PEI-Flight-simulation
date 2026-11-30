@@ -1,3 +1,4 @@
+import {sourisCivicFrontOption,SOURIS_CIVIC_ROUTE,SOURIS_CIVIC_TOKEN} from '../render/souris-civic-route-preview.ts';
 import {NORTH_CAPE_LIGHT_ROUTE,northCapeLightComparison,withoutNorthCapeLightStock} from './north-cape-light-option.ts';
 import {withoutCapeTryonSkySeatStock} from './scenery-profile.ts';
 import {GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_TOKEN,georgetownAirOption} from '../render/georgetown-woodland-air/option.ts';
@@ -34,6 +35,24 @@ const peerConsent=(raw:string)=>withoutCapeTryonSkySeatStock(withoutNorthCapeLig
 /** Convenience controls only. Admission is still owned by each renderer's
  * original raw consent test, without adding new combinations or defaults. */
 export function landmarkPreviewCard(originalHref:string,selectedRoute:string):LandmarkPreviewCard|undefined{
+ if(selectedRoute===SOURIS_CIVIC_ROUTE){
+  const url=new URL(originalHref),raw=url.search,parts=raw?raw.slice(1).split('&'):[];
+  const title='Souris Town Hall frontage';
+  const description='See the documented lower Main Street frontage in the desktop 1× 1080 × 700 Chase view. The upper floors, roof, streets and flight stay unchanged.';
+  const selected=sourisCivicFrontOption(raw);
+  if(selected.asked){
+   url.search=selected.stockSearch;
+   return {title,description,status:'selected',url:url.href,action:'Use original frontage',
+    selectedDescription:'Wait for Town Hall frontage to be ready, then begin in Chase. Leaving Chase restores the original. To see the detail again, turn the preview off and back on.'};
+  }
+  const departures=parts.filter(q=>/^departure=[a-z0-9-]+$/.test(q));
+  const debug=parts.filter(q=>q==='diagnostics');
+  if(departures.length>1||debug.length>1||departures.length+debug.length!==parts.length)
+   return {title,description,status:'blocked'};
+  const candidate='?'+[...debug,'departure='+SOURIS_CIVIC_ROUTE,SOURIS_CIVIC_TOKEN].join('&');
+  if(!sourisCivicFrontOption(candidate).asked)return {title,description,status:'blocked'};
+  url.search=candidate;return {title,description,status:'available',action:'Try lower Main Street frontage',url:url.href};
+ }
  if(selectedRoute===NORTH_CAPE_LIGHT_ROUTE){
   const compare=northCapeLightComparison(originalHref),title='North Cape lighthouse';
   const description='An authored lighthouse on the existing ground. Flight controls, water and turbines are unchanged.';

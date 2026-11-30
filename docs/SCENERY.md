@@ -177,3 +177,5 @@ not a courtyard reconstruction.
 ### Optional Dalton Hall roof pass
 
 In your running simulator, open `?departure=dalton-studio-campus`, leave scenery on Standard, and choose **Begin flight** in **Chase** after the roof preview shows **Ready**. This [measured main-hip preview](qa/dalton-campus-roof-preview.md) changes only the roof silhouette and its upper wall join. It does not install the detached exterior or alter the default departure catalogue.
+
+For the Souris waterfront pass, see [Souris Town Hall’s optional lower frontage](qa/souris-frontage-preview.md) for the supported desktop Chase preview and its original-scenery fallback.

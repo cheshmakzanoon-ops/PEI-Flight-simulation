@@ -1,3 +1,4 @@
+import {SOURIS_CIVIC_FRONT,type FrontOwner} from './souris-civic-front.ts';
 import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
 import {DALTON_MAIN_HIP} from './dalton-main-hip.ts';
 import {prepareDaltonRoofSeat} from './dalton-campus-roof-seat.ts';
@@ -1168,6 +1169,30 @@ export class Buildings {
   return !!m&&m.parent===this.scene&&m.visible&&this.wanted.has('q01322')&&m.userData.victoriaVacancy===true;
  }
  get sourceAtlasSha256(){return this.atlasHash;}
+ sourisCivicFrontStill(mesh:FrontOwner){
+  const k=SOURIS_CIVIC_FRONT;
+  return this.atlasHash===k.atlas&&this.wanted.has(k.tile)&&this.meshes.get(k.tile)===mesh&&
+    this.sourisEast?.owner===mesh&&this.sourisEast.variant.visible&&mesh.visible&&mesh.parent===this.scene&&
+    mesh.geometry.index?.count===k.indexCount;
+ }
+ sourisCivicFrontPresent(){
+  const m=this.meshes.get(SOURIS_CIVIC_FRONT.tile) as FrontOwner|undefined;
+  return !!m&&this.sourisCivicFrontStill(m);
+ }
+ async sourisCivicFrontSource(){
+  const k=SOURIS_CIVIC_FRONT,tile=this.tiles.find(t=>t.id===k.tile),mesh=this.meshes.get(k.tile) as FrontOwner|undefined;
+  if(!tile||!mesh||!this.sourisCivicFrontStill(mesh))return;
+  const sha=async(b:ArrayBuffer)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
+  try{
+   const raw=await this.pack.read(tile.offset,tile.bytes);
+   if(await sha(raw)!==k.wire||!this.sourisCivicFrontStill(mesh))return;
+   const f=await Buildings.decodeChunk(raw);
+   if(f.length!==374||!f[k.ordinal]||await sha(new TextEncoder().encode(JSON.stringify(f[k.ordinal])).buffer)!==k.row||
+      !this.sourisCivicFrontStill(mesh))return;
+   return {mesh,token:{atlas:k.atlas,tile:k.tile,ordinal:k.ordinal,wire:k.wire,row:k.row}};
+  }catch{return;}
+ }
+
  diagnostics(){
   let failed=0;
   for(const id of this.failed)if(this.wanted.has(id))failed++;

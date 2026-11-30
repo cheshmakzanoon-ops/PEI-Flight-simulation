@@ -1,3 +1,4 @@
+import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
 import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
 import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
 import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
@@ -190,7 +191,8 @@ function makeRenderer(){
  return renderer;
 }
 async function run(){
- const originalSearch=location.search,localShadow=localBuildingShadowOption(originalSearch);
+ const frontChoice=sourisCivicFrontOption(location.search);
+ const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
  // Probe the same renderer early only for an admitted UI preview. Stock and
  // legacy retain their existing setup order; all old selectors see one profile.
  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
@@ -952,7 +954,14 @@ async function run(){
   const v=gl.getParameter(gl.VIEWPORT) as Int32Array;
   return v[0]===0&&v[1]===0&&v[2]===width&&v[3]===height;
  };
+ let sourisCivicOpted=false;
+ const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
  const start=(i:number,trustedBegin=false)=>{
+  const origin=civicFrontPreview&&SITES[i]?.id===SOURIS_CIVIC_ROUTE?spawn(SITES[i],sceneSurface):undefined;
+  sourisCivicOpted=civicFrontPreview?.arm(frontChoice.asked&&trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&view===0&&
+   !!origin&&f.time===0&&f.x===origin.x&&f.y===origin.y&&f.z===origin.z&&f.heading===origin.heading&&f.pitch===origin.pitch&&
+   f.bank===0&&f.vertical===0&&f.speed===origin.speed&&f.throttle===origin.throttle&&f.status==='flying'&&
+   ui.isLocalSceneryReady('Town Hall frontage'))===true;
   capeLightDispatchCamera(i,true);
   if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
     !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
@@ -1234,6 +1243,8 @@ async function run(){
  }
  const layerWarnings:string[]=[];const warn=(layer:string,e:unknown)=>{layerWarnings.push(layer);ui.setWarnings(layerWarnings);console.warn(layer+' layer unavailable',e);};
  let roads:Roads|undefined,buildings:Buildings|undefined,sidewalks:Sidewalks|undefined,parking:ParkingSurfaces|undefined;
+ const civicFrontPreview=frontChoice.asked?new SourisCivicRoutePreview(import.meta.env.BASE_URL,renderer,scene,camera,
+  ()=>buildings?.sourisCivicFrontSource()??Promise.resolve(undefined),s=>buildings?.sourisCivicFrontStill(s.mesh)===true):undefined;
  let basilicaSun:import('./render/basilica-local-sun.ts').BasilicaLocalSun|undefined;
  if(basilicaExterior==='authored'&&basilicaYardSunRequested(options)){
   const g=scene.getObjectByName('St. Dunstan’s Basilica') as THREE.Group|undefined;
@@ -2311,7 +2322,32 @@ async function run(){
        try{
         if(view===0&&(playing||ui.mode==='paused')&&f.status==='flying')
          endBridgeSun=world.beginBridgeSun(camera,!!endBorden||!!endWood||!!endRim||!!endLake||!!endCapeSky||!!endRiver||!!endPrince||!!endDunelands||!!endRidge||!!endPrinceField||!!endQuay||!!finishFields);
-        drawWorld();
+        if(civicFrontPreview&&route===SOURIS_CIVIC_ROUTE){
+         const frame={site:route,mode:ui.mode,view,altitudeM:f.y-world.groundHeight(f.x,f.z),state:f.status};
+         if(ui.mode==='dispatch'){
+          if(buildings?.sourisCivicFrontPresent())civicFrontPreview.prime(frame);
+         }
+         let painted=false;
+         if(ui.mode==='dispatch'){
+          civicFrontPreview.board(drawWorld);
+          ui.setLocalScenery('Town Hall frontage',civicFrontPreview.phase==='ready'?'ready':civicFrontPreview.phase==='stock'?'stock':'waiting',
+           false,'Lower street-facing details only. The original roof and sidewalks are unchanged.');
+         }
+         else if(sourisCivicOpted)painted=civicFrontPreview.draw(frame,drawWorld);
+         else drawWorld();
+         if(diagnostic){
+          const p=projectSite(SITES[activeSite].lon,SITES[activeSite].lat);
+          if(ui.mode==='dispatch'){sourisCivicHistory.length=0;}
+          else if(f.time>(sourisCivicHistory.at(-1)?.time??-1)){
+           sourisCivicHistory.push({time:f.time,d:Math.hypot(f.x-p.x,f.z-p.z),painted,mode:ui.mode,view,native:civicFrontPreview.nativeLegend()});
+           if(sourisCivicHistory.length>32)sourisCivicHistory.shift();
+          }
+          Object.assign(window,{islandAirSourisCivicFront:{phase:civicFrontPreview.phase,painted,site:route,history:sourisCivicHistory,native:civicFrontPreview.nativeLegend()}});
+         }
+        }else {
+         if(civicFrontPreview&&civicFrontPreview.phase!=='idle')civicFrontPreview.close();
+         drawWorld();
+        }
        }finally{try{endBridgeSun?.();}finally{endWood?.();}}
       }
      }finally{eastWallGain.value=0;}
