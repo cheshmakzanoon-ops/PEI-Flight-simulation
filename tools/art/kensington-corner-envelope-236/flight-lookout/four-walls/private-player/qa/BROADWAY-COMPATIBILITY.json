@@ -1,0 +1,29 @@
+{
+  "artifact": "40849aa5cd17e7b5cc87d4895982fc3360016b9120a985ca37fa8f7bdb297c34",
+  "broadway": true,
+  "complete": true,
+  "exit": {
+    "lot": 6,
+    "port": 0,
+    "remain": 0,
+    "stock": 24
+  },
+  "knownOptionalNetworkAborts": 2,
+  "logSHA256": "76d533edfdde07462fbae2468e791be511282390fbc79965cc5a9d92a98339a4",
+  "optionalAbortRecoveryReviewed": false,
+  "preview": {
+    "lot": 6,
+    "port": 0,
+    "remain": 0,
+    "stock": 24
+  },
+  "reentry": {
+    "lot": 6,
+    "port": 0,
+    "remain": 0,
+    "stock": 37
+  },
+  "retiredStockOnly": true,
+  "scope": "Optional Broadway compatibility smoke via exact V4 launcher files; not the Port package acceptance",
+  "view": "1200x760"
+}

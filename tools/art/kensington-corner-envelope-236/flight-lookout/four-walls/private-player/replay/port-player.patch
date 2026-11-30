@@ -1,0 +1,720 @@
+diff --git a/src/main.ts b/src/main.ts
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -166,6 +166,7 @@
+ import { DALTON_CAMPUS_LABEL, DALTON_CAMPUS_ROUTE, daltonCampusReloadFallback, daltonCampusRequested,
+  daltonCampusSiteAdmitted, daltonCampusTakeReady } from './app/dalton-campus-option.ts';
+ import { clamp, RAD, geographic } from './sim/geo.ts';
++import {terrainLookout} from './sim/lookout-view.ts';
+ import {observerView} from './sim/observer-view.ts';
+ import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
+ import {verifyDecodedCover} from './sim/cover-proof.ts';
+@@ -206,7 +207,10 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+- const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const portOption=frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&portBuildings=1&sceneryObserver';
++ const portStock=frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&portBuildings=0&sceneryObserver';
++ const terrainSide=portOption||portStock?'port':undefined;
++ const originalSearch=terrainSide?'?departure=kensington-broadway-low&sceneryObserver':frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -239,7 +243,7 @@
+  if(withLightStock!==standardURL.search)standardURL.search=withLightStock;
+  const datedCapeStand=northCapeStandOption(standardSearch);
+  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
+- const kChoice=kensingtonEnvelopeChoice(originalSearch);
++ const kChoice=terrainSide?'stock':kensingtonEnvelopeChoice(originalSearch);
+  const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+   standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
+  // Keep the same Point Prim approach in Standard and in its stock comparison.
+@@ -682,7 +686,7 @@
+  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
+  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
+  let seacowClay:SeacowClayPreview|undefined,forestPreview:GeorgetownWoodlandAir|undefined;
+- const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;if(view!==3)kPilot?.leave();ui.setCamera(names[view]);snap=true;};
++ const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;if(view!==3){kPilot?.leave();if(portPhase==='active')portEnd();}ui.setCamera(names[view]);snap=true;};
+  const input=new Input(code=>{if(!ui)return;
+   if(code==='Escape'){
+    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
+@@ -992,7 +996,22 @@
+  const kScoped=()=>ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE;
+  const kDispatch=()=>kEligible()&&kScoped()&&ui.mode==='dispatch'&&f.time===0;
+  const kFlight=()=>kEligible()&&kScoped()&&(ui.mode==='flight'||ui.mode==='paused')&&view===3&&f.status==='flying';
+- const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false)=>{
++ type PortStage=NonNullable<Awaited<ReturnType<typeof import('./render/kensington-port-art/flight.ts').preparePortFlight>>>;
++ let portStage:PortStage|undefined,portPhase:'waiting'|'loading'|'ready'|'active'|'stock'=portOption?'waiting':'stock';
++ let portFlight:typeof f|undefined,portButton:HTMLButtonElement|undefined;
++ const portHref=location.href;
++ const portHeld=()=>portOption&&portPhase!=='stock'&&location.href===portHref&&kRaster()&&
++  !world.activeGroundGrade&&!world.buildingShadows&&kScoped()&&f.status==='flying'&&
++  (ui.mode==='dispatch'||ui.mode==='flight'||ui.mode==='paused');
++ const portEnd=()=>{portPhase='stock';portStage?.close();portStage=undefined;portFlight=undefined;};
++ const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false,requestedPort=false)=>{
++  if(portOption){
++   if(requestedPort){
++    if(!trustedBegin||portPhase!=='ready'||ui.mode!=='dispatch'||f.time!==0||i!==activeSite||
++      !portHeld()||!portStage?.ready())return;
++    view=3;ui.setCamera(names[view]);snap=true;portPhase='active';
++   }else portEnd();
++  }
+   if(requestedKensington){
+    if(!kPilot?.begin(trustedBegin&&!requestedBuildingPreview&&i===activeSite&&!showBuildingShadows&&kRaster()))return;
+    view=3;ui.setCamera(names[view]);snap=true;
+@@ -1089,6 +1108,7 @@
+   const quayFromDispatch=i===activeSite&&quayDispatch();
+   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
+   reposition(i);
++  if(requestedPort)portFlight=f;
+   princeDispatchClearance=princeReadyAtClick?f:undefined;
+   princeMeasuredFlight=undefined;princeHeldFlight=undefined;
+   if(shoulderRoute&&kingsShoulder)kingsShoulder.begin(f,shoulderFromDispatch,world.groundHeight(f.x,f.z));
+@@ -1194,6 +1214,17 @@
+   }},SITES,
+   {search:standardSearch,url:standardURL.href,landmarkURL:landmarkURL.href,reloadFallback:daltonCampusReloadFallback(lightOption.explicit?{[NORTH_CAPE_LIGHT_ROUTE]:'northcape-wind-low'}:undefined,daltonAsked),
+    shadowPreview:{url:location.href,supported:localBuildingShadowSupported(renderer.capabilities.maxTextureSize)}});
++ if(portOption){
++  const begin=document.querySelector<HTMLButtonElement>('#dispatch #start');
++  if(begin){
++   const b=portButton=document.createElement('button');b.id='four-port-begin';b.type='button';
++   b.className='gold';b.hidden=true;b.disabled=true;b.textContent='Begin with four detailed façades · Port view';
++   begin.insertAdjacentElement('afterend',b);
++   b.addEventListener('click',e=>start(ui.selected,e.isTrusted,false,false,true));
++  }
++  window.addEventListener('pagehide',portEnd,{once:true});
++  renderer.domElement.addEventListener('webglcontextlost',portEnd,{once:true});
++ }
+  if(kChoice==='art'){
+   const begin=document.querySelector<HTMLButtonElement>('#dispatch #start');
+   if(begin){
+@@ -1418,7 +1449,11 @@
+  const sourisEastShadows=showBuildingShadows&&renderer.capabilities.maxTextureSize>=1536?world.buildingShadows:undefined;
+  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
+   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
++ let portOwner:ReturnType<Buildings['observeKensingtonStock']>|undefined;
+  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
++  if(portOption&&terrainSha===KENSINGTON_TILE.terrain&&!world.buildingShadows){
++   portOwner=v.observeKensingtonStock(renderer,camera,()=>portHeld()&&ui.mode==='dispatch'&&f.time===0);
++  }
+   if(kChoice==='art'&&terrainSha===KENSINGTON_TILE.terrain&&!world.buildingShadows){
+    const href=location.href;
+    kBase=()=>href===location.href&&!!mainland&&!showBuildingShadows&&!world.activeGroundGrade&&
+@@ -1717,6 +1752,7 @@
+    if(princeRequest===request){princeSourceFinished=!request.signal.aborted;princeRequest=undefined;}
+   });
+  };
++ let lookoutRadius=0,lookoutIsMounted=false;
+  const tgt=new THREE.Vector3(),eye=new THREE.Vector3(),forward=new THREE.Vector3(),up=new THREE.Vector3(),right=new THREE.Vector3(),rot=new THREE.Quaternion(),aim=new THREE.Vector3(),groundY=new THREE.Vector3();
+  const liveCasters=(x:number,z:number,d:number,out:THREE.Mesh[])=>buildings?.drawableCasters(x,z,d,out);
+  const diagnostic=import.meta.env.DEV||new URLSearchParams(standardSearch).has('diagnostics');
+@@ -1758,6 +1794,9 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(portPhase==='active'&&portStage&&lookoutIsMounted&&kD()>=190&&kD()<=320){
++     const stage=portStage,seen=stage.paint(()=>renderer.render(scene,camera));if(seen==='ended')portEnd();
++    }
+     else if(kPilot){
+      const eligible=kRequested&&!kConsumed&&kPilot.active()&&kFlight()&&ui.mode==='flight'&&view===3&&kD()>=235&&kD()<241&&
+       kRaster()&&gl.drawingBufferWidth===innerWidth&&gl.drawingBufferHeight===innerHeight&&gl.getParameter(gl.SAMPLES)===4;
+@@ -1785,7 +1824,24 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const standardBody=()=>{
++   if(portPhase==='active'&&(!portHeld()||f!==portFlight||view!==3||kD()>320||!portStage?.ready()))portEnd();
++   if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
++   if(!portOption)return;
++   if(portPhase==='waiting'&&portHeld()&&ui.mode==='dispatch'&&f.time===0){
++    const offer=portOwner?.();
++    if(offer){
++     portPhase='loading';
++     void import('./render/kensington-port-art/flight.ts').then(m=>m.preparePortFlight(offer,renderer,scene,camera,portHeld))
++      .then(stage=>{
++       if(stage&&portPhase==='loading'&&portHeld()&&ui.mode==='dispatch'){portStage=stage;portPhase='ready';}
++       else{stage?.close();if(portPhase==='loading')portEnd();}
++      }).catch(portEnd);
++    }
++   }
++   if(portButton){const ready=portPhase==='ready'&&ui.mode==='dispatch'&&portHeld()&&portStage?.ready()===true;
++    portButton.hidden=!ready;portButton.disabled=!ready;}
++ };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+@@ -2164,6 +2220,20 @@
+   aircraft.needles[3].rotation.z=-dialAngle(DIALS[3],f.vertical*196.85);
+   rE.set(f.pitch,-f.heading,-f.bank+phase,'YXZ');rot.setFromEuler(rE);
+   forward.set(Math.sin(f.heading),0,-Math.cos(f.heading));right.set(Math.cos(f.heading),0,Math.sin(f.heading));
++  lookoutIsMounted=false;
++  let lookout:ReturnType<typeof terrainLookout>|undefined;
++  if(terrainSide&&view===3&&!cinematic&&SITES[activeSite]===KENSINGTON_ROUTE&&
++      (ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'){
++   if(!lookoutRadius){
++    aircraft.root.updateWorldMatrix(true,true);
++    const b=new THREE.Box3().setFromObject(aircraft.root,true),c=aircraft.root.position;
++    const bound=Math.hypot(Math.max(Math.abs(b.min.x-c.x),Math.abs(b.max.x-c.x)),
++     Math.max(Math.abs(b.min.y-c.y),Math.abs(b.max.y-c.y)),Math.max(Math.abs(b.min.z-c.z),Math.abs(b.max.z-c.z)));
++    if(Number.isFinite(bound)&&bound>0&&bound<37)lookoutRadius=bound+2;
++   }
++   if(lookoutRadius)lookout=terrainLookout({airframe:f,aspect:camera.aspect,radius:lookoutRadius,side:terrainSide,
++     groundAt:(x,z)=>world.groundHeight(x,z)});
++  }
+   if(cinematic){
+    // Dispatch backdrop deliberately offsets the aircraft to the right of the pilot desk.
+    eye.copy(aircraft.root.position).addScaledVector(forward,-15).addScaledVector(right,8.8);eye.y+=5.5;
+@@ -2172,6 +2242,9 @@
+   }else if(view===1){
+    eye.set(0,.73,-.36).applyQuaternion(rot).add(aircraft.root.position);
+    tgt.set(0,-.02,-50).applyQuaternion(rot).add(eye);up.copy(cameraUp).applyQuaternion(rot);
++  }else if(lookout){
++   eye.set(...lookout.eye);tgt.set(...lookout.target);up.copy(cameraUp);
++   lookoutIsMounted=true;
+   }else if(view===3&&options.has('sceneryObserver')){
+    const v=observerView(f,camera.aspect);
+    eye.set(...v.eye);tgt.set(...v.target);up.copy(cameraUp);
+@@ -2181,7 +2254,7 @@
+    up.copy(cameraUp);
+   }
+   eye.y=Math.max(eye.y,world.groundHeight(eye.x,eye.z)+.58);
+-  if(snap||view===1){camera.position.copy(eye);aim.copy(tgt);}else{
++  if(snap||view===1||lookout){camera.position.copy(eye);aim.copy(tgt);}else{
+     camera.position.lerp(eye,1-Math.exp(-delta*7));aim.lerp(tgt,1-Math.exp(-delta*10));
+   }
+   snap=false;camera.up.copy(up);camera.lookAt(aim);camera.updateMatrixWorld();
+diff --git a/src/sim/lookout-view.ts b/src/sim/lookout-view.ts
+new file mode 100644
+--- /dev/null
++++ b/src/sim/lookout-view.ts
+@@ -0,0 +1,31 @@
++export type Vec3=readonly [number,number,number];
++export type LookoutSide='port'|'starboard';
++type Position=Readonly<{x:number;y:number;z:number;heading:number}>;
++type Inputs=Readonly<{airframe:Position;aspect:number;radius:number;side:LookoutSide;groundAt:(x:number,z:number)=>number}>;
++const add=(a:Vec3,b:Vec3):Vec3=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
++const mul=(a:Vec3,s:number):Vec3=>[a[0]*s,a[1]*s,a[2]*s];
++const neg=(a:Vec3):Vec3=>mul(a,-1);
++const dot=(a:Vec3,b:Vec3)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
++/** Optional stable wing-side eye. The airframe is still rendered normally;
++ * a conservative root-centred sphere stays entirely behind the view plane.
++ * No change to actual aircraft, height, physics, collision or world state. */
++export function terrainLookout(a:Inputs){
++ const s=a.side==='port'?-1:a.side==='starboard'?1:0,
++  {x,y,z,heading}=a.airframe,c:Vec3=[x,y,z],radius=a.radius;
++ if(!s||a.aspect<.2||a.aspect>8||!Number.isFinite(x+y+z+heading+radius+a.aspect)||radius<1||radius>40)return;
++ const f:Vec3=[Math.sin(heading),0,-Math.cos(heading)],side:Vec3=[s*Math.cos(heading),0,s*Math.sin(heading)];
++ const landscape=Math.max(1,1.05/a.aspect),margin=2.2,
++   toward=add(add(mul(side,35),mul(f,25)),[0,-28,0]),unit=mul(toward,1/Math.hypot(...toward));
++ let lateral=(radius+9)*Math.min(1.6,landscape),eye:Vec3|undefined,back=Infinity;
++ for(let pass=0;pass<3;pass++){
++  const p=add(add(c,mul(side,lateral)),add(mul(f,2.5),[0,5.1,0])),floor=a.groundAt(p[0],p[2]);
++  if(!Number.isFinite(floor))return;
++  eye=[p[0],Math.max(p[1],floor+.65),p[2]];
++  back=dot(add(c,neg(eye)),unit)+radius;
++  if(back<=-margin)break;
++  lateral+=((back+margin)/dot(side,unit))+1.1;
++  if(lateral>110)return;
++ }
++ if(!eye||back> -margin)return;
++ return Object.freeze({eye,target:add(eye,toward),unit,airframeBackPlaneMargin:-back,side:a.side,lateral});
++}
+diff --git a/src/render/kensington-port-art/OWNER-PACKET.json b/src/render/kensington-port-art/OWNER-PACKET.json
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/OWNER-PACKET.json
+@@ -0,0 +1 @@
++{"q":"q032122","stockRows":28686,"oldAnchor":[-35005.16259676461,0,6886.095655302002],"inputSHA":{"position":"c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf","uv":"8cbf7a714e1eccd9c233c728f5d0d70d5b0eac6ffd4c88ea76ddbf1a4ed78b6e","color":"7cb8b12f0f03c26fdf1b893fdcc1a758d14cfde83a701ac1f874ae10dcc0208b","topFlag":"5bbcbddbbf403a16697195b083d01a80f96f9c44438d2c869e88a22dea733126","facadeStyle":"20f4406aff0f83316eafae433604e2177a1a680a4694996ee80dd35b1ba858ce","normal":"5dda5182442ff64d7d2a2fb81260c41a5d64ec1beef5966ecc3034d05baf4a06"},"removed":[336,337,338,339,340,341,354,355,356,357,358,359,4194,4195,4196,4197,4198,4199,4200,4201,4202,4203,4204,4205,4470,4471,4472,4473,4474,4475,4476,4477,4478,4479,4480,4481,4488,4489,4490,4491,4492,4493,4500,4501,4502,4503,4504,4505,13191,13192,13193,13194,13195,13196,13209,13210,13211,13212,13213,13214],"reservedV3":[5901,5902,5903,5904,5905,5906,5907,5908,5909,5910,5911,5912,8718,8719,8720,8721,8722,8723,15333,15334,15335,15336,15337,15338,15339,15340,15341,15342,15343,15344,15345,15346,15347,15348,15349,15350,15351,15352,15353,15354,15355,15356,15357,15358,15359,15360,15361,15362,15363,15364,15365,15366,15367,15368,15369,15370,15371,15372,15373,15374,15375,15376,15377,15378,15379,15380,15381,15382,15383,15384,15385,15386,15387,15388,15389,15390,15391,15392,15393,15394,15395,15396,15397,15398,15399,15400,15401,15402,15403,15404,15405,15406,15407,15408,15409,15410,15411,15412,15413,15414,15415,15416],"owners":[{"id":64,"row":[4458,4542],"roof":[4518,4542],"ring":[[1104.11474609375,34.34629440307617,-429.7487487792969],[1105.035888671875,34.36855697631836,-426.8585510253906],[1113.24951171875,33.962493896484375,-429.7487487792969],[1115.78271484375,34.01316833496094,-422.30096435546875],[1112.0980224609375,34.19611358642578,-420.9670104980469],[1111.791015625,34.183223724365234,-422.1897888183594],[1106.4176025390625,34.46526336669922,-419.5219421386719],[1105.8802490234375,34.45735549926758,-420.9670104980469],[1101.1209716796875,34.69248962402344,-419.29962158203125],[1098.28076171875,34.63361740112305,-427.74786376953125]],"outward":1,"faces":[{"side":2,"first":4470,"oldRect":[[1113.24951171875,33.962493896484375,-429.7487487792969],[1113.24951171875,44.00185775756836,-429.7487487792969],[1115.78271484375,44.00185775756836,-422.30096435546875],[1115.78271484375,34.01316833496094,-422.30096435546875]],"width":7.866804363674401,"minGround":34.713293466725645,"maxGround":34.76984578507472,"groundChord":[34.713293466725645,34.76984578507472],"maxGroundChordErrorM":0.006900595415523014},{"side":3,"first":4476,"oldRect":[[1115.78271484375,34.01316833496094,-422.30096435546875],[1115.78271484375,44.00185775756836,-422.30096435546875],[1112.0980224609375,44.00185775756836,-420.9670104980469],[1112.0980224609375,34.19611358642578,-420.9670104980469]],"width":3.918723114700394,"minGround":34.76984578507472,"maxGround":34.93638362761021,"groundChord":[34.76984578507472,34.93638362761021],"maxGroundChordErrorM":0.007027247503785361},{"side":5,"first":4488,"oldRect":[[1111.791015625,34.183223724365234,-422.1897888183594],[1111.791015625,44.00185775756836,-422.1897888183594],[1106.4176025390625,44.00185775756836,-419.5219421386719],[1106.4176025390625,34.46526336669922,-419.5219421386719]],"width":5.999247794385892,"minGround":34.916499595228515,"maxGround":35.28506710086367,"groundChord":[34.916499595228515,35.28506710086367],"maxGroundChordErrorM":0.0002345034297377424},{"side":7,"first":4500,"oldRect":[[1105.8802490234375,34.45735549926758,-420.9670104980469],[1105.8802490234375,44.00185775756836,-420.9670104980469],[1101.1209716796875,44.00185775756836,-419.29962158203125],[1101.1209716796875,34.69248962402344,-419.29962158203125]],"width":5.042906565859,"minGround":35.281226184224124,"maxGround":35.59133443908013,"groundChord":[35.281226184224124,35.59133443908013],"maxGroundChordErrorM":0.0}]},{"id":206,"row":[13191,13239],"roof":[13227,13239],"ring":[[1162.2239990234375,34.4638786315918,-347.7118835449219],[1162.1473388671875,34.49894714355469,-344.4881896972656],[1161.3028564453125,34.54125213623047,-344.4881896972656],[1161.22607421875,34.56874084472656,-342.15380859375],[1156.3133544921875,34.839115142822266,-340.5975646972656],[1154.7012939453125,34.86043167114258,-345.37750244140625]],"outward":1,"faces":[{"side":0,"first":13191,"oldRect":[[1162.2239990234375,34.4638786315918,-347.7118835449219],[1162.2239990234375,41.78775405883789,-347.7118835449219],[1162.1473388671875,41.78775405883789,-344.4881896972656],[1162.1473388671875,34.49894714355469,-344.4881896972656]],"width":3.224605216607613,"minGround":35.12006158139843,"maxGround":35.157633057231806,"groundChord":[35.12006158139843,35.157633057231806],"maxGroundChordErrorM":0.0},{"side":3,"first":13209,"oldRect":[[1161.22607421875,34.56874084472656,-342.15380859375],[1161.22607421875,41.78775405883789,-342.15380859375],[1156.3133544921875,41.78775405883789,-340.5975646972656],[1156.3133544921875,34.839115142822266,-340.5975646972656]],"width":5.15332030608434,"minGround":35.2309799780287,"maxGround":35.50896827000611,"groundChord":[35.2309799780287,35.50896827000611],"maxGroundChordErrorM":0.0}]},{"id":59,"row":[4170,4236],"roof":[4218,4236],"ring":[[1096.8990478515625,38.15139389038086,-311.1398620605469],[1096.74560546875,38.1461181640625,-311.6956787109375],[1099.6624755859375,38.021217346191406,-311.8068542480469],[1099.509033203125,38.00187301635742,-313.02960205078125],[1103.961181640625,37.80543518066406,-313.4742431640625],[1105.419677734375,37.82622528076172,-309.5836181640625],[1094.1356201171875,38.38005065917969,-305.80413818359375],[1092.8306884765625,38.34343338012695,-310.1394348144531]],"outward":1,"faces":[{"side":4,"first":4194,"oldRect":[[1103.961181640625,37.80543518066406,-313.4742431640625],[1103.961181640625,44.87446975708008,-313.4742431640625],[1105.419677734375,44.87446975708008,-309.5836181640625],[1105.419677734375,37.82622528076172,-309.5836181640625]],"width":4.155017899613552,"minGround":38.626007080659974,"maxGround":38.63200428149298,"groundChord":[38.626007080659974,38.63200428149298],"maxGroundChordErrorM":0.00042440080646599654},{"side":5,"first":4200,"oldRect":[[1105.419677734375,37.82622528076172,-309.5836181640625],[1105.419677734375,44.87446975708008,-309.5836181640625],[1094.1356201171875,44.87446975708008,-305.80413818359375],[1094.1356201171875,38.38005065917969,-305.80413818359375]],"width":11.90018593261346,"minGround":38.63200428149298,"maxGround":39.3157345105933,"groundChord":[38.63200428149298,39.3157345105933],"maxGroundChordErrorM":0.0004468749321517862}]},{"id":5,"row":[312,396],"roof":[372,396],"ring":[[1071.951171875,39.74040603637695,-302.358154296875],[1072.0279541015625,39.74729537963867,-301.8023376464844],[1083.465576171875,39.012393951416016,-302.46929931640625],[1083.2353515625,38.968284606933594,-305.2483215332031],[1087.9178466796875,38.654422760009766,-306.13763427734375],[1089.606689453125,38.7813720703125,-295.7996520996094],[1086.3057861328125,38.985809326171875,-295.24383544921875],[1084.924072265625,38.950958251953125,-301.0242004394531],[1068.8807373046875,40.04178237915039,-297.2447509765625],[1068.036376953125,40.0129280090332,-301.1353759765625]],"outward":1,"faces":[{"side":4,"first":336,"oldRect":[[1087.9178466796875,38.654422760009766,-306.13763427734375],[1087.9178466796875,48.648033142089844,-306.13763427734375],[1089.606689453125,48.648033142089844,-295.7996520996094],[1089.606689453125,38.7813720703125,-295.7996520996094]],"width":10.475021022439318,"minGround":39.63988873777612,"maxGround":39.77372370763783,"groundChord":[39.63988873777612,39.77372370763783],"maxGroundChordErrorM":0.0},{"side":7,"first":354,"oldRect":[[1084.924072265625,38.950958251953125,-301.0242004394531],[1084.924072265625,48.648033142089844,-301.0242004394531],[1068.8807373046875,48.648033142089844,-297.2447509765625],[1068.8807373046875,40.04178237915039,-297.2447509765625]],"width":16.4825008694489,"minGround":39.910159283927214,"maxGround":40.847020095393646,"groundChord":[39.910159283927214,40.847020095393646],"maxGroundChordErrorM":0.0}]}]}
+diff --git a/src/render/kensington-port-art/batch.ts b/src/render/kensington-port-art/batch.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/batch.ts
+@@ -0,0 +1,103 @@
++import {BufferAttribute,BufferGeometry,Group,Matrix4,Mesh,MeshStandardMaterial,FrontSide,LessEqualDepth}from'three';
++import {OWNER_IDS,RANGE_TABLE,designFace}from'./design.ts';
++import {portWall}from'./wall.ts';
++import {portWallFinish}from'./finish.ts';
++type P=readonly [number,number,number];
++type Rect=readonly [P,P,P,P];
++type Range=readonly [number,number];
++type Wall=Readonly<{side:number;first:number;oldRect:Rect;width:number;minGround:number;maxGround:number;groundChord:Range;
++ maxGroundChordErrorM:number}>;
++type Owner=Readonly<{id:number;row:Range;roof:Range;ring:readonly P[];outward:1|-1;faces:readonly Wall[]}>;
++type Packet=Readonly<{q:string;stockRows:number;oldAnchor:P;inputSHA:Readonly<Record<string,string>>;
++ removed:readonly number[];reservedV3:readonly number[];owners:readonly Owner[]}>;
++export const OWNER_PACKET_SHA256='ca457d6f56f8e5d4fefe905fcb7f5e932134f22dda32fd8da86b7400149beb94';
++export const STOCK_ROWS=28686,AUTHORED_TRIANGLES=932,TRIANGLE_CEILING=1500;
++export const OLD_MATRIX=Object.freeze([1,0,0,0,0,1,0,0,0,0,1,0,-35005.16259676461,0,6886.095655302002,1]);
++export const STOCK_LANES=Object.freeze([['position',3],['normal',3],['uv',2],['color',3],['topFlag',1],['facadeStyle',1]] as const);
++export const V3_RESERVED=Object.freeze([5901,5902,5903,5904,5905,5906,5907,5908,5909,5910,5911,5912,8718,8719,8720,8721,8722,8723,
++ ...Array.from({length:84},(_,i)=>15333+i)]);
++const sha=async (b:Uint8Array)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(b))),i=>i.toString(16).padStart(2,'0')).join('');
++const bytes=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
++const eq=(a:readonly unknown[],b:readonly unknown[])=>a.length===b.length&&a.every((x,i)=>Object.is(x,b[i]));
++const binary=(a:Uint8Array,b:Uint8Array)=>a.byteLength===b.byteLength&&a.every((x,i)=>x===b[i]);
++const shape=(g:BufferGeometry,m:Matrix4)=>m instanceof Matrix4&&eq(m.elements,OLD_MATRIX)&&!g.getIndex()&&!g.indirect&&g.groups.length===0&&
++ !Object.keys(g.morphAttributes).length&&Object.keys(g.attributes).length===STOCK_LANES.length&&g.drawRange.start===0&&g.drawRange.count===Infinity;
++/** SHA-exact original atlas fixture to authored walls only; no Scene
++ * attachment, renderer loan, work on existing V3 resources or default path. */
++export async function buildPortFacadeBatch(original:BufferGeometry,originalMatrix:Matrix4,source:string){
++ if(!globalThis.crypto?.subtle||!shape(original,originalMatrix)||source.length>35000||
++    await sha(new TextEncoder().encode(source))!==OWNER_PACKET_SHA256)return;
++ const packet=JSON.parse(source) as Packet;
++ if(packet.q!=='q032122'||packet.stockRows!==STOCK_ROWS||!eq(packet.owners.map(x=>x.id),OWNER_IDS)||
++    !eq(packet.oldAnchor,OLD_MATRIX.slice(12,15))||!eq(packet.reservedV3,V3_RESERVED))return;
++ const lanes=STOCK_LANES.map(([name,size])=>{
++  const a=original.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.itemSize!==size||a.count!==STOCK_ROWS||a.normalized||
++    (name==='facadeStyle'?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
++  return {name,a,array:a.array,version:a.version,raw:Uint8Array.from(bytes(a.array))};
++ });
++ if(lanes.some(x=>!x))return;
++ const pins=lanes as NonNullable<typeof lanes[number]>[];
++ const stockStill=()=>shape(original,originalMatrix)&&pins.every(k=>original.getAttribute(k.name)===k.a&&k.a.array===k.array&&
++  k.a.version===k.version&&!k.a.normalized&&k.a.count===STOCK_ROWS);
++ const h=await Promise.all(pins.map(x=>sha(x.raw)));
++ if(!stockStill()||pins.some((x,i)=>h[i]!==packet.inputSHA[x.name]||!binary(bytes(x.array),x.raw)))return;
++ const chunk={p:[] as number[],n:[] as number[],face:[] as number[],join:[] as number[]};
++ const P0=pins[0].array,cap=pins[4].array,code=pins[5].array;
++ const read=(k:number):P=>[P0[k*3],P0[k*3+1],P0[k*3+2]];
++ const remove=new Set<number>(),roles=[];
++ for(const body of packet.owners){
++  const signed=body.outward;
++  if((signed!==1&&signed!==-1)||body.ring.length<6||body.ring.length>10||body.roof[0]!==body.row[0]+body.ring.length*6||
++     body.roof[1]!==body.row[1]||!body.ring.every((p,i)=>eq(p,read(body.row[0]+6*i))))return;
++  for(let i=body.roof[0];i<body.roof[1];i++)if(!(cap[i]>0))return;
++  for(const f of body.faces){
++   const j=f.first,key=(body.id+'/'+f.side) as keyof typeof RANGE_TABLE;
++   if(j!==RANGE_TABLE[key]||j!==body.row[0]+6*f.side||j+6>body.roof[0]||j%3||f.maxGroundChordErrorM>=.06)return;
++   const [L,A,B,R]=[j,j+1,j+2,j+5].map(read) as unknown as Rect;
++   if(!eq(L,read(j+3))||!eq(B,read(j+4))||!eq(L,body.ring[f.side])||!eq(R,body.ring[(f.side+1)%body.ring.length])||
++      ![L,A,B,R].every((x,i)=>eq(x,f.oldRect[i])))return;
++   const width=Math.hypot(R[0]-L[0],R[2]-L[2]);
++   if(Math.abs(width-f.width)>1e-10||A[0]!==L[0]||A[2]!==L[2]||B[0]!==R[0]||B[2]!==R[2])return;
++   for(let i=j;i<j+6;i++){
++    if(cap[i]!==0||code[i]!==0||remove.has(i)||V3_RESERVED.includes(i))return;
++    remove.add(i);
++   }
++   const art=designFace(body.id,f.side,width,f.maxGround,Math.min(A[1],B[1]));if(!art||key!==art.key)return;
++   const w=portWall({rect:[L,A,B,R],ring:body.ring,style:art.style,side:f.side,outward:signed,
++    surface:f.groundChord,visibleMin:f.maxGround,apertures:art.apertures});
++   if(!w)return;
++   const from=chunk.p.length/9;
++   for(const lane of ['p','n','face','join'] as const)for(const v of w.data[lane])chunk[lane].push(v);
++   const {data,...dims}=w;
++   roles.push(Object.freeze({id:body.id,side:f.side,stockRange:Object.freeze([j,j+6]),controlRoof:Object.freeze([...body.roof]),
++    authoredTriangleRange:Object.freeze([from,from+w.triangles]),art,...dims}));
++  }
++ }
++ const removed=Object.freeze([...remove].sort((a,b)=>a-b)),sum=chunk.p.length/9;
++ if(roles.length!==10||removed.length!==60||!eq(removed,packet.removed)||sum!==AUTHORED_TRIANGLES||sum>TRIANGLE_CEILING||!stockStill())return;
++ // Anchored only in this explicitly detached group. Exterior rail stays on
++ // original position words; do not render beside unsuppressed old planes.
++ const geo=new BufferGeometry();
++ geo.setAttribute('position',new BufferAttribute(Float32Array.from(chunk.p),3));
++ geo.setAttribute('normal',new BufferAttribute(Float32Array.from(chunk.n),3));
++ geo.setAttribute('ptFacadeChart',new BufferAttribute(Float32Array.from(chunk.face),4));
++ geo.setAttribute('ptJoineryChart',new BufferAttribute(Float32Array.from(chunk.join),4));
++ geo.computeBoundingBox();geo.computeBoundingSphere();
++ const mat=portWallFinish(new MeshStandardMaterial({vertexColors:false,side:FrontSide,roughness:.91,
++  metalness:0,transparent:false,depthWrite:true,depthTest:true,depthFunc:LessEqualDepth}));
++ const group=new Group();group.matrixAutoUpdate=false;group.matrix.copy(originalMatrix);group.visible=false;
++ const mesh=new Mesh(geo,mat);mesh.name='Detached Kensington port four wall shells';group.add(mesh);group.matrixWorldNeedsUpdate=true;group.updateWorldMatrix(true,true);
++ const indexCopy=(base:'stock'|'exact-v3-complement')=>{
++  if(base!=='stock'&&base!=='exact-v3-complement')throw Error('unsupported existing complement');
++  const removeQ=new Set([...removed,...(base==='exact-v3-complement'?V3_RESERVED:[])]);
++  const a=new Uint16Array(STOCK_ROWS-removeQ.size);
++  for(let i=0,j=0;i<STOCK_ROWS;i++)if(!removeQ.has(i))a[j++]=i;
++  return a;
++ };
++ let closed=false;
++ return Object.freeze({group,mesh,roles:Object.freeze(roles),removed,triangleCount:sum,authoredDraws:1,
++  stockWorld:Array.from(originalMatrix.elements),indexCopy,
++  still:()=>!closed&&stockStill(),
++  dispose(){if(!closed){closed=true;group.removeFromParent();group.clear();geo.dispose();mat.dispose();}}});
++}
+diff --git a/src/render/kensington-port-art/design.ts b/src/render/kensington-port-art/design.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/design.ts
+@@ -0,0 +1,57 @@
++type Vec=readonly[number,number,number];
++type Bay=readonly [tier:number,station:number,widthM:number,leaves:1|2|3,depthM:number,raise?:number,drop?:number];
++type Tone=Readonly<{skin:Vec;trim:Vec;base:Vec;recess:Vec;pane:Vec;sky:Vec;tiers:readonly (readonly [number,number])[];
++ bands:readonly [number,number]; pitch:number;phase:number}>;
++const S=(v:Vec)=>Object.freeze(v);
++const pair=<T extends readonly unknown[]>(a:T)=>Object.freeze(a);
++export const COLORS:readonly Tone[]=Object.freeze([
++ Object.freeze({skin:S([.404,.456,.365]),trim:S([.673,.655,.523]),base:S([.275,.277,.237]),
++  recess:S([.374,.405,.325]),pane:S([.062,.094,.095]),sky:S([.176,.242,.243]),tiers:pair([[36.09,37.88],[39.04,40.59],[41.56,42.90]] as const),
++  bands:pair([38.52,41.15] as const),pitch:.231,phase:.123}),
++ Object.freeze({skin:S([.535,.448,.325]),trim:S([.39,.48,.38]),base:S([.253,.226,.178]),
++  recess:S([.335,.350,.265]),pane:S([.068,.094,.092]),sky:S([.193,.264,.258]),tiers:pair([[36.17,38.12],[39.26,40.69]] as const),
++  bands:pair([38.75,0] as const),pitch:.265,phase:.061}),
++ Object.freeze({skin:S([.342,.401,.430]),trim:S([.637,.623,.575]),base:S([.207,.245,.267]),
++  recess:S([.335,.371,.370]),pane:S([.064,.101,.122]),sky:S([.158,.217,.267]),tiers:pair([[39.98,41.76],[42.40,43.80]] as const),
++  bands:pair([42.08,0] as const),pitch:.326,phase:.188}),
++ Object.freeze({skin:S([.463,.328,.259]),trim:S([.637,.569,.472]),base:S([.257,.257,.230]),
++  recess:S([.380,.337,.300]),pane:S([.077,.111,.123]),sky:S([.178,.249,.277]),tiers:pair([[40.86,42.69],[43.79,45.45],[46.44,47.75]] as const),
++  bands:pair([43.23,45.96] as const),pitch:.273,phase:.016}),
++]);
++export const OWNER_IDS=Object.freeze([64,206,59,5] as const);
++type Exact='64/2'|'64/3'|'64/5'|'64/7'|'206/0'|'206/3'|'59/4'|'59/5'|'5/4'|'5/7';
++export const RANGE_TABLE=Object.freeze({
++ '64/2':4470,'64/3':4476,'64/5':4488,'64/7':4500,'206/0':13191,'206/3':13209,'59/4':4194,'59/5':4200,'5/4':336,'5/7':354,
++});
++const windows:Readonly<Record<Exact,readonly Bay[]>>=Object.freeze({
++ '64/2':[[0,.221,1.21,1,.168],[0,.662,2.28,3,.180],[1,.280,1.46,2,.173],[1,.711,1.08,1,.162,0,.048],
++         [2,.278,1.01,1,.160,.025,.02],[2,.731,1.39,2,.167]],
++ '64/3':[[0,.492,1.68,2,.168],[1,.531,1.31,1,.162,.05,.115],[2,.470,.91,1,.150,.02,.06]],
++ '64/5':[[0,.282,1.63,2,.175],[0,.753,.94,1,.166,.09,.16],[1,.273,1.14,1,.17],[1,.745,1.41,2,.17],
++         [2,.473,1.75,2,.163,.018,0]],
++ '64/7':[[0,.408,2.13,2,.186,.122,0],[1,.385,1.58,2,.173],[2,.488,1.06,1,.159,.055,.08]],
++ '206/0':[[0,.492,1.82,2,.173],[1,.547,1.31,2,.159]],
++ '206/3':[[0,.217,1.00,1,.168,.21,.17],[0,.669,1.70,2,.187],[1,.433,1.59,2,.163,.02,0]],
++ '59/4':[[0,.475,2.11,2,.185],[1,.548,1.33,1,.167,.06,.04]],
++ '59/5':[[0,.172,1.44,2,.178],[0,.586,2.04,3,.182],[0,.849,.84,1,.161,.18,.24],
++         [1,.208,1.21,1,.167],[1,.571,1.34,1,.169],[1,.804,1.43,2,.174]],
++ '5/4':[[0,.157,1.16,1,.174,.13,.07],[0,.493,2.60,3,.197],[0,.818,1.54,2,.181],
++        [1,.258,1.52,2,.184],[1,.656,2.05,2,.194],
++        [2,.176,1.00,1,.161,.04,.08],[2,.515,1.42,2,.171],[2,.838,.93,1,.165,.015,.057]],
++ // Extremely oblique port return: coat/base/eave only instead of
++ // advertising subpixel black window marks as a useful second façade.
++ '5/7':[],
++});
++export type Opening=Readonly<{tier:number;lo:number;hi:number;bottom:number;top:number;leaves:1|2|3;depth:number}>;
++export function designFace(id:number,side:number,width:number,minVisible:number,minRoof:number){
++ const key=(id+'/'+side) as Exact,i=OWNER_IDS.findIndex(x=>x===id),record=windows[key],tone=COLORS[i];
++ if(i<0||!record||!Number.isFinite(width)||width<3||width>17)return;
++ const apertures=record.map(([tier,station,w,leaves,depth,raise=0,drop=0])=>{
++  const cx=station*width,y=tone.tiers[tier];
++  return Object.freeze({tier,lo:cx-w/2,hi:cx+w/2,bottom:y[0]+raise,top:y[1]-drop,leaves,depth});
++ });
++ if(apertures.some(x=>x.lo<.43||x.hi>width-.43||x.bottom<minVisible+.47||x.top>minRoof-.50||
++     x.top-x.bottom<1.10||x.hi-x.lo<.76||x.depth<.145||x.depth>.202))return;
++ if(apertures.some((p,i)=>apertures.slice(i+1).some(q=>p.hi+.27>q.lo&&q.hi+.27>p.lo&&p.top+.21>q.bottom&&q.top+.21>p.bottom)))return;
++ return Object.freeze({tierCount:tone.tiers.length,style:i,key,apertures:Object.freeze(apertures)});
++}
+diff --git a/src/render/kensington-port-art/finish.ts b/src/render/kensington-port-art/finish.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/finish.ts
+@@ -0,0 +1,117 @@
++import type {MeshStandardMaterial}from'three';
++import {COLORS}from'./design.ts';
++
++const vec=(x:readonly number[])=>'vec3('+x.map(m=>m.toFixed(5)).join(',')+')';
++const axis=(x:readonly number[])=>'vec2('+x.map(m=>m.toFixed(5)).join(',')+')';
++const palette=COLORS.map((a,i)=>`
++ if(ptOwner<${i+0.5}&&ptOwner>${i-0.5}){
++  ptSkin=${vec(a.skin)};ptTrim=${vec(a.trim)};ptBase=${vec(a.base)};ptRecess=${vec(a.recess)};
++  ptPane=${vec(a.pane)};ptSky=${vec(a.sky)};ptBands=${axis(a.bands)};
++  ptPitch=${a.pitch.toFixed(6)};ptPhase=${a.phase.toFixed(6)};
++ }`).join('\n');
++const vDecl=`
++attribute vec4 ptFacadeChart,ptJoineryChart;
++varying vec4 ptFacade,ptJoint;
++varying vec3 ptPosition;`;
++const fDecl=`
++varying vec4 ptFacade,ptJoint;
++varying vec3 ptPosition;
++float ptBand(float p,float footprint,float lo,float hi){
++ float d=max(0.0001,footprint);
++ return clamp((min(p+d*.5,hi)-max(p-d*.5,lo))/d,0.,1.);
++}
++float ptPeriodicIntegral(float p,float a,float b){return floor(p)*(b-a)+clamp(fract(p)-a,0.,b-a);}
++float ptCourse(float p,float footprint,float a,float b){
++ float d=max(.0001,footprint);
++ return clamp((ptPeriodicIntegral(p+d*.5,a,b)-ptPeriodicIntegral(p-d*.5,a,b))/d,0.,1.);
++}
++float ptHash(vec2 s){
++ vec3 q=fract(vec3(s.xyx)*vec3(.1051,.1063,.0937));
++ q+=dot(q,q.yzx+33.16);
++ return fract((q.x+q.y)*q.z);
++}
++float ptNoise(vec2 p){
++ vec2 i=floor(p),s=fract(p);s=s*s*(3.-2.*s);
++ return mix(mix(ptHash(i),ptHash(i+vec2(1.,0.)),s.x),
++            mix(ptHash(i+vec2(0.,1.)),ptHash(i+vec2(1.,1.)),s.x),s.y);
++}`;
++const tint=`
++ // Derivatives for all style arms are evaluated uniformly before conditionals.
++ vec2 ptFoot=max(vec2(.0001),abs(dFdx(ptFacade.xy))+abs(dFdy(ptFacade.xy)));
++ vec2 ptJointFoot=max(vec2(.0001),abs(dFdx(ptJoint.xy))+abs(dFdy(ptJoint.xy)));
++ float ptYFoot=max(.0001,abs(dFdx(ptPosition.y))+abs(dFdy(ptPosition.y)));
++ float ptOwner=floor((ptFacade.w+.10)/8.),ptRole=ptFacade.w-8.*ptOwner;
++ vec3 ptSkin=vec3(.46),ptTrim=vec3(.65),ptBase=vec3(.25),ptRecess=vec3(.29),
++  ptPane=vec3(.06,.10,.11),ptSky=vec3(.17,.24,.25);
++ vec2 ptBands=vec2(0.);
++ float ptPitch=.25,ptPhase=.06,ptGlazed=0.;
++ ${palette}
++ if(ptRole<.5){
++  // Wide irregular wash is anchored in the stock XZ, continuous at corners.
++  // Close texture is mathematical illustration, not measured paint or joints.
++  float ptCloud=ptNoise(ptPosition.xz*.16+vec2(ptPosition.y*.27,6.3*ptOwner));
++  float ptWeather=ptNoise(ptPosition.xz*.47+vec2(ptPosition.y*.64,3.1));
++  float ptFascia=ptBand(ptFacade.z,ptYFoot,0.,.244);
++  float ptDrip=ptBand(ptFacade.z,ptYFoot,.214,.337);
++  float ptUpperShade=1.-smoothstep(.12,.70,ptFacade.z);
++  float ptStone=1.-smoothstep(.41,.67,ptFacade.y);
++  float ptFoundationBand=ptBand(ptFacade.y,ptFoot.y,.47,.605);
++  float ptLowerShade=1.-smoothstep(.32,1.86,ptFacade.y);
++  float ptFrame=max(ptBand(ptFacade.x,ptFoot.x,0.,.159),ptBand(ptJoint.x-ptFacade.x,ptFoot.x,0.,.159));
++  float ptBandA=ptBands.x>0.?ptBand(ptPosition.y-ptBands.x,ptYFoot,-.09,.106):0.;
++  float ptBandB=ptBands.y>0.?ptBand(ptPosition.y-ptBands.y,ptYFoot,-.073,.088):0.;
++  float ptBayScale=1.-smoothstep(.28,.80,max(ptFoot.x,ptYFoot));
++  float ptJointScale=1.-smoothstep(.25,.71,ptYFoot);
++  float ptGrain=ptCourse((ptPosition.y+ptPhase)/ptPitch,ptYFoot/ptPitch,.028,.152)*ptJointScale;
++  if(ptOwner>1.5&&ptOwner<2.5){
++   // Vertical broad-board language is visibly distinct from surface lap.
++   ptGrain=ptCourse((ptFacade.x+ptPhase+.13*ptJoint.y)/ptPitch,ptFoot.x/ptPitch,.039,.17)*
++    (1.-smoothstep(.22,.74,ptFoot.x));
++  }else if(ptOwner>2.5){
++   // Mortar tone on matte renderable masonry, no simulated extruded brick.
++   float ptRowBlend=ptCourse((ptPosition.y+ptPhase)/(2.*ptPitch),ptYFoot/(2.*ptPitch),.0,.50);
++   float ptMortar=mix(ptCourse((ptFacade.x+.33)/.66,ptFoot.x/.66,.01,.095),
++     ptCourse(ptFacade.x/.66,ptFoot.x/.66,.01,.095),ptRowBlend)*
++     (1.-smoothstep(.17,.55,max(ptFoot.x,ptYFoot)));
++   ptGrain=.74*ptGrain+.61*ptMortar;
++  }
++  vec3 ptCloth=ptSkin*(1.+.126*(ptCloud-.5)+.094*(ptWeather-.5)-.094*ptGrain+.028*ptBayScale*(ptWeather-.5));
++  ptCloth*=1.-ptUpperShade*.143-ptLowerShade*(.084+.046*ptWeather);
++  ptCloth=mix(ptCloth,ptBase*(.93+.148*ptCloud),.815*ptStone);
++  ptCloth=mix(ptCloth,mix(ptSkin,ptTrim,.72),max(ptFascia*.95,max(ptFrame*.67,max(ptBandA*.71,ptBandB*.56))));
++  diffuseColor.rgb=ptCloth*(1.-.064*ptDrip)+ptFoundationBand*ptTrim*.037;
++ }else if(ptRole<2.5){
++  // The normal here comes from the real chamfer/jamb triangle, not a decal.
++  diffuseColor.rgb=mix(ptRecess,ptTrim,(ptRole<1.5?.55:.29));
++ }else{
++  float ptW=max(.25,ptJoint.z),ptH=max(.25,ptJoint.w),p=ptJoint.x,q=ptJoint.y;
++  float ptFrame=max(max(ptBand(p,ptJointFoot.x,0.,.148),ptBand(ptW-p,ptJointFoot.x,0.,.148)),
++    max(ptBand(q,ptJointFoot.y,0.,.171),ptBand(ptH-q,ptJointFoot.y,0.,.134)));
++  float ptBar=ptRole>4.5?max(ptBand(p-.27*ptW,ptJointFoot.x,-.09,.09),ptBand(p-.74*ptW,ptJointFoot.x,-.09,.09)):
++    ptRole>3.5?ptBand(p-.515*ptW,ptJointFoot.x,-.091,.091):0.;
++  float ptRail=ptBand(q-(ptRole>3.5?.71:.50)*ptH,ptJointFoot.y,-.058,.058);
++  float ptWood=max(ptFrame,max(ptBar,ptRail));
++  float ptSkyWeight=.79*smoothstep(.085,1.,q/ptH)*(.86+.14*smoothstep(0.,1.,p/ptW));
++  vec3 ptReflection=mix(ptPane,ptSky,ptSkyWeight);
++  float ptSill=ptBand(q,ptJointFoot.y,0.,.18);
++  diffuseColor.rgb=mix(ptReflection,ptTrim*(.83+.10*ptSill),ptWood);
++  ptGlazed=1.-ptWood;
++ }`;
++const rough=`if(ptRole>2.5)roughnessFactor=mix(.83,.48,ptGlazed);`;
++const once=(s:string,k:string)=>s.indexOf(k)>=0&&s.indexOf(k)===s.lastIndexOf(k);
++/** One opaque material, old scene light, no maps, blending, offset or pass. */
++export function portWallFinish(m:MeshStandardMaterial){
++ const c='#include <common>',v='#include <begin_vertex>',f='#include <color_fragment>',r='#include <roughnessmap_fragment>';
++ m.onBeforeCompile=s=>{
++  if(!once(s.vertexShader,c)||!once(s.vertexShader,v)||!once(s.fragmentShader,c)||!once(s.fragmentShader,f)||!once(s.fragmentShader,r))
++   throw Error('unknown r187 original material anchors');
++  s.vertexShader=s.vertexShader.replace(c,c+'\n'+vDecl)
++    .replace(v,v+'\nptFacade=ptFacadeChart;ptJoint=ptJoineryChart;ptPosition=position;');
++  s.fragmentShader=s.fragmentShader.replace(c,c+'\n'+fDecl).replace(f,f+'\n'+tint).replace(r,r+'\n'+rough);
++ };
++ m.customProgramCacheKey=()=> 'kensington-port-four-ordinary-v1';
++ return m;
++}
++export function analyticBand(p:number,footprint:number,a:number,b:number){
++ const d=Math.max(.0001,footprint);return Math.max(0,Math.min(1,(Math.min(p+d*.5,b)-Math.max(p-d*.5,a))/d));
++}
+diff --git a/src/render/kensington-port-art/flight.ts b/src/render/kensington-port-art/flight.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/flight.ts
+@@ -0,0 +1,49 @@
++import {BufferAttribute,BufferGeometry,Frustum,Matrix4,Mesh,ShaderMaterial,type PerspectiveCamera,type Scene,type WebGLRenderer}from 'three';
++import packet from './OWNER-PACKET.json?raw';
++import {buildPortFacadeBatch}from './batch.ts';
++type Offer=Readonly<{owner:Mesh<BufferGeometry,ShaderMaterial>;stockMaterial:ShaderMaterial;current:()=>boolean}>;
++/** Private local preview: one regular paint, two scoped geometry submissions.
++ * Never replace the atlas tile or send an application-side GPU readback. */
++export async function preparePortFlight(offer:Offer,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,held:()=>boolean){
++ const q=offer.owner,g=q.geometry,m=offer.stockMaterial,M=q.matrixWorld.clone(),gl=r.getContext(),
++  identity=new Matrix4(),clip=new Matrix4(),frustum=new Frustum(),oldAfter=q.onAfterRender;
++ if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.SAMPLES)!==4)return;
++ const compatible=()=>held()&&offer.current()&&r.getContext()===gl&&!gl.isContextLost()&&
++  r.getRenderTarget()===null&&!r.xr.isPresenting&&!r.shadowMap.enabled&&!s.overrideMaterial&&
++  !r.localClippingEnabled&&r.clippingPlanes.length===0&&r.capabilities.logarithmicDepthBuffer&&!c.reversedDepth&&
++  c.layers.mask===1&&q.parent===s&&q.geometry===g&&q.material===m&&q.visible&&m.visible&&
++  q.matrixWorld.equals(M)&&q.onAfterRender===oldAfter&&s.matrixWorld.equals(identity);
++ if(!compatible())return;
++ const art=await buildPortFacadeBatch(g,M,packet);
++ if(!art||!compatible()||!art.still()){art?.dispose();return;}
++ const residual=new BufferGeometry(),e=art.indexCopy('stock');
++ if(e.length!==28626||art.triangleCount!==932){residual.dispose();art.dispose();return;}
++ for(const [name,attr]of Object.entries(g.attributes))residual.setAttribute(name,attr.clone());
++ residual.setIndex(new BufferAttribute(e,1));residual.boundingSphere=g.boundingSphere?.clone()??null;
++ let closed=false,busy=false,defer=false,nOwner=0,nArt=0;
++ const own:typeof q.onAfterRender=(R,S,C,G,T)=>{
++  if(R===r&&S===s&&C===c&&G===residual&&T===m)nOwner++;
++ };
++ art.mesh.onAfterRender=(R,S,C,G,T)=>{
++  if(R===r&&S===s&&C===c&&G===art.mesh.geometry&&T===art.mesh.material)nArt++;
++ };
++ const close=()=>{if(closed)return;if(busy){defer=true;return;}closed=true;art.dispose();residual.dispose();};
++ const ready=()=>!closed&&!busy&&compatible()&&art.still()&&!art.group.parent;
++ const paint=(draw:()=>void)=>{
++  if(!ready()){draw();return 'ended' as const;}
++  c.updateMatrixWorld();
++  frustum.setFromProjectionMatrix(clip.multiplyMatrices(c.projectionMatrix,c.matrixWorldInverse),r.coordinateSystem,c.reversedDepth);
++  if(!frustum.intersectsObject(art.mesh)||!frustum.intersectsObject(q)){draw();return 'offscreen' as const;}
++  busy=true;nOwner=0;nArt=0;
++  try{
++   s.add(art.group);art.group.visible=true;q.geometry=residual;q.onAfterRender=own;
++   draw();
++  }finally{
++   q.onAfterRender=oldAfter;q.geometry=g;art.group.visible=false;art.group.removeFromParent();
++   busy=false;if(defer||!compatible())close();
++  }
++  if(nOwner===1&&nArt===1)return 'painted' as const;
++  close();draw();return 'ended' as const;
++ };
++ return Object.freeze({ready,paint,close});
++}
+diff --git a/src/render/kensington-port-art/wall.ts b/src/render/kensington-port-art/wall.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-port-art/wall.ts
+@@ -0,0 +1,140 @@
++import {ShapeUtils,Vector2}from'three';
++import type {Opening}from'./design.ts';
++type Trip=readonly[number,number,number];
++type Local=Readonly<{u:number;y:number;d:number}>;
++type Face=Readonly<{rect:readonly [Trip,Trip,Trip,Trip];surface:readonly [number,number];visibleMin:number;style:number;
++ side:number;outward:1|-1;ring:readonly Trip[];apertures:readonly Opening[]}>;
++const mk=(u:number,y:number,d=0):Local=>({u,y,d});
++const dot=(a:Trip,b:Trip)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
++const nav=(a:Trip,b:Trip):Trip=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
++const cross=(a:Trip,b:Trip):Trip=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
++const area=(a:Local,b:Local,c:Local)=>(b.u-a.u)*(c.y-a.y)-(b.y-a.y)*(c.u-a.u);
++type XZ=readonly[number,number];
++const xz=(v:Trip):XZ=>[v[0],v[2]];
++const det=(a:XZ,b:XZ,c:XZ)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
++const box=(a:XZ,b:XZ,c:XZ,d:XZ)=>([0,1] as const).every(i=>Math.max(a[i],b[i])>=Math.min(c[i],d[i])-1e-10&&Math.max(c[i],d[i])>=Math.min(a[i],b[i])-1e-10);
++function hits(a:XZ,b:XZ,c:XZ,d:XZ){
++ return box(a,b,c,d)&&det(a,b,c)*det(a,b,d)<=0&&det(c,d,a)*det(c,d,b)<=0;
++}
++function inside(p:XZ,r:readonly XZ[]){
++ let v=false;
++ for(let i=0;i<r.length;i++){
++  const [a,b]=[r[i],r[(i+1)%r.length]];
++  if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])v=!v;
++ }
++ return v;
++}
++const key=(p:Trip)=>Array.from(new Uint32Array(Float32Array.from(p).buffer)).join(':');
++/** Closed wall with inset two-stage beveled cavities. Wall itself uses
++ * exact old external four rail words; no replacement roof/porch/door. */
++export function portWall(f:Face){
++ const [L,TL,TR,R]=f.rect,dx=R[0]-L[0],dz=R[2]-L[2],w=Math.hypot(dx,dz),x=dx/w,z=dz/w;
++ if(!Number.isFinite(w)||w<3||w>17||TL[1]-L[1]<5||TR[1]-R[1]<5||f.apertures.length>10)return;
++ const n:Trip=[f.outward*z,0,-f.outward*x];
++ const T=(u:number)=>TL[1]+(TR[1]-TL[1])*u/w;
++ const G=(u:number)=>f.surface[0]+(f.surface[1]-f.surface[0])*u/w;
++ const oldUnder=(u:number)=>L[1]+(R[1]-L[1])*u/w;
++ const P=(q:Local):Trip=>q.d===0&&q.u===0?[L[0],q.y,L[2]]:q.d===0&&q.u===w?[R[0],q.y,R[2]]:
++  [L[0]+x*q.u-n[0]*q.d,q.y,L[2]+z*q.u-n[2]*q.d];
++ const box2=(lo:number,hi:number,y:number,t:number,d:number):Local[]=>[mk(lo,y,d),mk(hi,y,d),mk(hi,t,d),mk(lo,t,d)];
++ const ring=f.ring.map(xz);
++ for(const a of f.apertures){
++  if(a.hi-a.lo<.76||a.top-a.bottom<1.10||a.bottom<f.visibleMin+.47||a.bottom<Math.max(oldUnder(a.lo),oldUnder(a.hi))+.24||
++     a.top>Math.min(T(a.lo),T(a.hi))-.50||a.lo<.43||a.hi>w-.43)return;
++  // Certify the whole convex horizontal cavity support. Other than the
++  // exact mouth rail it must neither cross nor touch any measured old
++  // perimeter edge. Inward vertices provide the continuous owned side.
++  const prism=[mk(a.lo,0,0),mk(a.hi,0,0),mk(a.hi,0,a.depth),mk(a.lo,0,a.depth)].map(p=>xz(P(p)));
++  if(!prism.slice(2).every(q=>inside(q,ring))||ring.some((q,j)=>j!==f.side&&prism.some((a,i)=>hits(a,prism[(i+1)%4],q,ring[(j+1)%ring.length]))))return;
++ }
++ const outline=[mk(0,L[1]),mk(w,R[1]),mk(w,TR[1]),mk(0,TL[1])];
++ const mouths=f.apertures.map(o=>box2(o.lo,o.hi,o.bottom,o.top,0));
++ const holes=mouths.map(q=>[q[0],q[3],q[2],q[1]]);
++ const ls=[...outline,...holes.flat()];
++ const xy=(s:readonly Local[])=>s.map(p=>new Vector2(p.u,p.y));
++ const tri=ShapeUtils.triangulateShape(xy(outline),holes.map(xy));
++ // Earcut can collapse aligned vertices from separate rectangular openings.
++ // Thread each literal original local node back through that straight edge
++ // before making physical reveals; share each F32 endpoint, not an epsilon weld.
++ const faceTri:number[][]=[];
++ for(const t of tri){
++  let did=false;
++  for(let j=0;j<3;j++){
++   const a=ls[t[j]],b=ls[t[(j+1)%3]];
++   if(a.y!==b.y||a.u===b.u)continue;
++   const mids=ls.flatMap((x,i)=>x.y===a.y&&x.u>Math.min(a.u,b.u)&&x.u<Math.max(a.u,b.u)?[i]:[])
++    .sort((s,t)=>Math.sign(b.u-a.u)*(ls[s].u-ls[t].u));
++   if(!mids.length)continue;
++   if(did)return;did=true;
++   const v=[t[j],...mids,t[(j+1)%3]];
++   for(let i=1;i<v.length;i++)faceTri.push([v[i-1],v[i],t[(j+2)%3]]);
++  }
++  if(!did)faceTri.push(t);
++ }
++ if(faceTri.length!==2+6*f.apertures.length)return;
++ const g={p:[] as number[],n:[] as number[],face:[] as number[],join:[] as number[]};
++ let skin=0,cover=0,roundOut=0,roundError=0;
++ const roleCounts=Array.from({length:6},()=>0);
++ function emit(a:Local,b:Local,c:Local,role:number,back?:readonly Local[]){
++  const normalCross=cross(nav(P(b),P(a)),nav(P(c),P(a))),scale=Math.hypot(...normalCross);
++  if(!(scale>1e-8))throw Error('degenerate emitted authored facet');
++  const ord=f.outward===1?[a,b,c]:[a,c,b],sg=f.outward;
++  const [A,B,C]=ord.map(q=>Float32Array.from(P(q)));
++  const F=(t:Float32Array):Trip=>[t[0],t[1],t[2]];
++  const nF:Trip=[sg*normalCross[0]/scale,sg*normalCross[1]/scale,sg*normalCross[2]/scale];
++  if(dot(cross(nav(F(B),F(A)),nav(F(C),F(A))),nF)<=0)throw Error('F32 emitted face reversed');
++  for(let i=0;i<3;i++){
++   const q=ord[i],body=P(q),bp=F([A,B,C][i]);
++   const out=dot(nav(bp,L),n);
++   roundOut=Math.max(roundOut,out);
++   roundError=Math.max(roundError,Math.abs(out+q.d));
++   if(q.d<0||roundOut>.00016||roundError>.00016)throw Error('signed old wall extent exceeded');
++   g.p.push(...bp);g.n.push(...nF);
++   g.face.push(q.u,q.y-G(q.u),T(q.u)-q.y,8*f.style+role);
++   g.join.push(...(back?[q.u-back[0].u,q.y-back[0].y,back[1].u-back[0].u,back[3].y-back[0].y]:
++    [w,f.side,0,0]));
++  }
++  cover+=Math.abs(area(a,b,c))*.5;
++  roleCounts[role]++;
++ }
++ for(const [i,j,k]of faceTri){
++  const a=ls[i],b=ls[j],c=ls[k],s=area(a,b,c);
++  if(Math.abs(s)<1e-10)return;
++  if(s<0)emit(a,b,c,0);
++  else emit(a,c,b,0);
++  skin+=Math.abs(s)*.5;
++ }
++ for(const [i,o]of f.apertures.entries()){
++  const mid=.055+(.009*f.style),fl=.056+(.003*f.style);
++  const a=mouths[i],b=box2(o.lo+fl,o.hi-fl,o.bottom+.046,o.top-.053,mid),
++   c=box2(o.lo+fl+.019,o.hi-fl-.019,o.bottom+.073,o.top-.073,o.depth);
++  const reveal=(p:readonly Local[],q:readonly Local[],role:number)=>{
++   for(let j=0;j<4;j++){
++    const k=(j+1)%4;
++    emit(p[k],p[j],q[j],role);emit(p[k],q[j],q[k],role);
++   }
++  };
++  reveal(a,b,1);reveal(b,c,2);
++  const plate=2+o.leaves;
++  emit(c[0],c[3],c[2],plate,c);emit(c[0],c[2],c[1],plate,c);
++ }
++ const old=w*(TL[1]+TR[1]-L[1]-R[1])*.5;
++ const open=f.apertures.reduce((a,o)=>a+(o.hi-o.lo)*(o.top-o.bottom),0);
++ if(Math.abs(skin+open-old)>1e-8||Math.abs(cover-old)>1e-8||g.p.length/9!==2+24*f.apertures.length)return;
++ const exterior=outline.map(q=>key(P(q)));
++ const edge=(a:string,b:string)=>a<b?[a+'|'+b,1] as const:[b+'|'+a,-1] as const;
++ const outer=new Set(exterior.map((a,i)=>edge(a,exterior[(i+1)%4])[0]));
++ const uses=new Map<string,[number,number]>();
++ for(let i=0;i<g.p.length;i+=9){
++  const lane=[0,3,6].map(k=>key(g.p.slice(i+k,i+k+3) as unknown as Trip));
++  if(new Set(lane).size!==3)return;
++  for(let k=0;k<3;k++){
++   const [id,dir]=edge(lane[k],lane[(k+1)%3]),v=uses.get(id)??[0,0];v[0]++;v[1]+=dir;uses.set(id,v);
++  }
++ }
++ if([...outer].some(p=>uses.get(p)?.[0]!==1)||[...uses].some(([id,v])=>outer.has(id)?v[0]!==1:v[0]!==2||v[1]!==0))return;
++ const data=Object.freeze({p:Float32Array.from(g.p),n:Float32Array.from(g.n),face:Float32Array.from(g.face),join:Float32Array.from(g.join)});
++ return Object.freeze({data,triangles:g.p.length/9,width:w,originalPlaneAreaM2:old,apertureM2:open,projectedHullAreaM2:cover,
++  exactBoundaryWords:Object.freeze(exterior),insideMatchedEdges:uses.size-4,maxRoundedOutwardM:roundOut,maxQuantizationM:roundError,
++  roles:Object.freeze(roleCounts),eave:Object.freeze([TL[1],TR[1]]),grade:Object.freeze([...f.surface])});
++}

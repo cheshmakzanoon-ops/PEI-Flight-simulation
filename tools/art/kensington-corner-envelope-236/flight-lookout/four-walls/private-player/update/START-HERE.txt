@@ -1,0 +1,28 @@
+PEI FLIGHT SIM | PRIVATE KENSINGTON V4 PLAYTEST
+================================================
+Use this update with the original "PEI Flight Sim - Kensington Playtest.zip".
+You do not need V2 or V3. Do not unzip the original playtest.
+
+1. Extract this V4 update. Keep the original playtest ZIP beside play-v4.py
+   and assets-v4.zip.
+2. In a terminal in that folder run:
+     Windows: py -3 play-v4.py
+     macOS / Linux: python3 play-v4.py
+3. Chrome or Edge with WebGL 2 enabled is recommended. For this preview,
+   set browser zoom to 100% and use a viewport supported by the test:
+   1200x760 or 1280x720 CSS pixels at device pixel ratio 1. If the optional
+   button is unavailable, ordinary flight is still available.
+4. Choose "Begin with four detailed facades" after the menu is ready.
+   Keep the neutral heading for the first few simulator seconds. The walls
+   briefly appear in the unobstructed port (left) view. Press P to pause
+   while looking at them, or press P again to resume. Pressing V to
+   leave that view returns this flight to the original buildings. Reload
+   the page to start another detailed pass.
+5. Normal "Begin flight" always uses original scenery. For the earlier
+   Broadway corner pass, run play-v4.py --broadway.
+
+This preview changes parts of four Kensington buildings: framed and
+recessed windows, sills and nearby wall finish. It does not replace the
+roads, roofs, aircraft, or province-wide scenery. These are original
+architectural interpretations, not as-built visual matches.
+The launcher runs locally without a public server. Stop it with Ctrl+C.

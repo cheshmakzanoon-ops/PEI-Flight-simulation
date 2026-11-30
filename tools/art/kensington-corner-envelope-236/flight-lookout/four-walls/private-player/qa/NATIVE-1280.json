@@ -1,0 +1,72 @@
+{
+  "archiveSHA256": "40849aa5cd17e7b5cc87d4895982fc3360016b9120a985ca37fa8f7bdb297c34",
+  "assetClosureSHA256": "b969e7edce1135c29aa814657af7bdf6a88722230d6f92fffcc7723285cf79db",
+  "cases": [
+    {
+      "check": {
+        "cameraDisplacementM": 22.096302763727095,
+        "headingDistanceNotRadial": [
+          193.03991402654088,
+          215.12526077034178
+        ],
+        "oldAfterReentry": {
+          "draws": 13,
+          "first": 154,
+          "last": 173
+        },
+        "oldAfterV": {
+          "draws": 13,
+          "first": 126,
+          "last": 145
+        },
+        "pairedAdvancingFrames": 7,
+        "sceneryBeforeV": [
+          113,
+          125
+        ]
+      },
+      "choice": "preview",
+      "initialOptionalAborts": 0,
+      "nativeDiagnosticsExposed": false,
+      "pass": true
+    },
+    {
+      "check": {
+        "authorFrames": 0,
+        "oldAtReentry": {
+          "draws": 13,
+          "first": 67,
+          "last": 86
+        }
+      },
+      "choice": "ordinary",
+      "initialOptionalAborts": 0,
+      "nativeDiagnosticsExposed": false,
+      "pass": true
+    },
+    {
+      "check": {
+        "authorFrames": 0,
+        "oldAtReentry": {
+          "draws": 13,
+          "first": 52,
+          "last": 71
+        }
+      },
+      "choice": "launcher-original",
+      "initialOptionalAborts": 0,
+      "nativeDiagnosticsExposed": false,
+      "pass": true
+    }
+  ],
+  "nativeReceiptSHA256": "7885f198b17d5f4855d8f320d91c6de7b80d5d39afc1fc679a19bf27a9df66e6",
+  "pairedPrograms": "Original stock 28686, retained 28626, 2796 authored positions/normals/two chart lanes; actual native draws and matrices",
+  "probeSHA256": "8bd660b2125c5a37ebc5dee55a73c559d0be9ee71682b49a155990a06ae84ec1",
+  "runnerSHA256": "01445289dd453025d7d14329ee56805e969ccbacfa541a6f3aaabdf8d5d57c8b",
+  "scope": "Exact private extracted update and original V1 ZIP; genuine local launch.",
+  "viewport": [
+    1280,
+    720,
+    1
+  ]
+}
