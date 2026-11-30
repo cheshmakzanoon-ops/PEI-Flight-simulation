@@ -1,0 +1,61 @@
+{
+  "allPoints": 493,
+  "directioned": [
+    [
+      "(none)",
+      "CA:Ra-3",
+      4
+    ],
+    [
+      "(none)",
+      "CA:Rb-41L",
+      1
+    ],
+    [
+      "(none)",
+      "maxspeed",
+      5
+    ],
+    [
+      "(none)",
+      "signal_ahead",
+      1
+    ],
+    [
+      "(none)",
+      "yes",
+      1
+    ],
+    [
+      "(none)",
+      "yield",
+      3
+    ],
+    [
+      "give_way",
+      null,
+      10
+    ],
+    [
+      "stop",
+      null,
+      193
+    ]
+  ],
+  "highwayNodes": {
+    "(none)": 22,
+    "give_way": 10,
+    "stop": 277,
+    "street_lamp": 49,
+    "traffic_signals": 135
+  },
+  "trafficSignValues": {
+    "CA:Ra-3": 4,
+    "CA:Rb-41L": 1,
+    "city_limit": 3,
+    "maxspeed": 9,
+    "signal_ahead": 1,
+    "yes": 1,
+    "yield": 3
+  }
+}
