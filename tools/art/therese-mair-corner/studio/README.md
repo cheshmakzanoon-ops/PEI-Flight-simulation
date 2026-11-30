@@ -36,3 +36,7 @@ executable. No preview is published to a hosting service.
 A [later material-only comparison](../finish/) tests a weathered roof
 finish and restrained illustrative glazing on the same model. The
 studio above, portable model and player did not change.
+
+A [separate historical roof analysis](../historical-roofs/) fits two
+distinct local pitched fields in the original 2020 point cloud. It does
+not prove how the studio model or its neighbor should be seated.
