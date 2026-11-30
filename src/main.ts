@@ -190,8 +190,20 @@ function makeRenderer(){
  renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));
  return renderer;
 }
+import {envelopeRoute as ORDINARY_V2_SITE,observeEnvelopeOption} from './ordinary-flight/product-option.ts';
 async function run(){
- const frontChoice=sourisCivicFrontOption(location.search);
+ const productProfile=observeEnvelopeOption(location.search);
+ const intendedView=innerWidth===1200&&innerHeight===760&&devicePixelRatio===1;
+ const enabledModules=productProfile.chosen&&intendedView?await Promise.all([
+  import('./ordinary-flight/owner.ts'),import('./ordinary-flight/product-seat.ts')
+ ]).catch(()=>undefined):undefined;
+ const ordinaryGrant=!!enabledModules;
+ let ordinaryBegin:(trusted:boolean)=>boolean=()=>false;
+ let ordinaryClose:()=>void=()=>{};
+ let ordinaryPreviewFeedback:HTMLElement|undefined;
+ // Strip only our exact authorized literal flag inside the inherited
+ // scenery graph; the URL and original rejected requests stay unchanged.
+ const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
  const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
  // Probe the same renderer early only for an admitted UI preview. Stock and
  // legacy retain their existing setup order; all old selectors see one profile.
@@ -956,7 +968,14 @@ async function run(){
  };
  let sourisCivicOpted=false;
  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
- const start=(i:number,trustedBegin=false)=>{
+ const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
+  if(requestedBuildingPreview){
+   if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
+    if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='The building preview changed while you clicked. Try it when ready, or choose Begin flight for original scenery.';
+    return;
+   }
+   if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='';
+  }else if(ordinaryGrant)ordinaryClose();
   const origin=civicFrontPreview&&SITES[i]?.id===SOURIS_CIVIC_ROUTE?spawn(SITES[i],sceneSurface):undefined;
   sourisCivicOpted=civicFrontPreview?.arm(frontChoice.asked&&trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&view===0&&
    !!origin&&f.time===0&&f.x===origin.x&&f.y===origin.y&&f.z===origin.z&&f.heading===origin.heading&&f.pitch===origin.pitch&&
@@ -1360,6 +1379,7 @@ async function run(){
  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
+  if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
   if(capeVisitorOption.requested)visitorRead=v.observeNorthCapeVisitorOwner();
@@ -1668,7 +1688,55 @@ async function run(){
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
  };
- const standardWorld=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+ const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+ let envelopeInputNeutral=true;
+ const envelopeStudy=enabledModules?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,()=>buildings?.qaOrdinaryOwner(),()=>{
+  const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+  const peers=buildings?.stDavidsActive===true&&buildings.georgetownSchoolWallsActive===true&&
+   buildings.georgetownSchoolWallStage==='linked'&&!!mainland&&!world.buildingShadows&&terrainSha===CANOPY_FENCE.pins.terrain&&
+   cover.sourceSha===CANOPY_FENCE.pins.cover&&cover.sourceDecodedSha===CANOPY_FENCE.pins.coverDecoded&&
+   roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&buildings.sourceAtlasSha256===CANOPY_FENCE.pins.buildings;
+  return {site:site.id,mode:ui.mode,view,neutral:envelopeInputNeutral,time:f.time,travel:Math.hypot(f.x-start.x,f.z-start.z),
+   agl:f.y-world.groundHeight(f.x,f.z),x:f.x,y:f.y,z:f.z,heading:f.heading,pitch:f.pitch,bank:f.bank,sim:f.status,
+   dispatchBound:ui.selected===activeSite&&!!bd,
+   dispatchSettle:ui.selected===activeSite&&!!bd&&bd.ready>0&&bd.loading===0&&bd.pending===0&&bd.failed===0&&wd.ready>0&&wd.loading===0,
+   peers};
+ }):undefined;
+ const ordinaryButton=envelopeStudy?document.createElement('button'):undefined;
+ if(envelopeStudy){
+  ordinaryBegin=trusted=>envelopeStudy.begin(trusted);
+  ordinaryClose=()=>envelopeStudy.close();
+  const slot=document.querySelector('#local-scenery');
+  if(ordinaryButton&&slot){
+   ordinaryButton.type='button';
+   ordinaryButton.id='georgetown-building-preview-start';
+   ordinaryButton.textContent='Begin with building preview';
+   ordinaryButton.hidden=true;
+   ordinaryButton.disabled=true;
+   ordinaryPreviewFeedback=document.createElement('p');
+   ordinaryPreviewFeedback.className='sitenote';
+   ordinaryPreviewFeedback.setAttribute('role','status');
+   slot.insertAdjacentElement('afterend',ordinaryButton);
+   ordinaryButton.insertAdjacentElement('afterend',ordinaryPreviewFeedback);
+   ordinaryButton.addEventListener('click',e=>start(ui.selected,e.isTrusted,true));
+  }
+  if(diagnostic)Object.defineProperty(window,'islandAirNeighborhoodFacade',{
+   value:()=>envelopeStudy.status(),configurable:false,writable:false
+  });
+ }
+ const standardWorld=()=>{
+  if(!envelopeStudy){standardBody();return;}
+  envelopeStudy.paint(standardBody);
+  if(ui.mode==='dispatch'&&SITES[activeSite].id===ORDINARY_V2_SITE){
+   const status=envelopeStudy.status(),
+    mode=status.ready?'ready':status.phase==='stock'?'stock':'waiting';
+   ui.setLocalScenery('Georgetown building detail',mode,false,
+    mode==='ready'?'Building detail preview ready. Select the preview button, or Begin flight for original scenery.':
+    mode==='waiting'?'Checking Georgetown building detail. Begin flight is still available with original scenery.':
+    'Building detail preview unavailable here. Begin flight uses original scenery.','replace');
+   if(ordinaryButton){ordinaryButton.hidden=false;ordinaryButton.disabled=mode!=='ready';}
+  }else if(ordinaryButton){ordinaryButton.hidden=true;ordinaryButton.disabled=true;}
+ };
  if(woodDryOption.allowed)void import('./render/wood-dry-grade-runtime.ts').then(m=>{
   woodDry=new m.WoodDryGradeRuntime(()=>world.woodDrySource(),()=>renderer.getContext()===gl&&!gl.isContextLost()&&
    !renderer.xr.isPresenting&&renderer.getRenderTarget()===null&&!scene.overrideMaterial&&
@@ -1717,6 +1785,10 @@ async function run(){
   };
   time+=delta;
   const u=input.poll(pause);
+  if(ordinaryGrant){
+   if(ui.mode==='dispatch')envelopeInputNeutral=true;
+   else if(u.pitch||u.yaw||u.roll||u.power||u.brake||input.keys.size||input.gamepad)envelopeInputNeutral=false;
+  }
   if(basinCoastLeaving)return;
   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
    eastWallPreview?.freshDispatch();

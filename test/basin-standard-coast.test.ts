@@ -269,7 +269,7 @@ test('actual Basin RAF prefix holds before stepping and rewinds pilot/time befor
   let onFrame:(now:number)=>void=()=>{},draws=0,steps=0;const modes:string[]=[];
   const fixture=js.runInNewContext({renderer:{setAnimationLoop:(f:typeof onFrame)=>{onFrame=f;}},
    input:{poll:()=>{steps++;return {};}},pause:()=>{},paint:()=>{draws++;},world:{basinStandardCoastReady:()=>verdict.shift()??false},
-   diagnostic:false,basinCoast:true,basinRaster:()=>true,basinSweep:32,ui:{stop:(n:string)=>modes.push(n)}});
+   diagnostic:false,ordinaryGrant:false,basinCoast:true,basinRaster:()=>true,basinSweep:32,ui:{stop:(n:string)=>modes.push(n)}});
   return {fixture,frame:onFrame,draws:()=>draws,steps:()=>steps,modes,state:()=>JSON.stringify(fixture.read())};
  }
  const before=caseFor([false]),after=caseFor([true,true,false]),good=caseFor([true,true,true]),leaving=caseFor([true,true,true]);

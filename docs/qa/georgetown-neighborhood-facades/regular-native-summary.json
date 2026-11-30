@@ -1,0 +1,114 @@
+{
+  "buildPins": {
+    "REGULAR-APP.sha256": "9fafff84c392943a40ea7844cf0cb2ec83228d5ca8b590aefe0df26c8dcf0650",
+    "REGULAR-DIST.sha256": "c6de0c1037a180dfe6714d9784114d7742e30dea07563fff914d6a6bb7311b6b",
+    "REGULAR-TOOLS.sha256": "31d296e3664a8df537f33852c11a7a33342351d7cf34455112016b124e62e149"
+  },
+  "cases": {
+    "dedicated": {
+      "atClickCounters": {
+        "look1": 0,
+        "old": 25,
+        "warm": 1
+      },
+      "candidateScriptResponses": [
+        "/assets/owner-CEgVewI5.js",
+        "/assets/product-seat-BO8VnE63.js"
+      ],
+      "errors": [],
+      "eventToFlightEvidenceMs": 21777.1,
+      "exactOldRange": {
+        "bytes": 24504,
+        "sha": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+        "status": 206
+      },
+      "firstFlightCounters": {
+        "look1": 26,
+        "old": 25,
+        "warm": 1
+      },
+      "independentPass": true,
+      "liveEventReady": true,
+      "preClickToEventMs": 218,
+      "reportedPass": true,
+      "retirement": {
+        "Chase": {
+          "actualViewLabel": "Chase V",
+          "ms": 53044.29999999702,
+          "rows": {
+            "look1": 27,
+            "old": 29,
+            "warm": 1
+          }
+        },
+        "Cockpit": {
+          "actualViewLabel": "Cockpit V",
+          "ms": 52996.29999999702,
+          "rows": {
+            "look1": 27,
+            "old": 28,
+            "warm": 1
+          }
+        },
+        "Wide chase": {
+          "actualViewLabel": "Wide chase V",
+          "ms": 53016.79999999702,
+          "rows": {
+            "look1": 27,
+            "old": 29,
+            "warm": 1
+          }
+        },
+        "returned": {
+          "actualViewLabel": "Chase V",
+          "ms": 65187,
+          "rows": {
+            "look1": 27,
+            "old": 37,
+            "warm": 1
+          }
+        }
+      },
+      "scriptResponses": 15,
+      "trustedEventRecorded": true
+    },
+    "default": {
+      "atClickCounters": {
+        "look1": 0,
+        "old": 3,
+        "warm": 0
+      },
+      "candidateScriptResponses": [],
+      "errors": [],
+      "eventToFlightEvidenceMs": 3806.9,
+      "exactOldRange": {
+        "bytes": 24504,
+        "sha": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+        "status": 206
+      },
+      "firstFlightCounters": {
+        "look1": 0,
+        "old": 11,
+        "warm": 0
+      },
+      "independentNativeOldPositionInFlight": {
+        "firstOld": 4,
+        "gainAtFirstOld": 0,
+        "hash": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+        "key": "flight/1200/760/0",
+        "nativeTime": 24235.39999999106
+      },
+      "independentPass": true,
+      "liveEventReady": false,
+      "preClickToEventMs": 5.4,
+      "reportedPass": true,
+      "scriptResponses": 13,
+      "trustedEventRecorded": true
+    }
+  },
+  "independentTerminalPass": true,
+  "rawReceipt": "b98b03cd5ff1a6f48ec1aabcb8507398565822e3d3b8e0d38d77e7d8794c077b",
+  "reportedDone": true,
+  "reportedPassed": true,
+  "scope": "Native default-framebuffer GL API submission identities and actual trusted click/lifecycle at exact tested 1200x760 DPR1 no-diag copied-public build; no post-draw GL error reporting, returned independent P, pixels, performance or other hardware/viewport qualification."
+}

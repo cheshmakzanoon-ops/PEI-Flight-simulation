@@ -1,3 +1,4 @@
+import type {ReadyOwner,studyRows} from '../ordinary-flight/owner.ts';
 import {SOURIS_CIVIC_FRONT,type FrontOwner} from './souris-civic-front.ts';
 import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
 import {DALTON_MAIN_HIP} from './dalton-main-hip.ts';
@@ -234,6 +235,16 @@ export type PointPrimVerifiedOwner=Readonly<{source:PointPrimStock;present:()=>b
  mount:(group:THREE.Group)=>PointPrimDrawLease|undefined}>;
 
 export class Buildings {
+ private qaOrdinaryModule?:typeof import('../ordinary-flight/owner.ts');
+ private qaOrdinaryReady?:ReadyOwner;
+ private readonly qaOrdinaryRows=new WeakMap<THREE.Mesh,NonNullable<ReturnType<typeof studyRows>>>();
+ qaEnableOrdinaryV2(tools:typeof import('../ordinary-flight/owner.ts')){this.qaOrdinaryModule=tools;}
+ qaOrdinaryOwner(){const q=this.qaOrdinaryReady;return q?.still()?q:undefined;}
+ private qaOrdinaryTile(tile:BoundTile){
+  const SOURCE=this.qaOrdinaryModule?.SOURCE;
+  return !!SOURCE&&this.atlasHash===SOURCE.atlas&&tile.id===SOURCE.tile&&tile.offset===SOURCE.offset&&
+   tile.bytes===SOURCE.bytes&&tile.count===SOURCE.count&&stDavidsAtlasAllows(this.atlasHash,tile);
+ }
  private pinnedMontagueCivic?:Bldg[];
  private civicPainted?:Readonly<{
   mesh:THREE.Mesh;geometry:THREE.BufferGeometry;material:THREE.Material;sky:THREE.Texture;
@@ -1252,6 +1263,7 @@ export class Buildings {
     this.atlasHash==='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'&&tile.id==='q1333'&&
     tile.count===222&&tile.offset===3260377&&tile.bytes===9073;
    let eastRoofsWire:ArrayBuffer|undefined;
+   let qaEnvelopeWire:ArrayBuffer|undefined;
    let observed:ArrayBuffer|undefined,kingsWire:ArrayBuffer|undefined,churchWire:ArrayBuffer|undefined;
    const kings=this.standardKingsRidge&&!!this.residentProofIndex&&kingsCrownTile(this.atlasHash,tile);
    const nativeChurch=this.standardIndianRiver&&!!this.residentProofIndex&&indianRiverResidentTile(this.atlasHash,tile);
@@ -1260,6 +1272,7 @@ export class Buildings {
    let terminalBytes:ArrayBuffer|undefined;
    if(ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
+    if(this.qaOrdinaryTile(tile))qaEnvelopeWire=raw; // borrow existing signed read; never change read/decode path
     // Only the signed downtown chunk needs this check, with no duplicate
     // download and an unchanged stock decoder on a crypto or pin failure.
     const downtownCheck=downtown?downtownWireAllows(downtown,raw):undefined;
@@ -1320,6 +1333,14 @@ export class Buildings {
    if(seawardRoofBytes&&this.residentProofIndex&&this.atlasHash)
     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};
    this.meshes.set(tile.id,mesh);this.scene.add(mesh);if(wharf)this.scene.add(wharf);
+   const qaRoster=qaEnvelopeWire&&this.qaOrdinaryRows.get(mesh);
+   if(qaRoster&&qaEnvelopeWire&&this.qaOrdinaryModule){
+    const stockGeom=mesh.geometry, still=()=>this.qaOrdinaryTile(tile)&&this.wanted.has(tile.id)&&
+     this.meshes.get(tile.id)===mesh&&mesh.parent===this.scene;
+    void this.qaOrdinaryModule.registerOrdinary({mesh,stockGeom,generic:this.mat,roster:qaRoster,still},qaEnvelopeWire).then(q=>{
+     if(q&&still())this.qaOrdinaryReady=q;
+    }).catch(()=>{/* Detached witness only. Leave the original scene unchanged. */});
+   }
    if(daltonCandidate&&massingChunk===DALTON_MAIN_HIP.digest&&features.length===DALTON_MAIN_HIP.count&&
       mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
     // Publish normal stock first. Preparation cannot withhold the owner.
@@ -1664,8 +1685,11 @@ export class Buildings {
   const newGlasgowRoofRow=this.newGlasgowRoofTone&&newGlasgowRoofAllows(this.atlasHash,tile,massingChunk,features)?NEW_GLASGOW_ROOF_ROW:-1;
   const harbourRoofRow=this.rusticoHarbourRoof&&rusticoHarbourRoofAllows(this.atlasHash,tile,massingChunk,features)?RUSTICO_HARBOUR_ROOF_ROW:-1;
   const olearyAccessRow=this.olearyAccessRoof&&!this.olearySeat?olearyAccessRoofOrdinal(this.atlasHash,tile,massingChunk,features):undefined;
+  const qaStarts=this.qaOrdinaryTile(tile)&&features.length===this.qaOrdinaryModule?.SOURCE.count&&!(tileWall&&townSpans)&&!replaceSpinnakers&&!includeDalton?[] as number[]:null;
+  const qaEligible=new Set<number>();
   const vertex=(p:Pt,y:number,c:THREE.Color,u:number,v:number,r:number)=>{P.push(p.x-ox,y,p.z-oz);C.push(c.r,c.g,c.b);UV.push(u,v);R.push(r);F.push(facade);};
   for(let i=0;i<features.length;i++){
+   if(qaStarts)qaStarts.push(P.length/3);
    if(wharfSpans)trackWharfSpans(wharfSpans,i,P.length/3);
    if(trackWarehouse){if(i===OLEARY_WAREHOUSE.ordinal)warehouseStart=P.length/3;if(i===OLEARY_WAREHOUSE.ordinal+1)warehouseEnd=P.length/3;}
    if(trackOlearyIndustrial){if(i===OLEARY_INDUSTRIAL.ordinal)industrialStart=P.length/3;if(i===OLEARY_INDUSTRIAL.ordinal+1)industrialEnd=P.length/3;}
@@ -1870,6 +1894,8 @@ export class Buildings {
    const roofColor=observed?new THREE.Color().setRGB(...observed):pale?new THREE.Color(RUSTICO_HARBOUR_ROOF_TONE):
     membrane?new THREE.Color(OLEARY_ACCESS_ROOF_COLOR):paleFieldRoof?new THREE.Color(NEW_GLASGOW_ROOF_TONE):cr;
    if(pale)paintedHarbourRoof=true;
+   if(qaStarts&&facade===0&&rings.length===1&&!fit&&!neutralSource&&!neutral&&!compoundSource&&!compound&&
+      !observed&&!pale&&!membrane&&!paleFieldRoof&&!westOwner&&!fitWalls)qaEligible.add(i);
    const roofVert=(p:Pt,y:number)=>vertex(p,y,roofColor,p.x-ox,p.z-oz,1);
    if(synthGable&&!fit&&!neutral&&!compound){
     const length=(a:Pt,b:Pt)=>Math.hypot(a.x-b.x,a.z-b.z);
@@ -1953,6 +1979,11 @@ export class Buildings {
   if(wharfSpans)mesh.userData.spinnakersSpans=wharfSpans;
   if(trackWarehouse&&warehouseStart>=0&&warehouseEnd>warehouseStart)mesh.userData.olearyWarehouseTriangles=[warehouseStart,warehouseEnd];
   if(trackOlearyIndustrial&&industrialStart>=0&&industrialEnd>industrialStart)mesh.userData.olearyIndustrialTriangles=[industrialStart,industrialEnd];
+  if(qaStarts&&mesh.material===this.mat&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
+   qaStarts.push(P.length/3);
+   const roster=this.qaOrdinaryModule?.studyRows(qaStarts,qaEligible);
+   if(roster)this.qaOrdinaryRows.set(mesh,roster);
+  }
   return mesh;
  }
 }
