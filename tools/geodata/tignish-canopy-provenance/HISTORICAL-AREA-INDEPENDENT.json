@@ -1,0 +1,709 @@
+{
+  "scope": "Independent read-only physical 2020 point sample and stock modeled crown ray context. No live/date-now correspondence, no candidate or approval.",
+  "sceneCrownProjection": "edda74799b87a2ef25cf6130f5838e0bac2d2588f03e3a7fc32bf97a234d55ab",
+  "sourceCropSHA": "506efd2ca76d81095b33d49db1683bb0ab8b2ecbb3d5d07fab06d7547ef74adc",
+  "rootReport": "b976ca0beaa302cf510c3b8712b6204e96c15d3c39a61fbc690378b20365766b",
+  "rootGrid": "c279fff9a0f20d233ad1e85ca1ca15337ade76f0d0ac986719a1a0ea3b699c12",
+  "exactRawClassCounts": {
+    "1": 18849,
+    "2": 6121,
+    "6": 2006
+  },
+  "exactRows": 26976,
+  "exactDuplicatesAcrossAllTenFields": 0,
+  "nativeGridCells": 1216,
+  "fullGridArithmeticMismatches": [],
+  "crown": [
+    {
+      "crown": "C0",
+      "nominalWholeAreaCellCounts": {
+        "total": 90,
+        "nearestEightWithin3m": 74,
+        "roofExcluded": 0,
+        "convexHullAndRMSGroundOnly": 37,
+        "finalP95AndGroundAndNotNearClass6": 22
+      },
+      "nominalWholeAreaMaxUnclassifiedP95RelM": 8.340301867589801,
+      "currentVirtualRayGroundRelativeHeightM": [
+        9.65417028518527,
+        10.873016355860468
+      ],
+      "secondaryDescriptivePosthocOnly": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 8.340301867589801,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200983.5,
+              null
+            ],
+            [
+              421269.5,
+              5200983.5,
+              null
+            ],
+            [
+              421270.5,
+              5200983.5,
+              8.340301867589801
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "touched": 3,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 8.183962892756622,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200984.5,
+              null
+            ],
+            [
+              421269.5,
+              5200984.5,
+              null
+            ],
+            [
+              421270.5,
+              5200984.5,
+              8.183962892756622
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "touched": 3,
+          "qualified": 0,
+          "maxHistoricUnclassifiedP95RelM": null,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200985.5,
+              null
+            ],
+            [
+              421269.5,
+              5200985.5,
+              null
+            ],
+            [
+              421270.5,
+              5200985.5,
+              null
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 8.340301867589801,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200983.5,
+              null
+            ],
+            [
+              421270.5,
+              5200983.5,
+              8.340301867589801
+            ],
+            [
+              421271.5,
+              5200983.5,
+              7.161370539288701
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 8.183962892756622,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200984.5,
+              null
+            ],
+            [
+              421270.5,
+              5200984.5,
+              8.183962892756622
+            ],
+            [
+              421271.5,
+              5200984.5,
+              7.320324679068673
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "touched": 3,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 7.9728693277607725,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200985.5,
+              null
+            ],
+            [
+              421270.5,
+              5200985.5,
+              null
+            ],
+            [
+              421271.5,
+              5200985.5,
+              7.9728693277607725
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 8.340301867589801,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200983.5,
+              8.340301867589801
+            ],
+            [
+              421271.5,
+              5200983.5,
+              7.161370539288701
+            ],
+            [
+              421272.5,
+              5200983.5,
+              1.9398960563769307
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 8.183962892756622,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200984.5,
+              8.183962892756622
+            ],
+            [
+              421271.5,
+              5200984.5,
+              7.320324679068673
+            ],
+            [
+              421272.5,
+              5200984.5,
+              2.842541453577976
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "touched": 3,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 7.9728693277607725,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200985.5,
+              null
+            ],
+            [
+              421271.5,
+              5200985.5,
+              7.9728693277607725
+            ],
+            [
+              421272.5,
+              5200985.5,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "crown": "C1",
+      "nominalWholeAreaCellCounts": {
+        "total": 102,
+        "nearestEightWithin3m": 76,
+        "roofExcluded": 3,
+        "convexHullAndRMSGroundOnly": 47,
+        "finalP95AndGroundAndNotNearClass6": 32
+      },
+      "nominalWholeAreaMaxUnclassifiedP95RelM": 10.182193798267487,
+      "currentVirtualRayGroundRelativeHeightM": [
+        4.159764918863154,
+        5.505042738524857
+      ],
+      "secondaryDescriptivePosthocOnly": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.024680985884501183,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421271.5,
+              5201003.5,
+              0.024680985884501183
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.04210444731617358,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421271.5,
+              5201004.5,
+              0.04210444731617358
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 2.421467539617286,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421271.5,
+              5201005.5,
+              2.421467539617286
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.02473267954539793,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421272.5,
+              5201003.5,
+              0.02473267954539793
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.05933155723328909,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421272.5,
+              5201004.5,
+              0.05933155723328909
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.2590915927854738,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421272.5,
+              5201005.5,
+              0.2590915927854738
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.02112612987997764,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421273.5,
+              5201003.5,
+              0.02112612987997764
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "touched": 1,
+          "qualified": 0,
+          "maxHistoricUnclassifiedP95RelM": null,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421273.5,
+              5201004.5,
+              null
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "touched": 1,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.03349272312453522,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421273.5,
+              5201005.5,
+              0.03349272312453522
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "crown": "C2",
+      "nominalWholeAreaCellCounts": {
+        "total": 147,
+        "nearestEightWithin3m": 130,
+        "roofExcluded": 0,
+        "convexHullAndRMSGroundOnly": 74,
+        "finalP95AndGroundAndNotNearClass6": 63
+      },
+      "nominalWholeAreaMaxUnclassifiedP95RelM": 12.28253815582287,
+      "currentVirtualRayGroundRelativeHeightM": [
+        6.9701670045988,
+        8.303726164219682
+      ],
+      "secondaryDescriptivePosthocOnly": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 0.024786611743074616,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200993.5,
+              0.014447629888881153
+            ],
+            [
+              421269.5,
+              5200993.5,
+              0.024786611743074616
+            ],
+            [
+              421270.5,
+              5200993.5,
+              0.016632633261025376
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 4.33675822636123,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200994.5,
+              4.33675822636123
+            ],
+            [
+              421269.5,
+              5200994.5,
+              0.029586456766416802
+            ],
+            [
+              421270.5,
+              5200994.5,
+              0.010197106256871535
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 4.68270760029915,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421268.5,
+              5200995.5,
+              4.68270760029915
+            ],
+            [
+              421269.5,
+              5200995.5,
+              4.035313549501016
+            ],
+            [
+              421270.5,
+              5200995.5,
+              null
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 0.024786611743074616,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200993.5,
+              0.024786611743074616
+            ],
+            [
+              421270.5,
+              5200993.5,
+              0.016632633261025376
+            ],
+            [
+              421271.5,
+              5200993.5,
+              null
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 0.029586456766416802,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200994.5,
+              0.029586456766416802
+            ],
+            [
+              421270.5,
+              5200994.5,
+              0.010197106256871535
+            ],
+            [
+              421271.5,
+              5200994.5,
+              0.018145069291662708
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 4.035313549501016,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421269.5,
+              5200995.5,
+              4.035313549501016
+            ],
+            [
+              421270.5,
+              5200995.5,
+              null
+            ],
+            [
+              421271.5,
+              5200995.5,
+              0.02059307987283887
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "touched": 3,
+          "qualified": 2,
+          "maxHistoricUnclassifiedP95RelM": 0.024096054758175,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200993.5,
+              0.016632633261025376
+            ],
+            [
+              421271.5,
+              5200993.5,
+              null
+            ],
+            [
+              421272.5,
+              5200993.5,
+              0.024096054758175
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "touched": 3,
+          "qualified": 3,
+          "maxHistoricUnclassifiedP95RelM": 0.021717875273466802,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200994.5,
+              0.010197106256871535
+            ],
+            [
+              421271.5,
+              5200994.5,
+              0.018145069291662708
+            ],
+            [
+              421272.5,
+              5200994.5,
+              0.021717875273466802
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "touched": 3,
+          "qualified": 1,
+          "maxHistoricUnclassifiedP95RelM": 0.02059307987283887,
+          "equalOrAboveRequiredModeledMinimum": 0,
+          "centerCells": [
+            [
+              421270.5,
+              5200995.5,
+              null
+            ],
+            [
+              421271.5,
+              5200995.5,
+              0.02059307987283887
+            ],
+            [
+              421272.5,
+              5200995.5,
+              null
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "caution": "Posthoc combination of prior rectangular historical P95 proxy and fixed analytical line-of-sight footprint, no re-admission. No veg classes; individual 1m sampled cells with the query overlap may not hold exact rays. No classification of class1 as trees, no full physical upper surface, no positive clearing from sparse or below-threshold cells. No old optical re-evaluation."
+}

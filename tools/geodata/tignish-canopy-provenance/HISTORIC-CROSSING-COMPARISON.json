@@ -1,0 +1,668 @@
+{
+  "scope": "2020 unclassified first-return P95 relative to historical locally supported ground, compared to virtual ray range relative to its own simulated ground. Comparative box support only, not proof of a specific tree, branch opacity or clearance.",
+  "unknownDoesNotMeanClear": true,
+  "numberOfFixedRegistrationOffsets": 9,
+  "noVegetationMoveOrOldFlightPromotion": true,
+  "crossings": [
+    {
+      "role": "C0",
+      "nominalCrossingBoundsEPSG2961": [
+        [
+          421269.314864474,
+          5200984.11811897
+        ],
+        [
+          421271.198508744,
+          5200984.63621157
+        ]
+      ],
+      "virtualRayAGLRangeM": [
+        9.65417028518527,
+        10.873016355860468
+      ],
+      "comparisons": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.340301867589808,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200983.5
+            ],
+            [
+              421269.5,
+              5200983.5
+            ],
+            [
+              421270.5,
+              5200983.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.183962892756615,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200984.5
+            ],
+            [
+              421269.5,
+              5200984.5
+            ],
+            [
+              421270.5,
+              5200984.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 0,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": null,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200985.5
+            ],
+            [
+              421269.5,
+              5200985.5
+            ],
+            [
+              421270.5,
+              5200985.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.340301867589808,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200983.5
+            ],
+            [
+              421270.5,
+              5200983.5
+            ],
+            [
+              421271.5,
+              5200983.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.183962892756615,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200984.5
+            ],
+            [
+              421270.5,
+              5200984.5
+            ],
+            [
+              421271.5,
+              5200984.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 7.972869327760755,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200985.5
+            ],
+            [
+              421270.5,
+              5200985.5
+            ],
+            [
+              421271.5,
+              5200985.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.340301867589808,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200983.5
+            ],
+            [
+              421271.5,
+              5200983.5
+            ],
+            [
+              421272.5,
+              5200983.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 8.183962892756615,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200984.5
+            ],
+            [
+              421271.5,
+              5200984.5
+            ],
+            [
+              421272.5,
+              5200984.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 7.972869327760755,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200985.5
+            ],
+            [
+              421271.5,
+              5200985.5
+            ],
+            [
+              421272.5,
+              5200985.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "C1",
+      "nominalCrossingBoundsEPSG2961": [
+        [
+          421272.054600118,
+          5201004.33880326
+        ],
+        [
+          421272.338342974,
+          5201004.71118808
+        ]
+      ],
+      "virtualRayAGLRangeM": [
+        4.159764918863154,
+        5.505042738524857
+      ],
+      "comparisons": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.024680985884501183,
+          "inputCellCenters": [
+            [
+              421271.5,
+              5201003.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.04210444731618779,
+          "inputCellCenters": [
+            [
+              421271.5,
+              5201004.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 2.4214675396173,
+          "inputCellCenters": [
+            [
+              421271.5,
+              5201005.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02473267954540148,
+          "inputCellCenters": [
+            [
+              421272.5,
+              5201003.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.059331557233281984,
+          "inputCellCenters": [
+            [
+              421272.5,
+              5201004.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.2590915927854738,
+          "inputCellCenters": [
+            [
+              421272.5,
+              5201005.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02112612987996698,
+          "inputCellCenters": [
+            [
+              421273.5,
+              5201003.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 0,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": null,
+          "inputCellCenters": [
+            [
+              421273.5,
+              5201004.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "intersected1mBoxes": 1,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.0334927231245139,
+          "inputCellCenters": [
+            [
+              421273.5,
+              5201005.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "C2",
+      "nominalCrossingBoundsEPSG2961": [
+        [
+          421269.850237067,
+          5200994.00537186
+        ],
+        [
+          421271.755007172,
+          5200994.5470329
+        ]
+      ],
+      "virtualRayAGLRangeM": [
+        6.9701670045988,
+        8.303726164219682
+      ],
+      "comparisons": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02478661174307817,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200993.5
+            ],
+            [
+              421269.5,
+              5200993.5
+            ],
+            [
+              421270.5,
+              5200993.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 4.336758226361216,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200994.5
+            ],
+            [
+              421269.5,
+              5200994.5
+            ],
+            [
+              421270.5,
+              5200994.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 4.682707600299153,
+          "inputCellCenters": [
+            [
+              421268.5,
+              5200995.5
+            ],
+            [
+              421269.5,
+              5200995.5
+            ],
+            [
+              421270.5,
+              5200995.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02478661174307817,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200993.5
+            ],
+            [
+              421270.5,
+              5200993.5
+            ],
+            [
+              421271.5,
+              5200993.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.029586456766416802,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200994.5
+            ],
+            [
+              421270.5,
+              5200994.5
+            ],
+            [
+              421271.5,
+              5200994.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 4.035313549501012,
+          "inputCellCenters": [
+            [
+              421269.5,
+              5200995.5
+            ],
+            [
+              421270.5,
+              5200995.5
+            ],
+            [
+              421271.5,
+              5200995.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 2,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02409605475818566,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200993.5
+            ],
+            [
+              421271.5,
+              5200993.5
+            ],
+            [
+              421272.5,
+              5200993.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 3,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.021717875273473908,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200994.5
+            ],
+            [
+              421271.5,
+              5200994.5
+            ],
+            [
+              421272.5,
+              5200994.5
+            ]
+          ]
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "intersected1mBoxes": 3,
+          "qualified": 1,
+          "reachesVirtualMin": 0,
+          "reachesVirtualMax": 0,
+          "relativeUnclassifiedFirstReturnP95Maximum": 0.02059307987284953,
+          "inputCellCenters": [
+            [
+              421270.5,
+              5200995.5
+            ],
+            [
+              421271.5,
+              5200995.5
+            ],
+            [
+              421272.5,
+              5200995.5
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

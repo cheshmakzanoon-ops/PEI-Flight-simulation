@@ -1,0 +1,48 @@
+{
+  "scope": "Source locked 2020 EPSG2961 local point sample; present vegetation not directly established.",
+  "source": "410dece7c30209d5fd5931e0e8b0c988066b9812ec323ef0227fce242716197c",
+  "sourceProduct": "NRCan CanElevation high-resolution airborne COPC project PEI 2020",
+  "bounds": [
+    [
+      421254.0,
+      5200965.0
+    ],
+    [
+      421306.0,
+      5201021.0
+    ]
+  ],
+  "fieldNames": [
+    "x",
+    "y",
+    "z",
+    "classification",
+    "return_number",
+    "number_of_returns",
+    "point_source_id",
+    "synthetic",
+    "withheld",
+    "overlap"
+  ],
+  "compactSHA": "506efd2ca76d81095b33d49db1683bb0ab8b2ecbb3d5d07fab06d7547ef74adc",
+  "rawCount": 26976,
+  "qualifiedCount": 26976,
+  "rawClass": {
+    "1": 18849,
+    "2": 6121,
+    "6": 2006
+  },
+  "qualifiedClass": {
+    "1": 18849,
+    "2": 6121,
+    "6": 2006
+  },
+  "flagsRemoved": {
+    "synthetic": 0,
+    "withheld": 0,
+    "overlap": 0
+  },
+  "pointSourcesQualified": [
+    30711
+  ]
+}

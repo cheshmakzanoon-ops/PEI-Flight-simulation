@@ -1,0 +1,503 @@
+{
+  "scope": "Accessible archived public 2020 COPC exact local area evidence. No vegetation class3\u20135 exists. Numeric upper heights are unclassified returns, cannot identify living crowns, update the old hold or make 2026 claims.",
+  "rootCrop": "506efd2ca76d81095b33d49db1683bb0ab8b2ecbb3d5d07fab06d7547ef74adc",
+  "detailedGridSHA": "c279fff9a0f20d233ad1e85ca1ca15337ade76f0d0ac986719a1a0ea3b699c12",
+  "projection": "EPSG:2961 literal sampled horizontal CRS",
+  "plan": "Use axis-aligned source-derived rectangles, not billboard raster resolution or precise slant-ray volume. Center by 1m; p95 of class1 first returns with \u22653; nearest 8 unflagged class2 \u22643m; local horizon support convex hull+ground plane RMS\u22640.30m, IDW/median references; exclude within1.5m of class6; fixed \u00b11m e/n shifts; no assumption that unclassified=vegetation.",
+  "focusClassCounts": {
+    "1": 15574,
+    "2": 4866,
+    "6": 1765
+  },
+  "rows": [
+    {
+      "role": "C0",
+      "axisRectangleEPSG2961": [
+        421268.996,
+        5200979.632,
+        421284.169,
+        5200985.595
+      ],
+      "areaSampleCells": 90,
+      "groundQualified": 74,
+      "nearClass6Excluded": 0,
+      "elevatedUnclassifiedValidCells": 22,
+      "returnsPerCell": {
+        "count": 90,
+        "min": 3.0,
+        "median": 9.0,
+        "p90": 15.0,
+        "p95": 17.549999999999997,
+        "max": 27.0
+      },
+      "relativeTopSupportedPlaneM": {
+        "count": 22,
+        "min": 0.0015667112530906024,
+        "median": 3.8159521447024662,
+        "p90": 8.162853536257028,
+        "p95": 8.224613986261518,
+        "max": 8.340301867589808
+      },
+      "relativeTopHeightIDWM": {
+        "count": 22,
+        "min": -0.005322431448963272,
+        "median": 3.814440058549213,
+        "p90": 8.166438122697295,
+        "p95": 8.222301385291814,
+        "max": 8.340132298773042
+      },
+      "relativeTopHeightMedianM": {
+        "count": 22,
+        "min": -0.007900000000002905,
+        "median": 3.8085500000000003,
+        "p90": 8.162675000000002,
+        "p95": 8.2309775,
+        "max": 8.3416
+      },
+      "oneMeterRegistrationSensitivity": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "sampleCells": 90,
+          "qualified": 22,
+          "above6m": 8,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "sampleCells": 90,
+          "qualified": 22,
+          "above6m": 7,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "sampleCells": 90,
+          "qualified": 24,
+          "above6m": 9,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "sampleCells": 90,
+          "qualified": 23,
+          "above6m": 9,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "sampleCells": 90,
+          "qualified": 22,
+          "above6m": 7,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "sampleCells": 90,
+          "qualified": 24,
+          "above6m": 9,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "sampleCells": 90,
+          "qualified": 24,
+          "above6m": 10,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "sampleCells": 90,
+          "qualified": 22,
+          "above6m": 7,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "sampleCells": 90,
+          "qualified": 23,
+          "above6m": 8,
+          "above9m": 0,
+          "above12m": 0
+        }
+      ],
+      "twoGroundModelAgreementM": {
+        "count": 22,
+        "min": 0.0005414535779806329,
+        "median": 0.008370200031320607,
+        "p90": 0.031439056870487654,
+        "p95": 0.03486244125779425,
+        "max": 0.0380093408262816
+      },
+      "aboveThresholdM": {
+        "1": 15,
+        "3": 11,
+        "6": 7,
+        "9": 0,
+        "12": 0,
+        "15": 0,
+        "18": 0
+      }
+    },
+    {
+      "role": "C1",
+      "axisRectangleEPSG2961": [
+        421271.913,
+        5201001.201,
+        421289.031,
+        5201007.128
+      ],
+      "areaSampleCells": 102,
+      "groundQualified": 76,
+      "nearClass6Excluded": 3,
+      "elevatedUnclassifiedValidCells": 32,
+      "returnsPerCell": {
+        "count": 102,
+        "min": 5.0,
+        "median": 8.0,
+        "p90": 11.0,
+        "p95": 13.0,
+        "max": 21.0
+      },
+      "relativeTopSupportedPlaneM": {
+        "count": 32,
+        "min": -0.014511001010728108,
+        "median": 0.023789181963456585,
+        "p90": 0.31908797057685107,
+        "p95": 7.369666270900368,
+        "max": 10.182193798267491
+      },
+      "relativeTopHeightIDWM": {
+        "count": 32,
+        "min": -0.030571133075707024,
+        "median": 0.023513086345920087,
+        "p90": 0.3249752638000694,
+        "p95": 7.366786706644703,
+        "max": 10.18125434681522
+      },
+      "relativeTopHeightMedianM": {
+        "count": 32,
+        "min": -0.041499999999999204,
+        "median": 0.024550000000001404,
+        "p90": 0.3379350000000007,
+        "p95": 7.3613924999999965,
+        "max": 10.1905
+      },
+      "oneMeterRegistrationSensitivity": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "sampleCells": 102,
+          "qualified": 36,
+          "above6m": 0,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "sampleCells": 102,
+          "qualified": 36,
+          "above6m": 2,
+          "above9m": 1,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "sampleCells": 102,
+          "qualified": 34,
+          "above6m": 3,
+          "above9m": 2,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "sampleCells": 102,
+          "qualified": 30,
+          "above6m": 0,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "sampleCells": 102,
+          "qualified": 32,
+          "above6m": 3,
+          "above9m": 1,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "sampleCells": 102,
+          "qualified": 31,
+          "above6m": 4,
+          "above9m": 2,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "sampleCells": 102,
+          "qualified": 25,
+          "above6m": 0,
+          "above9m": 0,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "sampleCells": 102,
+          "qualified": 28,
+          "above6m": 4,
+          "above9m": 2,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "sampleCells": 102,
+          "qualified": 26,
+          "above6m": 5,
+          "above9m": 3,
+          "above12m": 0
+        }
+      ],
+      "twoGroundModelAgreementM": {
+        "count": 32,
+        "min": 0.00011289216768872734,
+        "median": 0.00487370596269443,
+        "p90": 0.018147972229626677,
+        "p95": 0.02589394045359654,
+        "max": 0.03415840721453023
+      },
+      "aboveThresholdM": {
+        "1": 3,
+        "3": 3,
+        "6": 3,
+        "9": 1,
+        "12": 0,
+        "15": 0,
+        "18": 0
+      }
+    },
+    {
+      "role": "C2",
+      "axisRectangleEPSG2961": [
+        421269.597,
+        5200989.55,
+        421291.093,
+        5200997.098
+      ],
+      "areaSampleCells": 147,
+      "groundQualified": 130,
+      "nearClass6Excluded": 0,
+      "elevatedUnclassifiedValidCells": 63,
+      "returnsPerCell": {
+        "count": 147,
+        "min": 5.0,
+        "median": 9.0,
+        "p90": 14.0,
+        "p95": 15.0,
+        "max": 20.0
+      },
+      "relativeTopSupportedPlaneM": {
+        "count": 63,
+        "min": 0.010197106256850219,
+        "median": 0.02590442743411714,
+        "p90": 9.754201182741026,
+        "p95": 10.640516145180959,
+        "max": 12.28253815582287
+      },
+      "relativeTopHeightIDWM": {
+        "count": 63,
+        "min": 0.009650654512299184,
+        "median": 0.026895739583185474,
+        "p90": 9.747250097158146,
+        "p95": 10.64672719002867,
+        "max": 12.28773067792978
+      },
+      "relativeTopHeightMedianM": {
+        "count": 63,
+        "min": 0.00730000000000075,
+        "median": 0.02790000000000248,
+        "p90": 9.720739999999997,
+        "p95": 10.654635,
+        "max": 12.284800000000004
+      },
+      "oneMeterRegistrationSensitivity": [
+        {
+          "shiftEN": [
+            -1,
+            -1
+          ],
+          "sampleCells": 147,
+          "qualified": 63,
+          "above6m": 16,
+          "above9m": 9,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            0
+          ],
+          "sampleCells": 147,
+          "qualified": 68,
+          "above6m": 13,
+          "above9m": 9,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            -1,
+            1
+          ],
+          "sampleCells": 147,
+          "qualified": 68,
+          "above6m": 12,
+          "above9m": 9,
+          "above12m": 0
+        },
+        {
+          "shiftEN": [
+            0,
+            -1
+          ],
+          "sampleCells": 147,
+          "qualified": 58,
+          "above6m": 17,
+          "above9m": 11,
+          "above12m": 1
+        },
+        {
+          "shiftEN": [
+            0,
+            0
+          ],
+          "sampleCells": 147,
+          "qualified": 63,
+          "above6m": 15,
+          "above9m": 11,
+          "above12m": 1
+        },
+        {
+          "shiftEN": [
+            0,
+            1
+          ],
+          "sampleCells": 147,
+          "qualified": 63,
+          "above6m": 14,
+          "above9m": 11,
+          "above12m": 1
+        },
+        {
+          "shiftEN": [
+            1,
+            -1
+          ],
+          "sampleCells": 147,
+          "qualified": 53,
+          "above6m": 16,
+          "above9m": 11,
+          "above12m": 1
+        },
+        {
+          "shiftEN": [
+            1,
+            0
+          ],
+          "sampleCells": 147,
+          "qualified": 58,
+          "above6m": 15,
+          "above9m": 11,
+          "above12m": 1
+        },
+        {
+          "shiftEN": [
+            1,
+            1
+          ],
+          "sampleCells": 147,
+          "qualified": 57,
+          "above6m": 14,
+          "above9m": 11,
+          "above12m": 1
+        }
+      ],
+      "twoGroundModelAgreementM": {
+        "count": 63,
+        "min": 8.818744331051676e-05,
+        "median": 0.0033019923203916335,
+        "p90": 0.013522839701200697,
+        "p95": 0.016439955233542133,
+        "max": 0.04166383903282167
+      },
+      "aboveThresholdM": {
+        "1": 19,
+        "3": 19,
+        "6": 15,
+        "9": 11,
+        "12": 1,
+        "15": 0,
+        "18": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "scope": "Source/provenance only. Prior wing projection is sealed HOLD and never rerun. Exact archived original three Float32 slots, not new wing optics or measured tree custody.",
+  "archived": {
+    "forecast": "7820920db9ab068ba06630d947df10ccf5546bd8f3e4667c77124e19b5639414",
+    "stockReceipt": "a3a514a4ab76591604a93d63dcc82f58249f698bf62d99e84ff1b1520e54e98b",
+    "course": "6d79253fc35555e9815c850aa433c9283ccace37b59d4bd78beda3c1674e5ccf",
+    "sourceFiles": {
+      "src/render/vegetation.ts": "7204270d7dc5cdb2827f550a6d314274ac2370b8492d2fb8479ec94e40917b23",
+      "src/render/stock-crown-program.ts": "8b4a7c4a6c5e3818c8bc36931d444b158b4e209233c6ca847e9138a6886dce39",
+      "src/sim/geo.ts": "615dfa83789123f718109e32faf74334dc510139baa99639a62766ff9dfb4106",
+      "src/sim/tree-layout.ts": "fb13ce88f8e4d7e5c55cd0aa667df77c7961d4f07c0418614fb84af2dfd6c225",
+      "src/sim/tree-clearance.ts": "563b123f77ea3f9151203e08eed4645fc7f1cebdfbb5c42525f562ad392276fd",
+      "src/sim/tree-clearance.generated.ts": "5c8dbd8fad3a624050726a91afd6614b6a334eaaf122e987a6050fea31d3ce5a",
+      "src/sim/forest-stream.ts": "00a2425fb3a502114f00f269f837e1972fef73afdcc8725b663f6b22beef94f3",
+      "src/sim/forest-heights.generated.ts": "b002503c37a8f48edb084232e26d284f7022f8a6bba095bdf784adb73930916e",
+      "src/sim/forest-heights.ts": "c0114747f9a872beafa7a5885d5b0e1a67b52e608ecfa96fcb0c0dcaefba5bdc",
+      "src/sim/cover.ts": "e37eb6b604296633533ac34815903df44d97f5c11cd154b059b77eed81dddb31",
+      "src/sim/terrain.ts": "28e7d7bb77b24a5a6eff45ec6aec60767142a854118ada4e385a1c5957d3393f"
+    }
+  },
+  "originalTerrain": {
+    "decodedSha": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "coverSHA": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863",
+    "coverDecodedSHA": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9",
+    "stand": [
+      {
+        "source": "stream-v1",
+        "index": "5878c49f6a6c2cb896606c07be2d2943586edad10f45871116d36ef88d716efe",
+        "range": [
+          40819,
+          37304
+        ],
+        "pack": "heights-00.pack",
+        "packSHA": "5551dc141fb4106c705d7683929dc07c7a7330bc527d1ffea9f0aa61c4b64016",
+        "decodedSHA": "c96ff97bd2da66286d66a1adf46705d1e2ee365e4786860bd9aa9b47efaa1489",
+        "wireSHA": "6f619ccf4963073852e0f1b888c297d52c7a1b2f8df00541b90e296ba22f7dd6"
+      },
+      {
+        "source": "crown-v1",
+        "index": "54e8689b87a9dc0009ca79e92635460afb459813100d95f634af4be8cf86655a",
+        "range": [
+          42915,
+          39821
+        ],
+        "pack": "crown-00.pack",
+        "packSHA": "95b08277a15aeec8a84a716dc8548f03f2f77c39b380516aad5c594315df4c89",
+        "decodedSHA": "a8f851d92823df0470043e582076acc58b8522f022a5edb0a56f74c5c4c65a96",
+        "wireSHA": "541810a9572d0ef34ff5dbf87aecf47205910ea9d9558b3fb588317a8c120c23"
+      }
+    ],
+    "floor": {
+      "id": "5-2",
+      "P": "5a8f19a7d7f6e19db1c7db6932371f7d74f914c0c59d70027c3fb978d4f98111",
+      "UV": "fe185d0e88efe6186e2a22fb54a00a6240759f6af371dc11f0ded7c830e5dccb",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    }
+  },
+  "seeds": [
+    {
+      "id": 398111236,
+      "cell": [
+        -5340,
+        -4240
+      ],
+      "cacheTile": [
+        -334,
+        -265
+      ],
+      "localCell": 4,
+      "closedSlotBoundsXZ": [
+        -64080,
+        -50880,
+        -64068,
+        -50868
+      ],
+      "exactXY64BeforeUpload": {
+        "x": -64071.557137236,
+        "z": -50879.10996550787,
+        "yMesh": 18.07576345934848,
+        "yStem": 17.91576345934848,
+        "geographic": {
+          "lon": -64.03467160872685,
+          "lat": 46.957706134623116
+        }
+      },
+      "archivedTupleF32": [
+        -64071.55859375,
+        17.91576385498047,
+        -50879.109375,
+        14.501781463623047,
+        14.929227828979492,
+        0,
+        0.9113561511039734
+      ],
+      "archivedExactSlots": [
+        {
+          "view": "280",
+          "slot": 10305
+        },
+        {
+          "view": "308",
+          "slot": 10305
+        },
+        {
+          "view": "476",
+          "slot": 12180
+        }
+      ],
+      "rootSource": {
+        "kind": "WorldCover-biased inferred 12m seed; exact fallback, not a mapped tree",
+        "roofBit": false,
+        "isLand": true,
+        "worldCoverCell": [
+          702,
+          333
+        ],
+        "worldCoverClass": 10,
+        "estimatedCoastM": 254,
+        "vary": 0.5834982683882117,
+        "widthRatio": 1.0294754274724982,
+        "EFI": [
+          {
+            "family": "stream-v1",
+            "col": 156,
+            "row": 225,
+            "indices": [
+              73056,
+              73057,
+              73380,
+              73381
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "family": "crown-v1",
+            "col": 156,
+            "row": 225,
+            "indices": [
+              73056,
+              73057,
+              73380,
+              73381
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "pilotWindow": false
+      },
+      "stockN112": {
+        "atVirtualStemYXZ": {
+          "triangle": 17580,
+          "y": 18.22163163217838
+        },
+        "atExactSeed": {
+          "triangle": 17580,
+          "y": 18.22161337719885
+        },
+        "physicalBurialM": 0.3058677771979106
+      }
+    },
+    {
+      "id": 397587173,
+      "cell": [
+        -5339,
+        -4242
+      ],
+      "cacheTile": [
+        -334,
+        -266
+      ],
+      "localCell": 229,
+      "closedSlotBoundsXZ": [
+        -64068,
+        -50904,
+        -64056,
+        -50892
+      ],
+      "exactXY64BeforeUpload": {
+        "x": -64067.92061232403,
+        "z": -50900.71410954371,
+        "yMesh": 18,
+        "yStem": 17.84,
+        "geographic": {
+          "lon": -64.03462423506787,
+          "lat": 46.95790048450984
+        }
+      },
+      "archivedTupleF32": [
+        -64067.921875,
+        17.84000015258789,
+        -50900.71484375,
+        15.335591316223145,
+        16.919816970825195,
+        1,
+        1.005020260810852
+      ],
+      "archivedExactSlots": [
+        {
+          "view": "280",
+          "slot": 7779
+        },
+        {
+          "view": "308",
+          "slot": 7779
+        },
+        {
+          "view": "476",
+          "slot": 9580
+        }
+      ],
+      "rootSource": {
+        "kind": "WorldCover-biased inferred 12m seed; exact fallback, not a mapped tree",
+        "roofBit": false,
+        "isLand": true,
+        "worldCoverCell": [
+          702,
+          333
+        ],
+        "worldCoverClass": 10,
+        "estimatedCoastM": 254,
+        "vary": 0.6607029410079122,
+        "widthRatio": 1.1033038106351158,
+        "EFI": [
+          {
+            "family": "stream-v1",
+            "col": 156,
+            "row": 223,
+            "indices": [
+              72408,
+              72409,
+              72732,
+              72733
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "family": "crown-v1",
+            "col": 156,
+            "row": 223,
+            "indices": [
+              72408,
+              72409,
+              72732,
+              72733
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "pilotWindow": false
+      },
+      "stockN112": {
+        "atVirtualStemYXZ": {
+          "triangle": 17357,
+          "y": 17.980233643637135
+        },
+        "atExactSeed": {
+          "triangle": 17357,
+          "y": 17.980227404114064
+        },
+        "physicalBurialM": 0.1402334910492442
+      }
+    },
+    {
+      "id": 397587189,
+      "cell": [
+        -5339,
+        -4241
+      ],
+      "cacheTile": [
+        -334,
+        -266
+      ],
+      "localCell": 245,
+      "closedSlotBoundsXZ": [
+        -64068,
+        -50892,
+        -64056,
+        -50880
+      ],
+      "exactXY64BeforeUpload": {
+        "x": -64067.90499481559,
+        "z": -50889.87093827315,
+        "yMesh": 18,
+        "yStem": 17.84,
+        "geographic": {
+          "lon": -64.0346240316158,
+          "lat": 46.95780293983949
+        }
+      },
+      "archivedTupleF32": [
+        -64067.90625,
+        17.84000015258789,
+        -50889.87109375,
+        18.307147979736328,
+        21.233861923217773,
+        1,
+        1.1442720890045166
+      ],
+      "archivedExactSlots": [
+        {
+          "view": "280",
+          "slot": 7783
+        },
+        {
+          "view": "308",
+          "slot": 7783
+        },
+        {
+          "view": "476",
+          "slot": 9584
+        }
+      ],
+      "rootSource": {
+        "kind": "WorldCover-biased inferred 12m seed; exact fallback, not a mapped tree",
+        "roofBit": false,
+        "isLand": true,
+        "worldCoverCell": [
+          702,
+          333
+        ],
+        "worldCoverClass": 10,
+        "estimatedCoastM": 254,
+        "vary": 0.9358470384031534,
+        "widthRatio": 1.1598672459553927,
+        "EFI": [
+          {
+            "family": "stream-v1",
+            "col": 156,
+            "row": 224,
+            "indices": [
+              72732,
+              72733,
+              73056,
+              73057
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "family": "crown-v1",
+            "col": 156,
+            "row": 224,
+            "indices": [
+              72732,
+              72733,
+              73056,
+              73057
+            ],
+            "words": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "pilotWindow": false
+      },
+      "stockN112": {
+        "atVirtualStemYXZ": {
+          "triangle": 17580,
+          "y": 18.039226354536115
+        },
+        "atExactSeed": {
+          "triangle": 17580,
+          "y": 18.039220403235888
+        },
+        "physicalBurialM": 0.1992262019482247
+      }
+    }
+  ]
+}
