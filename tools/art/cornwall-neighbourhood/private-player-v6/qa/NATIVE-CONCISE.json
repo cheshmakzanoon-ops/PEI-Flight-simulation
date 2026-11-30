@@ -1,0 +1,604 @@
+{
+  "package": {
+    "files": 369,
+    "changed": 54,
+    "closure": "6e2f4d67f2b799a8779ab2775eb52b6fc503cd63666694070b491da191880d0b",
+    "archiveSHA256": "9ee5c4bb56463ef2dae929d5d9e5f9c875a85b2431c995b90f792d72852e1968"
+  },
+  "cases": {
+    "NATIVE-1200-FLOW": {
+      "passNative": true,
+      "receipt": "9606f9a3ac745a465ae2f86674c20fd93165d764d0f52d1afaf2bbd9308ab611",
+      "raster": [
+        1200,
+        760,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 33,
+        "oldBefore": {
+          "n": 25,
+          "along": [
+            10.80484,
+            127.11326
+          ],
+          "seq": [
+            46,
+            91
+          ]
+        },
+        "before": {
+          "n": 14,
+          "along": [
+            149.81459,
+            211.09536
+          ],
+          "seq": [
+            101,
+            127
+          ]
+        },
+        "composed": {
+          "n": 15,
+          "along": [
+            216.13439,
+            284.45598
+          ],
+          "seq": [
+            129,
+            156
+          ]
+        },
+        "after": {
+          "n": 14,
+          "along": [
+            294.53739,
+            358.26953
+          ],
+          "seq": [
+            160,
+            185
+          ]
+        },
+        "afterRange": {
+          "n": 5,
+          "along": [
+            368.44749,
+            388.64473
+          ],
+          "seq": [
+            189,
+            197
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "cornwall-roof-begin",
+          "Chase",
+          43
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [
+        {
+          "path": "world/detail/index.json",
+          "range": null,
+          "mode": "natural-recovery-before-Begin"
+        },
+        {
+          "path": "world/woodland/hedgerows-v1/hedge-04.pack",
+          "range": "bytes=493149-532821",
+          "mode": "natural-recovery-before-Begin"
+        },
+        {
+          "path": "world/woodland/hedgerows-v1/hedge-05.pack",
+          "range": "bytes=0-12602",
+          "mode": "natural-recovery-before-Begin"
+        }
+      ],
+      "pageErrors": 0
+    },
+    "NATIVE-1280x720-flow": {
+      "passNative": true,
+      "receipt": "21ec0a703b8cdecca025a374fe63bfd646468f3e15b47d0c63f8fbae318e87aa",
+      "raster": [
+        1280,
+        720,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 27,
+        "oldBefore": {
+          "n": 25,
+          "along": [
+            10.80484,
+            126.5535
+          ],
+          "seq": [
+            41,
+            86
+          ]
+        },
+        "before": {
+          "n": 14,
+          "along": [
+            151.74478,
+            213.33301
+          ],
+          "seq": [
+            96,
+            122
+          ]
+        },
+        "composed": {
+          "n": 16,
+          "along": [
+            218.37283,
+            284.45695
+          ],
+          "seq": [
+            124,
+            153
+          ]
+        },
+        "after": {
+          "n": 15,
+          "along": [
+            294.53762,
+            359.50693
+          ],
+          "seq": [
+            157,
+            184
+          ]
+        },
+        "afterRange": {
+          "n": 5,
+          "along": [
+            369.59675,
+            389.76702
+          ],
+          "seq": [
+            188,
+            196
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "cornwall-roof-begin",
+          "Chase",
+          38
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1200x760-exit-burst": {
+      "passNative": true,
+      "receipt": "1a2b22fdbf7ac406da7fe028013e519b27d753d37308ac04987982c89b1d7719",
+      "raster": [
+        1200,
+        760,
+        1
+      ],
+      "runner": "e9b4516eef23240481a0b0292d09d58bb75679ef59d8c0c56499939cfb7d2c23",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 28,
+        "oldBefore": {
+          "n": 24,
+          "along": [
+            12.42248,
+            127.67292
+          ],
+          "seq": [
+            41,
+            85
+          ]
+        },
+        "before": {
+          "n": 14,
+          "along": [
+            152.86484,
+            209.94712
+          ],
+          "seq": [
+            95,
+            121
+          ]
+        },
+        "composed": {
+          "n": 5,
+          "along": [
+            214.9998,
+            233.46058
+          ],
+          "seq": [
+            123,
+            131
+          ]
+        },
+        "reentry": {
+          "n": 3,
+          "along": [
+            283.82715,
+            290.16298
+          ],
+          "seq": [
+            140,
+            142
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "cornwall-roof-begin",
+          "Chase",
+          37
+        ],
+        [
+          "KeyV",
+          "Scenery",
+          131
+        ],
+        [
+          "KeyV",
+          "Chase",
+          135
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          137
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          139
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1280x720-exit-burst": {
+      "passNative": true,
+      "receipt": "47b33d8038662b8c5688484e1c430056de47c66b30aaecbbad159f2587595e52",
+      "raster": [
+        1280,
+        720,
+        1
+      ],
+      "runner": "e9b4516eef23240481a0b0292d09d58bb75679ef59d8c0c56499939cfb7d2c23",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 27,
+        "oldBefore": {
+          "n": 24,
+          "along": [
+            12.08061,
+            127.11326
+          ],
+          "seq": [
+            42,
+            86
+          ]
+        },
+        "before": {
+          "n": 14,
+          "along": [
+            152.30519,
+            213.89027
+          ],
+          "seq": [
+            96,
+            122
+          ]
+        },
+        "composed": {
+          "n": 5,
+          "along": [
+            218.93134,
+            239.09271
+          ],
+          "seq": [
+            124,
+            132
+          ]
+        },
+        "reentry": {
+          "n": 3,
+          "along": [
+            284.38779,
+            290.72286
+          ],
+          "seq": [
+            140,
+            142
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "cornwall-roof-begin",
+          "Chase",
+          38
+        ],
+        [
+          "KeyV",
+          "Scenery",
+          132
+        ],
+        [
+          "KeyV",
+          "Chase",
+          136
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          138
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          139
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1200x760-ordinary": {
+      "passNative": true,
+      "receipt": "3097694bc112b5e3c4185af007b319d5ee9b187c0493926ffc51f25b9b9f1479",
+      "raster": [
+        1200,
+        760,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 30,
+        "stockScenery": {
+          "n": 7,
+          "along": [
+            213.06253,
+            243.56876
+          ],
+          "seq": [
+            111,
+            123
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "start",
+          "Chase",
+          40
+        ],
+        [
+          "KeyV",
+          "Chase",
+          47
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          51
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          54
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1200x760-launcher-original": {
+      "passNative": true,
+      "receipt": "39b4257fbd1a1488773e209f14558f452e6e341f6994c8aa389e4363b8d6ce8a",
+      "raster": [
+        1200,
+        760,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=0&sceneryObserver",
+      "controls": {
+        "oldDispatch": 9,
+        "stockScenery": {
+          "n": 7,
+          "along": [
+            212.77352,
+            243.01241
+          ],
+          "seq": [
+            92,
+            104
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "start",
+          "Chase",
+          20
+        ],
+        [
+          "KeyV",
+          "Chase",
+          27
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          31
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          35
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 0,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1280x720-ordinary": {
+      "passNative": true,
+      "receipt": "eb558a64087371ac19b1bcd4be6d1b071c39d0895e6ff347d8f705b0d1bf50ec",
+      "raster": [
+        1280,
+        720,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver",
+      "controls": {
+        "oldDispatch": 31,
+        "stockScenery": {
+          "n": 7,
+          "along": [
+            212.77358,
+            238.64456
+          ],
+          "seq": [
+            108,
+            120
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "start",
+          "Chase",
+          40
+        ],
+        [
+          "KeyV",
+          "Chase",
+          47
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          51
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          55
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 1,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    },
+    "NATIVE-1280x720-launcher-original": {
+      "passNative": true,
+      "receipt": "e20a43f0156346a052cddf4c979bf4099eec1282f0307b4f9ab4ade1b0201897",
+      "raster": [
+        1280,
+        720,
+        1
+      ],
+      "runner": "4e48165695ba53ad4420bb9bf984b4a445a248ed357229e6ba53836724e0f081",
+      "query": "departure=cornwall-roof-low&cornwallRoof=0&sceneryObserver",
+      "controls": {
+        "oldDispatch": 11,
+        "stockScenery": {
+          "n": 7,
+          "along": [
+            210.52587,
+            240.77224
+          ],
+          "seq": [
+            89,
+            101
+          ]
+        }
+      },
+      "trusted": [
+        [
+          "start",
+          "Chase",
+          21
+        ],
+        [
+          "KeyV",
+          "Chase",
+          28
+        ],
+        [
+          "KeyV",
+          "Cockpit",
+          32
+        ],
+        [
+          "KeyV",
+          "Wide chase",
+          36
+        ]
+      ],
+      "qRange": {
+        "status": 206,
+        "range": "bytes 544167-567821/3844984",
+        "sha": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+      },
+      "candidateRequests": 0,
+      "admittedSourceTimeouts": [],
+      "pageErrors": 0
+    }
+  },
+  "unchangedPriorExitHold": {
+    "sha": "0f081b2129addcc4ef912081ea275b70be9de9396938b31ee4747aa6dfce15a5",
+    "cause": "Real V stopped both treatments; the first returned Scenery sample came after the prelocked within-aperture interval. Not a qualifying case."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "exact tested local packaged moving case only; no unchanged-peer, photometric or release extrapolation",
+  "archive": "9ee5c4bb56463ef2dae929d5d9e5f9c875a85b2431c995b90f792d72852e1968",
+  "receipt": "21ec0a703b8cdecca025a374fe63bfd646468f3e15b47d0c63f8fbae318e87aa",
+  "case": "flow",
+  "viewport": [
+    1280,
+    720,
+    1
+  ],
+  "apertureApproximation": "native camera along/lateral only, no exact sim telemetry",
+  "proofs": {
+    "oldBefore": {
+      "n": 25,
+      "sequence": [
+        41,
+        86
+      ],
+      "displacementM": 115.77426266515154,
+      "alongM": [
+        10.804838259309552,
+        126.55349715096476
+      ]
+    },
+    "earlyRoof": {
+      "n": 14,
+      "sequence": [
+        96,
+        122
+      ],
+      "displacementM": 61.60213579387775,
+      "alongM": [
+        151.744776180788,
+        213.33300607651023
+      ]
+    },
+    "compose": {
+      "n": 16,
+      "sequence": [
+        124,
+        153
+      ],
+      "displacementM": 66.09904130942424,
+      "alongM": [
+        218.37282974001164,
+        284.45694796637684
+      ]
+    },
+    "lateRoof": {
+      "n": 15,
+      "sequence": [
+        157,
+        184
+      ],
+      "displacementM": 64.98397550241363,
+      "alongM": [
+        294.5376207761127,
+        359.5069321979327
+      ]
+    },
+    "naturalStock": {
+      "n": 5,
+      "sequence": [
+        188,
+        196
+      ],
+      "displacementM": 20.17481912730211,
+      "alongM": [
+        369.59675463440016,
+        389.7670219955517
+      ]
+    }
+  }
+}

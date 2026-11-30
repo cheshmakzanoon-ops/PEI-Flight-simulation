@@ -1,0 +1,576 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1019,6 +1019,7 @@
+  const cornD=()=>Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z);
+  const cornCanStay=()=>cornHeld()&&cornPhase==='active'&&f===cornFlight&&view===3&&ui.mode!=='dispatch'&&cornD()<=370;
+  const cornPaint=()=>cornCanStay()&&cornD()>=155;
++ const cornFacesPaint=()=>cornPaint()&&cornD()>=220&&cornD()<293;
+  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false,requestedPort=false,requestedCornwall=false)=>{
+   if(cornOption){
+    if(requestedCornwall){
+@@ -1241,7 +1242,7 @@
+   const startButton=document.querySelector<HTMLButtonElement>('#dispatch #start');
+   if(startButton){
+    const x=cornButton=document.createElement('button');x.id='cornwall-roof-begin';x.type='button';x.className='gold';
+-   x.hidden=true;x.disabled=true;x.textContent='Begin with Cornwall roof detail · Scenery view';
++   x.hidden=true;x.disabled=true;x.textContent='Begin with Cornwall roof and façade detail · Scenery view';
+    startButton.insertAdjacentElement('afterend',x);
+    x.addEventListener('click',e=>start(ui.selected,e.isTrusted,false,false,false,true));
+   }
+@@ -1870,7 +1871,7 @@
+      const proof=buildings?.cornwallOriginalFitOwner();
+      if(proof){
+       cornPhase='loading';
+-      void import('./render/cornwall-fit/native.ts').then(m=>m.prepareCornwall(proof,renderer,scene,camera,cornHeld,cornPaint,cornAbort.signal))
++      void import('./render/cornwall-fit/native.ts').then(m=>m.prepareCornwall(proof,renderer,scene,camera,cornHeld,cornPaint,cornAbort.signal,cornFacesPaint))
+        .then(stage=>{
+         if(stage&&cornPhase==='loading'&&cornHeld()&&ui.mode==='dispatch'){cornStage=stage;cornPhase='ready';}
+         else{stage?.close();if(cornPhase==='loading')cornEnd();}
+--- /dev/null
++++ b/src/render/cornwall-fit/facade.ts
+@@ -0,0 +1,161 @@
++/** Original Lacardy Dr façade studies, not measured openings or a live mount. */
++import {BufferGeometry,Float32BufferAttribute,Uint8BufferAttribute,ShapeUtils,Vector2,MeshStandardMaterial,Mesh,Color,FrontSide} from 'three';
++import {SIGNED} from './owners.generated.ts';
++
++type V=[number,number,number];type Quad=[V,V,V,V];type Ring=[number,number,number,number];
++type Role='main'|'base'|'belt'|'head'|'sideJamb'|'stoneSill'|'casement'|'glaze'|'stile';
++const code:Record<Role,number>={main:1,base:2,belt:3,head:4,sideJamb:5,stoneSill:6,casement:7,glaze:8,stile:9};
++type Hole={box:Ring;panes:number;stileFactor?:number;glazeTone:number;trimM:number;variant:'wide'|'tall'|'pair'};
++type Wall={id:71|85;layers:readonly [number,Role][];holes:Hole[];depths:[number,number,number];pigments:Record<Role,number>;inboardRoomM:number};
++/** Coordinates U and Y above higher original toe are metres, not survey. Window coordinates are designs. No door geometry. */
++const authored:Wall[]=[
++ {id:71,layers:[[1.13,'base'],[1.29,'belt'],[3.66,'main'],[3.86,'belt'],[6.75,'main'],[Infinity,'head']],
++ holes:[
++  {box:[1.44,1.48,4.36,3.16],panes:2,stileFactor:.57,glazeTone:1.12,trimM:.175,variant:'wide'},
++  {box:[9.62,1.64,11.33,3.04],panes:1,glazeTone:.94,trimM:.157,variant:'tall'},
++  {box:[1.80,4.38,3.14,6.10],panes:1,glazeTone:1.01,trimM:.157,variant:'tall'},
++  {box:[5.23,4.24,8.12,6.18],panes:2,stileFactor:.46,glazeTone:1.03,trimM:.178,variant:'pair'},
++  {box:[10.12,4.43,11.64,6.13],panes:1,glazeTone:.98,trimM:.154,variant:'tall'}
++ ],depths:[-.085,-.163,-.239],inboardRoomM:.24,
++ pigments:{main:0xb19679,base:0x837465,belt:0xb8a58a,head:0xa6947b,sideJamb:0x8e806d,stoneSill:0xbcab8e,casement:0xcbb99a,glaze:0x586970,stile:0x8c897e}},
++ {id:85,layers:[[1.06,'base'],[1.22,'belt'],[3.63,'main'],[3.83,'belt'],[6.27,'main'],[6.49,'belt'],[8.98,'main'],[Infinity,'head']],
++ holes:[
++  {box:[1.23,1.39,4.37,3.30],panes:2,stileFactor:.43,glazeTone:1.07,trimM:.189,variant:'wide'},
++  {box:[7.29,1.58,9.90,3.10],panes:2,stileFactor:.61,glazeTone:.94,trimM:.174,variant:'wide'},
++  {box:[1.56,4.11,2.92,5.97],panes:1,glazeTone:.98,trimM:.166,variant:'tall'},
++  {box:[5.01,4.29,8.56,6.00],panes:3,glazeTone:1.13,trimM:.175,variant:'pair'},
++  {box:[1.88,6.89,3.48,8.62],panes:1,glazeTone:1.10,trimM:.155,variant:'tall'},
++  {box:[6.52,7.16,8.66,8.60],panes:2,stileFactor:.55,glazeTone:.99,trimM:.161,variant:'pair'}
++ ],depths:[-.096,-.181,-.267],inboardRoomM:.267,
++ pigments:{main:0x8d9b93,base:0x686e65,belt:0xa0aaa0,head:0x87968d,sideJamb:0x77877e,stoneSill:0xb3b5a6,casement:0xc1c3ae,glaze:0x526768,stile:0x848d80}}
++];
++type Pin=(typeof SIGNED.owners)[number];
++type Lane='position'|'uv'|'color'|'topFlag'|'facadeStyle'|'normal';
++export type SourceFaces = ReadonlyArray<{readonly i:number; readonly lanes:Readonly<{[Q in Lane]: ArrayLike<number>}>}>;
++const kinds=['position','normal','uv','color','topFlag','facadeStyle'] as const;
++export function originalProof():SourceFaces{return SIGNED.owners.map(({i,old:o})=>({i,lanes:{position:Float32Array.from(o.position),normal:Float32Array.from(o.normal),uv:Float32Array.from(o.uv),color:Float32Array.from(o.color),topFlag:Float32Array.from(o.topFlag),facadeStyle:Uint8Array.from(o.facadeStyle)}}));}
++function explain(a:unknown,msg:string):asserts a{if(!a)throw Error('Lacardy: '+msg);}
++function matches(proofs:SourceFaces){
++ if(proofs.length!==2)return false;
++ return SIGNED.owners.every((o,i)=>proofs[i].i===o.i&&kinds.every(k=>{
++  const a=proofs[i].lanes[k],b=o.old[k];
++  return ((k==='facadeStyle'&&a instanceof Uint8Array)||(k!=='facadeStyle'&&a instanceof Float32Array))&&a.length===b.length&&b.every((p,j)=>Object.is(p,a[j]));
++ }));
++}
++function face(P:readonly number[]):V[]{return Array.from({length:P.length/3},(_,i)=>[P[i*3],P[i*3+1],P[i*3+2]]);}
++const sub=(a:V,b:V):V=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
++const dot=(a:V,b:V)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
++const cross=(a:V,b:V):V=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
++function corners(a:Ring,d=0):Quad{return[[a[0],a[1],d],[a[2],a[1],d],[a[2],a[3],d],[a[0],a[3],d]];}
++const adjust=(r:Ring,x:number,lo:number,hi:number):Ring=>[r[0]+x,r[1]+lo,r[2]-x,r[3]-hi];
++const area=(a:Ring)=>(a[2]-a[0])*(a[3]-a[1]);
++const inside=(a:Ring,b:Ring)=>a[0]>b[0]&&a[1]>b[1]&&a[2]<b[2]&&a[3]<b[3];
++export function makeLacardyFaces(original:SourceFaces){
++ if(!matches(original))return;
++ const p:number[]=[],rgb:number[]=[],roles:number[]=[],own:number[]=[],chart:number[]=[],report=[] as {
++   own:number;edge:number;original:readonly number[];vertexSpan:[number,number];stations:{widthM:number;topM:number;toeA:number;toeB:number;meanHeightM:number;rigidBuryRange:readonly number[]};
++   cavities:{outer:Ring;final:Ring;setbackM:number;glassProbes:[number,number][];glassTriangles:number;paneCount:number}[];
++ }[];
++ for(const [j,s] of authored.entries()){
++  const o=SIGNED.owners[j] as Pin;explain(s.id===o.i&&o.streetFace===(s.id===71?0:2),'unexpected id or side');
++  const z=face(o.old.position), A=z[0],B=z[5], e=z[1][1], bot=Math.max(A[1],B[1]), W=Math.hypot(B[0]-A[0],B[2]-A[2]);
++  const t:V=[(B[0]-A[0])/W,0,(B[2]-A[2])/W],n:V=[t[2],0,-t[0]];
++  explain(W===o.typedLocalWholeExtentM||Math.abs(W-o.typedLocalWholeExtentM)<1e-12,'width changed');
++  explain(dot(n,z[1].map((_,k)=>o.old.normal[k]) as V)>.999999,'physical normal');
++  const world=([u,y,d]:V):V=>{
++   if(d===0&&u===0)return [A[0],y,A[2]];
++   if(d===0&&u===W)return [B[0],y,B[2]];
++   return [A[0]+u*t[0]+d*n[0],y,A[2]+u*t[2]+d*n[2]];
++  };
++  const shade=(v:V,r:Role,boost:number)=>{
++   const [x,y,d]=v,H=y-bot;
++   const tint=new Color(s.pigments[r]);
++   const grain=Math.sin(x*.53+.39*j)*.019+Math.cos(x*.26+H*.59+j*2)*.019;
++   const fall=(r==='glaze'?.86+H/(e-bot)*.229:1+grain+Math.min(Math.max(H,0),2)*.013);
++   const b=tint.multiplyScalar(Math.max(.6,Math.min(1.31,fall*boost)));
++   return [b.r,b.g,b.b];
++  };
++  function tri(F:[V,V,V],r:Role,scale=1,want=n){
++   const vv=F.map(v=>world(v).map(Math.fround) as V);
++   const nn=cross(sub(vv[1],vv[0]),sub(vv[2],vv[0]));
++   const sn=dot(nn,want);
++   explain(Number.isFinite(sn)&&Math.abs(sn)>5e-9,'zero area or wrong normal');
++   const k=sn>0?[0,1,2]:[0,2,1];
++   for(const h of k){const v=F[h];explain(v[0]>=0&&v[0]<=W&&v[2]<=0&&v[2]>=-s.inboardRoomM,'closed station/footprint');
++    p.push(...vv[h]);chart.push(...v);rgb.push(...shade(v,r,scale));roles.push(code[r]);own.push(o.i);}
++  }
++  const q=(Q:Quad,r:Role,l=1,want=n)=>{tri([Q[0],Q[1],Q[2]],r,l,want);tri([Q[0],Q[2],Q[3]],r,l,want);};
++  function rim(a:Quad,b:Quad,role:(i:number)=>Role,shade:(i:number)=>number){
++   for(let i=0;i<4;i++){const k=(i+1)%4;q([a[i],a[k],b[k],b[i]],role(i),shade(i));}
++  }
++  let rowPos=p.length/3, lim=NaN;
++  const holes=s.holes.map(O=>({...O,box:[O.box[0],O.box[1]+bot,O.box[2],O.box[3]+bot] as Ring}));
++  const used=new Set<Hole>();
++  // Contiguous bands of original opaque plane; each has simple hole loops
++  // cut by the r187 polygon tessellator rather than putting glass over stock.
++  for(const [relative,role] of s.layers){
++   const next=Math.min(bot+relative,e);
++   const A0=Number.isNaN(lim)?A[1]:lim,B0=Number.isNaN(lim)?B[1]:lim;
++   explain(A0<next&&B0<next,'nonascending panel chart');
++   const wall:Quad=[[0,A0,0],[W,B0,0],[W,next,0],[0,next,0]];
++   const hs=holes.filter(h=>h.box[1]>Math.max(A0,B0)&&h.box[3]<next);
++   for(const h of hs){
++    explain(!used.has(h)&&area(h.box)>1.4&&h.box[0]>.8&&h.box[2]<W-.8&&h.box[1]>o.historicalFloor.maxAbsoluteGroundY+.40,'aperture outside historical grade/rails');
++    for(const h2 of hs)if(h!==h2)explain(h.box[2]<=h2.box[0]||h2.box[2]<=h.box[0],'overlapping aperture');
++    used.add(h);
++   }
++   const rimPts=hs.map(h=>corners(h.box));const v2=(x:V)=>new Vector2(x[0],x[1]);
++   const all=[...wall,...rimPts.flat()];
++   const Q=ShapeUtils.triangulateShape(wall.map(v2),rimPts.map(a=>a.map(v2)));
++   explain(Q.length>0,'empty panel');
++   for(const f of Q)tri([all[f[0]],all[f[1]],all[f[2]]],role);
++   lim=next;
++  }
++  explain(lim===e&&used.size===holes.length,'holes or original perimeter not completely owned');
++  const cavities=[];
++  for(const h of holes){
++   const A=h.box,F=adjust(A,.054,.058,.055),G=adjust(F,h.trimM,.162,.113),D=adjust(G,.037,.033,.031);
++   explain(inside(D,G)&&inside(G,F)&&inside(F,A)&&area(D)>1.,'invalid stepped frame');
++   const rr0=corners(A),rr1=corners(F,s.depths[0]),rr2=corners(G,s.depths[0]),rr3=corners(D,s.depths[2]);
++   rim(rr0,rr1,i=>i===0?'stoneSill':'sideJamb',i=>[1.03,.98,.92,1.02][i]);
++   rim(rr1,rr2,i=>i===0?'stoneSill':'casement',i=>[.99,1.00,.91,.98][i]);
++   rim(rr2,rr3,i=>i===0?'stoneSill':'sideJamb',i=>[.89,.73,.74,.86][i]);
++   const div:number[]=[];
++   for(let i=1;i<h.panes;i++)div.push(D[0]+(D[2]-D[0])*(h.panes===2?(h.stileFactor??.5):[.29,.67][i-1]));
++   const d=s.depths[2],a=s.depths[1],sw=h.variant==='pair'?.174:.145;
++   const glassProbes:[number,number][]=[];
++   let lo=D[0];
++   for(const cut of [...div,Infinity]){
++    const hi=Math.min(cut-sw*.5,D[2]);
++    explain(hi-lo>.30,'glazing too narrow below optic budget');
++    q(corners([lo,D[1],hi,D[3]],d),'glaze',h.glazeTone*(glassProbes.length%2===0?1:.89));
++    glassProbes.push([(lo+hi)*.5,D[1]*.55+D[3]*.45]);
++    if(!Number.isFinite(cut))break;
++    const u=cut+sw*.5;explain(u<D[2],'stile exceeds room');
++    // The stile top meets the sloped inner jamb at both ends for
++    // its entire depth; no duplicate caps at the shared matte surface.
++    const k=(a-s.depths[0])/(d-s.depths[0]);
++    const low=G[1]+(D[1]-G[1])*k, high=G[3]+(D[3]-G[3])*k;
++    q(corners([hi,low,u,high],a),'stile',.98);
++    q([[hi,D[1],d],[hi,low,a],[hi,high,a],[hi,D[3],d]],'sideJamb',.86,[-t[0],0,-t[2]]);
++    q([[u,low,a],[u,D[1],d],[u,D[3],d],[u,high,a]],'sideJamb',.89,t);
++    lo=u;
++   }
++   cavities.push({outer:A,final:D,setbackM:-d,glassProbes,glassTriangles:2*glassProbes.length,paneCount:glassProbes.length});
++  }
++  report.push({own:o.i,edge:o.streetFace,original:o.vertexSpan,vertexSpan:[rowPos,p.length/3],
++   stations:{widthM:W,topM:e,toeA:A[1],toeB:B[1],meanHeightM:e-(A[1]+B[1])*.5,rigidBuryRange:o.historicalFloor.burialMinMaxM},
++   cavities});
++ }
++ const g=new BufferGeometry();
++ g.setAttribute('position',new Float32BufferAttribute(p,3));g.setAttribute('color',new Float32BufferAttribute(rgb,3));
++ g.setAttribute('_apertureRole',new Uint8BufferAttribute(roles,1));g.setAttribute('_ownerSlot',new Uint8BufferAttribute(own,1));
++ // The floating chart is CPU-readable provenance; it need not be uploaded
++ // or included in a production shader. It is not a private parcel ID.
++ g.computeVertexNormals();g.computeBoundingBox();g.computeBoundingSphere();
++ const m=new MeshStandardMaterial({color:0xffffff,vertexColors:true,roughness:.83,metalness:.015,side:FrontSide,depthWrite:true,
++  transparent:false,opacity:1});
++ m.name='Original matte paint, stone and opaque sky-tinted glazing approximation';
++ const mesh=new Mesh(g,m);mesh.name='Two original virtual Lacardy wall façades, detached';
++ return {mesh,chart:Float64Array.from(chart),faces:report,roles:code,triangles:p.length/9,oneMaterialOneDraw:true,stockOtherWallsAndCapNotInStudy:true as const};
++}
+--- /dev/null
++++ b/src/render/cornwall-fit/lacardy-lanes.json
+@@ -0,0 +1 @@
++{"authoredColor":"cf1ef6f8357f2acc06b7b01359a7b2f25df18087424ec89b0f35df0052f24e58","authoredN":"a0ea2e1b0d21c62d77c435e072bfaf0f003072e2fac4d4c29e63965af0e1466f","authoredP":"d17fe0b51fa37555b50fc23880691cda5ab2086b5f7f622f69388186cbbbe450","authoredVertices":1308,"lane":{"color":{"size":3,"u8":false,"stock":"acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01"},"facadeStyle":{"size":1,"u8":true,"stock":"8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391"},"normal":{"size":3,"u8":false,"stock":"2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223"},"position":{"size":3,"u8":false,"stock":"ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69"},"topFlag":{"size":1,"u8":false,"stock":"3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479"},"uv":{"size":2,"u8":false,"stock":"c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c"}},"retainedIndex":"e326bc84a0a2a08f397dfd9f2933ceddf66dab462c40851ed04d955ac7ca3ff4"}
+--- a/src/render/cornwall-fit/native.ts
++++ b/src/render/cornwall-fit/native.ts
+@@ -1,6 +1,7 @@
+ import {BufferAttribute,BufferGeometry,DoubleSide,Material,Mesh,ShaderMaterial,type PerspectiveCamera,type Scene,type WebGLRenderer}from 'three';
+ import meta from './geometry-index.json';
+ import {cornwallRoofFinish}from './finish.ts';
++import {preparePlayerFaces}from './player-faces.ts';
+ type Offer=Readonly<{mesh:Mesh<BufferGeometry,ShaderMaterial>;current:()=>boolean}>;
+ const bytes=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
+ const hash=async(q:ArrayBufferView)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(bytes(q)))),n=>n.toString(16).padStart(2,'0')).join('');
+@@ -8,7 +9,7 @@
+ /** One already pitched old virtual roof. No fitted mesh, eave or height
+  * adjustment. Preserve all six native old geometric attribute payloads. */
+ export async function prepareCornwall(offer:Offer,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,
+- held:()=>boolean,permit:()=>boolean,signal:AbortSignal){
++ held:()=>boolean,permit:()=>boolean,signal:AbortSignal,facesPermit:()=>boolean){
+  const q=offer.mesh,g=q.geometry,m=q.material,gl=r.getContext(),before=q.onAfterRender,
+    V=m.vertexShader,F=m.fragmentShader;
+  const unchanged=()=>!signal.aborted&&held()&&offer.current()&&r.getContext()===gl&&!gl.isContextLost()&&
+@@ -19,9 +20,10 @@
+  if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.SAMPLES)!==4||!unchanged())return;
+  const pins=Object.entries(meta.lane).map(([name,p])=>{
+   const a=g.getAttribute(name);
+-  if(!(a instanceof BufferAttribute)||a.count!==31812||a.itemSize!==p.size||a.normalized||
+-    (p.u8?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
+-  return {name,p,a,ver:a.version,b:a.array,snap:a.array.slice()};
++  if(!(a instanceof BufferAttribute)||a.count!==31812||a.itemSize!==p.size||a.normalized)return;
++  const b=a.array;
++  if(!(b instanceof Float32Array||b instanceof Uint8Array)||p.u8!==(b instanceof Uint8Array))return;
++  return {name,p,a,ver:a.version,b,snap:b.slice()};
+  });
+  if(pins.some(a=>!a)||!g.boundingSphere)return;
+  const a=pins as NonNullable<(typeof pins)[number]>[];
+@@ -46,8 +48,10 @@
+  for(const x of a)copy.setAttribute(x.name,new BufferAttribute(x.snap,x.a.itemSize));
+  copy.setAttribute('cwRoofMark',new BufferAttribute(mark,1,false));
+  copy.boundingSphere=g.boundingSphere.clone();copy.boundingBox=g.boundingBox?.clone()??null;
++ const faces=await preparePlayerFaces(q,copy,a.map((x,i)=>({...x,signed:signed[i]})),live);
++ if(!faces||!live()){faces?.release();copy.dispose();return;}
+  let dead=false,busy=false,pending=false,material:ShaderMaterial|undefined;
+- const free=()=>{if(dead)return;if(busy){pending=true;return;}dead=true;copy.dispose();material?.dispose();};
++ const free=()=>{if(dead)return;if(busy){pending=true;return;}dead=true;faces.release();copy.dispose();material?.dispose();};
+  const getMaterial=()=>{
+   if(material)return material;
+   const out=new ShaderMaterial();
+@@ -66,18 +70,34 @@
+  const ready=()=>!dead&&!pending&&!busy&&live();
+  const draw=(mode:'fitted',paint:()=>void)=>{
+   if(!ready()||!permit()){paint();return false;}
+-  const geo=copy,chosen=getMaterial(),fn=r.renderBufferDirect;
++  const withFaces=facesPermit(),geo=withFaces?faces.remains:copy,chosen=getMaterial(),fn=r.renderBufferDirect;
++  if(faces.actor.parent||faces.actor.visible){paint();return false;}
+   chosen.uniforms.cwRoofGain.value=1;
+-  let saw=0;
++  let saw=0,artistDraw=0,failed=false;
+   const hook:typeof fn=(C,S,G,T,O,H)=>{
+    if(C===c&&S===s&&G===geo&&T===m&&O===q&&H===null){
+     Reflect.apply(fn,r,[C,S,G,chosen,O,H]);saw++;
+-   }else Reflect.apply(fn,r,[C,S,G,T,O,H]);
++   }else{
++    Reflect.apply(fn,r,[C,S,G,T,O,H]);
++    if(C===c&&S===s&&O===faces.actor&&G===faces.actor.geometry&&T===faces.actor.material&&H===null)artistDraw++;
++   }
+   };
+   busy=true;
+-  try{q.geometry=geo;r.renderBufferDirect=hook;paint();}
+-  finally{r.renderBufferDirect=fn;q.geometry=g;busy=false;if(pending||!live())free();}
+-  return saw===1;
++  try{
++   if(withFaces){
++    s.add(faces.actor);faces.actor.matrixWorldNeedsUpdate=true;faces.actor.updateWorldMatrix(true,true);
++    if(faces.actor.parent!==s||!exact(faces.actor.matrixWorld.elements,meta.liveModel)){paint();return false;}
++    faces.actor.visible=true;
++   }
++   q.geometry=geo;r.renderBufferDirect=hook;paint();
++  }catch{failed=true;}
++  finally{
++   r.renderBufferDirect=fn;q.geometry=g;faces.actor.visible=false;faces.actor.removeFromParent();
++   busy=false;if(pending||!live())free();
++  }
++  const valid=!failed&&saw===1&&artistDraw===Number(withFaces);
++  if(!valid)paint(); // first failure already ends the temporary lease; redraw the restored stock frame
++  return valid;
+  };
+  return Object.freeze({draw,ready,close:free,meta});
+ }
+--- /dev/null
++++ b/src/render/cornwall-fit/owners.generated.ts
+@@ -0,0 +1,220 @@
++export const SIGNED = {
++  "owners": [
++    {
++      "i": 71,
++      "streetFace": 0,
++      "old": {
++        "color": [
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213,
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213,
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213,
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213,
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213,
++          0.2917706370353699,
++          0.15292614698410034,
++          0.09989872574806213
++        ],
++        "facadeStyle": [
++          0,
++          0,
++          0,
++          0,
++          0,
++          0
++        ],
++        "normal": [
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089,
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089,
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089,
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089,
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089,
++          0.9478451609611511,
++          0.0,
++          -0.3187311887741089
++        ],
++        "position": [
++          -163.7729949951172,
++          15.949071884155273,
++          68.41964721679688,
++          -163.7729949951172,
++          23.24057960510254,
++          68.41964721679688,
++          -159.4742889404297,
++          23.24057960510254,
++          81.20317077636719,
++          -163.7729949951172,
++          15.949071884155273,
++          68.41964721679688,
++          -159.4742889404297,
++          23.24057960510254,
++          81.20317077636719,
++          -159.4742889404297,
++          15.580090522766113,
++          81.20317077636719
++        ],
++        "topFlag": [
++          0.0,
++          0.0,
++          0.0,
++          0.0,
++          0.0,
++          0.0
++        ],
++        "uv": [
++          0.0,
++          0.0,
++          0.0,
++          7.291506767272949,
++          13.486933708190918,
++          7.660488605499268,
++          0.0,
++          0.0,
++          13.486933708190918,
++          7.660488605499268,
++          13.486933708190918,
++          0.0
++        ]
++      },
++      "typedLocalWholeExtentM": 13.48693250308224,
++      "vertexSpan": [
++        4935,
++        4941
++      ],
++      "historicalFloor": {
++        "burialMinMaxM": [
++          0.5969977296739728,
++          0.7110217476829206
++        ],
++        "maxAbsoluteGroundY": 16.546069613829246
++      }
++    },
++    {
++      "i": 85,
++      "streetFace": 2,
++      "old": {
++        "color": [
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072,
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072,
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072,
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072,
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072,
++          0.3967552185058594,
++          0.38132601976394653,
++          0.3277781009674072
++        ],
++        "facadeStyle": [
++          0,
++          0,
++          0,
++          0,
++          0,
++          0
++        ],
++        "normal": [
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485,
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485,
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485,
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485,
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485,
++          0.9462766051292419,
++          0.0,
++          -0.32335832715034485
++        ],
++        "position": [
++          -198.69996643066406,
++          16.90407943725586,
++          7.1698899269104,
++          -198.69996643066406,
++          26.400941848754883,
++          7.1698899269104,
++          -195.01536560058594,
++          26.400941848754883,
++          17.9525146484375,
++          -198.69996643066406,
++          16.90407943725586,
++          7.1698899269104,
++          -195.01536560058594,
++          26.400941848754883,
++          17.9525146484375,
++          -195.01536560058594,
++          16.90030288696289,
++          17.9525146484375
++        ],
++        "topFlag": [
++          0.0,
++          0.0,
++          0.0,
++          0.0,
++          0.0,
++          0.0
++        ],
++        "uv": [
++          0.0,
++          0.0,
++          0.0,
++          9.496862411499023,
++          11.394793510437012,
++          9.500638961791992,
++          0.0,
++          0.0,
++          11.394793510437012,
++          9.500638961791992,
++          11.394793510437012,
++          0.0
++        ]
++      },
++      "typedLocalWholeExtentM": 11.394791755986581,
++      "vertexSpan": [
++        5799,
++        5805
++      ],
++      "historicalFloor": {
++        "burialMinMaxM": [
++          0.6061702777316142,
++          0.6148487400801699
++        ],
++        "maxAbsoluteGroundY": 17.51892817733603
++      }
++    }
++  ]
++} as const;
+--- /dev/null
++++ b/src/render/cornwall-fit/player-faces.ts
+@@ -0,0 +1,68 @@
++import {BufferAttribute,BufferGeometry,type Mesh,type ShaderMaterial} from 'three';
++import {makeLacardyFaces,type SourceFaces} from './facade.ts';
++import {SIGNED} from './owners.generated.ts';
++import packet from './lacardy-lanes.json';
++const names=['position','normal','uv','color','topFlag','facadeStyle'] as const;
++const rawHash=async(a:ArrayBufferView)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',
++ new Uint8Array(a.buffer,a.byteOffset,a.byteLength).slice())),i=>i.toString(16).padStart(2,'0')).join('');
++type Lane=(typeof names)[number];
++type Buffer=Float32Array|Uint8Array;
++type Pin=Readonly<{name:string;snap:Buffer;a:{itemSize:number};signed:string}>;
++/** Uses the unmodified source snapshots signed by the stock roof adapter.
++ * The complement includes its /404 marker and removes only the two signed
++ * original wall spans. New authored mesh data is independently verified. */
++export async function preparePlayerFaces(q:Mesh<BufferGeometry,ShaderMaterial>,roof:BufferGeometry,
++ pins:readonly Pin[],live:()=>boolean){
++ if(!live()||pins.length!==6||SIGNED.owners.length!==2)return;
++ const {owners}=SIGNED;
++ if(owners[0].i!==71||owners[1].i!==85||owners[0].streetFace!==0||owners[1].streetFace!==2||
++    owners[0].vertexSpan[0]!==4935||owners[0].vertexSpan[1]!==4941||
++    owners[1].vertexSpan[0]!==5799||owners[1].vertexSpan[1]!==5805)return;
++ const slices={} as Record<Lane,Pin>;
++ for(const name of names){
++  const pin=pins.find(x=>x.name===name);
++  if(!pin||pin.signed!==packet.lane[name].stock)return;
++  slices[name]=pin;
++ }
++ const excluded=new Set<number>(),faces:SourceFaces=owners.map(x=>{
++  const [start,end]=x.vertexSpan;
++  for(let i=start;i<end;i++)excluded.add(i);
++  const clone=(name:Lane)=>{
++   const q=slices[name],n=q.a.itemSize;
++   return q.snap.slice(start*n,end*n);
++  };
++  return {i:x.i,lanes:{position:clone('position'),normal:clone('normal'),uv:clone('uv'),color:clone('color'),
++   topFlag:clone('topFlag'),facadeStyle:clone('facadeStyle')}};
++ });
++ if(excluded.size!==12)return;
++ const made=makeLacardyFaces(faces);
++ if(!made)return;
++ const actor=made.mesh;
++ const release=()=>{actor.removeFromParent();actor.geometry.dispose();actor.material.dispose();};
++ let transferred=false;
++ try{
++  const pos=actor.geometry.getAttribute('position'),normal=actor.geometry.getAttribute('normal'),color=actor.geometry.getAttribute('color');
++  if(made.triangles!==436||actor.geometry.index||pos.count!==packet.authoredVertices||
++     normal.count!==pos.count||color.count!==pos.count)return;
++  const idx=new Uint16Array(31800);
++  for(let i=0,j=0;i<31812;i++)if(!excluded.has(i))idx[j++]=i;
++  const hashes=await Promise.all([idx,pos.array,normal.array,color.array].map(rawHash));
++  if(!live()||hashes[0]!==packet.retainedIndex||hashes[1]!==packet.authoredP||
++    hashes[2]!==packet.authoredN||hashes[3]!==packet.authoredColor)return;
++  const remains=new BufferGeometry();
++  // Independent GPU attribute ownership prevents disposing the unindexed roof copy's lanes.
++  for(const [name,v] of Object.entries(roof.attributes)){
++   if(!(v instanceof BufferAttribute)){remains.dispose();return;}
++   remains.setAttribute(name,new BufferAttribute(v.array.slice(),v.itemSize,v.normalized));
++  }
++  remains.setIndex(new BufferAttribute(idx,1));
++  remains.boundingSphere=roof.boundingSphere?.clone()??null;
++  remains.boundingBox=roof.boundingBox?.clone()??null;
++  actor.matrixAutoUpdate=false;actor.matrix.copy(q.matrix);actor.matrixWorldNeedsUpdate=true;
++  actor.updateWorldMatrix(true,true);actor.visible=false;actor.frustumCulled=false;actor.renderOrder=q.renderOrder;
++  transferred=true;
++  return Object.freeze({actor,remains,release:()=>{release();remains.dispose();}});
++ }finally{
++  if(!transferred)release();
++ }
++}

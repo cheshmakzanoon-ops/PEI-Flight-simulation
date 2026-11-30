@@ -1,0 +1,68 @@
+{
+  "scope": "Real old option draw/exit/return smoke; not a claim that optional stock detail transfer was clean or source-attested in each legacy context.",
+  "options": {
+    "kensington": {
+      "observed": {
+        "view": "1200x760",
+        "broadway": false,
+        "preview": {
+          "stock": 53,
+          "remain": 6,
+          "port": 6,
+          "lot": 0
+        },
+        "exit": {
+          "stock": 53,
+          "remain": 6,
+          "port": 6,
+          "lot": 0
+        },
+        "reentry": {
+          "stock": 66,
+          "remain": 6,
+          "port": 6,
+          "lot": 0
+        },
+        "complete": true
+      },
+      "terminalLogSHA": "3f2589e5417b96f0614a6e4b6d757ff99accf7cd0649b032f76fa307d11ad52a",
+      "requestEvents": []
+    },
+    "broadway": {
+      "observed": {
+        "view": "1200x760",
+        "broadway": true,
+        "preview": {
+          "stock": 24,
+          "remain": 0,
+          "port": 0,
+          "lot": 6
+        },
+        "exit": {
+          "stock": 24,
+          "remain": 0,
+          "port": 0,
+          "lot": 6
+        },
+        "reentry": {
+          "stock": 37,
+          "remain": 0,
+          "port": 0,
+          "lot": 6
+        },
+        "complete": true
+      },
+      "terminalLogSHA": "3382db49bcb62bba27e55bb98f942d3a88bd2c1a72b8029c40a6bdbe0b46b4f0",
+      "requestEvents": [
+        {
+          "path": "world/detail/index.json",
+          "status": "net::ERR_ABORTED"
+        },
+        {
+          "path": "world/woodland/hedgerows-v1/hedge-01.pack",
+          "status": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "exact tested local packaged moving case only; no unchanged-peer, photometric or release extrapolation",
+  "archive": "9ee5c4bb56463ef2dae929d5d9e5f9c875a85b2431c995b90f792d72852e1968",
+  "receipt": "e20a43f0156346a052cddf4c979bf4099eec1282f0307b4f9ab4ade1b0201897",
+  "case": "launcher-original",
+  "viewport": [
+    1280,
+    720,
+    1
+  ],
+  "apertureApproximation": "native camera along/lateral only, no exact sim telemetry",
+  "proofs": {
+    "chase": {
+      "n": 7,
+      "sequence": [
+        22,
+        28
+      ],
+      "displacementM": 25.328293664349047,
+      "alongM": null
+    },
+    "stockSameAperture": {
+      "n": 7,
+      "sequence": [
+        89,
+        101
+      ],
+      "displacementM": 30.253165820117236,
+      "alongM": [
+        210.52587247029834,
+        240.77223782781996
+      ]
+    }
+  }
+}

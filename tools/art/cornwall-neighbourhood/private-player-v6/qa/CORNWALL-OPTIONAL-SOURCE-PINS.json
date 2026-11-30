@@ -1,0 +1,54 @@
+{
+  "scope": "Only these two exact clock-owned optional Cornwall hedgerow chunks and the known detail index; no essential payload, module, malformed range, network or unknown-failure relaxation. Earlier disabled control held before any trusted action or native sample.",
+  "acceptedPredecessorPreviewOrdinaryOnly": "d649d2a7cb2124e40c5174cde8b8864d2c2de85f4907653f06680f54b97a25e2",
+  "assetsClosure": "a91011720deb52df2dc7a9e8c3427146df5d3f47eba2f43e027e772fda00ad48",
+  "qAuthenticRange": "bytes=544167-567821",
+  "qSHA": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2",
+  "hedgeAtlasIndex": "601cb33036c694028dc1c04f0107263108d9d786218f69ace58fdb2798f09f2a",
+  "flightOwnerSource": "2a4f712e633b79f97be359c14b1bca8f1a75da409bab711bd848cf13274eaa86",
+  "detailOwnerSource": "03fa37ad41045e9b8f76d538201fc07b2684d88f4be90e6c7fb6c16dbbe0f035",
+  "packedRangesSource": "b3d43a1b2f993cc520133d8650aa63e97ba3383a737b1adbbb8d2626af02e127",
+  "rows": [
+    {
+      "path": "world/woodland/hedgerows-v1/hedge-04.pack",
+      "requestedRange": "bytes=493149-532821",
+      "HTTP206": "bytes 493149-532821/532822",
+      "tile": "15-16",
+      "expectedStatus": 206,
+      "spanBytes": 39673,
+      "compressedSHA": "e3a38badd43bc257cddf0ffffdb68f27f53ccf1297387145cbe388171c930095",
+      "packSHA": "0f23b4581d0afbf3a3c0481ee17288ef4a7826128c507a965b089dfb0e89ba37",
+      "gzipCRC32": "9f969746",
+      "gzipDecodedBytes": 48798,
+      "count": 8133,
+      "decodedSHA": "f2d13c15fb9dad7aa117d2f88569e2099686dcc51d5865bf84cfd03100d8ae44",
+      "exactDefaultTimeoutMs": 8000,
+      "nearestStartingRankOne": 1,
+      "sourceApproxStartingTileDistanceM": 0.0
+    },
+    {
+      "path": "world/woodland/hedgerows-v1/hedge-05.pack",
+      "requestedRange": "bytes=0-12602",
+      "HTTP206": "bytes 0-12602/530624",
+      "tile": "16-16",
+      "expectedStatus": 206,
+      "spanBytes": 12603,
+      "compressedSHA": "ffcaeec5e09dd4d50dbfde609eb67f8eac5f8710c68a4efc17df4a8f6d0f7e12",
+      "packSHA": "4c15d6517b6f5a6e6abdd247460a0a5b02bc45240337609ff8fc35e149ca8a6e",
+      "gzipCRC32": "a85e6fdc",
+      "gzipDecodedBytes": 14964,
+      "count": 2494,
+      "decodedSHA": "70afd99e994e6aa978399acdc2c5f0ecad274ac733da8d3efe7e4c7a1224c70a",
+      "exactDefaultTimeoutMs": 8000,
+      "nearestStartingRankOne": 2,
+      "sourceApproxStartingTileDistanceM": 767.8603319235025
+    }
+  ],
+  "detailIndex": {
+    "path": "world/detail/index.json",
+    "byteLength": 41987,
+    "expectedStatus": 200,
+    "sha256": "a92bad71e77dfb72cf02c7e4934543a86f9ac528f0cee057ddcdb16c724e1207",
+    "timerMS": 6500
+  }
+}

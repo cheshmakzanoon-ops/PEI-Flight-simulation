@@ -1,0 +1,106 @@
+{
+  "receipt": "9606f9a3ac745a465ae2f86674c20fd93165d764d0f52d1afaf2bbd9308ab611",
+  "scope": "conservative only physical screen support of the original two target faces, between sampled moving frames at role boundary, not a spatial visibility or changing pixel measurement",
+  "roles": [
+    {
+      "phase": "last-before-composed",
+      "seq": 127,
+      "subjectFullClosedGeometricSquares": {
+        "71": {
+          "pixels": 1466,
+          "bounds": [
+            439,
+            246,
+            494,
+            274
+          ]
+        },
+        "85": {
+          "pixels": 1500,
+          "bounds": [
+            710,
+            220,
+            756,
+            255
+          ]
+        }
+      },
+      "oneCameraApproxAlongM": 211.09535951934433
+    },
+    {
+      "phase": "first-composed",
+      "seq": 129,
+      "subjectFullClosedGeometricSquares": {
+        "71": {
+          "pixels": 1526,
+          "bounds": [
+            436,
+            253,
+            492,
+            282
+          ]
+        },
+        "85": {
+          "pixels": 1550,
+          "bounds": [
+            712,
+            227,
+            760,
+            262
+          ]
+        }
+      },
+      "oneCameraApproxAlongM": 216.13438558516447
+    },
+    {
+      "phase": "last-composed",
+      "seq": 156,
+      "subjectFullClosedGeometricSquares": {
+        "71": {
+          "pixels": 2665,
+          "bounds": [
+            372,
+            401,
+            453,
+            437
+          ]
+        },
+        "85": {
+          "pixels": 2729,
+          "bounds": [
+            764,
+            356,
+            832,
+            401
+          ]
+        }
+      },
+      "oneCameraApproxAlongM": 284.45597945490675
+    },
+    {
+      "phase": "first-after-composed",
+      "seq": 158,
+      "subjectFullClosedGeometricSquares": {
+        "71": {
+          "pixels": 2812,
+          "bounds": [
+            365,
+            417,
+            449,
+            454
+          ]
+        },
+        "85": {
+          "pixels": 2870,
+          "bounds": [
+            769,
+            370,
+            840,
+            416
+          ]
+        }
+      },
+      "oneCameraApproxAlongM": 289.49665768735235
+    }
+  ]
+}
