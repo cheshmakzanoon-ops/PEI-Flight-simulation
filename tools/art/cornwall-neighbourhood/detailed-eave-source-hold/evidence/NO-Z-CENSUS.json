@@ -1,0 +1,2285 @@
+{
+  "scope": "PEI 2020 dated exact native class6/2 signed raw XY+provenance source custody. No new height retrieved from any roof.",
+  "prelockSHA256": "0f0053582f6d3917a0c6f75c556afa658e33692c3785487550808c4cb11d3679",
+  "copcTransportSHA256": "abfb1ac9b6abcbeea7da5f291ee50d97464fdb78e5890b03d2fbc10f080bb730",
+  "compiledRowCountBeforeClosedWindow": 31680,
+  "boundedSourceWireBytes": 6026362,
+  "rows": [
+    {
+      "i": 404,
+      "strictCropPointCount": 5330,
+      "decodedBoundingRows": 10237,
+      "pointClassCounts": {
+        "1": 2209,
+        "2": 1938,
+        "6": 1183
+      },
+      "nativeNoZSortedSHA256": "3bcbc0e4fb56dd65d20d4c44ed00df42ec3a63cc6aa9a010efd01b757683b2ab",
+      "roofOnlyDensityPassingEdges": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "roofAndExteriorGroundPassingEdges": [
+        3
+      ],
+      "pairedWholeOriginalPerimeterFraction": 0.5369724735456762,
+      "sideOfPriorModeledRidgeInteriorCapacities": [
+        {
+          "literalClass6IndependentFirstReturnCount": 270,
+          "physical2mBlocks": 19
+        },
+        {
+          "literalClass6IndependentFirstReturnCount": 210,
+          "physical2mBlocks": 16
+        }
+      ],
+      "bothModeledSlopeDomainsSupportRawSamples": true,
+      "numericalSupportProspectTwoSlopesAndAtLeastThreeEdges": true,
+      "preZEavePlanAuthorityAllFourEdgesProspect": false,
+      "fixedExteriorClass2BeforeDTMStencilCount": 620,
+      "fixedExteriorClass2BeforeDTMStencil2mBlocks": 73,
+      "uniqueSignedDeduplicatedInteriorC6GPSPulses": 579,
+      "pointSourceIDsFromStrictInterior": [
+        26975
+      ],
+      "rawPerEdge": [
+        {
+          "edge": 0,
+          "lengthM": 14.733482862795537,
+          "fixedBinCount": 14,
+          "roofDensityBins": 13,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 8,
+          "possiblePairedLengthM": 8.019133064454593,
+          "pairedDensityFraction": 0.5714285714285714,
+          "authorMoatSafePairedBins": 4,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 9,
+          "withinClosedBandsRawInwardClass6Count": 78,
+          "inwardClass6CountsBySignedModelSlope": [
+            0,
+            78
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 23,
+          "withinOutwardClass6DiagnosticBandCount": 42,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3523916330568242
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3523916330568242,
+                2.3547832661136483
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.3547832661136483,
+                3.3571748991704724
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.3571748991704724,
+                4.359566532227296
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                1
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.359566532227296,
+                5.36195816528412
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.36195816528412,
+                6.364349798340944
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                2
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.364349798340944,
+                7.366741431397768
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.366741431397768,
+                8.369133064454592
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 7,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.369133064454592,
+                9.371524697511417
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 6,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.371524697511417,
+                10.37391633056824
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 8,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                6,
+                2
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.37391633056824,
+                11.376307963625065
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 8,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.376307963625065,
+                12.378699596681889
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.378699596681889,
+                13.381091229738713
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.381091229738713,
+                14.383482862795537
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 2,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 1,
+          "lengthM": 9.141037232542518,
+          "fixedBinCount": 8,
+          "roofDensityBins": 8,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 3,
+          "possiblePairedLengthM": 3.165388962203444,
+          "pairedDensityFraction": 0.375,
+          "authorMoatSafePairedBins": 0,
+          "heldPairedBins": 2,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 1,
+          "withinClosedBandsRawInwardClass6Count": 41,
+          "inwardClass6CountsBySignedModelSlope": [
+            25,
+            16
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 10,
+          "withinOutwardClass6DiagnosticBandCount": 12,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.4051296540678146
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 3,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                1
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.4051296540678146,
+                2.4602593081356297
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 8,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.4602593081356297,
+                3.515388962203444
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.515388962203444,
+                4.570518616271259
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.570518616271259,
+                5.625648270339074
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.625648270339074,
+                6.680777924406888
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.680777924406888,
+                7.735907578474703
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.735907578474703,
+                8.791037232542518
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 3,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 2,
+          "lengthM": 14.733480473260768,
+          "fixedBinCount": 14,
+          "roofDensityBins": 14,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 6,
+          "possiblePairedLengthM": 6.014348774254616,
+          "pairedDensityFraction": 0.42857142857142855,
+          "authorMoatSafePairedBins": 2,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 4,
+          "withinClosedBandsRawInwardClass6Count": 74,
+          "inwardClass6CountsBySignedModelSlope": [
+            74,
+            0
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 26,
+          "withinOutwardClass6DiagnosticBandCount": 22,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3523914623757691
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3523914623757691,
+                2.3547829247515386
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.3547829247515386,
+                3.357174387127308
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.357174387127308,
+                4.359565849503077
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.359565849503077,
+                5.361957311878846
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.361957311878846,
+                6.364348774254616
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                3
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.364348774254616,
+                7.366740236630385
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.366740236630385,
+                8.369131699006154
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.369131699006154,
+                9.371523161381923
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                1
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.371523161381923,
+                10.373914623757692
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.373914623757692,
+                11.37630608613346
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.37630608613346,
+                12.378697548509232
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.378697548509232,
+                13.381089010885
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.381089010885,
+                14.383480473260768
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 3,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 3,
+          "lengthM": 9.141060782005717,
+          "fixedBinCount": 8,
+          "roofDensityBins": 8,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 8,
+          "possiblePairedLengthM": 8.441060782005717,
+          "pairedDensityFraction": 1.0,
+          "authorMoatSafePairedBins": 5,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 3,
+          "withinClosedBandsRawInwardClass6Count": 47,
+          "inwardClass6CountsBySignedModelSlope": [
+            22,
+            24
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 35,
+          "withinOutwardClass6DiagnosticBandCount": 16,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.4051325977507148
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.4051325977507148,
+                2.4602651955014294
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.4602651955014294,
+                3.515397793252144
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.515397793252144,
+                4.570530391002858
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                3
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.570530391002858,
+                5.625662988753573
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 10,
+              "outwardClass2Pulses": 7,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.625662988753573,
+                6.680795586504288
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 5,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                5
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.680795586504288,
+                7.735928184255002
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                3
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.735928184255002,
+                8.791060782005717
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        }
+      ],
+      "noRoofZRead": true
+    },
+    {
+      "i": 537,
+      "strictCropPointCount": 5935,
+      "decodedBoundingRows": 11364,
+      "pointClassCounts": {
+        "1": 2535,
+        "2": 2007,
+        "6": 1393
+      },
+      "nativeNoZSortedSHA256": "ecaec68e0d04e0268b1dcc821a6cb87afb09a332f016db60d197d77d69e24ea7",
+      "roofOnlyDensityPassingEdges": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "roofAndExteriorGroundPassingEdges": [
+        1,
+        3
+      ],
+      "pairedWholeOriginalPerimeterFraction": 0.654945732923949,
+      "sideOfPriorModeledRidgeInteriorCapacities": [
+        {
+          "literalClass6IndependentFirstReturnCount": 280,
+          "physical2mBlocks": 20
+        },
+        {
+          "literalClass6IndependentFirstReturnCount": 288,
+          "physical2mBlocks": 20
+        }
+      ],
+      "bothModeledSlopeDomainsSupportRawSamples": true,
+      "numericalSupportProspectTwoSlopesAndAtLeastThreeEdges": true,
+      "preZEavePlanAuthorityAllFourEdgesProspect": false,
+      "fixedExteriorClass2BeforeDTMStencilCount": 489,
+      "fixedExteriorClass2BeforeDTMStencil2mBlocks": 60,
+      "uniqueSignedDeduplicatedInteriorC6GPSPulses": 669,
+      "pointSourceIDsFromStrictInterior": [
+        26975
+      ],
+      "rawPerEdge": [
+        {
+          "edge": 0,
+          "lengthM": 15.372127563162703,
+          "fixedBinCount": 14,
+          "roofDensityBins": 14,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 10,
+          "possiblePairedLengthM": 10.480091116544788,
+          "pairedDensityFraction": 0.7142857142857143,
+          "authorMoatSafePairedBins": 4,
+          "heldPairedBins": 4,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 3,
+          "withinClosedBandsRawInwardClass6Count": 80,
+          "inwardClass6CountsBySignedModelSlope": [
+            0,
+            80
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 48,
+          "withinOutwardClass6DiagnosticBandCount": 15,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3980091116544786
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3980091116544786,
+                2.4460182233089576
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.4460182233089576,
+                3.494027334963436
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.494027334963436,
+                4.542036446617915
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                2
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.542036446617915,
+                5.590045558272394
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.590045558272394,
+                6.638054669926872
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.638054669926872,
+                7.686063781581351
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.686063781581351,
+                8.73407289323583
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.73407289323583,
+                9.782082004890308
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.782082004890308,
+                10.830091116544788
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                0
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.830091116544788,
+                11.878100228199266
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 9,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.878100228199266,
+                12.926109339853744
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                4
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.926109339853744,
+                13.974118451508224
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.974118451508224,
+                15.022127563162703
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 7,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 1,
+          "lengthM": 9.891819496972822,
+          "fixedBinCount": 9,
+          "roofDensityBins": 9,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 8,
+          "possiblePairedLengthM": 8.170506219531397,
+          "pairedDensityFraction": 0.8888888888888888,
+          "authorMoatSafePairedBins": 4,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 1,
+          "withinClosedBandsRawInwardClass6Count": 47,
+          "inwardClass6CountsBySignedModelSlope": [
+            19,
+            28
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 31,
+          "withinOutwardClass6DiagnosticBandCount": 8,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3713132774414247
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                1
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3713132774414247,
+                2.3926265548828494
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.3926265548828494,
+                3.413939832324274
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                4
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.413939832324274,
+                4.435253109765698
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                3
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.435253109765698,
+                5.456566387207123
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.456566387207123,
+                6.4778796646485475
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                3
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.4778796646485475,
+                7.499192942089972
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                5
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.499192942089972,
+                8.520506219531397
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.520506219531397,
+                9.541819496972822
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "edge": 2,
+          "lengthM": 15.333804582231956,
+          "fixedBinCount": 14,
+          "roofDensityBins": 14,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 6,
+          "possiblePairedLengthM": 6.271630535242267,
+          "pairedDensityFraction": 0.42857142857142855,
+          "authorMoatSafePairedBins": 0,
+          "heldPairedBins": 2,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 5,
+          "withinClosedBandsRawInwardClass6Count": 78,
+          "inwardClass6CountsBySignedModelSlope": [
+            78,
+            0
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 17,
+          "withinOutwardClass6DiagnosticBandCount": 26,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3952717558737113
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                0
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3952717558737113,
+                2.4405435117474226
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.4405435117474226,
+                3.485815267621134
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                0
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.485815267621134,
+                4.531087023494845
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                0
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.531087023494845,
+                5.576358779368556
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.576358779368556,
+                6.621630535242267
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.621630535242267,
+                7.666902291115978
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.666902291115978,
+                8.71217404698969
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.71217404698969,
+                9.757445802863401
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                1
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.757445802863401,
+                10.802717558737113
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.802717558737113,
+                11.847989314610823
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.847989314610823,
+                12.893261070484535
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.893261070484535,
+                13.938532826358246
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.938532826358246,
+                14.983804582231956
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 3,
+          "lengthM": 9.785789825463791,
+          "fixedBinCount": 9,
+          "roofDensityBins": 9,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 8,
+          "possiblePairedLengthM": 8.07625762263448,
+          "pairedDensityFraction": 0.8888888888888888,
+          "authorMoatSafePairedBins": 3,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 2,
+          "withinClosedBandsRawInwardClass6Count": 48,
+          "inwardClass6CountsBySignedModelSlope": [
+            24,
+            23
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 20,
+          "withinOutwardClass6DiagnosticBandCount": 15,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.35953220282931
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.35953220282931,
+                2.3690644056586203
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.3690644056586203,
+                3.3785966084879306
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.3785966084879306,
+                4.38812881131724
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.38812881131724,
+                5.39766101414655
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.39766101414655,
+                6.407193216975861
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.407193216975861,
+                7.416725419805171
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                2
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.416725419805171,
+                8.42625762263448
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.42625762263448,
+                9.435789825463791
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "noRoofZRead": true
+    },
+    {
+      "i": 554,
+      "strictCropPointCount": 5390,
+      "decodedBoundingRows": 10079,
+      "pointClassCounts": {
+        "1": 2037,
+        "2": 2252,
+        "6": 1101
+      },
+      "nativeNoZSortedSHA256": "39f5688231b618636b1fabc4dd5b040f532f03af9400b84786e7fcc4237f6ecb",
+      "roofOnlyDensityPassingEdges": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "roofAndExteriorGroundPassingEdges": [
+        0,
+        1,
+        3
+      ],
+      "pairedWholeOriginalPerimeterFraction": 0.7506862698293308,
+      "sideOfPriorModeledRidgeInteriorCapacities": [
+        {
+          "literalClass6IndependentFirstReturnCount": 238,
+          "physical2mBlocks": 20
+        },
+        {
+          "literalClass6IndependentFirstReturnCount": 245,
+          "physical2mBlocks": 18
+        }
+      ],
+      "bothModeledSlopeDomainsSupportRawSamples": true,
+      "numericalSupportProspectTwoSlopesAndAtLeastThreeEdges": true,
+      "preZEavePlanAuthorityAllFourEdgesProspect": false,
+      "fixedExteriorClass2BeforeDTMStencilCount": 667,
+      "fixedExteriorClass2BeforeDTMStencil2mBlocks": 74,
+      "uniqueSignedDeduplicatedInteriorC6GPSPulses": 580,
+      "pointSourceIDsFromStrictInterior": [
+        26975
+      ],
+      "rawPerEdge": [
+        {
+          "edge": 0,
+          "lengthM": 14.954341354580109,
+          "fixedBinCount": 14,
+          "roofDensityBins": 14,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 14,
+          "possiblePairedLengthM": 14.25434135458011,
+          "pairedDensityFraction": 1.0,
+          "authorMoatSafePairedBins": 5,
+          "heldPairedBins": 5,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 1,
+          "withinClosedBandsRawInwardClass6Count": 71,
+          "inwardClass6CountsBySignedModelSlope": [
+            0,
+            71
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 58,
+          "withinOutwardClass6DiagnosticBandCount": 18,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3681672396128648
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3681672396128648,
+                2.38633447922573
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.38633447922573,
+                3.404501718838595
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.404501718838595,
+                4.422668958451459
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                3
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.422668958451459,
+                5.440836198064324
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.440836198064324,
+                6.45900343767719
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                2
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.45900343767719,
+                7.477170677290054
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.477170677290054,
+                8.495337916902919
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.495337916902919,
+                9.513505156515784
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                4
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.513505156515784,
+                10.531672396128648
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.531672396128648,
+                11.549839635741513
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 3,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.549839635741513,
+                12.56800687535438
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                3
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.56800687535438,
+                13.586174114967244
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 6,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                4
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.586174114967244,
+                14.604341354580109
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 1,
+          "lengthM": 9.232776704772276,
+          "fixedBinCount": 8,
+          "roofDensityBins": 8,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 7,
+          "possiblePairedLengthM": 7.466179616675742,
+          "pairedDensityFraction": 0.875,
+          "authorMoatSafePairedBins": 4,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 1,
+          "withinClosedBandsRawInwardClass6Count": 45,
+          "inwardClass6CountsBySignedModelSlope": [
+            22,
+            23
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 30,
+          "withinOutwardClass6DiagnosticBandCount": 10,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.4165970880965344
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                3
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.4165970880965344,
+                2.483194176193069
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 4,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.483194176193069,
+                3.549791264289604
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                3
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.549791264289604,
+                4.616388352386138
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                3
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.616388352386138,
+                5.682985440482672
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.682985440482672,
+                6.749582528579207
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 8,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                6,
+                2
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.749582528579207,
+                7.816179616675742
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                1
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.816179616675742,
+                8.882776704772276
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 2,
+          "lengthM": 14.954339491103347,
+          "fixedBinCount": 14,
+          "roofDensityBins": 13,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 7,
+          "possiblePairedLengthM": 7.127169745551674,
+          "pairedDensityFraction": 0.5,
+          "authorMoatSafePairedBins": 2,
+          "heldPairedBins": 4,
+          "pairedSampleEdgePass": false,
+          "outwardClass6BinsAtSame3PulseThreshold": 5,
+          "withinClosedBandsRawInwardClass6Count": 68,
+          "inwardClass6CountsBySignedModelSlope": [
+            68,
+            0
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 22,
+          "withinOutwardClass6DiagnosticBandCount": 29,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.3681671065073822
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.3681671065073822,
+                2.3863342130147642
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.3863342130147642,
+                3.4045013195221463
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                0
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.4045013195221463,
+                4.422668426029528
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.422668426029528,
+                5.44083553253691
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.44083553253691,
+                6.459002639044292
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.459002639044292,
+                7.477169745551674
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 1,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.477169745551674,
+                8.495336852059056
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 1,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 8,
+              "stationM": [
+                8.495336852059056,
+                9.513503958566439
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 3,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                2,
+                0
+              ]
+            },
+            {
+              "bin": 9,
+              "stationM": [
+                9.513503958566439,
+                10.531671065073821
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 2,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 0,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                1,
+                0
+              ]
+            },
+            {
+              "bin": 10,
+              "stationM": [
+                10.531671065073821,
+                11.549838171581202
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 11,
+              "stationM": [
+                11.549838171581202,
+                12.568005278088584
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                0
+              ]
+            },
+            {
+              "bin": 12,
+              "stationM": [
+                12.568005278088584,
+                13.586172384595967
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 6,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                0
+              ]
+            },
+            {
+              "bin": 13,
+              "stationM": [
+                13.586172384595967,
+                14.604339491103348
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        },
+        {
+          "edge": 3,
+          "lengthM": 9.232801926636958,
+          "fixedBinCount": 8,
+          "roofDensityBins": 8,
+          "roofOnlyCapacityOnEdge": true,
+          "pairedDensityBins": 7,
+          "possiblePairedLengthM": 7.466201685807339,
+          "pairedDensityFraction": 0.875,
+          "authorMoatSafePairedBins": 3,
+          "heldPairedBins": 3,
+          "pairedSampleEdgePass": true,
+          "outwardClass6BinsAtSame3PulseThreshold": 5,
+          "withinClosedBandsRawInwardClass6Count": 44,
+          "inwardClass6CountsBySignedModelSlope": [
+            23,
+            20
+          ],
+          "withinClosedBandsRawOutwardClass2Count": 19,
+          "withinOutwardClass6DiagnosticBandCount": 24,
+          "allFixedBins": [
+            {
+              "bin": 0,
+              "stationM": [
+                0.35,
+                1.4166002408296197
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                3,
+                2
+              ]
+            },
+            {
+              "bin": 1,
+              "stationM": [
+                1.4166002408296197,
+                2.4832004816592397
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 2,
+              "stationM": [
+                2.4832004816592397,
+                3.5498007224888597
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 0,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                0
+              ]
+            },
+            {
+              "bin": 3,
+              "stationM": [
+                3.5498007224888597,
+                4.616400963318479
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 7,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 5,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                5,
+                2
+              ]
+            },
+            {
+              "bin": 4,
+              "stationM": [
+                4.616400963318479,
+                5.683001204148098
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 5,
+              "outwardClass6Pulses": 2,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            },
+            {
+              "bin": 5,
+              "stationM": [
+                5.683001204148098,
+                6.749601444977719
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 8,
+              "outwardClass2Pulses": 3,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                6,
+                3
+              ]
+            },
+            {
+              "bin": 6,
+              "stationM": [
+                6.749601444977719,
+                7.816201685807338
+              ],
+              "phase": "author",
+              "inwardClass6Pulses": 5,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 4,
+              "moatSafeInwardClass6AndOutwardClass2Counts": [
+                4,
+                1
+              ]
+            },
+            {
+              "bin": 7,
+              "stationM": [
+                7.816201685807338,
+                8.882801926636958
+              ],
+              "phase": "hold",
+              "inwardClass6Pulses": 4,
+              "outwardClass2Pulses": 2,
+              "outwardClass6Pulses": 3,
+              "moatSafeInwardClass6AndOutwardClass2Counts": null
+            }
+          ]
+        }
+      ],
+      "noRoofZRead": true
+    }
+  ],
+  "duplicateFirstPulsePolicy": "Both exact duplicate tuple and coincident point_source_id/gps_time two-or-more first records vetoed.",
+  "notAChronologicallyIndependentSurvey": true
+}

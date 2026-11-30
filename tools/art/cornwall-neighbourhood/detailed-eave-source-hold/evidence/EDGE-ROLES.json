@@ -1,0 +1,180 @@
+{
+  "scope": "Anatomical labels from archived modeled ridge, NOT measured roof plane/edge. All source results unchanged.",
+  "fixedNoZCensusSHA256": "787e0c9f274d68b3324c6859962f180da92c2271ab04b74f44d79ab80551a66c",
+  "rows": [
+    {
+      "i": 404,
+      "edgeRows": [
+        {
+          "edge": 0,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 13,
+          "pairedBins": 8,
+          "fixedBins": 14,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            4.6672614821538785,
+            3.635795546927394
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 42
+        },
+        {
+          "edge": 1,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 8,
+          "pairedBins": 3,
+          "fixedBins": 8,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            3.635795546927394,
+            -5.480592473237136
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 12
+        },
+        {
+          "edge": 2,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 14,
+          "pairedBins": 6,
+          "fixedBins": 14,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            -5.480592473237136,
+            -4.4491502051935266
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 22
+        },
+        {
+          "edge": 3,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 8,
+          "pairedBins": 8,
+          "fixedBins": 8,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            -4.4491502051935266,
+            4.6672614821538785
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 16
+        }
+      ],
+      "passesBothLongerModeledEaveEdges": false
+    },
+    {
+      "i": 537,
+      "edgeRows": [
+        {
+          "edge": 0,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 14,
+          "pairedBins": 10,
+          "fixedBins": 14,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            4.295061192007369,
+            5.468752160280117
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 15
+        },
+        {
+          "edge": 1,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 9,
+          "pairedBins": 8,
+          "fixedBins": 9,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            5.468752160280117,
+            -4.40335950701204
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 8
+        },
+        {
+          "edge": 2,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 14,
+          "pairedBins": 6,
+          "fixedBins": 14,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            -4.40335950701204,
+            -5.468809102635733
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 26
+        },
+        {
+          "edge": 3,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 9,
+          "pairedBins": 8,
+          "fixedBins": 9,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            -5.468809102635733,
+            4.295061192007369
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 15
+        }
+      ],
+      "passesBothLongerModeledEaveEdges": false
+    },
+    {
+      "i": 554,
+      "edgeRows": [
+        {
+          "edge": 0,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 14,
+          "pairedBins": 14,
+          "fixedBins": 14,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            4.616384336894476,
+            4.616354953975232
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 18
+        },
+        {
+          "edge": 1,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 8,
+          "pairedBins": 7,
+          "fixedBins": 8,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            4.616354953975232,
+            -4.616364842518269
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 10
+        },
+        {
+          "edge": 2,
+          "roleInEarlierPurelyModeledGable": "long modeled eave edge",
+          "inwardDensityBins": 13,
+          "pairedBins": 7,
+          "fixedBins": 14,
+          "pairedSamplingPass": false,
+          "pairOfMathematicalSideDistancesM": [
+            -4.616364842518269,
+            -4.616360688161646
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 29
+        },
+        {
+          "edge": 3,
+          "roleInEarlierPurelyModeledGable": "gable-end outline (shares both modeled roof sides)",
+          "inwardDensityBins": 8,
+          "pairedBins": 7,
+          "fixedBins": 8,
+          "pairedSamplingPass": true,
+          "pairOfMathematicalSideDistancesM": [
+            -4.616360688161646,
+            4.616384336894476
+          ],
+          "outwardUnflaggedClass6PulsesInFixedBand": 24
+        }
+      ],
+      "passesBothLongerModeledEaveEdges": false
+    }
+  ]
+}

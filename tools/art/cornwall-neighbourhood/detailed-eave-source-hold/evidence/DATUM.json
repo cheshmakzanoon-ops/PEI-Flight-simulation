@@ -1,0 +1,47 @@
+{
+  "scope": "Same-vintage 2020 CGVD2013 numeric tie, exact unchanged classified open ground returns vs dated DTM. No point elevations from class6 or other classes opened, fitting shift, simulator ground comparison, roof validation or mount.",
+  "prelockSHA256": "0f0053582f6d3917a0c6f75c556afa658e33692c3785487550808c4cb11d3679",
+  "noZCensusSHA256": "787e0c9f274d68b3324c6859962f180da92c2271ab04b74f44d79ab80551a66c",
+  "dtmReceiptSHA256": "20ca08c4b43ecc22038a683382338802a8ec3131a3d653e5af2c76e93498d4f0",
+  "rows": [
+    {
+      "i": 404,
+      "selectedClass2BeforeStability": 620,
+      "validStableClass2NumericalMatches": 563,
+      "blockCount": 73,
+      "medianSignedRawMinusDtmM": -0.001417621645440903,
+      "P90AbsRawMinusDtmM": 0.025180634575255573,
+      "P90AbsOfBlockMedianM": 0.024454465168921042,
+      "class2NativeSampleZTypedSHA256": "8531b1f66d53ea5cc7f3583649efaaa980ddd8ba577a96921d4fee3efa2663ac",
+      "localDatumTiePass": true,
+      "perimeterProspectAfterGroundTie": false
+    },
+    {
+      "i": 537,
+      "selectedClass2BeforeStability": 489,
+      "validStableClass2NumericalMatches": 468,
+      "blockCount": 58,
+      "medianSignedRawMinusDtmM": -0.008168556246872072,
+      "P90AbsRawMinusDtmM": 0.03601996044664375,
+      "P90AbsOfBlockMedianM": 0.03063381555586791,
+      "class2NativeSampleZTypedSHA256": "50b8a9ac3d90316b1360cb9a6b702ef8104498b742fa77029be4e1797a1ec650",
+      "localDatumTiePass": true,
+      "perimeterProspectAfterGroundTie": false
+    },
+    {
+      "i": 554,
+      "selectedClass2BeforeStability": 667,
+      "validStableClass2NumericalMatches": 667,
+      "blockCount": 74,
+      "medianSignedRawMinusDtmM": 0.003724907065922878,
+      "P90AbsRawMinusDtmM": 0.018349935465799657,
+      "P90AbsOfBlockMedianM": 0.013610149343585043,
+      "class2NativeSampleZTypedSHA256": "2585fd1746d03ce3df037963d6638cf575dfae24bb7775844831920fcb1d5f45",
+      "localDatumTiePass": true,
+      "perimeterProspectAfterGroundTie": false
+    }
+  ],
+  "fittedYOffsetM": 0,
+  "absoluteRawRoofYAuthorityFromThisFile": false,
+  "openedAnyRoofHeight": false
+}

@@ -1,0 +1,52 @@
+{
+  "registrySHA256": "2bbff163e954debcbc42800203b2aa77bc93a7fac1f2f1df83493bca28f19876",
+  "intervalWGS84": [
+    -63.21710050018308,
+    46.23730858244611,
+    -63.213713286104465,
+    46.23870322583407
+  ],
+  "matches": [
+    {
+      "fid": 407653,
+      "attributes": {
+        "Provider": "PEI",
+        "Project": "Prince_Edward_Island_2020",
+        "Tile_name": "pei_2020_383000_687000",
+        "URL": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_383000_687000.copc.laz"
+      },
+      "fullyContainsExactRoleCrops": [
+        404,
+        537,
+        554
+      ],
+      "tileBoundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.220349074035646,
+              46.242219747450804
+            ],
+            [
+              -63.20745982312104,
+              46.24224259935096
+            ],
+            [
+              -63.20742559250849,
+              46.233248784121045
+            ],
+            [
+              -63.22038734631828,
+              46.233223913014804
+            ],
+            [
+              -63.220349074035646,
+              46.242219747450804
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

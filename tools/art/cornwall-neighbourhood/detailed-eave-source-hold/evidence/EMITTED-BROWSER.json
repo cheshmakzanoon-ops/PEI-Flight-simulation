@@ -1,0 +1,500 @@
+{
+  "scope": "Separate detached CPU exact selected three modeled joins, actual current stock and untouched unrelated six lanes bit-for-bit, no product mount.",
+  "atlas": {
+    "all": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "index": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "wire": {
+      "id": "q031111",
+      "offset": 544167,
+      "bounds": [
+        -63.224813,
+        46.229933,
+        -63.199872,
+        46.24779
+      ],
+      "count": 577,
+      "bytes": 23655,
+      "sha256": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+    }
+  },
+  "CPUAndNativeAnchors": {
+    "cpuM": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -947.4423062889115,
+      0,
+      29028.43866986403,
+      1
+    ],
+    "earlierActualChromiumModel": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -947.4423062889116,
+      0,
+      29028.43866986403,
+      1
+    ],
+    "sameNativeFloat32Both": true
+  },
+  "exactProfile": {
+    "word": 76762.59317717305,
+    "actualEmittedModel": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -947.4423062889116,
+      0,
+      29028.43866986403,
+      1
+    ],
+    "allEarlierNativeLaneDigestsEqual": true
+  },
+  "apertureOriginalNearStockSourceP": "ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69",
+  "earlierNativeUVWordEquality": true,
+  "previousAuthoredPlanesSHA256": "029b04d54e5bfd56e921611100f83c0f18d83e5904d677e63f16ea1b98e2db6b",
+  "correctedHistoricalFootGeometrySHA256": "7b890503bf5bbfca86741f5eaefbb87bcd6ebf39072a62fac57fe7e0a0f8e0c4",
+  "oldVertexCount": 31812,
+  "newVertexCount": 31848,
+  "affectedRoles": [
+    {
+      "i": 404,
+      "continuity": {
+        "maxNewFootYInterpolationM": 5.381306073110048e-7,
+        "maxNearestOriginalRimPlanM": 0.0000012480592694259916
+      },
+      "old": {
+        "row": [
+          24042,
+          24084
+        ],
+        "wallQuads": [
+          24042,
+          24066
+        ],
+        "gableTriangleWalls": [
+          24078,
+          24084
+        ],
+        "cap": [
+          24066,
+          24078
+        ],
+        "lowerToeVertexIndices": [
+          24042,
+          24045,
+          24047,
+          24048,
+          24051,
+          24053,
+          24054,
+          24057,
+          24059,
+          24060,
+          24063,
+          24065
+        ],
+        "allSixOwnSHA256": {
+          "color": "414bebe3944923148a06f776ecfdc273275fa0c96fcf5c042082f5accd97cf25",
+          "facadeStyle": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "normal": "aa989c3f24a158c85c25a05a137d33d657d14eccc8dcf7f4a71b97e8704e3840",
+          "position": "f1b6c2dab63841b4f08a0fe00f3dedffc9de887ec1a2e21926a59be61c78bdd2",
+          "topFlag": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "uv": "53fc111c6e44685b21a847d84d4b22b6228e6e34628894db53a01e40072c4dc7"
+        }
+      },
+      "candidate": {
+        "row": [
+          24042,
+          24096
+        ],
+        "wallQuads": [
+          24042,
+          24078
+        ],
+        "gableTriangleWalls": null,
+        "cap": [
+          24078,
+          24096
+        ],
+        "lowerToeAndInterpolatedSplitVertexIndices": [
+          24042,
+          24045,
+          24047,
+          24048,
+          24051,
+          24053,
+          24054,
+          24057,
+          24059,
+          24060,
+          24063,
+          24065,
+          24066,
+          24069,
+          24071,
+          24072,
+          24075,
+          24077
+        ],
+        "allSixOwnSHA256": {
+          "color": "135ac9f2015c6c6b4e55b025f670f272cd935afe1dc7a87cd96e30caee14fd0c",
+          "facadeStyle": "ea659cdc838619b3767c057fdf8e6d99fde2680c5d8517eb06761c0878d40c40",
+          "normal": "0d15b9fd07b5161c5e3fe101b534b0238ca381d91d773996c3f02cc5e6ef8e78",
+          "position": "4aad691121428dc1daf44d2c85d479dc561266ece39fd5415768ee77e4cdc183",
+          "topFlag": "002565924f95e8ff070857d2925198361ef7deba3e3f6b74d1117196e10bcf04",
+          "uv": "b64326107b9acb4faeca989979cc2f78ae8c0af7eb59ad46aaa8816eb5f0dc8a"
+        }
+      }
+    },
+    {
+      "i": 537,
+      "continuity": {
+        "maxNewFootYInterpolationM": 6.423436326521981e-7,
+        "maxNearestOriginalRimPlanM": 0.000002112913117402883
+      },
+      "old": {
+        "row": [
+          29892,
+          29934
+        ],
+        "wallQuads": [
+          29892,
+          29916
+        ],
+        "gableTriangleWalls": [
+          29928,
+          29934
+        ],
+        "cap": [
+          29916,
+          29928
+        ],
+        "lowerToeVertexIndices": [
+          29892,
+          29895,
+          29897,
+          29898,
+          29901,
+          29903,
+          29904,
+          29907,
+          29909,
+          29910,
+          29913,
+          29915
+        ],
+        "allSixOwnSHA256": {
+          "color": "e1b88427d0d52fc3d78f2a435f69edf441a32e6bc81375829ec41f3ced058212",
+          "facadeStyle": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "normal": "632c33b9b3eb1da3a4c15be7741ffca19f7c2c2dfd2a4bce783d19f069cedc59",
+          "position": "fb164104138a4050a84aef396d878532dc2f21f5c7a4a16742244b60b6f634e8",
+          "topFlag": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "uv": "011f184682a38bb73576f2404fa61882f084c258a82fc91cd4b7f66a19468028"
+        }
+      },
+      "candidate": {
+        "row": [
+          29904,
+          29958
+        ],
+        "wallQuads": [
+          29904,
+          29940
+        ],
+        "gableTriangleWalls": null,
+        "cap": [
+          29940,
+          29958
+        ],
+        "lowerToeAndInterpolatedSplitVertexIndices": [
+          29904,
+          29907,
+          29909,
+          29910,
+          29913,
+          29915,
+          29916,
+          29919,
+          29921,
+          29922,
+          29925,
+          29927,
+          29928,
+          29931,
+          29933,
+          29934,
+          29937,
+          29939
+        ],
+        "allSixOwnSHA256": {
+          "color": "ca3d65f649574c67f262a9ae950e1fb5c3fce2ee350bdb77ab78ab97a325a046",
+          "facadeStyle": "ea659cdc838619b3767c057fdf8e6d99fde2680c5d8517eb06761c0878d40c40",
+          "normal": "410dc17f5e0dc68df7c35664bcd2c7c9b85d71b27cc0b6f81e5f4f29fce856f2",
+          "position": "68fb229b6546297590abcf8775ba72df55cb5563063b00ce5630ed64d410f490",
+          "topFlag": "002565924f95e8ff070857d2925198361ef7deba3e3f6b74d1117196e10bcf04",
+          "uv": "778338ce5f6682820277872f33f7996c0761a9ba54fe3cf27714ad0e74774d89"
+        }
+      }
+    },
+    {
+      "i": 554,
+      "continuity": {
+        "maxNewFootYInterpolationM": 9.952204067520398e-7,
+        "maxNearestOriginalRimPlanM": 0.000007347859439742247
+      },
+      "old": {
+        "row": [
+          30606,
+          30648
+        ],
+        "wallQuads": [
+          30606,
+          30630
+        ],
+        "gableTriangleWalls": [
+          30642,
+          30648
+        ],
+        "cap": [
+          30630,
+          30642
+        ],
+        "lowerToeVertexIndices": [
+          30606,
+          30609,
+          30611,
+          30612,
+          30615,
+          30617,
+          30618,
+          30621,
+          30623,
+          30624,
+          30627,
+          30629
+        ],
+        "allSixOwnSHA256": {
+          "color": "eb96316dce3161aff54c8f611fa0f6db4f6a1316aad4b5e36c3dcc60bfff1e43",
+          "facadeStyle": "094c4931fdb2f2af417c9e0322a9716006e8211fe9017f671ac6e3251300acca",
+          "normal": "2c3ea492d6be4fcd759c05b039036db79993d1823bd8247d55ffc54c6e453efc",
+          "position": "a39fef1a11753d051c15f5585d63d132faafb4b926c59cbcedaf20947855888f",
+          "topFlag": "e9cae5532e617adec5997f6fb41f73479679b1d5c37339c14a959671274dd9c6",
+          "uv": "9a6f67622c8002139bf048b46eb0842a73f67a5b16e8dd8e232c916ebd033bf5"
+        }
+      },
+      "candidate": {
+        "row": [
+          30630,
+          30684
+        ],
+        "wallQuads": [
+          30630,
+          30666
+        ],
+        "gableTriangleWalls": null,
+        "cap": [
+          30666,
+          30684
+        ],
+        "lowerToeAndInterpolatedSplitVertexIndices": [
+          30630,
+          30633,
+          30635,
+          30636,
+          30639,
+          30641,
+          30642,
+          30645,
+          30647,
+          30648,
+          30651,
+          30653,
+          30654,
+          30657,
+          30659,
+          30660,
+          30663,
+          30665
+        ],
+        "allSixOwnSHA256": {
+          "color": "f950208ec1cac1500343a514133ba28d20afbaddb78b853c334e48445af37772",
+          "facadeStyle": "ea659cdc838619b3767c057fdf8e6d99fde2680c5d8517eb06761c0878d40c40",
+          "normal": "e9234576bbbc6d9c20730be14edcf4cca3fb2484ac404c688a176f8f8df64981",
+          "position": "2353210be42b02b2bad81ca91a19938ffcb3502e63f27a48d2fb0458d7f25b3b",
+          "topFlag": "002565924f95e8ff070857d2925198361ef7deba3e3f6b74d1117196e10bcf04",
+          "uv": "500d58357ba443e08336679dbb1c62e03e805f02bb5a839a91a25c081c061c2a"
+        }
+      }
+    }
+  ],
+  "allOtherOriginalRows": 574,
+  "vertexSpansUseNonIndexedAndHalfOpenThusDivideByThree": true,
+  "emitterNotes": "r187 original neutral-roof branch with exact new row fallback only, and original straight foot interpolation on newly split forehead. Differs from program mount: no GL, source strict browser live buffers/source/lease still needed.",
+  "lanes": {
+    "old": {
+      "color": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 381744,
+        "rawSHA256": "acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01",
+        "file": "old-color.bin.gz",
+        "packedSHA256": "bc1f40da82123e1c7fcf0def943825e10149c96a2146a2d75cd7eca09c442d76"
+      },
+      "facadeStyle": {
+        "size": 1,
+        "type": "Uint8Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 31812,
+        "rawSHA256": "8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391",
+        "file": "old-facadeStyle.bin.gz",
+        "packedSHA256": "382f2f60684755d043f0cc1275a78771de586a72e30ea16504d92e763d249c41"
+      },
+      "normal": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 1,
+        "bytes": 381744,
+        "rawSHA256": "2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223",
+        "file": "old-normal.bin.gz",
+        "packedSHA256": "e99b9fa01b88d291cdf6089971cfc39fe6c51afda7fc1d0cfbfd43fc1efe1115"
+      },
+      "position": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 381744,
+        "rawSHA256": "ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69",
+        "file": "old-position.bin.gz",
+        "packedSHA256": "60ef0a163ee0d67af227e01635efdc7d777785ebdaaca49dad9678da7048bfa7"
+      },
+      "topFlag": {
+        "size": 1,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 127248,
+        "rawSHA256": "3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479",
+        "file": "old-topFlag.bin.gz",
+        "packedSHA256": "fb022ae30029776773c99db793a650a9fe0cccc6d57ee957c3a7c40fdcebdcba"
+      },
+      "uv": {
+        "size": 2,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31812,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 254496,
+        "rawSHA256": "c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c",
+        "file": "old-uv.bin.gz",
+        "packedSHA256": "8dfee57e9a86c1df6cf9c62a2d94bb74f04d343cb6ee048d9ba61b9454991413"
+      }
+    },
+    "candidate": {
+      "color": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 382176,
+        "rawSHA256": "cab2e18f208bfcf6003c9b410ad1c1fbd1d89d3426e9fe5b769d06859d11a385",
+        "file": "candidate-color.bin.gz",
+        "packedSHA256": "78154b5ceafd696feabf0d2ba26ff53ea860d9a34dd919e059e0a26643a758cc"
+      },
+      "facadeStyle": {
+        "size": 1,
+        "type": "Uint8Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 31848,
+        "rawSHA256": "8dfa18916077d604b60a07ea7b053e953cd7275420690c15200ba5d7e4e8d324",
+        "file": "candidate-facadeStyle.bin.gz",
+        "packedSHA256": "4701b12928531a71484c27ed3c34464a931edf40b5566799cf2ffeee01cca3c8"
+      },
+      "normal": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 1,
+        "bytes": 382176,
+        "rawSHA256": "494fb680fef25b6bd74b6edb47b04832fdde92dbdfec2fec02947d930dd56042",
+        "file": "candidate-normal.bin.gz",
+        "packedSHA256": "9e1adf6c349f6c2e33481c85416ce21642ac16b61c58e544414af5189f85c4aa"
+      },
+      "position": {
+        "size": 3,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 382176,
+        "rawSHA256": "8b5dfd4dd5fa8dd8c1035853a5ac6e9372c10eb59233493b2cb48827d72d3a3c",
+        "file": "candidate-position.bin.gz",
+        "packedSHA256": "76e912af9d31ff53c4da56deabdbd7d50b46af665e219d8175626412f052d52a"
+      },
+      "topFlag": {
+        "size": 1,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 127392,
+        "rawSHA256": "67b9fa19a40502331be44619e7f124b4dcfe3965bbfef8ad36e7e4cf8d006f5a",
+        "file": "candidate-topFlag.bin.gz",
+        "packedSHA256": "f2260725d58b7946f3268e61b57c0e18cee3a5862f0f524ea4973ed66cc59013"
+      },
+      "uv": {
+        "size": 2,
+        "type": "Float32Array",
+        "normalized": false,
+        "count": 31848,
+        "nativeCPUAttributeVersion": 0,
+        "bytes": 254784,
+        "rawSHA256": "dc702fa3bdd71d810739c4e1cc92c6464866d39d0c51a27ad58c67bba3d42a3e",
+        "file": "candidate-uv.bin.gz",
+        "packedSHA256": "3fe80d1883676dda03e9c6b1ce687281a5d2ab1d3a9b01cfd2a2c965519acd66"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "prelockSHA256": "0f0053582f6d3917a0c6f75c556afa658e33692c3785487550808c4cb11d3679",
+  "source": {
+    "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+    "sourceObjectBytes": 34973844421,
+    "etag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+    "headSHA256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5",
+    "headerReceiptSHA256": "7fc489e27ca86289fb508a00b6ae78b699978bea77230cb0a0dd9305ee1bc985",
+    "native3979Grid": [
+      2261621,
+      1,
+      0,
+      371370,
+      0,
+      -1
+    ]
+  },
+  "actualBareEarthNoSurface": true,
+  "sourceRangesSHA256": "ccdc796d4d7a6e97b1bfa30eef4574acd7cccb40bf5a6df5e31c6d9c6beea9cc",
+  "combinedWireBytes": 2196732,
+  "rows": [
+    {
+      "i": 404,
+      "cropXYWH": [
+        116560,
+        73206,
+        32,
+        32
+      ],
+      "literalNativeBlockIndices": [
+        55039,
+        55425
+      ],
+      "name": "404-dtm-f32le.bin",
+      "sha256": "d4d77addbc41208b5f25647ccbc183e4a00c5c30e01686d9f16d203bf204503e",
+      "bytes": 4096
+    },
+    {
+      "i": 537,
+      "cropXYWH": [
+        116494,
+        73321,
+        32,
+        32
+      ],
+      "literalNativeBlockIndices": [
+        55425
+      ],
+      "name": "537-dtm-f32le.bin",
+      "sha256": "c1166c155db019fe764c9eb06fa99f8dc69cb22665a376f990f3ba5b6e86b20b",
+      "bytes": 4096
+    },
+    {
+      "i": 554,
+      "cropXYWH": [
+        116417,
+        73422,
+        32,
+        32
+      ],
+      "literalNativeBlockIndices": [
+        55425
+      ],
+      "name": "554-dtm-f32le.bin",
+      "sha256": "6041cbad6a39e63cc75160798bf6626055e0d301529158626330ba1e6b774db4",
+      "bytes": 4096
+    }
+  ]
+}

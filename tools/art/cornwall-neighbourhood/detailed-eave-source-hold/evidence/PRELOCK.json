@@ -1,0 +1,486 @@
+{
+  "scope": "Cornwall 2020 native COPC point availability and class2 numerical datum gate only; four original ordered edges on each unchanged signed roof plan. No raw roof Z, no eave authority, no new geometry/placement.",
+  "inputs": {
+    "sixLaneHoldSeal": "b257a3605bc1e7564b2b2abd4161349d6daa9aa95ec3acad851adb7d719c1ac1",
+    "nativeEmittedPriorArchive": "dc32076ea92e548965a7729ed58a08e5e077a1ea577e3b4b1f251d1f94126b67",
+    "stockIndex": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "stockWire": {
+      "id": "q031111",
+      "offset": 544167,
+      "bounds": [
+        -63.224813,
+        46.229933,
+        -63.199872,
+        46.24779
+      ],
+      "count": 577,
+      "bytes": 23655,
+      "sha256": "d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2"
+    },
+    "planOnlyCopcQa": "0134bd8f24532a0f3197fe0de0450f4e9cee094e8aa5ce3bd66a3cac737ce40d",
+    "datedReader": "61590a46258ee7add6bc62071445996bce3693c50ff50bf7a7d1d27104024ab7",
+    "schemaEndpoint": "https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/PEI-Prince_Edward_Island_2020-1m",
+    "officialOpenLicenceProduct": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947"
+  },
+  "source": {
+    "url": "https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/PEI/Prince_Edward_Island_2020/pei_2020_383000_687000.copc.laz",
+    "horizontalEPSG": 2961,
+    "literalWKT": "PROJCS[\"NAD83(CSRS) / UTM zone 20N\",GEOGCS[\"NAD83(CSRS)\",DATUM[\"NAD83_Canadian_Spatial_Reference_System\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6140\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4617\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-63],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"2961\"]]",
+    "vertical": "CGVD2013 advertised product, not in this literal 2-D VLR. Check numerical datum only via signed nearby class2 vs dated DTM.",
+    "sourceObjectBytes": 47870188,
+    "etag": "\"a45dd08d6d53440e8f6ed84b3d8b038c-6\"",
+    "wholeCount": 8638507,
+    "headSHA256": "ea7ac3c954036e7ee5b32892ecfb257fad174d6da491c54429c0f98e586a5595"
+  },
+  "dtm": {
+    "url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/PEI-Prince_Edward_Island_2020-1m-dtm.tif",
+    "sourceObjectBytes": 34973844421,
+    "etag": "\"9e5249deef1137ddcce504d6f4bca1a9-131\"",
+    "headSHA256": "cc460f169f0da291f44141df45e2ddda8098bdfa66db86f95895ef992f28fdd5",
+    "headerReceiptSHA256": "7fc489e27ca86289fb508a00b6ae78b699978bea77230cb0a0dd9305ee1bc985",
+    "native3979Grid": [
+      2261621,
+      1,
+      0,
+      371370,
+      0,
+      -1
+    ]
+  },
+  "bounded": {
+    "maxCopcBytesInclHeader": 9437184,
+    "maxCopcRequestsInclHeader": 85,
+    "maxOneOwnerDecodedRows": 30000,
+    "maxThreeWindowDecodedRows": 70000,
+    "maxDtmBytesInclHeader": 3145728,
+    "maxDtmRequestsInclHeader": 10
+  },
+  "pointPolicy": "XY first unique point identity (integer X and Y, unsigned point-source, literal finite GPS time; veto every duplicate instead of picking a row); no withheld/synthetic/overlap; exact class6 or class2. Independence of data/date is NOT asserted.",
+  "gates": {
+    "excludeNearestOtherSignedFootprintM": 1.0,
+    "endpointTrimM": 0.35,
+    "minimumEdgeLengthM": 7.0,
+    "uniqueClosestEdgeGapM": 0.055,
+    "roofInwardBandM": [
+      0.12,
+      0.88
+    ],
+    "groundOutwardBandM": [
+      0.12,
+      1.18
+    ],
+    "outwardClass6ScreenM": [
+      0.12,
+      0.65
+    ],
+    "edgeFullStationBinMetreRange": [
+      1,
+      1.16
+    ],
+    "minimumEdgeRoofPulsesPerBin": 3,
+    "minimumEdgeGroundPulsesPerBin": 2,
+    "minimumFractionOfEdgeBinsQualified": 0.75,
+    "minimumFractionOfCompletePerimeterPaired": 0.72,
+    "minPerEdgeNonAdjacentAuthorHeldPairedBins": [
+      3,
+      2
+    ],
+    "holdStationModuloThree": 1,
+    "authorMinStationGapToHeldM": 0.35,
+    "interiorRidgeGapM": 0.55,
+    "interiorBoundaryReserveM": 1.25,
+    "minimumInteriorDistinctPulsesEachTwoModelSides": 25,
+    "minEach2mSpatialBlocks": 4,
+    "wholeRimRequiresAllFourEdgesNotJustThree": true,
+    "threeEdgeProspectDoesNotQualifyMount": true,
+    "datum": {
+      "outwardM": [
+        1.4,
+        4.1
+      ],
+      "maxDtmStencilRangeM": 0.24,
+      "minIndependentPulses": 80,
+      "minNative2mBlocks": 12,
+      "maxAbsMedianM": 0.05,
+      "maxAbsP90M": 0.15,
+      "maxBlockMedianAbsP90M": 0.1
+    },
+    "geometryNextStudy": "If all four independent edge controls and datum pass: a separate datum-qualified raw roof hold should require both geometry sides present, model would preserve exact old toes and verify raw near-edge shape residual, cross-edge position bounds, no confident unmodeled outward roof beyond .35 m, no borrowed height from stock wall or assumed eaves. No roof height or mount authorized here. Three edges are only a follow-up data lead."
+  },
+  "roles": [
+    {
+      "i": 404,
+      "oldWireOrdinal": [
+        "q031111",
+        404
+      ],
+      "stockWholeRowP": "f1b6c2dab63841b4f08a0fe00f3dedffc9de887ec1a2e21926a59be61c78bdd2",
+      "modelHoldWholeRowP": "4aad691121428dc1daf44d2c85d479dc561266ece39fd5415768ee77e4cdc183",
+      "orderedOldOutline3979": [
+        [
+          2378197.18220665,
+          298141.665353937
+        ],
+        [
+          2378186.32306299,
+          298151.622990014
+        ],
+        [
+          2378192.52383448,
+          298158.339313012
+        ],
+        [
+          2378203.3829923,
+          298148.381695913
+        ]
+      ],
+      "closed3979": [
+        2378182.0,
+        298137.0,
+        2378208.0,
+        298163.0
+      ],
+      "closedLAS2961": [
+        483487.791235674,
+        5120555.79942513,
+        483522.919039797,
+        5120590.92722925
+      ],
+      "nearGuardPolys3979": [
+        [
+          150,
+          [
+            [
+              2378208.88715535,
+              298141.393765919
+            ],
+            [
+              2378206.94837606,
+              298143.153804978
+            ],
+            [
+              2378208.91425782,
+              298145.25201277
+            ],
+            [
+              2378224.20341668,
+              298132.71650194
+            ],
+            [
+              2378217.17175764,
+              298124.265363261
+            ],
+            [
+              2378209.67596949,
+              298131.318995176
+            ],
+            [
+              2378210.8301255,
+              298132.461574107
+            ],
+            [
+              2378205.58634676,
+              298137.669942686
+            ]
+          ]
+        ],
+        [
+          161,
+          [
+            [
+              2378172.70265419,
+              298172.500213975
+            ],
+            [
+              2378180.07045079,
+              298166.65786462
+            ],
+            [
+              2378181.13142941,
+              298168.133912773
+            ],
+            [
+              2378183.39801826,
+              298166.424729781
+            ],
+            [
+              2378181.84305031,
+              298164.550870914
+            ],
+            [
+              2378183.74253583,
+              298163.025609622
+            ],
+            [
+              2378177.72810269,
+              298155.642342915
+            ],
+            [
+              2378176.00487061,
+              298157.007603232
+            ],
+            [
+              2378176.45957763,
+              298157.640195039
+            ],
+            [
+              2378166.59054846,
+              298164.807406554
+            ]
+          ]
+        ]
+      ],
+      "edgesM": [
+        14.733482862795537,
+        9.141037232542518,
+        14.733480473260768,
+        9.141060782005717
+      ],
+      "datedDtmCrop": [
+        116560,
+        73206,
+        32,
+        32
+      ],
+      "priorModeledRidge3979": [
+        [
+          2378188.79605435,
+          298154.301591242
+        ],
+        [
+          2378193.99490843,
+          298150.165371456
+        ],
+        [
+          2378200.356778,
+          298145.103868592
+        ]
+      ],
+      "normalToModelSecondSide": [
+        -0.6225937294141061,
+        -0.7825452370912719
+      ]
+    },
+    {
+      "i": 537,
+      "oldWireOrdinal": [
+        "q031111",
+        537
+      ],
+      "stockWholeRowP": "fb164104138a4050a84aef396d878532dc2f21f5c7a4a16742244b60b6f634e8",
+      "modelHoldWholeRowP": "68fb229b6546297590abcf8775ba72df55cb5563063b00ce5630ed64d410f490",
+      "orderedOldOutline3979": [
+        [
+          2378138.27745675,
+          298036.737912526
+        ],
+        [
+          2378128.13995735,
+          298025.182246741
+        ],
+        [
+          2378120.7913551,
+          298031.803888375
+        ],
+        [
+          2378130.98272114,
+          298043.260834792
+        ]
+      ],
+      "closed3979": [
+        2378116.0,
+        298020.0,
+        2378143.0,
+        298048.0
+      ],
+      "closedLAS2961": [
+        483374.962682694,
+        5120485.40622428,
+        483411.90800721,
+        5120522.74172209
+      ],
+      "nearGuardPolys3979": [
+        [
+          178,
+          [
+            [
+              2378122.82368938,
+              298020.102042896
+            ],
+            [
+              2378109.72205438,
+              298006.159592037
+            ],
+            [
+              2378103.39169707,
+              298012.056001764
+            ],
+            [
+              2378116.49331425,
+              298025.998429356
+            ]
+          ]
+        ],
+        [
+          231,
+          [
+            [
+              2378144.68494426,
+              298059.196792216
+            ],
+            [
+              2378142.78546958,
+              298060.722084608
+            ],
+            [
+              2378145.28469349,
+              298062.983289103
+            ],
+            [
+              2378155.0076808,
+              298054.455089255
+            ],
+            [
+              2378145.98516677,
+              298044.276735915
+            ],
+            [
+              2378138.26943357,
+              298051.082268999
+            ]
+          ]
+        ]
+      ],
+      "edgesM": [
+        15.372127563162703,
+        9.891819496972822,
+        15.333804582231956,
+        9.785789825463791
+      ],
+      "datedDtmCrop": [
+        116494,
+        73321,
+        32,
+        32
+      ],
+      "priorModeledRidge3979": [
+        [
+          2378124.0691316,
+          298028.850373219
+        ],
+        [
+          2378129.56134196,
+          298034.221497932
+        ],
+        [
+          2378135.06855466,
+          298039.60730558
+        ]
+      ],
+      "normalToModelSecondSide": [
+        0.6991821247850406,
+        -0.7149436036367316
+      ]
+    },
+    {
+      "i": 554,
+      "oldWireOrdinal": [
+        "q031111",
+        554
+      ],
+      "stockWholeRowP": "a39fef1a11753d051c15f5585d63d132faafb4b926c59cbcedaf20947855888f",
+      "modelHoldWholeRowP": "2353210be42b02b2bad81ca91a19938ffcb3502e63f27a48d2fb0458d7f25b3b",
+      "orderedOldOutline3979": [
+        [
+          2378054.13748795,
+          297925.59545345
+        ],
+        [
+          2378043.67954229,
+          297936.284873356
+        ],
+        [
+          2378050.30178255,
+          297942.718387141
+        ],
+        [
+          2378060.75974494,
+          297932.02898621
+        ]
+      ],
+      "closed3979": [
+        2378039.0,
+        297921.0,
+        2378066.0,
+        297947.0
+      ],
+      "closedLAS2961": [
+        483261.173559584,
+        5120436.31065447,
+        483297.167108472,
+        5120471.91402461
+      ],
+      "nearGuardPolys3979": [
+        [
+          244,
+          [
+            [
+              2378056.2788884,
+              297965.966789395
+            ],
+            [
+              2378057.7966255,
+              297964.489300753
+            ],
+            [
+              2378065.05434372,
+              297972.03844956
+            ],
+            [
+              2378072.53528856,
+              297964.848422621
+            ],
+            [
+              2378061.9372424,
+              297953.810316622
+            ],
+            [
+              2378053.06094651,
+              297962.416543614
+            ]
+          ]
+        ]
+      ],
+      "edgesM": [
+        14.954341354580109,
+        9.232776704772276,
+        14.954339491103347,
+        9.232801926636958
+      ],
+      "datedDtmCrop": [
+        116417,
+        73422,
+        32,
+        32
+      ],
+      "priorModeledRidge3979": [
+        [
+          2378046.99066416,
+          297939.5016214
+        ],
+        [
+          2378052.21962811,
+          297934.156916385
+        ],
+        [
+          2378057.44862498,
+          297928.812228014
+        ]
+      ],
+      "normalToModelSecondSide": [
+        -0.714802417860956,
+        -0.699326464121108
+      ]
+    }
+  ]
+}
