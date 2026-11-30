@@ -1,0 +1,181 @@
+{
+  "scope": "Detached interpretive studio roof / glazing finish comparison, no world placement",
+  "authorSource": "e537781fd54c44550e00876a3a35be4f95188012c9e6e0d4f4543877195beba3",
+  "dist": {
+    "index.html": "8efc366a9c0d85de8ce8e0ca264daa6a3821564d38a6b20389aba873ed1763ab",
+    "assets/index-BfbYWUra.js": "d4ff2206b415109c45c9dabcb772950a90c54e4b33f6317cf4b6003309d5e643"
+  },
+  "views": [
+    {
+      "view": "corner",
+      "material": "base",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "corner-base.png",
+      "sha256": "b7d248286406e8d84615102e56575367c2b99d121a516b0642017906d4ad362c"
+    },
+    {
+      "view": "corner",
+      "material": "wear-v2",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "corner-wear-v2.png",
+      "sha256": "a2b8462d2efeddf494e5dca7a33428dff044b77ad97218b3d06380c2d0043d57"
+    },
+    {
+      "view": "corner",
+      "material": "mask-roof",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "corner-mask-roof.png",
+      "sha256": "8803463ee88620fb20041cf749df66e602354b57283b5729e0514413a5faa678"
+    },
+    {
+      "view": "corner",
+      "material": "mask-glass",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "corner-mask-glass.png",
+      "sha256": "9402fb578e0beffe1061ad3b9237f06d139e576814681c7345154478725c1caa"
+    },
+    {
+      "view": "eaves",
+      "material": "base",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "eaves-base.png",
+      "sha256": "75f6202f4393b32d10d833724769b6514862e5e10ac7666a4e402cce436dcb71"
+    },
+    {
+      "view": "eaves",
+      "material": "wear-v2",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "eaves-wear-v2.png",
+      "sha256": "12948c6b49cbee31b1704cda15b1bc650ef612da7f0cdb17920a3fa2481efc09"
+    },
+    {
+      "view": "eaves",
+      "material": "mask-roof",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "eaves-mask-roof.png",
+      "sha256": "b55f2bc98e55f73cca7e2548df732161a099bcd7c8b45b972426b600f457fbf7"
+    },
+    {
+      "view": "eaves",
+      "material": "mask-glass",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "eaves-mask-glass.png",
+      "sha256": "d45805d177b358c2dcf8edca8ea20434d9aa5bdc3555283d48091f9f0d035fd4"
+    },
+    {
+      "view": "shop",
+      "material": "base",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "shop-base.png",
+      "sha256": "b5b8ca14ea0f9444fd75005061131d9bcce692b60eeb95411ba69710aa823002"
+    },
+    {
+      "view": "shop",
+      "material": "wear-v2",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "shop-wear-v2.png",
+      "sha256": "9912a365dfefe8ca5a857b37504a6210eafd7816f628e80ad347a29958df2091"
+    },
+    {
+      "view": "shop",
+      "material": "mask-roof",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "shop-mask-roof.png",
+      "sha256": "c0a81aa9bccfa949700341d47283c470d55fd79830a23dd30328b73a12b4b584"
+    },
+    {
+      "view": "shop",
+      "material": "mask-glass",
+      "triangles": 10382,
+      "calls": 29,
+      "samples": 4,
+      "error": 0,
+      "shaderErrors": 0,
+      "file": "shop-mask-glass.png",
+      "sha256": "ffac47a94d064b717cd7931234f55b1aa4a42322a0ad438dcba19c3e513d65fd"
+    }
+  ],
+  "errors": [],
+  "score": [
+    {
+      "view": "corner",
+      "alphaEqual": true,
+      "outside": 0,
+      "changed": 78052,
+      "strongRoof": 21072,
+      "strongGlass": 34560,
+      "independentRoles": {
+        "mask-roof": 37914,
+        "mask-glass": 41648
+      }
+    },
+    {
+      "view": "eaves",
+      "alphaEqual": true,
+      "outside": 0,
+      "changed": 142920,
+      "strongRoof": 60650,
+      "strongGlass": 39494,
+      "independentRoles": {
+        "mask-roof": 101386,
+        "mask-glass": 46276
+      }
+    },
+    {
+      "view": "shop",
+      "alphaEqual": true,
+      "outside": 0,
+      "changed": 121784,
+      "strongRoof": 10035,
+      "strongGlass": 74526,
+      "independentRoles": {
+        "mask-roof": 19778,
+        "mask-glass": 103377
+      }
+    }
+  ]
+}

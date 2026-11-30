@@ -32,3 +32,7 @@ the studio, use the same command with `build` before the folder and omit
 `--host 127.0.0.1`. The local capture tool requires Python with Playwright
 and Pillow, and explicit `PEI_CHROME` to a WebGL-capable Chromium
 executable. No preview is published to a hosting service.
+
+A [later material-only comparison](../finish/) tests a weathered roof
+finish and restrained illustrative glazing on the same model. The
+studio above, portable model and player did not change.
