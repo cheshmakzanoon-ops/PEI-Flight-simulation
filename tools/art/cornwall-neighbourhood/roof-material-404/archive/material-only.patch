@@ -1,0 +1,312 @@
+diff --git a/src/main.ts b/src/main.ts
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -208,7 +208,8 @@
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+  const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
+- const cornAsked=originalSearch===CORNWALL_STOCK_OPT;
++ const cornFitStudy=originalSearch==='?departure=cornwall-roof-low&sceneryObserver&cornwallRoof404Finish=1&diagnostics';
++ const cornAsked=originalSearch===CORNWALL_STOCK_OPT||cornFitStudy;
+  const cornOrigin=cornAsked?projectSite(CORNWALL_STOCK_PASS.lon,CORNWALL_STOCK_PASS.lat):undefined;
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+@@ -1745,10 +1746,13 @@
+    format:[gl.RED_BITS,gl.GREEN_BITS,gl.BLUE_BITS,gl.ALPHA_BITS,gl.DEPTH_BITS,gl.SAMPLES].map(x=>gl.getParameter(x))};
+  };
+  const kNative=(paint:()=>void)=>{
+-  const arrays=gl.drawArrays,elements=gl.drawElements,trace:number[][]=[];
+-  gl.drawArrays=function(mode,start,count){Reflect.apply(arrays,this,[mode,start,count]);trace.push([0,mode,start,count]);};
+-  gl.drawElements=function(mode,count,type,offset){Reflect.apply(elements,this,[mode,count,type,offset]);trace.push([1,mode,count,type,offset]);};
+-  try{paint();}finally{gl.drawArrays=arrays;gl.drawElements=elements;}
++  if(!(gl instanceof WebGL2RenderingContext))throw Error('Native Cornwall study requires WebGL 2');
++  const aa=gl.drawArrays,ee=gl.drawElements,ai=gl.drawArraysInstanced,ei=gl.drawElementsInstanced,trace:number[][]=[];
++  gl.drawArrays=function(m,o,n){Reflect.apply(aa,this,[m,o,n]);trace.push([0,m,o,n]);};
++  gl.drawElements=function(m,n,t,o){Reflect.apply(ee,this,[m,n,t,o]);trace.push([1,m,n,t,o]);};
++  gl.drawArraysInstanced=function(m,o,n,i){Reflect.apply(ai,this,[m,o,n,i]);trace.push([2,m,o,n,i]);};
++  gl.drawElementsInstanced=function(m,n,t,o,i){Reflect.apply(ei,this,[m,n,t,o,i]);trace.push([3,m,n,t,o,i]);};
++  try{paint();}finally{gl.drawArrays=aa;gl.drawElements=ee;gl.drawArraysInstanced=ai;gl.drawElementsInstanced=ei;}
+   return {...kReadCurrent(),trace};
+  };
+  const submitWorld=()=>{
+@@ -1789,21 +1793,103 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const cornReceipt:Array<Readonly<{arm:number;pose:ReturnType<typeof cornPose>;native:ReturnType<typeof kNative>}>>=[];
+  const cornPose=()=>({t:f.time,x:f.x,y:f.y,z:f.z,heading:f.heading,pitch:f.pitch,bank:f.bank,view,
+     speed:f.speed,status:f.status,mode:ui.mode,d:cornOrigin?Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z):null,
+     route:SITES[activeSite].id,eye:camera.position.toArray(),projection:camera.projectionMatrix.toArray(),
+-    inverse:camera.matrixWorldInverse.toArray(),ground:world.groundHeight(f.x,f.z)});
+- if(cornAsked)Object.defineProperty(window,'cornwallStockWitness',{value:Object.freeze({
++    inverse:camera.matrixWorldInverse.toArray(),ground:world.groundHeight(f.x,f.z),groundEpoch:world.visualGroundEpoch});
++ const cornReceipt:Array<Readonly<{arm:number;pose:ReturnType<typeof cornPose>;native:ReturnType<typeof kNative>}>>=[];
++ const cornWing=()=>CORNWALL_STOCK_RANGES.findIndex(x=>cornOrigin&&Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z)>=x[0]&&
++   Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z)<x[1]);
++ if(cornAsked&&!cornFitStudy)Object.defineProperty(window,'cornwallStockWitness',{value:Object.freeze({
+     state:cornPose,receipts:()=>cornReceipt.slice()
+  })});
++ type CornReady=NonNullable<Awaited<ReturnType<typeof import('./render/cornwall-fit/native.ts').prepareCornwall>>>;
++ let corn: CornReady|undefined,cornPrepare=false,cornFault:string|undefined,oldRequest=false,cornSpent=false,cornRaw:ReturnType<typeof kNative>|undefined;
++ let cornStock:unknown,cornResult:unknown,cornPriorPose='',cornFixed=0;
++ const cornLocation=location.href,cornCtx=cornFitStudy?crypto.randomUUID():'',cornAbort=new AbortController();
++ type CornGrant=Readonly<{scope:'cornwall-404-stock-roof-finish-only';context:string;seal:string;neutralReceipt:string;review:string;arm:number}>;
++ let cornPermit:CornGrant|undefined,cornSeal:Readonly<{context:string;arm:number;seal:string;pose:string}>|undefined;
++ const cornHeld=()=>cornFitStudy&&!cornAbort.signal.aborted&&location.href===cornLocation&&ui.selected===activeSite&&
++  SITES[activeSite]===CORNWALL_STOCK_PASS&&f.status==='flying'&&kRaster()&&!world.activeGroundGrade&&!world.buildingShadows&&
++  (ui.mode==='dispatch'||ui.mode==='flight'||ui.mode==='paused');
++ const cornFinger=()=>JSON.stringify(cornPose());
++ const cornActive=()=>cornHeld()&&ui.mode==='paused'&&view===3&&cornWing()>=0&&cornFixed>=4;
++ const cornAuthorized=()=>cornActive()&&!!cornPermit&&!!cornSeal&&cornPermit.context===cornCtx&&
++  cornPermit.arm===cornWing()&&cornPermit.seal===cornSeal.seal&&cornFinger()===cornSeal.pose;
++ const cornHash=async(s:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),
++  x=>x.toString(16).padStart(2,'0')).join('');
++ if(cornFitStudy){
++  const close=()=>{cornAbort.abort();corn?.close();corn=undefined;};
++  window.addEventListener('pagehide',close,{once:true});renderer.domElement.addEventListener('webglcontextlost',close,{once:true});
++  Object.defineProperty(window,'cornwallFitWitness',{value:Object.freeze({
++    state:()=>({...cornPose(),ready:corn?.ready()===true,cameraSettled:cornFixed>=4,arm:cornWing(),error:cornFault??null}),
++    request:()=>{if(!cornActive()||!corn?.ready()||oldRequest||cornStock||cornSpent)return false;oldRequest=true;return true;},
++    stock:()=>cornStock,result:()=>cornResult,
++    seal:async()=>{
++      if(!cornActive()||!cornRaw||cornSeal)return;
++      const pose=cornFinger(),arm=cornWing(),seal=await cornHash(JSON.stringify([cornCtx,arm,pose,await cornHash(cornRaw.rgba)]));
++      if(pose!==cornFinger()||!cornActive())return;
++      return cornSeal=Object.freeze({context:cornCtx,arm,seal,pose});
++    },
++    authorize:(q:CornGrant)=>{
++      if(!q||q.scope!=='cornwall-404-stock-roof-finish-only'||!cornActive()||!cornSeal||!corn||cornPermit||cornSpent||
++        q.context!==cornCtx||q.seal!==cornSeal.seal||q.arm!==cornWing()||cornSeal.pose!==cornFinger()||
++        !/^[a-f0-9]{64}$/.test(q.review)||!/^[a-f0-9]{64}$/.test(q.neutralReceipt))return false;
++      cornPermit=q;return true;
++    },
++  })});
++ }
+  const standardBody=()=>{
+   const paint=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+-  if(!cornAsked||!cornOrigin||ui.mode!=='flight'||view!==3||!kRaster()||SITES[activeSite]!==CORNWALL_STOCK_PASS||
+-    f.status!=='flying'||world.activeGroundGrade||world.buildingShadows){paint();return;}
+-  const pose=cornPose(),arm=CORNWALL_STOCK_RANGES.findIndex(x=>pose.d!==null&&pose.d>=x[0]&&pose.d<x[1]);
+-  if(arm<0||cornReceipt.some(q=>q.arm===arm)){paint();return;}
+-  cornReceipt.push({arm,pose,native:kNative(paint)});
++  if(!cornAsked||!cornOrigin||!kRaster()||SITES[activeSite]!==CORNWALL_STOCK_PASS){paint();return;}
++  const pose=cornPose(),arm=cornWing();
++  if(!cornFitStudy){
++   if(ui.mode!=='flight'||view!==3||f.status!=='flying'||world.activeGroundGrade||world.buildingShadows||
++     arm<0||cornReceipt.some(q=>q.arm===arm)){paint();return;}
++   cornReceipt.push({arm,pose,native:kNative(paint)});return;
++  }
++  const finger=JSON.stringify(pose);
++  if(ui.mode==='paused'&&view===3&&arm>=0){cornFixed=finger===cornPriorPose?Math.min(cornFixed+1,8):0;cornPriorPose=finger;}
++  else{cornFixed=0;cornPriorPose='';}
++  if(cornHeld()&&!corn&&!cornPrepare&&!cornFault&&ui.mode==='dispatch'&&terrainSha===KENSINGTON_TILE.terrain){
++   const owner=buildings?.cornwallOriginalFitOwner();
++   if(owner){
++    cornPrepare=true;
++    void import('./render/cornwall-fit/native.ts').then(m=>m.prepareCornwall(owner,renderer,scene,camera,cornHeld,cornAuthorized,cornAbort.signal))
++      .then(m=>{if(m)corn=m;else cornFault='native Cornwall owner mismatch';})
++      .catch(e=>{cornFault=String(e);}).finally(()=>{cornPrepare=false;});
++   }
++  }
++  if(cornActive()&&corn?.ready()&&oldRequest&&!cornStock){
++   const stage=corn;let observed=false;oldRequest=false;
++   const original=kNative(()=>{observed=stage.draw('stock',paint);}),restore=kNative(paint);
++   const exact=observed&&cornFinger()===finger&&original.rgba===restore.rgba&&
++    JSON.stringify(original.trace)===JSON.stringify(restore.trace);
++   if(exact)cornRaw=original;
++   cornStock={arm,pose,finger,raw:{original,restore},exact,meta:stage.meta};return;
++  }
++  if(cornAuthorized()&&corn?.ready()&&!cornSpent){
++   const stage=corn,permit=cornPermit;cornSpent=true;
++   const raw:Record<string,ReturnType<typeof kNative>>={};let control=false,a=false,b=false;
++   try{
++    raw.original=kNative(paint);
++    raw.control=kNative(()=>{control=stage.draw('control',paint);});
++    raw.controlRestore=kNative(paint);
++    const oldTrace=JSON.stringify(raw.original.trace),check=control&&cornFinger()===finger&&
++     raw.original.rgba===cornRaw?.rgba&&raw.original.rgba===raw.control.rgba&&raw.original.rgba===raw.controlRestore.rgba&&
++     oldTrace===JSON.stringify(raw.control.trace)&&oldTrace===JSON.stringify(raw.controlRestore.trace);
++    if(!check){cornResult={arm,pose,finger,raw,permit,passed:false,reason:'exact native cloned-control refused'};return;}
++    raw.fitted=kNative(()=>{a=stage.draw('fitted',paint);});
++    raw.repeat=kNative(()=>{b=stage.draw('fitted',paint);});
++    raw.restore=kNative(paint);
++    const passed=a&&b&&cornFinger()===finger&&raw.fitted.rgba===raw.repeat.rgba&&raw.original.rgba===raw.restore.rgba&&
++      oldTrace===JSON.stringify(raw.restore.trace)&&JSON.stringify(raw.fitted.trace)===JSON.stringify(raw.repeat.trace);
++    cornResult={arm,pose,finger,raw,permit,passed,meta:stage.meta};
++   }catch(e){paint();cornResult={arm,pose,finger,raw,permit,passed:false,error:String(e)};}
++   finally{cornPermit=undefined;stage.close();corn=undefined;}
++   return;
++  }
++  paint();
+  };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+diff --git a/src/render/buildings.ts b/src/render/buildings.ts
+--- a/src/render/buildings.ts
++++ b/src/render/buildings.ts
+@@ -268,6 +268,19 @@
+   this.kensingtonObserver={renderer,camera,eligible};
+   return ()=>{const q=this.kensingtonPaint;return q?.current()?q:undefined;};
+  }
++ /** Detached Cornwall proof owner. Same terrain/atlas/native slot; no
++  * visibility, pull, replacement, private geometry or default change. */
++ cornwallOriginalFitOwner(){
++  const id='q031111',t=this.tiles.find(v=>v.id===id),m=this.meshes.get(id);
++  if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'||
++    !t||t.offset!==544167||t.bytes!==23655||t.count!==577||!m||!(m.material instanceof THREE.ShaderMaterial))return;
++  const g=m.geometry,material=m.material;
++  const current=()=>this.meshes.get(id)===m&&this.wanted.has(id)&&m.parent===this.scene&&m.visible&&!m.castShadow&&
++    !this.shadowedBuildings&&m.material===material&&material===this.mat&&m.geometry===g&&m.layers.mask===1&&
++    g.getAttribute('position')?.count===31812&&g.getIndex()===null&&g.groups.length===0;
++  if(!current())return;
++  return Object.freeze({mesh:m as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,current});
++ }
+  private tiles:BoundTile[]=[];private pack:PackedBytes;private t:Terrain;private scene:THREE.Scene;
+  private meshes=new Map<string,THREE.Mesh>();private loading=new Set<string>();private wanted=new Set<string>();private work:BoundTile[]=[];private failed=new Set<string>();
+  private readonly fitted:boolean;private readonly farms:boolean;private readonly homes:boolean;private readonly atlasHash:string|undefined;
+diff --git a/src/render/cornwall-fit/finish.ts b/src/render/cornwall-fit/finish.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/finish.ts
+@@ -0,0 +1,47 @@
++/** Original game art on the old pitched cap. No surveyed eave, current
++ * finish, roof shape, datum, future architecture or material inference. */
++const uvary='varying vec2 uv2d;varying vec3 tint,wp,normalW;varying float roof,facade;';
++const head='void main(){vec4 p=modelMatrix*vec4(position,1.);';
++const legacy=' }else{c*=1.-.11*fine*band(uv2d.x*1.8,.0,.17);}';
++const mw=`
++ vec2 cwPlan=uv2d-vec2(-125.0462646484375,28.068174362182617);
++ vec2 cwDirection=vec2(.3216544286411146,.9468571320614099);
++ float cwAlong=dot(cwPlan,cwDirection);
++ float cwAcross=dot(cwPlan,vec2(cwDirection.y,-cwDirection.x));
++ float cwDown=length(vec2(cwAcross,cwAcross*.606839));
++ float cwDN=max(.001,abs(dFdx(cwDown))+abs(dFdy(cwDown)));
++ float cwUN=max(.001,abs(dFdx(cwAlong))+abs(dFdy(cwAlong)));
++ if(cwRoofGain==1.&&cwRoofSurface>.5&&roof==1.&&facade==0.){
++  // Folded asphalt-shingle courses and subtle overlapping ridge paper;
++  // aggregate and offset joints are averaged away before pixel scale.
++  float cwPeriod=1./.302;
++  float cwDistance=1.-smoothstep(155.,310.,d);
++  float cwNear=1.-smoothstep(.11,.45,cwDN);
++  float cwRidge=1.-smoothstep(.105,.238+min(cwDN,.33),cwDown);
++  float cwEdge=smoothstep(4.79,5.265,cwDown);
++  float cwRows=band(cwDown*cwPeriod,.032,.16);
++  float cwPair=mod(floor(cwDown*cwPeriod),2.);
++  float cwJoint=band(cwAlong/.392+cwPair*.5,.012,.096);
++  float cwTile=(warmWindowHash(floor(vec2(cwAlong/.392+cwPair*.5,cwDown*cwPeriod)))-.5)*
++   (1.-smoothstep(.095,.31,max(cwUN,cwDN)));
++  vec2 cwMacro=vec2(cwAlong*.227,cwAcross*.421);vec2 cwBlock=floor(cwMacro),cwF=fract(cwMacro);
++  cwF=cwF*cwF*(3.-2.*cwF);
++  float cwMelt=mix(mix(warmWindowHash(cwBlock),warmWindowHash(cwBlock+vec2(1.,0.)),cwF.x),
++   mix(warmWindowHash(cwBlock+vec2(0.,1.)),warmWindowHash(cwBlock+vec2(1.,1.)),cwF.x),cwF.y);
++  float cwWear=.38+.48*cwMelt+.19*cwTile;
++  vec3 cwShingles=mix(vec3(.078,.079,.077),vec3(.146,.139,.128),cwWear);
++  cwShingles*=1.-cwNear*(.14*cwRows+.10*cwJoint)-.095*cwEdge;
++  float cwCapLap=(1.-smoothstep(.13,.50,cwUN))*band(cwAlong/.32,.025,.17);
++  vec3 cwCap=mix(cwShingles,vec3(.147,.143,.133),.40)*(1.-.12*cwCapLap);
++  c=mix(c,mix(cwShingles,cwCap,cwRidge*.72),cwDistance);
++ }
++`;
++const one=(s:string,k:string)=>s.split(k).length===2;
++export function cornwallRoofFinish(V:string,F:string){
++ if(!one(V,uvary)||!one(F,uvary)||!one(V,head)||!one(F,legacy)||/cwRoofGain|cwRoofSurface/.test(V+F))return;
++ return {
++  vertexShader:V.replace(uvary,uvary+'\n attribute float cwRoofMark;flat out float cwRoofSurface;\n')
++     .replace(head,'void main(){cwRoofSurface=cwRoofMark;vec4 p=modelMatrix*vec4(position,1.);'),
++  fragmentShader:F.replace(uvary,uvary+'\n uniform float cwRoofGain;flat in float cwRoofSurface;\n').replace(legacy,legacy+'\n'+mw),
++ };
++}
+diff --git a/src/render/cornwall-fit/geometry-index.json b/src/render/cornwall-fit/geometry-index.json
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/geometry-index.json
+@@ -0,0 +1 @@
++{"oldRows":31812,"newRows":31812,"sourceWire":"d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2","liveModel":[1,0,0,0,0,1,0,0,0,0,1,0,-947.4423062889116,0,29028.43866986403,1],"cap":[24066,24078],"lane":{"color":{"size":3,"u8":false,"stock":"acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01","fitted":"acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01"},"facadeStyle":{"size":1,"u8":true,"stock":"8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391","fitted":"8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391"},"normal":{"size":3,"u8":false,"stock":"2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223","fitted":"2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223"},"position":{"size":3,"u8":false,"stock":"ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69","fitted":"ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69"},"topFlag":{"size":1,"u8":false,"stock":"3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479","fitted":"3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479"},"uv":{"size":2,"u8":false,"stock":"c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c","fitted":"c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c"}},"markSHA":"b5a8606f6c2acd9b2795855ef3d86a44fc0dad9ad5247fedcabea988baf832df"}
+diff --git a/src/render/cornwall-fit/native.ts b/src/render/cornwall-fit/native.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/native.ts
+@@ -0,0 +1,83 @@
++import {BufferAttribute,BufferGeometry,DoubleSide,Material,Mesh,ShaderMaterial,type PerspectiveCamera,type Scene,type WebGLRenderer}from 'three';
++import meta from './geometry-index.json';
++import {cornwallRoofFinish}from './finish.ts';
++type Offer=Readonly<{mesh:Mesh<BufferGeometry,ShaderMaterial>;current:()=>boolean}>;
++const bytes=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
++const hash=async(q:ArrayBufferView)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(bytes(q)))),n=>n.toString(16).padStart(2,'0')).join('');
++const exact=(a:readonly number[],b:readonly number[])=>a.length===b.length&&a.every((x,i)=>Object.is(x,b[i]));
++/** One already pitched old virtual roof. No fitted mesh, eave or height
++ * adjustment. Preserve all six native old geometric attribute payloads. */
++export async function prepareCornwall(offer:Offer,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,
++ held:()=>boolean,permit:()=>boolean,signal:AbortSignal){
++ const q=offer.mesh,g=q.geometry,m=q.material,gl=r.getContext(),before=q.onAfterRender,
++   V=m.vertexShader,F=m.fragmentShader;
++ const unchanged=()=>!signal.aborted&&held()&&offer.current()&&r.getContext()===gl&&!gl.isContextLost()&&
++   r.getRenderTarget()===null&&!r.xr.isPresenting&&!r.shadowMap.enabled&&!r.getScissorTest()&&!s.overrideMaterial&&
++   m.side===DoubleSide&&!m.transparent&&m.depthWrite&&m.depthTest&&m.vertexShader===V&&m.fragmentShader===F&&
++   q.parent===s&&q.geometry===g&&q.material===m&&q.onAfterRender===before&&exact(q.matrixWorld.elements,meta.liveModel)&&
++   g.getIndex()===null&&g.groups.length===0&&!g.indirect&&g.drawRange.start===0&&g.drawRange.count===Infinity;
++ if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.SAMPLES)!==4||!unchanged())return;
++ const pins=Object.entries(meta.lane).map(([name,p])=>{
++  const a=g.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.count!==31812||a.itemSize!==p.size||a.normalized||
++    (p.u8?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
++  return {name,p,a,ver:a.version,b:a.array,snap:a.array.slice()};
++ });
++ if(pins.some(a=>!a)||!g.boundingSphere)return;
++ const a=pins as NonNullable<(typeof pins)[number]>[];
++ const [signed,v,f]=await Promise.all([Promise.all(a.map(x=>hash(x.snap))),
++   hash(new TextEncoder().encode(V)),hash(new TextEncoder().encode(F))]);
++ if(v!=='0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5'||
++    f!=='cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d')return;
++ const live=()=>unchanged()&&a.every(x=>g.getAttribute(x.name)===x.a&&x.a.array===x.b&&x.a.version===x.ver);
++ if(!live()||a.some((x,i)=>{
++  const old=bytes(x.b),copy=bytes(x.snap);
++  return signed[i]!==x.p.stock||old.length!==copy.length||!old.every((u,j)=>u===copy[j]);
++ }))return;
++ const pos=g.getAttribute('position'),uv=g.getAttribute('uv'),cap=g.getAttribute('topFlag'),facade=g.getAttribute('facadeStyle');
++ const mark=new Uint8Array(31812);
++ for(let i=24066;i<24078;i++){
++  if(cap.getX(i)!==1||facade.getX(i)!==0||uv.getX(i)!==pos.getX(i)||uv.getY(i)!==pos.getZ(i))return;
++  mark[i]=1;
++ }
++ if(await hash(mark)!==meta.markSHA||!live())return;
++ const shader=cornwallRoofFinish(V,F);if(!shader)return;
++ const copy=new BufferGeometry();
++ for(const x of a)copy.setAttribute(x.name,new BufferAttribute(x.snap,x.a.itemSize));
++ copy.setAttribute('cwRoofMark',new BufferAttribute(mark,1,false));
++ copy.boundingSphere=g.boundingSphere.clone();copy.boundingBox=g.boundingBox?.clone()??null;
++ let dead=false,busy=false,pending=false,material:ShaderMaterial|undefined;
++ const free=()=>{if(dead)return;if(busy){pending=true;return;}dead=true;copy.dispose();material?.dispose();};
++ const getMaterial=()=>{
++  if(material)return material;
++  const out=new ShaderMaterial();
++  Material.prototype.copy.call(out,m);
++  out.uniforms={...m.uniforms,cwRoofGain:{value:0}};
++  out.uniformsGroups=m.uniformsGroups.slice();out.defines={...m.defines};
++  out.wireframe=m.wireframe;out.wireframeLinewidth=m.wireframeLinewidth;
++  out.fog=m.fog;out.lights=m.lights;out.clipping=m.clipping;
++  out.extensions={...m.extensions};out.glslVersion=m.glslVersion;
++  out.defaultAttributeValues={...m.defaultAttributeValues};out.index0AttributeName=m.index0AttributeName;
++  out.uniformsNeedUpdate=m.uniformsNeedUpdate;
++  out.vertexShader=shader.vertexShader;out.fragmentShader=shader.fragmentShader;out.onBeforeCompile=m.onBeforeCompile.bind(m);
++  out.customProgramCacheKey=()=>m.customProgramCacheKey()+'|cornwall-404-virtual-roof-optics-v1';
++  return material=out;
++ };
++ const ready=()=>!dead&&!pending&&!busy&&live();
++ const draw=(mode:'stock'|'control'|'fitted',paint:()=>void)=>{
++  if(!ready()||(mode!=='stock'&&!permit())){paint();return false;}
++  const geo=mode==='stock'?g:copy,chosen=mode==='stock'?m:getMaterial(),fn=r.renderBufferDirect;
++  if(chosen!==m)chosen.uniforms.cwRoofGain.value=Number(mode==='fitted');
++  let saw=0;
++  const hook:typeof fn=(C,S,G,T,O,H)=>{
++   if(C===c&&S===s&&G===geo&&T===m&&O===q&&H===null){
++    Reflect.apply(fn,r,[C,S,G,chosen,O,H]);saw++;
++   }else Reflect.apply(fn,r,[C,S,G,T,O,H]);
++  };
++  busy=true;
++  try{q.geometry=geo;r.renderBufferDirect=hook;paint();}
++  finally{r.renderBufferDirect=fn;q.geometry=g;busy=false;if(pending||!live())free();}
++  return saw===1;
++ };
++ return Object.freeze({draw,ready,close:free,meta});
++}
