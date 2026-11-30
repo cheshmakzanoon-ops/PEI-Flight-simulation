@@ -1,0 +1,39 @@
+{
+  "scope": "Detached extension across three literal mapped source chords, independently clipped around old roadway; virtual CPU ground only. No crossing/cap grade/current curb or mount.",
+  "authority": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+  "oldTerrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "groundNormalFit": "original regular N112 0.082m modeled offset; triangle vertices/edges/centroid; no renderer",
+  "clips": [
+    {
+      "chord": 0,
+      "retainedLengthM": 91.42120150716758,
+      "capTriangles": 10,
+      "allVertices": 102,
+      "capAreaM2": 123.4187549136841,
+      "groundMismatchMaximumM": 0.0000018931821593320963,
+      "minimumSourceDryDistanceM": 254,
+      "pinPositions": "07e94b831597ce8d8e5a2bdeea0bed4757116ca6f76954078485e20196bb83b0"
+    },
+    {
+      "chord": 1,
+      "retainedLengthM": 184.45617771092768,
+      "capTriangles": 24,
+      "allVertices": 228,
+      "capAreaM2": 249.01580899094597,
+      "groundMismatchMaximumM": 0.000001903601876282468,
+      "minimumSourceDryDistanceM": 254,
+      "pinPositions": "72f100496f5077f58a113e4ac886daac6c4d1061ee0f5267c5024c526a449641"
+    },
+    {
+      "chord": 2,
+      "retainedLengthM": 68.86514617873098,
+      "capTriangles": 6,
+      "allVertices": 66,
+      "capAreaM2": 92.96791412425227,
+      "groundMismatchMaximumM": 0.00000184217582625823,
+      "minimumSourceDryDistanceM": 254,
+      "pinPositions": "72422ef1611bbf795fbb0127010df303fa1f0a839fdfbba7c05ce5f7b4883336"
+    }
+  ],
+  "totalRetainedM": 344.74252539682624
+}

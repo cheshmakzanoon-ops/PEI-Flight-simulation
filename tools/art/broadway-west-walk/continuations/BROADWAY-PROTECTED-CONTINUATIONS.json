@@ -1,0 +1,152 @@
+{
+  "scope": "Literal source topology and original-geometry 2D exclusions; no curb, measured width, grade, realistic connection or in-flight/crosswalk claim",
+  "oldPeerSource": "2eda5e5ff70768895c827e3ec5747b1f3f5537e51d07733533058e50e3a6001e",
+  "sourcePeerCounts": {
+    "walk": 0,
+    "trail": 0,
+    "parking": 0
+  },
+  "inputReceipt": "71fbeddc6ada3a2d0cc0ca3627081b14a8c48f1069393b9218dd1cd98f4af485",
+  "currentSource": "10aec0a50c85ee422b56a601b353fdfd50d892ebc1f0bfc1a736953053581f0f",
+  "footway": 1285029105,
+  "fullLengthM": 359.61283740334727,
+  "wayEndpointsAndJunctions": [
+    {
+      "node": 11921082128,
+      "registeredSharedWith": [
+        {
+          "osmWay": 181689494,
+          "kind": "residential",
+          "name": "School Street",
+          "crossingTag": null
+        }
+      ],
+      "hasDistinctTaggedCrossingWay": false
+    },
+    {
+      "node": 11921082129,
+      "registeredSharedWith": [
+        {
+          "osmWay": 181691543,
+          "kind": "residential",
+          "name": "Pleasant Street",
+          "crossingTag": null
+        }
+      ],
+      "hasDistinctTaggedCrossingWay": false
+    },
+    {
+      "node": 11921082130,
+      "registeredSharedWith": [
+        {
+          "osmWay": 181691516,
+          "kind": "residential",
+          "name": "Maple Lane",
+          "crossingTag": null
+        }
+      ],
+      "hasDistinctTaggedCrossingWay": false
+    },
+    {
+      "node": 11921082131,
+      "registeredSharedWith": [],
+      "hasDistinctTaggedCrossingWay": false
+    }
+  ],
+  "signedOldRoadTrianglesUsed": 89,
+  "sameSourceOldPolys": 62,
+  "matchedOldAEBTiles": [
+    {
+      "tile": "q032122",
+      "sha256": "f85f4770827eb4dafbef690ce3b4bb6d47d59418676a09d6188f45bd4d187daa"
+    },
+    {
+      "tile": "q032123",
+      "sha256": "20dcee843af2f397f32079bf8d0592ea1b5d52ddca62d3f8c670511d755014a6"
+    }
+  ],
+  "widthHypothesisM": 1.35,
+  "reserveM": 0.125,
+  "computationalExtraM": 0.0001,
+  "perOriginalChord": [
+    {
+      "index": 0,
+      "fullOriginalM": [
+        0,
+        96.00899819850642
+      ],
+      "fullChordLengthM": 96.00899819850642,
+      "strictOriginalOwnersIntervalsM": [
+        [
+          0.3582898681007222,
+          91.77949137526831
+        ]
+      ],
+      "roadOnlyIntervalsM": [
+        [
+          0.3582898681007222,
+          91.77949137526831
+        ]
+      ],
+      "retainedPlanLengthM": 91.42120150716758,
+      "fragmentCount": 1,
+      "sourceNodes": [
+        11921082128,
+        11921082129
+      ]
+    },
+    {
+      "index": 1,
+      "fullOriginalM": [
+        96.00899819850642,
+        286.9734762856274
+      ],
+      "fullChordLengthM": 190.964478087121,
+      "strictOriginalOwnersIntervalsM": [
+        [
+          99.05351279919208,
+          283.50969051011975
+        ]
+      ],
+      "roadOnlyIntervalsM": [
+        [
+          99.05351279919208,
+          283.50969051011975
+        ]
+      ],
+      "retainedPlanLengthM": 184.45617771092768,
+      "fragmentCount": 1,
+      "sourceNodes": [
+        11921082129,
+        11921082130
+      ]
+    },
+    {
+      "index": 2,
+      "fullOriginalM": [
+        286.9734762856274,
+        359.61283740334727
+      ],
+      "fullChordLengthM": 72.63936111771986,
+      "strictOriginalOwnersIntervalsM": [
+        [
+          290.7476912246163,
+          359.61283740334727
+        ]
+      ],
+      "roadOnlyIntervalsM": [
+        [
+          290.7476912246163,
+          359.61283740334727
+        ]
+      ],
+      "retainedPlanLengthM": 68.86514617873098,
+      "fragmentCount": 1,
+      "sourceNodes": [
+        11921082130,
+        11921082131
+      ]
+    }
+  ],
+  "stillHeld": "Actual peer per-draw appearance/contact, local grade joins, actual curb/crossings, north connection, any player output."
+}

@@ -43,3 +43,8 @@ rejected at native scale and remains out of the player.
 The [weathered comparison](weathered/) subdues that glare and keeps the
 same mapped length and ground seat. Its four matched views remain a
 detached study, not an installed sidewalk.
+
+The [full mapped continuation check](continuations/) extends the model
+plan to about 345 m in three separately grounded runs. It keeps the side
+street gaps and the unmatched northern termination unfilled. No longer
+path is currently in the player.

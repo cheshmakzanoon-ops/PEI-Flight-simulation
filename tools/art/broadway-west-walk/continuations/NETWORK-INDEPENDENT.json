@@ -1,0 +1,362 @@
+{
+  "pins": {
+    "plan": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+    "extract": "71fbeddc6ada3a2d0cc0ca3627081b14a8c48f1069393b9218dd1cd98f4af485",
+    "fit": "c81e74d9f28fce76389e3c25e022394d5ba662d61bfd77fbe5c8cbda10884019",
+    "earlierNativeFloor": "2c5cde23103ff02fc874aa096168d1692b7ce959bb8c8fedf6e48adb5704585d",
+    "decodedOtherSource": "2eda5e5ff70768895c827e3ec5747b1f3f5537e51d07733533058e50e3a6001e"
+  },
+  "waySHA": "10aec0a50c85ee422b56a601b353fdfd50d892ebc1f0bfc1a736953053581f0f",
+  "literalRawNodeWays": [
+    {
+      "node": 11921082128,
+      "sha": "5db4d510b0f72ca55878cd924e9e3ff081de3d2f90de8160f901ef3451baa68f",
+      "otherWays": [
+        {
+          "id": 181689494,
+          "kind": "residential",
+          "name": "School Street"
+        }
+      ]
+    },
+    {
+      "node": 11921082129,
+      "sha": "5213e76fd0cae1703803c9d41e5541890f5668b3ab5f8f45fd3cba62d520046b",
+      "otherWays": [
+        {
+          "id": 181691543,
+          "kind": "residential",
+          "name": "Pleasant Street"
+        }
+      ]
+    },
+    {
+      "node": 11921082130,
+      "sha": "de897b0c446cbda4d1cbf05bf2e17541b0923bea86b40eb4661dbf4c5d3d9393",
+      "otherWays": [
+        {
+          "id": 181691516,
+          "kind": "residential",
+          "name": "Maple Lane"
+        }
+      ]
+    },
+    {
+      "node": 11921082131,
+      "sha": "ef3ae5b0823bcd9a4a06688066b6af4675956c1be5fa676fe99ca62e86d9f89d",
+      "otherWays": []
+    }
+  ],
+  "entireSourceLengthM": 359.61283740334727,
+  "totalRetainedLengthM": 344.74252539682624,
+  "discardedChainageM": 14.870312006521033,
+  "deliberatelyUnjoinedSourceNorth": true,
+  "unchangedEarlierNativeFloorPinByCut": {
+    "126": [
+      "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    ],
+    "132": [
+      "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    ],
+    "181": [
+      "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    ],
+    "187": [
+      "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    ]
+  },
+  "exactAllRegularInteriorPYXE": true,
+  "unrelatedCPUvsEarlierNativeRimScalars": 0,
+  "coverModelDryAllBilinearTapsInOuterBand": {
+    "horizontalTapCount": 45,
+    "near": 255,
+    "far": 255,
+    "authored": false
+  },
+  "scope": "Closed virtual render-receiver and old source plan only, not current grade, field-measured width, real crossing/opening, gameplay placement, live stream/compositing or native optics of the longer intervals.",
+  "clips": [
+    {
+      "sourceChord": 0,
+      "retainedStartEndM": [
+        0.3582898681007222,
+        91.77949137526831
+      ],
+      "modelAnalyticWidthMetres": 1.35,
+      "signedTypedGeometry": {
+        "position": "07e94b831597ce8d8e5a2bdeea0bed4757116ca6f76954078485e20196bb83b0",
+        "normal": "7e171fa22de2aae0343e100b3df48c4dd9217820b677acd40f331c83eeb64c7c",
+        "uv": "7b5bbce157df020ea0f3b96f0fc2b252b70f07bcc8bff191060f3ebcbb26241b",
+        "walkStyle": "a87a1f1d231ea355592593ba0f83e5bc743c4f28397b3020865af3e802ea9bde"
+      },
+      "variants": {
+        "logicalSourceAndModel": {
+          "retainedDistancesM": {
+            "walk": 106.39739966358157,
+            "trail": 82.28811399173695,
+            "parking": 152.80089900980258,
+            "road": 0.7069328067558563,
+            "signAEBPlan": 4.715829694107509
+          },
+          "capWidthRailDeviationMaxM": 5.807093668153129e-06,
+          "capAreaM2": 123.4187549136841,
+          "positiveFloorIntersections": 16,
+          "groundFaces": 5,
+          "groundFaceIDs": [
+            13320,
+            13321,
+            13544,
+            13545,
+            13546
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08199858891037337,
+            0.08200210850590395
+          ]
+        },
+        "roundedModelTranslations": {
+          "retainedDistancesM": {
+            "walk": 106.39738904660989,
+            "trail": 82.28781669604683,
+            "parking": 152.80130909376857,
+            "road": 0.7070802049068636,
+            "signAEBPlan": 4.716697119323355
+          },
+          "capWidthRailDeviationMaxM": 0.0008702809318676952,
+          "capAreaM2": 123.4187549136841,
+          "positiveFloorIntersections": 18,
+          "groundFaces": 5,
+          "groundFaceIDs": [
+            13320,
+            13321,
+            13544,
+            13545,
+            13546
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08198289701672223,
+            0.08200412251746769
+          ]
+        },
+        "roundedWorldAdditionDiagnostic": {
+          "retainedDistancesM": {
+            "walk": 106.39719496351445,
+            "trail": 82.28795666113389,
+            "parking": 152.8015952912987,
+            "road": 0.7070716677018931,
+            "signAEBPlan": 4.716411752568388
+          },
+          "capWidthRailDeviationMaxM": 0.0023219449947535775,
+          "capAreaM2": 123.43463706970215,
+          "positiveFloorIntersections": 18,
+          "groundFaces": 5,
+          "groundFaceIDs": [
+            13320,
+            13321,
+            13544,
+            13545,
+            13546
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08197093111603238,
+            0.08203583858415442
+          ]
+        }
+      }
+    },
+    {
+      "sourceChord": 1,
+      "retainedStartEndM": [
+        99.05351279919208,
+        283.50969051011975
+      ],
+      "modelAnalyticWidthMetres": 1.35,
+      "signedTypedGeometry": {
+        "position": "72f100496f5077f58a113e4ac886daac6c4d1061ee0f5267c5024c526a449641",
+        "normal": "59eb8e2da118864fad10ffe637ddba79a831d1b71b5d922fc2b33665db9ffc27",
+        "uv": "958e2c37a9cf491a7698b20048c2beb6fcc437393d51d7dc4916b4d8ccdd1a74",
+        "walkStyle": "823747ea5a9b70c3a048c6fa06eabd8794587d6b40feefe220b34ab571189f44"
+      },
+      "variants": {
+        "logicalSourceAndModel": {
+          "retainedDistancesM": {
+            "walk": 202.92755022397645,
+            "trail": 180.96695227743717,
+            "parking": 233.95853435402867,
+            "road": 0.7004586680384057,
+            "signAEBPlan": 4.53673309224204
+          },
+          "capWidthRailDeviationMaxM": 3.412744416286806e-06,
+          "capAreaM2": 249.01580899094597,
+          "positiveFloorIntersections": 45,
+          "groundFaces": 12,
+          "groundFaceIDs": [
+            12421,
+            12422,
+            12423,
+            12646,
+            12647,
+            12870,
+            12871,
+            13094,
+            13095,
+            13096,
+            13097,
+            13320
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08199838608021537,
+            0.08200187173758167
+          ]
+        },
+        "roundedModelTranslations": {
+          "retainedDistancesM": {
+            "walk": 202.92741390298733,
+            "trail": 180.96666880413832,
+            "parking": 233.9586883074758,
+            "road": 0.700311267894023,
+            "signAEBPlan": 4.53759786141666
+          },
+          "capWidthRailDeviationMaxM": 0.0008663365184247152,
+          "capAreaM2": 249.01580899094597,
+          "positiveFloorIntersections": 46,
+          "groundFaces": 12,
+          "groundFaceIDs": [
+            12421,
+            12422,
+            12423,
+            12646,
+            12647,
+            12870,
+            12871,
+            13094,
+            13095,
+            13096,
+            13097,
+            13320
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.081964858777404,
+            0.0819849974456659
+          ]
+        },
+        "roundedWorldAdditionDiagnostic": {
+          "retainedDistancesM": {
+            "walk": 202.92779157410828,
+            "trail": 180.9670579267798,
+            "parking": 233.95869369903644,
+            "road": 0.7007027266669719,
+            "signAEBPlan": 4.536895029563862
+          },
+          "capWidthRailDeviationMaxM": 0.002431483271718049,
+          "capAreaM2": 249.1387014389038,
+          "positiveFloorIntersections": 34,
+          "groundFaces": 12,
+          "groundFaceIDs": [
+            12421,
+            12422,
+            12423,
+            12646,
+            12647,
+            12870,
+            12871,
+            13094,
+            13095,
+            13096,
+            13097,
+            13320
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08193785659638309,
+            0.08212440263408638
+          ]
+        }
+      }
+    },
+    {
+      "sourceChord": 2,
+      "retainedStartEndM": [
+        290.7476912246163,
+        359.61283740334727
+      ],
+      "modelAnalyticWidthMetres": 1.35,
+      "signedTypedGeometry": {
+        "position": "72422ef1611bbf795fbb0127010df303fa1f0a839fdfbba7c05ce5f7b4883336",
+        "normal": "94cd5c2df8e90646b12927daf0ed93fc3fd41679fcbe3fa3301027e5256498e4",
+        "uv": "2ccb598dbe1df76571433cf1bf2fcd67d8040b899a511e4df72d6b29b94a5c8b",
+        "walkStyle": "354c91e3fcaaa24bc2a42e7a866cf43e82dc5cb4e2a551993c1b9d08fcae52f9"
+      },
+      "variants": {
+        "logicalSourceAndModel": {
+          "retainedDistancesM": {
+            "walk": 393.34424807380987,
+            "trail": 372.6575975274897,
+            "parking": 413.49250346576594,
+            "road": 0.7293830597351936,
+            "signAEBPlan": 5.548486206172114
+          },
+          "capWidthRailDeviationMaxM": 3.567417554917185e-06,
+          "capAreaM2": 92.96791412425227,
+          "positiveFloorIntersections": 8,
+          "groundFaces": 3,
+          "groundFaceIDs": [
+            12197,
+            12420,
+            12421
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08199841569222599,
+            0.08200095211900305
+          ]
+        },
+        "roundedModelTranslations": {
+          "retainedDistancesM": {
+            "walk": 393.34404232014265,
+            "trail": 372.65731276153997,
+            "parking": 413.4924616025221,
+            "road": 0.7291919616796094,
+            "signAEBPlan": 5.549349358197239
+          },
+          "capWidthRailDeviationMaxM": 0.0008652919868825659,
+          "capAreaM2": 92.96791412425227,
+          "positiveFloorIntersections": 10,
+          "groundFaces": 3,
+          "groundFaceIDs": [
+            12197,
+            12420,
+            12421
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08196413625350374,
+            0.08197292549255764
+          ]
+        },
+        "roundedWorldAdditionDiagnostic": {
+          "retainedDistancesM": {
+            "walk": 393.34377142370136,
+            "trail": 372.6577921815908,
+            "parking": 413.4922336104854,
+            "road": 0.7289246031336147,
+            "signAEBPlan": 5.5500886725844625
+          },
+          "capWidthRailDeviationMaxM": 0.0021282441910279726,
+          "capAreaM2": 92.91855812072754,
+          "positiveFloorIntersections": 8,
+          "groundFaces": 3,
+          "groundFaceIDs": [
+            12197,
+            12420,
+            12421
+          ],
+          "minMaxContinuousCapAboveRegularRenderingFacetM": [
+            0.08199085261068717,
+            0.08210394344838079
+          ]
+        }
+      }
+    }
+  ]
+}
