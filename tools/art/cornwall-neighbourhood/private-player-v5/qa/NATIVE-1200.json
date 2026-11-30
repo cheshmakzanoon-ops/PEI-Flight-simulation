@@ -1,0 +1,131 @@
+{
+  "archiveSHA256": "1b3036802cc4f537ad6112c260c749e370334d905289a8a4dec1eef860e5ec1a",
+  "assetClosureSHA256": "a91011720deb52df2dc7a9e8c3427146df5d3f47eba2f43e027e772fda00ad48",
+  "cases": [
+    {
+      "admittedOptionalTransportCount": 0,
+      "choice": "preview",
+      "exposedAppDiagnostics": false,
+      "nativeProbeSHA256": "0da5fa231f0530fc205f1bcf62f45b33feedaafc3b67f2d763f6676a8c892caf",
+      "nativeReceiptSHA256": "eb8d9a131f5ccc6937562838a0c842cc0a4f23771af52bda69d9be056ec9546b",
+      "pageErrors": 0,
+      "qaRunnerSHA256": "5a1bf40ecb19720c78532b2cee764984846583a3af57a86ea5f56f4fbdb126f9",
+      "test": {
+        "authorActualEyeDisplacementM": 25.19931797048579,
+        "authorSceneryAlongM": [
+          150.06564396578463,
+          175.2592759297187
+        ],
+        "authorSceneryLateralM": [
+          -3.004428485859087,
+          -3.5084560970806606
+        ],
+        "beforeEarlyScopeOldSceneryFrames": 30,
+        "nativeOldAfterV": {
+          "frames": 9,
+          "sceneryCameraAlongM": null,
+          "sceneryCameraLateralM": null,
+          "seq": [
+            108,
+            122
+          ]
+        },
+        "nativeOldAtSameSceneryBeforeRangeExit": {
+          "frames": 9,
+          "sceneryCameraAlongM": [
+            267.5852218306093,
+            302.9572156269266
+          ],
+          "sceneryCameraLateralM": [
+            -5.35512305474964,
+            -6.062567087742238
+          ],
+          "seq": [
+            131,
+            143
+          ]
+        },
+        "positiveMovingFrames": 6
+      }
+    },
+    {
+      "admittedOptionalTransportCount": 0,
+      "choice": "ordinary",
+      "exposedAppDiagnostics": false,
+      "nativeProbeSHA256": "0da5fa231f0530fc205f1bcf62f45b33feedaafc3b67f2d763f6676a8c892caf",
+      "nativeReceiptSHA256": "eb8d9a131f5ccc6937562838a0c842cc0a4f23771af52bda69d9be056ec9546b",
+      "pageErrors": 0,
+      "qaRunnerSHA256": "5a1bf40ecb19720c78532b2cee764984846583a3af57a86ea5f56f4fbdb126f9",
+      "test": {
+        "authorFrames": 0,
+        "nativeOldChase": {
+          "frames": 7,
+          "sceneryCameraAlongM": null,
+          "sceneryCameraLateralM": null,
+          "seq": [
+            41,
+            47
+          ]
+        },
+        "nativeOldInRangeScenery": {
+          "frames": 9,
+          "sceneryCameraAlongM": [
+            170.7635585128646,
+            211.09410615182196
+          ],
+          "sceneryCameraLateralM": [
+            -3.4182135969937164,
+            -4.226312197197132
+          ],
+          "seq": [
+            94,
+            110
+          ]
+        }
+      }
+    },
+    {
+      "admittedOptionalTransportCount": 0,
+      "choice": "launcher-original",
+      "exposedAppDiagnostics": false,
+      "nativeProbeSHA256": "0da5fa231f0530fc205f1bcf62f45b33feedaafc3b67f2d763f6676a8c892caf",
+      "nativeReceiptSHA256": "eb8d9a131f5ccc6937562838a0c842cc0a4f23771af52bda69d9be056ec9546b",
+      "pageErrors": 0,
+      "qaRunnerSHA256": "5a1bf40ecb19720c78532b2cee764984846583a3af57a86ea5f56f4fbdb126f9",
+      "test": {
+        "authorFrames": 0,
+        "nativeOldChase": {
+          "frames": 6,
+          "sceneryCameraAlongM": null,
+          "sceneryCameraLateralM": null,
+          "seq": [
+            22,
+            27
+          ]
+        },
+        "nativeOldInRangeScenery": {
+          "frames": 9,
+          "sceneryCameraAlongM": [
+            170.22013592137267,
+            210.53369464591458
+          ],
+          "sceneryCameraLateralM": [
+            -3.4073910738762905,
+            -4.213650199418481
+          ],
+          "seq": [
+            74,
+            90
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Extracted exact original V1 and V5 private launcher; real native WebGL and authentic user controls; no hardware-general or motion-optics release.",
+  "verified": true,
+  "viewport": [
+    1200,
+    760,
+    1
+  ]
+}

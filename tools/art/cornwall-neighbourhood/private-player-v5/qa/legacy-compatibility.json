@@ -1,0 +1,56 @@
+[
+  {
+    "broadway": false,
+    "complete": true,
+    "exit": {
+      "lot": 0,
+      "port": 6,
+      "remain": 6,
+      "stock": 52
+    },
+    "name": "KENSINGTON",
+    "nativeLogSHA256": "bf184971c41f582b71fa345c846f270b0f98687954a7c2c7f589aa63fb3b2ef5",
+    "optionalTransportAborts": 2,
+    "preview": {
+      "lot": 0,
+      "port": 6,
+      "remain": 6,
+      "stock": 52
+    },
+    "reentry": {
+      "lot": 0,
+      "port": 6,
+      "remain": 6,
+      "stock": 65
+    },
+    "scope": "Exact V5 launcher compatibility smoke; no optional transport completeness claim.",
+    "view": "1200x760"
+  },
+  {
+    "broadway": true,
+    "complete": true,
+    "exit": {
+      "lot": 6,
+      "port": 0,
+      "remain": 0,
+      "stock": 27
+    },
+    "name": "BROADWAY",
+    "nativeLogSHA256": "770063019afebe2ed59d35767c46eb9265d70eff932c97ef3baeaed3c5bb8cb3",
+    "optionalTransportAborts": 0,
+    "preview": {
+      "lot": 6,
+      "port": 0,
+      "remain": 0,
+      "stock": 27
+    },
+    "reentry": {
+      "lot": 6,
+      "port": 0,
+      "remain": 0,
+      "stock": 40
+    },
+    "scope": "Exact V5 launcher compatibility smoke; no optional transport completeness claim.",
+    "view": "1200x760"
+  }
+]

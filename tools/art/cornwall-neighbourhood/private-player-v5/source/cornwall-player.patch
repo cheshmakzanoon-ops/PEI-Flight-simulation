@@ -1,0 +1,305 @@
+diff --git a/src/main.ts b/src/main.ts
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -167,6 +167,7 @@
+  daltonCampusSiteAdmitted, daltonCampusTakeReady } from './app/dalton-campus-option.ts';
+ import { clamp, RAD, geographic } from './sim/geo.ts';
+ import {terrainLookout} from './sim/lookout-view.ts';
++import {CORNWALL_STOCK_PASS} from './sim/cornwall-roof-pass.ts';
+ import {observerView} from './sim/observer-view.ts';
+ import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
+ import {verifyDecodedCover} from './sim/cover-proof.ts';
+@@ -207,6 +208,8 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
++ const cornOption=frontChoice.stockSearch==='?departure=cornwall-roof-low&cornwallRoof=1&sceneryObserver';
++ const cornStockOption=frontChoice.stockSearch==='?departure=cornwall-roof-low&cornwallRoof=0&sceneryObserver';
+  const portOption=frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&portBuildings=1&sceneryObserver';
+  const portStock=frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&portBuildings=0&sceneryObserver';
+  const terrainSide=portOption||portStock?'port':undefined;
+@@ -250,6 +253,7 @@
+  const pointPrimSites=pointPrimDepartureAvailable(options)?[...STOCK_SITES,POINT_PRIM_DEPARTURE]:STOCK_SITES;
+  const SITES=[...pointPrimSites,...REGIONAL_CANOPY_DEPARTURES,KINGS_MAPPED_FARMLAND_DEPARTURE,PRINCE_MAPPED_FARMLAND_DEPARTURE,WOOD_ISLANDS_HARBOUR_DEPARTURE];
+  if(kChoice)SITES.push(KENSINGTON_ROUTE);
++ if(cornOption||cornStockOption)SITES.push(CORNWALL_STOCK_PASS);
+  const wantsPointPrim=pointPrimRequested(options);
+  let woodSkyAddon:Readonly<{runtime:typeof import('./render/wood-sky-optional-runtime.ts');
+   bounds:import('./render/wood-stock-shadow-bounds.ts').WoodStockShadowBounds}>|undefined;
+@@ -686,7 +690,7 @@
+  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
+  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
+  let seacowClay:SeacowClayPreview|undefined,forestPreview:GeorgetownWoodlandAir|undefined;
+- const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;if(view!==3){kPilot?.leave();if(portPhase==='active')portEnd();}ui.setCamera(names[view]);snap=true;};
++ const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;if(view!==3){kPilot?.leave();if(portPhase==='active')portEnd();if(cornPhase==='active')cornEnd();}ui.setCamera(names[view]);snap=true;};
+  const input=new Input(code=>{if(!ui)return;
+   if(code==='Escape'){
+    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
+@@ -1004,7 +1008,25 @@
+   !world.activeGroundGrade&&!world.buildingShadows&&kScoped()&&f.status==='flying'&&
+   (ui.mode==='dispatch'||ui.mode==='flight'||ui.mode==='paused');
+  const portEnd=()=>{portPhase='stock';portStage?.close();portStage=undefined;portFlight=undefined;};
+- const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false,requestedPort=false)=>{
++ type CornFinish=NonNullable<Awaited<ReturnType<typeof import('./render/cornwall-fit/native.ts').prepareCornwall>>>;
++ let cornStage:CornFinish|undefined,cornPhase:'waiting'|'loading'|'ready'|'active'|'stock'=cornOption?'waiting':'stock';
++ let cornFlight:typeof f|undefined,cornButton:HTMLButtonElement|undefined;
++ const cornHref=location.href,cornAbort=new AbortController(),cornOrigin=projectSite(CORNWALL_STOCK_PASS.lon,CORNWALL_STOCK_PASS.lat);
++ const cornHeld=()=>cornOption&&cornPhase!=='stock'&&location.href===cornHref&&!cornAbort.signal.aborted&&kRaster()&&
++  !world.activeGroundGrade&&!world.buildingShadows&&ui.selected===activeSite&&SITES[activeSite]===CORNWALL_STOCK_PASS&&f.status==='flying'&&
++  (ui.mode==='dispatch'||ui.mode==='flight'||ui.mode==='paused');
++ const cornEnd=()=>{cornPhase='stock';cornAbort.abort();cornStage?.close();cornStage=undefined;cornFlight=undefined;};
++ const cornD=()=>Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z);
++ const cornCanStay=()=>cornHeld()&&cornPhase==='active'&&f===cornFlight&&view===3&&ui.mode!=='dispatch'&&cornD()<=370;
++ const cornPaint=()=>cornCanStay()&&cornD()>=155;
++ const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false,requestedPort=false,requestedCornwall=false)=>{
++  if(cornOption){
++   if(requestedCornwall){
++    if(!trustedBegin||cornPhase!=='ready'||ui.mode!=='dispatch'||f.time!==0||
++      i!==activeSite||!cornHeld()||!cornStage?.ready())return;
++    view=3;ui.setCamera(names[view]);snap=true;cornPhase='active';
++   }else cornEnd();
++  }
+   if(portOption){
+    if(requestedPort){
+     if(!trustedBegin||portPhase!=='ready'||ui.mode!=='dispatch'||f.time!==0||i!==activeSite||
+@@ -1109,6 +1131,7 @@
+   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
+   reposition(i);
+   if(requestedPort)portFlight=f;
++  if(requestedCornwall)cornFlight=f;
+   princeDispatchClearance=princeReadyAtClick?f:undefined;
+   princeMeasuredFlight=undefined;princeHeldFlight=undefined;
+   if(shoulderRoute&&kingsShoulder)kingsShoulder.begin(f,shoulderFromDispatch,world.groundHeight(f.x,f.z));
+@@ -1214,6 +1237,17 @@
+   }},SITES,
+   {search:standardSearch,url:standardURL.href,landmarkURL:landmarkURL.href,reloadFallback:daltonCampusReloadFallback(lightOption.explicit?{[NORTH_CAPE_LIGHT_ROUTE]:'northcape-wind-low'}:undefined,daltonAsked),
+    shadowPreview:{url:location.href,supported:localBuildingShadowSupported(renderer.capabilities.maxTextureSize)}});
++ if(cornOption){
++  const startButton=document.querySelector<HTMLButtonElement>('#dispatch #start');
++  if(startButton){
++   const x=cornButton=document.createElement('button');x.id='cornwall-roof-begin';x.type='button';x.className='gold';
++   x.hidden=true;x.disabled=true;x.textContent='Begin with Cornwall roof detail · Scenery view';
++   startButton.insertAdjacentElement('afterend',x);
++   x.addEventListener('click',e=>start(ui.selected,e.isTrusted,false,false,false,true));
++  }
++  window.addEventListener('pagehide',cornEnd,{once:true});
++  renderer.domElement.addEventListener('webglcontextlost',cornEnd,{once:true});
++ }
+  if(portOption){
+   const begin=document.querySelector<HTMLButtonElement>('#dispatch #start');
+   if(begin){
+@@ -1794,6 +1828,9 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(cornPaint()&&cornStage){
++     if(!cornStage.draw('fitted',()=>renderer.render(scene,camera)))cornEnd();
++    }
+     else if(portPhase==='active'&&portStage&&lookoutIsMounted&&kD()>=190&&kD()<=320){
+      const stage=portStage,seen=stage.paint(()=>renderer.render(scene,camera));if(seen==='ended')portEnd();
+     }
+@@ -1827,6 +1864,22 @@
+  const standardBody=()=>{
+    if(portPhase==='active'&&(!portHeld()||f!==portFlight||view!==3||kD()>320||!portStage?.ready()))portEnd();
+    if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
++   if(cornOption){
++    if(cornPhase==='active'&&(!cornCanStay()||!cornStage?.ready()))cornEnd();
++    if(cornPhase==='waiting'&&cornHeld()&&ui.mode==='dispatch'&&f.time===0&&terrainSha===KENSINGTON_TILE.terrain){
++     const proof=buildings?.cornwallOriginalFitOwner();
++     if(proof){
++      cornPhase='loading';
++      void import('./render/cornwall-fit/native.ts').then(m=>m.prepareCornwall(proof,renderer,scene,camera,cornHeld,cornPaint,cornAbort.signal))
++       .then(stage=>{
++        if(stage&&cornPhase==='loading'&&cornHeld()&&ui.mode==='dispatch'){cornStage=stage;cornPhase='ready';}
++        else{stage?.close();if(cornPhase==='loading')cornEnd();}
++       }).catch(cornEnd);
++     }
++    }
++    if(cornButton){const yes=cornPhase==='ready'&&ui.mode==='dispatch'&&cornHeld()&&cornStage?.ready()===true;
++     cornButton.hidden=!yes;cornButton.disabled=!yes;}
++   }
+    if(!portOption)return;
+    if(portPhase==='waiting'&&portHeld()&&ui.mode==='dispatch'&&f.time===0){
+     const offer=portOwner?.();
+diff --git a/src/render/buildings.ts b/src/render/buildings.ts
+--- a/src/render/buildings.ts
++++ b/src/render/buildings.ts
+@@ -268,6 +268,19 @@
+   this.kensingtonObserver={renderer,camera,eligible};
+   return ()=>{const q=this.kensingtonPaint;return q?.current()?q:undefined;};
+  }
++ /** Exact Cornwall private preview owner. Same terrain/atlas/native slot; no
++  * visibility, pull, replacement, private geometry or default change. */
++ cornwallOriginalFitOwner(){
++  const id='q031111',t=this.tiles.find(v=>v.id===id),m=this.meshes.get(id);
++  if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557'||
++    !t||t.offset!==544167||t.bytes!==23655||t.count!==577||!m||!(m.material instanceof THREE.ShaderMaterial))return;
++  const g=m.geometry,material=m.material;
++  const current=()=>this.meshes.get(id)===m&&this.wanted.has(id)&&m.parent===this.scene&&m.visible&&!m.castShadow&&
++    !this.shadowedBuildings&&m.material===material&&material===this.mat&&m.geometry===g&&m.layers.mask===1&&
++    g.getAttribute('position')?.count===31812&&g.getIndex()===null&&g.groups.length===0;
++  if(!current())return;
++  return Object.freeze({mesh:m as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,current});
++ }
+  private tiles:BoundTile[]=[];private pack:PackedBytes;private t:Terrain;private scene:THREE.Scene;
+  private meshes=new Map<string,THREE.Mesh>();private loading=new Set<string>();private wanted=new Set<string>();private work:BoundTile[]=[];private failed=new Set<string>();
+  private readonly fitted:boolean;private readonly farms:boolean;private readonly homes:boolean;private readonly atlasHash:string|undefined;
+diff --git a/src/sim/cornwall-roof-pass.ts b/src/sim/cornwall-roof-pass.ts
+new file mode 100644
+--- /dev/null
++++ b/src/sim/cornwall-roof-pass.ts
+@@ -0,0 +1,8 @@
++import type {Site} from './places.ts';
++export const CORNWALL_STOCK_PASS=Object.freeze({
++ id:'cornwall-roof-low',name:'Cornwall · neighbourhood low pass',region:'Queens County',
++ lon:-63.210003053572606,lat:46.2397464876677,heading:248.97391439894218,height:68,
++ note:'Virtual sightseeing above Cornwall. The ordinary flight model and existing Scenery view are unchanged.',
++} satisfies Site);
++export const CORNWALL_STOCK_OPT='?departure=cornwall-roof-low&sceneryObserver&diagnostics';
++export const CORNWALL_STOCK_RANGES=Object.freeze([[220,228],[285,293]] as const);
+diff --git a/src/render/cornwall-fit/finish.ts b/src/render/cornwall-fit/finish.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/finish.ts
+@@ -0,0 +1,47 @@
++/** Original game art on the old pitched cap. No surveyed eave, current
++ * finish, roof shape, datum, future architecture or material inference. */
++const uvary='varying vec2 uv2d;varying vec3 tint,wp,normalW;varying float roof,facade;';
++const head='void main(){vec4 p=modelMatrix*vec4(position,1.);';
++const legacy=' }else{c*=1.-.11*fine*band(uv2d.x*1.8,.0,.17);}';
++const mw=`
++ vec2 cwPlan=uv2d-vec2(-125.0462646484375,28.068174362182617);
++ vec2 cwDirection=vec2(.3216544286411146,.9468571320614099);
++ float cwAlong=dot(cwPlan,cwDirection);
++ float cwAcross=dot(cwPlan,vec2(cwDirection.y,-cwDirection.x));
++ float cwDown=length(vec2(cwAcross,cwAcross*.606839));
++ float cwDN=max(.001,abs(dFdx(cwDown))+abs(dFdy(cwDown)));
++ float cwUN=max(.001,abs(dFdx(cwAlong))+abs(dFdy(cwAlong)));
++ if(cwRoofGain==1.&&cwRoofSurface>.5&&roof==1.&&facade==0.){
++  // Folded asphalt-shingle courses and subtle overlapping ridge paper;
++  // aggregate and offset joints are averaged away before pixel scale.
++  float cwPeriod=1./.302;
++  float cwDistance=1.-smoothstep(155.,310.,d);
++  float cwNear=1.-smoothstep(.11,.45,cwDN);
++  float cwRidge=1.-smoothstep(.105,.238+min(cwDN,.33),cwDown);
++  float cwEdge=smoothstep(4.79,5.265,cwDown);
++  float cwRows=band(cwDown*cwPeriod,.032,.16);
++  float cwPair=mod(floor(cwDown*cwPeriod),2.);
++  float cwJoint=band(cwAlong/.392+cwPair*.5,.012,.096);
++  float cwTile=(warmWindowHash(floor(vec2(cwAlong/.392+cwPair*.5,cwDown*cwPeriod)))-.5)*
++   (1.-smoothstep(.095,.31,max(cwUN,cwDN)));
++  vec2 cwMacro=vec2(cwAlong*.227,cwAcross*.421);vec2 cwBlock=floor(cwMacro),cwF=fract(cwMacro);
++  cwF=cwF*cwF*(3.-2.*cwF);
++  float cwMelt=mix(mix(warmWindowHash(cwBlock),warmWindowHash(cwBlock+vec2(1.,0.)),cwF.x),
++   mix(warmWindowHash(cwBlock+vec2(0.,1.)),warmWindowHash(cwBlock+vec2(1.,1.)),cwF.x),cwF.y);
++  float cwWear=.38+.48*cwMelt+.19*cwTile;
++  vec3 cwShingles=mix(vec3(.078,.079,.077),vec3(.146,.139,.128),cwWear);
++  cwShingles*=1.-cwNear*(.14*cwRows+.10*cwJoint)-.095*cwEdge;
++  float cwCapLap=(1.-smoothstep(.13,.50,cwUN))*band(cwAlong/.32,.025,.17);
++  vec3 cwCap=mix(cwShingles,vec3(.147,.143,.133),.40)*(1.-.12*cwCapLap);
++  c=mix(c,mix(cwShingles,cwCap,cwRidge*.72),cwDistance);
++ }
++`;
++const one=(s:string,k:string)=>s.split(k).length===2;
++export function cornwallRoofFinish(V:string,F:string){
++ if(!one(V,uvary)||!one(F,uvary)||!one(V,head)||!one(F,legacy)||/cwRoofGain|cwRoofSurface/.test(V+F))return;
++ return {
++  vertexShader:V.replace(uvary,uvary+'\n attribute float cwRoofMark;flat out float cwRoofSurface;\n')
++     .replace(head,'void main(){cwRoofSurface=cwRoofMark;vec4 p=modelMatrix*vec4(position,1.);'),
++  fragmentShader:F.replace(uvary,uvary+'\n uniform float cwRoofGain;flat in float cwRoofSurface;\n').replace(legacy,legacy+'\n'+mw),
++ };
++}
+diff --git a/src/render/cornwall-fit/geometry-index.json b/src/render/cornwall-fit/geometry-index.json
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/geometry-index.json
+@@ -0,0 +1 @@
++{"oldRows":31812,"newRows":31812,"sourceWire":"d715f8aada1b4d59e2ae90f36dd32ee0fc7c5ba13771f02f93d9b7933d9ecfa2","liveModel":[1,0,0,0,0,1,0,0,0,0,1,0,-947.4423062889116,0,29028.43866986403,1],"cap":[24066,24078],"lane":{"color":{"size":3,"u8":false,"stock":"acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01","fitted":"acce4f027605fb6acf6dc943393bd53e196d98892431b08502af1bc60840fc01"},"facadeStyle":{"size":1,"u8":true,"stock":"8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391","fitted":"8d789244aec132c710e6016af1b2bb1163dac208d64bc04d8fa3df5da44d4391"},"normal":{"size":3,"u8":false,"stock":"2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223","fitted":"2f129839807af61f007fcb86072bb4b785a9280210cb7720926cc9d9ff8ee223"},"position":{"size":3,"u8":false,"stock":"ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69","fitted":"ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69"},"topFlag":{"size":1,"u8":false,"stock":"3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479","fitted":"3eee0fc342312cf8bc4984f412745e12d924d8501a365d1de928452dadfea479"},"uv":{"size":2,"u8":false,"stock":"c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c","fitted":"c27e6db31f4c567a05a6c6849a2dc4f36b7c2cbf2921e16f3753a17e5e78016c"}},"markSHA":"b5a8606f6c2acd9b2795855ef3d86a44fc0dad9ad5247fedcabea988baf832df"}
+diff --git a/src/render/cornwall-fit/native.ts b/src/render/cornwall-fit/native.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/cornwall-fit/native.ts
+@@ -0,0 +1,83 @@
++import {BufferAttribute,BufferGeometry,DoubleSide,Material,Mesh,ShaderMaterial,type PerspectiveCamera,type Scene,type WebGLRenderer}from 'three';
++import meta from './geometry-index.json';
++import {cornwallRoofFinish}from './finish.ts';
++type Offer=Readonly<{mesh:Mesh<BufferGeometry,ShaderMaterial>;current:()=>boolean}>;
++const bytes=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
++const hash=async(q:ArrayBufferView)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(bytes(q)))),n=>n.toString(16).padStart(2,'0')).join('');
++const exact=(a:readonly number[],b:readonly number[])=>a.length===b.length&&a.every((x,i)=>Object.is(x,b[i]));
++/** One already pitched old virtual roof. No fitted mesh, eave or height
++ * adjustment. Preserve all six native old geometric attribute payloads. */
++export async function prepareCornwall(offer:Offer,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,
++ held:()=>boolean,permit:()=>boolean,signal:AbortSignal){
++ const q=offer.mesh,g=q.geometry,m=q.material,gl=r.getContext(),before=q.onAfterRender,
++   V=m.vertexShader,F=m.fragmentShader;
++ const unchanged=()=>!signal.aborted&&held()&&offer.current()&&r.getContext()===gl&&!gl.isContextLost()&&
++   r.getRenderTarget()===null&&!r.xr.isPresenting&&!r.shadowMap.enabled&&!r.getScissorTest()&&!s.overrideMaterial&&
++   m.side===DoubleSide&&!m.transparent&&m.depthWrite&&m.depthTest&&m.vertexShader===V&&m.fragmentShader===F&&
++   q.parent===s&&q.geometry===g&&q.material===m&&q.onAfterRender===before&&exact(q.matrixWorld.elements,meta.liveModel)&&
++   g.getIndex()===null&&g.groups.length===0&&!g.indirect&&g.drawRange.start===0&&g.drawRange.count===Infinity;
++ if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.SAMPLES)!==4||!unchanged())return;
++ const pins=Object.entries(meta.lane).map(([name,p])=>{
++  const a=g.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.count!==31812||a.itemSize!==p.size||a.normalized||
++    (p.u8?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
++  return {name,p,a,ver:a.version,b:a.array,snap:a.array.slice()};
++ });
++ if(pins.some(a=>!a)||!g.boundingSphere)return;
++ const a=pins as NonNullable<(typeof pins)[number]>[];
++ const [signed,v,f]=await Promise.all([Promise.all(a.map(x=>hash(x.snap))),
++   hash(new TextEncoder().encode(V)),hash(new TextEncoder().encode(F))]);
++ if(v!=='0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5'||
++    f!=='cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d')return;
++ const live=()=>unchanged()&&a.every(x=>g.getAttribute(x.name)===x.a&&x.a.array===x.b&&x.a.version===x.ver);
++ if(!live()||a.some((x,i)=>{
++  const old=bytes(x.b),copy=bytes(x.snap);
++  return signed[i]!==x.p.stock||old.length!==copy.length||!old.every((u,j)=>u===copy[j]);
++ }))return;
++ const pos=g.getAttribute('position'),uv=g.getAttribute('uv'),cap=g.getAttribute('topFlag'),facade=g.getAttribute('facadeStyle');
++ const mark=new Uint8Array(31812);
++ for(let i=24066;i<24078;i++){
++  if(cap.getX(i)!==1||facade.getX(i)!==0||uv.getX(i)!==pos.getX(i)||uv.getY(i)!==pos.getZ(i))return;
++  mark[i]=1;
++ }
++ if(await hash(mark)!==meta.markSHA||!live())return;
++ const shader=cornwallRoofFinish(V,F);if(!shader)return;
++ const copy=new BufferGeometry();
++ for(const x of a)copy.setAttribute(x.name,new BufferAttribute(x.snap,x.a.itemSize));
++ copy.setAttribute('cwRoofMark',new BufferAttribute(mark,1,false));
++ copy.boundingSphere=g.boundingSphere.clone();copy.boundingBox=g.boundingBox?.clone()??null;
++ let dead=false,busy=false,pending=false,material:ShaderMaterial|undefined;
++ const free=()=>{if(dead)return;if(busy){pending=true;return;}dead=true;copy.dispose();material?.dispose();};
++ const getMaterial=()=>{
++  if(material)return material;
++  const out=new ShaderMaterial();
++  Material.prototype.copy.call(out,m);
++  out.uniforms={...m.uniforms,cwRoofGain:{value:0}};
++  out.uniformsGroups=m.uniformsGroups.slice();out.defines={...m.defines};
++  out.wireframe=m.wireframe;out.wireframeLinewidth=m.wireframeLinewidth;
++  out.fog=m.fog;out.lights=m.lights;out.clipping=m.clipping;
++  out.extensions={...m.extensions};out.glslVersion=m.glslVersion;
++  out.defaultAttributeValues={...m.defaultAttributeValues};out.index0AttributeName=m.index0AttributeName;
++  out.uniformsNeedUpdate=m.uniformsNeedUpdate;
++  out.vertexShader=shader.vertexShader;out.fragmentShader=shader.fragmentShader;out.onBeforeCompile=m.onBeforeCompile.bind(m);
++  out.customProgramCacheKey=()=>m.customProgramCacheKey()+'|cornwall-404-virtual-roof-optics-v1';
++  return material=out;
++ };
++ const ready=()=>!dead&&!pending&&!busy&&live();
++ const draw=(mode:'fitted',paint:()=>void)=>{
++  if(!ready()||!permit()){paint();return false;}
++  const geo=copy,chosen=getMaterial(),fn=r.renderBufferDirect;
++  chosen.uniforms.cwRoofGain.value=1;
++  let saw=0;
++  const hook:typeof fn=(C,S,G,T,O,H)=>{
++   if(C===c&&S===s&&G===geo&&T===m&&O===q&&H===null){
++    Reflect.apply(fn,r,[C,S,G,chosen,O,H]);saw++;
++   }else Reflect.apply(fn,r,[C,S,G,T,O,H]);
++  };
++  busy=true;
++  try{q.geometry=geo;r.renderBufferDirect=hook;paint();}
++  finally{r.renderBufferDirect=fn;q.geometry=g;busy=false;if(pending||!live())free();}
++  return saw===1;
++ };
++ return Object.freeze({draw,ready,close:free,meta});
++}

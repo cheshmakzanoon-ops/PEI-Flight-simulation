@@ -1,0 +1,27 @@
+PEI FLIGHT SIM | PRIVATE CORNWALL & KENSINGTON V5 PLAYTEST
+=======================================================
+You need the original "PEI Flight Sim - Kensington Playtest.zip".
+You do not need to install V2, V3, or V4. Keep the original ZIP intact.
+
+1. Extract this V5 update. Put the original playtest ZIP beside play-v5.py
+   and assets-v5.zip.
+2. Run the appropriate command in this folder:
+     Windows: py -3 play-v5.py
+     macOS / Linux: python3 play-v5.py
+3. Chrome or Edge with WebGL 2 is recommended. Use 100% zoom and a browser
+   viewport of 1200x760 or 1280x720 CSS pixels at device pixel ratio 1.
+   If the optional button is unavailable, use ordinary Begin flight.
+4. For the Cornwall scene choose "Begin with Cornwall roof detail".
+   Keep neutral heading for the first few simulator seconds. In Scenery
+   view, watch the broad near-left roof; press P if you want to pause.
+   Pressing V to leave Scenery ends the roof preview for that flight.
+5. To revisit the four Kensington façades, add --kensington to the same
+   command. For the earlier Broadway corner, use --broadway instead.
+   Ordinary Begin flight always uses original building geometry/materials.
+
+The Cornwall material changes one existing roof. It is original art, not
+a survey of the actual roof’s current materials or eaves. Neither
+Cornwall nor Kensington changes flight physics, pavement or the island
+outside the selected parts of these buildings.
+
+The launcher runs only on your computer. Stop its terminal with Ctrl+C.
