@@ -1,0 +1,423 @@
+{
+  "scope": "Two locally registered illustrative recessed wall specimens. No current as-built claim, game binary, stock suppression, door, ground grading, roof, photograph, or real material map.",
+  "exactSourceRows": [
+    {
+      "i": 71,
+      "edge": 0,
+      "priorWallSpan": [
+        4935,
+        4941
+      ],
+      "eyes": [
+        222.8291899442585,
+        286.12499718487845
+      ]
+    },
+    {
+      "i": 85,
+      "edge": 2,
+      "priorWallSpan": [
+        5799,
+        5805
+      ],
+      "eyes": [
+        222.8291899442585,
+        286.12499718487845
+      ]
+    }
+  ],
+  "material": {
+    "drawsWithinDetachedStudy": 1,
+    "geometryTriangles": 436,
+    "notProvenNative": true,
+    "surface": "opaque matte baked original vertex pigments with true geometry; dim sky-tinted glass substitute"
+  },
+  "rawGeometryLanes": {
+    "position": {
+      "file": "position.bin",
+      "bytes": 15696,
+      "sha256": "d17fe0b51fa37555b50fc23880691cda5ab2086b5f7f622f69388186cbbbe450"
+    },
+    "color": {
+      "file": "color.bin",
+      "bytes": 15696,
+      "sha256": "cf1ef6f8357f2acc06b7b01359a7b2f25df18087424ec89b0f35df0052f24e58"
+    },
+    "_apertureRole": {
+      "file": "_apertureRole.bin",
+      "bytes": 1308,
+      "sha256": "f94997ec99a9b3e250c75004b84fc344428ac7c4ff384f31ab134468cfb38208"
+    },
+    "_ownerSlot": {
+      "file": "_ownerSlot.bin",
+      "bytes": 1308,
+      "sha256": "715209716aa75e5bde9295edffa691a5cb7419218571968b2ed5a30ef25bda86"
+    },
+    "normal": {
+      "file": "normal.bin",
+      "bytes": 15696,
+      "sha256": "a0ea2e1b0d21c62d77c435e072bfaf0f003072e2fac4d4c29e63965af0e1466f"
+    }
+  },
+  "optionalFutureOriginalComplementOnly": {
+    "file": "future-unchanged-stock-complement.u16le.bin",
+    "bytes": 63600,
+    "sha256": "e326bc84a0a2a08f397dfd9f2933ceddf66dab462c40851ed04d955ac7ca3ff4"
+  },
+  "glb": {
+    "file": "lacardy-stock-wall-pair.glb",
+    "bytes": 59680,
+    "sha256": "c874021a4d76797dd2c066f6911b92daa7e028c2fa629e0d7ce4cdec8cc531fe"
+  },
+  "authoredOutput": [
+    {
+      "own": 71,
+      "edge": 0,
+      "original": [
+        4935,
+        4941
+      ],
+      "vertexSpan": [
+        0,
+        564
+      ],
+      "stations": {
+        "widthM": 13.48693250308224,
+        "topM": 23.24057960510254,
+        "toeA": 15.949071884155273,
+        "toeB": 15.580090522766113,
+        "meanHeightM": 7.475998401641846,
+        "rigidBuryRange": [
+          0.5969977296739728,
+          0.7110217476829206
+        ]
+      },
+      "cavities": [
+        {
+          "outer": [
+            1.44,
+            17.429071884155274,
+            4.36,
+            19.109071884155274
+          ],
+          "final": [
+            1.706,
+            17.682071884155274,
+            4.094,
+            18.910071884155276
+          ],
+          "setbackM": 0.239,
+          "glassProbes": [
+            [
+              2.3503300000000005,
+              18.234671884155276
+            ],
+            [
+              3.61683,
+              18.234671884155276
+            ]
+          ],
+          "glassTriangles": 4,
+          "paneCount": 2
+        },
+        {
+          "outer": [
+            9.62,
+            17.589071884155274,
+            11.33,
+            18.989071884155273
+          ],
+          "final": [
+            9.868,
+            17.842071884155274,
+            11.081999999999999,
+            18.790071884155275
+          ],
+          "setbackM": 0.239,
+          "glassProbes": [
+            [
+              10.475,
+              18.268671884155275
+            ]
+          ],
+          "glassTriangles": 2,
+          "paneCount": 1
+        },
+        {
+          "outer": [
+            1.8,
+            20.329071884155272,
+            3.14,
+            22.049071884155275
+          ],
+          "final": [
+            2.048,
+            20.582071884155273,
+            2.8920000000000003,
+            21.850071884155277
+          ],
+          "setbackM": 0.239,
+          "glassProbes": [
+            [
+              2.47,
+              21.152671884155275
+            ]
+          ],
+          "glassTriangles": 2,
+          "paneCount": 1
+        },
+        {
+          "outer": [
+            5.23,
+            20.189071884155275,
+            8.12,
+            22.129071884155273
+          ],
+          "final": [
+            5.4990000000000006,
+            20.442071884155276,
+            7.850999999999999,
+            21.930071884155275
+          ],
+          "setbackM": 0.239,
+          "glassProbes": [
+            [
+              5.996460000000001,
+              21.111671884155278
+            ],
+            [
+              7.259459999999999,
+              21.111671884155278
+            ]
+          ],
+          "glassTriangles": 4,
+          "paneCount": 2
+        },
+        {
+          "outer": [
+            10.12,
+            20.379071884155273,
+            11.64,
+            22.079071884155272
+          ],
+          "final": [
+            10.365,
+            20.632071884155273,
+            11.395,
+            21.880071884155274
+          ],
+          "setbackM": 0.239,
+          "glassProbes": [
+            [
+              10.879999999999999,
+              21.193671884155275
+            ]
+          ],
+          "glassTriangles": 2,
+          "paneCount": 1
+        }
+      ]
+    },
+    {
+      "own": 85,
+      "edge": 2,
+      "original": [
+        5799,
+        5805
+      ],
+      "vertexSpan": [
+        564,
+        1308
+      ],
+      "stations": {
+        "widthM": 11.394791755986581,
+        "topM": 26.400941848754883,
+        "toeA": 16.90407943725586,
+        "toeB": 16.90030288696289,
+        "meanHeightM": 9.498750686645508,
+        "rigidBuryRange": [
+          0.6061702777316142,
+          0.6148487400801699
+        ]
+      },
+      "cavities": [
+        {
+          "outer": [
+            1.23,
+            18.29407943725586,
+            4.37,
+            20.20407943725586
+          ],
+          "final": [
+            1.51,
+            18.54707943725586,
+            4.09,
+            20.005079437255862
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              2.02845,
+              19.203179437255862
+            ],
+            [
+              3.3909499999999997,
+              19.203179437255862
+            ]
+          ],
+          "glassTriangles": 4,
+          "paneCount": 2
+        },
+        {
+          "outer": [
+            7.29,
+            18.484079437255858,
+            9.9,
+            20.00407943725586
+          ],
+          "final": [
+            7.555000000000001,
+            18.737079437255858,
+            9.635,
+            19.805079437255863
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              8.15315,
+              19.21767943725586
+            ],
+            [
+              9.26565,
+              19.21767943725586
+            ]
+          ],
+          "glassTriangles": 4,
+          "paneCount": 2
+        },
+        {
+          "outer": [
+            1.56,
+            21.01407943725586,
+            2.92,
+            22.87407943725586
+          ],
+          "final": [
+            1.817,
+            21.26707943725586,
+            2.6630000000000003,
+            22.67507943725586
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              2.24,
+              21.90067943725586
+            ]
+          ],
+          "glassTriangles": 2,
+          "paneCount": 1
+        },
+        {
+          "outer": [
+            5.01,
+            21.19407943725586,
+            8.56,
+            22.90407943725586
+          ],
+          "final": [
+            5.276,
+            21.44707943725586,
+            8.293999999999999,
+            22.70507943725586
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              5.670109999999999,
+              22.01317943725586
+            ],
+            [
+              6.724639999999999,
+              22.01317943725586
+            ],
+            [
+              7.839529999999999,
+              22.01317943725586
+            ]
+          ],
+          "glassTriangles": 6,
+          "paneCount": 3
+        },
+        {
+          "outer": [
+            1.88,
+            23.79407943725586,
+            3.48,
+            25.524079437255857
+          ],
+          "final": [
+            2.126,
+            24.04707943725586,
+            3.2340000000000004,
+            25.32507943725586
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              2.68,
+              24.62217943725586
+            ]
+          ],
+          "glassTriangles": 2,
+          "paneCount": 1
+        },
+        {
+          "outer": [
+            6.52,
+            24.06407943725586,
+            8.66,
+            25.50407943725586
+          ],
+          "final": [
+            6.771999999999999,
+            24.31707943725586,
+            8.408,
+            25.305079437255863
+          ],
+          "setbackM": 0.267,
+          "glassProbes": [
+            [
+              7.1784,
+              24.761679437255864
+            ],
+            [
+              8.0834,
+              24.761679437255864
+            ]
+          ],
+          "glassTriangles": 4,
+          "paneCount": 2
+        }
+      ]
+    }
+  ],
+  "allNonSubjectOriginalProtection": {
+    "originalWordOrderRetained": true,
+    "roofHoldFullFeatureVertexSpans": [
+      [
+        24042,
+        24084
+      ],
+      [
+        29892,
+        29934
+      ],
+      [
+        30606,
+        30648
+      ]
+    ]
+  },
+  "cpuPortableGlbReimportExact": true
+}
