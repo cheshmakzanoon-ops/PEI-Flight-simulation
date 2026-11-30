@@ -1,0 +1,101 @@
+{
+  "classification": "District prospective original-only stock wall aperture",
+  "qualified": false,
+  "sameRoleTotals": [
+    0,
+    0
+  ],
+  "commonClosedCompactRoots": [],
+  "cuts": [
+    {
+      "window": 0.277777,
+      "distance": 15.804232494859058,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200120/7": 45,
+        "q1200120/94": 0,
+        "q1200120/104": 0,
+        "q1200120/114": 17,
+        "q1200120/211": 0,
+        "q1200120/232": 0
+      },
+      "fullEndpointClosedPreExclusions": 62,
+      "possibleClosedFootprint": 1843,
+      "unknownOrMixedResponse": 86,
+      "compact": {
+        "q1200120/7": {
+          "largest": 45,
+          "fill9x6": 0
+        },
+        "q1200120/94": {
+          "largest": 0,
+          "fill9x6": 0
+        },
+        "q1200120/104": {
+          "largest": 0,
+          "fill9x6": 0
+        },
+        "q1200120/114": {
+          "largest": 9,
+          "fill9x6": 0
+        },
+        "q1200120/211": {
+          "largest": 0,
+          "fill9x6": 0
+        },
+        "q1200120/232": {
+          "largest": 0,
+          "fill9x6": 0
+        }
+      },
+      "excludedPotentialTransparentShadow": 0,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    },
+    {
+      "window": 1.688888,
+      "distance": 87.50368669452068,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200120/7": 65,
+        "q1200120/94": 30,
+        "q1200120/104": 0,
+        "q1200120/114": 34,
+        "q1200120/211": 0,
+        "q1200120/232": 0
+      },
+      "fullEndpointClosedPreExclusions": 129,
+      "possibleClosedFootprint": 2464,
+      "unknownOrMixedResponse": 171,
+      "compact": {
+        "q1200120/7": {
+          "largest": 39,
+          "fill9x6": 0
+        },
+        "q1200120/94": {
+          "largest": 24,
+          "fill9x6": 0
+        },
+        "q1200120/104": {
+          "largest": 0,
+          "fill9x6": 0
+        },
+        "q1200120/114": {
+          "largest": 9,
+          "fill9x6": 0
+        },
+        "q1200120/211": {
+          "largest": 0,
+          "fill9x6": 0
+        },
+        "q1200120/232": {
+          "largest": 0,
+          "fill9x6": 0
+        }
+      },
+      "excludedPotentialTransparentShadow": 0,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    }
+  ],
+  "candidatePlayback": false,
+  "nearSceneMaterialOrAppRelease": false
+}

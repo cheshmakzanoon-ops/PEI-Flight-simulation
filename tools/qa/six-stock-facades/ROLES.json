@@ -1,0 +1,220 @@
+{
+  "atlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "tile": "q1200120",
+  "wire": "03606b8f069e387ad0550df8b1ba51b63991ba0f71475f0b423c7b0066079840",
+  "n": 15438,
+  "whole": {
+    "position": "9a184770e50ac32aee6ae7f53b9cd59b247a6d46047c0c4102854377c8a77472",
+    "uv": "22c9abf2b111359556f43444745c3c9ae2133ead4b003ce1bbe92b60b0170f72",
+    "color": "f7082022eaf9050ec6150b6ff38302aa4b011291e243c01dd8003027f051785b",
+    "topFlag": "bcd6375867f360dfc4144989a9fe938f597a6ea5a393640fcb4f0d1f8f3d90c3",
+    "facadeStyle": "388f866f826f51f37c5c34303076227a63f1b7564c96257c66b5aeff518f19a8",
+    "normal": "4ca90975e2d56a278968fa7a1df31994bfa88ebd3b9a1a1813b335e258fdd28c"
+  },
+  "houses": [
+    {
+      "id": "q1200120/7",
+      "role": "apartments"
+    },
+    {
+      "id": "q1200120/94",
+      "role": "apartments"
+    },
+    {
+      "id": "q1200120/104",
+      "role": "house"
+    },
+    {
+      "id": "q1200120/114",
+      "role": "apartments"
+    },
+    {
+      "id": "q1200120/211",
+      "role": "apartments"
+    },
+    {
+      "id": "q1200120/232",
+      "role": "apartments"
+    }
+  ],
+  "stockShader": {
+    "vertexSHA256": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "fragmentSHA256": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d"
+  },
+  "faces": [
+    {
+      "ordinal": 7,
+      "start": 345,
+      "end": 351,
+      "wallTypedSHA256": "d3c40515230c29db1e0c2ba7e8641f97566b302cc203ab0e7d5a904e5b0dbee7"
+    },
+    {
+      "ordinal": 7,
+      "start": 351,
+      "end": 357,
+      "wallTypedSHA256": "e07f2c7b9585bc2aa57c9453f38cef21fedbf2eee6183de9a8e2998d3719a362"
+    },
+    {
+      "ordinal": 7,
+      "start": 357,
+      "end": 363,
+      "wallTypedSHA256": "28dcb83fa87fe11d745317dc60574a5c0d769bd9283f911840a8e30a66bd3287"
+    },
+    {
+      "ordinal": 7,
+      "start": 363,
+      "end": 369,
+      "wallTypedSHA256": "ebd0483d0f91a0685de00e72a34904e248ed363b386c017841695aecccb9d080"
+    },
+    {
+      "ordinal": 7,
+      "start": 375,
+      "end": 381,
+      "wallTypedSHA256": "99f804b36e5ebb6ab71409ba300ec4569b56196f83829b26a96877d8010f823a"
+    },
+    {
+      "ordinal": 7,
+      "start": 381,
+      "end": 387,
+      "wallTypedSHA256": "28f29ac7222ff0f671f0c158df84d94d555f5ac06fc4ff7f93dd82c40885adbd"
+    },
+    {
+      "ordinal": 7,
+      "start": 387,
+      "end": 393,
+      "wallTypedSHA256": "5521cb797dbcd0cfec5b1a7dd67453d485fef881245977b0f754806013a6b851"
+    },
+    {
+      "ordinal": 94,
+      "start": 7413,
+      "end": 7419,
+      "wallTypedSHA256": "5bfdb697ea7927b4cc13acaf48680088fb6d96c3f7c4e4eca5603d0349b7a51e"
+    },
+    {
+      "ordinal": 94,
+      "start": 7419,
+      "end": 7425,
+      "wallTypedSHA256": "6b9c11b6d4d6e7e766966893a36645f47249b7812a7be73364d95b808ffdd665"
+    },
+    {
+      "ordinal": 94,
+      "start": 7425,
+      "end": 7431,
+      "wallTypedSHA256": "9d2a13aff9641b435c4b96eb05799eab3c5b01b6cfac88ab97cd953225814aca"
+    },
+    {
+      "ordinal": 94,
+      "start": 7431,
+      "end": 7437,
+      "wallTypedSHA256": "b080c2789ff22ba1dddcb6590b9aba1aee808d71ea60aceeedb616309fecf990"
+    },
+    {
+      "ordinal": 104,
+      "start": 8211,
+      "end": 8217,
+      "wallTypedSHA256": "ae66962cc458737323b2c6bb99930ccecd4da791f83bc7b8fcf1ea4d2c2aff64"
+    },
+    {
+      "ordinal": 104,
+      "start": 8223,
+      "end": 8229,
+      "wallTypedSHA256": "e51830fe127cb53c6324c4778a06df70d11863a86051d75f88a95174f213ead4"
+    },
+    {
+      "ordinal": 104,
+      "start": 8229,
+      "end": 8235,
+      "wallTypedSHA256": "615d3fac1e275f048192c71133f64fcce7724ba4497886f62982eddd75efa24e"
+    },
+    {
+      "ordinal": 104,
+      "start": 8235,
+      "end": 8241,
+      "wallTypedSHA256": "7d9b632e09cdef80275267069e3bb4bcae1cb86b57404bc3e6c484c9370eba0d"
+    },
+    {
+      "ordinal": 104,
+      "start": 8241,
+      "end": 8247,
+      "wallTypedSHA256": "60da9fb8dd081c06a566af3ffd5d3dc5a11b83bd22eff42d2038fc7bb7fe9451"
+    },
+    {
+      "ordinal": 114,
+      "start": 9051,
+      "end": 9057,
+      "wallTypedSHA256": "969591a675e7bb18123bfa7b48a81bb44b92283a7275d7f9b26087f4b5a2b259"
+    },
+    {
+      "ordinal": 114,
+      "start": 9063,
+      "end": 9069,
+      "wallTypedSHA256": "28f17b526071d98f275b740844021372c338fc75b8d49c8a81da439608c70ce9"
+    },
+    {
+      "ordinal": 114,
+      "start": 9069,
+      "end": 9075,
+      "wallTypedSHA256": "35ecefe6a3ddef695204f11ca1f761e6c286915dfae1034b43d47a635df1c5c2"
+    },
+    {
+      "ordinal": 114,
+      "start": 9075,
+      "end": 9081,
+      "wallTypedSHA256": "e9e171c4d675bb9fc180266a7c9630a3e8a95948a4d62c497a7e62e170c483aa"
+    },
+    {
+      "ordinal": 114,
+      "start": 9081,
+      "end": 9087,
+      "wallTypedSHA256": "1d262c4c9bb348734ccf4d2e0e0b6d71e404bf52d903d6957f341f9b56975755"
+    },
+    {
+      "ordinal": 211,
+      "start": 13614,
+      "end": 13620,
+      "wallTypedSHA256": "429b32684d4998e56bcc4dac18d9571941ff2238a5ea41284fb22ff5c9464ac8"
+    },
+    {
+      "ordinal": 211,
+      "start": 13620,
+      "end": 13626,
+      "wallTypedSHA256": "b0ac394baf9f898b391862bdf6d402f2e8c53cc2cf5c8cd2b63348c5260c03b6"
+    },
+    {
+      "ordinal": 211,
+      "start": 13626,
+      "end": 13632,
+      "wallTypedSHA256": "a10c139eb7524bd52dea763652055adb9929bebc9a6eafb56db19f3f2c15b360"
+    },
+    {
+      "ordinal": 211,
+      "start": 13632,
+      "end": 13638,
+      "wallTypedSHA256": "a979ca463cb7a2fa1352673e3e52b3ac5515d009258154b30581b11d170f2a96"
+    },
+    {
+      "ordinal": 232,
+      "start": 14496,
+      "end": 14502,
+      "wallTypedSHA256": "d5181681e253f71962438015874eb67df36215c7d253d0bedb342000d92caa6d"
+    },
+    {
+      "ordinal": 232,
+      "start": 14502,
+      "end": 14508,
+      "wallTypedSHA256": "abfbb24e1441d52b78df0e8d16d523b952d75f410155a3a5a673c790b8031b15"
+    },
+    {
+      "ordinal": 232,
+      "start": 14508,
+      "end": 14514,
+      "wallTypedSHA256": "feb803aedc16e7f4f1684883da80e48c46259ce2d4800d5a13e27a741e706191"
+    },
+    {
+      "ordinal": 232,
+      "start": 14514,
+      "end": 14520,
+      "wallTypedSHA256": "4a985417c518c94a303b9184115e459b6b44080795c1e6f650d0484202c9c16c"
+    }
+  ]
+}

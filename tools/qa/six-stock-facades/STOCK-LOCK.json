@@ -1,0 +1,44 @@
+{
+  "base": "49476d6a922a0b5bd1be5ac394b6d2c3a83c5cfd",
+  "query": "?departure=charlottetown-north-roofs&diagnostics",
+  "windows": [
+    [
+      0.277777,
+      0.422223
+    ],
+    [
+      1.688888,
+      1.833334
+    ]
+  ],
+  "CSS": [
+    1080,
+    640,
+    1,
+    4
+  ],
+  "rolesSHA256": "9033a0624646e1014892d35a709770f63028c988adb3283c2967f8ec5ab1b7fc",
+  "hudGuard": [
+    [
+      0,
+      607,
+      1080,
+      640
+    ]
+  ],
+  "safety": {
+    "minimumAGL": 34
+  },
+  "admit": {
+    "sameRootMinimum": 4,
+    "requiredHouse": "q1200120/104",
+    "eachExactMinimum": 96,
+    "eachComponentMinimum": 64,
+    "compactRectangle": [
+      9,
+      6,
+      36
+    ],
+    "combinedSameRootsPerCut": 760
+  }
+}

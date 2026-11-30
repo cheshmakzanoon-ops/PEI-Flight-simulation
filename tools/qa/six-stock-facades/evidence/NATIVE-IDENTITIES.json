@@ -1,0 +1,115 @@
+{
+  "stockReceipt": "9ffbbab5bf6e4385b0c66d1803577ae6705aad04b957dc7220067616bc0e4a42",
+  "source": "ac23b05a386ced03fcc136965f045a869c31c8b7b8fdb77fd458798858c8d2ad",
+  "build": "a19e6c8458fcb45ecf6300ee428d76a341e2e0e3c7d1c11fdd47eec5487187fa",
+  "dispatch": {
+    "mode": "dispatch",
+    "site": "charlottetown-north-roofs",
+    "camera": "Chase",
+    "buildingTiles": {
+      "wanted": 53,
+      "ready": 53,
+      "loading": 0,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "transport": {
+    "world/buildings/index.json": {
+      "status": 200,
+      "sha256": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "copies": 2
+    },
+    "art/canopy.webp": {
+      "status": 200,
+      "sha256": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+      "copies": 1
+    },
+    "q1200120": {
+      "status": 206,
+      "sha256": "03606b8f069e387ad0550df8b1ba51b63991ba0f71475f0b423c7b0066079840",
+      "range": "bytes 2355261-2366881/3844984",
+      "copies": 1
+    }
+  },
+  "frames": {
+    "0.277777": {
+      "flight": {
+        "distance": 15.804232494859058,
+        "priorDistance": 10.724039628040668,
+        "time": 0.31111111111111106,
+        "priorTime": 0.21111111111111103,
+        "agl": 51.696190571559235,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "frames": {
+        "original": [
+          "4fef3720df2f494de524b35c65661a847f06343a247096c392cb19c6be12dbde",
+          "79c22f99ede2c970279394d2eb608fc507d964d3c0171f7607db7855fed5b667",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "neutral": [
+          "4fef3720df2f494de524b35c65661a847f06343a247096c392cb19c6be12dbde",
+          "79c22f99ede2c970279394d2eb608fc507d964d3c0171f7607db7855fed5b667",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "roleA": [
+          "2b89625ebd9e203290c8345df477a72b1ecffc592273d1981ad239876a9d8f6e",
+          "be534152fc19cd09825bbff9b90b17dd65c337ce501bfab0be4f326fd55fbac7",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "roleB": [
+          "140864ed31a9e0c20da7e15bafaeb2f2cbead7bdf5c70c22bd764e26c4276e10",
+          "7e41a4a8fcd6dcae5c817401330af35ceeaa0b6b9e60aa7b8b59936846a63543",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "restore": [
+          "4fef3720df2f494de524b35c65661a847f06343a247096c392cb19c6be12dbde",
+          "79c22f99ede2c970279394d2eb608fc507d964d3c0171f7607db7855fed5b667",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ]
+      }
+    },
+    "1.688888": {
+      "flight": {
+        "distance": 87.50368669452068,
+        "priorDistance": 82.42211519597285,
+        "time": 1.722222222222218,
+        "priorTime": 1.6222222222222185,
+        "agl": 51.10189294625144,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "frames": {
+        "original": [
+          "a1356da20c9d7280492ca0e890cc5e8b6a71d1e126fdbbb87aa5dc6f06bc009f",
+          "01592e15371134b0c7cc51e3608c7287c6e2a938f0769e3258a24edb5f69d2fd",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "neutral": [
+          "a1356da20c9d7280492ca0e890cc5e8b6a71d1e126fdbbb87aa5dc6f06bc009f",
+          "01592e15371134b0c7cc51e3608c7287c6e2a938f0769e3258a24edb5f69d2fd",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "roleA": [
+          "c7efdec86bbeb4a818190bad47767886c4fd3e748e5d63be5bec14705cff56b4",
+          "90fb1c025fe70e1d9d5156f1be2d4d9a47e3cc198f4201c3b092733951c964ee",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "roleB": [
+          "bc40669b4231993f53d4175f8d7bf2ff368aec1ed9357bed3ef5118a1777bc4e",
+          "3c84105d777ef02ae03670b97a83f7feb8d967ba3700a3ddab3afbefa913e11b",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ],
+        "restore": [
+          "a1356da20c9d7280492ca0e890cc5e8b6a71d1e126fdbbb87aa5dc6f06bc009f",
+          "01592e15371134b0c7cc51e3608c7287c6e2a938f0769e3258a24edb5f69d2fd",
+          "c984ee3cffb73bfe6b045d9af5c2cf26f72a8731188e5ac7f911d2ef570c9e6c"
+        ]
+      }
+    }
+  }
+}
