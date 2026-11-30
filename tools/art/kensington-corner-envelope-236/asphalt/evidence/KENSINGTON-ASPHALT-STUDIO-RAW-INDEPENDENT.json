@@ -1,0 +1,79 @@
+{
+  "scope": "Detached material-only local optical evidence, no geography/physics/dispatch assent",
+  "frames": [
+    {
+      "lens": "street",
+      "closedSeatProjection": 174898,
+      "anyRoad": 174640,
+      "fullRoad": 173760,
+      "matchedRoadStrong": 173740,
+      "exteriorChangedRGBA": 0,
+      "P90MinusP10LumaDelta": 5.353,
+      "nativeFullOpaque": true
+    },
+    {
+      "lens": "edge",
+      "closedSeatProjection": 67468,
+      "anyRoad": 67099,
+      "fullRoad": 65716,
+      "matchedRoadStrong": 65255,
+      "exteriorChangedRGBA": 0,
+      "P90MinusP10LumaDelta": 5.4344,
+      "nativeFullOpaque": true
+    },
+    {
+      "lens": "overview",
+      "closedSeatProjection": 168534,
+      "anyRoad": 167966,
+      "fullRoad": 166811,
+      "matchedRoadStrong": 166745,
+      "exteriorChangedRGBA": 0,
+      "P90MinusP10LumaDelta": 7.7874,
+      "nativeFullOpaque": true
+    }
+  ],
+  "human1xReviewRequired": true,
+  "exactReceipt": "c0c0a03757a267fd7540db3154f459af98a423fe37b52d613a8fcbd9d989728c",
+  "shortIndependentRead": "All 21 compressed SHA/raw SHA/opaque RGBA, same actual prior old, original/active PNG equal native READ_PIXELS; raw bytes never modified.",
+  "nativePins": {
+    "street": {
+      "currentDefaultLeafNativeProgramPins": {
+        "4": {
+          "vertexSHA256": "833eaef1c287ad2f7c29a022ac724da4bfe880ac30ba844249a7a6eb4903a58b",
+          "fragmentSHA256": "195f85cd8686d9c563060f449ad322ce846483b0b77f5996e30eb693af5f01d2"
+        },
+        "7": {
+          "vertexSHA256": "2e4b45c9dc6039096772bab6d4af133cc82f36b046dd8f9d4aa7c9c7bdcb2ef8",
+          "fragmentSHA256": "03f16d49a61281e915e90f7a1e9e1fc40b8ad06b7ebfba877d11b7ad099cd057"
+        }
+      },
+      "fixedCameraAndOldArchiveRGBExact": true
+    },
+    "edge": {
+      "currentDefaultLeafNativeProgramPins": {
+        "4": {
+          "vertexSHA256": "79fa5a24bc6c7b61f3b595043adbc98f55a35e9a9d04301225f395be22a24996",
+          "fragmentSHA256": "60708b5d4dd49713e86660d059e11cfe56e4520c31c676c6d67ac0adc75330ef"
+        },
+        "7": {
+          "vertexSHA256": "2e4b45c9dc6039096772bab6d4af133cc82f36b046dd8f9d4aa7c9c7bdcb2ef8",
+          "fragmentSHA256": "03f16d49a61281e915e90f7a1e9e1fc40b8ad06b7ebfba877d11b7ad099cd057"
+        }
+      },
+      "fixedCameraAndOldArchiveRGBExact": true
+    },
+    "overview": {
+      "currentDefaultLeafNativeProgramPins": {
+        "4": {
+          "vertexSHA256": "833eaef1c287ad2f7c29a022ac724da4bfe880ac30ba844249a7a6eb4903a58b",
+          "fragmentSHA256": "195f85cd8686d9c563060f449ad322ce846483b0b77f5996e30eb693af5f01d2"
+        },
+        "7": {
+          "vertexSHA256": "2e4b45c9dc6039096772bab6d4af133cc82f36b046dd8f9d4aa7c9c7bdcb2ef8",
+          "fragmentSHA256": "03f16d49a61281e915e90f7a1e9e1fc40b8ad06b7ebfba877d11b7ad099cd057"
+        }
+      },
+      "fixedCameraAndOldArchiveRGBExact": true
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Full r187 source expansion on a no-GL sink; symmetric ES310/stock average() rename for shaderc compatibility only. No WebGL linkage or optics.",
+  "libSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "sixCases": [
+    {
+      "case": "original",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "b588bf0fe50feb3d3715f14fc54fd41fb3fbb5f4534c0a8170bc12256c89c9fb",
+      "compatibilityES310SHA256": "7f8b6f1e70160c138f221afd56dd49a221df9c324b950f2caf5ab93fb9fe28c5"
+    },
+    {
+      "case": "original",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "4369211e48531d0cb00529fe721c5106c683be3b49dc7c8bb16cc25ee9389562",
+      "compatibilityES310SHA256": "6fdf223b18ea3d13e254e7df57029c652a5d84778eeef74561e0940af23507e9"
+    },
+    {
+      "case": "finish",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "57e119f7fb5cdd6e6435e696e4cf5b10d7b150a7fb2ea325ee1dac1bbd8dd70e",
+      "compatibilityES310SHA256": "0cef1a93b4ea5b2cb04cb147b837d2856305d7137d8a9f74137bbe47f7427382"
+    },
+    {
+      "case": "finish",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "7f840901829af93812f0c34dc9d5569c89587295772e92379d31dc3a13e09023",
+      "compatibilityES310SHA256": "9020a367c074df602a6cb9b1c08a11c681342ba1d0c91bef313e9b5f5f7332ed"
+    },
+    {
+      "case": "withRoleEndpoints",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "57e119f7fb5cdd6e6435e696e4cf5b10d7b150a7fb2ea325ee1dac1bbd8dd70e",
+      "compatibilityES310SHA256": "0cef1a93b4ea5b2cb04cb147b837d2856305d7137d8a9f74137bbe47f7427382"
+    },
+    {
+      "case": "withRoleEndpoints",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "ed7ef868b78331387ff52f225c54fe4fe046398d7f3106b2f3328e8e9a0668fe",
+      "compatibilityES310SHA256": "91fd46e686e6dff2e8f81083a62400ab914dcf74db0563b94eec5037b71485c8"
+    }
+  ],
+  "negative": {
+    "case": "reserved-keyword negative",
+    "stage": "fragment",
+    "status": 2,
+    "notes": [
+      "local-asphalt-grammar.glsl:3115: error: 'patch' : Reserved word.",
+      "local-asphalt-grammar.glsl:3115: error: '' :  syntax error, unexpected PATCH, expecting COMMA or SEMICOLON"
+    ],
+    "expandedES300SHA256": null,
+    "compatibilityES310SHA256": "9babea7709e43973a4d859a2ee90cf34bc5d9c87a33a83e27107018d3afb2fcc"
+  },
+  "native": false
+}

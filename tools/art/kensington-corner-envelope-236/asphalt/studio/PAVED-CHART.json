@@ -1,0 +1,61 @@
+{
+  "scope": "Finite single paved ribbon derived only from exact archived original normalized Int8 SNORM edge/kind and unchanged 54-face seated XZ. Not real shoulders or paint.",
+  "contextSHA256": "d78f83a38babcf6c6f934fff695075b2221947faffd8ef5bbb3cb3b1a961c5c3",
+  "seatSHA256": "3efcca0c1f23b4551e0b0fef5f6e0be01dee718a7d89fd398a0e61f97fc9373d",
+  "sourceReceiptSHA256": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "nativeRoadLanesSHA256": {
+    "position": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423",
+    "normal": "979a9eeaa2e729b6f4459df5cbf80503d9aa4825a8836dcf3d960aa8ca584009",
+    "color": "ec4ea0a32c92f24b63956eb3391e043b5d6be8e71e6963e81f2ef2fa673f5f42",
+    "roadSurface": "a38a02d9d4e31ec6f891d596e0e3ea0c9a0d3860b79b5f9a23de315457009f72"
+  },
+  "sourceDrawOwner": "road:-7,1",
+  "nativeGeometryItemCount": 9258,
+  "sourceFaces": [
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645
+  ],
+  "nativeKindCode": 64,
+  "nativeEdgeCodes": [
+    -127,
+    127
+  ],
+  "cappedUntaggedCropEndZ": [
+    -39,
+    35
+  ],
+  "halfWidthM": 3.599985044035079,
+  "sourceHalfWidthRangeM": [
+    3.599970704649365,
+    3.5999956221900025
+  ],
+  "chart": {
+    "origin": [
+      -18.38457608133023,
+      -0.39763083326053694
+    ],
+    "along": [
+      0.021623444557088287,
+      -0.9997661859882472
+    ],
+    "across": [
+      -0.9997661859882472,
+      -0.021623444557088287
+    ],
+    "halfWidthM": 3.599985044035079
+  },
+  "stationM": [
+    -35.48377145942628,
+    38.68925912304787
+  ],
+  "maxLaneErrorM": 1.2791764061326205e-05,
+  "maxPosition32PlusLaneErrorM": 1.3047330198912022e-05,
+  "projectedSupportM2": 532.9225504984329,
+  "triangles": 54
+}
