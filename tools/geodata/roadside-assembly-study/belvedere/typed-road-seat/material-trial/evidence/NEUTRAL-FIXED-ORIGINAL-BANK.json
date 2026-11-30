@@ -1,0 +1,442 @@
+{
+  "scope": "Belvedere r187 neutral original-only geometry comparison bench, no gameplay claims",
+  "sourceCourse": "44db950c74b6ebd750970fe5f9890e42739e2584c3177c59c56cd3c5a217436b",
+  "originalStock": "6537749d8dcf9c69d0358228636fd5068dd86609686510d57e5900f28a28bb68",
+  "combinedPlan": "dee371d7c2843adc836d6476df3abadcf0e15e0f816af9f3796663a5d8b67cab",
+  "raster": [
+    1200,
+    760,
+    1,
+    4,
+    24
+  ],
+  "material": {
+    "unlit": true,
+    "untextured": true,
+    "floorHex": 10921638,
+    "roadHex": 5723991,
+    "clearHex": 14540253
+  },
+  "arms": [
+    "old",
+    "identity-index",
+    "candidate",
+    "repeat",
+    "restore"
+  ],
+  "selectedOld": [
+    12750,
+    12798
+  ],
+  "selectedNew": [
+    37260,
+    37410
+  ],
+  "oldRoadMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    7500,
+    0,
+    27500,
+    1
+  ],
+  "terrainMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3046.5154167193305,
+    0,
+    30013.492613549497,
+    1
+  ],
+  "ground": {
+    "position": {
+      "file": "16-16-pos.bin",
+      "bytes": 153228,
+      "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a",
+      "scalar": "Float32Array"
+    },
+    "uv": {
+      "file": "16-16-uv.bin",
+      "bytes": 102152,
+      "sha256": "16bfbe6af8dd57da6088a4ebe5a1b22a73fe3cafa3bf1e42930818cd27b7b260",
+      "scalar": "Float32Array"
+    },
+    "index": {
+      "file": "16-16-idx.bin",
+      "bytes": 150528,
+      "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "scalar": "Uint16Array"
+    }
+  },
+  "roadOld": {
+    "position": {
+      "file": "road-position.bin",
+      "bytes": 447120,
+      "sha256": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+      "scalar": "Float32Array"
+    },
+    "normal": {
+      "file": "road-normal.bin",
+      "bytes": 447120,
+      "sha256": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801",
+      "scalar": "Float32Array"
+    },
+    "color": {
+      "file": "road-color.bin",
+      "bytes": 447120,
+      "sha256": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+      "scalar": "Float32Array"
+    },
+    "roadSurface": {
+      "file": "road-roadSurface.bin",
+      "bytes": 74520,
+      "sha256": "6a0c5df4fd78702ef02f7400dd7172bbe85a7bd9a4d9e3e5a08861155d5159d8",
+      "scalar": "Int8Array"
+    }
+  },
+  "roadCombined": {
+    "position": {
+      "file": "combined-position.bin",
+      "bytes": 448920,
+      "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d",
+      "scalar": "Float32Array"
+    },
+    "normal": {
+      "file": "combined-normal.bin",
+      "bytes": 448920,
+      "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413",
+      "scalar": "Float32Array"
+    },
+    "color": {
+      "file": "combined-color.bin",
+      "bytes": 448920,
+      "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2",
+      "scalar": "Float32Array"
+    },
+    "roadSurface": {
+      "file": "combined-roadSurface.bin",
+      "bytes": 74820,
+      "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65",
+      "scalar": "Int8Array"
+    },
+    "index": {
+      "file": "combined-E.bin",
+      "bytes": 74724,
+      "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166",
+      "scalar": "Uint16Array"
+    }
+  },
+  "triangles": {
+    "terrain": 25088,
+    "oldRoad": 12420,
+    "identityIndexedRoad": 12420,
+    "candidateRoad": 12454
+  },
+  "views": [
+    {
+      "id": "model-190",
+      "type": "CPU-modeled old ordinary optional Scenery camera exact forecast, not an observed flight",
+      "courseModelFixedStepScheduleHz": 60,
+      "travelM": 190.22552948634512,
+      "simTimeSeconds": 3.566666666666656,
+      "eye": [
+        5206.476141112609,
+        68.4884200187466,
+        27151.54911966974
+      ],
+      "P": [
+        1.2702701485640462,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.00568970825902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004571429617,
+        -1.0,
+        0.0,
+        0.0,
+        -0.16000003657143694,
+        0.0
+      ],
+      "V": [
+        -0.8510478272383768,
+        0.27057154989633847,
+        -0.45000959116393346,
+        0.0,
+        5.551115123125779e-17,
+        0.8570171813783182,
+        0.5152878329849861,
+        0.0,
+        0.5250881790259968,
+        0.43853459066424433,
+        -0.7293626101179755,
+        0.0,
+        -9825.997277519955,
+        -13374.313550775158,
+        22110.997684799575,
+        1.0
+      ],
+      "actualGlF32WordsCanary": {
+        "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+        "viewWordSHA": "fdb63a60d23527aa9a22425106371ba7bb517554b1bc89aa94029acb6ef0f7f1",
+        "mainRoadModelViewWordSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3"
+      },
+      "mandatory": true,
+      "Pfloat32": [
+        1.2702701091766357,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0056896209716797,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004768371582,
+        -1.0,
+        0.0,
+        0.0,
+        -0.1600000411272049,
+        0.0
+      ],
+      "Vfloat32": [
+        -0.8510478138923645,
+        0.2705715596675873,
+        -0.4500095844268799,
+        0.0,
+        5.551115123125783e-17,
+        0.8570171594619751,
+        0.5152878165245056,
+        0.0,
+        0.5250881910324097,
+        0.43853458762168884,
+        -0.7293626070022583,
+        0.0,
+        -9825.9970703125,
+        -13374.3134765625,
+        22110.998046875,
+        1.0
+      ]
+    },
+    {
+      "id": "model-240",
+      "type": "CPU-modeled old ordinary optional Scenery camera exact forecast, not an observed flight",
+      "courseModelFixedStepScheduleHz": 60,
+      "travelM": 240.02054448583283,
+      "simTimeSeconds": 4.499999999999987,
+      "eye": [
+        5233.6916634449335,
+        68.83726880009642,
+        27193.24757616607
+      ],
+      "P": [
+        1.2702701485640462,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.00568970825902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004571429617,
+        -1.0,
+        0.0,
+        0.0,
+        -0.16000003657143694,
+        0.0
+      ],
+      "V": [
+        -0.8510478328784475,
+        0.2705704317816545,
+        -0.45001025277029766,
+        0.0,
+        0.0,
+        0.857018456289129,
+        0.5152857125709953,
+        0.0,
+        0.525088169884733,
+        0.4385327889967722,
+        -0.7293636999616956,
+        0.0,
+        -9824.730654862682,
+        -13400.207724488384,
+        22153.51171341045,
+        1.0
+      ],
+      "actualGlF32WordsCanary": {
+        "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+        "viewWordSHA": "85fac100a7a62af77256967a9388e06c8554dfdfd7d2d4928147722da88a36dd",
+        "mainRoadModelViewWordSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5"
+      },
+      "mandatory": true,
+      "Pfloat32": [
+        1.2702701091766357,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0056896209716797,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004768371582,
+        -1.0,
+        0.0,
+        0.0,
+        -0.1600000411272049,
+        0.0
+      ],
+      "Vfloat32": [
+        -0.8510478138923645,
+        0.27057042717933655,
+        -0.4500102400779724,
+        0.0,
+        0.0,
+        0.8570184707641602,
+        0.5152857303619385,
+        0.0,
+        0.5250881910324097,
+        0.4385327994823456,
+        -0.7293636798858643,
+        0.0,
+        -9824.73046875,
+        -13400.2080078125,
+        22153.51171875,
+        1.0
+      ]
+    },
+    {
+      "id": "desk-lateral",
+      "type": "Optional separate synthetic lateral diagnostic; not a route, flight, extra mandatory view, or substitute for a failed view",
+      "sourceFixedEdgeSampleIndex": 23,
+      "crossOffsetM": 34.0,
+      "eyeAboveThisExactVirtualFloorM": 6.5,
+      "targetAboveThisExactVirtualFloorM": 1.15,
+      "target": [
+        5285.834179852669,
+        24.270000839233393,
+        27236.537465924943
+      ],
+      "eye": [
+        5268.023689887425,
+        29.490358168613472,
+        27207.57565577437
+      ],
+      "P": [
+        1.2702701485640462,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.00568970825902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004571429617,
+        -1.0,
+        0.0,
+        0.0,
+        -0.16000003657143694,
+        0.0
+      ],
+      "V": [
+        -0.851817945605123,
+        0.07949842663407658,
+        -0.5177704005713092,
+        0.0,
+        -2.4403903547820838e-17,
+        0.9884171437044575,
+        0.15176149060655,
+        0.0,
+        0.523837940154269,
+        0.1292731611504426,
+        -0.8419514607512149,
+        0.0,
+        -9764.963271193252,
+        -3965.1576826667138,
+        25630.60930229639,
+        1.0
+      ],
+      "actualGlF32WordsCanary": {
+        "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+        "viewWordSHA": "c75caadfd1aa4ea2624f704ae46cc280aa34d635be6772f0f10c704a9b2cdcdb",
+        "mainRoadModelViewWordSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38"
+      },
+      "mandatory": false,
+      "Pfloat32": [
+        1.2702701091766357,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0056896209716797,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004768371582,
+        -1.0,
+        0.0,
+        0.0,
+        -0.1600000411272049,
+        0.0
+      ],
+      "Vfloat32": [
+        -0.8518179655075073,
+        0.07949842512607574,
+        -0.5177704095840454,
+        0.0,
+        -2.4403904293651825e-17,
+        0.9884171485900879,
+        0.1517614871263504,
+        0.0,
+        0.5238379240036011,
+        0.1292731612920761,
+        -0.8419514894485474,
+        0.0,
+        -9764.962890625,
+        -3965.15771484375,
+        25630.609375,
+        1.0
+      ]
+    }
+  ],
+  "independentPrereg": "1a478e9b51a554c6c6c65da20dceafeda89f59e154402e17a4b239c89139cf97",
+  "thresholds": {
+    "maxChannelDelta": 4,
+    "minMandatoryStrong": 64,
+    "minMandatoryClosedSilhouetteStrong": 16,
+    "outsideRGB": 0,
+    "alphaChanges": 0
+  },
+  "provenanceLimitation": "The model has no textures, tree, plane, road crossings, other owners, real flight, road shading or claim about surveyed/current civil grade."
+}

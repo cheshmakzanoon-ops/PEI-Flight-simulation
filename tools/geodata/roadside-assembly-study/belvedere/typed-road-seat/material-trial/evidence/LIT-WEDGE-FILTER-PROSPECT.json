@@ -1,0 +1,32 @@
+{
+  "scope": "CPU finite difference at modeled triangle screen centroid; not observed texture execution nor published optics. The fitted baseline uses identical raw sample selection and reference material.",
+  "centroidRows": [
+    {
+      "view": "model-190",
+      "screenCentroid": [
+        507.26561803779754,
+        252.141185735426
+      ],
+      "approximateRoadWorldMetersPerPixel": 0.5975792908526207,
+      "estimatedPhotoFieldWeight": 0.0
+    },
+    {
+      "view": "model-240",
+      "screenCentroid": [
+        469.84621917294925,
+        432.6041760714995
+      ],
+      "approximateRoadWorldMetersPerPixel": 0.28709649305681195,
+      "estimatedPhotoFieldWeight": 0.25757526780293094
+    },
+    {
+      "view": "desk-lateral",
+      "screenCentroid": [
+        772.679005176362,
+        400.1957824843909
+      ],
+      "approximateRoadWorldMetersPerPixel": 0.3276916056625003,
+      "estimatedPhotoFieldWeight": 0.11644984040079986
+    }
+  ]
+}

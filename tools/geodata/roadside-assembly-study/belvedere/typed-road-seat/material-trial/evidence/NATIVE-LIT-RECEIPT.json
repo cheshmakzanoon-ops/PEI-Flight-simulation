@@ -1,0 +1,2310 @@
+{
+  "scope": "detached original textured road material, fixed receiver and light, base versus one-triangle join",
+  "seals": {
+    "SOURCE.sha256": "c4e9694c21428db6b68eb49a1557d354e45eb199bf47a1517165d1c3bd1f2b61",
+    "BUILD.sha256": "9e337acb1571ac6239510a99000140d93dac84877c2295d7691b8687e5a38d48",
+    "PUBLIC.sha256": "01250c94fd835dfbb2894950751b450822e3d795753aedbb7f6dddf3f7af6043",
+    "LIT-WEDGE-FILTER-PROSPECT.json": "30d7295fb2e54a96bb79e7446aa5f5b957e3f008797cabe39168c6aaf04e12fc",
+    "LIT-PAVEMENT-PRELOCK.json": "17f4d4c4082d68682943f60a75feaaee7ebe489a6c3c0cba514f502006a2ef0b"
+  },
+  "status": "native-original-material-isolated-comparison-only",
+  "views": [
+    {
+      "id": "model-190",
+      "frames": {
+        "base": {
+          "view": "model-190",
+          "phase": "base",
+          "bytes": 3648000,
+          "rgbaSHA": "364a798bdd36bfff7b68735e08279e43e501bc00416fc43e4d44f9e486d5ff82",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": 0,
+                "units": 0
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "517ada0197fa05f075c674ad3c918afcc928f568950191e3b67a499f21f2e978",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "fc22cf97d20c79679884e286b593c994a9e2e30a6bdaf63a13f4420fe476ea71"
+        },
+        "patch": {
+          "view": "model-190",
+          "phase": "patch",
+          "bytes": 3648000,
+          "rgbaSHA": "e6dca86e7c50004aa60faab439741aa696d690d0ac33f08b1a50cb6dbcfdde14",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "517ada0197fa05f075c674ad3c918afcc928f568950191e3b67a499f21f2e978",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "3dfc1da5664b9f8f43b29a13c7b4307416b70ba71beb051ebdcd31352f7de46c"
+        },
+        "repeat": {
+          "view": "model-190",
+          "phase": "repeat",
+          "bytes": 3648000,
+          "rgbaSHA": "e6dca86e7c50004aa60faab439741aa696d690d0ac33f08b1a50cb6dbcfdde14",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "517ada0197fa05f075c674ad3c918afcc928f568950191e3b67a499f21f2e978",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "3dfc1da5664b9f8f43b29a13c7b4307416b70ba71beb051ebdcd31352f7de46c"
+        },
+        "restore": {
+          "view": "model-190",
+          "phase": "restore",
+          "bytes": 3648000,
+          "rgbaSHA": "364a798bdd36bfff7b68735e08279e43e501bc00416fc43e4d44f9e486d5ff82",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "517ada0197fa05f075c674ad3c918afcc928f568950191e3b67a499f21f2e978",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "fc22cf97d20c79679884e286b593c994a9e2e30a6bdaf63a13f4420fe476ea71"
+        }
+      }
+    },
+    {
+      "id": "model-240",
+      "frames": {
+        "base": {
+          "view": "model-240",
+          "phase": "base",
+          "bytes": 3648000,
+          "rgbaSHA": "5b0f805aec72f84686e00404f72bf17bfcad571ffe1fd422adb3fcad6d79deb9",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "22f7e08447bea15f45bab5dee32ea1752ed4bfc53727648b248094591ed0e56f",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "b73007fd805cef9619caa3abaea4a8c74c7aa5abdcaa3f004173387785f9035b"
+        },
+        "patch": {
+          "view": "model-240",
+          "phase": "patch",
+          "bytes": 3648000,
+          "rgbaSHA": "dc2c6ef340d3c781f95d5a76a9107e9ecf57c3a00ff927f90e58de192b240cf8",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "22f7e08447bea15f45bab5dee32ea1752ed4bfc53727648b248094591ed0e56f",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "6d93e1e647ce67a64b9b3988d1d861266a5d94abd04016697a8a6a958b7878b3"
+        },
+        "repeat": {
+          "view": "model-240",
+          "phase": "repeat",
+          "bytes": 3648000,
+          "rgbaSHA": "dc2c6ef340d3c781f95d5a76a9107e9ecf57c3a00ff927f90e58de192b240cf8",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "22f7e08447bea15f45bab5dee32ea1752ed4bfc53727648b248094591ed0e56f",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "6d93e1e647ce67a64b9b3988d1d861266a5d94abd04016697a8a6a958b7878b3"
+        },
+        "restore": {
+          "view": "model-240",
+          "phase": "restore",
+          "bytes": 3648000,
+          "rgbaSHA": "5b0f805aec72f84686e00404f72bf17bfcad571ffe1fd422adb3fcad6d79deb9",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "22f7e08447bea15f45bab5dee32ea1752ed4bfc53727648b248094591ed0e56f",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "b73007fd805cef9619caa3abaea4a8c74c7aa5abdcaa3f004173387785f9035b"
+        }
+      }
+    },
+    {
+      "id": "desk-lateral",
+      "frames": {
+        "base": {
+          "view": "desk-lateral",
+          "phase": "base",
+          "bytes": 3648000,
+          "rgbaSHA": "07ebe45a9f6168a2e60c71dfb4f704443bae65402aeb1ae22b10d624516902e9",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "2a96e3b25255c66d26db9cb9c69c527f4c5a6ab4bd91e4cbdc0bdc92c8c9b8d3",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "1b7a4132676e235ae1ec7ad21434f84244b9eb9b2919d51c7c253a13549969ca"
+        },
+        "patch": {
+          "view": "desk-lateral",
+          "phase": "patch",
+          "bytes": 3648000,
+          "rgbaSHA": "62b0871addd8318057744f4366ea2fcad66ec958c1bfae4d6e2b8379678d08dc",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "2a96e3b25255c66d26db9cb9c69c527f4c5a6ab4bd91e4cbdc0bdc92c8c9b8d3",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "24cd663c135078035f0d9ac195e83dc7220b744dc356495c3e30debd35d32033"
+        },
+        "repeat": {
+          "view": "desk-lateral",
+          "phase": "repeat",
+          "bytes": 3648000,
+          "rgbaSHA": "62b0871addd8318057744f4366ea2fcad66ec958c1bfae4d6e2b8379678d08dc",
+          "calls": 2,
+          "triangles": 37543,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "2a96e3b25255c66d26db9cb9c69c527f4c5a6ab4bd91e4cbdc0bdc92c8c9b8d3",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37365,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 14,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 15,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 16,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 17,
+                  "packed": true
+                }
+              },
+              "vao": 18,
+              "index": 19,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74730,
+                  "sha256": "6ed665495031fe57bdea9c809f6655d8b98befdba88188cdc3b7e4bd2dcff335"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448956,
+                  "sha256": "d8d8cfcc418be2a0f9e5bb68f5c870ff42f6d043b0c8cd4372da6d9a81275714"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448956,
+                  "sha256": "2cf93a02c4673ab8fcdc85fa7b63ba1e12477dda3ea8360a9dab1da3abaa68ee"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448956,
+                  "sha256": "096de403680f143996dc839e3f4561266d0bf4a829f574bd2a0416afd8631ae7"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74826,
+                  "sha256": "7e6dd5df53f447e086aa02ed66d200cfcc987a48818fc53bbd3f63b9dbb7608f"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "24cd663c135078035f0d9ac195e83dc7220b744dc356495c3e30debd35d32033"
+        },
+        "restore": {
+          "view": "desk-lateral",
+          "phase": "restore",
+          "bytes": 3648000,
+          "rgbaSHA": "07ebe45a9f6168a2e60c71dfb4f704443bae65402aeb1ae22b10d624516902e9",
+          "calls": 2,
+          "triangles": 37542,
+          "native": [
+            {
+              "role": "ground",
+              "call": [
+                4,
+                75264,
+                5123,
+                0
+              ],
+              "program": 2,
+              "samplers": null,
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3046.5154167193305,
+                0,
+                30013.492613549497,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 1,
+                  "packed": false
+                }
+              },
+              "vao": 3,
+              "index": 4,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": false,
+                "cull": true,
+                "blend": false,
+                "offset": false,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "2a96e3b25255c66d26db9cb9c69c527f4c5a6ab4bd91e4cbdc0bdc92c8c9b8d3",
+              "programSourceHashes": [
+                "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+                "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 150528,
+                  "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+                },
+                {
+                  "name": "position",
+                  "bytes": 153228,
+                  "sha256": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a"
+                }
+              ]
+            },
+            {
+              "role": "road",
+              "call": [
+                4,
+                37362,
+                5123,
+                0
+              ],
+              "program": 11,
+              "samplers": [
+                {
+                  "unit": 0,
+                  "id": 9,
+                  "name": "asphalt_track.webp"
+                },
+                {
+                  "unit": 1,
+                  "id": 10,
+                  "name": "asphalt_07.webp"
+                }
+              ],
+              "model": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                7500,
+                0,
+                27500,
+                1
+              ],
+              "linked": {
+                "position": {
+                  "location": 0,
+                  "buffer": 5,
+                  "packed": false
+                },
+                "normal": {
+                  "location": 1,
+                  "buffer": 6,
+                  "packed": false
+                },
+                "color": {
+                  "location": 3,
+                  "buffer": 7,
+                  "packed": false
+                },
+                "roadSurface": {
+                  "location": 4,
+                  "buffer": 8,
+                  "packed": true
+                }
+              },
+              "vao": 12,
+              "index": 13,
+              "raster": {
+                "depth": true,
+                "write": true,
+                "depthFn": 515,
+                "coverage": true,
+                "cull": false,
+                "blend": true,
+                "offset": true,
+                "factor": -2,
+                "units": -2
+              },
+              "projectionSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+              "modelViewSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38",
+              "programSourceHashes": [
+                "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+                "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+              ],
+              "nativeGeometry": [
+                {
+                  "name": "index",
+                  "bytes": 74724,
+                  "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+                },
+                {
+                  "name": "position",
+                  "bytes": 448920,
+                  "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+                },
+                {
+                  "name": "normal",
+                  "bytes": 448920,
+                  "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+                },
+                {
+                  "name": "color",
+                  "bytes": 448920,
+                  "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+                },
+                {
+                  "name": "roadSurface",
+                  "bytes": 74820,
+                  "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+                }
+              ]
+            }
+          ],
+          "pngSHA": "1b7a4132676e235ae1ec7ad21434f84244b9eb9b2919d51c7c253a13549969ca"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "transportFaults": [],
+  "terminal": {
+    "status": "done",
+    "reason": "",
+    "v": 3,
+    "arm": 0,
+    "revision": "187"
+  },
+  "opticalScore": {
+    "scope": "Signed neutral receiver under original road material, not whole game or sampled-asphalt proof",
+    "views": [
+      {
+        "view": "model-190",
+        "fullyNeutralReceiverPixelsChangedDelta6": 12,
+        "support": 35,
+        "exterior": 0,
+        "minimum": 4,
+        "changedRGB": [
+          29,
+          29,
+          29
+        ]
+      },
+      {
+        "view": "model-240",
+        "fullyNeutralReceiverPixelsChangedDelta6": 51,
+        "support": 110,
+        "exterior": 0,
+        "minimum": 24,
+        "changedRGB": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "view": "desk-lateral",
+        "fullyNeutralReceiverPixelsChangedDelta6": 90,
+        "support": 144,
+        "exterior": 0,
+        "minimum": 35,
+        "changedRGB": [
+          131,
+          131,
+          131
+        ]
+      }
+    ]
+  }
+}

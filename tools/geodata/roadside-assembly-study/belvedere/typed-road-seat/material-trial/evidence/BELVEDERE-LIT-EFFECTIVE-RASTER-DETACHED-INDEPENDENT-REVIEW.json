@@ -1,0 +1,93 @@
+{
+  "decision": "GO one final and distinct root-only isolated lit comparison; external effective raster checker only, no compiled changes or fixture retuning",
+  "scope": "detached original textured road material, fixed receiver and light, base versus one-triangle join",
+  "seals": {
+    "SOURCE.sha256": "c4e9694c21428db6b68eb49a1557d354e45eb199bf47a1517165d1c3bd1f2b61",
+    "BUILD.sha256": "9e337acb1571ac6239510a99000140d93dac84877c2295d7691b8687e5a38d48",
+    "PUBLIC.sha256": "01250c94fd835dfbb2894950751b450822e3d795753aedbb7f6dddf3f7af6043",
+    "LIT-WEDGE-FILTER-PROSPECT.json": "30d7295fb2e54a96bb79e7446aa5f5b957e3f008797cabe39168c6aaf04e12fc",
+    "LIT-PAVEMENT-PRELOCK.json": "17f4d4c4082d68682943f60a75feaaee7ebe489a6c3c0cba514f502006a2ef0b"
+  },
+  "driver": "9380b16e78e8e5f1c564021ef210950b4519ca590a8477d86c1767dbc870394d",
+  "projection": {
+    "frozenSource": "30d7295fb2e54a96bb79e7446aa5f5b957e3f008797cabe39168c6aaf04e12fc",
+    "closedMask": "13f02fc61eeb10459603060b18fc7a33e82d953b75d3e3a1ea879964609a357a",
+    "opticalVerifier": "28da2193afdba95c6c42b49148b840e9af3d1a9b386081cc6beed94ed64be6c0",
+    "signedPositionTriangle": "040c5e29e65bb542121cdefe6523cb7cb6c9023a0b057a0c4b2b17f72ff2c58a",
+    "controls": "same P/V and exact same 3 old neutral bench model cameras, 1200\u00d7760 DPR1 WebGL2 RGBA8 D24 4\u00d7, old exact signed N112 ground q16-16",
+    "comparison": "fit E37362 \u2192 equivalent retained P/N/C/S + new wedge E37365 \u2192 exact repeat and physical E37362 restore; valid linked stock-method road and fixed floor order, always 2 draws",
+    "gates": "zero exterior and opaque restore/repeat, minimum 4/24/35 old full gray166 receiver samples within closed aperture changing by >=6 RGB. This is not a claim all those squares are fully covered or authored paint improves."
+  },
+  "continuedNeutralControlsForScopeOnly": {
+    "old": "a33d464129cabeb766607f4413a9ec2332f29eb26182aa5d57345252761cbe32",
+    "oneTriangleTrueNeutral": "4481dc5e454597b68bc6fe05d783b28881c8d89af0befc303d5c73960fe0930d",
+    "requireRawFitRestoredSeparatelyInLit": true
+  },
+  "sourceUseCert": {
+    "exactCanonicalSourceBraids": {
+      "src/render/road-surface.ts": "78c97876fbe2b6446764a1f9d381261ce7c02f7b6c6b99d97700a210fb8fb8ee",
+      "src/render/road-pavement.ts": "b34b6484bfe6d97d70b545bca9d907a16965d0b9d365eadd389fcc250c49e3d5",
+      "src/render/pavement.generated.ts": "eed4e0d70ab4aa0032b83877d1cb97a22bf3904304184c2bb89e28a0a98c697b",
+      "src/render/opaque-coverage-alpha.ts": "808024ef0e8b88da21569552924936c29c7e74a818780e24d863c19e198504b1"
+    },
+    "exactTwoPavementMaps": {
+      "art/pavement/asphalt_07.webp": {
+        "bytes": 621156,
+        "sha256": "4bbf912432c9877eacf4191d48412fad5ed73c70fba8394b52b80c573770c614"
+      },
+      "art/pavement/asphalt_track.webp": {
+        "bytes": 576000,
+        "sha256": "b34a984bfe508cd8326d77735c9ec7c156575645870d6d2c4cf882d4631a12a0"
+      }
+    },
+    "offlineRead": true,
+    "literalImports": "roadRibbonMaterial(true), addRoadSurface(material,undefined,authenticated RoadPavement)",
+    "mustProveActualLink": "physical linked role programs stable and distinct per role, typed road P/N/C/Int8-normalized S/E; original native raster and 1.0 blend; two distinct source-owned native roadPaveA/B sampler units; fixed Hemi+Directional scene and unchanged neutral receiver",
+    "controlsFrozen": "base and patch genuinely same shader options, medium procedural color possible at all; projected textureGrad weights 0/.258/.116 at exact CPU triangle centroids only; no monitored per-fragment texture execution",
+    "notFullPlayer": "No stock app, sky, full game aggregate atlas/profile, shadows, crossings, vegetation or road peers. Production shader code and signed provider maps in a controlled isolated configuration, not exact full standard/Scenery linked program or quality of any player. No gameplay, material/texture causal influence or current PEI grade guarantee."
+  },
+  "noMountDeploymentOrApprovalForReruns": true,
+  "reviewerNoBrowser": true,
+  "sameMaterialAndProofLimitAsPredecessor": true,
+  "lastConsumedTechnicallyHeld": {
+    "originalReceipt": "65909f9ce4ccbbd119ae5c8dcb8ecee60260b4b1dab466ee90a9922113f04c1d",
+    "rasterIDHoldsTwoNativeCompletedCallsBeforeReadbackCustody": true,
+    "positiveViewArchive": false,
+    "knownBaseOnlyNativeArchive": true,
+    "actualGroundOffsetDisabledInBoth": [
+      {
+        "depth": true,
+        "write": true,
+        "depthFn": 515,
+        "coverage": false,
+        "cull": true,
+        "blend": false,
+        "offset": false,
+        "factor": 0,
+        "units": 0
+      },
+      {
+        "depth": true,
+        "write": true,
+        "depthFn": 515,
+        "coverage": false,
+        "cull": true,
+        "blend": false,
+        "offset": false,
+        "factor": -2,
+        "units": -2
+      }
+    ],
+    "cause": "Disabled ground polygon offset retains factor and units from preceding enabled road; ignored only as unconsulted float registers under a proved disabled Boolean. No tolerance on any active state.",
+    "closure": "Original both actual arm rows independently qualify new complete byte-source/owner/matrix/effective-state native checker; every 7 ground enable/depth mutation and three road factor/units/enable mutations actively rejected."
+  },
+  "independentExactBundleBankPrechecks": {
+    "old": "a90e37486001b0218c83e96bd1ebb661ca939b2e1bdceb3fd2ab88cf7965494b",
+    "successor": "3c135f4b39baf3849319c085d03eac62d1a4ab5c6b5cec0388e7a01dfd75a1b0",
+    "script": "ac022daf1df57cf3421ca7e2fa43f105d39c8d120da0436375968f3adc38d585",
+    "observations": "old exact JS fails before fetch; corrected exact emitted JS visits all 19 authenticated bank keys, validates exact included typed position/normal/color/roadSurface/E and bank prefixes, reaches first canvas request, deliberately refuses mock absent canvas before renderer."
+  },
+  "previousReviewNotRunAuthority": "a221055f566fa82d1ac80e2e656bf62fcb32072dd6c0ac42f4b3c7d38f34baaf",
+  "actualRerunAllControlsRequired": true,
+  "noFurtherAutomaticReruns": true
+}

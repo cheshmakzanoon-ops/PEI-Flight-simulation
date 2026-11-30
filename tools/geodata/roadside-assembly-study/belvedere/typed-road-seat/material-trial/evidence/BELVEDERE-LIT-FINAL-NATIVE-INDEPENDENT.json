@@ -1,0 +1,107 @@
+{
+  "status": "PASS isolated original-material configuration, not mounted in real game and no per-fragment texture execution inference",
+  "receipt": "191a425d1db78d22a9072c18e51af914e74b7ec17a4f5445c67da504673bda43",
+  "supportMaskMath": "4b9e5a4fb780c5cb03106d6afd528a43693a0e5351258cc9d28f6c6cda6021b2",
+  "exactSealedReview": "74b0174eca01dd19685a33db1ef5314dda53d4962c2041892a576379bc9a732d",
+  "nativeStableOwnedUniformsAndStates": {
+    "ground": [
+      2,
+      [
+        "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+        "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088"
+      ],
+      {
+        "depth": true,
+        "write": true,
+        "depthFn": 515,
+        "coverage": false,
+        "cull": true,
+        "blend": false,
+        "offset": false
+      },
+      null
+    ],
+    "road": [
+      11,
+      [
+        "ac815dc26b69531190345d899a2c1d5d50ec2af655b45f0e249b8f1fd63d6fb1",
+        "4a653e2b5bcd26941ecb5ba813e1661e4b1e93ab31cee1785fff4d84df56e216"
+      ],
+      {
+        "depth": true,
+        "write": true,
+        "depthFn": 515,
+        "coverage": true,
+        "cull": false,
+        "blend": true,
+        "offset": true,
+        "factor": -2,
+        "units": -2
+      },
+      [
+        {
+          "unit": 0,
+          "id": 9,
+          "name": "asphalt_track.webp"
+        },
+        {
+          "unit": 1,
+          "id": 10,
+          "name": "asphalt_07.webp"
+        }
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "view": "model-190",
+      "changed": 29,
+      "closedDomainPixels": 35,
+      "outerPreviouslyGrayAndDelta6": 12,
+      "strictFullClosedPreviouslyGrayAndDelta6": 6,
+      "outside": 0,
+      "alphaAndRepaint": "opaque exact A=restore, B=repeat",
+      "nearApertureCrop1x": [
+        396,
+        200,
+        616,
+        300
+      ]
+    },
+    {
+      "view": "model-240",
+      "changed": 91,
+      "closedDomainPixels": 110,
+      "outerPreviouslyGrayAndDelta6": 51,
+      "strictFullClosedPreviouslyGrayAndDelta6": 41,
+      "outside": 0,
+      "alphaAndRepaint": "opaque exact A=restore, B=repeat",
+      "nearApertureCrop1x": [
+        359,
+        378,
+        579,
+        478
+      ]
+    },
+    {
+      "view": "desk-lateral",
+      "changed": 131,
+      "closedDomainPixels": 144,
+      "outerPreviouslyGrayAndDelta6": 90,
+      "strictFullClosedPreviouslyGrayAndDelta6": 59,
+      "outside": 0,
+      "alphaAndRepaint": "opaque exact A=restore, B=repeat",
+      "nearApertureCrop1x": [
+        661,
+        347,
+        881,
+        447
+      ]
+    }
+  ],
+  "previousTwoTechnicalHoldsUnchanged": [
+    "5945101934d694510890195b06d830658e8a2363c3a77e4e74011793d09a92a3",
+    "65909f9ce4ccbbd119ae5c8dcb8ecee60260b4b1dab466ee90a9922113f04c1d"
+  ],
+  "rawCaptureOnlyNoDerivedGeographicClaims": true
+}
