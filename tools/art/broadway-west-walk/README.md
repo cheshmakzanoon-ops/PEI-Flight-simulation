@@ -34,3 +34,8 @@ The separate open terrain and road sources retain their original notices.
 [Independent original-flight replay](evidence/INDEPENDENT.json). The four images
 matched the raw native RGBA and the registered old terrain and camera; this
 was an original reference only, not a new surface measurement.
+
+A separate [four-frame matched flight](evidence/matched-appearance-hold/)
+now verifies that the modeled path is visible in this Scenery profile,
+without repainting the existing road or trees. The bright finish was
+rejected at native scale and remains out of the player.

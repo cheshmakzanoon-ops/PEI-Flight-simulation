@@ -1,0 +1,372 @@
+{
+  "rawReceiptSHA": "2acf8aae501d3784610952daded46cb1267c7a9e8f2387d46488f573eefe260f",
+  "reportedStatus": "complete-matched-requires-independent-one-x-review",
+  "errors": [],
+  "cuts": [
+    {
+      "cut": 126,
+      "d": 128.5570359233165,
+      "agl": 61.71788788479055,
+      "error": null,
+      "originalGuards": true,
+      "matchedNativeReports": [
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "actualPNGArms": [
+        "original",
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "activeAttempted": true,
+      "activeSubmitted": true,
+      "actualExactRestore": true,
+      "partialOpticalDiagnosticNotPASSED": {
+        "totalFloorRChanged": 495598,
+        "floorGBChanged": 0,
+        "wrongFloorSign": 0,
+        "shapeTouched": 2019,
+        "shapeRedChanged": 0,
+        "shapeSignErrors": 0,
+        "fullyOpposedBothUpperBeforeHudAndTransparents": 1199,
+        "independentShapeSupport": 3761,
+        "markedOutsideIndependentShapeSupport": 0
+      },
+      "actualQueuePartitions": {
+        "floorLow": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        },
+        "floorHigh": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        },
+        "pathLow": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "pathHigh": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "neutral": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "active": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "repeat": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "restore": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        }
+      },
+      "scoreIndependent": {
+        "opticallyPure": 1128,
+        "largestFourConnected": 802,
+        "deltaMaxGTE5": 1128,
+        "strongLargestFourConnected": 802,
+        "independentShapeSupport": 3761,
+        "changedRGB": 2019,
+        "strongOutsideHUDAndProtected": true,
+        "changedOutsideNativeOrProjectedSupport": 0,
+        "medianSignedRGBgainPure": [
+          94.0,
+          94.0,
+          104.0
+        ]
+      }
+    },
+    {
+      "cut": 132,
+      "d": 133.566945478451,
+      "agl": 61.775884768014556,
+      "error": null,
+      "originalGuards": true,
+      "matchedNativeReports": [
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "actualPNGArms": [
+        "original",
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "activeAttempted": true,
+      "activeSubmitted": true,
+      "actualExactRestore": true,
+      "partialOpticalDiagnosticNotPASSED": {
+        "totalFloorRChanged": 490517,
+        "floorGBChanged": 0,
+        "wrongFloorSign": 0,
+        "shapeTouched": 2423,
+        "shapeRedChanged": 0,
+        "shapeSignErrors": 0,
+        "fullyOpposedBothUpperBeforeHudAndTransparents": 1349,
+        "independentShapeSupport": 4077,
+        "markedOutsideIndependentShapeSupport": 0
+      },
+      "actualQueuePartitions": {
+        "floorLow": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        },
+        "floorHigh": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        },
+        "pathLow": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "pathHigh": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "neutral": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "active": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "repeat": {
+          "oldCalls": 198,
+          "privateShapeCalls": 1
+        },
+        "restore": {
+          "oldCalls": 198,
+          "privateShapeCalls": 0
+        }
+      },
+      "scoreIndependent": {
+        "opticallyPure": 1250,
+        "largestFourConnected": 860,
+        "deltaMaxGTE5": 1250,
+        "strongLargestFourConnected": 860,
+        "independentShapeSupport": 4077,
+        "changedRGB": 2423,
+        "strongOutsideHUDAndProtected": true,
+        "changedOutsideNativeOrProjectedSupport": 0,
+        "medianSignedRGBgainPure": [
+          94.0,
+          94.0,
+          103.0
+        ]
+      }
+    },
+    {
+      "cut": 181,
+      "d": 182.00051229328488,
+      "agl": 61.89484790953194,
+      "error": null,
+      "originalGuards": true,
+      "matchedNativeReports": [
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "actualPNGArms": [
+        "original",
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "activeAttempted": true,
+      "activeSubmitted": true,
+      "actualExactRestore": true,
+      "partialOpticalDiagnosticNotPASSED": {
+        "totalFloorRChanged": 460230,
+        "floorGBChanged": 0,
+        "wrongFloorSign": 0,
+        "shapeTouched": 5023,
+        "shapeRedChanged": 0,
+        "shapeSignErrors": 0,
+        "fullyOpposedBothUpperBeforeHudAndTransparents": 2659,
+        "independentShapeSupport": 8509,
+        "markedOutsideIndependentShapeSupport": 0
+      },
+      "actualQueuePartitions": {
+        "floorLow": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        },
+        "floorHigh": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        },
+        "pathLow": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "pathHigh": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "neutral": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "active": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "repeat": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "restore": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        }
+      },
+      "scoreIndependent": {
+        "opticallyPure": 2427,
+        "largestFourConnected": 1442,
+        "deltaMaxGTE5": 2427,
+        "strongLargestFourConnected": 1442,
+        "independentShapeSupport": 8509,
+        "changedRGB": 5023,
+        "strongOutsideHUDAndProtected": true,
+        "changedOutsideNativeOrProjectedSupport": 0,
+        "medianSignedRGBgainPure": [
+          92.0,
+          92.0,
+          102.0
+        ]
+      }
+    },
+    {
+      "cut": 187,
+      "d": 187.01134284114582,
+      "agl": 61.84964662123726,
+      "error": null,
+      "originalGuards": true,
+      "matchedNativeReports": [
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "actualPNGArms": [
+        "original",
+        "floorLow",
+        "floorHigh",
+        "pathLow",
+        "pathHigh",
+        "neutral",
+        "active",
+        "repeat",
+        "restore"
+      ],
+      "activeAttempted": true,
+      "activeSubmitted": true,
+      "actualExactRestore": true,
+      "partialOpticalDiagnosticNotPASSED": {
+        "totalFloorRChanged": 454170,
+        "floorGBChanged": 0,
+        "wrongFloorSign": 0,
+        "shapeTouched": 4069,
+        "shapeRedChanged": 0,
+        "shapeSignErrors": 0,
+        "fullyOpposedBothUpperBeforeHudAndTransparents": 2610,
+        "independentShapeSupport": 7778,
+        "markedOutsideIndependentShapeSupport": 0
+      },
+      "actualQueuePartitions": {
+        "floorLow": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        },
+        "floorHigh": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        },
+        "pathLow": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "pathHigh": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "neutral": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "active": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "repeat": {
+          "oldCalls": 197,
+          "privateShapeCalls": 1
+        },
+        "restore": {
+          "oldCalls": 197,
+          "privateShapeCalls": 0
+        }
+      },
+      "scoreIndependent": {
+        "opticallyPure": 2482,
+        "largestFourConnected": 1634,
+        "deltaMaxGTE5": 2482,
+        "strongLargestFourConnected": 1634,
+        "independentShapeSupport": 7778,
+        "changedRGB": 4069,
+        "strongOutsideHUDAndProtected": true,
+        "changedOutsideNativeOrProjectedSupport": 0,
+        "medianSignedRGBgainPure": [
+          92.0,
+          92.0,
+          102.0
+        ]
+      }
+    }
+  ],
+  "scope": "Detached virtual scenery exact camera/viewport only. No public deployment, current sidewalk dimensions/finish, other mode or aesthetic approval. Producer transparent conservatism separately replayed from actual source during preflight."
+}
