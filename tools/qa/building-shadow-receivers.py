@@ -24,8 +24,10 @@ def stage(repo, root, deps, void_probe):
           const wc=projectSite(qp.lon,qp.lat),wn=Math.hypot(qp.east,qp.south);
           const startPoint={x:wc.x+qp.dist*qp.east/wn,z:wc.z+qp.dist*qp.south/wn},warmForest=''')
         main.write_text(ss)
-    main.write_text(fixed.once(main.read_text(), 'renderer.render(scene,camera);', '''
-      renderer.render(scene,camera);
+    # Reuse the actual main-scene continuation after scoped draw leases have
+    # restored their state. Avoid counting the previous raw render leaf:
+    # the application also has helper renders with the identical text.
+    main.write_text(fixed.after_world_paint(main.read_text(), '''
       const wantedForest=(world as any).tiles.filter((tile:any)=>Math.hypot(camera.position.x-tile.x0-tile.w/2,
         camera.position.z-tile.z0-tile.d/2)<14500);
       (window as any).woodlandTileQA={needed:wantedForest.map((t:any)=>t.id).sort(),
@@ -271,11 +273,13 @@ def capture(args, browser, url):
     (args.out/'report.json').write_text(json.dumps(results, indent=2)+'\n')
 
 fixed.capture = capture
-parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--checkout', type=Path, required=True)
-parser.add_argument('--out', type=Path, required=True)
-parser.add_argument('--chromium', default=os.getenv('CHROMIUM', 'chromium'))
-parser.add_argument('--deps', type=Path)
-parser.add_argument('--views', default=','.join(POSES))
-parser.set_defaults(void_probe=False)
-fixed.run(parser.parse_args())
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--checkout', type=Path, required=True)
+    parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--chromium', default=os.getenv('CHROMIUM', 'chromium'))
+    parser.add_argument('--deps', type=Path)
+    parser.add_argument('--views', default=','.join(POSES))
+    parser.set_defaults(void_probe=False)
+    fixed.run(parser.parse_args())

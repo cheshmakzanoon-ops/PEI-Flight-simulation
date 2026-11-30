@@ -52,6 +52,8 @@ def stage(repo, root, deps, void_probe):
         shutil.copy2(repo / name, root / name)
     shutil.copytree(repo / 'src', root / 'src')
     (root / 'public').symlink_to(repo / 'public', target_is_directory=True)
+    # Runtime modules include selected checked-in Three.js art factories.
+    (root / 'tools').symlink_to(repo / 'tools', target_is_directory=True)
     (root / 'node_modules').symlink_to(deps, target_is_directory=True)
     main = root / 'src/main.ts'
     text = main.read_text()

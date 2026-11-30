@@ -1,0 +1,252 @@
+{
+  "view": "charlottetown",
+  "pose": {
+    "lon": -63.123569,
+    "lat": 46.232223,
+    "dist": 192,
+    "east": 0.66,
+    "south": 0.74,
+    "h": 6,
+    "agl": 33
+  },
+  "triangles": 571189,
+  "calls": 193,
+  "detail": {
+    "ready": 16,
+    "loading": 0,
+    "missing": 0,
+    "uncovered": 0,
+    "retrying": 0
+  },
+  "tiles": {
+    "needed": [
+      "15-15",
+      "15-16",
+      "15-17",
+      "16-14",
+      "16-15",
+      "16-16",
+      "16-17",
+      "16-18",
+      "17-14",
+      "17-15",
+      "17-16",
+      "17-17",
+      "17-18",
+      "18-15",
+      "18-16",
+      "18-17"
+    ],
+    "ready": [
+      "15-15",
+      "15-16",
+      "15-17",
+      "16-14",
+      "16-15",
+      "16-16",
+      "16-17",
+      "16-18",
+      "17-14",
+      "17-15",
+      "17-16",
+      "17-17",
+      "17-18",
+      "18-15",
+      "18-16",
+      "18-17"
+    ],
+    "settled": [
+      "15-15",
+      "15-16",
+      "15-17",
+      "16-14",
+      "16-15",
+      "16-16",
+      "16-17",
+      "16-18",
+      "17-14",
+      "17-15",
+      "17-16",
+      "17-17",
+      "17-18",
+      "18-15",
+      "18-16",
+      "18-17"
+    ]
+  },
+  "native": {
+    "missing": false,
+    "inflight": 0,
+    "resident": 16,
+    "failed": 0,
+    "active": "16-16",
+    "activeReady": true
+  },
+  "hedgerows": {
+    "revision": 6,
+    "loaded": 6,
+    "loading": 0,
+    "failed": 0,
+    "missing": false,
+    "visible": 0
+  },
+  "comparison": {
+    "oldCounts": [
+      193,
+      571189
+    ],
+    "artCounts": [
+      193,
+      571189
+    ],
+    "shadow": {
+      "active": true,
+      "strength": 1,
+      "updates": 3,
+      "depthDraws": 5,
+      "depthTriangles": 61570
+    },
+    "during": [
+      {
+        "active": false,
+        "strength": 0,
+        "updates": 3,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": true,
+        "strength": 0.5,
+        "updates": 4,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": true,
+        "strength": 1,
+        "updates": 4,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": true,
+        "strength": 1,
+        "updates": 5,
+        "depthDraws": 4,
+        "depthTriangles": 58054
+      },
+      {
+        "active": true,
+        "strength": 1,
+        "updates": 6,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": false,
+        "strength": 0,
+        "updates": 6,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": true,
+        "strength": 1,
+        "updates": 6,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      },
+      {
+        "active": false,
+        "strength": 0,
+        "updates": 6,
+        "depthDraws": 5,
+        "depthTriangles": 61570
+      }
+    ],
+    "removedOne": true,
+    "residentAfter": 0,
+    "evictedExact": true,
+    "materialSwitchExact": true,
+    "highExact": true,
+    "fullExact": true,
+    "snapReturnExact": true,
+    "transitionExact": true,
+    "restoreExact": true,
+    "synthetic": {
+      "depth": {
+        "active": true,
+        "strength": 1,
+        "updates": 1,
+        "depthDraws": 1,
+        "depthTriangles": 2
+      },
+      "sun": [
+        -0.5988930707832083,
+        0.7386347872992903,
+        -0.3094280865713243
+      ],
+      "falseShadow": {
+        "litReference": 324000,
+        "falsePixels": 0,
+        "maxDarken": 0
+      },
+      "occluderProof": {
+        "predictedPixels": 20688,
+        "trueShadowCore": 11356,
+        "coreDarkPixels": 11356,
+        "protectedLit": 291564,
+        "litFalsePixels": 0,
+        "litFalseMax": 0,
+        "recenterEffectPixels": 1,
+        "recenterEffectAbove3": 1,
+        "recenterMax": 85
+      }
+    },
+    "pixelDelta": {
+      "changed": 10650,
+      "over1": 10315,
+      "max": 36,
+      "top80Changed": 0,
+      "halfVsOld": 9650,
+      "halfMaxDelta": 17,
+      "snapChanged": 113,
+      "snapOver4": 22,
+      "snapMax": 19
+    },
+    "receivers": {
+      "paved": {
+        "pixels": 731,
+        "changed": 16,
+        "maxDelta": 36
+      },
+      "roof": {
+        "pixels": 27949,
+        "changed": 1111,
+        "maxDelta": 25
+      },
+      "wall": {
+        "pixels": 66603,
+        "changed": 373,
+        "maxDelta": 8
+      },
+      "style6": {
+        "pixels": 0,
+        "changed": 0,
+        "maxDelta": 0
+      },
+      "notRoadOrBldg": {
+        "pixels": 223209,
+        "changed": 8528,
+        "maxDelta": 23
+      }
+    }
+  },
+  "rawColorSHA256": {
+    "sameSceneNoCast": "a74fbb34c9616c505ccdb3c518dea2ef2fc43d7deb9b224171aaff3d2fb7bf0a",
+    "sameSceneLocalCast": "f3aaf80e89f9a42d15a6d45f0ce80af4f551895770d8e3dcab15c906ad631237",
+    "flatRoof": "90310ed7025c164897bb126bb66b8bfc5d637b58c8380f90a4300a179e3fa50a",
+    "flatRoofOff": "90310ed7025c164897bb126bb66b8bfc5d637b58c8380f90a4300a179e3fa50a"
+  },
+  "scope": "Actual WebGL software-renderer comparison at one frozen existing shadow optical pose; not default Standard, not new player UI, not a hardware benchmark."
+}
