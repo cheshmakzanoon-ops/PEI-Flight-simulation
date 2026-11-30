@@ -1,0 +1,167 @@
+{
+  "scope": "Same original virtual ordinary 16 paved NRN stock triangles vs exact typed regular N112 16-16; old mesh physics diagnostic only, not actual optics or present survey.",
+  "cpuDeclaration": "6537749d8dcf9c69d0358228636fd5068dd86609686510d57e5900f28a28bb68",
+  "oldRoadFaces": 16,
+  "originalTerrainFaces": 25088,
+  "completeFiniteIntersections": 33,
+  "wholeOriginalRoadCoveredM2": 2011.4998805299401,
+  "maxPerFaceReconstructionAreaErrorM2": 6.821210263296962e-13,
+  "all16OldRoadHeightAboveOriginalN112AtSameXZ": [
+    0.1586411011795855,
+    0.6552124249526352
+  ],
+  "independentOldRail47MaxAbsoluteSourceSeatResidualM": 3.993728981299682e-06,
+  "typedOriginalTerrainUnchanged": {
+    "position": "1bdba10c24c96f0c75f3aeeb21df955d431f1a82199ba93461dec81c0e37ec6a",
+    "uv": "16bfbe6af8dd57da6088a4ebe5a1b22a73fe3cafa3bf1e42930818cd27b7b260",
+    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+  },
+  "sourceRoadTupleRedrawNeededLive": true,
+  "limits": "This is the one CPU regular seam incarnation. Must bind actual draw matrix + buffers and regular seam/extent for each positive. Continuous vertical comparison does not reveal terrain color/depth ownership, vegetation or glass, visible gaps, safe airspace, actual civic grade, road surface thickness, or admit any art. No candidate construction.",
+  "exactOldFaces": [
+    {
+      "oldTriangle": 0,
+      "areaM2": 122.58613689430058,
+      "absCoverageAreaResidualM2": 3.410605131648481e-13,
+      "elevationAboveOriginalFloorM": [
+        0.5195146241274465,
+        0.5701832259179898
+      ]
+    },
+    {
+      "oldTriangle": 1,
+      "areaM2": 122.58613689430058,
+      "absCoverageAreaResidualM2": 0.0,
+      "elevationAboveOriginalFloorM": [
+        0.4724304253935141,
+        0.524011604465876
+      ]
+    },
+    {
+      "oldTriangle": 2,
+      "areaM2": 122.58709295652807,
+      "absCoverageAreaResidualM2": 4.547473508864641e-13,
+      "elevationAboveOriginalFloorM": [
+        0.40720305658627687,
+        0.5195146241274469
+      ]
+    },
+    {
+      "oldTriangle": 3,
+      "areaM2": 122.58709295652807,
+      "absCoverageAreaResidualM2": 6.821210263296962e-13,
+      "elevationAboveOriginalFloorM": [
+        0.4510520969335484,
+        0.5556752191061466
+      ]
+    },
+    {
+      "oldTriangle": 4,
+      "areaM2": 122.58617924898863,
+      "absCoverageAreaResidualM2": 0.0,
+      "elevationAboveOriginalFloorM": [
+        0.5018168044458154,
+        0.6350112056428302
+      ]
+    },
+    {
+      "oldTriangle": 5,
+      "areaM2": 122.58617924898863,
+      "absCoverageAreaResidualM2": 2.2737367544323206e-13,
+      "elevationAboveOriginalFloorM": [
+        0.5535780679446293,
+        0.6552124249526352
+      ]
+    },
+    {
+      "oldTriangle": 6,
+      "areaM2": 122.58709295652807,
+      "absCoverageAreaResidualM2": 4.547473508864641e-13,
+      "elevationAboveOriginalFloorM": [
+        0.3795956485989562,
+        0.6552124249526352
+      ]
+    },
+    {
+      "oldTriangle": 7,
+      "areaM2": 122.58709295652807,
+      "absCoverageAreaResidualM2": 2.2737367544323206e-13,
+      "elevationAboveOriginalFloorM": [
+        0.3867798282618642,
+        0.6507780330205309
+      ]
+    },
+    {
+      "oldTriangle": 8,
+      "areaM2": 128.8508515432477,
+      "absCoverageAreaResidualM2": 2.2737367544323206e-13,
+      "elevationAboveOriginalFloorM": [
+        0.38146541934619516,
+        0.5046622648715867
+      ]
+    },
+    {
+      "oldTriangle": 9,
+      "areaM2": 128.85070633515716,
+      "absCoverageAreaResidualM2": 4.547473508864641e-13,
+      "elevationAboveOriginalFloorM": [
+        0.4007677633493622,
+        0.5046622648715868
+      ]
+    },
+    {
+      "oldTriangle": 10,
+      "areaM2": 128.85074121505022,
+      "absCoverageAreaResidualM2": 0.0,
+      "elevationAboveOriginalFloorM": [
+        0.4299983978271484,
+        0.42999839782714844
+      ]
+    },
+    {
+      "oldTriangle": 11,
+      "areaM2": 128.8510316312313,
+      "absCoverageAreaResidualM2": 0.0,
+      "elevationAboveOriginalFloorM": [
+        0.4299983978271483,
+        0.42999839782714844
+      ]
+    },
+    {
+      "oldTriangle": 12,
+      "areaM2": 128.8510316312313,
+      "absCoverageAreaResidualM2": 4.547473508864641e-13,
+      "elevationAboveOriginalFloorM": [
+        0.21266454017717717,
+        0.42999839782714844
+      ]
+    },
+    {
+      "oldTriangle": 13,
+      "areaM2": 128.85074121505022,
+      "absCoverageAreaResidualM2": 2.2737367544323206e-13,
+      "elevationAboveOriginalFloorM": [
+        0.15864110117958607,
+        0.4299983978271485
+      ]
+    },
+    {
+      "oldTriangle": 14,
+      "areaM2": 128.85074121505022,
+      "absCoverageAreaResidualM2": 0.0,
+      "elevationAboveOriginalFloorM": [
+        0.15864110117958607,
+        0.36400597119067735
+      ]
+    },
+    {
+      "oldTriangle": 15,
+      "areaM2": 128.8510316312313,
+      "absCoverageAreaResidualM2": 2.2737367544323206e-13,
+      "elevationAboveOriginalFloorM": [
+        0.1586411011795855,
+        0.3640059711906771
+      ]
+    }
+  ]
+}

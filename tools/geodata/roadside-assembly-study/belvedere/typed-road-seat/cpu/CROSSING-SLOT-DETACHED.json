@@ -1,0 +1,25 @@
+{
+  "scope": "Original mapped-crossing attribute reproduced by the existing exact tagged renderer function, plus one primitive unsigned-byte slot for the detached candidate. No signs, paint, change to render modes or proven in-flight ABI.",
+  "unchangedOutside": "No crossing program/material packaged or modified; original old GPU buffers must remain exact at run time. Separate true native linked slot verification still needed.",
+  "oldRowSpan": [
+    12750,
+    12798
+  ],
+  "oldAllRows": 37260,
+  "registeredCrossingCount": 9,
+  "oldSelectedAllZero": true,
+  "stock": {
+    "path": "stock-crossingSlot.bin",
+    "type": "Uint8Array",
+    "bytes": 37260,
+    "sha256": "6a7be4b0c97e7826e4d207025268d6c7ff0e8a49dd002ed1b4c1e249d5fe6430"
+  },
+  "replacement": {
+    "path": "crossingSlot.bin",
+    "type": "Uint8Array",
+    "bytes": 150,
+    "sha256": "1d83518b897b14e2943990eff655838246cc0207a7c95a5f3dfccc2e395f8bbf"
+  },
+  "normalized": false,
+  "format": "Uint8 data; one value per vertex"
+}

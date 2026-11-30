@@ -1,0 +1,1014 @@
+{
+  "scope": "Exact Belvedere 8\u219250 model road seat raw CPU review only, no deployment, shader, changed terrain or visual approval.",
+  "candidate": "2afdb512c2a5d3d05afa90bba3d8a08cea8c4ce6c215eb3d6fb9528a0958ec44",
+  "chart": "9287075b7be3efcf7470555f5b352d61fc94135638bb1ab719e4da65449c362c",
+  "role796OldTriangleVertices": [
+    12750,
+    12798
+  ],
+  "complementExactElementAscCount": 37212,
+  "rawSignedOriginalNHeldOutside": true,
+  "frontSideNewAllYUpAndExactCandidateNormals": true,
+  "candidateMaxAdjacentActualPlaneAngleDeg": 1.3532090394716667,
+  "unroundedHorizontalOriginalUnionAreaM2": 2010.1122790736845,
+  "unroundedCandidateUnionAreaM2": 2010.1122790734184,
+  "unroundedModelSymmetricDifferenceAreaM2": 1.069210507663826e-10,
+  "submittedF32CandidateUnionAreaM2": 2010.1105805788277,
+  "submittedF32SymmetricDifferenceAreaM2": 0.005293111500005067,
+  "sumRaw16ExactOldTriangleAreaM2": 2011.4998805299401,
+  "sumRaw50TypedCandidateTriangleAreaM2": 2011.498182175681,
+  "representationalHorizontalDisplacementMaxM": 0.00012122936878523683,
+  "actualLongitudinalTerminalEdges": [
+    {
+      "terminal": 0,
+      "originalVertexRows": [
+        12750,
+        12751
+      ],
+      "oldUnchangedComplementExactMatchingEdgeTriangles": [
+        12747
+      ],
+      "bothEndpointXYZWorldLocalWordsExact": true,
+      "terminalNewEdgeParts": 1,
+      "interiorEdgeRepresentationMaxM": 0.0,
+      "slopeChangeAngleAlongAuthoredSideDegMax": 1.2275990077430472,
+      "trueAnalyticC1HandoffProven": false
+    },
+    {
+      "terminal": 1,
+      "originalVertexRows": [
+        12794,
+        12797
+      ],
+      "oldUnchangedComplementExactMatchingEdgeTriangles": [],
+      "bothEndpointXYZWorldLocalWordsExact": true,
+      "terminalNewEdgeParts": 2,
+      "interiorEdgeRepresentationMaxM": 6.471044707723195e-05,
+      "slopeChangeAngleAlongAuthoredSideDegMax": 0.3417152130252278,
+      "trueAnalyticC1HandoffProven": false
+    }
+  ],
+  "immutableOldRoadGapM": [
+    0.1586411011795855,
+    0.6552124249526352
+  ],
+  "newWhole50ClearanceOverSameOldN112M": [
+    0.06199609080868703,
+    0.57018322591799
+  ],
+  "fullWeightActualTriangleCount": 40,
+  "fullWeightOnlyClearanceM": [
+    0.06199609080868703,
+    0.06200172472173576
+  ],
+  "fullWeightSlopePercent": [
+    0.0,
+    4.35281987691419
+  ],
+  "allNewTriSlopePercent": [
+    0.0,
+    4.35281987691419
+  ],
+  "oldTriSlopePercent": [
+    0.0,
+    4.124256041441145
+  ],
+  "allNonCoreActualClearanceM": [
+    0.061999256974052175,
+    0.57018322591799
+  ],
+  "sameXZActualYMaxLoweringM": 0.5932142185521201,
+  "allTypedZeroAnchorsExact": 10,
+  "strictBaryColorReproduced": true,
+  "lateralCodeAbsoluteInt8StepDifferenceMax": 0.450130238773653,
+  "normalizedLateralSignalAbsoluteDifferenceMax": 0.003544332588768921,
+  "limits": "Typed XZ tiny quantization is real, never exact pixel equality. Terminals preserve two literal original endpoint XYZ pairs but one may be split and rebaked slopes differ where normal changes. Core analytic .062m can only describe whole unit-weight faces; ramps are triangle-interpolated and not proven C1. geometry contains no crossingSlot carrier; if a linked original material requires it, authors must explicitly preserve exact stock 0 lane at selected original scope. Lateral Int8 re-quantization, lighting normals, unknown foliage/road occlusion and native draw order cannot be waived. Model explanation only, not surveyed grade.",
+  "perFace": [
+    {
+      "face": 0,
+      "sourceStart": 12750,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        0.551500514053262,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06200081492334508,
+        0.2783008577957804
+      ],
+      "minimumF64XZClosedCoverageM2": 19.850704791024327,
+      "slopePercent": 2.87586602776672
+    },
+    {
+      "face": 1,
+      "sourceStart": 12750,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        0.0,
+        0.8062315541715602
+      ],
+      "gapRangeM": [
+        0.1508199392024958,
+        0.57018322591799
+      ],
+      "minimumF64XZClosedCoverageM2": 82.70880560949445,
+      "slopePercent": 1.979614118681343
+    },
+    {
+      "face": 2,
+      "sourceStart": 12750,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        0.0,
+        0.8062315541715602
+      ],
+      "gapRangeM": [
+        0.1508199392024959,
+        0.5701832259179899
+      ],
+      "minimumF64XZClosedCoverageM2": 20.025433346629143,
+      "slopePercent": 2.0872662541738736
+    },
+    {
+      "face": 3,
+      "sourceStart": 12753,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        0.8062315541715602,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199935908036858,
+        0.15081993920249587
+      ],
+      "minimumF64XZClosedCoverageM2": 37.43265504017472,
+      "slopePercent": 3.2868238496195255
+    },
+    {
+      "face": 4,
+      "sourceStart": 12753,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        0.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.0619995171903891,
+        0.5240116044658762
+      ],
+      "minimumF64XZClosedCoverageM2": 82.70995374396443,
+      "slopePercent": 2.894999788425656
+    },
+    {
+      "face": 5,
+      "sourceStart": 12753,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        0.8062315541715602,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061999349784977786,
+        0.15081993920249592
+      ],
+      "minimumF64XZClosedCoverageM2": 2.4447004683315754,
+      "slopePercent": 3.292407643988697
+    },
+    {
+      "face": 6,
+      "sourceStart": 12756,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.0619991216022778,
+        0.062000814923345096
+      ],
+      "minimumF64XZClosedCoverageM2": 2.4446548148989677,
+      "slopePercent": 4.346844752294122
+    },
+    {
+      "face": 7,
+      "sourceStart": 12756,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061998971847962124,
+        0.0620008149233451
+      ],
+      "minimumF64XZClosedCoverageM2": 5.917269637808204,
+      "slopePercent": 4.346858372872989
+    },
+    {
+      "face": 8,
+      "sourceStart": 12756,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199782233036914,
+        0.06200081492334521
+      ],
+      "minimumF64XZClosedCoverageM2": 36.20863664522767,
+      "slopePercent": 4.346840509357452
+    },
+    {
+      "face": 9,
+      "sourceStart": 12756,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061999112344029564,
+        0.06199951719038897
+      ],
+      "minimumF64XZClosedCoverageM2": 0.15965869277715683,
+      "slopePercent": 4.35281987691419
+    },
+    {
+      "face": 10,
+      "sourceStart": 12756,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        864
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.0619969748381346,
+        0.061999375856948216
+      ],
+      "minimumF64XZClosedCoverageM2": 77.85705591738224,
+      "slopePercent": 2.5462292246993092
+    },
+    {
+      "face": 11,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199609959427964,
+        0.06199912160227773
+      ],
+      "minimumF64XZClosedCoverageM2": 0.19242499954998493,
+      "slopePercent": 4.346401294060074
+    },
+    {
+      "face": 12,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199609959427979,
+        0.06199897184796234
+      ],
+      "minimumF64XZClosedCoverageM2": 0.15746180340647697,
+      "slopePercent": 4.347473087276311
+    },
+    {
+      "face": 13,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        1086
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199609080868703,
+        0.061999517190389083
+      ],
+      "minimumF64XZClosedCoverageM2": 0.08469413034617901,
+      "slopePercent": 4.352370904367133
+    },
+    {
+      "face": 14,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        864
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199788264922678,
+        0.06199937585694816
+      ],
+      "minimumF64XZClosedCoverageM2": 5.81640137732029,
+      "slopePercent": 2.5462286170038015
+    },
+    {
+      "face": 15,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        863,
+        864
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199788264922682,
+        0.06200029675092367
+      ],
+      "minimumF64XZClosedCoverageM2": 6.342923671007156,
+      "slopePercent": 2.546242405769649
+    },
+    {
+      "face": 16,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199937585694803,
+        0.06200051513612524
+      ],
+      "minimumF64XZClosedCoverageM2": 70.47364703379571,
+      "slopePercent": 2.54622121693043
+    },
+    {
+      "face": 17,
+      "sourceStart": 12759,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.062000296750923556,
+        0.06200172472173571
+      ],
+      "minimumF64XZClosedCoverageM2": 39.51871117576957,
+      "slopePercent": 2.532603933352176
+    },
+    {
+      "face": 18,
+      "sourceStart": 12762,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.0619989634198751,
+        0.06200051513612533
+      ],
+      "minimumF64XZClosedCoverageM2": 47.0630847979337,
+      "slopePercent": 2.5462119649875556
+    },
+    {
+      "face": 19,
+      "sourceStart": 12762,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.0619989634198751,
+        0.06199980732740033
+      ],
+      "minimumF64XZClosedCoverageM2": 49.1334434710443,
+      "slopePercent": 2.546229960349043
+    },
+    {
+      "face": 20,
+      "sourceStart": 12762,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061998963419875076,
+        0.06200172472173576
+      ],
+      "minimumF64XZClosedCoverageM2": 26.391034562140703,
+      "slopePercent": 2.532584251939419
+    },
+    {
+      "face": 21,
+      "sourceStart": 12765,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199847198412156,
+        0.061999807327400375
+      ],
+      "minimumF64XZClosedCoverageM2": 11.80789771862328,
+      "slopePercent": 2.546229634284516
+    },
+    {
+      "face": 22,
+      "sourceStart": 12765,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199896341987523,
+        0.06200091950712916
+      ],
+      "minimumF64XZClosedCoverageM2": 73.45273577794433,
+      "slopePercent": 2.532605395856384
+    },
+    {
+      "face": 23,
+      "sourceStart": 12765,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199847198412142,
+        0.062000490906272875
+      ],
+      "minimumF64XZClosedCoverageM2": 37.324822429567575,
+      "slopePercent": 2.532606394780561
+    },
+    {
+      "face": 24,
+      "sourceStart": 12768,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        864,
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199847198412156,
+        0.06199980732740029
+      ],
+      "minimumF64XZClosedCoverageM2": 17.681684544309974,
+      "slopePercent": 2.546240444464037
+    },
+    {
+      "face": 25,
+      "sourceStart": 12768,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199847198412142,
+        0.06200049090627297
+      ],
+      "minimumF64XZClosedCoverageM2": 84.04278621450067,
+      "slopePercent": 2.5326094467965055
+    },
+    {
+      "face": 26,
+      "sourceStart": 12768,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061998471984121464,
+        0.061998937610473696
+      ],
+      "minimumF64XZClosedCoverageM2": 10.335784956812859,
+      "slopePercent": 2.5326045076646264
+    },
+    {
+      "face": 27,
+      "sourceStart": 12768,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199847198412159,
+        0.061999294730420526
+      ],
+      "minimumF64XZClosedCoverageM2": 9.671057611703873,
+      "slopePercent": 2.53260057137738
+    },
+    {
+      "face": 28,
+      "sourceStart": 12768,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199789670856406,
+        0.06200062123213761
+      ],
+      "minimumF64XZClosedCoverageM2": 0.8554777279496193,
+      "slopePercent": 1.4145550342269597
+    },
+    {
+      "face": 29,
+      "sourceStart": 12771,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199849303124217,
+        0.06200049090627304
+      ],
+      "minimumF64XZClosedCoverageM2": 73.2383823171258,
+      "slopePercent": 2.532594306295354
+    },
+    {
+      "face": 30,
+      "sourceStart": 12771,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199773976832731,
+        0.06200062123213761
+      ],
+      "minimumF64XZClosedCoverageM2": 7.915210492908955,
+      "slopePercent": 1.4145314550585526
+    },
+    {
+      "face": 31,
+      "sourceStart": 12771,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        865,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199773970612364,
+        0.062000621232137655
+      ],
+      "minimumF64XZClosedCoverageM2": 41.43327347189188,
+      "slopePercent": 1.4145519409087859
+    },
+    {
+      "face": 32,
+      "sourceStart": 12774,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199836732851046,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 73.17620744928718,
+      "slopePercent": 1.536513711556874e-05
+    },
+    {
+      "face": 33,
+      "sourceStart": 12774,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061999072122563434,
+        0.062000469792727844
+      ],
+      "minimumF64XZClosedCoverageM2": 53.4921339713037,
+      "slopePercent": 1.4145447274411103
+    },
+    {
+      "face": 34,
+      "sourceStart": 12774,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06200011095693885,
+        0.062000469792727886
+      ],
+      "minimumF64XZClosedCoverageM2": 2.1812631748616695,
+      "slopePercent": 1.4144329896907513
+    },
+    {
+      "face": 35,
+      "sourceStart": 12777,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199836732851046,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 51.94357572123408,
+      "slopePercent": 1.5365137116907814e-05
+    },
+    {
+      "face": 36,
+      "sourceStart": 12777,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061998367328510454,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 40.035494305193424,
+      "slopePercent": 2.286795964121933e-05
+    },
+    {
+      "face": 37,
+      "sourceStart": 12777,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        866
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199907212256343,
+        0.062000110956938845
+      ],
+      "minimumF64XZClosedCoverageM2": 36.871555307880044,
+      "slopePercent": 1.4145417550543284
+    },
+    {
+      "face": 38,
+      "sourceStart": 12780,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06200027465820307,
+        0.06200027465820315
+      ],
+      "minimumF64XZClosedCoverageM2": 128.85074121505022,
+      "slopePercent": 8.3222892593281e-16
+    },
+    {
+      "face": 39,
+      "sourceStart": 12783,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.062000274658203035,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 128.8510316312313,
+      "slopePercent": 9.245858113904648e-16
+    },
+    {
+      "face": 40,
+      "sourceStart": 12786,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061997813462655094,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 4.338392671197653,
+      "slopePercent": 3.731678689341523e-15
+    },
+    {
+      "face": 41,
+      "sourceStart": 12786,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061997813462655094,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 27.496598850935698,
+      "slopePercent": 0.0
+    },
+    {
+      "face": 42,
+      "sourceStart": 12786,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199781346265521,
+        0.061999256974052314
+      ],
+      "minimumF64XZClosedCoverageM2": 97.0165931917727,
+      "slopePercent": 1.1816804222585053
+    },
+    {
+      "face": 43,
+      "sourceStart": 12789,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        643,
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199781346265465,
+        0.062000274658203125
+      ],
+      "minimumF64XZClosedCoverageM2": 0.11777691543102264,
+      "slopePercent": 1.1027098386480263e-13
+    },
+    {
+      "face": 44,
+      "sourceStart": 12789,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.06199781346265523,
+        0.061999256974052334
+      ],
+      "minimumF64XZClosedCoverageM2": 3.379995569586754,
+      "slopePercent": 1.1816804222585018
+    },
+    {
+      "face": 45,
+      "sourceStart": 12789,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644
+      ],
+      "weightRange": [
+        1.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061997813462654996,
+        0.061999560652242255
+      ],
+      "minimumF64XZClosedCoverageM2": 125.35254518687725,
+      "slopePercent": 1.1816799630293549
+    },
+    {
+      "face": 46,
+      "sourceStart": 12792,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644
+      ],
+      "weightRange": [
+        0.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061999256974052175,
+        0.36400597119067735
+      ],
+      "minimumF64XZClosedCoverageM2": 128.85074121505022,
+      "slopePercent": 2.236092956768754
+    },
+    {
+      "face": 47,
+      "sourceStart": 12795,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644,
+        645
+      ],
+      "weightRange": [
+        0.0,
+        1.0
+      ],
+      "gapRangeM": [
+        0.061999560652242325,
+        0.36400597119067746
+      ],
+      "minimumF64XZClosedCoverageM2": 96.72464293986559,
+      "slopePercent": 1.8970608596031002
+    },
+    {
+      "face": 48,
+      "sourceStart": 12795,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        644,
+        645
+      ],
+      "weightRange": [
+        0.0,
+        0.18992968857815135
+      ],
+      "gapRangeM": [
+        0.23231779601006153,
+        0.36400597119067757
+      ],
+      "minimumF64XZClosedCoverageM2": 25.936133466660976,
+      "slopePercent": 2.1994549730567257
+    },
+    {
+      "face": 49,
+      "sourceStart": 12795,
+      "canopyNotEvaluated": true,
+      "facetOwners": [
+        645
+      ],
+      "weightRange": [
+        0.0,
+        0.18992968857815135
+      ],
+      "gapRangeM": [
+        0.23231779601006108,
+        0.3203914058395301
+      ],
+      "minimumF64XZClosedCoverageM2": 6.1902903988957405,
+      "slopePercent": 2.199484929661017
+    }
+  ]
+}

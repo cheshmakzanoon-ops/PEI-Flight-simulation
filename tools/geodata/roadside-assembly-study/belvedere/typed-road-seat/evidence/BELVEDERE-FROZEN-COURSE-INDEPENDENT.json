@@ -1,0 +1,546 @@
+{
+  "scope": "Independent exact 16 old signed original triangles; no art/collision, no native acquisition or real-world grade",
+  "boundedOriginalParts": {
+    "ordinal": 796,
+    "tile": "1,5",
+    "oldNonIndexedVertexRange": [
+      12750,
+      12798
+    ],
+    "protectedPaintSlots": 0,
+    "footprintXZBounds": [
+      [
+        5195.1484375,
+        27189.115142822266
+      ],
+      [
+        5377.97021484375,
+        27307.460220336914
+      ]
+    ],
+    "oldRoadPositionSHA": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+    "assumedLegacyCentreTopRectForProspectOnly": [
+      340,
+      0,
+      860,
+      174
+    ]
+  },
+  "lockedCourse": "cc336d5a3f3142501843bd66cb5345a950c64a8c70b57e64a6fce5dc6d652484",
+  "currentAppSourceSHAIdentitiesRechecked": true,
+  "oldActualRelatedButNoAuthorityFrames": [
+    {
+      "window": null,
+      "actualOrModelDistance": 16.368710629801168,
+      "eye": [
+        6277.495703658555,
+        58.84203493171459,
+        28536.635112702206
+      ],
+      "distanceXZToSourceNearestVertexM": 1613.157492604617,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            399.50034862261157,
+            264.0483338161676,
+            484.2371568158046,
+            265.58981828771107
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            399.5003268249362,
+            264.04833608842773,
+            484.2371531962568,
+            265.58981947802977
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 0,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47
+    },
+    {
+      "window": null,
+      "actualOrModelDistance": 89.19755887355304,
+      "eye": [
+        6244.443633513757,
+        59.294393645241854,
+        28472.645040121526
+      ],
+      "distanceXZToSourceNearestVertexM": 1541.6311024826484,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            391.5948641325353,
+            266.8181035288139,
+            480.3626467231038,
+            268.44387344085203
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            391.5947917806958,
+            266.81810686068127,
+            480.36264366686095,
+            268.4438766065112
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 0,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47
+    }
+  ],
+  "modelOnlyFrames": [
+    {
+      "window": [
+        160,
+        168
+      ],
+      "actualOrModelDistance": 160.39417206913154,
+      "eye": [
+        4990.41614107893,
+        77.12360533506907,
+        27469.991254451586
+      ],
+      "distanceXZToSourceNearestVertexM": 265.77362141038464,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.3424152042768,
+            30.758482080268145,
+            551.4378471379241,
+            118.6399152894605
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.3425079488404,
+            30.758480361971554,
+            551.4378612533295,
+            118.64003546000893
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 1542,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 30
+    },
+    {
+      "window": [
+        217,
+        225
+      ],
+      "actualOrModelDistance": 217.4407990246321,
+      "eye": [
+        5039.592220462256,
+        77.51805340134024,
+        27441.07917647963
+      ],
+      "distanceXZToSourceNearestVertexM": 209.30773118801028,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.4206617214972,
+            45.48580790745074,
+            542.6806827581138,
+            166.77434279173536
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.42098398500775,
+            45.48589428780249,
+            542.6807827594866,
+            166.77427078283694
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 2726,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 30
+    },
+    {
+      "window": [
+        535,
+        543
+      ],
+      "actualOrModelDistance": 536.6976012890216,
+      "eye": [
+        5314.8010161479615,
+        79.7345085839176,
+        27279.271431701432
+      ],
+      "distanceXZToSourceNearestVertexM": 43.5890984274795,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            363.98109675169786,
+            352.7466107144928,
+            760.0
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            363.98098819555906,
+            352.74625592572545,
+            760.0
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 35048,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 35048,
+      "stillInFrustum47OldProvenRailSamples": 13,
+      "modelSchedulesHz": 30
+    },
+    {
+      "window": [
+        160,
+        168
+      ],
+      "actualOrModelDistance": 160.39417206913154,
+      "eye": [
+        4990.176613629877,
+        77.12167748332523,
+        27470.132079125444
+      ],
+      "distanceXZToSourceNearestVertexM": 266.0492610242276,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.4638962391443,
+            30.7755543896609,
+            551.4738655592449,
+            118.52498276313322
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.4637957247857,
+            30.77544193980049,
+            551.4736627142387,
+            118.52519612894469
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 1543,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 45
+    },
+    {
+      "window": [
+        217,
+        225
+      ],
+      "actualOrModelDistance": 217.4407990246321,
+      "eye": [
+        5039.352655595814,
+        77.5161360370781,
+        27441.220024393773
+      ],
+      "distanceXZToSourceNearestVertexM": 209.58204830337468,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.60651957010225,
+            45.48462249125246,
+            542.727186108377,
+            166.5570238496114
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.6064869544063,
+            45.484573915024455,
+            542.7270508184785,
+            166.55688780541382
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 2725,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 45
+    },
+    {
+      "window": [
+        535,
+        543
+      ],
+      "actualOrModelDistance": 536.1028727997683,
+      "eye": [
+        5314.048600563841,
+        79.72839415412523,
+        27279.713819698147
+      ],
+      "distanceXZToSourceNearestVertexM": 43.37984801854019,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            -1.3322676295501878e-13,
+            361.08167244456115,
+            354.51821886472845,
+            760.0
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            361.0816513508098,
+            354.5179610405976,
+            760.0
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 35223,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 35223,
+      "stillInFrustum47OldProvenRailSamples": 13,
+      "modelSchedulesHz": 45
+    },
+    {
+      "window": [
+        160,
+        168
+      ],
+      "actualOrModelDistance": 160.39417206913154,
+      "eye": [
+        4989.933776140244,
+        77.11972287797288,
+        27470.274849853464
+      ],
+      "distanceXZToSourceNearestVertexM": 266.32871441524196,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.58688418468427,
+            30.775776174481024,
+            551.5107237004055,
+            118.39296814624207
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.5871015606907,
+            30.775839962212633,
+            551.5107524215211,
+            118.39294454140234
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 1539,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 60
+    },
+    {
+      "window": [
+        217,
+        225
+      ],
+      "actualOrModelDistance": 217.4407990246321,
+      "eye": [
+        5039.109780188244,
+        77.5141921480896,
+        27441.36281867348
+      ],
+      "distanceXZToSourceNearestVertexM": 209.8601658242992,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.7945251921514,
+            45.46660851297537,
+            542.7745952138687,
+            166.32207307555794
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.7945599708409,
+            45.466766314506465,
+            542.7745152398982,
+            166.3220964433414
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 2709,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 60
+    },
+    {
+      "window": [
+        535,
+        543
+      ],
+      "actualOrModelDistance": 535.5081449965946,
+      "eye": [
+        5313.534272386668,
+        79.72421465131247,
+        27280.01622252164
+      ],
+      "distanceXZToSourceNearestVertexM": 43.246365990992885,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            -1.3322676295501878e-13,
+            359.0693246986609,
+            355.7180069811195,
+            760.0
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            359.0691489844998,
+            355.71755949934897,
+            760.0
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 35341,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 35341,
+      "stillInFrustum47OldProvenRailSamples": 14,
+      "modelSchedulesHz": 60
+    },
+    {
+      "window": [
+        160,
+        168
+      ],
+      "actualOrModelDistance": 160.39417206913154,
+      "eye": [
+        4989.68513892358,
+        77.11772156798928,
+        27470.421030396195
+      ],
+      "distanceXZToSourceNearestVertexM": 266.6148469297245,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.7126754619057,
+            30.746337847580257,
+            551.5490867443203,
+            118.23067989636289
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            489.71293413804926,
+            30.74660629028767,
+            551.5490272134095,
+            118.2308285658269
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 1530,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 120
+    },
+    {
+      "window": [
+        217,
+        225
+      ],
+      "actualOrModelDistance": 217.4407990246321,
+      "eye": [
+        5038.861104140395,
+        77.5122018266717,
+        27441.509023334886
+      ],
+      "distanceXZToSourceNearestVertexM": 210.14493568408415,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.9865951505646,
+            45.4189503735898,
+            542.8236376711117,
+            166.05566178488266
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 48,
+          "clippedScreenBounds": [
+            458.98673109447157,
+            45.41886602687966,
+            542.8234656132581,
+            166.05541766147743
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 2685,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 0,
+      "stillInFrustum47OldProvenRailSamples": 47,
+      "modelSchedulesHz": 120
+    },
+    {
+      "window": [
+        535,
+        543
+      ],
+      "actualOrModelDistance": 535.5081449965946,
+      "eye": [
+        5313.285411262799,
+        79.7221924402924,
+        27280.162542137357
+      ],
+      "distanceXZToSourceNearestVertexM": 43.18459100636299,
+      "geometricSupportProfiles": [
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            358.13583041287495,
+            356.29329029721157,
+            760.0
+          ]
+        },
+        {
+          "finiteVerticesInOriginalFrustum": 15,
+          "clippedScreenBounds": [
+            0.0,
+            358.1359035015849,
+            356.2933376315775,
+            760.0
+          ]
+        }
+      ],
+      "strictSquaresBothProfilesIndividualOldTriangles": 35400,
+      "sameSquaresAfterRealOrConservativeHUDVeto": 35400,
+      "stillInFrustum47OldProvenRailSamples": 14,
+      "modelSchedulesHz": 120
+    }
+  ],
+  "disposition": "HOLD this frozen course: first two old geometric squares all overlap the conservative HUD reserve, both do not establish real visibility; third window is not a geometric exit at any of four preregistered cadences."
+}

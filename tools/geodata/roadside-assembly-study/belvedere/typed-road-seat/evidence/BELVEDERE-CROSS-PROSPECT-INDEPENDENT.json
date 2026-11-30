@@ -1,0 +1,321 @@
+{
+  "scope": "New distinct original-only cross-road prospect: physically adequate stock baseline shapes, no visibility/material/height-fit application.",
+  "courseSHA": "44db950c74b6ebd750970fe5f9890e42739e2584c3177c59c56cd3c5a217436b",
+  "prelockSHA": "539b2f202f9d1ca4618c5f34fcf061cacad1745ea0e684c43013b0bb8063be7e",
+  "sourceRange": [
+    12750,
+    12798
+  ],
+  "spawnSceneXZ": [
+    5115.308654132537,
+    27012.695903479824
+  ],
+  "heading": 148.40995314750916,
+  "height": 46,
+  "stockTerrainPredictedReceiver": "16-16",
+  "stockRoadReserveToN112MainTileBoundaryM": 106.23291914798028,
+  "stockReceiverGLBindingsStillRequired": true,
+  "allPositiveModeled47CommonAtLeast2px": 31,
+  "commonSampleChainageM": [
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96,
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    128,
+    132,
+    136,
+    140,
+    144,
+    148,
+    152,
+    156,
+    160,
+    164,
+    168,
+    172,
+    176,
+    180,
+    184,
+    188
+  ],
+  "firstLegModeledMinAGL": 41.742895795860335,
+  "profiles": "F64 whole, F32 native P and (V*M), same F32 FMA, F32 sequential M,V,P",
+  "cuts": [
+    {
+      "hz": 30,
+      "window": [
+        190,
+        198
+      ],
+      "advance": 190.22552948634512,
+      "airframeAndHudProjectionOnly": 42,
+      "sourcePairsAtLeast2pxAcross4Profiles": 39,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 20259,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        1.3957669920195075,
+        2.6316111988427195,
+        3.666425014427112
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 30,
+      "window": [
+        240,
+        248
+      ],
+      "advance": 240.02054448583283,
+      "airframeAndHudProjectionOnly": 32,
+      "sourcePairsAtLeast2pxAcross4Profiles": 32,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 54158,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        3.121488102145618,
+        3.7027676945934553,
+        4.914232115873698
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 30,
+      "window": [
+        675,
+        683
+      ],
+      "advance": 675.9712726539445,
+      "airframeAndHudProjectionOnly": 0,
+      "sourcePairsAtLeast2pxAcross4Profiles": 0,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 0,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": null,
+      "selectedRoadAABBPossiblyInView": false,
+      "commonExitPlane": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSeparationForEachNumericProfile": [
+        -473.65649268129346,
+        -473.65679931640625,
+        -473.65679931640625,
+        -473.65679931640625
+      ]
+    },
+    {
+      "hz": 45,
+      "window": [
+        190,
+        198
+      ],
+      "advance": 190.81828805946787,
+      "airframeAndHudProjectionOnly": 42,
+      "sourcePairsAtLeast2pxAcross4Profiles": 39,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 20353,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        1.398546046550286,
+        2.63642692023968,
+        3.6724867315310123
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 45,
+      "window": [
+        240,
+        248
+      ],
+      "advance": 240.6133821179764,
+      "airframeAndHudProjectionOnly": 31,
+      "sourcePairsAtLeast2pxAcross4Profiles": 31,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 54559,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        3.127884428281083,
+        3.7006640268511304,
+        4.9241127958181075
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 45,
+      "window": [
+        675,
+        683
+      ],
+      "advance": 675.9712726539445,
+      "airframeAndHudProjectionOnly": 0,
+      "sourcePairsAtLeast2pxAcross4Profiles": 0,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 0,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": null,
+      "selectedRoadAABBPossiblyInView": false,
+      "commonExitPlane": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSeparationForEachNumericProfile": [
+        -473.0986424329567,
+        -473.09727478027344,
+        -473.09727478027344,
+        -473.09727478027344
+      ]
+    },
+    {
+      "hz": 60,
+      "window": [
+        190,
+        198
+      ],
+      "advance": 190.22552948634512,
+      "airframeAndHudProjectionOnly": 42,
+      "sourcePairsAtLeast2pxAcross4Profiles": 39,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 20080,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        1.3906018039033732,
+        2.622728715073226,
+        3.655372848554446
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 60,
+      "window": [
+        240,
+        248
+      ],
+      "advance": 240.02054448583283,
+      "airframeAndHudProjectionOnly": 32,
+      "sourcePairsAtLeast2pxAcross4Profiles": 32,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 53470,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        3.110322149887615,
+        3.6858123828527503,
+        4.897014522056348
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 60,
+      "window": [
+        675,
+        683
+      ],
+      "advance": 675.9712726539445,
+      "airframeAndHudProjectionOnly": 0,
+      "sourcePairsAtLeast2pxAcross4Profiles": 0,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 0,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": null,
+      "selectedRoadAABBPossiblyInView": false,
+      "commonExitPlane": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSeparationForEachNumericProfile": [
+        -472.53972612778307,
+        -472.53773498535156,
+        -472.53773498535156,
+        -472.53773498535156
+      ]
+    },
+    {
+      "hz": 120,
+      "window": [
+        190,
+        198
+      ],
+      "advance": 190.22552948634512,
+      "airframeAndHudProjectionOnly": 42,
+      "sourcePairsAtLeast2pxAcross4Profiles": 39,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 19936,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        1.3879923935686884,
+        2.6182280346209965,
+        3.6497482886096524
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 120,
+      "window": [
+        240,
+        248
+      ],
+      "advance": 240.02054448583283,
+      "airframeAndHudProjectionOnly": 32,
+      "sourcePairsAtLeast2pxAcross4Profiles": 32,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 53177,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": [
+        3.104567717752112,
+        3.677155444521232,
+        4.888136554886302
+      ],
+      "selectedRoadAABBPossiblyInView": true,
+      "commonExitPlane": null,
+      "maxSeparationForEachNumericProfile": null
+    },
+    {
+      "hz": 120,
+      "window": [
+        675,
+        683
+      ],
+      "advance": 675.377895416651,
+      "airframeAndHudProjectionOnly": 0,
+      "sourcePairsAtLeast2pxAcross4Profiles": 0,
+      "oldRoadWholeIndividualSquaresInViewportAndOutsideConservativeHUDs": 0,
+      "opposedActualOpticalOwnership": false,
+      "YSeparationPixelsF64": null,
+      "selectedRoadAABBPossiblyInView": false,
+      "commonExitPlane": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSeparationForEachNumericProfile": [
+        -471.1298353728889,
+        -471.1273498535156,
+        -471.1293029785156,
+        -471.1273498535156
+      ]
+    }
+  ],
+  "decision": "Source/camera eligible to prepare one fresh current original-only stock baseline. No mounting, no image quality or observed visibility or old lineage per published route. Require strict true trusted old #start/V\u00d73, actual clear HUD and stock co-owners, both first positives and full selected old cap-source AABB physical exit."
+}

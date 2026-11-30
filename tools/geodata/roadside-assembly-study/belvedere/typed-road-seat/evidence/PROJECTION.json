@@ -1,0 +1,273 @@
+{
+  "forecastBasicsOnly": true,
+  "envelope": "selected modeled exact x,z ramp AABB with \u00b11 metre margin and height [-5,+90] m, rotated by old camera math; not actual old visibility.",
+  "scope": "47 actual old virtual pavement-edge source samples and approximate geometric screen separation to underlying stock floor alone. No proof of visible air gap, exact ramp lift, physical survey grade, vegetation coverage, artificial lighting, newer route acceptance or flight safety.",
+  "courseSha": "44db950c74b6ebd750970fe5f9890e42739e2584c3177c59c56cd3c5a217436b",
+  "virtualOriginalSource": "e500e73bd37eba1eb8c887464d42ff80650b4e8b3048338c9fce4c12a5a6abec",
+  "unrelatedOldNativeCoverOnly": {
+    "200": {
+      "betweenRetainedMetadataVehicleAndNearestPavementSampleM": 1416.6070015552673
+    },
+    "320": {
+      "betweenRetainedMetadataVehicleAndNearestPavementSampleM": 1298.6134081052214
+    }
+  },
+  "models": [
+    {
+      "hz": 30,
+      "cases": [
+        {
+          "window": [
+            190,
+            198
+          ],
+          "travel": 190.22552948634512,
+          "qualifiedProjectedSamples": 42,
+          "oldEdgeFloorDifferenceM": [
+            0.22098782707059073,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            1.395766992010741,
+            2.6316111988415525,
+            3.6664250144311126
+          ],
+          "positive2pxCount": 39,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            32.0,
+            196.0
+          ]
+        },
+        {
+          "window": [
+            240,
+            248
+          ],
+          "travel": 240.02054448583283,
+          "qualifiedProjectedSamples": 32,
+          "oldEdgeFloorDifferenceM": [
+            0.38709709590723307,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            3.1214881021206993,
+            3.7027676945836836,
+            4.914232115879471
+          ],
+          "positive2pxCount": 32,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            64.0,
+            188.0
+          ]
+        },
+        {
+          "window": [
+            675,
+            683
+          ],
+          "travel": 675.9712726539445,
+          "qualifiedProjectedSamples": 0,
+          "oldEdgeFloorDifferenceM": null,
+          "projectedPixelSeparationMinMedianMax": null,
+          "positive2pxCount": 0,
+          "roadConservativeEnvelopeOffFrustum": true,
+          "modeledSourceStationM": null
+        }
+      ]
+    },
+    {
+      "hz": 45,
+      "cases": [
+        {
+          "window": [
+            190,
+            198
+          ],
+          "travel": 190.81828805946787,
+          "qualifiedProjectedSamples": 42,
+          "oldEdgeFloorDifferenceM": [
+            0.22098782707059073,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            1.3985460465437,
+            2.636426920238022,
+            3.6724867315194447
+          ],
+          "positive2pxCount": 39,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            32.0,
+            196.0
+          ]
+        },
+        {
+          "window": [
+            240,
+            248
+          ],
+          "travel": 240.6133821179764,
+          "qualifiedProjectedSamples": 31,
+          "oldEdgeFloorDifferenceM": [
+            0.38709709590723307,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            3.1278844282782776,
+            3.7006640268525746,
+            4.924112795823823
+          ],
+          "positive2pxCount": 31,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            68.0,
+            188.0
+          ]
+        },
+        {
+          "window": [
+            675,
+            683
+          ],
+          "travel": 675.9712726539445,
+          "qualifiedProjectedSamples": 0,
+          "oldEdgeFloorDifferenceM": null,
+          "projectedPixelSeparationMinMedianMax": null,
+          "positive2pxCount": 0,
+          "roadConservativeEnvelopeOffFrustum": true,
+          "modeledSourceStationM": null
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "cases": [
+        {
+          "window": [
+            190,
+            198
+          ],
+          "travel": 190.22552948634512,
+          "qualifiedProjectedSamples": 42,
+          "oldEdgeFloorDifferenceM": [
+            0.22098782707059073,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            1.3906018038934695,
+            2.62272871507636,
+            3.6553728485585166
+          ],
+          "positive2pxCount": 39,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            32.0,
+            196.0
+          ]
+        },
+        {
+          "window": [
+            240,
+            248
+          ],
+          "travel": 240.02054448583283,
+          "qualifiedProjectedSamples": 32,
+          "oldEdgeFloorDifferenceM": [
+            0.38709709590723307,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            3.1103221498994813,
+            3.685812382853089,
+            4.897014522064861
+          ],
+          "positive2pxCount": 32,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            64.0,
+            188.0
+          ]
+        },
+        {
+          "window": [
+            675,
+            683
+          ],
+          "travel": 675.9712726539445,
+          "qualifiedProjectedSamples": 0,
+          "oldEdgeFloorDifferenceM": null,
+          "projectedPixelSeparationMinMedianMax": null,
+          "positive2pxCount": 0,
+          "roadConservativeEnvelopeOffFrustum": true,
+          "modeledSourceStationM": null
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "cases": [
+        {
+          "window": [
+            190,
+            198
+          ],
+          "travel": 190.22552948634512,
+          "qualifiedProjectedSamples": 42,
+          "oldEdgeFloorDifferenceM": [
+            0.22098782707059073,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            1.3879923935666647,
+            2.6182280346225957,
+            3.6497482886137447
+          ],
+          "positive2pxCount": 39,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            32.0,
+            196.0
+          ]
+        },
+        {
+          "window": [
+            240,
+            248
+          ],
+          "travel": 240.02054448583283,
+          "qualifiedProjectedSamples": 32,
+          "oldEdgeFloorDifferenceM": [
+            0.38709709590723307,
+            0.6219578983379499
+          ],
+          "projectedPixelSeparationMinMedianMax": [
+            3.104567717748108,
+            3.677155444512862,
+            4.8881365548786775
+          ],
+          "positive2pxCount": 32,
+          "roadConservativeEnvelopeOffFrustum": false,
+          "modeledSourceStationM": [
+            64.0,
+            188.0
+          ]
+        },
+        {
+          "window": [
+            675,
+            683
+          ],
+          "travel": 675.377895416651,
+          "qualifiedProjectedSamples": 0,
+          "oldEdgeFloorDifferenceM": null,
+          "projectedPixelSeparationMinMedianMax": null,
+          "positive2pxCount": 0,
+          "roadConservativeEnvelopeOffFrustum": true,
+          "modeledSourceStationM": null
+        }
+      ]
+    }
+  ]
+}

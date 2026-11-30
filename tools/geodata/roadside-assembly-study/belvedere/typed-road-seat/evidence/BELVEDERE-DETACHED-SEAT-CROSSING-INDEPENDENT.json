@@ -1,0 +1,28 @@
+{
+  "decision": "PASS detached geometry and explicit signed crossing lane only; no renderer or optic gate",
+  "independentMain": "01d99f19e212d26079a649dfda7e2436d056390d81d218d2b63ec49f122ff93a",
+  "stockCrossingLock": "20fafc23809a90ca19b722a3827f198e770e1413300bf1f234bcfbe85f7e13a3",
+  "actualCrossingSlotUint8Histograms": {
+    "old": {
+      "0": 37206,
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 6,
+      "8": 6,
+      "9": 6
+    },
+    "replacement": {
+      "0": 150
+    }
+  },
+  "signedOldSelectedSpanAllZero": true,
+  "mayChangeExistingCrossing": false,
+  "addNativeRealAbiBeforeAnyTrial": true,
+  "westActualExistingComplementPlaneBendAngleDeg": 1.526856472348135,
+  "westOriginalStockPlaneBendAngleDeg": 0.2992574646055084,
+  "scopeNote": "Compare stock source only. Whole candidate roads remain FrontSide upward. The west edge joins exactly one untouched same-tile face, whereas the east is a retained bit-exact authored terminal (split on one terrain line, no same-tile exact old neighbor found). Do not call this continuous junction quality, old normal/shading equality, slope survey or game-suitable without native comparisons."
+}
