@@ -1,0 +1,144 @@
+{
+  "neutral": {
+    "allOriginalVertexWordsUnchanged": true,
+    "unaffectedOriginalOrderedTriangles": 25085,
+    "replacementTriangles": 461,
+    "peakAbsoluteAffineParentYErrorOutsideModeledLiftM": 2.5463851400786552e-06,
+    "peakAbsoluteParentUVError": 2.955494671219583e-08,
+    "planAreaAbsoluteDifferenceM2": 9.094947017729282e-13
+  },
+  "raised": {
+    "allOriginalVertexWordsUnchanged": true,
+    "unaffectedOriginalOrderedTriangles": 25085,
+    "replacementTriangles": 529,
+    "peakAbsoluteAffineParentYErrorOutsideModeledLiftM": 2.5463851400786552e-06,
+    "peakAbsoluteParentUVError": 2.955494671219583e-08,
+    "planAreaAbsoluteDifferenceM2": 9.094947017729282e-13,
+    "liftMinMaxM": [
+      -2.5463851400786552e-06,
+      0.6630104830809671
+    ],
+    "peakCrossGrade": 0.34981510312699104
+  },
+  "typedWorldFloat64": {
+    "intersectingOriginalRoadFaces": [
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521
+    ],
+    "positiveProjectedIntersectionPairs": 95,
+    "planOverlapM2": 5.680073040072734,
+    "closedVerticalReturns": 68,
+    "verticalWorldMetresOutsideOldRoad": 0.0,
+    "minimumAllContinuousOverlappingTrianglesBelowOldRoadM": 0.011996406324169179
+  },
+  "bothModelWorldFloat32": {
+    "intersectingOriginalRoadFaces": [
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521
+    ],
+    "positiveProjectedIntersectionPairs": 98,
+    "planOverlapM2": 5.6934944381944685,
+    "closedVerticalReturns": 68,
+    "verticalWorldMetresOutsideOldRoad": 0.0,
+    "minimumAllContinuousOverlappingTrianglesBelowOldRoadM": 0.011713802572335619
+  },
+  "fixedArchivedPortForecast": {
+    "scope": "same historical lens and eye, only approximate F64 viewport, no canopy/shade/scene depth, no approved native pixels",
+    "apronUnionPxSquared": 16742.224639744127,
+    "roadsideWidthObservationsSideStationMPx": [
+      [
+        -1,
+        55,
+        1.6346153846153848,
+        17.749096159597176
+      ],
+      [
+        -1,
+        65,
+        1.9546153846153846,
+        19.46389730106145
+      ],
+      [
+        -1,
+        75,
+        2.3008333333333333,
+        21.22191285556381
+      ],
+      [
+        -1,
+        85,
+        2.6999999999999997,
+        23.1994887419484
+      ],
+      [
+        -1,
+        95,
+        2.981333333333333,
+        24.026796579036187
+      ],
+      [
+        -1,
+        105,
+        2.5380000000000003,
+        19.3711403678804
+      ],
+      [
+        1,
+        55,
+        1.4815384615384617,
+        17.83822541062971
+      ],
+      [
+        1,
+        65,
+        1.8230769230769233,
+        19.988307954632383
+      ],
+      [
+        1,
+        75,
+        2.1741666666666664,
+        21.834031846495872
+      ],
+      [
+        1,
+        85,
+        2.5342857142857143,
+        23.460436930585825
+      ],
+      [
+        1,
+        95,
+        2.8026666666666666,
+        24.078372326922782
+      ],
+      [
+        1,
+        105,
+        2.7159999999999997,
+        21.71719447473693
+      ]
+    ],
+    "widthPxMinMaxOnFrame": [
+      17.749096159597176,
+      24.078372326922782
+    ],
+    "maxProjectedLiftDisplacementPx": 4.042516785975735
+  }
+}
