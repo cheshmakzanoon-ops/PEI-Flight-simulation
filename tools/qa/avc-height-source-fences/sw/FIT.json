@@ -1,0 +1,106 @@
+{
+  "scope": "Detached same-acquisition fixed wing support, non-image prospective; decline runtime/current roof precision.",
+  "tile": "q1200031",
+  "ordinal": 93,
+  "raw": "255319810a6281c4010560a78ae70ee25c2a8de87961fad9072c35045c166dc8",
+  "receipt": "d519a337d165cef541726f654338c2227f6e38bd81d94faed06a99e45f441140",
+  "stockSource": "0f60a750c5cdc703e00d472ddac2c667dc08178dbc3939abf5b384e99cf2777b",
+  "wingOriginalIndices": [
+    59,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "wingNativeOrigin": [
+    2382462.0686611175,
+    302754.9114835288
+  ],
+  "wingBasis": [
+    [
+      0.7063780042103048,
+      -0.7078348078244433
+    ],
+    [
+      -0.7078348078244433,
+      -0.7063780042103048
+    ]
+  ],
+  "oldSignedWingProjectedPlanM2": 590.8309999052766,
+  "oldStockCapSceneM": 45.13702392578125,
+  "cells": {
+    "geometric": 387,
+    "valid": 387,
+    "training": 168,
+    "held": 99,
+    "nearHeldTrainRemoved": 120,
+    "trainingHighSeed": 73
+  },
+  "allModels": [
+    {
+      "kind": "unchanged plain stock",
+      "train": {
+        "n": 168,
+        "abs50_90_95_98_max": [
+          12.273296356201172,
+          12.367631530761718,
+          12.383309364318848,
+          12.392714691162109,
+          12.431076049804688
+        ],
+        "signedMedian": 12.273296356201172
+      },
+      "hold": {
+        "n": 99,
+        "abs50_90_95_98_max": [
+          12.075122833251953,
+          12.401427459716796,
+          12.417694854736329,
+          12.42926544189453,
+          12.436481475830078
+        ],
+        "signedMedian": 12.075122833251953
+      },
+      "trainingHuberCost": 8.153241787637983,
+      "fit": {}
+    },
+    {
+      "kind": "flat historical median",
+      "train": {
+        "n": 168,
+        "abs50_90_95_98_max": [
+          0.11290740966796875,
+          2.5453514099121093,
+          2.6633033752441406,
+          2.7873976898193358,
+          2.8568191528320312
+        ],
+        "signedMedian": 0.0
+      },
+      "hold": {
+        "n": 99,
+        "abs50_90_95_98_max": [
+          0.19817352294921875,
+          2.709697723388672,
+          2.7608165740966792,
+          2.8065837097167967,
+          2.8268089294433594
+        ],
+        "signedMedian": -0.19817352294921875
+      },
+      "trainingHuberCost": 0.6681152456860998,
+      "fit": {
+        "lowerSceneM": 32.86372756958008
+      }
+    }
+  ],
+  "selected": "flat historical median",
+  "eligibleForDetachedShape": false,
+  "checks": {
+    "coverage": false,
+    "individualGeometrySupport": true
+  }
+}

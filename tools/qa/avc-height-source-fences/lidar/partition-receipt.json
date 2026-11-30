@@ -1,0 +1,124 @@
+{
+  "scope": "Source partition only; no geometry approved or source Z released.",
+  "sourceSha256": "4a61f1b087fbd04b6601fb3d27396fc37137b14c8e3296342996add3f43edd44",
+  "sites": {
+    "100": {
+      "scopeChoice": "spatial-only",
+      "heldIdentifier": null,
+      "sourceIds": {
+        "27175": {
+          "inner": 6225,
+          "innerCells": 78
+        }
+      },
+      "eligibleEdgeAndInner": 8506,
+      "trainingInner": 2869,
+      "heldInner": 1471,
+      "trainingCells": 56,
+      "heldCells": 18,
+      "outerNearBandTraining": 984,
+      "outerNearBandHeld": 619,
+      "outlineXY": [
+        [
+          489200.777877599,
+          5122582.74346289
+        ],
+        [
+          489235.868761943,
+          5122595.45946756
+        ],
+        [
+          489231.11351832,
+          5122608.69019364
+        ],
+        [
+          489238.748052879,
+          5122611.12121591
+        ],
+        [
+          489236.602726443,
+          5122618.34728547
+        ],
+        [
+          489253.182390237,
+          5122623.42927318
+        ],
+        [
+          489257.093577151,
+          5122612.31117904
+        ],
+        [
+          489245.216907083,
+          5122608.10980148
+        ],
+        [
+          489253.576650644,
+          5122584.65042749
+        ],
+        [
+          489241.622655531,
+          5122580.33808067
+        ],
+        [
+          489240.625199789,
+          5122582.89541653
+        ],
+        [
+          489205.456002582,
+          5122569.5128498
+        ]
+      ],
+      "nativePointCRS": "EPSG:2961",
+      "zNotUsedToPartition": true
+    },
+    "93": {
+      "scopeChoice": "spatial-only",
+      "heldIdentifier": null,
+      "sourceIds": {
+        "27175": {
+          "inner": 17477,
+          "innerCells": 176
+        }
+      },
+      "eligibleEdgeAndInner": 20227,
+      "trainingInner": 7914,
+      "heldInner": 4348,
+      "trainingCells": 128,
+      "heldCells": 43,
+      "outerNearBandTraining": 1251,
+      "outerNearBandHeld": 688,
+      "outlineXY": [
+        [
+          489451.838798499,
+          5122467.41508241
+        ],
+        [
+          489439.944989479,
+          5122497.99146008
+        ],
+        [
+          489497.098381271,
+          5122521.89321508
+        ],
+        [
+          489513.523622595,
+          5122481.86464006
+        ],
+        [
+          489467.940160291,
+          5122463.16505712
+        ],
+        [
+          489469.321765381,
+          5122459.82931239
+        ],
+        [
+          489465.542413873,
+          5122458.28025442
+        ]
+      ],
+      "nativePointCRS": "EPSG:2961",
+      "zNotUsedToPartition": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Classification 2 ground only, source-vs-same-vintage co-registered DTM, no held roof heights. Godetic authority additionally from NRCan documentation.",
+  "datum": "CGVD2013 (NRCan product declaration)",
+  "comparison": "raw LAS ground minus bilinear DTM, metres",
+  "count": 645,
+  "occupied8mBlocks": 115,
+  "median_m": -3.161392540462771e-05,
+  "absoluteP90_m": 0.0190081527877922,
+  "p05_p95_m": [
+    -0.020716499216962347,
+    0.018108642592878962
+  ],
+  "localAgreementThresholds": {
+    "absMedianMaxM": 0.12,
+    "p90MaxM": 0.32,
+    "minimum8mBlocks": 25
+  },
+  "passed": true
+}
