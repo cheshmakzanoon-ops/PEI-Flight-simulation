@@ -1,0 +1,188 @@
+{
+  "scope": "Detached modeled replacement only. Exact PNG integrity and independently reconstructed fixed local lens / no-pad union. PBR and fixed lighting same but normals follow geometry. Not world road optical or accessibility proof; successful technique does not imply final art quality.",
+  "receiptSHA256": "89c18ef9460183cf3bbbeb6e4066e1c932e471b89801656bbf6bb9191fd361b5",
+  "source": "1c0823a4dace51bcf9ca4f8d6d4cb6fad479a8f2971824d2640abe188c078803",
+  "build": "48aa956e4e51e61c88765934a8dc628051e71ed56cdb2cf668268b04e27efc18",
+  "closedSupportSource": "ce2b92611b6e560f7fd1bd93890948e01fc1f9c4663b7ec27dbde70bb69d35d2",
+  "roadSeatSHA256": "3efcca0c1f23b4551e0b0fef5f6e0be01dee718a7d89fd398a0e61f97fc9373d",
+  "rawPNG": {
+    "street-old.png": {
+      "pngSHA256": "bd31d20932df988182537168eae04766a6e72d2274ded4fc984456b315613193",
+      "decodedRGBASHA256": "751d89199b414b2b4bbce0b68092e45b9da07c99279367fe7fd4b2abca943cc4"
+    },
+    "street-seated.png": {
+      "pngSHA256": "000839ee2a9c3d99be5224346e1e4d449f52ff80c4b13986a5125ec690ead25f",
+      "decodedRGBASHA256": "c30cac1a621f593fac0a82244165beb30a8cf4d1d6f5444fc218d575029bfa26"
+    },
+    "edge-old.png": {
+      "pngSHA256": "956b8e996a9336f8189aabab9393a042dbb4e5fddbd0ee69c289645cbcbecf2d",
+      "decodedRGBASHA256": "0f898e930b73730fc3cb02fca086c7fc3c46c47c551abdad6aa9ce4833a952b6"
+    },
+    "edge-seated.png": {
+      "pngSHA256": "d56b51685d041ce9e8c58f1a7785ad4b87ae3950bddb274484267da032063425",
+      "decodedRGBASHA256": "71e6dd6520afb14b6ed1190b2b54765421e5846d8bf89c3ca936847193172756"
+    },
+    "overview-old.png": {
+      "pngSHA256": "11b0bd22343a058bcf16ba3b56f8d936061e83449a31210a183d592c731f275f",
+      "decodedRGBASHA256": "523b86fdb90dd39326cbde06f9e8cb7a3f524cb303d5fdf14d1a8c05d6949c6e"
+    },
+    "overview-seated.png": {
+      "pngSHA256": "55b19f3a04e6eff8483e9a499975718da9d23d6b1d5ae5370c8b33b71336f1ce",
+      "decodedRGBASHA256": "b350f6fb01e3836685056b6e0f1178b88a5ad1151cd420196573045e9fa52968"
+    }
+  },
+  "opacity": "all decoded 255",
+  "mechanicsZeroExteriorAlphaAndNonzeroStrong": true,
+  "output": {
+    "scope": "Independent zero-pad homogeneous closed pixel-square union of this exact modeled road geometry and standalone lenses. Projection is an upper envelope: no frontmost/visibility, grade, or product claim. Six conservative common vertex arithmetic associations; no attribution outside road because it does not cast into scene.",
+    "sourcePreviewSHA256": "847985694bae7f4b05e7db8e018eda5e0b67bbe9d73135537c709dd8b2744d35",
+    "seatSHA256": "3efcca0c1f23b4551e0b0fef5f6e0be01dee718a7d89fd398a0e61f97fc9373d",
+    "contextSHA256": "d78f83a38babcf6c6f934fff695075b2221947faffd8ef5bbb3cb3b1a961c5c3",
+    "views": {
+      "street": {
+        "exactF64F32CountsOldNew": {
+          "F64": [
+            218944,
+            174898
+          ],
+          "f32Left": [
+            218944,
+            174898
+          ],
+          "f32Pair": [
+            218944,
+            174898
+          ],
+          "f32FMA": [
+            218944,
+            174898
+          ],
+          "f32Dot": [
+            218944,
+            174898
+          ],
+          "f32Right": [
+            218944,
+            174898
+          ]
+        },
+        "allCouldTouchOldNewUnionOverlap": [
+          218944,
+          174898,
+          218944,
+          174898
+        ],
+        "robustExclusiveOldAndNew": [
+          44046,
+          0
+        ],
+        "packedUnionSHA256": "a60c0d08a9dc0872235f2f2e979d5a835981ae3f93571140b028432fcbd637ce",
+        "actualPair": {
+          "changed": 218722,
+          "exterior": 0,
+          "firstTenExteriorXY": [],
+          "alpha": 0,
+          "changedOnOldExclusive": 43824,
+          "changedOnNewExclusive": 0,
+          "strongMax4": 44772
+        }
+      },
+      "edge": {
+        "exactF64F32CountsOldNew": {
+          "F64": [
+            41756,
+            67468
+          ],
+          "f32Left": [
+            41756,
+            67468
+          ],
+          "f32Pair": [
+            41756,
+            67468
+          ],
+          "f32FMA": [
+            41756,
+            67468
+          ],
+          "f32Dot": [
+            41756,
+            67468
+          ],
+          "f32Right": [
+            41756,
+            67468
+          ]
+        },
+        "allCouldTouchOldNewUnionOverlap": [
+          41756,
+          67468,
+          75163,
+          34061
+        ],
+        "robustExclusiveOldAndNew": [
+          7695,
+          33407
+        ],
+        "packedUnionSHA256": "4aef51269d933138ad41c5a64a7295e12c6e09b7e36b71a9b113c7bd21de5df2",
+        "actualPair": {
+          "changed": 73880,
+          "exterior": 0,
+          "firstTenExteriorXY": [],
+          "alpha": 0,
+          "changedOnOldExclusive": 7542,
+          "changedOnNewExclusive": 33169,
+          "strongMax4": 42514
+        }
+      },
+      "overview": {
+        "exactF64F32CountsOldNew": {
+          "F64": [
+            176757,
+            168534
+          ],
+          "f32Left": [
+            176757,
+            168534
+          ],
+          "f32Pair": [
+            176757,
+            168534
+          ],
+          "f32FMA": [
+            176757,
+            168534
+          ],
+          "f32Dot": [
+            176757,
+            168534
+          ],
+          "f32Right": [
+            176757,
+            168534
+          ]
+        },
+        "allCouldTouchOldNewUnionOverlap": [
+          176757,
+          168534,
+          177797,
+          167494
+        ],
+        "robustExclusiveOldAndNew": [
+          9263,
+          1040
+        ],
+        "packedUnionSHA256": "769d1c1ab8c2bb48258a3d5b03293c8aea66c6eac390a2fb4ec0c1e7a5132499",
+        "actualPair": {
+          "changed": 168777,
+          "exterior": 0,
+          "firstTenExteriorXY": [],
+          "alpha": 0,
+          "changedOnOldExclusive": 8927,
+          "changedOnNewExclusive": 794,
+          "strongMax4": 11229
+        }
+      }
+    }
+  }
+}

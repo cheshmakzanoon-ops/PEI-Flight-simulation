@@ -1,0 +1,66 @@
+{
+  "scope": "Detached CPU metrology of this single original virtual NRN road top crop, same-frame art experiment only; not present-day grade, road surface thickness, player or as-built.",
+  "seatSHA256": "3efcca0c1f23b4551e0b0fef5f6e0be01dee718a7d89fd398a0e61f97fc9373d",
+  "contextSHA256": "d78f83a38babcf6c6f934fff695075b2221947faffd8ef5bbb3cb3b1a961c5c3",
+  "F64OriginalAndCandidateM2": [
+    532.9225504984329,
+    532.9225504984329
+  ],
+  "closedOldRoadByOldFloorPositiveCells": 32,
+  "maxF64PerIntersectionAreaErrorM2": 2.1316282072803006e-14,
+  "maxF64ExtraOrMissingByPairOverlapM2": 1.071385194970497e-12,
+  "lowestSignedBarycentricOriginalFloorAndRoad": -1.7763568394002505e-15,
+  "maxF64AffineHeightErrorM": 6.737665980693919e-15,
+  "maxF64OriginalLinearColourError": 2.914335439641036e-16,
+  "identicalOneF32BaseColour": [
+    [
+      1038433492,
+      1037451563,
+      1034734959
+    ]
+  ],
+  "oldOriginalVirtualLiftRemovalM": [
+    0.05629188946569341,
+    0.5234016631357874
+  ],
+  "actualF32ClosedContinuousHeightOverAllIntersectedF32FloorFacetsM": [
+    0.03699988188167236,
+    0.03700015808407153
+  ],
+  "maxF32UncoveredByActualReceiverM2PerNewTriangle": 4.973799150320701e-14,
+  "actualF32ReceiverMutualOverlapM2": 0.0,
+  "originalTopo": {
+    "distinctF32XYZ": 12,
+    "opposedInteriorBitIdenticalEdges": 9,
+    "oneOrientedBoundaryEdges": 12,
+    "eulerCharacteristic": 1
+  },
+  "receiverTopo": {
+    "distinctF32XYZ": 19,
+    "opposedInteriorBitIdenticalEdges": 18,
+    "oneOrientedBoundaryEdges": 18,
+    "eulerCharacteristic": 1
+  },
+  "candidateTopo": {
+    "distinctF32XYZ": 42,
+    "opposedInteriorBitIdenticalEdges": 67,
+    "oneOrientedBoundaryEdges": 28,
+    "eulerCharacteristic": 1
+  },
+  "candidateMinimumF64TriangleAreaM2": 0.024022125100155417,
+  "candidateF32InternalOverlapM2": 0.0,
+  "F32OriginalAndCandidateM2": [
+    532.9225473275214,
+    532.9225545723406
+  ],
+  "F32ExtraAndMissingVsOriginalF32M2": [
+    2.415512710740586e-05,
+    1.6910307977013872e-05
+  ],
+  "F32ExtraAndMissingVsIdealF64M2": [
+    2.5458327854721574e-05,
+    2.138442016530462e-05
+  ],
+  "maximumDeterministicF32PositionRoundingM": 1.7652998829427678e-06,
+  "limitation": "Geometry preserves the old projected footprint continuously in f64; independent F32 quantization changes narrow exterior edge support by microscopic nonzero area. Rendering base contact and no peripheral pixels do not follow solely from these proofs."
+}

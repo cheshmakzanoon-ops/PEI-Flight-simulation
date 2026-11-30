@@ -1,0 +1,30 @@
+{
+  "scope": "Paired detached road geometry evidence. Not original roadway texture, physics, property or release.",
+  "allExteriorZeroAndSignal": true,
+  "frames": [
+    {
+      "lens": "street",
+      "closedUnionPx": 218944,
+      "changedRGB": 218722,
+      "strongAtLeastFive": 44557,
+      "exteriorRGB": 0,
+      "matches": true
+    },
+    {
+      "lens": "edge",
+      "closedUnionPx": 75163,
+      "changedRGB": 73880,
+      "strongAtLeastFive": 41927,
+      "exteriorRGB": 0,
+      "matches": true
+    },
+    {
+      "lens": "overview",
+      "closedUnionPx": 177797,
+      "changedRGB": 168777,
+      "strongAtLeastFive": 11002,
+      "exteriorRGB": 0,
+      "matches": true
+    }
+  ]
+}
