@@ -1,0 +1,39 @@
+{
+  "scope": "Candidate-only detached terrain-referenced road blending; no as-built, safe road grade, native proof or live tie-in.",
+  "candidateSHA256": "df4791f5f6e81156fabc20b836e0c4c7e480fd65ab90765c58ecb8cb6e062210",
+  "analyticSupErrorOnAllEdgesF64M": 0.0004382621471614257,
+  "analyticSupErrorOnAllEdgesF32M": 0.00043821451497187957,
+  "maxF32ErrorTriangleRoadFloor": [
+    72,
+    2,
+    11
+  ],
+  "analyticAtCoreF32SupErrorM": 1.1790354159657568e-07,
+  "continuousActualF32NewMinusAssignedOldFloorMinMaxM": [
+    0.03699991160828331,
+    0.549359882457126
+  ],
+  "minF64BarycentricOfAllSuppliers": -2.842170943040401e-14,
+  "maxF64PerParentAreaErrorM2": 4.263256414560601e-14,
+  "oldAndNewTerminalRailCounts": {
+    "-39": [
+      2,
+      2
+    ],
+    "35": [
+      2,
+      3
+    ]
+  },
+  "maxQuantizedEndpointYRequeryErrorAgainstOldF32M": 7.326518058903275e-09,
+  "worstF32RailAnchorGradientDeltaMPerM": 0.00038890431879369004,
+  "maximumAbsTravelPlaneDerivativeXZ": [
+    0.03870225632403041,
+    0.04023252331954265
+  ],
+  "maximumAbsChangeOfPlaneDerivativeXZ": [
+    0.03872022499343345,
+    0.0410633857575483
+  ],
+  "outsideRoadAndUnmodifiedFootprintQualification": "Closure proven against prior f64 parent cells; terminal exact existing vertices, reference edges may have unmatched new subdivisions; not a live topological splice."
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Physical typed road skirt-free mesh continuity only. Numerical gradients of actual fitted surface, not real grade.",
+  "sourceSHA256": "df4791f5f6e81156fabc20b836e0c4c7e480fd65ab90765c58ecb8cb6e062210",
+  "emittedTriangles": 1980,
+  "uniqueXYZ": 1206,
+  "reversedSharedEdges": 2755,
+  "rimSegments": 430,
+  "terminalRimSegments": 5,
+  "maxTerminalBakedGradientJumpVsOriginalMPerM": 0.0003888868943270757,
+  "boundaryRows": [
+    {
+      "terminalZ": 35.0,
+      "normalPlaneGradientErrorMPerM": 0.00026649063684618113
+    },
+    {
+      "terminalZ": 35.0,
+      "normalPlaneGradientErrorMPerM": 0.0003888868943270757
+    },
+    {
+      "terminalZ": 35.0,
+      "normalPlaneGradientErrorMPerM": 0.00030232629856203307
+    },
+    {
+      "terminalZ": -39.0,
+      "normalPlaneGradientErrorMPerM": 0.00023130899909094317
+    },
+    {
+      "terminalZ": -39.0,
+      "normalPlaneGradientErrorMPerM": 0.0003347776160355833
+    }
+  ]
+}
