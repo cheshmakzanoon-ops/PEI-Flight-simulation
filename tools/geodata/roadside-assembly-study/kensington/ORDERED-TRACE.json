@@ -1,0 +1,226 @@
+{
+  "footwayOSMWay": "1285029105",
+  "signedGeoFabrikPEI": "a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7",
+  "geometrySourceDatum": "WGS84 degree x, local world 76762.59317717304m/degree lon, 111161.08375388647m/degree lat south",
+  "sourceDate": "2026-11-01",
+  "sourceDerivedPlanOnly": true,
+  "omitsWidthMaterialAndGrade": true,
+  "unmeasuredSourceTags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "width": null,
+    "surface": null,
+    "curb": null,
+    "elevation": null
+  },
+  "parentSameNamedRoad": {
+    "osmWay": "181689325",
+    "authoritativeGameOrdinal": 3721,
+    "direction": "same forward as eligible sidewalk source",
+    "roadCentreStation": [
+      342,
+      505
+    ]
+  },
+  "positiveWhichSide": "left per dated OSM road node order; west/southwest, do not mirror",
+  "trueEntireFootwayWayNodeOrderWGS84": [
+    [
+      -63.6386689,
+      46.43859
+    ],
+    [
+      -63.639147,
+      46.4393881
+    ],
+    [
+      -63.6401202,
+      46.4409691
+    ],
+    [
+      -63.6404954,
+      46.441569
+    ]
+  ],
+  "studySourceStartEndStationsM": [
+    108.7958045521259,
+    271.79444668416585
+  ],
+  "startInterpolation": [
+    1,
+    0.06695908308028856
+  ],
+  "endInterpolation": [
+    1,
+    0.9205138581085397
+  ],
+  "retainedLiteralNodeIndices": [],
+  "orderedTraceWGS84Clipped": [
+    [
+      -63.639212164579654,
+      46.43949396231035
+    ],
+    [
+      -63.64004284408671,
+      46.440843432409665
+    ]
+  ],
+  "orderedTraceExactProjectedXYClipped": [
+    [
+      -33715.06470809339,
+      6725.916723234803
+    ],
+    [
+      -33778.82982115407,
+      6575.908164501485
+    ]
+  ],
+  "continuousTraceLengthM": 162.9986421320374,
+  "probeTraceStationDeltaRangeM": [
+    0.9999916695194884,
+    0.99999166952324
+  ],
+  "roadProxyNote": "Old NRN recorded centerline radii conservatively bound existing stock ribbon in plan, not real street or parking lane width; provides preservation radius only.",
+  "continuousSourcePlanClearancesM": {
+    "existingMappedWalk": [
+      [
+        212.58859930798033,
+        213.52059930798032,
+        "-40,8/11"
+      ],
+      [
+        222.4992364629517,
+        223.4312364629517,
+        "-40,8/7"
+      ],
+      [
+        229.82131955071628,
+        230.75331955071627,
+        "-40,8/8"
+      ],
+      [
+        231.01002460542588,
+        231.94202460542587,
+        "-40,8/10"
+      ]
+    ],
+    "existingMappedTrail": [
+      [
+        190.30370037037295,
+        191.86870037037295,
+        "-39,7/1023893985"
+      ],
+      [
+        190.79558373299858,
+        192.36058373299858,
+        "-39,7/1023893985"
+      ],
+      [
+        199.73056242550916,
+        201.29556242550916,
+        "-39,7/1023893985"
+      ],
+      [
+        231.7636589695712,
+        233.3286589695712,
+        "-39,7/1023893985"
+      ]
+    ],
+    "existingNRNRibbons": [
+      [
+        3.6878138302142713,
+        7.287813830214271,
+        "3721"
+      ],
+      [
+        10.43562655836186,
+        13.235626558361862,
+        "3831"
+      ],
+      [
+        12.45774213998645,
+        15.25774213998645,
+        "3754"
+      ],
+      [
+        12.649740148424113,
+        16.249740148424113,
+        "17808"
+      ]
+    ],
+    "otherMappedOSMPaths": [
+      [
+        25.160043159926655,
+        25.160043159926655,
+        "1285029104"
+      ],
+      [
+        103.28268726050707,
+        103.28268726050707,
+        "1285029103"
+      ],
+      [
+        137.09397808361288,
+        137.09397808361288,
+        "1181801023"
+      ],
+      [
+        168.59308161165404,
+        168.59308161165404,
+        "1285029107"
+      ]
+    ],
+    "AEB": [
+      [
+        5.2117327651376835,
+        "q032122/81"
+      ],
+      [
+        5.578523969330707,
+        "q032122/247"
+      ],
+      [
+        7.138425485733506,
+        "q032122/216"
+      ],
+      [
+        8.719748401799846,
+        "q032122/470"
+      ],
+      [
+        10.901862496089276,
+        "q032122/245"
+      ],
+      [
+        11.347851216387612,
+        "q032122/46"
+      ]
+    ],
+    "parking": [
+      [
+        242.93745129083993,
+        "-33,6/0"
+      ],
+      [
+        300.3463774908866,
+        "-33,6/1"
+      ],
+      [
+        398.64416727108255,
+        "-34,6/0"
+      ],
+      [
+        751.6829643583802,
+        "-34,7/2"
+      ],
+      [
+        811.5307585234355,
+        "-34,7/1"
+      ],
+      [
+        1009.032677841737,
+        "-32,6/0"
+      ]
+    ]
+  },
+  "sampleNotAuthority": "Continuous planar map-to-map clearance only, no vertical seat, present physical width/condition, construction, product or optics."
+}

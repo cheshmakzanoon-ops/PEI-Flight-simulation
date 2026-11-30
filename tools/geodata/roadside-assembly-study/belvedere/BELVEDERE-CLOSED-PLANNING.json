@@ -1,0 +1,68 @@
+{
+  "method": {
+    "roles": [
+      796,
+      1287
+    ],
+    "aroundOuterMetres": [
+      0.22,
+      3.15
+    ],
+    "loopSamples": [
+      0.22,
+      0.75,
+      1.43,
+      2.25,
+      3.15
+    ],
+    "stepM": 4,
+    "blockOtherRoadExtraM": 0.3,
+    "blockWalkExtraM": 0.6,
+    "reserveAEBM": 0.5,
+    "bound": "source-only exact 2D interpolated envelope [12,196] on /796 vs existing walk and building buffers. Still no Crown/height/continuous neighboring road/native proof."
+  },
+  "signedAlignment": "ebdec3098e34ece1983495b51e988a9e22d72d1fd0b236e870c528b835b3734d",
+  "buildingsInScope": 108,
+  "originalWalkSegmentsInScope": 71,
+  "note": "Samples only, model corridor shape/width is not mapped. Tile walk alignment/grade, trees, Cover, full continuous buffers and existing native roles are still unqualified.",
+  "cases": [
+    {
+      "closedIntervalsTested": 46,
+      "walkBufferIntersectionsInClosed": 0,
+      "buildingBufferIntersectionsInClosed": 0,
+      "degenerateClosed": 0,
+      "closedBlockIntervals": [],
+      "clearProbeIntervalM": [
+        12,
+        196
+      ],
+      "sourceWay": "390626820",
+      "nrn": 796,
+      "taggedSideRelativeToNRN": "left",
+      "probes": 86,
+      "existingWalkHits": 36,
+      "neighborBuildingHits": 0,
+      "adjacentOriginalPavedRoadHits": 0,
+      "clearProxyRunM": 184
+    },
+    {
+      "closedIntervalsTested": 0,
+      "walkBufferIntersectionsInClosed": 0,
+      "buildingBufferIntersectionsInClosed": 0,
+      "degenerateClosed": 0,
+      "closedBlockIntervals": [],
+      "clearProbeIntervalM": [
+        100,
+        104
+      ],
+      "sourceWay": "1530209383",
+      "nrn": 1287,
+      "taggedSideRelativeToNRN": "left",
+      "probes": 69,
+      "existingWalkHits": 62,
+      "neighborBuildingHits": 0,
+      "adjacentOriginalPavedRoadHits": 0,
+      "clearProxyRunM": 4
+    }
+  ]
+}

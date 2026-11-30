@@ -1,0 +1,28 @@
+{
+  "scope": "Detached stock CPU comparison of a possible compound physical ground join for Belvedere. Not current as-built road or sidewalk.",
+  "check": "9889199545e843eca4dadace6535555085b78beb1ea935c7eeeb24757d3365a0",
+  "oldReceipt": "e500e73bd37eba1eb8c887464d42ff80650b4e8b3048338c9fce4c12a5a6abec",
+  "product": false,
+  "road": 796,
+  "oldQuads": [
+    12750,
+    12756,
+    12762,
+    12768,
+    12774,
+    12780,
+    12786,
+    12792
+  ],
+  "triangleCount": 50,
+  "certified": "CPU exact current original seats alone; shoulder rails, transition ends, unobserved surrounding terrain and art not created. If false do not bypass scene guard.",
+  "currentFloorComparison": {
+    "oracle": 0.000004088495423104632,
+    "geomError": 0.000004088495423104632,
+    "seamError": 0,
+    "minWeight": 1,
+    "worstFloat32SubmittedInteriorM": 0.00002416478257316612,
+    "interiorAndSeamSamples": 400
+  },
+  "pass": true
+}
