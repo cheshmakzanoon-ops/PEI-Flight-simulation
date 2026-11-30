@@ -45,3 +45,7 @@ form, device performance, or product installation.
 The [independent unscaled review](evidence/INDEPENDENT-LOOK-HOLD.md) records
 why this visual direction was held. The [independent raw replay](evidence/INDEPENDENT-NATIVE.json)
 records exact native and program conditions, not acceptance of the art.
+
+See also [detached physical joinery](../tignish-three-inset-facades/),
+which adds authored 3D window depth to three signed wall sides. Its
+prior flight sightline does not qualify installation or appearance.

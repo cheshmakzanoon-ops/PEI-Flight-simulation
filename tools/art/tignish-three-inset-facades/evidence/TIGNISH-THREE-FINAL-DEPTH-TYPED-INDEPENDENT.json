@@ -1,0 +1,105 @@
+{
+  "scope": "Independent actual typed emitted model and planar geometric topology; no actual native scene, no renderer.",
+  "parentAuthorSource": "123e9ef3662497ba949e2172167e838d1757bfe52c16eec52526118f9ce7a538",
+  "exactEmittedOutput": "a191829bb8fb966e0edb7a73b2641f33ca961ec7fbde1db32a5a3a2ece0e7b46",
+  "report": "b90bd9cfe2af253464743bd2e63b106171d70ecd1e40e2cafbcd13fe4b301db0",
+  "CPUChartExtract": "439b0b12aa7103c96f8703a94932b0f8fc66e8d604cb0ba33755edf0781e2034",
+  "numRowsUntouchedInExactStockComplement": 33258,
+  "removedStockRows": [
+    14490,
+    14491,
+    14492,
+    14493,
+    14494,
+    14495,
+    16119,
+    16120,
+    16121,
+    16122,
+    16123,
+    16124,
+    21222,
+    21223,
+    21224,
+    21225,
+    21226,
+    21227
+  ],
+  "newTriangles": 298,
+  "newBoundBytes": 40230,
+  "lanes": {
+    "position.bin": {
+      "sha": "de5a2893fa0f7f390b3b74699ae33e5cad6d1d82f6ca89cb71c502a731606c4b",
+      "bytes": 10728
+    },
+    "normal.bin": {
+      "sha": "a7019effb466a74e327be7fd15e49ffae75282cd976af2afe1b8979691ec7a02",
+      "bytes": 10728
+    },
+    "color.bin": {
+      "sha": "8ab0ae9de069cbc7eb96872eaa1ad10b86ca9cb349061026c49aebde45fea1bd",
+      "bytes": 10728
+    },
+    "uv.bin": {
+      "sha": "7ac9da3a9af9e48c83358b63e36f19d3d675f05fc68f47b6be2b0068b3ef4d7f",
+      "bytes": 7152
+    },
+    "joineryRole.bin": {
+      "sha": "b473ef125e43017ca93a8d63c743b4873323a30350c13cf906def9fd29077b40",
+      "bytes": 894
+    },
+    "stock-complement.bin": {
+      "sha": "1ec3ce3173401caab873f2971832647c765d0a654583e59e5b8b04145a38918b",
+      "bytes": 66516
+    }
+  },
+  "ownedModelGeometry": [
+    {
+      "owner": 237,
+      "exactWallSpan": [
+        14490,
+        14496
+      ],
+      "triangles": 126,
+      "exactPairwiseBodyOverlapAndHoleIntrusionM2": 0,
+      "exactExpectedMinusActualBodyMeasureM2": 0.0,
+      "outwardExcursionMInActualP32": [
+        -0.24205716661076426,
+        5.951304473023056e-05
+      ],
+      "newRealInwardGlassBoxOnlyArchival": true
+    },
+    {
+      "owner": 262,
+      "exactWallSpan": [
+        16119,
+        16125
+      ],
+      "triangles": 86,
+      "exactPairwiseBodyOverlapAndHoleIntrusionM2": 0,
+      "exactExpectedMinusActualBodyMeasureM2": 0.0,
+      "outwardExcursionMInActualP32": [
+        -0.2420500965928233,
+        4.0250292217380856e-05
+      ],
+      "newRealInwardGlassBoxOnlyArchival": true
+    },
+    {
+      "owner": 354,
+      "exactWallSpan": [
+        21222,
+        21228
+      ],
+      "triangles": 86,
+      "exactPairwiseBodyOverlapAndHoleIntrusionM2": 0,
+      "exactExpectedMinusActualBodyMeasureM2": 0.0,
+      "outwardExcursionMInActualP32": [
+        -0.2420472974688231,
+        2.4688376866061068e-05
+      ],
+      "newRealInwardGlassBoxOnlyArchival": true
+    }
+  ],
+  "oldRoofAndOtherRolesNeverTouched": true,
+  "validatedInwardDepthInIllustrativeVirtualWallOnly": true
+}

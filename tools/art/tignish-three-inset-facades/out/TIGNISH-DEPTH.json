@@ -1,0 +1,507 @@
+{
+  "scope": "detached original architecture interpretation, no real openings/use/roof/grade, GPU or install",
+  "source": "q22301",
+  "matrices": {
+    "sourceModelF64": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -63974.981448863546,
+      0,
+      -52595.58887544196,
+      1
+    ],
+    "sourceCapturedModelF32": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -63974.98046875,
+      0,
+      -52595.58984375,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "owner": 237,
+      "stockSpan": [
+        14490,
+        14496
+      ],
+      "sourceFace": {
+        "originalCorners": [
+          [
+            -141.43507385253906,
+            17.920368194580078,
+            1752.6212158203125
+          ],
+          [
+            -141.43507385253906,
+            25.242090225219727,
+            1752.6212158203125
+          ],
+          [
+            -153.7170867919922,
+            25.242090225219727,
+            1752.0654296875
+          ],
+          [
+            -153.7170867919922,
+            17.68014907836914,
+            1752.0654296875
+          ]
+        ],
+        "widthM": 12.294581736290205,
+        "heightM": 7.321722030639648
+      },
+      "oldRoleCentreSupport": [
+        {
+          "cut": 280,
+          "pixels": 195,
+          "uniqueCols": 27,
+          "uniqueRows": 14,
+          "screenAABB": [
+            823,
+            462,
+            858,
+            477
+          ],
+          "outwardCosine": 0.9490930149271847
+        },
+        {
+          "cut": 308,
+          "pixels": 405,
+          "uniqueCols": 35,
+          "uniqueRows": 21,
+          "screenAABB": [
+            846,
+            481,
+            889,
+            502
+          ],
+          "outwardCosine": 0.9506323941860956
+        },
+        {
+          "cut": 476,
+          "pixels": 0,
+          "uniqueCols": 0,
+          "uniqueRows": 0,
+          "screenAABB": null,
+          "outwardCosine": 0.7000612412268753
+        }
+      ],
+      "physical": {
+        "sourceEdge": 4,
+        "NRCanTerrainNotClaimed": true,
+        "f32RoundErrorM": 0.00005951304473023056,
+        "sourceFootprintCount": 6,
+        "sourceHeightField": 6.77,
+        "sourceMinHeightField": 2.06,
+        "reserves": [
+          {
+            "side": 4,
+            "nonOwnerPerimeterClearM": 1.3715876844506536
+          },
+          {
+            "side": 4,
+            "nonOwnerPerimeterClearM": 2.079543474093463
+          },
+          {
+            "side": 4,
+            "nonOwnerPerimeterClearM": 3.402218378270876
+          }
+        ]
+      },
+      "style": "wide stacked offsets",
+      "oldSourceTint": [
+        0.520995557308197,
+        0.533276379108429,
+        0.4507857859134674
+      ],
+      "sourcePlaneCoverage": {
+        "wallArea": 62.95297004617664,
+        "holeArea": 13.540500000000018
+      },
+      "openings": [
+        {
+          "rect": [
+            1.3715912514354536,
+            20.990532531738282,
+            5.021591251435454,
+            23.050532531738284
+          ],
+          "units": 3,
+          "style": "picture"
+        },
+        {
+          "rect": [
+            7.735044667491849,
+            20.7128378200531,
+            10.21504466749185,
+            22.522837820053102
+          ],
+          "units": 2,
+          "style": "paired"
+        },
+        {
+          "rect": [
+            7.582369763314438,
+            23.236676151275635,
+            8.892369763314438,
+            24.406676151275636
+          ],
+          "units": 1,
+          "style": "insulated"
+        }
+      ],
+      "depthM": [
+        0.028,
+        0.088,
+        0.164,
+        0.242
+      ],
+      "parts": 126
+    },
+    {
+      "owner": 262,
+      "stockSpan": [
+        16119,
+        16125
+      ],
+      "sourceFace": {
+        "originalCorners": [
+          [
+            -99.06212615966797,
+            17.399999618530273,
+            1689.2593994140625
+          ],
+          [
+            -99.06212615966797,
+            23.43000030517578,
+            1689.2593994140625
+          ],
+          [
+            -106.04752349853516,
+            23.43000030517578,
+            1689.7041015625
+          ],
+          [
+            -106.04752349853516,
+            17.399999618530273,
+            1689.7041015625
+          ]
+        ],
+        "widthM": 6.9995382692487444,
+        "heightM": 6.030000686645508
+      },
+      "oldRoleCentreSupport": [
+        {
+          "cut": 280,
+          "pixels": 234,
+          "uniqueCols": 21,
+          "uniqueRows": 16,
+          "screenAABB": [
+            997,
+            448,
+            1018,
+            464
+          ],
+          "outwardCosine": 0.9820203309320427
+        },
+        {
+          "cut": 308,
+          "pixels": 316,
+          "uniqueCols": 24,
+          "uniqueRows": 18,
+          "screenAABB": [
+            1034,
+            463,
+            1058,
+            481
+          ],
+          "outwardCosine": 0.9763659104050418
+        },
+        {
+          "cut": 476,
+          "pixels": 0,
+          "uniqueCols": 0,
+          "uniqueRows": 0,
+          "screenAABB": null,
+          "outwardCosine": 0.7378589258341447
+        }
+      ],
+      "physical": {
+        "sourceEdge": 5,
+        "NRCanTerrainNotClaimed": true,
+        "f32RoundErrorM": 0.00005917951801695173,
+        "sourceFootprintCount": 8,
+        "sourceHeightField": 5.38,
+        "sourceMinHeightField": 2.97,
+        "reserves": [
+          {
+            "side": 5,
+            "nonOwnerPerimeterClearM": 1.6098928407318014
+          },
+          {
+            "side": 5,
+            "nonOwnerPerimeterClearM": 1.4098527944852435
+          }
+        ]
+      },
+      "style": "vertical double bank",
+      "oldSourceTint": [
+        0.520995557308197,
+        0.533276379108429,
+        0.4507857859134674
+      ],
+      "sourcePlaneCoverage": {
+        "wallArea": 26.724560995802452,
+        "holeArea": 8.318981579593205
+      },
+      "openings": [
+        {
+          "rect": [
+            1.6098938019272113,
+            20.322440063476563,
+            4.829681405781634,
+            22.292440063476562
+          ],
+          "units": 3,
+          "style": "picture"
+        },
+        {
+          "rect": [
+            4.069681405781633,
+            18.468549814224243,
+            5.589681405781633,
+            19.76854981422424
+          ],
+          "units": 1,
+          "style": "insulated"
+        }
+      ],
+      "depthM": [
+        0.028,
+        0.088,
+        0.164,
+        0.242
+      ],
+      "parts": 86
+    },
+    {
+      "owner": 354,
+      "stockSpan": [
+        21222,
+        21228
+      ],
+      "sourceFace": {
+        "originalCorners": [
+          [
+            -89.15975189208984,
+            17.718191146850586,
+            1758.84619140625
+          ],
+          [
+            -89.15975189208984,
+            21.942102432250977,
+            1758.84619140625
+          ],
+          [
+            -97.83392333984375,
+            21.942102432250977,
+            1759.1796875
+          ],
+          [
+            -97.83392333984375,
+            17.887983322143555,
+            1759.1796875
+          ]
+        ],
+        "widthM": 8.680580046838783,
+        "heightM": 4.054119110107422
+      },
+      "oldRoleCentreSupport": [
+        {
+          "cut": 280,
+          "pixels": 117,
+          "uniqueCols": 22,
+          "uniqueRows": 16,
+          "screenAABB": [
+            1023,
+            499,
+            1059,
+            515
+          ],
+          "outwardCosine": 0.9701822383768487
+        },
+        {
+          "cut": 308,
+          "pixels": 146,
+          "uniqueCols": 38,
+          "uniqueRows": 19,
+          "screenAABB": [
+            1077,
+            526,
+            1119,
+            545
+          ],
+          "outwardCosine": 0.9592915275592977
+        },
+        {
+          "cut": 476,
+          "pixels": 0,
+          "uniqueCols": 0,
+          "uniqueRows": 0,
+          "screenAABB": null,
+          "outwardCosine": 0.43362233821619495
+        }
+      ],
+      "physical": {
+        "sourceEdge": 3,
+        "NRCanTerrainNotClaimed": true,
+        "f32RoundErrorM": 0.00005952206212167521,
+        "sourceFootprintCount": 4,
+        "sourceHeightField": 6.35,
+        "sourceMinHeightField": 3.36,
+        "reserves": [
+          {
+            "side": 3,
+            "nonOwnerPerimeterClearM": 1.426394970885045
+          },
+          {
+            "side": 3,
+            "nonOwnerPerimeterClearM": 1.1368497589105562
+          }
+        ]
+      },
+      "style": "low uneven cottage",
+      "oldSourceTint": [
+        0.41788506507873535,
+        0.4019777774810791,
+        0.32314321398735046
+      ],
+      "sourcePlaneCoverage": {
+        "wallArea": 21.69144752740623,
+        "holeArea": 7.517999999999995
+      },
+      "openings": [
+        {
+          "rect": [
+            1.4263972159251863,
+            19.495725383758547,
+            4.476397215925186,
+            21.185725383758545
+          ],
+          "units": 3,
+          "style": "picture"
+        },
+        {
+          "rect": [
+            5.912449536300057,
+            19.43329002380371,
+            7.542449536300056,
+            20.883290023803713
+          ],
+          "units": 1,
+          "style": "insulated"
+        }
+      ],
+      "depthM": [
+        0.028,
+        0.088,
+        0.164,
+        0.242
+      ],
+      "parts": 86
+    }
+  ],
+  "triangleCount": 298,
+  "oneStandaloneBatchMaterial": true,
+  "totalBytes": 106746,
+  "newArtBufferBytes": 40230,
+  "lanes": {
+    "position": {
+      "file": "position.bin",
+      "values": 2682,
+      "scalar": "Float32Array",
+      "normalized": false,
+      "bytes": 10728,
+      "sha256": "de5a2893fa0f7f390b3b74699ae33e5cad6d1d82f6ca89cb71c502a731606c4b"
+    },
+    "normal": {
+      "file": "normal.bin",
+      "values": 2682,
+      "scalar": "Float32Array",
+      "normalized": false,
+      "bytes": 10728,
+      "sha256": "a7019effb466a74e327be7fd15e49ffae75282cd976af2afe1b8979691ec7a02"
+    },
+    "color": {
+      "file": "color.bin",
+      "values": 2682,
+      "scalar": "Float32Array",
+      "normalized": false,
+      "bytes": 10728,
+      "sha256": "8ab0ae9de069cbc7eb96872eaa1ad10b86ca9cb349061026c49aebde45fea1bd"
+    },
+    "uv": {
+      "file": "uv.bin",
+      "values": 1788,
+      "scalar": "Float32Array",
+      "normalized": false,
+      "bytes": 7152,
+      "sha256": "7ac9da3a9af9e48c83358b63e36f19d3d675f05fc68f47b6be2b0068b3ef4d7f"
+    },
+    "joineryRole": {
+      "file": "joineryRole.bin",
+      "values": 894,
+      "scalar": "Uint8Array",
+      "normalized": false,
+      "bytes": 894,
+      "sha256": "b473ef125e43017ca93a8d63c743b4873323a30350c13cf906def9fd29077b40"
+    },
+    "stock-complement": {
+      "file": "stock-complement.bin",
+      "values": 33258,
+      "scalar": "Uint16Array",
+      "normalized": false,
+      "bytes": 66516,
+      "sha256": "1ec3ce3173401caab873f2971832647c765d0a654583e59e5b8b04145a38918b"
+    }
+  },
+  "stockProgramMetadata": {
+    "vertex": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "fragment": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d"
+  },
+  "material": {
+    "vertexSHA256": "df72030f42db1cd59cfb6453dd511d688289ca924c467a6c2606db4ec935ffd7",
+    "fragmentSHA256": "0249e73af961172733dd5efed977b666c852d182b8b98e98563e688bd8b59542",
+    "shaderNativeLinked": false
+  },
+  "historicalVisibilityIsNotAuthorization": true,
+  "opticalHOLD": "Do not use the old Tignish cuts to mount. Prior approximate independent prospect cannot isolate shared convincing recess silhouette at 1x across these three. Different scope needed.",
+  "sources": {
+    "OLD-WALL-WORDS.json": "1a267100a1a030d30fe971943c21e52fe508ea54d9bbf295dcce5e0af8ab36a2",
+    "FACE-SCOPE.json": "c6018b79982895911961fdfdd98e24f1f8e9901ab0a8155b7074337714c19f45",
+    "original-P.f32": "e29f0026b2347bf1e8a0f8aee7531119263d361b827ce20e4dcf9f6fc5c51fdd",
+    "q22301.wire.gz": "8e9d176981e278c8e9faba0aada6287d5330a073419a9fb1c3af2befa7c9bce4"
+  }
+}
