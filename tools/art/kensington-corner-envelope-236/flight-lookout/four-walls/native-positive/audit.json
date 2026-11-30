@@ -1,0 +1,334 @@
+{
+  "abiLimits": "Observer binds only actual authored P and exact indexed complement E; no full native shader/peer attribute or instanced trace. Per-owner useful counts sole whole stock-plane support outside fixed screen bands; no opposed depth-resolve measurement.",
+  "chart": "e6c3ff58669adc4d1c853efd053031b02e0990cd70fa29531a5ce24e08010b4f",
+  "counts": {
+    "alpha": 0,
+    "bounds": [
+      271,
+      195,
+      1028,
+      543
+    ],
+    "change": 10478,
+    "delta4": 10473,
+    "exterior": 0,
+    "firstOutside": [],
+    "peak": 139
+  },
+  "format": [
+    8,
+    8,
+    8,
+    8,
+    24,
+    4
+  ],
+  "modelSHA": [
+    "22a303206cfc105cb7d8ef800ca3318bfaa759e82e697084c5d01604bd92bdd1",
+    "d75dfbcc936ee847617d7e38b8a4b5d6663b76c89ed7c2688db9d939515b769b"
+  ],
+  "nativeAddOrd": [
+    45,
+    57
+  ],
+  "nativeProof": {
+    "a": {
+      "authoredTriangles": 932,
+      "draws": [
+        1,
+        1
+      ],
+      "eHash": "d75dfbcc936ee847617d7e38b8a4b5d6663b76c89ed7c2688db9d939515b769b",
+      "exact": true,
+      "pHash": "22a303206cfc105cb7d8ef800ca3318bfaa759e82e697084c5d01604bd92bdd1",
+      "scope": "port-only-four-owners"
+    },
+    "b": {
+      "authoredTriangles": 932,
+      "draws": [
+        1,
+        1
+      ],
+      "eHash": "d75dfbcc936ee847617d7e38b8a4b5d6663b76c89ed7c2688db9d939515b769b",
+      "exact": true,
+      "pHash": "22a303206cfc105cb7d8ef800ca3318bfaa759e82e697084c5d01604bd92bdd1",
+      "scope": "port-only-four-owners"
+    }
+  },
+  "oldAndNewRGBA": [
+    "2e0c6c3dd85cf41fe174efc26efe9d8434a2e868b82eeef9480fcb63c35a5a4e",
+    "2d9c8f55517bd665baed83fc9f7890cdb5753999f5de932a3ebbf67083bbc9f1"
+  ],
+  "oldNativeAccounting": [
+    59,
+    253417
+  ],
+  "oldNativeTraceLength": 57,
+  "oldUniqueTupleOrd": 45,
+  "opaquePixels": 912000,
+  "pause": [
+    237.33165282632058,
+    4.655555555555542
+  ],
+  "perOldWall": [
+    {
+      "art": 1272,
+      "bbox": [
+        986,
+        248,
+        1028,
+        307
+      ],
+      "change": 1128,
+      "face": 2,
+      "interior": 1068,
+      "old": 1273,
+      "owner": 64,
+      "strongOwnInterior": 1007
+    },
+    {
+      "art": 1132,
+      "bbox": [
+        968,
+        250,
+        1001,
+        307
+      ],
+      "change": 1032,
+      "face": 3,
+      "interior": 951,
+      "old": 1134,
+      "owner": 64,
+      "strongOwnInterior": 892
+    },
+    {
+      "art": 1640,
+      "bbox": [
+        944,
+        238,
+        987,
+        297
+      ],
+      "change": 1497,
+      "face": 5,
+      "interior": 1437,
+      "old": 1640,
+      "owner": 64,
+      "strongOwnInterior": 1352
+    },
+    {
+      "art": 1173,
+      "bbox": [
+        928,
+        228,
+        961,
+        282
+      ],
+      "change": 1046,
+      "face": 7,
+      "interior": 997,
+      "old": 1173,
+      "owner": 64,
+      "strongOwnInterior": 936
+    },
+    {
+      "art": 1330,
+      "bbox": [
+        647,
+        497,
+        677,
+        547
+      ],
+      "change": 1169,
+      "face": 0,
+      "interior": 1169,
+      "old": 1331,
+      "owner": 206,
+      "strongOwnInterior": 1081
+    },
+    {
+      "art": 1121,
+      "bbox": [
+        604,
+        473,
+        627,
+        544
+      ],
+      "change": 943,
+      "face": 3,
+      "interior": 932,
+      "old": 1121,
+      "owner": 206,
+      "strongOwnInterior": 868
+    },
+    {
+      "art": 1038,
+      "bbox": [
+        352,
+        281,
+        383,
+        324
+      ],
+      "change": 895,
+      "face": 4,
+      "interior": 889,
+      "old": 1038,
+      "owner": 59,
+      "strongOwnInterior": 802
+    },
+    {
+      "art": 567,
+      "bbox": [
+        333,
+        261,
+        359,
+        324
+      ],
+      "change": 459,
+      "face": 5,
+      "interior": 391,
+      "old": 568,
+      "owner": 59,
+      "strongOwnInterior": 302
+    },
+    {
+      "art": 3341,
+      "bbox": [
+        271,
+        227,
+        344,
+        286
+      ],
+      "change": 2929,
+      "face": 4,
+      "interior": 3078,
+      "old": 3341,
+      "owner": 5,
+      "strongOwnInterior": 2721
+    },
+    {
+      "art": 330,
+      "bbox": [
+        294,
+        195,
+        316,
+        272
+      ],
+      "change": 258,
+      "face": 7,
+      "interior": 139,
+      "old": 330,
+      "owner": 5,
+      "strongOwnInterior": 112
+    }
+  ],
+  "perOwner": {
+    "206": {
+      "bbox": [
+        604,
+        473,
+        677,
+        547
+      ],
+      "changed": 2112,
+      "closed": 2452,
+      "delta4": 2112,
+      "fullFrameMaximum": 128,
+      "interior": 2101,
+      "largestStrong": 1081,
+      "oneOwnerInnerConfirmedProjection": 2101,
+      "strongBBox": [
+        605,
+        475,
+        676,
+        542
+      ],
+      "strongConfirmedProjection": 1949
+    },
+    "5": {
+      "bbox": [
+        271,
+        195,
+        344,
+        286
+      ],
+      "changed": 3014,
+      "closed": 3496,
+      "delta4": 3011,
+      "fullFrameMaximum": 129,
+      "interior": 3149,
+      "largestStrong": 2721,
+      "oneOwnerInnerConfirmedProjection": 3058,
+      "strongBBox": [
+        272,
+        228,
+        339,
+        281
+      ],
+      "strongConfirmedProjection": 2721
+    },
+    "59": {
+      "bbox": [
+        333,
+        261,
+        383,
+        324
+      ],
+      "changed": 1314,
+      "closed": 1560,
+      "delta4": 1314,
+      "fullFrameMaximum": 128,
+      "interior": 1280,
+      "largestStrong": 802,
+      "oneOwnerInnerConfirmedProjection": 1220,
+      "strongBBox": [
+        338,
+        279,
+        381,
+        319
+      ],
+      "strongConfirmedProjection": 1104
+    },
+    "64": {
+      "bbox": [
+        928,
+        228,
+        1028,
+        307
+      ],
+      "changed": 4134,
+      "closed": 4632,
+      "delta4": 4132,
+      "fullFrameMaximum": 139,
+      "interior": 4178,
+      "largestStrong": 2905,
+      "oneOwnerInnerConfirmedProjection": 4178,
+      "strongBBox": [
+        930,
+        230,
+        1026,
+        302
+      ],
+      "strongConfirmedProjection": 3912
+    }
+  },
+  "raster": [
+    1200,
+    760,
+    1200,
+    760,
+    1
+  ],
+  "receipt": "e3b506ab8acde54c0a978250ebe7432a04f3fc3eaaf9491336805d942ad0e73f",
+  "sameRaw": true,
+  "scope": "Current old render and conservative F64/F32 no-pad projective scope; pixel ownership/occluders not reconstructed",
+  "scopedMetricFloor100": {
+    "206": true,
+    "5": true,
+    "59": true,
+    "64": true
+  },
+  "sourceAuthor": "8eb41e3b7a16684830bae0c83997eddface543ccd1e8da4249652632f59d6878",
+  "stockRGBA": "2e0c6c3dd85cf41fe174efc26efe9d8434a2e868b82eeef9480fcb63c35a5a4e",
+  "terminalReceipt": "3cfa9079ffa2630795ea16320739bee09f831d114f36121c96fc1a11d35596c2"
+}
