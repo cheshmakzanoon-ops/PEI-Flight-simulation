@@ -1,0 +1,20 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -206,7 +206,7 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+- const lotsStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonLotsStudy=1&sceneryObserver&diagnostics';
++ const lotsStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonLotsStudy=2&sceneryObserver&diagnostics';
+  const originalSearch=lotsStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
+   localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+@@ -1798,7 +1798,7 @@
+         JSON.stringify(first.trace)===JSON.stringify(final.trace)&&!a.group.parent;
+        const mapped=first.trace.filter(p=>p.join(',')==='0,4,0,28686').length===1&&
+         active.trace.filter(p=>p.join(',')==='1,4,28668,5123,0').length===1&&
+-        active.trace.filter(p=>p.join(',')==='0,4,0,546').length===1;
++        active.trace.filter(p=>p.join(',')==='0,4,0,882').length===1;
+        if(!exact||!mapped)lotFailure='Original lot/restored owner or frame changed';
+        lotResults.push({cut:at,d,exact,mapped,camera:camera.position.toArray(),time:f.time,
+         matrix:pose,original:first,active,restored:final});

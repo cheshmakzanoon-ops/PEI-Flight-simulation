@@ -1,0 +1,308 @@
+{
+  "inputNativeReceiptSHA256": "772cabfbf1b6856a3a71d2e0ebb502e57eff1d65334232f996f49fe8b519a31e",
+  "exactConsumedIdentitySHA256": "f769a4faf21a6ba6e6b29265c62b5a94c446c221e8397e24701d25fab2d72e24",
+  "geometrySHA256": "a90ce77350f48a84a2f38edbfc65f9b228e2da637f5f4864e8834f5481a482ca",
+  "scriptSources": {
+    "reusedNoPadProjectionAndSAT": "86975755966e5a4ec78246b31cfe11daae77c23ed17cd27a8329227fe4bd7159"
+  },
+  "driverTerminalComplete": true,
+  "passIndependentClosedNumericalCriteria": true,
+  "knownLimits": "CPU reconstructed mask plus raw actual color, not GL same owner role nor guarantee instanced/original peer matrices. No held aperture, performance or product authority.",
+  "pairs": [
+    {
+      "cut": 190,
+      "d": 194.83600245133582,
+      "simSeconds": 3.822222222222211,
+      "originalRestoreExact": true,
+      "activeAndOldPrimitiveTupleCountOK": true,
+      "numericPeerTraceOrderEqual": true,
+      "onlyExpectedNumericRowsRemoved": true,
+      "onlyExpectedNumericRowsAdded": true,
+      "reportedCalls": [
+        177,
+        178,
+        177
+      ],
+      "reportedTriangles": [
+        252360,
+        252648,
+        252360
+      ],
+      "allAlphaOpaqueAndSameAcrossArms": true,
+      "changedAlpha": 0,
+      "closedSourceUnion": {
+        "projectionPixels": 9089,
+        "pixelBounds": [
+          274,
+          364,
+          657,
+          480
+        ],
+        "changed": 8148,
+        "strong4": 8145,
+        "strong16": 7969,
+        "p10p50p90p99": [
+          25.0,
+          35.0,
+          70.0,
+          109.52999999999975
+        ]
+      },
+      "wholeChangedRGB": 8148,
+      "wholeMaxRGBDelta": 133,
+      "changedOutsideClosedSupport": 0,
+      "outsideExamples": [],
+      "modelOwnerDisjointProjection": {
+        "85": {
+          "projectionPixels": 6655,
+          "pixelBounds": [
+            274,
+            383,
+            387,
+            480
+          ],
+          "changed": 6021,
+          "strong4": 6020,
+          "strong16": 5970,
+          "p10p50p90p99": [
+            26.0,
+            36.0,
+            69.0,
+            92.80000000000018
+          ]
+        },
+        "132": {
+          "projectionPixels": 2434,
+          "pixelBounds": [
+            595,
+            364,
+            657,
+            409
+          ],
+          "changed": 2127,
+          "strong4": 2125,
+          "strong16": 1999,
+          "p10p50p90p99": [
+            19.0,
+            32.0,
+            82.0,
+            121.0
+          ]
+        },
+        "overlap": {
+          "projectionPixels": 0
+        }
+      },
+      "perWall": {
+        "85:2": {
+          "projectionPixels": 1771,
+          "pixelBounds": [
+            355,
+            383,
+            387,
+            480
+          ],
+          "changed": 1591,
+          "strong4": 1590,
+          "strong16": 1579,
+          "p10p50p90p99": [
+            28.0,
+            39.0,
+            69.0,
+            99.39999999999964
+          ]
+        },
+        "85:3": {
+          "projectionPixels": 4973,
+          "pixelBounds": [
+            274,
+            415,
+            368,
+            480
+          ],
+          "changed": 4512,
+          "strong4": 4512,
+          "strong16": 4473,
+          "p10p50p90p99": [
+            25.0,
+            36.0,
+            69.0,
+            91.89000000000033
+          ]
+        },
+        "132:3": {
+          "projectionPixels": 2434,
+          "pixelBounds": [
+            595,
+            364,
+            657,
+            409
+          ],
+          "changed": 2127,
+          "strong4": 2125,
+          "strong16": 1999,
+          "p10p50p90p99": [
+            19.0,
+            32.0,
+            82.0,
+            121.0
+          ]
+        }
+      },
+      "changedBounds": [
+        274,
+        364,
+        657,
+        475
+      ]
+    },
+    {
+      "cut": 235,
+      "d": 237.33165282632058,
+      "simSeconds": 4.655555555555542,
+      "originalRestoreExact": true,
+      "activeAndOldPrimitiveTupleCountOK": true,
+      "numericPeerTraceOrderEqual": true,
+      "onlyExpectedNumericRowsRemoved": true,
+      "onlyExpectedNumericRowsAdded": true,
+      "reportedCalls": [
+        178,
+        179,
+        178
+      ],
+      "reportedTriangles": [
+        252488,
+        252776,
+        252488
+      ],
+      "allAlphaOpaqueAndSameAcrossArms": true,
+      "changedAlpha": 0,
+      "closedSourceUnion": {
+        "projectionPixels": 16713,
+        "pixelBounds": [
+          77,
+          557,
+          670,
+          759
+        ],
+        "changed": 15732,
+        "strong4": 15731,
+        "strong16": 15474,
+        "p10p50p90p99": [
+          25.0,
+          34.0,
+          71.0,
+          117.0
+        ]
+      },
+      "wholeChangedRGB": 15732,
+      "wholeMaxRGBDelta": 153,
+      "changedOutsideClosedSupport": 0,
+      "outsideExamples": [],
+      "modelOwnerDisjointProjection": {
+        "85": {
+          "projectionPixels": 12615,
+          "pixelBounds": [
+            77,
+            621,
+            274,
+            759
+          ],
+          "changed": 12110,
+          "strong4": 12109,
+          "strong16": 12033,
+          "p10p50p90p99": [
+            26.0,
+            35.0,
+            70.0,
+            101.0
+          ]
+        },
+        "132": {
+          "projectionPixels": 4098,
+          "pixelBounds": [
+            582,
+            557,
+            670,
+            617
+          ],
+          "changed": 3622,
+          "strong4": 3622,
+          "strong16": 3441,
+          "p10p50p90p99": [
+            20.0,
+            32.0,
+            85.0,
+            124.78999999999996
+          ]
+        },
+        "overlap": {
+          "projectionPixels": 0
+        }
+      },
+      "perWall": {
+        "85:2": {
+          "projectionPixels": 5556,
+          "pixelBounds": [
+            202,
+            621,
+            274,
+            759
+          ],
+          "changed": 5117,
+          "strong4": 5116,
+          "strong16": 5082,
+          "p10p50p90p99": [
+            27.0,
+            37.0,
+            72.0,
+            104.68000000000029
+          ]
+        },
+        "85:3": {
+          "projectionPixels": 7139,
+          "pixelBounds": [
+            77,
+            697,
+            226,
+            759
+          ],
+          "changed": 7073,
+          "strong4": 7073,
+          "strong16": 7030,
+          "p10p50p90p99": [
+            26.0,
+            33.0,
+            68.0,
+            98.27999999999975
+          ]
+        },
+        "132:3": {
+          "projectionPixels": 4098,
+          "pixelBounds": [
+            582,
+            557,
+            670,
+            617
+          ],
+          "changed": 3622,
+          "strong4": 3622,
+          "strong16": 3441,
+          "p10p50p90p99": [
+            20.0,
+            32.0,
+            85.0,
+            124.78999999999996
+          ]
+        }
+      },
+      "changedBounds": [
+        77,
+        558,
+        670,
+        759
+      ]
+    }
+  ],
+  "error": null
+}
