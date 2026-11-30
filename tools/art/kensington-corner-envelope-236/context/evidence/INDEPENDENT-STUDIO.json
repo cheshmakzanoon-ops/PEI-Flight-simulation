@@ -1,0 +1,75 @@
+{
+  "receiptSHA256": "83e6fe4a0f9f6bf8259b7186a17b2a3479ef7c18e1345b10a8ce2e60f1907854",
+  "source": "ffd73c7fcd350f9215ba7a5c3d414904c544019bc7aacbd6fd09ed43dfa62ed6",
+  "build": "29a3ff789fd8eaae0569a75d4a18dfd702ca223d2caec33346fbd0be2b087bbe",
+  "geometrySHA256": "d78f83a38babcf6c6f934fff695075b2221947faffd8ef5bbb3cb3b1a961c5c3",
+  "canvas": [
+    1200,
+    760
+  ],
+  "samples": 4,
+  "opaqueDecodedAlpha": true,
+  "pairs": {
+    "street": {
+      "identicalPV": true,
+      "independentCameraMatrix": true,
+      "control": {
+        "pngSHA256": "203b38ad0a88f828ed0557fab0c3721ddc2e347356bb4e0a78e8774f70cfda71",
+        "decodedRGBASHA256": "0ef9dd91ef980401948ace902e19ff168c96eb1630c535bf28ea73c338cdeb9f"
+      },
+      "finish": {
+        "pngSHA256": "8556bcfc1f24f1318831ac2df064f2afac555bf66eef21fdee6cfa0d9fc96250",
+        "decodedRGBASHA256": "52e2d7415b13d72e9bc411e727bf646adf03cd846ff417b2a41e3709168007a5"
+      },
+      "changedRGB": 243846,
+      "maxChannelDeltaAtLeast4": 242237,
+      "changedBBoxInclusiveXYXY": [
+        220,
+        149,
+        1046,
+        499
+      ]
+    },
+    "fromRoad": {
+      "identicalPV": true,
+      "independentCameraMatrix": true,
+      "control": {
+        "pngSHA256": "82eb2a3f3474c43e58692796959160f366a73fa69666fc9643e4c76ae5a164f0",
+        "decodedRGBASHA256": "05201b5f6467e0eaf6c59e37251630d7a9ca2e4207ab9ca0fe4d843e8c03b13c"
+      },
+      "finish": {
+        "pngSHA256": "9d7100bdd77376225a1c22f78eea3c63a8723fc7ba94d8b5c8682f5ac7ba98f6",
+        "decodedRGBASHA256": "c27b144b010af7ecdaadd70724d8726e3356aaa58d662d62ef4f4c13ea31704d"
+      },
+      "changedRGB": 183741,
+      "maxChannelDeltaAtLeast4": 181151,
+      "changedBBoxInclusiveXYXY": [
+        5,
+        29,
+        724,
+        497
+      ]
+    },
+    "entry": {
+      "identicalPV": true,
+      "independentCameraMatrix": true,
+      "control": {
+        "pngSHA256": "f2a4f45bc124747e0c35b3e480a11eeebbdcd661bc02587fa42f1a22ab579cb9",
+        "decodedRGBASHA256": "eb65812d251dddb6ad77d294299011abeff8afcdfbe2b11605eeca4c357846be"
+      },
+      "finish": {
+        "pngSHA256": "b1ed83fe20853b8cc3e006e03542d68c10c59a84750986a6519ea6e0694d5c84",
+        "decodedRGBASHA256": "74b5c9797e6a94dda9aebea535d26c3c988c71529c572155edca50d733350b66"
+      },
+      "changedRGB": 375296,
+      "maxChannelDeltaAtLeast4": 374338,
+      "changedBBoxInclusiveXYXY": [
+        1,
+        0,
+        969,
+        509
+      ]
+    }
+  },
+  "limitations": "Matched context pairs are finished detached versus outline-only control, not neutral-pedestal vs virtual-floor or V1 vs V2. Live stroke identity/role, independent READ_PIXELS bytes, depth bits, linked road material, accessibility, current survey and mounting are not represented by this studio PNG witness."
+}
