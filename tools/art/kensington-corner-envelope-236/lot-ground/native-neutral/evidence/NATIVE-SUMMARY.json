@@ -1,0 +1,307 @@
+{
+  "raster": "1200x760",
+  "source": "b996001814145f4e4ccf07bf59adfb58e6e46a4385d952cc1b228d00669d9e68",
+  "build": "bc32bc8a5dd004ab4e85d41c278e6a67b0775d1d147d7f583cc4d8816f4c7927",
+  "assets": "1810032b35b77d223a920d384c90466b5c50b3223fe9295436072df3e5a91656",
+  "observer": "48e4b6bb20a74fdf72d8528643bcd531ec6b823a0ba69a6223ff0de888ba949c",
+  "browser": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "complete": true,
+  "errors": [],
+  "failedRequests": [],
+  "trustedClicks": [
+    {
+      "trusted": true,
+      "id": "kensington-preview-begin"
+    }
+  ],
+  "frames": {
+    "original": {
+      "file": "original.rgba.gz",
+      "sha256": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1"
+    },
+    "gain-zero": {
+      "file": "gain-zero.rgba.gz",
+      "sha256": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1"
+    },
+    "restore": {
+      "file": "restore.rgba.gz",
+      "sha256": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1"
+    }
+  },
+  "programSources": {
+    "dispatch-old": {
+      "vertexShader": {
+        "file": "dispatch-old-vertexShader.glsl",
+        "sha256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+      },
+      "fragmentShader": {
+        "file": "dispatch-old-fragmentShader.glsl",
+        "sha256": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      }
+    },
+    "original": {
+      "vertexShader": {
+        "file": "original-vertexShader.glsl",
+        "sha256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+      },
+      "fragmentShader": {
+        "file": "original-fragmentShader.glsl",
+        "sha256": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      }
+    },
+    "gain-zero": {
+      "vertexShader": {
+        "file": "gain-zero-vertexShader.glsl",
+        "sha256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+      },
+      "fragmentShader": {
+        "file": "gain-zero-fragmentShader.glsl",
+        "sha256": "d1168d1fdfc8ff6b223115773e3268973112c18f1f939fac19696e95e54b282e"
+      }
+    },
+    "restore": {
+      "vertexShader": {
+        "file": "restore-vertexShader.glsl",
+        "sha256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48"
+      },
+      "fragmentShader": {
+        "file": "restore-fragmentShader.glsl",
+        "sha256": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      }
+    }
+  },
+  "sourceReceiptSHA256": "4ead8f2a561f5282bbaea29bdc0f94c15c5ed0693db184dd4591c14fe0bc8c2a",
+  "contextState": {
+    "phase": "complete",
+    "trustedDetailedBegin": true,
+    "cut": {
+      "route": "kensington-broadway-low",
+      "selected": true,
+      "mode": "flight",
+      "entered": true,
+      "nearReady": true,
+      "neutral": true,
+      "raster": true,
+      "view": 3,
+      "t": 4.611111111111097,
+      "d": 235.06507057241285,
+      "status": "flying",
+      "vit": [
+        -33759.443975630624,
+        94.94311161933956,
+        6556.504038798225,
+        5.875486831463286,
+        0,
+        0.040007905582268535,
+        0.3577410445442587,
+        52.04847861871351,
+        0.56
+      ],
+      "before": {
+        "route": "kensington-broadway-low",
+        "selected": true,
+        "mode": "flight",
+        "entered": true,
+        "nearReady": true,
+        "neutral": true,
+        "raster": true,
+        "view": 3,
+        "t": 4.588888888888875,
+        "d": 233.9317856143691,
+        "status": "flying",
+        "vit": [
+          -33759.027607058946,
+          94.93516188221876,
+          6557.55806536755,
+          5.875486831463286,
+          0,
+          0.0400081192338224,
+          0.35772969363778057,
+          52.0482931806399,
+          0.56
+        ]
+      }
+    },
+    "knownPhases": [
+      "dispatch-old",
+      "original",
+      "gain-zero",
+      "restore"
+    ],
+    "zeroDraws": 1,
+    "everPositive": false,
+    "oldProof": {
+      "cpu": [
+        "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+        "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
+        "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11"
+      ],
+      "names": [
+        "position",
+        "uv",
+        "index",
+        "normal"
+      ],
+      "mask": "f99eadf3e7d7b67ff76b846f3c76f09695377d6194fc27dd43293327941b3747",
+      "V": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+      "F": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+    }
+  },
+  "roles": [
+    {
+      "stage": "dispatch-old",
+      "zero": 0,
+      "visibleV3": false,
+      "nativeCount": 222,
+      "activePuvE": [
+        {
+          "name": "position",
+          "loc": 0,
+          "handle": 690,
+          "version": 2,
+          "bytes": 153228,
+          "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+        },
+        {
+          "name": "uv",
+          "loc": 2,
+          "handle": 691,
+          "version": 0,
+          "bytes": 102152,
+          "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+        },
+        {
+          "name": "index",
+          "loc": -1,
+          "handle": 692,
+          "version": 0,
+          "bytes": 150528,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      ],
+      "phaseRGBA": null,
+      "chartUpload": []
+    },
+    {
+      "stage": "original",
+      "zero": 0,
+      "visibleV3": true,
+      "nativeCount": 191,
+      "activePuvE": [
+        {
+          "name": "position",
+          "loc": 0,
+          "handle": 690,
+          "version": 2,
+          "bytes": 153228,
+          "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+        },
+        {
+          "name": "uv",
+          "loc": 2,
+          "handle": 691,
+          "version": 0,
+          "bytes": 102152,
+          "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+        },
+        {
+          "name": "index",
+          "loc": -1,
+          "handle": 692,
+          "version": 0,
+          "bytes": 150528,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      ],
+      "phaseRGBA": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1",
+      "chartUpload": []
+    },
+    {
+      "stage": "gain-zero",
+      "zero": 1,
+      "visibleV3": true,
+      "nativeCount": 191,
+      "activePuvE": [
+        {
+          "name": "position",
+          "loc": 0,
+          "handle": 690,
+          "version": 2,
+          "bytes": 153228,
+          "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+        },
+        {
+          "name": "uv",
+          "loc": 2,
+          "handle": 691,
+          "version": 0,
+          "bytes": 102152,
+          "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+        },
+        {
+          "name": "index",
+          "loc": -1,
+          "handle": 692,
+          "version": 0,
+          "bytes": 150528,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      ],
+      "phaseRGBA": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1",
+      "chartUpload": [
+        [
+          3553,
+          1,
+          32856,
+          256,
+          256
+        ],
+        [
+          3553,
+          0,
+          0,
+          0,
+          256,
+          256,
+          6408,
+          5121
+        ]
+      ]
+    },
+    {
+      "stage": "restore",
+      "zero": 0,
+      "visibleV3": true,
+      "nativeCount": 191,
+      "activePuvE": [
+        {
+          "name": "position",
+          "loc": 0,
+          "handle": 690,
+          "version": 2,
+          "bytes": 153228,
+          "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+        },
+        {
+          "name": "uv",
+          "loc": 2,
+          "handle": 691,
+          "version": 0,
+          "bytes": 102152,
+          "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+        },
+        {
+          "name": "index",
+          "loc": -1,
+          "handle": 692,
+          "version": 0,
+          "bytes": 150528,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      ],
+      "phaseRGBA": "61a24fae478a8696a4408cae949daf975e172c15e456a2ba2ac5a7ca6c51c0f1",
+      "chartUpload": []
+    }
+  ]
+}

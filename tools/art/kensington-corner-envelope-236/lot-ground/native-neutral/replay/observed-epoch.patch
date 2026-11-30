@@ -1,0 +1,420 @@
+diff --git a/src/render/kensington-lot-ground-neutral/host.ts b/src/render/kensington-lot-ground-neutral/host.ts
+index e9f8f8e..ac42c41 100644
+--- a/src/render/kensington-lot-ground-neutral/host.ts
++++ b/src/render/kensington-lot-ground-neutral/host.ts
+@@ -3,7 +3,8 @@ import {forkLiveShaderUniforms}from'../live-shader-uniforms.ts';
+ import type {GroundOffer}from'../kensington/ground-owner.ts';
+ import {exactSearch,dispatch,live,firstV3Advancing,motionSame,type Frame}from'./contract.ts';
+ import {capture,handleIDs,fullOpaque,requireExact,samePaint,words,type NativePass}from'./neutral-native.ts';
+-import {prepareLotGround,spliceLotGround,LOT_GROUND,type GroundSource}from'./lot-ground.ts';
++import {spliceLotGround,LOT_GROUND,type GroundSource}from'./lot-ground.ts';
++import {prepareV3Receiver,observeV3Receiver,describeV3Receiver,type V3ReceiverEpoch}from'./receiver-epoch.ts';
+ import {CHART_GZIP_BASE64}from'./chart.generated.ts';
+ import vRef from './ground.vert?raw';
+ import fRef from './ground.frag?raw';
+@@ -36,7 +37,7 @@ async function chart(){
+  return payload;
+ }
+ type View=Readonly<{r:WebGLRenderer;s:Scene;c:PerspectiveCamera;offer:()=>GroundOffer|undefined;frame:()=>Frame;href:string}>;
+-type GroundProof=NonNullable<Awaited<ReturnType<typeof prepareLotGround>>>;
++type GroundProof=Awaited<ReturnType<typeof prepareV3Receiver>>;
+ function materialSnapshot(m:ShaderMaterial){
+  const fields=['side','visible','colorWrite','transparent','blending','depthWrite','depthTest','depthFunc','alphaTest','alphaHash',
+   'alphaToCoverage','polygonOffset','polygonOffsetFactor','polygonOffsetUnits','stencilWrite','fog','lights','toneMapped',
+@@ -80,23 +81,51 @@ export function makeV3LotGroundNeutral(x:View){
+  const gl:WebGL2RenderingContext=untrusted,{r,s,c}=x,ids=handleIDs(),advancing=firstV3Advancing(),anchor=r.renderBufferDirect;
+  let phase:Phase='cold',proof:GroundProof|undefined,zero:ReturnType<typeof buildZero>|undefined,owner:GroundOffer|undefined;
+  let history:NativePass[]=[],message='',cut:Frame|undefined,accepted=false,dispatchOriginal=false;
++ let epoch:V3ReceiverEpoch|undefined,oldProof:GroundProof['sha']|undefined;
++ const chronology:Readonly<{event:string;detail:string|null;route?:Frame;hrefCurrent:boolean;
++  worldOfferPresent?:boolean;receiver?:ReturnType<typeof describeV3Receiver>;readError?:string}>[]=[];
++ const report=(event:string,detail?:string)=>{
++  if(chronology.length>=16)return;
++  const hrefCurrent=x.href===location.href;
++  try{
++   const q=x.frame(),live=x.offer();
++   chronology.push(Object.freeze({event,detail:detail??null,route:Object.freeze({...q,vit:Object.freeze(Array.from(q.vit))}),
++    hrefCurrent,worldOfferPresent:!!live,receiver:describeV3Receiver(live??owner)}));
++  }catch(e){chronology.push(Object.freeze({event,detail:detail??null,hrefCurrent,readError:String(e)}));}
++ };
+  const href=()=>x.href===location.href&&exactSearch(location.search)&&r.getContext()===gl&&!gl.isContextLost();
+  const clear=()=>{zero?.shader.dispose();zero=undefined;proof?.dispose();proof=undefined;};
+- const hold=(reason:string)=>{phase='hold';message=reason;clear();};
++ const hold=(reason:string)=>{phase='hold';message=reason;report('hold',reason);clear();};
+  const offerOK=()=>{
+   if(!owner?.current())return false;
+   const q=x.offer();
+   return !!q&&q.mesh===owner.mesh&&q.geometry===owner.geometry&&q.material===owner.material&&q.current();
+  };
+- const ready=()=>href()&&offerOK()&&!!owner&&!!proof?.sameReceiver({id:LOT_GROUND.id,geometry:owner.geometry,matrixWorld:owner.mesh.matrixWorld})&&zero?.still()===true;
+- const queue=()=>{if(phase!=='cold'||!href()||!dispatch(x.frame()))return false;phase='queued';return true;};
+- const arm=()=>{if(phase!=='ready'||!ready()||!dispatch(x.frame()))return false;phase='armed';return true;};
++ const fault=()=>{
++  if(!href())return 'literal URL/context changed';
++  if(!epoch||!owner)return 'no observed old receiver epoch';
++  const bad=epoch.why(x.offer());if(bad)return bad;
++  if(!offerOK())return 'live offer no longer the original registry owner';
++  if(!proof||zero?.still()!==true)return 'missing exact old chart/gain-zero draft integrity';
++ };
++ const ready=()=>!fault();
++ const queuable=()=>href()&&dispatch(x.frame());
++ const queue=()=>{
++  if(phase!=='cold')return false;
++  if(!queuable()){report('refused-queue','not exact old Dispatch/raster');return false;}
++  phase='queued';report('queued');return true;
++ };
++ const arm=()=>{
++  if(phase!=='ready')return false;
++  const bad=fault();if(bad||!dispatch(x.frame())){hold(bad??'left original ready Dispatch');return false;}
++  phase='armed';report('armed');return true;
++ };
+  /** Invoke only after V3's existing successful detailed Begin. The
+   * pre-event snapshot comes from the original synchronous click path. */
+  const begin=(trusted:boolean,before:Frame)=>{
+   if(phase!=='armed')return;
+   if(!trusted||!dispatch(before)||!ready()){hold('no accepted genuine V3 detailed Begin');return;}
+-  accepted=true;phase='flight';
++  accepted=true;phase='flight';report('trusted-detailed-begin');
+  };
+  const close=()=>{if(phase==='complete'||phase==='hold')return;phase='closed';clear();};
+  function paint(render:()=>boolean):boolean{
+@@ -105,35 +134,45 @@ export function makeV3LotGroundNeutral(x:View){
+    if(!dispatch(first)||!href()){hold('left the exact ready Dispatch before old physical source');return render();}
+    owner=x.offer();
+    if(!owner?.current()){hold('no current exact original V3 terrain offer');return render();}
+-   const epoch=owner,holds=()=>href()&&dispatch(x.frame())&&offerOK(),original=capture({r,gl,s,c,offer:epoch,original:expected,render,ids,holds,anchor},'dispatch-old');
++   const oldOffer=owner,inspect=observeV3Receiver(oldOffer);
++   if(!inspect.ok){hold(inspect.reason);return render();}
++   const heldEpoch=epoch=inspect.epoch;
++   const holds=()=>href()&&dispatch(x.frame())&&offerOK()&&!heldEpoch.why(x.offer());
++   report('cpu-observed-before-native');
++   const original=capture({r,gl,s,c,offer:oldOffer,original:expected,render,ids,holds,anchor,epoch:heldEpoch},'dispatch-old');
+    history=[original];
+-   if(original.errors.length||!original.leaf||!holds()){hold(original.errors[0]??'old V3 dispatch floor did not link/prove');return original.rendered;}
+-   dispatchOriginal=true;phase='checking';
+-   const observed=original.leaf.source;
+-   // The exact ACTUAL old linked stage text, not a history receipt, is
+-   // used as input to the original artist seal's full CPU/byte proof.
+-   void chart().then(data=>prepareLotGround({receiver:{id:LOT_GROUND.id,geometry:epoch.geometry,matrixWorld:epoch.mesh.matrixWorld},actualLinked:observed,chart:data}))
++   if(original.errors.length||!original.leaf||!holds()){
++    hold(original.errors[0]??heldEpoch.why(x.offer())??'old V3 dispatch floor did not link/prove');
++    return original.rendered;
++   }
++   dispatchOriginal=true;phase='checking';report('native-original-enrolled');
++   const observed=original.leaf;
++   // Exact old source and CPU-active/native VBO+EBO bytes from THIS draw,
++   // not a historical signature offered as a live grant.
++   void chart().then(data=>prepareV3Receiver(heldEpoch,x.offer,observed.buffers,observed.source,data))
+    .then(q=>{
+-    if(phase!=='checking'){q?.dispose();return;}
+-    if(!q||!holds()){q?.dispose();hold('old ground enrollment no longer exact after cold verification');return;}
+-    proof=q;
+-    try{zero=buildZero(epoch.material,q);if(!ready())throw Error('foreign zero draft state');phase='ready';}
++    if(phase!=='checking'){q.dispose();return;}
++    if(!holds()){q.dispose();hold(heldEpoch.why(x.offer())??'route/owner lost after exact cold hashes');return;}
++    proof=q;oldProof=q.sha;
++    try{zero=buildZero(oldOffer.material,q);const err=fault();if(err)throw Error(err);phase='ready';report('cold-accepted');}
+     catch(e){hold(String(e));}
+    }).catch(e=>{if(phase==='checking')hold(String(e));});
+    return original.rendered;
+   }
+   if(phase!=='flight')return render();
+   const now=x.frame();
+-  if(!ready()||!live(now)||!accepted){hold('original V3 owner/pose no longer eligible');return render();}
++  const lost=fault();
++  if(lost||!live(now)||!accepted){hold(lost??'original V3 route/raster/view/input no longer eligible');return render();}
+   const next=advancing.see(now);
+   if(next==='lost'){hold('missed immutable first advancing V3 aperture');return render();}
+   if(next==='wait')return render();
+-  if(!owner||!zero||!proof){hold('no ready current original lease');return render();}
+-  const q=owner,z=zero,p=proof;
+-  const held=()=>ready()&&motionSame(x.frame(),now);
+-  const take=(label:string,neutral=false)=>capture({r,gl,s,c,offer:q,original:expected,render,ids,holds:held,anchor},label,
+-   neutral?{m:z.shader,source:p.linkedReference,mask:p.uniforms.kgLotMask.value}:undefined);
+-  phase='busy';cut=now;
++  const warm=history[0]?.leaf?.buffers;
++  if(!owner||!zero||!proof||!epoch||!warm){hold('no ready current original lease');return render();}
++  const q=owner,z=zero,p=proof,d=epoch;
++  const held=()=>ready()&&p.stockNormalStill()&&motionSame(x.frame(),now);
++  const take=(label:string,neutral=false)=>capture({r,gl,s,c,offer:q,original:expected,render,ids,holds:held,anchor,
++   epoch:d,warmBuffers:warm},label,neutral?{m:z.shader,source:p.linkedReference,mask:p.uniforms.kgLotMask.value}:undefined);
++  phase='busy';cut=now;report('first-actual-cut');
+   let restored=false;let failure='';
+   try{
+    const a=take('original');history.push(a);
+@@ -156,12 +195,13 @@ export function makeV3LotGroundNeutral(x:View){
+    }catch(e){failure||=String(e);restored=render();}
+   }
+   if(failure)hold(failure);
+-  else{phase='complete';clear();}
++  else{phase='complete';report('complete');clear();}
+   return restored;
+  }
+  const status=()=>Object.freeze({phase,message,dispatchOriginal,trustedDetailedBegin:accepted,
+   cut:cut?{...cut,vit:Array.from(cut.vit),before:advancing.before()}:undefined,knownPhases:history.map(x=>x.label),
+-  zeroDraws:history.reduce((n,x)=>n+x.submittedZero,0),everPositive:false});
++  zeroDraws:history.reduce((n,x)=>n+x.submittedZero,0),everPositive:false,oldProof,
++  chronologicalCustody:Object.freeze(chronology.slice())});
+  async function receipt(){
+   if(!['complete','hold','closed'].includes(phase))return;
+   return {scope:'private exact V3 existing house/hero and only gain-zero ground comparator; no authorized art',
+diff --git a/src/render/kensington-lot-ground-neutral/neutral-native.ts b/src/render/kensington-lot-ground-neutral/neutral-native.ts
+index 44577c3..b7bdc25 100644
+--- a/src/render/kensington-lot-ground-neutral/neutral-native.ts
++++ b/src/render/kensington-lot-ground-neutral/neutral-native.ts
+@@ -1,6 +1,7 @@
+ import {BufferAttribute,Camera,DataTexture,Material,PerspectiveCamera,Scene,ShaderMaterial,Texture,WebGLRenderer} from 'three';
+ import type {GroundOffer} from '../kensington/ground-owner.ts';
+ import {LOT_GROUND,type GroundSource} from './lot-ground.ts';
++import {describeV3Receiver,type V3ReceiverEpoch,type NativeCPUWitness} from './receiver-epoch.ts';
+ 
+ export function requireExact(value:unknown,reason:string):asserts value{
+  if(!value)throw Error(reason);
+@@ -13,6 +14,7 @@ export const bytes=(a:Uint8Array,b:Uint8Array)=>{
+  return true;
+ };
+ type Numbers=readonly (number|boolean)[];
++type PinnedVBO=NativeCPUWitness&Readonly<{handle:number}>;
+ const num=(u:unknown):Numbers=>{
+  if(typeof u==='number'||typeof u==='boolean')return [u];
+  if(ArrayBuffer.isView(u)&&!(u instanceof DataView))return Array.from(u as unknown as ArrayLike<number>);
+@@ -44,7 +46,9 @@ function matrix(gl:WebGL2RenderingContext,p:WebGLProgram,n:string,a:readonly num
+  const q=uniform(gl,p,n);requireExact(words(q,a.map(Math.fround)),'wrong uploaded old matrix '+n);
+  return q;
+ }
+-function ownerLanes(gl:WebGL2RenderingContext,p:WebGLProgram,offer:GroundOffer,ids:HandleID){
++function ownerLanes(gl:WebGL2RenderingContext,p:WebGLProgram,offer:GroundOffer,ids:HandleID,
++ epoch:V3ReceiverEpoch,prior?:readonly PinnedVBO[]){
++ const fault=epoch.why(offer);if(fault)throw Error(fault);
+  const attr=gl.getProgramParameter(p,gl.ACTIVE_ATTRIBUTES) as number;
+  requireExact(attr===2,'unexpected original N112 active lane count');
+  const ls=new Set<string>();
+@@ -55,9 +59,11 @@ function ownerLanes(gl:WebGL2RenderingContext,p:WebGLProgram,offer:GroundOffer,i
+  }
+  const hold=gl.getParameter(gl.COPY_READ_BUFFER_BINDING) as WebGLBuffer|null,used=new Set<WebGLBuffer>();
+  try{
+-  return LOT_GROUND.lanes.map(q=>{
++  return LOT_GROUND.lanes.map((q,i)=>{
+    const a=q.key==='index'?offer.geometry.index:offer.geometry.getAttribute(q.key);
+-   requireExact(a instanceof BufferAttribute&&a.array instanceof q.type&&!a.normalized&&a.count===q.count&&a.itemSize===q.size&&a.version===q.version,'lost selected CPU lane '+q.key);
++   const slot=epoch.slots[i];
++   requireExact(a instanceof BufferAttribute&&a===slot.attribute&&a.array===slot.array&&slot.name===q.key&&
++    a.array instanceof q.type&&!a.normalized&&a.count===q.count&&a.itemSize===q.size&&a.version===slot.version,'lost selected actual epoch CPU lane '+q.key);
+    let h:WebGLBuffer|null,loc=-1;
+    if(q.key==='index')h=gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING) as WebGLBuffer|null;
+    else {
+@@ -74,7 +80,10 @@ function ownerLanes(gl:WebGL2RenderingContext,p:WebGLProgram,offer:GroundOffer,i
+    requireExact(gl.getBufferParameter(gl.COPY_READ_BUFFER,gl.BUFFER_SIZE)===cpu.byteLength,'native P/UV/E extent mismatch');
+    gl.getBufferSubData(gl.COPY_READ_BUFFER,0,raw);
+    requireExact(bytes(cpu,raw),'native P/UV/E bytes differ '+q.key);
+-   return {name:q.key,loc,handle:ids(h),raw};
++   if(prior){
++    const old=prior[i];requireExact(old?.name===q.key&&old.version===a.version&&old.handle===ids(h)&&bytes(old.raw,raw),'native lane drift from exact old Dispatch '+q.key);
++   }
++   return {name:q.key,loc,handle:ids(h),raw,version:a.version};
+   });
+  }finally{gl.bindBuffer(gl.COPY_READ_BUFFER,hold);}
+ }
+@@ -153,13 +162,14 @@ function nativeDepth(gl:WebGL2RenderingContext){
+ }
+ const renderPose=(c:PerspectiveCamera)=>[c.projectionMatrix.toArray(),c.matrixWorldInverse.toArray(),c.position.toArray()];
+ type Leaf=Readonly<{program:number;vao:number;mat:number;source:GroundSource;buffers:ReturnType<typeof ownerLanes>;
+-  uniforms:ReturnType<typeof uniforms>;depth:ReturnType<typeof nativeDepth>;projection:Numbers;view:Numbers;model:Numbers;eye:Numbers}>;
++  cpuReceiver:ReturnType<typeof describeV3Receiver>;uniforms:ReturnType<typeof uniforms>;depth:ReturnType<typeof nativeDepth>;projection:Numbers;view:Numbers;model:Numbers;eye:Numbers}>;
+ type Queue=Readonly<{o:number;g:number;sorted:number;actual:number;p:number;v:number;framebuffer:number;camera:number;scene:number;group:number[];
+  method:string;args:number[];selected:boolean;lot:boolean}>;
+ type Pass=Readonly<{label:string;capture?:Uint8Array;leaf?:Leaf;queue:Queue[];pose?:number[][];errors:string[];rendered:boolean;
+   submittedZero:number;chartUpload:readonly number[][];raster?:ReturnType<typeof raster>;observedSource?:GroundSource}>;
+ function enroll(gl:WebGL2RenderingContext,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,offer:GroundOffer,m:ShaderMaterial,
+- expected:GroundSource,ids:HandleID,observe:(s:GroundSource)=>void,mask?:DataTexture):Leaf{
++ expected:GroundSource,ids:HandleID,epoch:V3ReceiverEpoch,prior:readonly PinnedVBO[]|undefined,
++ observe:(s:GroundSource)=>void,mask?:DataTexture):Leaf{
+  raster(gl,r,c,s);
+  const p=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null,va=gl.getParameter(gl.VERTEX_ARRAY_BINDING) as WebGLVertexArrayObject|null;
+  requireExact(p&&va&&gl.isProgram(p)&&gl.isVertexArray(va)&&gl.getProgramParameter(p,gl.LINK_STATUS)&&linkOwn(r,p,m),'owned linked original/zero program missing');
+@@ -168,12 +178,14 @@ function enroll(gl:WebGL2RenderingContext,r:WebGLRenderer,s:Scene,c:PerspectiveC
+  requireExact(words(model,LOT_GROUND.matrix.map(Math.fround)),'wrong native N112 model anchor');
+  const projection=matrix(gl,p,'projectionMatrix',c.projectionMatrix.elements),view=matrix(gl,p,'viewMatrix',c.matrixWorldInverse.elements),
+   eye=matrix(gl,p,'cameraPosition',c.position.toArray());
+- return {program:ids(p),vao:ids(va),mat:ids(m),source:text,buffers:ownerLanes(gl,p,offer,ids),
++ return {program:ids(p),vao:ids(va),mat:ids(m),source:text,cpuReceiver:describeV3Receiver(offer),
++  buffers:ownerLanes(gl,p,offer,ids,epoch,prior),
+   uniforms:uniforms(gl,r,p,m,offer.material,mask,ids),depth:nativeDepth(gl),projection,view,model,eye};
+ }
+ type Paint=()=>boolean;
+ type In=Readonly<{r:WebGLRenderer;gl:WebGL2RenderingContext;s:Scene;c:PerspectiveCamera;offer:GroundOffer;
+- original:GroundSource;render:Paint;ids:HandleID;holds:()=>boolean;anchor:WebGLRenderer['renderBufferDirect']}>;
++ original:GroundSource;render:Paint;ids:HandleID;holds:()=>boolean;anchor:WebGLRenderer['renderBufferDirect'];
++ epoch:V3ReceiverEpoch;warmBuffers?:readonly PinnedVBO[]}>;
+ type Alt=Readonly<{m:ShaderMaterial;source:GroundSource;mask:DataTexture}>;
+ /** A synchronous, deliberately narrow native witness. It never mutates the
+  * selected mesh, original material, its texture bank, queue, or scene. */
+@@ -194,6 +206,8 @@ export function capture(i:In,label:string,alt?:Alt):Pass{
+  }
+  let attempted=false;
+  try{
++  const epochFault=i.epoch.why(offer);
++  if(epochFault)throw Error(epochFault);
+   if(!i.holds()||r.renderBufferDirect!==i.anchor||!offer.current())throw Error('ground owner changed before '+label);
+   rs=raster(gl,r,c,s);requireExact(gl.getError()===gl.NO_ERROR,'nonclean entry GL state');
+   const direct:WebGLRenderer['renderBufferDirect']=function(...a:Key){
+@@ -243,7 +257,8 @@ export function capture(i:In,label:string,alt?:Alt):Pass{
+       requireExact(++selector===1&&calls===1&&name==='drawElements'&&words(a,[4,75264,5123,0])&&i.holds()&&offer.current()&&
+        row.framebuffer===0&&m===offer.material,'bad actual owner command');
+       if(marked)requireExact(alt&&chartUpload.length===2&&!errors.length,'no complete exact cold chart transfer');
+-      leaf=enroll(gl,r,s,c,offer,call.actual as ShaderMaterial,marked?alt!.source:i.original,ids,x=>{observedSource=x;},marked?alt!.mask:undefined);
++      leaf=enroll(gl,r,s,c,offer,call.actual as ShaderMaterial,marked?alt!.source:i.original,ids,i.epoch,i.warmBuffers,
++       x=>{observedSource=x;},marked?alt!.mask:undefined);
+      }
+      requireExact(!marked||!errors.length,'prior fault prohibited zero submit');
+     }catch(e){
+@@ -284,7 +299,7 @@ export function samePaint(a:Pass,b:Pass,zero:boolean){
+     !a.rendered||!b.rendered||a.queue.length!==b.queue.length||a.queue.length<100)return false;
+  const  [A,B]=[a.leaf,b.leaf];
+  if(!words(A.depth,B.depth)||!words(A.projection,B.projection)||!words(A.view,B.view)||!words(A.model,B.model)||!words(A.eye,B.eye)||
+-    !A.buffers.every((x,i)=>x.handle===B.buffers[i]?.handle&&x.loc===B.buffers[i]?.loc&&bytes(x.raw,B.buffers[i].raw))||
++    !A.buffers.every((x,i)=>x.handle===B.buffers[i]?.handle&&x.loc===B.buffers[i]?.loc&&x.version===B.buffers[i]?.version&&bytes(x.raw,B.buffers[i].raw))||
+     !A.uniforms.stock.every(([n,d],i)=>n===B.uniforms.stock[i]?.[0]&&words(d,B.uniforms.stock[i][1]))||
+     A.uniforms.stock.length!==B.uniforms.stock.length)return false;
+  const ignoreUnit=({unit,...x}:Sampler)=>zero?x:{...x,unit};
+diff --git a/src/render/kensington-lot-ground-neutral/receiver-epoch.ts b/src/render/kensington-lot-ground-neutral/receiver-epoch.ts
+new file mode 100644
+index 0000000..6305798
+--- /dev/null
++++ b/src/render/kensington-lot-ground-neutral/receiver-epoch.ts
+@@ -0,0 +1,135 @@
++import {BufferAttribute,ClampToEdgeWrapping,DataTexture,LinearFilter,NoColorSpace,PlaneGeometry,RGBAFormat,UnsignedByteType,Vector4}from'three';
++import type {GroundOffer}from'../kensington/ground-owner.ts';
++import {LOT_GROUND,spliceLotGround,type GroundSource}from'./lot-ground.ts';
++
++export const DORMANT_NORMAL=Object.freeze({key:'normal' as const,size:3,count:12769,type:Float32Array,
++ sha256:'25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11'});
++const schema=Object.freeze([...LOT_GROUND.lanes,DORMANT_NORMAL]);
++export type LaneName=(typeof schema)[number]['key'];
++const same=(a:readonly unknown[],b:readonly unknown[])=>a.length===b.length&&a.every((v,i)=>Object.is(v,b[i]));
++function sameBytes(a:Uint8Array,b:Uint8Array){
++ if(a.byteLength!==b.byteLength)return false;
++ for(let i=0;i<a.byteLength;i++)if(a[i]!==b[i])return false;
++ return true;
++}
++const u8=(q:BufferAttribute)=>new Uint8Array(q.array.buffer,q.array.byteOffset,q.array.byteLength);
++const f64Word=(x:number)=>{
++ const b=new ArrayBuffer(8);const d=new DataView(b);
++ d.setFloat64(0,x,false);return d.getBigUint64(0,false).toString(16).padStart(16,'0');
++};
++const read=(o:GroundOffer,key:LaneName)=>key==='index'?o.geometry.index:o.geometry.getAttribute(key);
++const num=(n:number|undefined)=>n!==undefined&&Number.isFinite(n)?n:null;
++function current(o:GroundOffer){
++ try{return o.current();}catch{return false;}
++}
++export function describeV3Receiver(o:GroundOffer|undefined){
++ if(!o)return undefined;
++ const {geometry:g,mesh:m}=o,keys=Object.keys(g.attributes).sort();
++ const x=g instanceof PlaneGeometry?g.parameters:undefined;
++ const matrix=[...m.matrixWorld.elements],local=[...m.matrix.elements];
++ return Object.freeze({
++  expectedOwner:'10-12',type:g.type,isExactPlaneConstructor:g.constructor===PlaneGeometry,subdiv:m.userData.subdiv,
++  worldRegistryCurrent:current(o),ownerMeshId:m.id,ownerGeometryId:g.id,ownerMaterialUUID:o.material.uuid,
++  sameMeshGeometry:m.geometry===g,sameMaterial:m.material===o.material,visible:m.visible,
++  matrixF64:Object.freeze(matrix.map(num)),matrixF64Hex:Object.freeze(matrix.map(f64Word)),
++  localMatrixF64Hex:Object.freeze(local.map(f64Word)),exactOldF64:same(matrix,LOT_GROUND.matrix),
++  position:Object.freeze(m.position.toArray()),cpuAttributeKeys:Object.freeze(keys),
++  dimensions:x?Object.freeze([x.width,x.height,x.widthSegments,x.heightSegments]):undefined,
++  cpuLanes:Object.freeze(schema.map(({key})=>{
++   const a=read(o,key),attr=a instanceof BufferAttribute;
++   return Object.freeze({name:key,present:!!a,noninterleaved:attr,
++    arrayType:a?.array.constructor.name,count:a?.count,bytes:a?.array.byteLength,components:a?.itemSize,
++    normalized:a?.normalized,version:attr?num(a.version):null});
++  })),
++  extraMorphKeys:Object.freeze(Object.keys(g.morphAttributes)),drawGroups:g.groups.length,
++  indirect:!!g.indirect,range:Object.freeze([g.drawRange.start,g.drawRange.count===Infinity?'all':g.drawRange.count])
++ });
++}
++type View=NonNullable<ReturnType<typeof describeV3Receiver>>;
++type Slot=Readonly<{name:LaneName;attribute:BufferAttribute;array:BufferAttribute['array'];version:number}>;
++export type V3ReceiverEpoch=Readonly<{initial:View;slots:readonly Slot[];why:(offer:GroundOffer|undefined)=>string|undefined}>;
++type Inspect=Readonly<{ok:false;reason:string;seen:View|undefined}>|Readonly<{ok:true;epoch:V3ReceiverEpoch}>;
++/** This is only an observed CPU shape, not enrollment. Host must collect
++ * fresh exact native P/UV/E on this exact epoch and then prove all hashes.
++ * BufferAttribute.version is an observed clock, never a historical delta. */
++export function observeV3Receiver(o:GroundOffer|undefined):Inspect{
++ const seen=describeV3Receiver(o);
++ const no=(reason:string)=>({ok:false as const,reason,seen});
++ if(!o||!seen)return no('no registry offer for exact N112 receiver');
++ const {geometry:g,mesh:m,material}=o;
++ if(!current(o)||m.geometry!==g||m.material!==material||!m.visible)return no('original world offer/current owner lost');
++ if(!seen.exactOldF64)return no('current old F64 receiver anchor differs');
++ if(!(g instanceof PlaneGeometry)||Object.getPrototypeOf(g)!==PlaneGeometry.prototype||m.userData.subdiv!==112||
++    g.parameters.widthSegments!==112||g.parameters.heightSegments!==112||
++    ![g.parameters.width,g.parameters.height].every(x=>Number.isFinite(x)&&x>0))
++  return no('not the original R187 rotated N112 PlaneGeometry');
++ if(!same(seen.cpuAttributeKeys,['normal','position','uv'])||seen.extraMorphKeys.length||
++    g.groups.length||g.indirect||g.drawRange.start!==0||g.drawRange.count!==Infinity)
++  return no('CPU geometry topology/role roster differs from the stock PlaneGeometry including dormant normal');
++ const slots:Slot[]=[];
++ for(const q of schema){
++  const attr=read(o,q.key);
++  if(!(attr instanceof BufferAttribute)||!(attr.array instanceof q.type)||attr.normalized||attr.count!==q.count||
++     attr.itemSize!==q.size||!Number.isSafeInteger(attr.version)||attr.version<0)return no('invalid CPU lane '+q.key);
++  slots.push(Object.freeze({name:q.key,attribute:attr,array:attr.array,version:attr.version}));
++ }
++ const why=(next:GroundOffer|undefined)=>{
++  if(!next||!current(next)||!current(o))return 'lost original World.kensingtonGroundOwner custody';
++  if(next.mesh!==m||next.geometry!==g||next.material!==material||m.geometry!==g||m.material!==material)return 'old mesh/geometry/material identity drift';
++  if(!same(m.matrixWorld.elements,LOT_GROUND.matrix)||!same(m.matrix.elements.map(f64Word),seen.localMatrixF64Hex))return 'old F64 world/local matrix drift';
++  if(!same(Object.keys(g.attributes).sort(),seen.cpuAttributeKeys)||Object.keys(g.morphAttributes).length||
++     g.groups.length||g.indirect||g.drawRange.start!==0||g.drawRange.count!==Infinity)return 'old CPU lane roster/range drift';
++  for(let i=0;i<slots.length;i++){
++   const z=slots[i],q=schema[i],a=read(next,z.name);
++   if(a!==z.attribute||a?.array!==z.array||a.itemSize!==q.size||a.count!==q.count||a.normalized)
++    return 'old typed lane identity/layout drift '+z.name;
++   if(a.version!==z.version)return 'old actual lane version drift '+z.name+' from '+z.version+' to '+a.version;
++  }
++ };
++ return {ok:true,epoch:Object.freeze({initial:seen,slots:Object.freeze(slots),why})};
++}
++async function digest(x:Uint8Array){
++ const raw=Uint8Array.from(x);
++ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),v=>v.toString(16).padStart(2,'0')).join('');
++}
++export type NativeCPUWitness=Readonly<{name:'position'|'uv'|'index';raw:Uint8Array;version:number}>;
++/** Narrow V3 successor to the artist's detached buffer-only adapter;
++ * source, chart, topology and radiometric code do not change. Only V3's
++ * existing CPU-but-inactive normal lane and acquired version epoch differ. */
++export async function prepareV3Receiver(epoch:V3ReceiverEpoch,offer:()=>GroundOffer|undefined,native:readonly NativeCPUWitness[],
++ actual:GroundSource,chart:Uint8Array){
++ const first=epoch.why(offer());if(first)throw Error(first);
++ if(chart.byteLength!==262144)throw Error('bad chart extent');
++ const expanded=spliceLotGround(actual);
++ if(!expanded)throw Error('exact native source rejected by sealed chart splice');
++ if(native.length!==3)throw Error('incomplete native P/UV/E witness');
++ const copiedChart=Uint8Array.from(chart);
++ const own=epoch.slots.map(a=>Uint8Array.from(u8(a.attribute)));
++ for(let j=0;j<native.length;j++){
++  const n=native[j],slot=epoch.slots[j];
++  if(n.name!==slot.name||n.version!==slot.version||!sameBytes(n.raw,own[j]))throw Error('native/live CPU epoch mismatch '+slot.name);
++ }
++ const encoder=new TextEncoder();
++ const [checked,mask,V,F]=await Promise.all([
++  Promise.all(own.map(digest)),digest(copiedChart),digest(encoder.encode(actual.vertexShader)),digest(encoder.encode(actual.fragmentShader))]);
++ const lost=epoch.why(offer());if(lost)throw Error(lost);
++ for(let j=0;j<schema.length;j++){
++  if(checked[j]!==schema[j].sha256)throw Error('original CPU '+schema[j].key+' bytes hash differs '+checked[j]);
++  if(!sameBytes(own[j],u8(epoch.slots[j].attribute)))throw Error('CPU bytes mutated during verification '+schema[j].key);
++ }
++ if(mask!==LOT_GROUND.chartSHA256)throw Error('sealed PNG-free lot chart hash differs '+mask);
++ if(V!==LOT_GROUND.linked.vertex||F!==LOT_GROUND.linked.fragment)throw Error('sealed actual live linked source hash differs '+V+'/'+F);
++ const [w,h]=LOT_GROUND.dimensions;
++ const tex=new DataTexture(copiedChart,w,h,RGBAFormat,UnsignedByteType,undefined,
++  ClampToEdgeWrapping,ClampToEdgeWrapping,LinearFilter,LinearFilter,1,NoColorSpace);
++ tex.flipY=false;tex.generateMipmaps=false;tex.unpackAlignment=1;tex.premultiplyAlpha=false;
++ tex.name='Detached Kensington lot-ground chart';tex.needsUpdate=true;
++ const uniforms=Object.freeze({kgLotMask:Object.freeze({value:tex}),kgLotBox:Object.freeze({value:new Vector4(...LOT_GROUND.box)}),
++  kgLotGain:Object.freeze({value:0 as const})});
++ let disposed=false;
++ return Object.freeze({linkedReference:expanded,uniforms,
++  sha:Object.freeze({cpu:Object.freeze(checked),names:Object.freeze(schema.map(q=>q.key)),mask,V,F}),
++  stockNormalStill:()=>!disposed&&sameBytes(own[3],u8(epoch.slots[3].attribute)),
++  dispose(){if(!disposed){disposed=true;tex.dispose();}}
++ });
++}
