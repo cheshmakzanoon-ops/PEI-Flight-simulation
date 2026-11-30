@@ -1,0 +1,82 @@
+{
+  "scope": "Full r187 source expansion on a no-GL sink; symmetric ES310/stock average() rename for shaderc compatibility only. No WebGL linkage or optics.",
+  "libSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "eightCases": [
+    {
+      "case": "road stock",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+      "compatibilityES310SHA256": "ee0e526777a8f95284dda0ee4e358fbe1d12dae4bbf05c944314068af0c46d15"
+    },
+    {
+      "case": "road stock",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e",
+      "compatibilityES310SHA256": "0d86ff5d84f0ee0e845c92251dd48cee82f6eeac1010cc55234c08cbfc6bd9f6"
+    },
+    {
+      "case": "road calibrated",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "604d5e070d42fe5f934da2cebf783ba809238c34fa1281f5ba7d575bc39aa31d",
+      "compatibilityES310SHA256": "a83540f60cf3280b156ac248e4786e06f6acaeae62ef588a2a6af530e3ee7c34"
+    },
+    {
+      "case": "road calibrated",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "9806b115ce690b3c1dedc20455ef5d4a46d9020c9fba735043976830d0247035",
+      "compatibilityES310SHA256": "9c1ab81fe544b5747d05141b1ed9be608018fd5151d7dbc84c7f2d806b428a3b"
+    },
+    {
+      "case": "ground stock",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+      "compatibilityES310SHA256": "aece37bb15f6577b6b5120ae03b60e9facb39cdab08f9d182306d554c5ed47eb"
+    },
+    {
+      "case": "ground stock",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046",
+      "compatibilityES310SHA256": "4a0eca2d058be4faefa256e9e0f5f31c62d9c80aeb517b1aca4e525a7d9a62ad"
+    },
+    {
+      "case": "ground calibrated",
+      "stage": "vertex",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "485870f35ffb1aab88037595efe0c8b80d06cfad7c68856ecec984105931d40c",
+      "compatibilityES310SHA256": "99df538923a057a21bf9ed621a896f89994542d7daffe19ee4155fd52a775d64"
+    },
+    {
+      "case": "ground calibrated",
+      "stage": "fragment",
+      "status": 0,
+      "notes": [],
+      "expandedES300SHA256": "8cccd0d8694bbd51e9b98bca31e14c52f7c96d26bf15d42d569f6d28c9a7778d",
+      "compatibilityES310SHA256": "3f7db03efa5893d50b225c68865987e0de7dcb847043baa85f3c642afa63a790"
+    }
+  ],
+  "negative": {
+    "case": "reserved-keyword negative",
+    "stage": "fragment",
+    "status": 2,
+    "notes": [
+      "local-asphalt-grammar.glsl:1906: error: 'patch' : Reserved word.",
+      "local-asphalt-grammar.glsl:1906: error: '' :  syntax error, unexpected PATCH, expecting COMMA or SEMICOLON"
+    ],
+    "expandedES300SHA256": null,
+    "compatibilityES310SHA256": "e428dc02348357d380c3d49d67e097f89969212c7bae4467d1442f5018baa8a8"
+  },
+  "native": false
+}

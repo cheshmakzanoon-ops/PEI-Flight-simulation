@@ -1,0 +1,221 @@
+{
+  "authority": "Old CAST archived native histories are source pins only, never fresh activation permission.",
+  "route": "kensington-broadway-low",
+  "knownOpticalObserver": "Scenery (view 3)",
+  "rawNRNSourceSHA256": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "oldThreeCaptureWindows": [
+    "190",
+    "235",
+    "330"
+  ],
+  "oldReceipt": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "owners": {
+    "road": {
+      "owner": "road:-7,1",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -32500,
+        0,
+        7500,
+        1
+      ],
+      "shader": {
+        "vertex": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+        "fragment": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e"
+      },
+      "lanes": {
+        "position": {
+          "type": "Float32Array",
+          "size": 3,
+          "count": 9258,
+          "normalized": false,
+          "version": 0,
+          "interleaved": false,
+          "sha256": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423"
+        },
+        "color": {
+          "type": "Float32Array",
+          "size": 3,
+          "count": 9258,
+          "normalized": false,
+          "version": 0,
+          "interleaved": false,
+          "sha256": "ec4ea0a32c92f24b63956eb3391e043b5d6be8e71e6963e81f2ef2fa673f5f42"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "size": 3,
+          "count": 9258,
+          "normalized": false,
+          "version": 1,
+          "interleaved": false,
+          "sha256": "979a9eeaa2e729b6f4459df5cbf80503d9aa4825a8836dcf3d960aa8ca584009"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "size": 2,
+          "count": 9258,
+          "normalized": true,
+          "version": 0,
+          "interleaved": false,
+          "sha256": "a38a02d9d4e31ec6f891d596e0e3ea0c9a0d3860b79b5f9a23de315457009f72"
+        }
+      },
+      "command": {
+        "type": "drawArrays",
+        "args": [
+          4,
+          0,
+          9258
+        ]
+      },
+      "layout": {
+        "blend": true,
+        "cull": false,
+        "a2c": true,
+        "offset": true,
+        "depthFunc": 515,
+        "blendRGB": [
+          32774,
+          1,
+          0
+        ]
+      },
+      "metric": {
+        "origin": [
+          -1311.6717950399034,
+          -1016.0257054995836
+        ],
+        "along": [
+          -0.408249009466632,
+          -0.9128706076271236
+        ],
+        "across": [
+          -0.9128706076271236,
+          0.408249009466632
+        ],
+        "halfWidthM": 3.599985044035079
+      },
+      "firstVertex": 1914,
+      "endVertexExclusive": 1938,
+      "faces": [
+        638,
+        646
+      ],
+      "paveSNORMKind": 64,
+      "hasNoGeometryAlternative": true,
+      "oldPaletteRGB": [
+        0.1119324266910553,
+        0.10461648553609848,
+        0.08437620848417282
+      ],
+      "exactProjectedRailErrorM": 1.7179815011036936e-05
+    },
+    "ground": {
+      "owner": "ground:10-12",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -33511.66958390932,
+        0,
+        6568.609494547921,
+        1
+      ],
+      "shader": {
+        "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+        "fragment": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      },
+      "lanes": {
+        "position": {
+          "type": "Float32Array",
+          "size": 3,
+          "count": 12769,
+          "normalized": false,
+          "version": 2,
+          "interleaved": false,
+          "sha256": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b"
+        },
+        "uv": {
+          "type": "Float32Array",
+          "size": 2,
+          "count": 12769,
+          "normalized": false,
+          "version": 0,
+          "interleaved": false,
+          "sha256": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a"
+        },
+        "index": {
+          "type": "Uint16Array",
+          "size": 1,
+          "count": 75264,
+          "normalized": false,
+          "version": 0,
+          "interleaved": false,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+        }
+      },
+      "command": {
+        "type": "drawElements",
+        "args": [
+          4,
+          75264,
+          5123,
+          0
+        ]
+      },
+      "layout": {
+        "blend": false,
+        "cull": true,
+        "a2c": false,
+        "offset": false,
+        "depthFunc": 515,
+        "blendRGB": [
+          32774,
+          770,
+          771
+        ]
+      },
+      "metric": {
+        "origin": [
+          -300.0022111305807,
+          -84.63520004750444
+        ],
+        "along": [
+          -0.408249009466632,
+          -0.9128706076271236
+        ],
+        "across": [
+          -0.9128706076271236,
+          0.408249009466632
+        ],
+        "halfWidthM": 3.599985044035079
+      },
+      "threeExactSupportedOriginalFacets": [
+        11973,
+        12196,
+        12197
+      ]
+    }
+  }
+}

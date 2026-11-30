@@ -1,0 +1,89 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -206,7 +206,9 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+- const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const streetStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetStudy=1&sceneryObserver&diagnostics';
++ const originalSearch=streetStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
++  localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -239,7 +241,7 @@
+  if(withLightStock!==standardURL.search)standardURL.search=withLightStock;
+  const datedCapeStand=northCapeStandOption(standardSearch);
+  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
+- const kChoice=kensingtonEnvelopeChoice(originalSearch);
++ const kChoice=streetStudy?'stock':kensingtonEnvelopeChoice(originalSearch);
+  const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+   standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
+  // Keep the same Point Prim approach in Standard and in its stock comparison.
+@@ -1784,7 +1786,39 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ // No road color changes at this stage. Exact original resident geometry
++ // is offered to the separately reviewed neutral optics host, without
++ // changing World updates, replacing a floor or inventing a road seat.
++ let streetStage:Awaited<ReturnType<typeof import('./render/kensington-street/renderer.ts').prepareKensingtonStreet>>|undefined;
++ let streetLoading=false,streetStages=0,streetError=false;
++ const streetReadyRoute=()=>streetStudy&&f.status==='flying'&&ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE&&
++  (ui.mode==='dispatch'||ui.mode==='flight')&&!world.buildingShadows&&!world.activeGroundGrade;
++ const streetObserve=()=>{
++  if(!streetReadyRoute()||streetLoading||streetStage||streetError||!roads?.sourceGeometrySha256)return;
++  const road=roads.kensingtonOriginalRoad(),ground=world.kensingtonGroundOwner();
++  if(!road||!ground)return;
++  const {sourceGeometrySha256:rawRoadSHA256}=roads;
++  streetLoading=true;
++  void import('./render/kensington-street/renderer.ts').then(m=>m.prepareKensingtonStreet({
++   road,ground:{mesh:ground.mesh,resident:ground.current},rawRoadSHA256,
++   routeAllowed:e=>streetReadyRoute()&&e.renderer===renderer&&e.scene===scene&&e.camera===camera&&ui.mode==='flight'&&view===3,
++  })).then(next=>{
++   if(!streetReadyRoute()||!road.resident()||!ground.current()){next.dispose();return;}
++   streetStage=next;streetStages++;
++  }).catch(()=>{streetError=true;}).finally(()=>{streetLoading=false;});
++ };
++ if(streetStudy){
++  Object.defineProperty(window,'islandAirKensingtonStreetPreparation',{value:()=>({
++   road:!!streetStage?.study('road'),verge:!!streetStage?.study('ground'),stage:streetLoading?'loading':streetError?'stock':streetStages,
++   view,mode:ui.mode,admitted:false,streetOpticsNeutralWarmRequired:true,
++  })});
++  const stop=()=>{streetError=true;streetStage?.dispose();streetStage=undefined;};
++  window.addEventListener('pagehide',stop,{once:true});renderer.domElement.addEventListener('webglcontextlost',stop,{once:true});
++ }
++ const standardBody=()=>{
++  if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
++  if(streetStudy)streetObserve();
++ };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+--- a/src/render/roads.ts
++++ b/src/render/roads.ts
+@@ -97,6 +97,23 @@
+     base.customProgramCacheKey()!=='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1')return;
+    return {mesh:m,base:base as THREE.Material};
+   }
++  /** Read-only Kensington local candidate; does not stream, allocate,
++   * replace or mutate a road. The detached studio is not a source owner. */
++  kensingtonOriginalRoad(){
++   const key='-7,1',t=this.tiles.get(key),m=this.visible.get(key);
++   if(!t||!m||!(m.material instanceof THREE.MeshStandardMaterial))return;
++   const geometry=m.geometry,mat=m.material;
++   const resident=()=>this.sourceGeometrySha256==='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'&&
++    this.tiles.get(key)===t&&this.visible.get(key)===m&&this.root.visible&&m.visible&&m.parent===this.root&&
++    m.geometry===geometry&&m.material===mat&&mat===this.material&&mat===this.tileMaterial(t)&&this.pavement.state==='ready'&&
++    !this.seat&&!this.crossingsEnabled&&!this.nearPatches&&m.userData.inlandMode===''&&
++    m.position.x===t.x&&m.position.y===0&&m.position.z===t.z&&m.layers.mask===1&&m.matrixAutoUpdate&&m.matrixWorldAutoUpdate&&
++    m.quaternion.x===0&&m.quaternion.y===0&&m.quaternion.z===0&&m.quaternion.w===1&&
++    m.scale.x===1&&m.scale.y===1&&m.scale.z===1&&geometry.index===null&&geometry.groups.length===0&&
++    geometry.drawRange.start===0&&geometry.drawRange.count===Infinity&&geometry.getAttribute('position')?.count===9258;
++   if(!resident())return;
++   return Object.freeze({mesh:m as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,resident});
++  }
+   get pavementStatus(){return this.pavement.state;}
+   bordenStockRoads(){
+    if(this.seat)return;

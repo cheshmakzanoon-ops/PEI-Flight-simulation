@@ -1,0 +1,1107 @@
+{
+  "scope": "Zero sky/geometry/new texture/shadow claims. Existing verified old optical ground receiver macro and both modeled rails; no authority to alter native scene.",
+  "receipt": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "oldFloorP": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+  "oldFloorUV": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
+  "oldFloorE": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+  "standardFloorOriginST": [
+    -300.0022111305807,
+    -84.63520004750444
+  ],
+  "standardTileAcross": [
+    -0.9128706076271236,
+    0.408249009466632
+  ],
+  "standardTileAlong": [
+    -0.408249009466632,
+    -0.9128706076271236
+  ],
+  "registeredOriginalSidewalkClearanceM": null,
+  "registeredOriginalParkingClearanceM": null,
+  "authoredThreeRunExteriorDistanceM": 0.44672458382802205,
+  "sourceWalkTrace": "71fbeddc6ada3a2d0cc0ca3627081b14a8c48f1069393b9218dd1cd98f4af485",
+  "projectionCuts": [
+    {
+      "id": "190",
+      "distanceM": 193.13629924414712,
+      "nativePlaneDraw": [
+        4,
+        75264,
+        5123,
+        0
+      ],
+      "oldModelMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -33511.66958390932,
+        0,
+        6568.609494547921,
+        1
+      ],
+      "oldGroundABI": [
+        {
+          "key": "position",
+          "file": "gl-257.bin",
+          "handle": 257,
+          "bytes": 153228,
+          "abi": {
+            "type": "Float32Array",
+            "size": 3,
+            "count": 12769,
+            "normalized": false,
+            "version": 2,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 0,
+            "enabled": true,
+            "size": 3,
+            "type": 5126,
+            "normative": false,
+            "stride": 12,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "uv",
+          "file": "gl-258.bin",
+          "handle": 258,
+          "bytes": 102152,
+          "abi": {
+            "type": "Float32Array",
+            "size": 2,
+            "count": 12769,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 2,
+            "enabled": true,
+            "size": 2,
+            "type": 5126,
+            "normative": false,
+            "stride": 8,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "index",
+          "file": "gl-259.bin",
+          "handle": 259,
+          "bytes": 150528,
+          "abi": {
+            "type": "Uint16Array",
+            "size": 1,
+            "count": 75264,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "integer": true
+          }
+        }
+      ],
+      "cpuChartAudits": [
+        {
+          "basis": "F64",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.7999999999999,
+          "oldFloorSlopeMaxDegree": 2.2767964536797733,
+          "oldWorldYRangeM": [
+            32.67706929760637,
+            33.455308368864486
+          ],
+          "oldN112RimReserveM": 2731.3460275674297,
+          "allBilinearCoverGMin": 255
+        },
+        {
+          "basis": "F32WorldVertices",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.79999999999978,
+          "oldFloorSlopeMaxDegree": 2.2767838910022347,
+          "oldWorldYRangeM": [
+            32.67707041439003,
+            33.45530858699242
+          ],
+          "oldN112RimReserveM": 2731.344656548732,
+          "allBilinearCoverGMin": 255
+        }
+      ],
+      "coownersFromRecordedRaw": {
+        "road:": {
+          "knownNativeBoundedOwners": 8,
+          "guardWithin15mMinimumGapM": 0.011987208235941793,
+          "overlap": 0
+        },
+        "aeb:": {
+          "knownNativeBoundedOwners": 5,
+          "guardWithin15mMinimumGapM": 9.70439969376564,
+          "overlap": 0
+        }
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.9186524545652885,
+          -0.20438809973819957,
+          0.33808752181436363,
+          0,
+          0,
+          0.8557733517193453,
+          0.517350916194257,
+          0,
+          -0.3950666623763261,
+          -0.4752656890334553,
+          0.7861582901085408,
+          0,
+          33604.83135656156,
+          -3835.535062880302,
+          6153.531173351473,
+          0.9999999999999998
+        ],
+        "eye": [
+          -33735.53063874504,
+          98.81370603484028,
+          6615.600803912703
+        ]
+      },
+      "nativeMatrices": {
+        "P": [
+          1.2702701091766357,
+          0,
+          0,
+          0,
+          0,
+          2.0056896209716797,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004768371582,
+          -1,
+          0,
+          0,
+          -0.1600000411272049,
+          0
+        ],
+        "V": [
+          0.9186524748802185,
+          -0.2043880969285965,
+          0.3380875289440155,
+          0,
+          0,
+          0.8557733297348022,
+          0.5173509120941162,
+          0,
+          -0.39506664872169495,
+          -0.4752656817436218,
+          0.7861582636833191,
+          0,
+          33604.83203125,
+          -3835.53515625,
+          6153.53125,
+          1
+        ],
+        "M": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -33511.66796875,
+          0,
+          6568.609375,
+          1
+        ]
+      },
+      "hud": [
+        {
+          "node": "HEADER",
+          "id": "",
+          "classes": "bar",
+          "rect": [
+            38.390625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "brand",
+          "rect": [
+            38.390625,
+            18.984375,
+            266.3125,
+            52.046875
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "topnav",
+          "rect": [
+            866.0625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(27, 52, 53, 0.796)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "SECTION",
+          "id": "telemetry",
+          "classes": "",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "flight-strip",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "inflight",
+          "classes": "flightbtns",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "BUTTON",
+          "id": "view",
+          "classes": "",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "FOOTER",
+          "id": "",
+          "classes": "",
+          "rect": [
+            0,
+            737.8125,
+            1200,
+            760
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        }
+      ],
+      "sameSourceProfile": [
+        "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+        "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      ]
+    },
+    {
+      "id": "235",
+      "distanceM": 238.46495011369254,
+      "nativePlaneDraw": [
+        4,
+        75264,
+        5123,
+        0
+      ],
+      "oldModelMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -33511.66958390932,
+        0,
+        6568.609494547921,
+        1
+      ],
+      "oldGroundABI": [
+        {
+          "key": "position",
+          "file": "gl-257.bin",
+          "handle": 257,
+          "bytes": 153228,
+          "abi": {
+            "type": "Float32Array",
+            "size": 3,
+            "count": 12769,
+            "normalized": false,
+            "version": 2,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 0,
+            "enabled": true,
+            "size": 3,
+            "type": 5126,
+            "normative": false,
+            "stride": 12,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "uv",
+          "file": "gl-258.bin",
+          "handle": 258,
+          "bytes": 102152,
+          "abi": {
+            "type": "Float32Array",
+            "size": 2,
+            "count": 12769,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 2,
+            "enabled": true,
+            "size": 2,
+            "type": 5126,
+            "normative": false,
+            "stride": 8,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "index",
+          "file": "gl-259.bin",
+          "handle": 259,
+          "bytes": 150528,
+          "abi": {
+            "type": "Uint16Array",
+            "size": 1,
+            "count": 75264,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "integer": true
+          }
+        }
+      ],
+      "cpuChartAudits": [
+        {
+          "basis": "F64",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.7999999999999,
+          "oldFloorSlopeMaxDegree": 2.2767964536797733,
+          "oldWorldYRangeM": [
+            32.67706929760637,
+            33.455308368864486
+          ],
+          "oldN112RimReserveM": 2731.3460275674297,
+          "allBilinearCoverGMin": 255
+        },
+        {
+          "basis": "F32WorldVertices",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.79999999999978,
+          "oldFloorSlopeMaxDegree": 2.2767838910022347,
+          "oldWorldYRangeM": [
+            32.67707041439003,
+            33.45530858699242
+          ],
+          "oldN112RimReserveM": 2731.344656548732,
+          "allBilinearCoverGMin": 255
+        }
+      ],
+      "coownersFromRecordedRaw": {
+        "road:": {
+          "knownNativeBoundedOwners": 8,
+          "guardWithin15mMinimumGapM": 0.011987208235941793,
+          "overlap": 0
+        },
+        "aeb:": {
+          "knownNativeBoundedOwners": 5,
+          "guardWithin15mMinimumGapM": 9.70439969376564,
+          "overlap": 0
+        }
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.9186913300942631,
+          -0.20384197849670851,
+          0.33831152479952753,
+          -0.0,
+          0,
+          0.8565363681739521,
+          0.5160866690734959,
+          0,
+          -0.3949762524628967,
+          -0.47412434845504764,
+          0.7868925353518373,
+          0,
+          33604.19927627906,
+          -3848.276929847659,
+          6194.810307519026,
+          1
+        ],
+        "eye": [
+          -33752.10263404146,
+          99.13012806966793,
+          6573.648916215136
+        ]
+      },
+      "nativeMatrices": {
+        "P": [
+          1.2702701091766357,
+          0,
+          0,
+          0,
+          0,
+          2.0056896209716797,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004768371582,
+          -1,
+          0,
+          0,
+          -0.1600000411272049,
+          0
+        ],
+        "V": [
+          0.9186913371086121,
+          -0.20384198427200317,
+          0.3383115231990814,
+          -0.0,
+          0,
+          0.8565363883972168,
+          0.5160866975784302,
+          0,
+          -0.39497625827789307,
+          -0.47412434220314026,
+          0.7868925333023071,
+          0,
+          33604.19921875,
+          -3848.27685546875,
+          6194.810546875,
+          1
+        ],
+        "M": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -33511.66796875,
+          0,
+          6568.609375,
+          1
+        ]
+      },
+      "hud": [
+        {
+          "node": "HEADER",
+          "id": "",
+          "classes": "bar",
+          "rect": [
+            38.390625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "brand",
+          "rect": [
+            38.390625,
+            18.984375,
+            266.3125,
+            52.046875
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "topnav",
+          "rect": [
+            866.0625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(27, 52, 53, 0.796)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "SECTION",
+          "id": "telemetry",
+          "classes": "",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "flight-strip",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "inflight",
+          "classes": "flightbtns",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "BUTTON",
+          "id": "view",
+          "classes": "",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "FOOTER",
+          "id": "",
+          "classes": "",
+          "rect": [
+            0,
+            737.8125,
+            1200,
+            760
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        }
+      ],
+      "sameSourceProfile": [
+        "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+        "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      ]
+    },
+    {
+      "id": "330",
+      "distanceM": 334.24290941015045,
+      "nativePlaneDraw": [
+        4,
+        75264,
+        5123,
+        0
+      ],
+      "oldModelMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -33511.66958390932,
+        0,
+        6568.609494547921,
+        1
+      ],
+      "oldGroundABI": [
+        {
+          "key": "position",
+          "file": "gl-257.bin",
+          "handle": 257,
+          "bytes": 153228,
+          "abi": {
+            "type": "Float32Array",
+            "size": 3,
+            "count": 12769,
+            "normalized": false,
+            "version": 2,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 0,
+            "enabled": true,
+            "size": 3,
+            "type": 5126,
+            "normative": false,
+            "stride": 12,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "uv",
+          "file": "gl-258.bin",
+          "handle": 258,
+          "bytes": 102152,
+          "abi": {
+            "type": "Float32Array",
+            "size": 2,
+            "count": 12769,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "loc": 2,
+            "enabled": true,
+            "size": 2,
+            "type": 5126,
+            "normative": false,
+            "stride": 8,
+            "offset": 0,
+            "integer": false,
+            "divisor": 0
+          }
+        },
+        {
+          "key": "index",
+          "file": "gl-259.bin",
+          "handle": 259,
+          "bytes": 150528,
+          "abi": {
+            "type": "Uint16Array",
+            "size": 1,
+            "count": 75264,
+            "normalized": false,
+            "version": 0,
+            "interleaved": false
+          },
+          "native": {
+            "integer": true
+          }
+        }
+      ],
+      "cpuChartAudits": [
+        {
+          "basis": "F64",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.7999999999999,
+          "oldFloorSlopeMaxDegree": 2.2767964536797733,
+          "oldWorldYRangeM": [
+            32.67706929760637,
+            33.455308368864486
+          ],
+          "oldN112RimReserveM": 2731.3460275674297,
+          "allBilinearCoverGMin": 255
+        },
+        {
+          "basis": "F32WorldVertices",
+          "facets": [
+            11973,
+            12196,
+            12197
+          ],
+          "candidateEnvelopeM2": 92.79999999999978,
+          "oldFloorSlopeMaxDegree": 2.2767838910022347,
+          "oldWorldYRangeM": [
+            32.67707041439003,
+            33.45530858699242
+          ],
+          "oldN112RimReserveM": 2731.344656548732,
+          "allBilinearCoverGMin": 255
+        }
+      ],
+      "coownersFromRecordedRaw": {
+        "road:": {
+          "knownNativeBoundedOwners": 8,
+          "guardWithin15mMinimumGapM": 0.011987208235941793,
+          "overlap": 0
+        },
+        "aeb:": {
+          "knownNativeBoundedOwners": 5,
+          "guardWithin15mMinimumGapM": 9.70439969376564,
+          "overlap": 0
+        }
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.9186527676392019,
+          -0.20437988056959427,
+          0.33809163983629237,
+          0,
+          8.326672684688674e-17,
+          0.8557853522994323,
+          0.5173310649765166,
+          0,
+          -0.39506593438163556,
+          -0.47524761462641263,
+          0.7861695823949627,
+          0,
+          33600.61512655836,
+          -3909.1914146146696,
+          6273.784501069113,
+          1
+        ],
+        "eye": [
+          -33787.37224478106,
+          99.80513459067964,
+          6484.365974616329
+        ]
+      },
+      "nativeMatrices": {
+        "P": [
+          1.2702701091766357,
+          0,
+          0,
+          0,
+          0,
+          2.0056896209716797,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004768371582,
+          -1,
+          0,
+          0,
+          -0.1600000411272049,
+          0
+        ],
+        "V": [
+          0.9186527729034424,
+          -0.2043798863887787,
+          0.338091641664505,
+          0,
+          8.326672684688674e-17,
+          0.8557853698730469,
+          0.517331063747406,
+          0,
+          -0.39506593346595764,
+          -0.4752476215362549,
+          0.7861695885658264,
+          0,
+          33600.61328125,
+          -3909.19140625,
+          6273.78466796875,
+          1
+        ],
+        "M": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -33511.66796875,
+          0,
+          6568.609375,
+          1
+        ]
+      },
+      "hud": [
+        {
+          "node": "HEADER",
+          "id": "",
+          "classes": "bar",
+          "rect": [
+            38.390625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "brand",
+          "rect": [
+            38.390625,
+            18.984375,
+            266.3125,
+            52.046875
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "topnav",
+          "rect": [
+            866.0625,
+            17,
+            1161.609375,
+            54.03125
+          ],
+          "container": true,
+          "background": "rgba(27, 52, 53, 0.796)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "SECTION",
+          "id": "telemetry",
+          "classes": "",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "",
+          "classes": "flight-strip",
+          "rect": [
+            38.390625,
+            648.90625,
+            394.8125,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "DIV",
+          "id": "inflight",
+          "classes": "flightbtns",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": true,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "BUTTON",
+          "id": "view",
+          "classes": "",
+          "rect": [
+            1068.28125,
+            676.9375,
+            1161.609375,
+            712.125
+          ],
+          "container": false,
+          "background": "rgba(19, 41, 39, 0.925)",
+          "computedOpacity": 1
+        },
+        {
+          "node": "FOOTER",
+          "id": "",
+          "classes": "",
+          "rect": [
+            0,
+            737.8125,
+            1200,
+            760
+          ],
+          "container": false,
+          "background": "rgba(0, 0, 0, 0)",
+          "computedOpacity": 1
+        }
+      ],
+      "sameSourceProfile": [
+        "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+        "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+      ]
+    }
+  ],
+  "approximatedCanopyOpacityClaims": false,
+  "nativeCandidate": false
+}

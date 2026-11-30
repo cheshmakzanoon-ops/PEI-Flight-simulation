@@ -1,0 +1,32 @@
+# Kensington local street render adapter
+
+A copy-in, default-off **source handoff**, not installed. Original road and terrain meshes provide all geometry: no recut, movement, grade, footprint, collision, new physical assets, visual markings or downloaded textures. Scope is separately admitted Kensington Broadway Low / Scenery / 1200×760 at four samples. Existing options, raw URL, Dispatch, departure, and Standard/default are to be left untouched when unused.
+
+## Exact roles
+
+The 190/235/330 archived actual CAST paints establish an original nonindexed road:-7,1 draw [4,0,9258] and the original N112 ground:10-12 [4,75264,5123,0]. SIGNED-OWNERS contains full native P/N/C/I8x2 road and original P/UV/EBO floor proof, exact model transforms and old linked source hashes. Original road triangles [638,646) and their actual 24 VertexIDs [1914,1938) are the only paved subjects; 3,070 same-tile peers take untouched shader math. The selected paved SNORM value is 64/127. Its full old affine rail geometry agrees within 17.18 micrometres in the source calculation. The proven modeled station fades only between -28 and +32m inside the prior clipped chart, never at artificial crop caps. Geometry EBO, original material pointer and original color buffers all remain in place.
+
+The separately switchable verge affects only the existing three original grade facets just outside the true physical road rails. It still needs resident exact original road custody, even when the matte road effect is off. A lost ground certificate doesn't stop a valid matte road; a missing road-art *program* doesn't stop a valid verge-only effect; no verge without the old physical road. The adjacent original rate at archived 235 gives 107–150m slant and 1,865 px² unoccluded verge capacity, not a count of visible candidate pixels. Ground shader, signed N112 mesh and 92.8m² envelope came from the sealed separate verge qualification.
+
+## Necessary live calibration
+
+The studio had .92/FrontSide PBR. The original tested game road instead uses .98/DoubleSide with alpha-to-coverage, RGB replacement/alpha-preservation CustomBlending, polygon offset -2, procedural weather/wear, two authenticated ready pavement maps, mapped-aggregate logic and the old normal, roughness, and atmospheric paths. Never replace it with the studio material. The live-only color stage is inserted **after** the original color calculations and leaves their bytes/resources/normal logic unchanged, with restrained cool pigmentation, broad minute interrupted wear and a quieter relative strength where the inherited pavement actually contributes. No new scan, gloss layer, map, normal effect or draw. Roughness is unchanged at/above .965 and only rises below it (max interpolation .38 before the same range gates). This is related author calibration, not identical studio RGB nor yet a native 1× look.
+
+## Integrating later, with a separately qualified native proof
+
+- Call prepareKensingtonStreet with the *actual* old mesh handles from the live road and ground registries, read-only current residency predicates, exact raw NRN SHA, and narrow route permission. The module never fetches or instantiates geometry. Full authoritative CPU arrays are authenticated once at enrollment. On each paint it requires the same types/pointers/versions, transforms, queue protocol and materials. The supported sources must version all writes; arbitrary in-place corruption without a version bump is outside that contract.
+- study exposes default-zero prospective material handles, not permission to show them. The host must independently prelink and capture real original/neutral unchanged native pixels on each same live sorted owner. Retain the actual old/substitute **linked programs**, actual geometry buffers/VAO and matrices, true raster/alpha, original texture/source versions/slots/sampler-object state, old peer order and complete restore. NativeProof.acceptActual must recheck those live facts, not blindly return true. Actual available angle/shader peer gates and profile consistency are outside this dropped-in module; a stale/foreign permit must not be substituted. Hardware may report built-in gl_VertexID metadata, never a new vertex buffer.
+- Keep both options initially false, then explicitly choose road, verge, both, or neither within that separately authorized route only. paint wraps the original ordinary scene draw without an added pass/mesh/texture. It only borrows exact already-sorted original owner leaf calls and temporarily presents the literal original delegate pointer to peers. On the actual GL primitive it validates the unchanged original command/raster/current program plus the gain, under the host proof. Missing proof or pre-submit fault reuses one ordinary stock sorted call, not a second frame; late possible submission is surfaced rather than hidden by overdrawing. A foreign or unknown reentrant renderer/camera/path must not be used. The pointer/wire custody does not retime a candidate and cannot undo a legitimately submitted earlier draw.
+- Any other viewport/profile, different road/ground tile, already recut/reseated road ABI, optional casts/crossings/Victoria variants, absent exact scene/GL program/coverage or disabled flags leaves stock. No route installation or grade composition is licensed by this artifact.
+
+Keep strict raw alpha/neutral/restore equality and signed own/peer scope before any real candidate. Human 1× veto: washed-out stripe, invented limits/caps, new rail/markings, too-dark artificial verge outlines, grain aliasing or disturbed coowners. No graphics, app, Git or distribution here; engineering proof only.
+
+Reproduce with the prior pinned independent player dependencies and Node:
+  export PEI_REPLAY_SOURCE=/path/to/the/exact/player/source
+  sha256sum -c SOURCE.sha256
+  node_modules/.bin/tsc --noEmit
+  node --no-warnings --experimental-transform-types --test street.test.mjs
+  python3 check-glsl.py
+  python3 issue-native.py /path/to/authorized-north-cast | cmp SIGNED-OWNERS.json
+
+The focused tests use the *actual* old road source material functions and complete native-archived typed CPU fixture buffers, with simulated API submission for branch/fallback/queue tests only. The offline compiler checks all eight exact old/proposed full shader variants using symmetric ES310 compatibility for SPIR-V grammar plus a reserved token negative. Neither exercise renders or qualifies a real GPU.
