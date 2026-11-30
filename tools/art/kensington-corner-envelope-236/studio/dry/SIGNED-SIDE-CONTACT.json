@@ -1,0 +1,591 @@
+{
+  "scope": "q032122/236 original virtual building toe versus original regular virtual floor; no contact/install/survey or doorway authorized",
+  "actualStockLane": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+  "allThreeActualArchivedAEBPositionLanesIdentical": true,
+  "shellOldSpan": [
+    15333,
+    15417
+  ],
+  "contour": [
+    {
+      "side": 0,
+      "length": 8.242865166419271,
+      "outward": [
+        0.9035925856522118,
+        -0.4283928560963061
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7322367883071337,
+          "maxToeMinusFloorM": -0.6477701089399659
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.724610350986481,
+          "maxToeMinusFloorM": -0.6380963943571487
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7169839136657075,
+          "maxToeMinusFloorM": -0.6284226797740544
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7003798301665682,
+          "maxToeMinusFloorM": -0.6094319360344542
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6837757466672727,
+          "maxToeMinusFloorM": -0.5904465952752531
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6685228720259957,
+          "maxToeMinusFloorM": -0.5714612545163362
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6359436520171471,
+          "maxToeMinusFloorM": -0.5334905729982324
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6079243463836121,
+          "maxToeMinusFloorM": -0.495519891480118
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "length": 10.301815002043025,
+      "outward": [
+        -0.4317871493395144,
+        -0.9019755305246677
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6477701089399659,
+          "maxToeMinusFloorM": -0.5456502388340319
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.650090196119514,
+          "maxToeMinusFloorM": -0.5478838129525911
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6524102832990621,
+          "maxToeMinusFloorM": -0.5501173870711469
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6570504576581584,
+          "maxToeMinusFloorM": -0.554584535308269
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6616906320172617,
+          "maxToeMinusFloorM": -0.559051683545384
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.666330806376358,
+          "maxToeMinusFloorM": -0.5635188317825026
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6756111550945505,
+          "maxToeMinusFloorM": -0.5669505443870442
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6848915038127501,
+          "maxToeMinusFloorM": -0.570081004989671
+        }
+      ]
+    },
+    {
+      "side": 2,
+      "length": 8.71022829339588,
+      "outward": [
+        0.9061198461132492,
+        -0.4230210686002547
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5456502388340319,
+          "maxToeMinusFloorM": -0.4305707838354138
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5361446877529197,
+          "maxToeMinusFloorM": -0.4210652327543052
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5266391366721024,
+          "maxToeMinusFloorM": -0.41155968167349144
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5076280345101765,
+          "maxToeMinusFloorM": -0.39254857951154776
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.48861693234823633,
+          "maxToeMinusFloorM": -0.37353747734962184
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.46960583018630686,
+          "maxToeMinusFloorM": -0.3545263751876817
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.4315836258624337,
+          "maxToeMinusFloorM": -0.31650417086380855
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.3935614215385712,
+          "maxToeMinusFloorM": -0.2784819665399567
+        }
+      ]
+    },
+    {
+      "side": 3,
+      "length": 9.417749555596293,
+      "outward": [
+        0.42510918764837285,
+        0.9051420764592377
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5081920411736718,
+          "maxToeMinusFloorM": -0.4305707838354138
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5060286233194944,
+          "maxToeMinusFloorM": -0.42840736598123996
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.5038652054650541,
+          "maxToeMinusFloorM": -0.4262439481268032
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.4995383697564222,
+          "maxToeMinusFloorM": -0.4219171124181713
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.4952115340478116,
+          "maxToeMinusFloorM": -0.41759027670954296
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.4908846983394781,
+          "maxToeMinusFloorM": -0.41326344100120593
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.4822310269222285,
+          "maxToeMinusFloorM": -0.40460976958397055
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.47357735550500024,
+          "maxToeMinusFloorM": -0.3959560981667387
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "length": 7.608935711040132,
+      "outward": [
+        -0.9057932808853536,
+        0.42371987480285467
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6193362823013544,
+          "maxToeMinusFloorM": -0.5081920411736718
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6288401787117692,
+          "maxToeMinusFloorM": -0.5176959375841079
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6383440751219496,
+          "maxToeMinusFloorM": -0.5271998339942812
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6574609118379655,
+          "maxToeMinusFloorM": -0.5462076268151606
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6768316749297867,
+          "maxToeMinusFloorM": -0.5652154196357628
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.696202438021885,
+          "maxToeMinusFloorM": -0.5842232124566351
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7349439642058329,
+          "maxToeMinusFloorM": -0.6222387980981168
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7736854903894681,
+          "maxToeMinusFloorM": -0.6602543837393142
+        }
+      ]
+    },
+    {
+      "side": 5,
+      "length": 13.25418548980877,
+      "outward": [
+        0.4278929620997551,
+        0.9038294158664552
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7663061464514627,
+          "maxToeMinusFloorM": -0.6193362823013544
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7640277657267305,
+          "maxToeMinusFloorM": -0.6171436343965411
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7617493850017141,
+          "maxToeMinusFloorM": -0.6149509864914577
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7571926235522142,
+          "maxToeMinusFloorM": -0.6105656906818453
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7526358621024727,
+          "maxToeMinusFloorM": -0.6061803948719771
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7480791006529657,
+          "maxToeMinusFloorM": -0.6017950990623646
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7389655777537101,
+          "maxToeMinusFloorM": -0.5930245074428697
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7298520548544545,
+          "maxToeMinusFloorM": -0.584253915823389
+        }
+      ]
+    },
+    {
+      "side": 6,
+      "length": 0.8676654411829108,
+      "outward": [
+        -0.8967852300705512,
+        0.4424661016702959
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7771097322562,
+          "maxToeMinusFloorM": -0.7663061464514627
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7867465638228524,
+          "maxToeMinusFloorM": -0.7759429780181293
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7963833953892205,
+          "maxToeMinusFloorM": -0.7855798095845046
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8156570585222553,
+          "maxToeMinusFloorM": -0.8048534727175181
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8345931095988774,
+          "maxToeMinusFloorM": -0.8241271358505529
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8518411003935213,
+          "maxToeMinusFloorM": -0.8434007989835735
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.886337081982802,
+          "maxToeMinusFloorM": -0.8804030004144892
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.9209990740475575,
+          "maxToeMinusFloorM": -0.9111443030474717
+        }
+      ]
+    },
+    {
+      "side": 7,
+      "length": 3.836749563504143,
+      "outward": [
+        0.43471368753172374,
+        0.9005687146867644
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8117844827459493,
+          "maxToeMinusFloorM": -0.7771097322562
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.815557562518137,
+          "maxToeMinusFloorM": -0.7747582737871639
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8193306422904953,
+          "maxToeMinusFloorM": -0.772406815318412
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8220618099020243,
+          "maxToeMinusFloorM": -0.7677038983806312
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8173588929642577,
+          "maxToeMinusFloorM": -0.7630009814428433
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8126559760261998,
+          "maxToeMinusFloorM": -0.7582980645047783
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8032501421506311,
+          "maxToeMinusFloorM": -0.7488922306292096
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7938443082750837,
+          "maxToeMinusFloorM": -0.739486396753648
+        }
+      ]
+    },
+    {
+      "side": 8,
+      "length": 8.40945967175036,
+      "outward": [
+        -0.898889787357222,
+        0.4381747941003548
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8117844827459493,
+          "maxToeMinusFloorM": -0.7539768340566511
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8194520031048356,
+          "maxToeMinusFloorM": -0.7616443544155445
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8271195234638782,
+          "maxToeMinusFloorM": -0.7693118747745729
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8424545641816295,
+          "maxToeMinusFloorM": -0.7846469154923241
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.857789604899537,
+          "maxToeMinusFloorM": -0.7999819562102388
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.8731246456172812,
+          "maxToeMinusFloorM": -0.8153169969279759
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.9037947270529614,
+          "maxToeMinusFloorM": -0.8459870783636632
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.9344648084886416,
+          "maxToeMinusFloorM": -0.876657159799322
+        }
+      ]
+    },
+    {
+      "side": 9,
+      "length": 16.324145856424998,
+      "outward": [
+        -0.42917552763877875,
+        -0.9032211060842056
+      ],
+      "toe": [
+        {
+          "d": 0,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7539768340566511,
+          "maxToeMinusFloorM": -0.7199994168523105
+        },
+        {
+          "d": 0.25,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7501568316013518,
+          "maxToeMinusFloorM": -0.7174902715177609
+        },
+        {
+          "d": 0.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7463368291459176,
+          "maxToeMinusFloorM": -0.7149811261830408
+        },
+        {
+          "d": 1,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7386968242351983,
+          "maxToeMinusFloorM": -0.709962835513771
+        },
+        {
+          "d": 1.5,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7310568193246212,
+          "maxToeMinusFloorM": -0.7049445448446647
+        },
+        {
+          "d": 2,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7234168144138735,
+          "maxToeMinusFloorM": -0.6999262541753666
+        },
+        {
+          "d": 3,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.7081368045924208,
+          "maxToeMinusFloorM": -0.6898896728368271
+        },
+        {
+          "d": 4,
+          "contacts": 33,
+          "minToeMinusFloorM": -0.6928567947711244,
+          "maxToeMinusFloorM": -0.6798530914984511
+        }
+      ]
+    }
+  ]
+}

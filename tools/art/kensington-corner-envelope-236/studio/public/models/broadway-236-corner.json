@@ -1,0 +1,126 @@
+{
+  "sha256": "464af9f68b2cdce5e14c3839acd0a287954d1281446f1767f3f3c9e3bc44eca3",
+  "byteLength": 3145964,
+  "groups": [
+    {
+      "name": "Ten original walls, illustrated joinery and true original cap",
+      "vertex": 15708,
+      "primitives": 13,
+      "position": "38590704db5f77200c31b0dbdc6ff955cd7d54e9c7d891f158ee815d8086f55f"
+    }
+  ],
+  "triangles": 5236,
+  "primitives": 13,
+  "materials": [
+    {
+      "name": "Original aged oatmeal mineral render and contact sandstone · pigment",
+      "width": 1536,
+      "height": 1188,
+      "raw": "37caf43ae03b789f781f54b275371ed76110c8f654a2953959ef2bd4e2c8d244",
+      "png": "9929ede131da00165ed068762473610268ed0683e255b6df779dcbbf484f5f4a"
+    },
+    {
+      "name": "Original aged oatmeal mineral render and contact sandstone · occlusion and roughness",
+      "width": 1536,
+      "height": 1188,
+      "raw": "7705921db3a5cd874d0a867488882480e212e6311040044d7f80fc385f5ed9b7",
+      "png": "ef344814d04d43f9560ea1d5cce8861360d5baa5db073406b79d617d865fa2de"
+    },
+    {
+      "name": "Original aged oatmeal mineral render and contact sandstone · true-scale tangent topography",
+      "width": 1536,
+      "height": 1188,
+      "raw": "971798d801a8f40d5b6885100907d59c108a14fa2a7d5d38a3f202c4815e8457",
+      "png": "004dfad9db2cbc537b892d42b8bf5c6fb478cea82457b7d489d5a870bee17b3b"
+    },
+    {
+      "name": "Original graphite cap weathering without roof modeling · pigment",
+      "width": 770,
+      "height": 498,
+      "raw": "d17e5d0e962849b43d88b761a95c240f50cfbe7ef4f85b465ef1265943e361a3",
+      "png": "3e2a24066e2fac3400b4ad956ff23bd6347679c1c403c50c3fddf7f87d341a4d"
+    },
+    {
+      "name": "Original graphite cap weathering without roof modeling · occlusion and roughness",
+      "width": 770,
+      "height": 498,
+      "raw": "69ab09a0e37dd1d793cbf0316ad50f7bc99e073e5fec9801a9cc6a966f53cb86",
+      "png": "5f65329e28af77ab144690ab8ed527ab65644841cd0a609e5e315eaf06391b5e"
+    },
+    {
+      "name": "Original graphite cap weathering without roof modeling · true-scale tangent topography",
+      "width": 770,
+      "height": 498,
+      "raw": "3dcff54ca33389a45467bef55be947d57b2d1b99cd8dc51aeef19d3238ee21a5",
+      "png": "6bc190b60bb8d0fed2a7de52a3a8b0a8fd2a4bb31952576ece42679e3f629f8d"
+    }
+  ],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "finish",
+  "schema": "pei-kensington-corner-detached-1",
+  "specimen": "q032122/236",
+  "buildingUseVerified": false,
+  "realLandmarkIdentity": false,
+  "approvedGameplay": false,
+  "worldAnchor": false,
+  "native": false,
+  "original": {
+    "same28TrianglesInControlWithoutFloor": true,
+    "signedWholeMeshPosition": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+    "originalRowPosition": "ffccb8c9bb06e4f0774a2f021fc2cbcc2c81ff7b46e415e756f03a7d1df78e43",
+    "originalRowSpan": [
+      15333,
+      15417
+    ],
+    "stockWalls": 10,
+    "stockCapTriangles": 8,
+    "originalVirtualPlanAreaM2": 229.93926706165075,
+    "roofY": 10.920366287231445,
+    "toeRangeM": 0.7314529418945312
+  },
+  "studioRoles": {
+    "visuallyProminentOldWallSides": [
+      5,
+      3
+    ],
+    "roadFacingSide": 8,
+    "adjacentOldCorner": 7,
+    "abstractRoadCornerIllustration": true,
+    "notAddressed": true
+  },
+  "authored": {
+    "wallUnderlayPreserved": true,
+    "unchangedFlatCapGeometry": true,
+    "deeperRecessM": 0.247,
+    "maxOutsideTrimM": 0.093,
+    "windows": 34,
+    "entries": 1,
+    "wholeSideCounts": [
+      2,
+      2,
+      2,
+      6,
+      3,
+      8,
+      0,
+      3,
+      5,
+      4
+    ],
+    "physicallyOpensInsideOwnOriginalWall": true,
+    "layout": {
+      "wall": [
+        1536,
+        1188
+      ],
+      "roof": [
+        770,
+        498
+      ],
+      "guard": 12
+    },
+    "backedOpaquePBR": true,
+    "photos": 0
+  }
+}

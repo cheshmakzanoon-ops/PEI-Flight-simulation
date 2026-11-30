@@ -1,0 +1,142 @@
+{
+  "receiptSHA256": "e4acb498c33dc50f09625014720c785f289380fa40dc9cab0053fe5d3524e3b5",
+  "source": "6176737f8a6414beab504dfe9d401812a2de9e1e9834aed431ff05dbe8182dca",
+  "build": "4b6a3e05d9ab5195815470fe1e161ea593448c58c6b1366fb8d83047e5dca5f1",
+  "models": {
+    "finish": "464af9f68b2cdce5e14c3839acd0a287954d1281446f1767f3f3c9e3bc44eca3",
+    "control": "407a7d5bec1d032c08ce0b17d886ec5d765501096c3e3ef43854ea157a8eaf34"
+  },
+  "lensPairs": {
+    "front": {
+      "control": {
+        "png": "2f4b3af925278807fe564c3b99ed93ec692d9c795fba0e0f79ab55ec87302494",
+        "decodedRGBA": "dd7c18666ea5c5581fb5ad7aca7dcff41d21799c508f07e11d9d190432a18892"
+      },
+      "finish": {
+        "png": "bb7159498ef0922ba793571308619b68dbc3f34e6b29f5320ffe04fb0eea27b1",
+        "decodedRGBA": "ea5fed8c64c613fda5bab23cfc9ff597d2d5ed2910e0830e075879cab581345a"
+      },
+      "rgbChanged": 192303,
+      "rgbMaxChannelDeltaAtLeast4": 191308,
+      "changedBoundingXYXYInclusive": [
+        282,
+        214,
+        1005,
+        542
+      ],
+      "samePV": true,
+      "pngMode": "RGBA",
+      "alphaAllOpaque": true,
+      "canvas": [
+        1200,
+        760
+      ],
+      "samples": 4
+    },
+    "street": {
+      "control": {
+        "png": "551ffa7d86604efdf496b0b8228d950ae7a283caddf3b080621a0df49c82d12d",
+        "decodedRGBA": "f04fb497504d57c4e5e65da55ff6992eca8ee8d2ee2a8ffaf97e428c48852acb"
+      },
+      "finish": {
+        "png": "ab6a6fef62b3a2c4d6bad9b9fcfbe5c319adaced191fe536bfdbdb5a6e5dcdb4",
+        "decodedRGBA": "6ee73a3db736fcd130096702d680121611c77fe21e9f234604cca278b780b8e6"
+      },
+      "rgbChanged": 180551,
+      "rgbMaxChannelDeltaAtLeast4": 179447,
+      "changedBoundingXYXYInclusive": [
+        273,
+        224,
+        983,
+        524
+      ],
+      "samePV": true,
+      "pngMode": "RGBA",
+      "alphaAllOpaque": true,
+      "canvas": [
+        1200,
+        760
+      ],
+      "samples": 4
+    },
+    "roof": {
+      "control": {
+        "png": "e59142ded128c50fdd6ab463a1fc780394925352a5206c8dce6a9863d2e12bf2",
+        "decodedRGBA": "a8715b73d16b1cd59ee603197af920388dd34c2e75ff6c92a86da4c0a8e28473"
+      },
+      "finish": {
+        "png": "1819e725902b028c48abb0a45e7bc995470c3bf658f0c775e49675fbb45cb0e5",
+        "decodedRGBA": "c4920c1cf7501cfb178322e49abf33e683331248a16d055589b40117a640bfb1"
+      },
+      "rgbChanged": 133411,
+      "rgbMaxChannelDeltaAtLeast4": 132319,
+      "changedBoundingXYXYInclusive": [
+        426,
+        139,
+        1082,
+        689
+      ],
+      "samePV": true,
+      "pngMode": "RGBA",
+      "alphaAllOpaque": true,
+      "canvas": [
+        1200,
+        760
+      ],
+      "samples": 4
+    },
+    "entry": {
+      "control": {
+        "png": "6f384cdedfc6c539fffc2bc235e9bcc293478a920eeea7b4b7fde126ef72ff7a",
+        "decodedRGBA": "15ca73842a535374575691b12f1ac6e2e0a3a3d902842952d1a8bdd6abfda933"
+      },
+      "finish": {
+        "png": "c6daf493a8961a16a3e8c4bfe976274250565c7e933979a9de37cb92769124da",
+        "decodedRGBA": "8b5761941f0a0fa4aabd1b2c4b28f267a58352a74c693df29a5f0485e1bced9d"
+      },
+      "rgbChanged": 532311,
+      "rgbMaxChannelDeltaAtLeast4": 532104,
+      "changedBoundingXYXYInclusive": [
+        13,
+        0,
+        1026,
+        661
+      ],
+      "samePV": true,
+      "pngMode": "RGBA",
+      "alphaAllOpaque": true,
+      "canvas": [
+        1200,
+        760
+      ],
+      "samples": 4
+    },
+    "detail": {
+      "control": {
+        "png": "1528365d2dcd452311e0f03601ac1e9986ca0f07ce34eaae5ff41242481a2cb8",
+        "decodedRGBA": "3281890db1930e04d628f3d68d60e733b209c7c8f979a914b7a3760eab0666f0"
+      },
+      "finish": {
+        "png": "2bcc0dcd227e760218b7a1aae3da504d42736c294a901a30017a78d1ec215ba9",
+        "decodedRGBA": "56c4bdf24019d20f39820e378ad23157a45aa40829a820f61548018ad3b046bd"
+      },
+      "rgbChanged": 653775,
+      "rgbMaxChannelDeltaAtLeast4": 650739,
+      "changedBoundingXYXYInclusive": [
+        0,
+        0,
+        1199,
+        578
+      ],
+      "samePV": true,
+      "pngMode": "RGBA",
+      "alphaAllOpaque": true,
+      "canvas": [
+        1200,
+        760
+      ],
+      "samples": 4
+    }
+  },
+  "scope": "Standalone finished artifact vs outline-only studio control under identical paired P/V and studio lighting; not V1 vs V2, native world renderer/individual fixtures or real site."
+}

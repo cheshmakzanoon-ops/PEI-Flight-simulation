@@ -1,0 +1,41 @@
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {EDGES} from './shell.ts';
+import {MeshKernel} from './mesh-kernel.ts';
+import {lenses,lensSpec} from './lenses.ts';
+const p=new URLSearchParams(location.search),mode=p.get('mode')??'finish',lens=p.get('lens')??'street';
+if(mode!=='finish'&&mode!=='control')throw Error('available detached modes are finish and control');
+const key=lenses[lens as keyof typeof lenses];if(!key)throw Error('unknown exact studio lens');
+const name=mode==='finish'?'broadway-236-corner':'broadway-236-control';
+const [sidecar,body]=await Promise.all([fetch('./models/'+name+'.json'),fetch('./models/'+name+'.glb')]);
+if(!sidecar.ok||!body.ok)throw Error('missing detached artifact');
+const receipt=await sidecar.json(),raw=await body.arrayBuffer();
+const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),p=>p.toString(16).padStart(2,'0')).join('');
+if(hash!==receipt.sha256||raw.byteLength!==receipt.byteLength||receipt.mode!==mode||receipt.specimen!=='q032122/236')throw Error('independent asset check failed');
+const e=(await new GLTFLoader().parseAsync(raw,'./models/')).scene;
+let tris=0,primitives=0;
+e.traverse(o=>{if(o instanceof T.Mesh){tris+=o.geometry.getAttribute('position').count/3;primitives++;o.castShadow=true;o.receiveShadow=true;}});
+if(tris!==receipt.triangles||primitives!==receipt.primitives)throw Error('detached received primitives do not match');
+const s=new T.Scene();s.background=new T.Color(0x758388);s.fog=new T.Fog(0x758388,91,155);s.add(e);
+const floor=-.64,base=new MeshKernel();
+for(const t of EDGES)base.quad(0,t.point(0,floor),t.point(t.length,floor),t.point(t.length,t.toeB),t.point(0,t.toeA));
+const pedestal=new T.Mesh(base.geometry(),new T.MeshStandardMaterial({color:0x514d40,roughness:.98}));
+pedestal.receiveShadow=true;pedestal.castShadow=true;s.add(pedestal);
+const g=new T.Mesh(new T.PlaneGeometry(155,155),new T.MeshStandardMaterial({color:0x555951,roughness:1}));
+g.rotation.x=-Math.PI/2;g.position.set(9,floor-.001,-3);g.receiveShadow=true;s.add(g);
+const sky=new T.HemisphereLight(0xe0edfa,0x544b3d,1.36);s.add(sky);
+const sun=new T.DirectionalLight(0xffe4be,2.22);
+sun.position.set(-15,33,26);sun.target.position.set(8,4,-2);sun.castShadow=true;s.add(sun,sun.target);
+sun.shadow.camera.left=-29;sun.shadow.camera.right=31;sun.shadow.camera.top=24;sun.shadow.camera.bottom=-23;
+sun.shadow.camera.near=.45;sun.shadow.camera.far=96;sun.shadow.mapSize.set(2048,2048);
+sun.shadow.bias=-.00014;sun.shadow.normalBias=.016;
+const r=new T.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
+r.setPixelRatio(1);r.setSize(lensSpec.width,lensSpec.height);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;
+r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;document.body.append(r.domElement);
+const cam=new T.PerspectiveCamera(lensSpec.fov,lensSpec.width/lensSpec.height,lensSpec.near,lensSpec.far);cam.position.set(...(key.eye as readonly [number,number,number]));
+cam.lookAt(new T.Vector3(...key.look));cam.updateMatrixWorld(true);r.render(s,cam);
+const gl=r.getContext(),bounds=new T.Box3().setFromObject(e);
+Object.assign(window,{envelopeStudyReady:{mode,lens,sha256:hash,tris,primitives,three:T.REVISION,samples:gl.getParameter(gl.SAMPLES),
+ rgba:[gl.RED_BITS,gl.GREEN_BITS,gl.BLUE_BITS,gl.ALPHA_BITS].map(x=>gl.getParameter(x)),width:r.domElement.width,height:r.domElement.height,
+ p:cam.projectionMatrix.toArray(),v:cam.matrixWorldInverse.toArray(),bounds:[bounds.min.toArray(),bounds.max.toArray()],
+ outlinesOnlyControl:mode==='control',detachedOnly:true,derivedVirtualBuilding:'q032122/236',realPropertyNotIdentified:true}});

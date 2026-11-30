@@ -1,0 +1,213 @@
+{
+  "scope": "Private CPU visible source selection from preserved old stereo positions, no semantic source identity/current property/visibility qualification",
+  "tile": "q032122",
+  "ordinal": 236,
+  "stockRange": [
+    15333,
+    15417
+  ],
+  "stockWallCount": 10,
+  "stockCapTriCount": 8,
+  "stockWholeNativeP": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+  "oldNatives": "c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832",
+  "roadNativeP": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423",
+  "feature": "89f6e144275aaed0559c2e9988b559198ef4631238925b757a374ebe55e73b35",
+  "oldTopoPlanAreaM2": 229.93926709890366,
+  "stockToeRangeM": 0.7314529418945312,
+  "nearestOldRoadTriangleM": 10.644394877109649,
+  "oldRoadTriConsideredNear": 12,
+  "nearestOtherOldAEBRows": [
+    {
+      "distanceM": 5.809255921401523,
+      "ordinal": 192
+    },
+    {
+      "distanceM": 9.224091087447924,
+      "ordinal": 332
+    },
+    {
+      "distanceM": 32.37973880112681,
+      "ordinal": 132
+    }
+  ],
+  "streetwardPrimary": 8,
+  "heroFaces": [
+    5,
+    3
+  ],
+  "visibleCornerReturn": 7,
+  "nearestNRNRawOrdinal": 3760,
+  "roadSides": [
+    {
+      "side": 0,
+      "span": [
+        15333,
+        15339
+      ],
+      "lengthM": 8.242448045354898,
+      "NRNMidpointDistanceM": 30.64918235261309,
+      "NRNOutwardCos": -0.9997540717144017
+    },
+    {
+      "side": 1,
+      "span": [
+        15339,
+        15345
+      ],
+      "lengthM": 10.29776281483168,
+      "NRNMidpointDistanceM": 35.88772408240994,
+      "NRNOutwardCos": 0.025934717136201848
+    },
+    {
+      "side": 2,
+      "span": [
+        15345,
+        15351
+      ],
+      "lengthM": 8.71013428407235,
+      "NRNMidpointDistanceM": 41.10560201913548,
+      "NRNOutwardCos": -0.9998680977928796
+    },
+    {
+      "side": 3,
+      "span": [
+        15351,
+        15357
+      ],
+      "lengthM": 9.413582800330927,
+      "NRNMidpointDistanceM": 36.47034854635805,
+      "NRNOutwardCos": -0.018545837160687365
+    },
+    {
+      "side": 4,
+      "span": [
+        15357,
+        15363
+      ],
+      "lengthM": 7.608798206450756,
+      "NRNMidpointDistanceM": 31.69964726486652,
+      "NRNOutwardCos": 0.9998553192992485
+    },
+    {
+      "side": 5,
+      "span": [
+        15363,
+        15369
+      ],
+      "lengthM": 13.249154514912199,
+      "NRNMidpointDistanceM": 25.011899459782377,
+      "NRNOutwardCos": -0.021622961356663785
+    },
+    {
+      "side": 6,
+      "span": [
+        15369,
+        15375
+      ],
+      "lengthM": 0.8676622488440296,
+      "NRNMidpointDistanceM": 18.372471309688954,
+      "NRNOutwardCos": 0.9992852739180653
+    },
+    {
+      "side": 7,
+      "span": [
+        15375,
+        15381
+      ],
+      "lengthM": 3.835602521473275,
+      "NRNMidpointDistanceM": 16.43908699029254,
+      "NRNOutwardCos": -0.029180551926424707
+    },
+    {
+      "side": 8,
+      "span": [
+        15381,
+        15387
+      ],
+      "lengthM": 8.409183806151566,
+      "NRNMidpointDistanceM": 14.383243486209912,
+      "NRNOutwardCos": 0.999454497278371
+    },
+    {
+      "side": 9,
+      "span": [
+        15387,
+        15393
+      ],
+      "lengthM": 16.317738028202093,
+      "NRNMidpointDistanceM": 22.40108735367105,
+      "NRNOutwardCos": 0.023042108081226028
+    }
+  ],
+  "pureNativeRolesEstablished": false,
+  "onlyAEBProjectedTrials": [
+    {
+      "cut": "190",
+      "actualDistanceM": 193.13629924414712,
+      "historicallyObservedWorldOnly": true,
+      "AEBOnlyCenter": 8024,
+      "AEBOnlyFiveWitness": 7833,
+      "AEBOnlySameTriangle": 6917,
+      "AEBOnlyFiveWitnessByClosedSide": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 2147,
+        "4": 153,
+        "5": 2758,
+        "6": 0,
+        "7": 751,
+        "8": 0,
+        "9": 0
+      },
+      "projectedBounds": [
+        582,
+        221,
+        717,
+        299
+      ],
+      "allExactTargetTrisOffOneHomogeneousSide": false,
+      "oldImagePNG": "a0f4df59caa31610bc53484fb8622040f663e60ae911c17733a7546ee2211e93"
+    },
+    {
+      "cut": "235",
+      "actualDistanceM": 237.33165282632058,
+      "historicallyObservedWorldOnly": true,
+      "AEBOnlyCenter": 13888,
+      "AEBOnlyFiveWitness": 13594,
+      "AEBOnlySameTriangle": 12413,
+      "AEBOnlyFiveWitnessByClosedSide": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 3449,
+        "4": 329,
+        "5": 4372,
+        "6": 0,
+        "7": 1199,
+        "8": 0,
+        "9": 0
+      },
+      "projectedBounds": [
+        569,
+        311,
+        746,
+        420
+      ],
+      "allExactTargetTrisOffOneHomogeneousSide": false,
+      "oldImagePNG": "606c9265a00596827bdc7d5905f5159447d947fc0e7f357c5249231feae99245"
+    },
+    {
+      "cut": "330",
+      "actualDistanceM": 334.24290941015045,
+      "historicallyObservedWorldOnly": true,
+      "AEBOnlyCenter": 0,
+      "AEBOnlyFiveWitness": 0,
+      "AEBOnlySameTriangle": 0,
+      "AEBOnlyFiveWitnessByClosedSide": {},
+      "projectedBounds": null,
+      "allExactTargetTrisOffOneHomogeneousSide": true,
+      "oldImagePNG": "0615462e4a13a34606965e565e9d0c488c7c141cddea589c663893bfe426385b"
+    }
+  ]
+}

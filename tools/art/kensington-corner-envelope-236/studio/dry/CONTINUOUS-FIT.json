@@ -1,0 +1,147 @@
+{
+  "scope": "Closed virtual floor support under known bounded threshold; no runtime mount, as-built threshold or engineering/survey claim",
+  "oldWholeAEBGpuP": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+  "nativeFloorCapture": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "stageStillDetached": true,
+  "noGroundOrDoorStationChange": true,
+  "overlap": [
+    {
+      "cut": "190",
+      "convention": "F64",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.43740244347017,
+        1.4625509872435198
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03855098724351991,
+        -0.013402443470170056
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10244901275648033,
+        0.1465975565298301
+      ],
+      "lowestExternalFaceBurialM": 0.01940244347017006
+    },
+    {
+      "cut": "190",
+      "convention": "F32",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.4373371113143023,
+        1.462491494633932
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03849149463393209,
+        -0.013337111314302375
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10250850536606815,
+        0.14666288868569777
+      ],
+      "lowestExternalFaceBurialM": 0.01933711131430238
+    },
+    {
+      "cut": "235",
+      "convention": "F64",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.43740244347017,
+        1.4625509872435198
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03855098724351991,
+        -0.013402443470170056
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10244901275648033,
+        0.1465975565298301
+      ],
+      "lowestExternalFaceBurialM": 0.01940244347017006
+    },
+    {
+      "cut": "235",
+      "convention": "F32",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.4373371113143023,
+        1.462491494633932
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03849149463393209,
+        -0.013337111314302375
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10250850536606815,
+        0.14666288868569777
+      ],
+      "lowestExternalFaceBurialM": 0.01933711131430238
+    },
+    {
+      "cut": "330",
+      "convention": "F64",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.43740244347017,
+        1.4625509872435198
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03855098724351991,
+        -0.013402443470170056
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10244901275648033,
+        0.1465975565298301
+      ],
+      "lowestExternalFaceBurialM": 0.01940244347017006
+    },
+    {
+      "cut": "330",
+      "convention": "F32",
+      "physicalFloorTriangles": [
+        12196
+      ],
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "wholeThresholdClipAreaM2": 0.1371719999999991,
+      "localFloorY": [
+        1.4373371113143023,
+        1.462491494633932
+      ],
+      "oldTopRangeMinusGroundM": [
+        -0.03849149463393209,
+        -0.013337111314302375
+      ],
+      "newTopEnvelopeClearanceM": [
+        0.10250850536606815,
+        0.14666288868569777
+      ],
+      "lowestExternalFaceBurialM": 0.01933711131430238
+    }
+  ]
+}
