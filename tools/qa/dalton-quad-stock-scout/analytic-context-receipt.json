@@ -1,0 +1,71 @@
+{
+  "scope": "Analytical projected centers from genuine camera with known decoded CPUs only. Not actual receiver, canopy, asset visibility, aperture authority, optical roles or reference imagery.",
+  "cuts": {
+    "334": {
+      "stockSHA256": "b2a36095b4d2cd6c6308cb755b0f736b078d6bdab7ce913832a285272b8237bf",
+      "projectedOnly": {
+        "centres": 1427,
+        "largest": 1427,
+        "box": [
+          393,
+          459,
+          614,
+          522
+        ]
+      },
+      "knownClearNotActual": {
+        "centres": 1414,
+        "largest": 1414,
+        "box": [
+          393,
+          459,
+          614,
+          522
+        ]
+      },
+      "knownClearOutsideHudBoundingBoxesNotActual": {
+        "centres": 1414,
+        "largest": 1414,
+        "box": [
+          393,
+          459,
+          614,
+          522
+        ]
+      }
+    },
+    "382": {
+      "stockSHA256": "e464edd179a48691801610d0cc80e8b95aa870476151fc34f25de49123d98992",
+      "projectedOnly": {
+        "centres": 4221,
+        "largest": 4221,
+        "box": [
+          317,
+          524,
+          636,
+          655
+        ]
+      },
+      "knownClearNotActual": {
+        "centres": 4221,
+        "largest": 4221,
+        "box": [
+          317,
+          524,
+          636,
+          655
+        ]
+      },
+      "knownClearOutsideHudBoundingBoxesNotActual": {
+        "centres": 3805,
+        "largest": 3805,
+        "box": [
+          375,
+          524,
+          636,
+          655
+        ]
+      }
+    }
+  }
+}

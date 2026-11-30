@@ -1,0 +1,69 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -395,6 +395,12 @@
+   terrain.meshElevation(daltonStart.x,daltonStart.z))&&
+   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
+  if(daltonSite)SITES.push(DALTON_CAMPUS_ROUTE);
++ const quadScout={"lon":-63.14422518624956,"lat":46.254435157614196,"id":"dalton-heritage-quad-scout","name":"Charlottetown \u00b7 Heritage Quad","region":"Queens County","heading":58.529817611619535,"height":54,"note":"Virtual sightseeing only."};
++ const quadAsked=originalSearch==='?departure=dalton-heritage-quad-scout&diagnostics';
++ if(quadAsked)SITES.push(quadScout);
++ let quadNeutral=true,quadBegins=0,quadTrusted=false;
++ let quadPrior:undefined|{time:number;d:number},quadEarly=false,quadRefusal:string|undefined;
++
+  const civicStart=civicAsked?projectSite(MONTAGUE_CIVIC_SITE.lon,MONTAGUE_CIVIC_SITE.lat):undefined;
+  const civicSite=!!civicStart&&!cover.montague&&montagueCivicSiteAdmitted({terrainAndCover:standardLandAtlasMatches(terrain,terrainSha,cover)&&
+   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded,
+@@ -944,6 +950,7 @@
+  };
+  const start=(i:number,trustedBegin=false)=>{
+   capeLightDispatchCamera(i,true);
++  if(quadAsked&&SITES[i]===quadScout){quadBegins++;quadTrusted=trustedBegin&&ui.mode==='dispatch'&&ui.selected===i&&activeSite===i&&f.time===0;}
+   if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
+     !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
+    i=SITES.findIndex(s=>s.id==='montague');ui.selected=i;
+@@ -1695,6 +1702,7 @@
+   };
+   time+=delta;
+   const u=input.poll(pause);
++  if(quadAsked&&SITES[activeSite]===quadScout&&ui.mode==='flight'&&(u.pitch!==0||u.roll!==0||u.yaw!==0||u.power!==0||u.brake))quadNeutral=false;
+   if(basinCoastLeaving)return;
+   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
+    eastWallPreview?.freshDispatch();
+@@ -2301,6 +2309,37 @@
+         if(view===0&&(playing||ui.mode==='paused')&&f.status==='flying')
+          endBridgeSun=world.beginBridgeSun(camera,!!endBorden||!!endWood||!!endRim||!!endLake||!!endCapeSky||!!endRiver||!!endPrince||!!endDunelands||!!endRidge||!!endPrinceField||!!endQuay||!!finishFields);
+         drawWorld();
++        if(quadAsked&&SITES[activeSite]===quadScout&&view===0){
++         const holder=window as unknown as {__quadSouthStock?:Record<number,unknown>;__quadSouthReady?:unknown;__quadSouthRefusal?:string};
++         const by=(world as unknown as {byId:Map<string,{lod:number;fine?:THREE.Mesh}>}).byId;
++         const list=renderer.renderLists.get(scene,0).opaque;
++         const patches=['16-15','16-16'].map(id=>{const p=by.get(id),m=p?.fine;
++          return {id,lod:p?.lod??0,status:m?.visible===true,subdiv:m?.userData.subdiv??null,queued:list.some(r=>r.object===m),
++           elements:m?.geometry.index?.count??null};});
++         const native={viewport:[gl.drawingBufferWidth,gl.drawingBufferHeight],samples:gl.getParameter(gl.SAMPLES),
++           css:[renderer.domElement.clientWidth,renderer.domElement.clientHeight],dpr:devicePixelRatio};
++         if(ui.mode==='dispatch')holder.__quadSouthReady={time:f.time,x:f.x,y:f.y,z:f.z,patches,native,
++          actualOldDrawCalls:renderer.info.render.calls,worldRoads:roads?.sourceGeometrySha256??null};
++         if(quadTrusted&&quadBegins===1&&quadNeutral&&playing&&!quadRefusal){
++          const root=projectSite(quadScout.lon,quadScout.lat),d=Math.hypot(f.x-root.x,f.z-root.z),prior=quadPrior;
++          if(f.time>(prior?.time??-1)){
++           if(!prior)quadEarly=f.time<=.17&&d<=9;
++           quadPrior={time:f.time,d};
++           const result=holder.__quadSouthStock??={};
++           for(const lo of [334,382]){
++            if(d<lo||result[lo])continue;
++            if(!quadEarly||!prior||prior.d>=lo||d>=lo+8){quadRefusal='missed earlier genuine stock paint';holder.__quadSouthRefusal=quadRefusal;break;}
++            const hull=Array.from(document.querySelectorAll('.bar,#telemetry,#inflight,#modal,footer,#touch,.location')).flatMap(e=>{
++             const s=getComputedStyle(e),b=e.getBoundingClientRect();
++             return s.display==='none'||s.visibility==='hidden'||b.width<=0||b.height<=0?[]:
++               [{id:e.id||e.className||e.tagName,rect:[b.left,b.top,b.right,b.bottom]}];});
++            result[lo]={d,time:f.time,prior,ground:world.groundHeight(f.x,f.z),x:f.x,y:f.y,z:f.z,sim:f.status,view,
++             native,terrainSha,coverSha:cover.sourceSha,patches,P:camera.projectionMatrix.toArray(),V:camera.matrixWorldInverse.toArray(),
++             draw:[renderer.info.render.calls,renderer.info.render.triangles],hud:hull,img:renderer.domElement.toDataURL('image/png')};
++           }
++          }
++         }
++        }
+        }finally{try{endBridgeSun?.();}finally{endWood?.();}}
+       }
+      }finally{eastWallGain.value=0;}
