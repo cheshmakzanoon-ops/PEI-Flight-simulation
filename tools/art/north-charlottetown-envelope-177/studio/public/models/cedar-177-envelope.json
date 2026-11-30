@@ -1,0 +1,162 @@
+{
+  "sha256": "a5df6b685434cec23e30100f6ecb00d79a9a3bda320c4da7d502e3e29abfa633",
+  "byteLength": 1716548,
+  "groups": [
+    {
+      "name": "Cedar returns, exact signed gable and original stepped toe",
+      "vertex": 3720,
+      "primitives": 11,
+      "position": "4083d5e3daeb51e54d5916885a11b201a7e7afba9438b24da516d612a9cac7ec"
+    },
+    {
+      "name": "Prior authored cedar face seated by one lateral mirror",
+      "vertex": 1236,
+      "primitives": 9,
+      "position": "7fca7b6b58b23f9686670622ad30b1d8042b4817d4d95915f64063e0e4f5b928"
+    }
+  ],
+  "triangles": 1652,
+  "primitives": 20,
+  "materials": [
+    {
+      "name": "Slate-blue sawn cedar and rubble plinth · pigment",
+      "width": 1771,
+      "height": 329,
+      "raw": "f75c7d26206c1a23da03cfe35ab2049952c53512b19d4e2f834f1412613bfa92",
+      "png": "e743885129f560f3af88abb35be206f88fcf9ebf2444e1b04de60fbe4287604a"
+    },
+    {
+      "name": "Slate-blue sawn cedar and rubble plinth · AO and roughness",
+      "width": 1771,
+      "height": 329,
+      "raw": "18ac13d400043a1955127fcdeae77b3836ce25d6f71ff8d0619b90c543544fbc",
+      "png": "74507b005a025940c10909dd26952f109b01f46e7a7620751e531e519f25907d"
+    },
+    {
+      "name": "Slate-blue sawn cedar and rubble plinth · tangent normal",
+      "width": 1771,
+      "height": 329,
+      "raw": "56b8c1ae5669b519ae60d0be09556b9f6bd7b8676492a9c3ccdd5f96605d325a",
+      "png": "f2bd6561b578fcb962ed9f24e65b7863bcd352b47eec0ec8546bbdf4e12e601a"
+    },
+    {
+      "name": "Muted worn graphite shingle roof · pigment",
+      "width": 560,
+      "height": 541,
+      "raw": "9dcec1ad5f4a11da1d280977de4120191fb53fdfe3482791e95f87701a034bf6",
+      "png": "7de8a47296c0f6f058ed28d5a67ce8bdf5fec6a84861902f4d5e5cfe62db9b51"
+    },
+    {
+      "name": "Muted worn graphite shingle roof · AO and roughness",
+      "width": 560,
+      "height": 541,
+      "raw": "7036768fa2b684a545adc373fa4a0a028471311a3fe8e15d9c9b27bf3d6148e4",
+      "png": "ec95184a5f4bbb227d3d131ce3b8d1b30e01305aa465b72c20b8a23d1e3ba622"
+    },
+    {
+      "name": "Muted worn graphite shingle roof · tangent normal",
+      "width": 560,
+      "height": 541,
+      "raw": "1d493b9086c5037b526986180542b75af716c47b952edd078d0d0041192c6497",
+      "png": "e0ff9d9b4abeb6111d489f1e1492130681301640b2b24b3e1462ae552e947a5c"
+    },
+    {
+      "name": "Slate-painted cedar shingles pigment",
+      "width": 960,
+      "height": 288,
+      "raw": "ae61f66b4ccb24ebcf7620bc73fbfed9af51d3c87552c36c88592bd04981095d",
+      "png": "299deff63c07877820c89303d87adb21deabf45920509736809ddbb3f56c84ce"
+    },
+    {
+      "name": "Slate-painted cedar shingles local AO & roughness",
+      "width": 960,
+      "height": 288,
+      "raw": "e6a4dfafc1257f4062141a2da1e19879bcf6fcfd2b1d4e3d9893e688b3f15aaa",
+      "png": "e8c0f9121b8629a36f3f025dc6d06bbcd44e4d4df0f6e7d11daa22edfcd06e7f"
+    },
+    {
+      "name": "Slate-painted cedar shingles meter normals",
+      "width": 960,
+      "height": 288,
+      "raw": "930310386b06b712768abf942a8043964f8f240c9e494deb91a9133f27b36161",
+      "png": "c5adc6e003eb12061bb2653934fe5e5e298029017fcfa266d0ae4a7ca2d2c644"
+    }
+  ],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "finish",
+  "schema": "pei-detached-gabled-envelope-three-1",
+  "specimen": 177,
+  "originalRange": [
+    10371,
+    10413
+  ],
+  "roof": {
+    "originalGable": true,
+    "originalSlopeTriangles": 4,
+    "originalGableInfillTriangles": 2,
+    "originalCapWindingReversedForExterior": true,
+    "exactLocalEaveY": 4.357661247253418,
+    "exactLocalRidgeY": 7.327661514282227,
+    "areaM2": 231.56826293319762
+  },
+  "plan": {
+    "lowerWalls": 4,
+    "areaM2": 212.49760665209033,
+    "toes": [
+      0.38260459899902344,
+      0,
+      -0.28220653533935547,
+      0.12354755401611328
+    ]
+  },
+  "custody": {
+    "signedSourceAllPosition": "e2d41b88f57c7bfb8cf676ac6a48e3bc0818cbe998ff18516b2cb856ede21eb4",
+    "selectedPosition": "0695fe9e512932d21b01c1c5a13d5720057645498a00245e9c9cebee4bee5d39",
+    "canonicalManifest": "6491e582f2b89061be9b4354c2bfac67406340ef4fdc4b05e3f66f70f45751a6",
+    "virtualOutlineOnly": true,
+    "measuredOpenings": false,
+    "realPropertyIdentity": false,
+    "portableWorldAnchor": false,
+    "survey": false
+  },
+  "additions": {
+    "retainedEarlierPanel": {
+      "positions": 1236,
+      "recesses": 5,
+      "honestPlacement": "one lateral reflection to seat the reversed inherited toe endpoints",
+      "reliefAndMapImagesPreserved": true
+    },
+    "illustrativeWindows": 7,
+    "illustrativeEntries": 1,
+    "recessM": 0.22,
+    "inheritedFrontMaxProjectionM": 0.115,
+    "newReturnMaxAllowedOutsetM": 0.081,
+    "allNewDetailSupports": 55,
+    "perSide": [
+      {
+        "side": 1,
+        "openingCount": 3
+      },
+      {
+        "side": 2,
+        "openingCount": 3
+      },
+      {
+        "side": 3,
+        "openingCount": 2
+      }
+    ],
+    "layout": {
+      "wall": [
+        1771,
+        329
+      ],
+      "roof": [
+        560,
+        541
+      ],
+      "padding": 16
+    }
+  }
+}

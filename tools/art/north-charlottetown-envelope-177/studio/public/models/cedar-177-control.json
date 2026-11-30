@@ -1,0 +1,54 @@
+{
+  "sha256": "93a48640cd023db04dc82f73009d82dfc867e08c2593ecb7841daabc8a3cae7c",
+  "byteLength": 5748,
+  "groups": [
+    {
+      "name": "Signed gabled geometry control",
+      "vertex": 48,
+      "primitives": 3,
+      "position": "49d72c290375b472e97bddb6dbc5d28961f211e66577ff54fa4ac1636eac37be"
+    }
+  ],
+  "triangles": 16,
+  "primitives": 3,
+  "materials": [],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "control",
+  "schema": "pei-detached-gabled-envelope-three-1",
+  "specimen": 177,
+  "originalRange": [
+    10371,
+    10413
+  ],
+  "roof": {
+    "originalGable": true,
+    "originalSlopeTriangles": 4,
+    "originalGableInfillTriangles": 2,
+    "originalCapWindingReversedForExterior": true,
+    "exactLocalEaveY": 4.357661247253418,
+    "exactLocalRidgeY": 7.327661514282227,
+    "areaM2": 231.56826293319762
+  },
+  "plan": {
+    "lowerWalls": 4,
+    "areaM2": 212.49760665209033,
+    "toes": [
+      0.38260459899902344,
+      0,
+      -0.28220653533935547,
+      0.12354755401611328
+    ]
+  },
+  "custody": {
+    "signedSourceAllPosition": "e2d41b88f57c7bfb8cf676ac6a48e3bc0818cbe998ff18516b2cb856ede21eb4",
+    "selectedPosition": "0695fe9e512932d21b01c1c5a13d5720057645498a00245e9c9cebee4bee5d39",
+    "canonicalManifest": "6491e582f2b89061be9b4354c2bfac67406340ef4fdc4b05e3f66f70f45751a6",
+    "virtualOutlineOnly": true,
+    "measuredOpenings": false,
+    "realPropertyIdentity": false,
+    "portableWorldAnchor": false,
+    "survey": false
+  },
+  "additions": null
+}

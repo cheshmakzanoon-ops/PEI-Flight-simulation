@@ -33,6 +33,7 @@ From the repository root, with its pinned Three.js dependencies installed:
 ```sh
 cd tools/art/north-charlottetown-envelope-17/studio
 python3 restore-model.py
+../../../../node_modules/.bin/vite build
 node --no-warnings --experimental-transform-types --test envelope.test.mjs
 ```
 

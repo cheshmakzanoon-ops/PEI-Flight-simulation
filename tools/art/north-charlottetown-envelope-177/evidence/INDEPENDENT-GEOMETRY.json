@@ -1,0 +1,109 @@
+{
+  "scope": "CPU exact detached /177 geometry/material/raw custody. Not actual ground, camera/player or site reconstruction.",
+  "finishSHA256": "a5df6b685434cec23e30100f6ecb00d79a9a3bda320c4da7d502e3e29abfa633",
+  "controlSHA256": "93a48640cd023db04dc82f73009d82dfc867e08c2593ecb7841daabc8a3cae7c",
+  "oldIllustratedFaceSHA256": "991582225bbcec66cfd89d67ae1461704bea1b37964b0323d302e055880ef43f",
+  "originalSourceSelectedP": "0695fe9e512932d21b01c1c5a13d5720057645498a00245e9c9cebee4bee5d39",
+  "ownerWholeLanesVerified": 7,
+  "finishTriangles": 1652,
+  "finishPrimitives": 20,
+  "controlTriangles": 16,
+  "controlUndirectedClosedEdges": 24,
+  "retainedIllustratedFrontTrianglesAndEveryPNUVColorWordUnderSingleMirror": 412,
+  "trueRoofTriangleCount": 4,
+  "trueGableInfillTriangleCount": 2,
+  "capAndInfillReverseWindingOnly": true,
+  "minRoofNormalUp": 0.9176451563835144,
+  "minFrontSideMeshNormalDot": 0.9999999703957592,
+  "minNonzeroTriangleAreaM2": 0.00030431084408909855,
+  "entryRecessM": -0.22000000738896608,
+  "entryOpeningBottomAboveOriginalToeM": [
+    0.2578825599446365,
+    0.2792802350079865
+  ],
+  "selfContainedEmbeddedOpaque": {
+    "Slate-blue sawn cedar and rubble plinth \u00b7 pigment": {
+      "wh": [
+        1771,
+        329
+      ],
+      "png": "e743885129f560f3af88abb35be206f88fcf9ebf2444e1b04de60fbe4287604a",
+      "rawRGB": "f75c7d26206c1a23da03cfe35ab2049952c53512b19d4e2f834f1412613bfa92"
+    },
+    "Slate-blue sawn cedar and rubble plinth \u00b7 AO and roughness": {
+      "wh": [
+        1771,
+        329
+      ],
+      "png": "74507b005a025940c10909dd26952f109b01f46e7a7620751e531e519f25907d",
+      "rawRGB": "18ac13d400043a1955127fcdeae77b3836ce25d6f71ff8d0619b90c543544fbc"
+    },
+    "Slate-blue sawn cedar and rubble plinth \u00b7 tangent normal": {
+      "wh": [
+        1771,
+        329
+      ],
+      "png": "f2bd6561b578fcb962ed9f24e65b7863bcd352b47eec0ec8546bbdf4e12e601a",
+      "rawRGB": "56b8c1ae5669b519ae60d0be09556b9f6bd7b8676492a9c3ccdd5f96605d325a"
+    },
+    "Muted worn graphite shingle roof \u00b7 pigment": {
+      "wh": [
+        560,
+        541
+      ],
+      "png": "7de8a47296c0f6f058ed28d5a67ce8bdf5fec6a84861902f4d5e5cfe62db9b51",
+      "rawRGB": "9dcec1ad5f4a11da1d280977de4120191fb53fdfe3482791e95f87701a034bf6"
+    },
+    "Muted worn graphite shingle roof \u00b7 AO and roughness": {
+      "wh": [
+        560,
+        541
+      ],
+      "png": "ec95184a5f4bbb227d3d131ce3b8d1b30e01305aa465b72c20b8a23d1e3ba622",
+      "rawRGB": "7036768fa2b684a545adc373fa4a0a028471311a3fe8e15d9c9b27bf3d6148e4"
+    },
+    "Muted worn graphite shingle roof \u00b7 tangent normal": {
+      "wh": [
+        560,
+        541
+      ],
+      "png": "e0ff9d9b4abeb6111d489f1e1492130681301640b2b24b3e1462ae552e947a5c",
+      "rawRGB": "1d493b9086c5037b526986180542b75af716c47b952edd078d0d0041192c6497"
+    },
+    "Slate-painted cedar shingles pigment": {
+      "wh": [
+        960,
+        288
+      ],
+      "png": "299deff63c07877820c89303d87adb21deabf45920509736809ddbb3f56c84ce",
+      "rawRGB": "ae61f66b4ccb24ebcf7620bc73fbfed9af51d3c87552c36c88592bd04981095d"
+    },
+    "Slate-painted cedar shingles local AO & roughness": {
+      "wh": [
+        960,
+        288
+      ],
+      "png": "e8c0f9121b8629a36f3f025dc6d06bbcd44e4d4df0f6e7d11daa22edfcd06e7f",
+      "rawRGB": "e6a4dfafc1257f4062141a2da1e19879bcf6fcfd2b1d4e3d9893e688b3f15aaa"
+    },
+    "Slate-painted cedar shingles meter normals": {
+      "wh": [
+        960,
+        288
+      ],
+      "png": "c5adc6e003eb12061bb2653934fe5e5e298029017fcfa266d0ae4a7ca2d2c644",
+      "rawRGB": "930310386b06b712768abf942a8043964f8f240c9e494deb91a9133f27b36161"
+    }
+  },
+  "wallCourseNominalTexelsAt39PerM": 6.279,
+  "roofShingleNominalTexelsAt34PerM": [
+    10.608,
+    5.542
+  ],
+  "faceOnCedarCourseOnePixelRangeMInThisStudioProjectionOnly": 177.67962149620683,
+  "remarks": [
+    "The control lower walls have the same planar boundary but alternate internal triangulation. The entire finished mesh is not claimed to be a surveyed or watertight solid.",
+    "The tiny synthetic plinth supports the toe; it does not add a real stair or a walking approach. The entry is elevation-staged and has no measured access.",
+    "The embedded painted panes are opaque. Authored bands may alias or vanish at a real, untested flight scale; atlas border is not an arbitrary-distance filtering guarantee."
+  ]
+}

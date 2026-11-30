@@ -1,0 +1,76 @@
+{
+  "authority": "Exact independently decoded native canvas PNGs; not a live scene or geometry-lane ownership result.",
+  "receiptSHA256": "44b47eb797ca2f4ce1fc70258b6e889e9fedaf2afdef9508a383a4d311d144e6",
+  "pairedFixedMatrices": true,
+  "opaqueNativePNG": true,
+  "frames": {
+    "front": {
+      "changedPixelsWholeStudioIncludingShadows": 170855,
+      "bounds": [
+        290,
+        222,
+        941,
+        559
+      ],
+      "decodedRGBAHashes": {
+        "control": "e453c54f25ace2d16efb3f9e6df88c730193bfc443677dad7dfa2f842e24401a",
+        "finish": "39a99d45fab508aca116f7ab7affc59c35daa9e06d321444e00d05c0cf61f70e"
+      },
+      "sourcePNGMode": [
+        "RGBA",
+        "RGBA"
+      ]
+    },
+    "wing": {
+      "changedPixelsWholeStudioIncludingShadows": 220226,
+      "bounds": [
+        253,
+        203,
+        1168,
+        630
+      ],
+      "decodedRGBAHashes": {
+        "control": "ac80750e1c94f2348bd720eb2d75a61503265e921f5532f931d8456cacf5c4fc",
+        "finish": "08735e70ca5606089f1dcc1c868ec74d45572c76983c7ecda11b20b8c00bf9d3"
+      },
+      "sourcePNGMode": [
+        "RGBA",
+        "RGBA"
+      ]
+    },
+    "roof": {
+      "changedPixelsWholeStudioIncludingShadows": 174637,
+      "bounds": [
+        295,
+        189,
+        897,
+        733
+      ],
+      "decodedRGBAHashes": {
+        "control": "4c366df9ce8fa8129bf259dd3a4d253af63910f7fc19a988331ac18bb5b10930",
+        "finish": "83aa9c9decf1df9a9e02d5ad19d56c7fb2ccad3ffb314ea74bfa80d2873fe2ed"
+      },
+      "sourcePNGMode": [
+        "RGBA",
+        "RGBA"
+      ]
+    },
+    "detail": {
+      "changedPixelsWholeStudioIncludingShadows": 721010,
+      "bounds": [
+        0,
+        0,
+        1199,
+        600
+      ],
+      "decodedRGBAHashes": {
+        "control": "fb936ac8d6ab05e08cc96d0d685729b2de2df904972326c374cb90c58ccc04d7",
+        "finish": "d167ea9fc83a55eb3c43546618130277950ff1c893e5a5b6a4735910481a161f"
+      },
+      "sourcePNGMode": [
+        "RGBA",
+        "RGBA"
+      ]
+    }
+  }
+}
