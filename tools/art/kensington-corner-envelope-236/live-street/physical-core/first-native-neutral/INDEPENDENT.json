@@ -1,0 +1,428 @@
+{
+  "receiptSHA256": "8fc0b05f68cc510b382bb3ce53cb1e8dd0401c10984a512b0a84e91e254ce2ec",
+  "scope": "Read-only analysis of consumed HOLD; no new native, causal overlap not decomposable within this run.",
+  "paused": {
+    "ready": true,
+    "loading": false,
+    "mode": "paused",
+    "view": 3,
+    "d": 242.43152288819724,
+    "time": 4.755555555555541,
+    "route": "kensington-broadway-low",
+    "error": null,
+    "finished": false
+  },
+  "resultSamePose": true,
+  "exactRGBArestored": true,
+  "rgba_sha256": [
+    "393e6a2ed8677e901fd7e9f34df5f41817d14560dbd92691624a3ad8eaec070a",
+    "6e2c018c1df881a0d7d728d69229b6d1904d0c630cded59ec9da8a13b4b3d484",
+    "393e6a2ed8677e901fd7e9f34df5f41817d14560dbd92691624a3ad8eaec070a"
+  ],
+  "changedAlpha": 0,
+  "groundOnly": {
+    "projected": 72649,
+    "changed": 2986,
+    "bounds": [
+      179,
+      317,
+      670,
+      619
+    ],
+    "bins": {
+      "1": 2979,
+      "2": 4,
+      "3": 3
+    },
+    "twoPlus": 7,
+    "threePlus": 3,
+    "max": 3,
+    "examples": [
+      [
+        495,
+        424,
+        3
+      ],
+      [
+        495,
+        428,
+        3
+      ],
+      [
+        493,
+        436,
+        3
+      ]
+    ]
+  },
+  "roadOnly": {
+    "projected": 15256,
+    "changed": 2606,
+    "bounds": [
+      355,
+      281,
+      517,
+      759
+    ],
+    "bins": {
+      "1": 2590,
+      "4": 2,
+      "5": 3,
+      "6": 1,
+      "8": 1,
+      "3": 5,
+      "2": 4
+    },
+    "twoPlus": 16,
+    "threePlus": 12,
+    "max": 8,
+    "examples": [
+      [
+        517,
+        288,
+        4
+      ],
+      [
+        481,
+        289,
+        5
+      ],
+      [
+        480,
+        294,
+        6
+      ],
+      [
+        479,
+        296,
+        8
+      ],
+      [
+        514,
+        306,
+        5
+      ],
+      [
+        474,
+        314,
+        3
+      ],
+      [
+        472,
+        321,
+        3
+      ],
+      [
+        402,
+        575,
+        5
+      ],
+      [
+        398,
+        590,
+        4
+      ],
+      [
+        390,
+        623,
+        3
+      ],
+      [
+        451,
+        658,
+        3
+      ],
+      [
+        445,
+        692,
+        3
+      ]
+    ]
+  },
+  "overlap": {
+    "projected": 13018,
+    "changed": 2084,
+    "bounds": [
+      406,
+      332,
+      507,
+      590
+    ],
+    "bins": {
+      "1": 2052,
+      "3": 5,
+      "2": 4,
+      "6": 4,
+      "7": 7,
+      "5": 5,
+      "4": 7
+    },
+    "twoPlus": 32,
+    "threePlus": 28,
+    "max": 7,
+    "examples": [
+      [
+        468,
+        334,
+        3
+      ],
+      [
+        462,
+        357,
+        3
+      ],
+      [
+        503,
+        364,
+        6
+      ],
+      [
+        458,
+        370,
+        7
+      ],
+      [
+        457,
+        375,
+        6
+      ],
+      [
+        453,
+        388,
+        7
+      ],
+      [
+        452,
+        393,
+        7
+      ],
+      [
+        497,
+        401,
+        5
+      ],
+      [
+        496,
+        404,
+        4
+      ],
+      [
+        448,
+        406,
+        7
+      ],
+      [
+        495,
+        410,
+        4
+      ],
+      [
+        447,
+        411,
+        5
+      ]
+    ]
+  },
+  "exterior": {
+    "projected": 811077,
+    "changed": 0,
+    "bounds": null,
+    "bins": {},
+    "twoPlus": 0,
+    "threePlus": 0,
+    "max": 0,
+    "examples": []
+  },
+  "whole": {
+    "projected": 912000,
+    "changed": 7676,
+    "bounds": [
+      179,
+      281,
+      670,
+      759
+    ],
+    "bins": {
+      "1": 7621,
+      "4": 9,
+      "5": 8,
+      "6": 5,
+      "8": 1,
+      "3": 13,
+      "2": 12,
+      "7": 7
+    },
+    "twoPlus": 55,
+    "threePlus": 43,
+    "max": 8,
+    "examples": [
+      [
+        517,
+        288,
+        4
+      ],
+      [
+        481,
+        289,
+        5
+      ],
+      [
+        480,
+        294,
+        6
+      ],
+      [
+        479,
+        296,
+        8
+      ],
+      [
+        514,
+        306,
+        5
+      ],
+      [
+        474,
+        314,
+        3
+      ],
+      [
+        472,
+        321,
+        3
+      ],
+      [
+        468,
+        334,
+        3
+      ],
+      [
+        462,
+        357,
+        3
+      ],
+      [
+        503,
+        364,
+        6
+      ],
+      [
+        458,
+        370,
+        7
+      ],
+      [
+        457,
+        375,
+        6
+      ]
+    ]
+  },
+  "actualOwnerNativeBindings": [
+    [],
+    [],
+    []
+  ],
+  "orderedNumericPeerTraceExact": true,
+  "primitiveExpected": {
+    "stockRemoved": [
+      [
+        [
+          1,
+          4,
+          75264,
+          5123,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          9258
+        ],
+        1
+      ]
+    ],
+    "neutralAdded": [
+      [
+        [
+          1,
+          4,
+          75552,
+          5123,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          4,
+          9234,
+          5123,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          5961
+        ],
+        1
+      ]
+    ],
+    "restoreOrderedExact": true
+  },
+  "failedRequests": [
+    {
+      "url": "/world/detail/index.json",
+      "why": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "why": "net::ERR_ABORTED"
+    }
+  ],
+  "someOriginalOptionalSuccessfulTransfers": [
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=488825-510735",
+      "finished": true
+    },
+    {
+      "url": "/world/detail/index.json",
+      "range": null,
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=167845-177220",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=198835-229963",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=33000-58794",
+      "finished": true
+    }
+  ],
+  "durableDetailedTransportTimingPresent": false,
+  "numericTraceIncludesInstancedDrawCounts": true,
+  "source": "83da5ae3ff89a244f98ac4307e784dcef11348ec1f33eec5587b4edb1979106e",
+  "build": "cd8be79b2e6c13ebc87baa1ee31bb0713d00ef3d84e4f74a3007571a1c4f625b"
+}
