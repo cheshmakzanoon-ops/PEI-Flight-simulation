@@ -97,6 +97,22 @@ export class Roads {
     base.customProgramCacheKey()!=='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1')return;
    return {mesh:m,base:base as THREE.Material};
   }
+  /** Borrow the ordinary receiver without requesting another road pack. */
+  ordinaryOlearyDryPavement(){
+   const id='-16,-5',tile=this.tiles.get(id),owner=this.visible.get(id);
+   const base=tile&&this.tileMaterial(tile);
+   if(!owner||!tile||!base||this.seat||this.nearPatches||this.bridgePreviewActive||
+      this.sourceGeometrySha256!=='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'||
+      !this.crossingsEnabled||this.crossingMats.has(id)||owner.material!==base||
+      base.customProgramCacheKey()!=='pei-road-surface-v3-pavement|mapped-aggregate-b1')return;
+   const geom=owner.geometry;
+   const current=()=>this.visible.get(id)===owner&&owner.parent===this.root&&owner.visible&&this.root.visible&&
+    owner.material===base&&owner.geometry===geom&&this.crossingsEnabled&&!this.crossingMats.has(id)&&
+    this.tiles.get(id)===tile&&owner.position.x===tile.x&&owner.position.y===0&&owner.position.z===tile.z&&
+    geom.index===null&&!geom.getAttribute('crossingSlot')&&geom.getAttribute('position')?.count===5532;
+   if(!current())return;
+   return {mesh:owner as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,current};
+  }
   get pavementStatus(){return this.pavement.state;}
   bordenStockRoads(){
    if(this.seat)return;

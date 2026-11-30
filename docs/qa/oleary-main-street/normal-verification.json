@@ -1,0 +1,86 @@
+{
+  "scope": "Optional RGB-only weathering on an original short segment of O’Leary Main Street, normal bare route and trusted Begin; no terrain or collision change.",
+  "status": "passed",
+  "matchedOpticalNativeSha256": "96a13d838011d8125255bd58d9644e7e9187586e0cec12d5173800cf709260a3",
+  "matchedIndependentSha256": "1641546437c42b07fa616ecb37a8074724b8f02cc7b1b57af03574994f197c7d",
+  "normalFlightNativeSha256": "6e4404a44ef60f6795f5d71631898fb7b8290972e78a750f0804c66d8753fd3a",
+  "sourceTested": "5f35cca4c8753063047ad8e2b53b1d81d111edab650a2d11ca753bbfe2c83f76",
+  "appTested": "d581dfc1cc95459a3de1d7f17edcd86205ceea3dfd6243a627d0e6e6b6afbba0",
+  "olderPublicAssetsUnchanged": "c7b5150bdc4c8ee4f98931f11302f5a4f81b300e204b7e75236b0a7a07989f8f",
+  "cases": {
+    "ready": {
+      "viewport": [
+        1200,
+        760
+      ],
+      "physicalDriverTraceSha256": "a1224d9313da57b1a9ca734bc9dc27402716b77551608dc3206ca54a63c0a1b1",
+      "normalDispatchOriginalRows": 22,
+      "normalFlightNativeRows": 238,
+      "witnesses": {
+        "early": {
+          "frame": 247,
+          "alongM": -3.9801457868375736
+        },
+        "late": {
+          "frame": 289,
+          "alongM": 203.9797635065371
+        }
+      },
+      "afterCameraSwitch": [
+        {
+          "to": "Cockpit V",
+          "exactOriginalRows": 9
+        },
+        {
+          "to": "Wide chase V",
+          "exactOriginalRows": 7
+        },
+        {
+          "to": "Chase V",
+          "exactOriginalRows": 9
+        }
+      ]
+    },
+    "late": {
+      "viewport": [
+        1200,
+        760
+      ],
+      "physicalDriverTraceSha256": "7a31c30c8cbfa701e3c04f8f0680be0372e04b0222e91fa91b6ba163d67a130c",
+      "normalDispatchOriginalRows": 17,
+      "normalFlightNativeRows": 237,
+      "witnesses": {
+        "early": {
+          "frame": 248,
+          "alongM": 0.5701186687067008
+        },
+        "late": {
+          "frame": 289,
+          "alongM": 202.99190990264623
+        }
+      },
+      "afterCameraSwitch": [],
+      "lateModuleAtNativeFrame": 64
+    },
+    "wide-original": {
+      "viewport": [
+        1280,
+        720
+      ],
+      "physicalDriverTraceSha256": "0ed2797ab77da8101ec87331ae16d664f19931ea690802b02cdf33f2a6da312b",
+      "normalDispatchOriginalRows": 17,
+      "normalFlightNativeRows": 237,
+      "witnesses": {
+        "early": {
+          "frame": 233,
+          "alongM": -0.001483300219047581
+        },
+        "late": {
+          "frame": 273,
+          "alongM": 201.91899204533706
+        }
+      },
+      "afterCameraSwitch": []
+    }
+  }
+}

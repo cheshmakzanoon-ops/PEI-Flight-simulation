@@ -83,7 +83,7 @@ export class UI {
   $('ui').innerHTML=`<header class="bar"><div class="brand"><span class="brandmark">${logo}</span><div><strong>PEI FLIGHT SIM</strong><small>ATLANTIC FLIGHT ATLAS</small></div></div><div class="topnav"><button id="nav-map" title="Flight atlas (M)">Atlas <kbd>M</kbd></button><button id="nav-help" title="Controls (H)">Controls <kbd>H</kbd></button><button id="nav-sound" aria-label="Enable engine sound">Sound off</button><button id="nav-pause" hidden>Pause</button></div></header>
   <div class="scrim" id="scrim"></div>
   <section id="dispatch" class="dispatch panel" aria-labelledby="dispatch-title"><span class="eyebrow"><i></i> CANADA &nbsp; / &nbsp; ATLANTIC</span><h1 id="dispatch-title">Prince Edward<br><em>Island</em></h1><p class="standfirst">Free flight across the province, from red sandstone shores to patchwork farmland.</p>
-  <div class="rule"></div><label class="eyebrow" for="site">DEPARTURE POINT</label><select id="site">${opts}</select><p id="site-note" class="sitenote"></p><p id="oleary-survey" class="sitenote" role="status" hidden></p><p id="oleary-station" class="sitenote" role="status" hidden></p><p id="dalvay-water" class="sitenote" role="status" hidden></p><p id="cavendish-freshwater" class="sitenote" role="status" hidden></p><p id="prince-low-field" class="sitenote" role="status" hidden></p><p id="knight-exterior" class="sitenote" role="status" hidden></p><p id="rustico-neighbour-roof" class="sitenote" role="status" hidden></p><p id="dispatch-woodland" class="sitenote" role="status" hidden></p><p id="local-scenery" class="sitenote" role="status" hidden></p>
+  <div class="rule"></div><label class="eyebrow" for="site">DEPARTURE POINT</label><select id="site">${opts}</select><p id="site-note" class="sitenote"></p><p id="oleary-survey" class="sitenote" role="status" hidden></p><p id="oleary-station" class="sitenote" role="status" hidden></p><p id="oleary-pavement" class="sitenote" role="status" hidden></p><p id="dalvay-water" class="sitenote" role="status" hidden></p><p id="cavendish-freshwater" class="sitenote" role="status" hidden></p><p id="prince-low-field" class="sitenote" role="status" hidden></p><p id="knight-exterior" class="sitenote" role="status" hidden></p><p id="rustico-neighbour-roof" class="sitenote" role="status" hidden></p><p id="dispatch-woodland" class="sitenote" role="status" hidden></p><p id="local-scenery" class="sitenote" role="status" hidden></p>
   <div class="scenery-option"><div><span class="eyebrow">SCENERY</span><p id="scenery-note">${sceneryNote}</p></div>
   <button type="button" id="switch-scenery" class="scenery-switch" aria-describedby="scenery-note" title="Reload the atlas without changing the selected departure">${detail?'Use standard':'Use detailed preview'}</button></div>
   <section class="regional-detail" id="landmark-preview" aria-labelledby="landmark-preview-title" hidden>
@@ -322,6 +322,16 @@ export class UI {
    'Checking the surveyed railway-side building. You can begin now with the original building.':'';
  }
  private olearyStationState='';
+ private pavementNote='';
+ isOlearyPavementReady(){return this.mode==='dispatch'&&this.pavementNote==='ready';}
+ setOlearyPavement(state:'inactive'|'checking'|'ready'|'stock'){
+  if(this.pavementNote===state)return;
+  this.pavementNote=state;
+  const note=$('oleary-pavement');note.hidden=state==='inactive';
+  note.textContent=state==='ready'?'O’Leary pavement detail ready.':
+   state==='checking'?'Preparing O’Leary pavement detail. You can begin with the original road.':
+   state==='stock'?'This flight will use the original O’Leary road.':'';
+ }
  setOlearyStation(state:'inactive'|'checking'|'ready'|'stock'){
   if(this.olearyStationState===state)return;this.olearyStationState=state;
   const note=$('oleary-station');note.hidden=state==='inactive';

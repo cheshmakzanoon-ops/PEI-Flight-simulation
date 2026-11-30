@@ -115,6 +115,12 @@ adds restrained weathering to the same building’s flat roof if it is ready whe
 you begin. An early departure does not wait for that finish. No other buildings,
 street surfaces, or terrain are changed.
 
+On **O’Leary · railway station pass**, Chase at **1200×760** (DPR 1) can
+use [authored Main Street asphalt weathering](docs/qa/oleary-main-street/)
+on a short part of the existing paved ribbon. It does not widen the road,
+add markings or alter the nearby buildings. If the detail is not ready,
+Begin Flight uses the original road immediately.
+
 ### Essential controls
 
 | Action | Keyboard | Gamepad |
