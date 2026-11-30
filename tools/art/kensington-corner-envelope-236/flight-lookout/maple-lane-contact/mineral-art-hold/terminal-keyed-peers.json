@@ -1,0 +1,88 @@
+{
+  "receipt": "3411e991302a8e3488c616215b7c50030371635077e54ecb96bb262a4a4f9092",
+  "preEffect": {
+    "contract": "Actual postdraw default keyed states/slots equality, not quiet source assertions",
+    "oldQueue": 59,
+    "originalFloor": 35,
+    "originalRoad": 49,
+    "overlayIndices": {
+      "zero": 58
+    },
+    "oldCountByShape": {
+      "0": 19,
+      "1": 38,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "terminal": {
+    "contract": "Actual postdraw default keyed states/slots equality, not quiet source assertions",
+    "oldQueue": 59,
+    "originalFloor": 35,
+    "originalRoad": 49,
+    "overlayIndices": {
+      "finished": 58,
+      "zero": 58,
+      "raised": 58,
+      "repeat": 58
+    },
+    "oldCountByShape": {
+      "0": 19,
+      "1": 38,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "raw": {
+    "original": "3c60bfa4b98b72686b655ff4d8ef173c92dbcd4e99c6059248144d5e21280d33",
+    "zero": "3c60bfa4b98b72686b655ff4d8ef173c92dbcd4e99c6059248144d5e21280d33",
+    "raised": "038b68d095be306295902dc44d475d68c4ec51cc39bc4e8f3013db46e9ac44cd",
+    "finished": "8f345ee2d1c8265caaecb49b9b76dfbff25b41aae399b58e6bd8416ee35390e3",
+    "repeat": "8f345ee2d1c8265caaecb49b9b76dfbff25b41aae399b58e6bd8416ee35390e3",
+    "restore": "3c60bfa4b98b72686b655ff4d8ef173c92dbcd4e99c6059248144d5e21280d33"
+  },
+  "actualLinkedV": "ff9b829dc32beed35b0185da0ab8cfd61189e17f96a1576634c19258ab0762b2",
+  "actualLinkedF": "67d72a7ca3f166f6c366875f731667b6e964692a233e674559b213193fb42792",
+  "colorStatisticsOnly": {
+    "allStrongPigment": {
+      "pixels": 10849,
+      "medianPigmentDelta": [
+        20.0,
+        20.0,
+        29.0
+      ],
+      "medianPrior": [
+        80.0,
+        79.0,
+        64.0
+      ],
+      "medianFinish": [
+        103.0,
+        101.0,
+        96.0
+      ],
+      "oldRedMinusBlue": 16.0,
+      "newRedMinusBlue": 7.0
+    },
+    "mainVisibleStrongPigment": {
+      "pixels": 8180,
+      "medianPigmentDelta": [
+        24.0,
+        24.0,
+        33.0
+      ],
+      "medianPrior": [
+        78.0,
+        77.0,
+        63.0
+      ],
+      "medianFinish": [
+        103.0,
+        102.0,
+        96.0
+      ],
+      "oldRedMinusBlue": 16.0,
+      "newRedMinusBlue": 6.0
+    }
+  }
+}
