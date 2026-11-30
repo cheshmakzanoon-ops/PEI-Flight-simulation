@@ -1,0 +1,99 @@
+{
+  "projectionSourceOnly": false,
+  "inputReceiptSHA256": "2584e032a95ec7a93a9b95ad5ca31889c666689f9b3eb66f99371a75da974742",
+  "independentNoPadShapeSourceSHA256": "86975755966e5a4ec78246b31cfe11daae77c23ed17cd27a8329227fe4bd7159",
+  "scope": "Projection support for a material-only signed road and two verge strips. Ignores distance/roughness/grain fades as conservative outside bounds; never claims pure native ownership.",
+  "oldFaceAuthority": {
+    "road": [
+      [
+        640,
+        641,
+        642,
+        643,
+        644,
+        645
+      ]
+    ],
+    "ground": [
+      [
+        11973,
+        12196,
+        12197
+      ],
+      [
+        11973,
+        12196,
+        12197
+      ]
+    ]
+  },
+  "closedSamples": {
+    "road": 11854,
+    "ground": 2905,
+    "groundPositive": 1464,
+    "groundNegative": 1441,
+    "projectionOverlap": 394,
+    "all": 14365,
+    "roadBox": [
+      409,
+      315,
+      512,
+      548
+    ],
+    "vergeBox": [
+      409,
+      330,
+      515,
+      522
+    ]
+  },
+  "numeric": {
+    "road": {
+      "changes": 11086,
+      "strong3": 9505,
+      "maxRGBDelta": 10,
+      "deltaExceedsClosed": 0,
+      "strongWithinRoadOnly": 9317,
+      "strongWithinVergeOnly": 0,
+      "changedAlpha": 0
+    },
+    "verge": {
+      "changes": 531,
+      "strong3": 199,
+      "maxRGBDelta": 8,
+      "deltaExceedsClosed": 0,
+      "strongWithinRoadOnly": 0,
+      "strongWithinVergeOnly": 190,
+      "changedAlpha": 0
+    },
+    "both": {
+      "changes": 11581,
+      "strong3": 9699,
+      "maxRGBDelta": 10,
+      "deltaExceedsClosed": 0,
+      "strongWithinRoadOnly": 9317,
+      "strongWithinVergeOnly": 190,
+      "changedAlpha": 0
+    }
+  },
+  "bothEqualsRoadOnRoadOnly": true,
+  "bothEqualsVergeOnVergeOnly": true,
+  "independentlyArchivedRawRepeatExact": true,
+  "independentlyArchivedRawRestoreExact": true,
+  "trueGainAndQueueCustody": true,
+  "stagedReceipt": "3be8d8d2329334a00165ddd4320f6ebfed8fa280862dab7958332ba512689ff9",
+  "exactReviewerSidecarSHA256": "fc63dc19c835fa4bf3f50fd5956321e9f366aaea1b3192bab30a8689ceda8a90",
+  "frozenPoseSHA256": "3f5af52fae99c45eb529f30f110f3605f6dd8b42ef8b33dd18ccafb7f77a2d1a",
+  "distance": 245.26481981118621,
+  "simSeconds": 4.811111111111097,
+  "observedNativeTuples": [
+    167,
+    167,
+    167,
+    167,
+    167,
+    167
+  ],
+  "sufficientClosedNumericalScope": true,
+  "limits": "Signed owner draw and actor-matched closed support do not yield native pure region/foreground masks, hardware timing, survey or production install. Human 1\u00d7 art remains a separate verdict."
+}
