@@ -1,0 +1,109 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -206,7 +206,9 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+- const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const lotsStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonLotsStudy=1&sceneryObserver&diagnostics';
++ const originalSearch=lotsStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
++  localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -239,7 +241,7 @@
+  if(withLightStock!==standardURL.search)standardURL.search=withLightStock;
+  const datedCapeStand=northCapeStandOption(standardSearch);
+  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
+- const kChoice=kensingtonEnvelopeChoice(originalSearch);
++ const kChoice=lotsStudy?'stock':kensingtonEnvelopeChoice(originalSearch);
+  const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+   standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
+  // Keep the same Point Prim approach in Standard and in its stock comparison.
+@@ -974,6 +976,25 @@
+  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
+  let kPilot:ReturnType<typeof import('./render/kensington/pilot.ts').makeKensingtonPilot>|undefined;
+  let kLabel=false,kDrawn=false,kEligible=()=>false,kBase=()=>false;
++ let lotOwner:ReturnType<Buildings['observeKensingtonStock']>|undefined;
++ let lotAsset:import('./render/kensington-lots/probe.ts').LotBatch|undefined,lotLoading=false,lotRequested=false,lotAttempts=0;
++ let lotFailure:string|undefined,lotPaint:typeof import('./render/kensington-lots/probe.ts').paintLots|undefined;
++ const lotCut=[190,235] as const;
++ const lotResults:unknown[]=[];
++ const lotHref=location.href;
++ const lotRoute=()=>lotsStudy&&lotHref===location.href&&kScoped()&&kRaster()&&f.status==='flying'&&!world.activeGroundGrade&&!world.buildingShadows;
++ const lotDispatch=()=>lotRoute()&&ui.mode==='dispatch'&&f.time===0;
++ const lotClose=()=>{lotAsset?.dispose();lotAsset=undefined;};
++ if(lotsStudy){
++  window.addEventListener('pagehide',lotClose,{once:true});renderer.domElement.addEventListener('webglcontextlost',lotClose,{once:true});
++  Object.defineProperty(window,'islandAirOrdinaryLots',{value:Object.freeze({
++   request:()=>{if(!lotDispatch()||!lotAsset||lotRequested||lotFailure)return false;lotRequested=true;return true;},
++   state:()=>({ready:!!lotAsset,loading:lotLoading,requested:lotRequested,completed:lotResults.length,attempts:lotAttempts,
++    failure:lotFailure,mode:ui.mode,view,d:kD(),time:f.time,route:SITES[activeSite]?.id}),
++   result:()=>lotResults.slice()
++  })});
++ }
++
+  let kGround:ReturnType<typeof import('./render/kensington/ground-owner.ts').kensingtonGroundWitness>;
+  let kButton:HTMLButtonElement|undefined;
+  const kRaster=()=>devicePixelRatio===1&&renderer.getPixelRatio()===1&&
+@@ -1435,6 +1456,8 @@
+     renderer.domElement.addEventListener('webglcontextlost',()=>{kPilot?.close();kGround?.cancel();},{once:true});
+    }).catch(()=>{});
+   }
++  if(lotsStudy&&terrainSha===KENSINGTON_TILE.terrain&&!world.buildingShadows)
++   lotOwner=v.observeKensingtonStock(renderer,camera,()=>lotDispatch()&&!!mainland);
+   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
+   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
+   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
+@@ -1759,6 +1782,30 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(lotsStudy&&lotRequested&&lotAsset&&lotPaint&&lotRoute()&&ui.mode==='flight'&&view===3&&
++      lotAttempts<lotCut.length&&kD()>=lotCut[lotAttempts]&&kD()<lotCut[lotAttempts]+6&&
++      gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&gl.getParameter(gl.SAMPLES)===4){
++     const paint=()=>renderer.render(scene,camera),a=lotAsset,work=lotPaint,owner=lotOwner?.();
++     if(!owner||!a.still()){lotFailure='Original lot stream moved';paint();}
++     else{
++      const d=kD(),at=lotCut[lotAttempts++],frozen=()=>[...camera.projectionMatrix.elements,...camera.matrixWorldInverse.elements];
++      try{
++       camera.updateMatrixWorld();
++       const first=kNative(paint),pose=frozen();
++       const active=kNative(()=>work(scene,owner.owner,a,paint));
++       const final=kNative(paint),next=frozen();
++       const exact=JSON.stringify(pose)===JSON.stringify(next)&&first.rgba===final.rgba&&
++        JSON.stringify(first.trace)===JSON.stringify(final.trace)&&!a.group.parent;
++       const mapped=first.trace.filter(p=>p.join(',')==='0,4,0,28686').length===1&&
++        active.trace.filter(p=>p.join(',')==='1,4,28668,5123,0').length===1&&
++        active.trace.filter(p=>p.join(',')==='0,4,0,546').length===1;
++       if(!exact||!mapped)lotFailure='Original lot/restored owner or frame changed';
++       lotResults.push({cut:at,d,exact,mapped,camera:camera.position.toArray(),time:f.time,
++        matrix:pose,original:first,active,restored:final});
++      }catch(error){lotFailure=String(error);paint();}
++      if(lotFailure||lotAttempts===lotCut.length)lotClose();
++     }
++    }
+     else if(kPilot){
+      const eligible=kRequested&&!kConsumed&&kPilot.active()&&kFlight()&&ui.mode==='flight'&&view===3&&kD()>=235&&kD()<241&&
+       kRaster()&&gl.drawingBufferWidth===innerWidth&&gl.drawingBufferHeight===innerHeight&&gl.getParameter(gl.SAMPLES)===4;
+@@ -1784,7 +1831,19 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const standardBody=()=>{
++  if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
++  if(lotsStudy&&lotDispatch()&&!lotLoading&&!lotAsset&&!lotRequested&&!lotFailure&&lotOwner){
++   const q=lotOwner();if(!q)return;lotLoading=true;
++   void import('./render/kensington-lots/probe.ts').then(async m=>{
++    const candidate=await m.prepLots(q.owner.geometry,q.owner.matrixWorld);
++    if(!candidate||!lotDispatch()||!q.current()){
++     candidate?.dispose();lotFailure='Original authored shapes unavailable';return;
++    }
++    lotPaint=m.paintLots;lotAsset=candidate;
++   }).catch(e=>{lotFailure=String(e);}).finally(()=>{lotLoading=false;});
++  }
++ };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
