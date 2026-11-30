@@ -1,0 +1,111 @@
+{
+  "scope": "CPU projected priority/geometry budget using real old camera matrices. Projection does not prove visibility or performance; nothing rendered.",
+  "modes": [
+    {
+      "shape": "1200x760",
+      "poseDistance": 239.03160029560857,
+      "eligible": 7,
+      "selectedWalls": 7,
+      "owners": 3,
+      "extraTriangles": 288,
+      "smallestSelectedOpeningPixels": 5.960338988978517,
+      "selection": [
+        {
+          "id": "85:2",
+          "owner": 85,
+          "pixels": 8.436098591243798,
+          "triangles": 66
+        },
+        {
+          "id": "85:3",
+          "owner": 85,
+          "pixels": 9.324530700119974,
+          "triangles": 82
+        },
+        {
+          "id": "85:5",
+          "owner": 85,
+          "pixels": 10.405190730175947,
+          "triangles": 50
+        },
+        {
+          "id": "132:3",
+          "owner": 132,
+          "pixels": 5.960338988978517,
+          "triangles": 34
+        },
+        {
+          "id": "132:2",
+          "owner": 132,
+          "pixels": 8.91389034373944,
+          "triangles": 34
+        },
+        {
+          "id": "192:1",
+          "owner": 192,
+          "pixels": 6.480387910477081,
+          "triangles": 18
+        },
+        {
+          "id": "192:3",
+          "owner": 192,
+          "pixels": 6.451685935935741,
+          "triangles": 18
+        }
+      ]
+    },
+    {
+      "shape": "1280x720",
+      "poseDistance": 238.46495011369254,
+      "eligible": 7,
+      "selectedWalls": 7,
+      "owners": 3,
+      "extraTriangles": 288,
+      "smallestSelectedOpeningPixels": 5.635364483856154,
+      "selection": [
+        {
+          "id": "85:2",
+          "owner": 85,
+          "pixels": 7.969466474155294,
+          "triangles": 66
+        },
+        {
+          "id": "85:3",
+          "owner": 85,
+          "pixels": 8.802974540802802,
+          "triangles": 82
+        },
+        {
+          "id": "85:5",
+          "owner": 85,
+          "pixels": 9.816365715149017,
+          "triangles": 50
+        },
+        {
+          "id": "132:3",
+          "owner": 132,
+          "pixels": 5.635364483856154,
+          "triangles": 34
+        },
+        {
+          "id": "132:2",
+          "owner": 132,
+          "pixels": 8.42723625839385,
+          "triangles": 34
+        },
+        {
+          "id": "192:1",
+          "owner": 192,
+          "pixels": 6.124812098667694,
+          "triangles": 18
+        },
+        {
+          "id": "192:3",
+          "owner": 192,
+          "pixels": 6.097739931836995,
+          "triangles": 18
+        }
+      ]
+    }
+  ]
+}
