@@ -1,0 +1,152 @@
+{
+  "sha256": "d8b4bb882f41d237c87ec1aa1fb72bcfdf8d1b899740f57a6c08148d184dc22b",
+  "byteLength": 2332300,
+  "groups": [
+    {
+      "name": "Sixteen-edge shell · finished returns, flat roof and underside",
+      "vertex": 4482,
+      "primitives": 8,
+      "position": "adb9a130c861595401a0c3087a144f222c6c1bb3ecb3bc6a1f630999ce23b166"
+    },
+    {
+      "name": "Exact inherited sage façade with its twelve physical recesses",
+      "vertex": 2676,
+      "primitives": 9,
+      "position": "28abee783b38b0870e44f68a9cf0319953329781a57ee313bf3d8efc7d414152"
+    }
+  ],
+  "triangles": 2386,
+  "primitives": 17,
+  "materials": [
+    {
+      "name": "Return weatherboard and plinth · pigment",
+      "width": 1024,
+      "height": 1276,
+      "raw": "3b1df731817671c8ed47748045bcff688bdf3ffe4ff8669f1076ba92355f136d",
+      "png": "bfa30c5b5be8e34fd4cb70dfa63df6c63ad5f1035fa020e463397d330437832c"
+    },
+    {
+      "name": "Return weatherboard and plinth · AO and roughness",
+      "width": 1024,
+      "height": 1276,
+      "raw": "501fa4d6aea9ae452679f94259585a1aedf664117d53001a3e86bad2b790a7c2",
+      "png": "0849a24df1914e699bb90001c48af8d99a86d31c7d37d6cc87022f57d8a8ea37"
+    },
+    {
+      "name": "Return weatherboard and plinth · tangent normal",
+      "width": 1024,
+      "height": 1276,
+      "raw": "737eac449958a78f59f5cc84667dccac0d9d91716a571d7fd1efd3bf51b115fe",
+      "png": "6e376daaf9e4273005e61be2b2c677fbe6a06fecccf11c6ec22f666112949d71"
+    },
+    {
+      "name": "Weathered graphite flat cap · pigment",
+      "width": 617,
+      "height": 391,
+      "raw": "a1e23a524b8d7cd7a40e722b38d80ef3e83bef48f7dbe2160e0c1a90fbc98898",
+      "png": "d7ae169e4f208313d4c17bbb739d0008db262e09fe9f178f4516ff084b5b6e33"
+    },
+    {
+      "name": "Weathered graphite flat cap · AO and roughness",
+      "width": 617,
+      "height": 391,
+      "raw": "e5f9189037081c995ea5da92cd55bc0ea357ffb6818ea31fc0402be09f7cf68b",
+      "png": "2797dffd5a5822889982f6dd4022ea0b106728f0710d08f59aeffed19e24574a"
+    },
+    {
+      "name": "Weathered graphite flat cap · tangent normal",
+      "width": 617,
+      "height": 391,
+      "raw": "b840f096573d1bab512ac388ae77d696c4bf36ea975e634bd4557c5c0b3cee74",
+      "png": "81682917e645d26c8b4d26299d247f52f1d63fe2a411faf122b1f36a5ae48fd5"
+    },
+    {
+      "name": "Grey-sage weatherboards pigment",
+      "width": 1280,
+      "height": 480,
+      "raw": "ed4d190834e7bf22061c04fe199f6c63209e126ed74e0203b082c726f6c7c0cf",
+      "png": "dab1d4f561da823eac75c30ab72f474e89afd9314765791ce4613b2f80073b7a"
+    },
+    {
+      "name": "Grey-sage weatherboards local AO & roughness",
+      "width": 1280,
+      "height": 480,
+      "raw": "b490ac38cb8dcb3bd6fd375f86c7b271d3965620272f4970fb1fd732a24dea33",
+      "png": "c27e32e203427840bef3087a9af35b716af909e22931665a85f839490cbc5538"
+    },
+    {
+      "name": "Grey-sage weatherboards meter normals",
+      "width": 1280,
+      "height": 480,
+      "raw": "a0e4115bcf75c5521ae48eeac421145e512fd6a64707bdd8a50c5451aa100ce7",
+      "png": "f079ba78975903f17b9982be6cd149f7488be6628fbf000606e11d10932f74d4"
+    }
+  ],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "finish",
+  "schema": "pei-detached-envelope-three-1",
+  "specimen": 73,
+  "originalRange": [
+    5034,
+    5172
+  ],
+  "roof": {
+    "triangles": 14,
+    "flatLocalY": 7.520973205566406,
+    "originalGeometry": true
+  },
+  "plan": {
+    "sides": 16,
+    "areaM2": 249.0188968895236,
+    "toes": [
+      0.6387920379638672,
+      0.4391345977783203,
+      0.4299030303955078,
+      0.4074745178222656,
+      0.4244728088378906,
+      0.33080291748046875,
+      0.3856058120727539,
+      0.2551412582397461,
+      0.16310882568359375,
+      0.08423995971679688,
+      -0.011750221252441406,
+      -0.08739376068115234,
+      -0.22074413299560547,
+      -0.048648834228515625,
+      0,
+      0.5054416656494141
+    ]
+  },
+  "custody": {
+    "signedSourceAllPosition": "e2d41b88f57c7bfb8cf676ac6a48e3bc0818cbe998ff18516b2cb856ede21eb4",
+    "selectedPosition": "04f09e2a233bb5ff1c00a91bfb7d8802ad471781d6529666058349c961e828bd",
+    "canonicalManifest": "6491e582f2b89061be9b4354c2bfac67406340ef4fdc4b05e3f66f70f45751a6",
+    "virtualOutlineOnly": true,
+    "measuredOpenings": false,
+    "survey": false
+  },
+  "additions": {
+    "retainedEarlierFront": {
+      "positions": 2676,
+      "openings": 12,
+      "modelRef": "Exact independent finish /73"
+    },
+    "separateIllustrativeReturns": 14,
+    "recessM": 0.22,
+    "oldFrontMaxAccessoryProjectionM": 0.115,
+    "newReturnMaxAllowedProjection": 0.091,
+    "newDetailSupports": 82,
+    "layout": {
+      "wall": [
+        1024,
+        1276
+      ],
+      "roof": [
+        617,
+        391
+      ],
+      "padding": 16
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "sha256": "30d33323efaac5a10fed91564f28eefc0a499916da88e6a4c61288282800b4d9",
+  "byteLength": 11600,
+  "groups": [
+    {
+      "name": "Signed outline control",
+      "vertex": 180,
+      "primitives": 3,
+      "position": "34643aa6ed42094187dd2d6615ce6b2c975312de0aad9b65e6f2293b86172bd0"
+    }
+  ],
+  "triangles": 60,
+  "primitives": 3,
+  "materials": [],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "control",
+  "schema": "pei-detached-envelope-three-1",
+  "specimen": 73,
+  "originalRange": [
+    5034,
+    5172
+  ],
+  "roof": {
+    "triangles": 14,
+    "flatLocalY": 7.520973205566406,
+    "originalGeometry": true
+  },
+  "plan": {
+    "sides": 16,
+    "areaM2": 249.0188968895236,
+    "toes": [
+      0.6387920379638672,
+      0.4391345977783203,
+      0.4299030303955078,
+      0.4074745178222656,
+      0.4244728088378906,
+      0.33080291748046875,
+      0.3856058120727539,
+      0.2551412582397461,
+      0.16310882568359375,
+      0.08423995971679688,
+      -0.011750221252441406,
+      -0.08739376068115234,
+      -0.22074413299560547,
+      -0.048648834228515625,
+      0,
+      0.5054416656494141
+    ]
+  },
+  "custody": {
+    "signedSourceAllPosition": "e2d41b88f57c7bfb8cf676ac6a48e3bc0818cbe998ff18516b2cb856ede21eb4",
+    "selectedPosition": "04f09e2a233bb5ff1c00a91bfb7d8802ad471781d6529666058349c961e828bd",
+    "canonicalManifest": "6491e582f2b89061be9b4354c2bfac67406340ef4fdc4b05e3f66f70f45751a6",
+    "virtualOutlineOnly": true,
+    "measuredOpenings": false,
+    "survey": false
+  },
+  "additions": null
+}
