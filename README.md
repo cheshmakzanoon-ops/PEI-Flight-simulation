@@ -94,6 +94,14 @@ For a low town flight, open **Optional scenery studies** and select
 profile turns off some usual scenery layers. Select **Turn off** to
 return to your original profile.
 
+### Streets and buildings in development
+
+The [Georgetown façade comparison](tools/art/ordinary-envelope-lab-v2/evidence/georgetown/)
+shows two matched views from a real flight, with different finishes for
+houses, rows and larger blocks. The [Kensington sidewalk study](tools/art/broadway-west-walk/)
+uses a mapped path and retains original downward Scenery views for reference.
+These are checked development studies, not scenery shipped in the current build.
+
 ### Essential controls
 
 | Action | Keyboard | Gamepad |

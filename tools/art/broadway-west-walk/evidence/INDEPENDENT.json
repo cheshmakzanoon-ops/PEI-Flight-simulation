@@ -1,0 +1,246 @@
+{
+  "sameOldContextOnly": true,
+  "receiptSHA256": "2c5cde23103ff02fc874aa096168d1692b7ce959bb8c8fedf6e48adb5704585d",
+  "P/V actual starts": [
+    {
+      "view": 0,
+      "time": 0.08888888888888889,
+      "d": 4.450702160758483,
+      "agl": 59.14145008557979
+    },
+    {
+      "view": 1,
+      "time": 0.31111111111111106,
+      "d": 15.578385669194494,
+      "agl": 59.47527671971158
+    },
+    {
+      "view": 2,
+      "time": 0.42222222222222233,
+      "d": 21.142611254074897,
+      "agl": 59.52242913541327
+    },
+    {
+      "view": 3,
+      "time": 0.5222222222222224,
+      "d": 26.1505857947033,
+      "agl": 59.568343341455
+    }
+  ],
+  "literalTrustedKeys": 6,
+  "minActualAGL": 59.14145008557979,
+  "cuts": [
+    {
+      "nominal": 126,
+      "travel": 129.67034179343196,
+      "priorTravel": 124.66049841697111,
+      "time": 2.588888888888882,
+      "agl": 61.730778698815875,
+      "draws": 198,
+      "nativeSourceRoles": {
+        "ground:10-12": [
+          4,
+          75264,
+          5123,
+          0
+        ],
+        "canopy:crown": [
+          4,
+          6,
+          5123,
+          0,
+          6902
+        ],
+        "aeb:q032122": [
+          4,
+          0,
+          28686
+        ],
+        "road:-7,1": [
+          4,
+          0,
+          9258
+        ],
+        "canopy:shade": [
+          4,
+          6,
+          5123,
+          0,
+          6902
+        ]
+      },
+      "roleCounts": {
+        "aeb": 6,
+        "road": 8,
+        "parking": 1,
+        "sidewalk": 1,
+        "trail": 2,
+        "airframe": 119
+      },
+      "seam": "112:56,56,56,56",
+      "assetCount": 313,
+      "imageSHA256": "a8c40549840f037dec7b7ab2f649a0db5214c1b507b7abf00a91abecb1ec373b",
+      "exactIndependentRGBAParity": true,
+      "floorLayerAndOpenRipplesDisabledInActualOptionalMode": true
+    },
+    {
+      "nominal": 132,
+      "travel": 134.68027030392622,
+      "priorTravel": 129.67034179343196,
+      "time": 2.6888888888888816,
+      "agl": 61.78876881462606,
+      "draws": 198,
+      "nativeSourceRoles": {
+        "ground:10-12": [
+          4,
+          75264,
+          5123,
+          0
+        ],
+        "canopy:crown": [
+          4,
+          6,
+          5123,
+          0,
+          6902
+        ],
+        "aeb:q032122": [
+          4,
+          0,
+          28686
+        ],
+        "road:-7,1": [
+          4,
+          0,
+          9258
+        ],
+        "canopy:shade": [
+          4,
+          6,
+          5123,
+          0,
+          6902
+        ]
+      },
+      "roleCounts": {
+        "aeb": 6,
+        "road": 8,
+        "parking": 1,
+        "sidewalk": 1,
+        "trail": 2,
+        "airframe": 119
+      },
+      "seam": "112:56,56,56,56",
+      "assetCount": 313,
+      "imageSHA256": "ac44b598b3f9c9b66f6647e0d8d485d74dfdc50a5de731f454f81933cbef42ca",
+      "exactIndependentRGBAParity": true,
+      "floorLayerAndOpenRipplesDisabledInActualOptionalMode": true
+    },
+    {
+      "nominal": 181,
+      "travel": 182.5572669751441,
+      "priorTravel": 177.54651328791883,
+      "time": 3.6444444444444337,
+      "agl": 61.88982617041221,
+      "draws": 197,
+      "nativeSourceRoles": {
+        "ground:10-12": [
+          4,
+          75264,
+          5123,
+          0
+        ],
+        "canopy:crown": [
+          4,
+          6,
+          5123,
+          0,
+          6356
+        ],
+        "aeb:q032122": [
+          4,
+          0,
+          28686
+        ],
+        "road:-7,1": [
+          4,
+          0,
+          9258
+        ],
+        "canopy:shade": [
+          4,
+          6,
+          5123,
+          0,
+          6356
+        ]
+      },
+      "roleCounts": {
+        "aeb": 6,
+        "road": 8,
+        "parking": 0,
+        "sidewalk": 1,
+        "trail": 2,
+        "airframe": 119
+      },
+      "seam": "112:56,56,56,56",
+      "assetCount": 310,
+      "imageSHA256": "83c5edc7af6fa120df274d853501eec2fbcead15d525129e7fe4e8bf6b45a821",
+      "exactIndependentRGBAParity": true,
+      "floorLayerAndOpenRipplesDisabledInActualOptionalMode": true
+    },
+    {
+      "nominal": 187,
+      "travel": 187.56810712255898,
+      "priorTravel": 182.5572669751441,
+      "time": 3.7444444444444334,
+      "agl": 61.844623521820644,
+      "draws": 197,
+      "nativeSourceRoles": {
+        "ground:10-12": [
+          4,
+          75264,
+          5123,
+          0
+        ],
+        "canopy:crown": [
+          4,
+          6,
+          5123,
+          0,
+          6356
+        ],
+        "aeb:q032122": [
+          4,
+          0,
+          28686
+        ],
+        "road:-7,1": [
+          4,
+          0,
+          9258
+        ],
+        "canopy:shade": [
+          4,
+          6,
+          5123,
+          0,
+          6356
+        ]
+      },
+      "roleCounts": {
+        "aeb": 6,
+        "road": 8,
+        "parking": 0,
+        "sidewalk": 1,
+        "trail": 2,
+        "airframe": 119
+      },
+      "seam": "112:56,56,56,56",
+      "assetCount": 310,
+      "imageSHA256": "c76b94960fff5464b938866d88c14ec720d083341b9a8c9f9a09c04b79cd535e",
+      "exactIndependentRGBAParity": true,
+      "floorLayerAndOpenRipplesDisabledInActualOptionalMode": true
+    }
+  ]
+}

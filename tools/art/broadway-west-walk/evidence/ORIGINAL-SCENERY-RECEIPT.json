@@ -1,0 +1,2114 @@
+{
+  "status": "complete-original-only",
+  "source": "367cbcae4dfa8f3866be55ef575c18aca8667dbccfa654acf235cfde020e4c96",
+  "build": "3291caa1f453f11bc3e2da9fb0d0ead92979b086f6947a85d82ee8fda44fec73",
+  "lock": "5a32853037690cc789c801a6ab721390052864dc0b4fc61522b996521781e6df",
+  "nativeOriginalReceipts": {
+    "126": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 44603.7,
+        "time": 2.588888888888882,
+        "view": 3,
+        "snap": false,
+        "x": -33648.053290817596,
+        "y": 95.53335653573066,
+        "z": 6745.344075090837,
+        "d": 129.67034179343196,
+        "agl": 61.730778698815875,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "prior": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 43870.4,
+        "time": 2.4888888888888823,
+        "view": 3,
+        "snap": false,
+        "x": -33643.15346911054,
+        "y": 95.49736198159029,
+        "z": 6746.3882388211705,
+        "d": 124.66049841697111,
+        "agl": 61.672758595475095,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 34
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.2074624937852281,
+          -0.5062942182387566,
+          0.837033737820896,
+          0,
+          -5.551115123125783e-17,
+          0.8556501412886446,
+          0.5175546692985415,
+          0,
+          -0.9782429727181352,
+          -0.10737318236286444,
+          0.17751531211942492,
+          0,
+          13579.298516243976,
+          -16385.584706328333,
+          26896.927166979855,
+          1.0000000000000002
+        ],
+        "eye": [
+          -33626.757415783,
+          99.69762401367063,
+          6749.864552062844
+        ]
+      },
+      "originalImage": {
+        "file": "126-original.png",
+        "sha256": "a8c40549840f037dec7b7ab2f649a0db5214c1b507b7abf00a91abecb1ec373b",
+        "topDownRGBASha256": "1c06f430e6dd4d64415ff4959f41acaecec320ffde6e162bea588a82fce1e6ce",
+        "kind": "original world canvas only; recorded DOM HUD geometry separately"
+      },
+      "nativeOwners": [
+        {
+          "row": 168,
+          "owner": "ground:10-12",
+          "object": 600,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-296.bin",
+              "handle": 296,
+              "bytes": 153228,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 12769,
+                "normalized": false,
+                "version": 2,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "uv",
+              "file": "gl-297.bin",
+              "handle": 297,
+              "bytes": 102152,
+              "abi": {
+                "type": "Float32Array",
+                "size": 2,
+                "count": 12769,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 2,
+                "enabled": true,
+                "size": 2,
+                "type": 5126,
+                "normative": false,
+                "stride": 8,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-298.bin",
+              "handle": 298,
+              "bytes": 150528,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 75264,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 175,
+          "owner": "canopy:crown",
+          "object": 563,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 82824,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 181,
+          "owner": "aeb:q032122",
+          "object": 649,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-303.bin",
+              "handle": 303,
+              "bytes": 344232,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 28686,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 184,
+          "owner": "road:-7,1",
+          "object": 628,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-304.bin",
+              "handle": 304,
+              "bytes": 111096,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 9258,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 197,
+          "owner": "canopy:shade",
+          "object": 564,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 82824,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "hedgeGround",
+              "file": "gl-305.bin",
+              "handle": 305,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 5,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        }
+      ],
+      "registered": {
+        "roads": [
+          "-5,-1",
+          "-5,0",
+          "-5,1",
+          "-5,2",
+          "-5,3",
+          "-6,-1",
+          "-6,0",
+          "-6,1",
+          "-6,2",
+          "-6,3",
+          "-7,-1",
+          "-7,0",
+          "-7,1",
+          "-7,2",
+          "-7,3",
+          "-8,-1",
+          "-8,0",
+          "-8,1",
+          "-8,2",
+          "-8,3",
+          "-9,-1",
+          "-9,0",
+          "-9,1",
+          "-9,2",
+          "-9,3"
+        ],
+        "buildings": [
+          "q032013",
+          "q03203",
+          "q03210",
+          "q03211",
+          "q032120",
+          "q032121",
+          "q032122",
+          "q032123",
+          "q03213",
+          "q0322",
+          "q03230",
+          "q03231",
+          "q03232"
+        ]
+      },
+      "trueGroundSeam": "112:56,56,56,56"
+    },
+    "132": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 56636.5,
+        "time": 2.6888888888888816,
+        "view": 3,
+        "snap": false,
+        "x": -33652.95319580736,
+        "y": 95.56932072986484,
+        "z": 6744.299893702581,
+        "d": 134.68027030392622,
+        "agl": 61.78876881462606,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "prior": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 44603.7,
+        "time": 2.588888888888882,
+        "view": 3,
+        "snap": false,
+        "x": -33648.053290817596,
+        "y": 95.53335653573066,
+        "z": 6745.344075090837,
+        "d": 129.67034179343196,
+        "agl": 61.730778698815875,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 34
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.2074624094489781,
+          -0.506326987670235,
+          0.8370139366954473,
+          -0.0,
+          -1.5265566588595902e-16,
+          0.855629884123932,
+          0.5175881580890995,
+          0,
+          -0.978242990603881,
+          -0.10738008637942331,
+          0.1775110373569008,
+          0,
+          13579.290869863884,
+          -16389.269378345,
+          26900.56703244385,
+          1
+        ],
+        "eye": [
+          -33631.67130808951,
+          99.7337171942727,
+          6748.817389855343
+        ]
+      },
+      "originalImage": {
+        "file": "132-original.png",
+        "sha256": "ac44b598b3f9c9b66f6647e0d8d485d74dfdc50a5de731f454f81933cbef42ca",
+        "topDownRGBASha256": "ec0889f65e4622cbf90dfda0b7535bedefd52386a8af0c135cb66b9038340ad9",
+        "kind": "original world canvas only; recorded DOM HUD geometry separately"
+      },
+      "nativeOwners": [
+        {
+          "row": 168,
+          "owner": "ground:10-12",
+          "object": 600,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-296.bin",
+              "handle": 296,
+              "bytes": 153228,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 12769,
+                "normalized": false,
+                "version": 2,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "uv",
+              "file": "gl-297.bin",
+              "handle": 297,
+              "bytes": 102152,
+              "abi": {
+                "type": "Float32Array",
+                "size": 2,
+                "count": 12769,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 2,
+                "enabled": true,
+                "size": 2,
+                "type": 5126,
+                "normative": false,
+                "stride": 8,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-298.bin",
+              "handle": 298,
+              "bytes": 150528,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 75264,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 175,
+          "owner": "canopy:crown",
+          "object": 563,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 82824,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 181,
+          "owner": "aeb:q032122",
+          "object": 649,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-303.bin",
+              "handle": 303,
+              "bytes": 344232,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 28686,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 184,
+          "owner": "road:-7,1",
+          "object": 628,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-304.bin",
+              "handle": 304,
+              "bytes": 111096,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 9258,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 197,
+          "owner": "canopy:shade",
+          "object": 564,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 82824,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "hedgeGround",
+              "file": "gl-305.bin",
+              "handle": 305,
+              "bytes": 110432,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 3,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 5,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        }
+      ],
+      "registered": {
+        "roads": [
+          "-5,-1",
+          "-5,0",
+          "-5,1",
+          "-5,2",
+          "-5,3",
+          "-6,-1",
+          "-6,0",
+          "-6,1",
+          "-6,2",
+          "-6,3",
+          "-7,-1",
+          "-7,0",
+          "-7,1",
+          "-7,2",
+          "-7,3",
+          "-8,-1",
+          "-8,0",
+          "-8,1",
+          "-8,2",
+          "-8,3",
+          "-9,-1",
+          "-9,0",
+          "-9,1",
+          "-9,2",
+          "-9,3"
+        ],
+        "buildings": [
+          "q032013",
+          "q03203",
+          "q03210",
+          "q03211",
+          "q032120",
+          "q032121",
+          "q032122",
+          "q032123",
+          "q03213",
+          "q0322",
+          "q03230",
+          "q03231",
+          "q03232"
+        ]
+      },
+      "trueGroundSeam": "112:56,56,56,56"
+    },
+    "181": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 60586.4,
+        "time": 3.6444444444444337,
+        "view": 3,
+        "snap": false,
+        "x": -33699.77876209554,
+        "y": 95.91161292618106,
+        "z": 6734.321258923879,
+        "d": 182.5572669751441,
+        "agl": 61.88982617041221,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "prior": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 59536.5,
+        "time": 3.544444444444434,
+        "view": 3,
+        "snap": false,
+        "x": -33694.87804987337,
+        "y": 95.87587955788827,
+        "z": 6735.365611464682,
+        "d": 177.54651328791883,
+        "agl": 61.93501550880372,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 34
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.2074640817536867,
+          -0.5056713210818925,
+          0.8374097980185048,
+          0,
+          1.3877787807814454e-17,
+          0.8560348601131104,
+          0.516918096289081,
+          0,
+          -0.9782426359457552,
+          -0.10724193818847795,
+          0.17759648620251206,
+          0,
+          13579.2979132182,
+          -16393.180213826745,
+          26954.09252543611,
+          1
+        ],
+        "eye": [
+          -33678.39884538243,
+          100.07553570399905,
+          6738.859644420631
+        ]
+      },
+      "originalImage": {
+        "file": "181-original.png",
+        "sha256": "83c5edc7af6fa120df274d853501eec2fbcead15d525129e7fe4e8bf6b45a821",
+        "topDownRGBASha256": "9f0aef3003df997041f02bb9830dd732cf7cbfcf0d974894ebcf44f9df762399",
+        "kind": "original world canvas only; recorded DOM HUD geometry separately"
+      },
+      "nativeOwners": [
+        {
+          "row": 168,
+          "owner": "ground:10-12",
+          "object": 600,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-296.bin",
+              "handle": 296,
+              "bytes": 153228,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 12769,
+                "normalized": false,
+                "version": 2,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "uv",
+              "file": "gl-297.bin",
+              "handle": 297,
+              "bytes": 102152,
+              "abi": {
+                "type": "Float32Array",
+                "size": 2,
+                "count": 12769,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 2,
+                "enabled": true,
+                "size": 2,
+                "type": 5126,
+                "normative": false,
+                "stride": 8,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-298.bin",
+              "handle": 298,
+              "bytes": 150528,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 75264,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 175,
+          "owner": "canopy:crown",
+          "object": 563,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 76272,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 181,
+          "owner": "aeb:q032122",
+          "object": 649,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-303.bin",
+              "handle": 303,
+              "bytes": 344232,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 28686,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 184,
+          "owner": "road:-7,1",
+          "object": 628,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-304.bin",
+              "handle": 304,
+              "bytes": 111096,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 9258,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 196,
+          "owner": "canopy:shade",
+          "object": 564,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 76272,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "hedgeGround",
+              "file": "gl-305.bin",
+              "handle": 305,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 5,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        }
+      ],
+      "registered": {
+        "roads": [
+          "-5,-1",
+          "-5,0",
+          "-5,1",
+          "-5,2",
+          "-5,3",
+          "-6,-1",
+          "-6,0",
+          "-6,1",
+          "-6,2",
+          "-6,3",
+          "-7,-1",
+          "-7,0",
+          "-7,1",
+          "-7,2",
+          "-7,3",
+          "-8,-1",
+          "-8,0",
+          "-8,1",
+          "-8,2",
+          "-8,3",
+          "-9,-1",
+          "-9,0",
+          "-9,1",
+          "-9,2",
+          "-9,3"
+        ],
+        "buildings": [
+          "q032013",
+          "q03203",
+          "q03210",
+          "q03211",
+          "q032120",
+          "q032121",
+          "q032122",
+          "q032123",
+          "q03213",
+          "q0322",
+          "q03230",
+          "q03231",
+          "q03232"
+        ]
+      },
+      "trueGroundSeam": "112:56,56,56,56"
+    },
+    "187": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 75119.2,
+        "time": 3.7444444444444334,
+        "view": 3,
+        "snap": false,
+        "x": -33704.67955889774,
+        "y": 95.94733438282017,
+        "z": 6733.276888450094,
+        "d": 187.56810712255898,
+        "agl": 61.844623521820644,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "prior": {
+        "mode": "flight",
+        "site": "detached-broadway-sightline",
+        "selected": true,
+        "now": 60586.4,
+        "time": 3.6444444444444337,
+        "view": 3,
+        "snap": false,
+        "x": -33699.77876209554,
+        "y": 95.91161292618106,
+        "z": 6734.321258923879,
+        "d": 182.5572669751441,
+        "agl": 61.88982617041221,
+        "heading": 4.921318777052857,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "raster": {
+        "width": 1200,
+        "height": 760,
+        "viewport": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "rect": [
+          0,
+          0,
+          1200,
+          760
+        ],
+        "alpha": true,
+        "depth": 24,
+        "samples": 4,
+        "dpr": 1,
+        "colorSpace": "srgb",
+        "tone": 4,
+        "exposure": 1,
+        "programs": 34
+      },
+      "camera": {
+        "P": [
+          1.270270148564046,
+          0,
+          0,
+          0,
+          0,
+          2.0056897082590197,
+          0,
+          0,
+          0,
+          0,
+          -1.0000004571429617,
+          -1,
+          0,
+          0,
+          -0.16000003657143694,
+          0
+        ],
+        "V": [
+          0.2074632460378586,
+          -0.505998026430978,
+          0.8372126365454537,
+          -0.0,
+          -6.938893903907228e-17,
+          0.8558331584585499,
+          0.5172519742667616,
+          0,
+          -0.9782428131826142,
+          -0.10731077360087342,
+          0.1775539251206438,
+          0,
+          13579.265993242301,
+          -16406.351407066177,
+          26952.024461653324,
+          0.9999999999999999
+        ],
+        "eye": [
+          -33683.35549445649,
+          100.11168021408596,
+          6737.803371610153
+        ]
+      },
+      "originalImage": {
+        "file": "187-original.png",
+        "sha256": "c76b94960fff5464b938866d88c14ec720d083341b9a8c9f9a09c04b79cd535e",
+        "topDownRGBASha256": "3c56fc3a6ae6312c4c3cfff11879c90d6f00434d29354e9e49984b6e6f3b32a5",
+        "kind": "original world canvas only; recorded DOM HUD geometry separately"
+      },
+      "nativeOwners": [
+        {
+          "row": 168,
+          "owner": "ground:10-12",
+          "object": 600,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-296.bin",
+              "handle": 296,
+              "bytes": 153228,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 12769,
+                "normalized": false,
+                "version": 2,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "uv",
+              "file": "gl-297.bin",
+              "handle": 297,
+              "bytes": 102152,
+              "abi": {
+                "type": "Float32Array",
+                "size": 2,
+                "count": 12769,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 2,
+                "enabled": true,
+                "size": 2,
+                "type": 5126,
+                "normative": false,
+                "stride": 8,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-298.bin",
+              "handle": 298,
+              "bytes": 150528,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 75264,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 175,
+          "owner": "canopy:crown",
+          "object": 563,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 76272,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        },
+        {
+          "row": 181,
+          "owner": "aeb:q032122",
+          "object": 649,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-303.bin",
+              "handle": 303,
+              "bytes": 344232,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 28686,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 184,
+          "owner": "road:-7,1",
+          "object": 628,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-304.bin",
+              "handle": 304,
+              "bytes": 111096,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 9258,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            }
+          ]
+        },
+        {
+          "row": 196,
+          "owner": "canopy:shade",
+          "object": 564,
+          "matrices": {},
+          "binds": [
+            {
+              "key": "position",
+              "file": "gl-299.bin",
+              "handle": 299,
+              "bytes": 48,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 4,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 0,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 0
+              }
+            },
+            {
+              "key": "stem",
+              "file": "gl-300.bin",
+              "handle": 300,
+              "bytes": 76272,
+              "abi": {
+                "type": "Float32Array",
+                "size": 3,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 3,
+                "enabled": true,
+                "size": 3,
+                "type": 5126,
+                "normative": false,
+                "stride": 12,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "shape",
+              "file": "gl-301.bin",
+              "handle": 301,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 4,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "hedgeGround",
+              "file": "gl-305.bin",
+              "handle": 305,
+              "bytes": 101696,
+              "abi": {
+                "type": "Float32Array",
+                "size": 4,
+                "count": 45000,
+                "normalized": false,
+                "version": 4,
+                "interleaved": false
+              },
+              "native": {
+                "loc": 5,
+                "enabled": true,
+                "size": 4,
+                "type": 5126,
+                "normative": false,
+                "stride": 16,
+                "offset": 0,
+                "integer": false,
+                "divisor": 1
+              }
+            },
+            {
+              "key": "index",
+              "file": "gl-302.bin",
+              "handle": 302,
+              "bytes": 12,
+              "abi": {
+                "type": "Uint16Array",
+                "size": 1,
+                "count": 6,
+                "normalized": false,
+                "version": 0,
+                "interleaved": false
+              },
+              "native": {
+                "integer": true
+              }
+            }
+          ]
+        }
+      ],
+      "registered": {
+        "roads": [
+          "-5,-1",
+          "-5,0",
+          "-5,1",
+          "-5,2",
+          "-5,3",
+          "-6,-1",
+          "-6,0",
+          "-6,1",
+          "-6,2",
+          "-6,3",
+          "-7,-1",
+          "-7,0",
+          "-7,1",
+          "-7,2",
+          "-7,3",
+          "-8,-1",
+          "-8,0",
+          "-8,1",
+          "-8,2",
+          "-8,3",
+          "-9,-1",
+          "-9,0",
+          "-9,1",
+          "-9,2",
+          "-9,3"
+        ],
+        "buildings": [
+          "q032013",
+          "q03203",
+          "q03210",
+          "q03211",
+          "q032120",
+          "q032121",
+          "q032122",
+          "q032123",
+          "q03213",
+          "q0322",
+          "q03230",
+          "q03231",
+          "q03232"
+        ]
+      },
+      "trueGroundSeam": "112:56,56,56,56"
+    }
+  },
+  "sourceReceiptRawSHA256": "2c5cde23103ff02fc874aa096168d1692b7ce959bb8c8fedf6e48adb5704585d",
+  "detachedBuilderOnly": true,
+  "candidateSubmitted": false,
+  "paintedSidewalkVisible": false,
+  "imageCropsNoResize": [
+    230,
+    138,
+    938,
+    630
+  ]
+}
