@@ -20,3 +20,9 @@ pose. This verifies those two viewport starts in a local software WebGL
 browser, not arbitrary devices or broader production FPS. The ordinary houses
 have detailed selected walls, not new whole-building models. The road remains
 stock in this playable update.
+
+At 1200×760 the [extracted launcher lifecycle check](EXACT-ZIP-REENTRY-1200.json)
+also flew advancing exact stock geometry after a real camera exit and
+through a Scenery reentry, with no further authored submissions. An
+independent fresh browser context used the ordinary Begin button and
+recorded only native stock geometry over nine advancing poses.
