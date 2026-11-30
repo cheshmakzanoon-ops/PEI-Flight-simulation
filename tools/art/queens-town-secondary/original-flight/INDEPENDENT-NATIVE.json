@@ -1,0 +1,295 @@
+{
+  "receiptSHA": "7ee955196f5d592760ccc54fdc61086cb1c23079827a14984ff34d11c92f046b",
+  "actualCuts": [
+    "128",
+    "344",
+    "608"
+  ],
+  "technicalStop": [],
+  "separateIndependentProjection": true,
+  "checks": [
+    {
+      "cut": 128,
+      "distance": 129.28810499666312,
+      "actualControls": 284,
+      "oldPeerCounts": {
+        "airframe": 119,
+        "canopy": 1,
+        "held-wall": 1,
+        "original-n112:16-16": 1,
+        "original-n112:17-16": 1,
+        "original-nrn:1,5": 1,
+        "peer": 158,
+        "queens-protected-tile": 1,
+        "shadow": 1
+      },
+      "changed": 3347,
+      "exactClosedSupport": 12029,
+      "outside": 0,
+      "aliasedPureRejected": 6,
+      "physicalUpperCounts": {
+        "16": {
+          "positiveBeforeShadeAndAircraft": 41,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "17": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "31": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "38": {
+          "positiveBeforeShadeAndAircraft": 5,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "65": {
+          "positiveBeforeShadeAndAircraft": 18,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "73": {
+          "positiveBeforeShadeAndAircraft": 14,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "86": {
+          "positiveBeforeShadeAndAircraft": 8,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "90": {
+          "positiveBeforeShadeAndAircraft": 34,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "92": {
+          "positiveBeforeShadeAndAircraft": 1918,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "116": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "135": {
+          "positiveBeforeShadeAndAircraft": 4,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "137": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "141": {
+          "positiveBeforeShadeAndAircraft": 319,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "143": {
+          "positiveBeforeShadeAndAircraft": 29,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "177": {
+          "positiveBeforeShadeAndAircraft": 72,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "181": {
+          "positiveBeforeShadeAndAircraft": 105,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "185": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "188": {
+          "positiveBeforeShadeAndAircraft": 27,
+          "8x6BeforeShadeAndAircraft": false
+        }
+      }
+    },
+    {
+      "cut": 344,
+      "distance": 346.7588607833835,
+      "actualControls": 286,
+      "oldPeerCounts": {
+        "airframe": 119,
+        "canopy": 1,
+        "held-wall": 1,
+        "original-n112:16-16": 1,
+        "original-n112:17-16": 1,
+        "original-nrn:1,5": 1,
+        "peer": 160,
+        "queens-protected-tile": 1,
+        "shadow": 1
+      },
+      "changed": 7248,
+      "exactClosedSupport": 37444,
+      "outside": 0,
+      "aliasedPureRejected": 0,
+      "physicalUpperCounts": {
+        "16": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "17": {
+          "positiveBeforeShadeAndAircraft": 235,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "31": {
+          "positiveBeforeShadeAndAircraft": 177,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "38": {
+          "positiveBeforeShadeAndAircraft": 1199,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "65": {
+          "positiveBeforeShadeAndAircraft": 418,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "73": {
+          "positiveBeforeShadeAndAircraft": 111,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "86": {
+          "positiveBeforeShadeAndAircraft": 167,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "90": {
+          "positiveBeforeShadeAndAircraft": 408,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "92": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "116": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "135": {
+          "positiveBeforeShadeAndAircraft": 131,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "137": {
+          "positiveBeforeShadeAndAircraft": 329,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "141": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "143": {
+          "positiveBeforeShadeAndAircraft": 4,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "177": {
+          "positiveBeforeShadeAndAircraft": 1745,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "181": {
+          "positiveBeforeShadeAndAircraft": 418,
+          "8x6BeforeShadeAndAircraft": true
+        },
+        "185": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "188": {
+          "positiveBeforeShadeAndAircraft": 15,
+          "8x6BeforeShadeAndAircraft": false
+        }
+      }
+    },
+    {
+      "cut": 608,
+      "distance": 609.0061253657395,
+      "actualControls": 284,
+      "oldPeerCounts": {
+        "airframe": 119,
+        "canopy": 1,
+        "held-wall": 1,
+        "original-n112:16-16": 1,
+        "original-n112:17-16": 1,
+        "original-nrn:1,5": 1,
+        "peer": 158,
+        "queens-protected-tile": 1,
+        "shadow": 1
+      },
+      "changed": 0,
+      "exactClosedSupport": 0,
+      "outside": 0,
+      "aliasedPureRejected": 0,
+      "physicalUpperCounts": {
+        "16": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "17": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "31": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "38": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "65": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "73": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "86": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "90": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "92": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "116": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "135": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "137": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "141": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "143": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "177": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "181": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "185": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        },
+        "188": {
+          "positiveBeforeShadeAndAircraft": 0,
+          "8x6BeforeShadeAndAircraft": false
+        }
+      }
+    }
+  ],
+  "limit": "Competing roles, square support, raw controls independently checked. Connection counts are upper bounds before separate previously frozen shadow/airframe veto, so do not constitute eligibility."
+}
