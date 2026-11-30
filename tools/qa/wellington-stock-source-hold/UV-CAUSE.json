@@ -1,0 +1,74 @@
+{
+  "scope": "SOURCE-ONLY CAUSAL COUNTERFACTUAL. One consumed old attempt refused before Begin; no authentic signed transport terminal, no flight or optical frame, no art, no re-arm.",
+  "priorReceiptSHA": "8f39f54b9f741e55cb57e4160656b4e02b2829c76ca5accdd676e9f2df42c4c7",
+  "prior": {
+    "cuts": 0,
+    "transportRecorded": false,
+    "dispatchPhysicalTriangles": 8299
+  },
+  "scale": {
+    "exactFloat64InputPhi": "3fe9f872a3e00c77",
+    "nodeCosBit": "3fe607002cd5031c",
+    "decimal130RoundedCosBit": "3fe607002cd5031d",
+    "nodeLongitudeScale": 76762.59317717304,
+    "nodeLongitudeScaleBit": "40f2bda97da758ef",
+    "plusOneLongitudeScale": 76762.59317717305,
+    "plusOneLongitudeScaleBit": "40f2bda97da758f0",
+    "reportedDispatchMatchedExactly": true,
+    "reportedXMinusNodeM": -1.4551915228366852e-11
+  },
+  "diagnosis": {
+    "allFiveOtherAttributesAndMatrixExact": true,
+    "wholeUVWordCount": 49794,
+    "changedWords": 90,
+    "distinctVertices": 78,
+    "U": 14,
+    "V": 76,
+    "maximumAbsoluteUVDelta": 1.2377987523848333e-11,
+    "bothSelectedOriginalUVUnchanged": true,
+    "wholeCPUUV_SHA": "c8e9d01d7053cff2ee585f944b5c926a6b175bfcdfd4ac6816804b4311b0cb9d",
+    "reconstructedWholeAlternateUV_SHA": "777db160884778b0dd460ffbdcfb2413bf7536eb32215bae093ca6b9c8c63620",
+    "directNativeReceiptUV_SHA": "777db160884778b0dd460ffbdcfb2413bf7536eb32215bae093ca6b9c8c63620",
+    "instanceSourceRows": [
+      {
+        "oldOrdinal": 243,
+        "wholeVertexSpan": [
+          16053,
+          16335
+        ],
+        "words": 47,
+        "uv": [
+          0,
+          47
+        ],
+        "maximumAbsoluteUVDelta": 7.275957614183426e-12
+      },
+      {
+        "oldOrdinal": 360,
+        "wholeVertexSpan": [
+          22095,
+          22677
+        ],
+        "words": 15,
+        "uv": [
+          8,
+          7
+        ],
+        "maximumAbsoluteUVDelta": 7.269719114882944e-12
+      },
+      {
+        "oldOrdinal": 393,
+        "wholeVertexSpan": [
+          24021,
+          24279
+        ],
+        "words": 28,
+        "uv": [
+          6,
+          22
+        ],
+        "maximumAbsoluteUVDelta": 1.2377987523848333e-11
+      }
+    ]
+  }
+}

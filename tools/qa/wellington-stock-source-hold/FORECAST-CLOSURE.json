@@ -1,0 +1,392 @@
+{
+  "scope": "Replica stock CPU depth/projective capacity; not actual camera/GL, alpha, textures/raster samples, occlusion or moving optics. Original attic gable walls are protected, no terrain or candidate.",
+  "inputSHA": "0252a1308995fce7049a384270d504e8a47473ac50fc2af60192841a05106f85",
+  "motion": {
+    "minAgl": 50.38719465553054,
+    "minAglBand": 50.23760510129298,
+    "minSDF": 254,
+    "maxBuilding": null
+  },
+  "tiles": [
+    "q02321",
+    "q02330"
+  ],
+  "allViews": [
+    {
+      "distance": 243.26603386457418,
+      "t": 4.855555555555541,
+      "roi": [
+        670,
+        495,
+        862,
+        530
+      ],
+      "stages": {
+        "ownRoof": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 841,
+            "nominalAll4": 781,
+            "nominalAll4Largest8Connected": 781
+          }
+        },
+        "withAllNearbyStockQ": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 841,
+            "nominalAll4": 781,
+            "nominalAll4Largest8Connected": 781
+          }
+        },
+        "withOpaqueAircraft": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 841,
+            "nominalAll4": 781,
+            "nominalAll4Largest8Connected": 781
+          }
+        },
+        "seededFullyOpaqueProxy": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 568,
+            "nominalAll4": 506,
+            "nominalAll4Largest8Connected": 506
+          }
+        },
+        "settledEFIandHedgesFullyOpaqueProxy": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 568,
+            "nominalAll4": 506,
+            "nominalAll4Largest8Connected": 506
+          }
+        },
+        "bothPhasesTreatedAsOpaque": {
+          "92": {
+            "centre": 868,
+            "nominalAll4": 810,
+            "nominalAll4Largest8Connected": 810
+          },
+          "250": {
+            "centre": 568,
+            "nominalAll4": 506,
+            "nominalAll4Largest8Connected": 506
+          }
+        }
+      },
+      "cards": {
+        "seeded": [
+          2150,
+          0
+        ],
+        "settledEFIandHedges": [
+          2150,
+          0
+        ]
+      }
+    },
+    {
+      "distance": 250.50549813657054,
+      "t": 4.999999999999985,
+      "roi": [
+        677,
+        507,
+        878,
+        544
+      ],
+      "stages": {
+        "ownRoof": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 974,
+            "nominalAll4": 908,
+            "nominalAll4Largest8Connected": 907
+          }
+        },
+        "withAllNearbyStockQ": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 974,
+            "nominalAll4": 908,
+            "nominalAll4Largest8Connected": 907
+          }
+        },
+        "withOpaqueAircraft": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 974,
+            "nominalAll4": 908,
+            "nominalAll4Largest8Connected": 907
+          }
+        },
+        "seededFullyOpaqueProxy": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 810,
+            "nominalAll4": 741,
+            "nominalAll4Largest8Connected": 740
+          }
+        },
+        "settledEFIandHedgesFullyOpaqueProxy": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 810,
+            "nominalAll4": 741,
+            "nominalAll4Largest8Connected": 740
+          }
+        },
+        "bothPhasesTreatedAsOpaque": {
+          "92": {
+            "centre": 1015,
+            "nominalAll4": 958,
+            "nominalAll4Largest8Connected": 958
+          },
+          "250": {
+            "centre": 810,
+            "nominalAll4": 741,
+            "nominalAll4Largest8Connected": 740
+          }
+        }
+      },
+      "cards": {
+        "seeded": [
+          2145,
+          0
+        ],
+        "settledEFIandHedges": [
+          2145,
+          0
+        ]
+      }
+    },
+    {
+      "distance": 279.46484112046494,
+      "t": 5.577777777777761,
+      "roi": [
+        713,
+        564,
+        963,
+        625
+      ],
+      "stages": {
+        "ownRoof": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        },
+        "withAllNearbyStockQ": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        },
+        "withOpaqueAircraft": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        },
+        "seededFullyOpaqueProxy": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        },
+        "settledEFIandHedgesFullyOpaqueProxy": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        },
+        "bothPhasesTreatedAsOpaque": {
+          "92": {
+            "centre": 2113,
+            "nominalAll4": 2039,
+            "nominalAll4Largest8Connected": 2039
+          },
+          "250": {
+            "centre": 1912,
+            "nominalAll4": 1834,
+            "nominalAll4Largest8Connected": 1834
+          }
+        }
+      },
+      "cards": {
+        "seeded": [
+          2102,
+          0
+        ],
+        "settledEFIandHedges": [
+          2102,
+          0
+        ]
+      }
+    },
+    {
+      "distance": 286.70504259795393,
+      "t": 5.722222222222205,
+      "roi": [
+        726,
+        584,
+        991,
+        653
+      ],
+      "stages": {
+        "ownRoof": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        },
+        "withAllNearbyStockQ": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        },
+        "withOpaqueAircraft": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        },
+        "seededFullyOpaqueProxy": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        },
+        "settledEFIandHedgesFullyOpaqueProxy": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        },
+        "bothPhasesTreatedAsOpaque": {
+          "92": {
+            "centre": 2620,
+            "nominalAll4": 2541,
+            "nominalAll4Largest8Connected": 2541
+          },
+          "250": {
+            "centre": 2330,
+            "nominalAll4": 2250,
+            "nominalAll4Largest8Connected": 2250
+          }
+        }
+      },
+      "cards": {
+        "seeded": [
+          2097,
+          0
+        ],
+        "settledEFIandHedges": [
+          2097,
+          0
+        ]
+      }
+    }
+  ]
+}

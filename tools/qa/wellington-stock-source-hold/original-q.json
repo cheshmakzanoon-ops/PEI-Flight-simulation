@@ -1,0 +1,97 @@
+{
+  "tile": "q02321",
+  "atlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "wire": "754192d176f5c2f66e631c8ee1e300d2917314193908c8eebbf5ea1f7db61eee",
+  "wireOffset": 269469,
+  "wireLength": 18479,
+  "index": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+  "M": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -63983.27180892676,
+    0,
+    3756.522083837139,
+    1
+  ],
+  "vertices": 24897,
+  "attributes": {
+    "position": {
+      "count": 24897,
+      "type": "Float32Array",
+      "bytes": 298764,
+      "digest": "d67fda9e1280b0e74187730ee2997f3b3a70859285bad40a95be46da58052506"
+    },
+    "uv": {
+      "count": 24897,
+      "type": "Float32Array",
+      "bytes": 199176,
+      "digest": "c8e9d01d7053cff2ee585f944b5c926a6b175bfcdfd4ac6816804b4311b0cb9d"
+    },
+    "color": {
+      "count": 24897,
+      "type": "Float32Array",
+      "bytes": 298764,
+      "digest": "3795022e9125cc605af4280b862dfdceebd8046d919f8d6805b92ec43aa56c00"
+    },
+    "topFlag": {
+      "count": 24897,
+      "type": "Float32Array",
+      "bytes": 99588,
+      "digest": "b14d4e4d2b93079ab11205277c0549fc96b9bcba5b56ce13c8438596a6094101"
+    },
+    "facadeStyle": {
+      "count": 24897,
+      "type": "Uint8Array",
+      "bytes": 24897,
+      "digest": "bca0d63e77735079dc1dab62d90acac664ec280855274ab1a31e4a6c14adde14"
+    },
+    "normal": {
+      "count": 24897,
+      "type": "Float32Array",
+      "bytes": 298764,
+      "digest": "281b7260a4c9d8577b085cabb08b52a98238324c0a045fff252955fd00b71697"
+    }
+  },
+  "old": [
+    {
+      "ordinal": 92,
+      "phaseVertices": 48,
+      "roofVertices": 12
+    },
+    {
+      "ordinal": 250,
+      "phaseVertices": 42,
+      "roofVertices": 12
+    }
+  ],
+  "terrain": {
+    "wgs": [
+      -64.47,
+      45.94,
+      -61.93,
+      47.1
+    ],
+    "xz": [
+      -97488.49333500945,
+      -66696.65025233204,
+      97488.49333501,
+      62250.20690217668
+    ],
+    "clip": "5-12"
+  },
+  "scope": "Current detached old q source only; no renderer or pose approval",
+  "shaders": {
+    "shaderV": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+    "shaderF": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d"
+  }
+}

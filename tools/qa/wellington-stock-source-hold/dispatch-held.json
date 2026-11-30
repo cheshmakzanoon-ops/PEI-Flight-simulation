@@ -1,0 +1,83 @@
+{
+  "scope": "Detached genuinely advancing stock Wellington context only. Native optical/shape eligibility absent.",
+  "errors": [],
+  "cuts": {},
+  "transport": {},
+  "dispatch": {
+    "time": 0,
+    "d": 0,
+    "prior": null,
+    "x": -61183.32607326757,
+    "y": 57.099708241281654,
+    "z": 4869.322984044742,
+    "agl": 54,
+    "sim": "flying",
+    "view": 0,
+    "vy": 0,
+    "ground": false,
+    "native": {
+      "viewport": [
+        1080,
+        700
+      ],
+      "css": [
+        1080,
+        700
+      ],
+      "dpr": 1,
+      "samples": 4,
+      "depth": 24
+    },
+    "draws": [
+      {
+        "mode": 4,
+        "first": 0,
+        "n": 24897,
+        "linked": true,
+        "depth": true,
+        "programOwner": true
+      }
+    ],
+    "oldProgramSource": {
+      "ok": true,
+      "hashes": {
+        "position": "d67fda9e1280b0e74187730ee2997f3b3a70859285bad40a95be46da58052506",
+        "uv": "777db160884778b0dd460ffbdcfb2413bf7536eb32215bae093ca6b9c8c63620",
+        "color": "3795022e9125cc605af4280b862dfdceebd8046d919f8d6805b92ec43aa56c00",
+        "topFlag": "b14d4e4d2b93079ab11205277c0549fc96b9bcba5b56ce13c8438596a6094101",
+        "facadeStyle": "bca0d63e77735079dc1dab62d90acac664ec280855274ab1a31e4a6c14adde14",
+        "normal": "281b7260a4c9d8577b085cabb08b52a98238324c0a045fff252955fd00b71697",
+        "shaderV": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+        "shaderF": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d"
+      }
+    },
+    "expectedSource": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "ownerMesh": {
+      "id": "q02321",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -63983.27180892676,
+        0,
+        3756.522083837139,
+        1
+      ],
+      "vertices": 24897,
+      "index": null
+    },
+    "counts": [
+      150,
+      378505
+    ]
+  }
+}

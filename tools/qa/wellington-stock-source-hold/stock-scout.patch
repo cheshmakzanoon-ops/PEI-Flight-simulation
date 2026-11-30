@@ -1,0 +1,120 @@
+diff --git a/src/main.ts b/src/main.ts
+index b846bb0..2806f36 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -405,6 +405,32 @@ async function run(){
+   terrain.meshElevation(daltonStart.x,daltonStart.z))&&
+   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded;
+  if(daltonSite)SITES.push(DALTON_CAMPUS_ROUTE);
++ const wellingtonScout={"lon":-63.9970461072368,"lat":46.45619579425093,"heading":285,"height":54,"id":"wellington-roof-scout","name":"Wellington \u00b7 village roofs","region":"Prince County","note":"Virtual sightseeing only."};
++ const scoutRequested=originalSearch==='?departure=wellington-roof-scout&diagnostics';
++ if(scoutRequested)SITES.push(wellingtonScout);
++ let scoutBegins=0,scoutTrusted=false,scoutNeutral=true;
++ let scoutPrior:{t:number;d:number}|undefined,scoutEarly=false,scoutRefused=false;
++ type ScoutStamp={ok:boolean;hashes:Record<string,string>};
++ let scoutSealMesh:THREE.Mesh|undefined,scoutSeal:ScoutStamp|undefined;
++ let scoutSealCurrent:(()=>boolean)|undefined;
++ const stampScoutOwner=(m:THREE.Mesh)=>{
++  scoutSealMesh=m;scoutSeal=undefined;scoutSealCurrent=undefined;
++  const g=m.geometry,mat=m.material;
++  if(!(mat instanceof THREE.ShaderMaterial))return;
++  const attrs=Object.entries(g.attributes);
++  const lanes=attrs.map(([key,a])=>({key,a,array:a.array,version:a instanceof THREE.InterleavedBufferAttribute?a.data.version:a.version}));
++  const V=mat.vertexShader,F=mat.fragmentShader,parent=m.parent;
++  const same=()=>scoutSealMesh===m&&m.geometry===g&&m.material===mat&&m.parent===parent&&mat.vertexShader===V&&mat.fragmentShader===F&&
++   Object.keys(g.attributes).length===lanes.length&&lanes.every(({key,a,array,version})=>g.attributes[key]===a&&a.array===array&&
++    (a instanceof THREE.InterleavedBufferAttribute?a.data.version:a.version)===version);
++  const h=async (bytes:ArrayBuffer)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
++  const enc=new TextEncoder();
++  void Promise.all([...lanes.map(async({key,array})=>[key,await h(new Uint8Array(array.buffer,array.byteOffset,array.byteLength).slice().buffer)] as const),
++   h(enc.encode(V).buffer).then(x=>['shaderV',x] as const),h(enc.encode(F).buffer).then(x=>['shaderF',x] as const)]).then(r=>{
++    if(same()){scoutSeal={ok:true,hashes:Object.fromEntries(r)};scoutSealCurrent=same;}
++   },()=>{if(scoutSealMesh===m)scoutSeal={ok:false,hashes:{}}});
++ };
++
+  const civicStart=civicAsked?projectSite(MONTAGUE_CIVIC_SITE.lon,MONTAGUE_CIVIC_SITE.lat):undefined;
+  const civicSite=!!civicStart&&!cover.montague&&montagueCivicSiteAdmitted({terrainAndCover:standardLandAtlasMatches(terrain,terrainSha,cover)&&
+   await verifyDecodedCover(cover).catch(()=>undefined)===CANOPY_FENCE.pins.coverDecoded,
+@@ -954,6 +980,8 @@ async function run(){
+  };
+  const start=(i:number,trustedBegin=false)=>{
+   capeLightDispatchCamera(i,true);
++  if(scoutRequested&&SITES[i]===wellingtonScout){scoutBegins++;scoutTrusted=trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&f.time===0;}
++
+   if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
+     !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
+    i=SITES.findIndex(s=>s.id==='montague');ui.selected=i;
+@@ -1706,6 +1734,8 @@ async function run(){
+   };
+   time+=delta;
+   const u=input.poll(pause);
++  if(scoutRequested&&SITES[activeSite]===wellingtonScout&&ui.mode==='flight'&&(u.pitch!==0||u.roll!==0||u.yaw!==0||u.power!==0||u.brake))scoutNeutral=false;
++
+   if(basinCoastLeaving)return;
+   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
+    eastWallPreview?.freshDispatch();
+@@ -2311,7 +2341,63 @@ async function run(){
+        try{
+         if(view===0&&(playing||ui.mode==='paused')&&f.status==='flying')
+          endBridgeSun=world.beginBridgeSun(camera,!!endBorden||!!endWood||!!endRim||!!endLake||!!endCapeSky||!!endRiver||!!endPrince||!!endDunelands||!!endRidge||!!endPrinceField||!!endQuay||!!finishFields);
+-        drawWorld();
++
++        if(scoutRequested&&SITES[activeSite]===wellingtonScout&&view===0){
++         type Published={__wellReady?:unknown;__wellCuts?:Record<number,unknown>;__wellRefusal?:string};
++         const holder=window as unknown as Published;
++         const store=(buildings as unknown as {meshes?:Map<string,THREE.Mesh>}|undefined)?.meshes;
++         const m=store?.get('q02321');
++         if(m&&scoutSealMesh!==m)stampScoutOwner(m);
++         const root=projectSite(wellingtonScout.lon,wellingtonScout.lat);
++         const d=Math.hypot(f.x-root.x,f.z-root.z),prior=scoutPrior;
++         let take:number|undefined;
++         const exports=holder.__wellCuts??={};
++         if(scoutBegins===1&&scoutTrusted&&scoutNeutral&&playing&&!scoutRefused&&f.time>(prior?.t??-1)){
++          if(!prior)scoutEarly=f.time<=.17&&d<=9;
++          scoutPrior={t:f.time,d};
++          for(const k of [243,279])if(d>=k&&!exports[k]){
++           if(!scoutEarly||!prior||prior.d>=k||d>=k+8){scoutRefused=true;holder.__wellRefusal='missed fixed first advancing stock frame';}
++           else take=k;
++           break;
++          }
++         }
++         const inspect=ui.mode==='dispatch'||take!==undefined;
++         const inv=[] as {mode:number,first:number,n:number;linked:boolean;depth:boolean;programOwner:boolean}[];
++         const original=renderer.renderBufferDirect,oa=gl.drawArrays;
++         let inside=false;
++         if(inspect&&m){
++          gl.drawArrays=function(...args:Parameters<WebGL2RenderingContext['drawArrays']>){
++           if(inside){
++            const p=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null;
++            const v=gl.getParameter(0x85b5) as WebGLVertexArrayObject|null;
++            inv.push({mode:args[0],first:args[1],n:args[2],linked:!!p&&gl.getProgramParameter(p,gl.LINK_STATUS)===true,
++             depth:gl.isEnabled(gl.DEPTH_TEST)&&gl.getParameter(gl.DEPTH_WRITEMASK)===true,
++             programOwner:!!v&&!!m&&!!p&&(renderer.properties.get(m.material) as {currentProgram?:{program?:WebGLProgram}}).currentProgram?.program===p&&gl.getParameter(gl.FRAMEBUFFER_BINDING)===null});
++           }
++           return oa.apply(gl,args);
++          };
++          renderer.renderBufferDirect=(...args)=>{
++           const old=inside;inside=args[4]===m&&args[0]===camera&&args[1]===scene&&args[2]===m.geometry&&args[3]===m.material&&args[5]===null;
++           try{return original.apply(renderer,args);}finally{inside=old;}
++          };
++         }
++         try {drawWorld();} finally{renderer.renderBufferDirect=original;gl.drawArrays=oa;}
++         if(inspect){
++          const hw={viewport:[gl.drawingBufferWidth,gl.drawingBufferHeight],css:[renderer.domElement.clientWidth,renderer.domElement.clientHeight],
++              dpr:devicePixelRatio,samples:gl.getParameter(gl.SAMPLES),depth:gl.getParameter(gl.DEPTH_BITS)};
++          const r={time:f.time,d,prior,x:f.x,y:f.y,z:f.z,agl:f.y-world.groundHeight(f.x,f.z),sim:f.status,view,vy:f.vertical,ground:f.status!=='flying',
++           native:hw,draws:inv,oldProgramSource:scoutSealMesh===m&&scoutSealCurrent?.()?scoutSeal:null,expectedSource:buildings?.sourceAtlasSha256??null,
++           ownerMesh:m?{id:'q02321',matrix:m.matrixWorld.toArray(),vertices:m.geometry.getAttribute('position').count,index:m.geometry.index?.count??null}:null,
++           counts:[renderer.info.render.calls,renderer.info.render.triangles]};
++          if(ui.mode==='dispatch')holder.__wellReady=r;
++          if(take!==undefined){
++           const hud=Array.from(document.querySelectorAll('.bar,#telemetry,#inflight,#modal,footer,#touch')).flatMap(e=>{
++             const s=getComputedStyle(e),b=e.getBoundingClientRect();
++             return s.display==='none'||s.visibility==='hidden'||b.width<=0||b.height<=0?[]:[{id:e.id||e.className||e.tagName,rect:[b.left,b.top,b.right,b.bottom]}];});
++           exports[take]={...r,hud,P:camera.projectionMatrix.toArray(),V:camera.matrixWorldInverse.toArray(),img:renderer.domElement.toDataURL('image/png')};
++          }
++         }
++        }else drawWorld();
+        }finally{try{endBridgeSun?.();}finally{endWood?.();}}
+       }
+      }finally{eastWallGain.value=0;}
