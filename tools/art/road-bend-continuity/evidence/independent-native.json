@@ -1,0 +1,71 @@
+{
+  "benchInputSHA": "360d5d3ef85eb41215e1ef7648ee0606c0402cb8f4900104c38591905f6558cc",
+  "renderedBenchReceiptSHA": "878d57ce231f9ad354119212cf589dbaeb577f327f026ee4661d4f1746a63aca",
+  "optical": [
+    {
+      "town": "Charlottetown",
+      "pose": "near",
+      "exact8BitChanged": 5702,
+      "strongConnected": 5538,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "Charlottetown",
+      "pose": "pass",
+      "exact8BitChanged": 213,
+      "strongConnected": 186,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "O’Leary",
+      "pose": "near",
+      "exact8BitChanged": 1701,
+      "strongConnected": 1610,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "O’Leary",
+      "pose": "pass",
+      "exact8BitChanged": 78,
+      "strongConnected": 60,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "Souris",
+      "pose": "near",
+      "exact8BitChanged": 1771,
+      "strongConnected": 1660,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "Souris",
+      "pose": "pass",
+      "exact8BitChanged": 76,
+      "strongConnected": 58,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "Kensington",
+      "pose": "near",
+      "exact8BitChanged": 1706,
+      "strongConnected": 1637,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    },
+    {
+      "town": "Kensington",
+      "pose": "pass",
+      "exact8BitChanged": 71,
+      "strongConnected": 61,
+      "outsideConservativePixelIntersection": 0,
+      "worstOutsideChannelDelta": 0
+    }
+  ],
+  "claim": "Detached actual WebGL RGB only in fixed stand-in environment. No actual simulator evidence, driving safety, grade, or release. Alpha matches; same-frame duplicate/restore asserted in sealed runner, not separately exported."
+}

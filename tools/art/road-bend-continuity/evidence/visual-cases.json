@@ -1,0 +1,394 @@
+[
+  {
+    "town": "Charlottetown",
+    "road": 23,
+    "point": 1,
+    "pose": "near",
+    "properScope": true,
+    "changed": 5702,
+    "strong": 5565,
+    "connectedStrong": 5538,
+    "old": "34265eebee2cf9122330571a7888947f3b18f1ae25c10d4c93a552b901ec74b8",
+    "bevel": "19e21f0f951c49deb66eea1e3accf4eb819dba41c2ed218667e3c6c80ffb0b65",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480.0000000000956,
+          320.0000000000478
+        ],
+        [
+          549.2372742687687,
+          403.597874846261
+        ],
+        [
+          599.9688080948497,
+          303.7410198640581
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 11.027720134705305,
+      "worldX": 6548.6168212890625,
+      "worldZ": 28724.024047851562,
+      "position": [
+        6560.6168212890625,
+        60.04999923706055,
+        28710.024047851562
+      ],
+      "orientation": [
+        -0.12135817936191926,
+        0.8786372200650416,
+        0.32806239756946226,
+        0.325029061961099
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "Charlottetown",
+    "road": 23,
+    "point": 1,
+    "pose": "pass",
+    "properScope": true,
+    "changed": 213,
+    "strong": 186,
+    "connectedStrong": 186,
+    "old": "38083f14fa5604fcec2d34f8162902fde7e36be51a99302f44ee62a99c6a92b8",
+    "bevel": "4eceb63f575edf8d4de244975116599208e3d82a35508060495ec5e1eaca3c9f",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480,
+          320.00000000001046
+        ],
+        [
+          494.37931492422916,
+          332.5048461073625
+        ],
+        [
+          506.54137862255857,
+          316.7393422491676
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 11.027720134705305,
+      "worldX": 6548.6168212890625,
+      "worldZ": 28724.024047851562,
+      "position": [
+        6613.6168212890625,
+        101.04999923706055,
+        28653.024047851562
+      ],
+      "orientation": [
+        -0.09567829097921265,
+        0.8989866382427466,
+        0.24620241710328947,
+        0.349360928995788
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "O’Leary",
+    "road": 17130,
+    "point": 1,
+    "pose": "near",
+    "properScope": true,
+    "changed": 1701,
+    "strong": 1611,
+    "connectedStrong": 1610,
+    "old": "ef7476a817cf1497c12f0945948a2e2cc6b20f01dc02886dbf7184fc89ed8b83",
+    "bevel": "a31f4718f277dfcfe015614bd1bf1b7ec2d3f60377b71313bbbf692b1e663d55",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          479.99999999961744,
+          319.9999999999044
+        ],
+        [
+          448.3733546527482,
+          280.27959487759654
+        ],
+        [
+          406.8903333399454,
+          331.25666610213244
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.7979365065693855,
+      "worldX": -78140.48175048828,
+      "worldZ": -22971.437957763672,
+      "position": [
+        -78128.48175048828,
+        60.04999923706055,
+        -22985.437957763672
+      ],
+      "orientation": [
+        -0.12135817936191926,
+        0.8786372200650416,
+        0.32806239756946226,
+        0.325029061961099
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "O’Leary",
+    "road": 17130,
+    "point": 1,
+    "pose": "pass",
+    "properScope": true,
+    "changed": 78,
+    "strong": 60,
+    "connectedStrong": 60,
+    "old": "7de4b35c045260a3fe1ee35b7e56c2c52b1e76a4668fd3493b62c714d1fe6c38",
+    "bevel": "c94560c4a7a9bc7340ae251362b8456c64036065af7c956f380753141fbbed86",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480,
+          320.0000000000417
+        ],
+        [
+          472.25210226363066,
+          313.0025112732517
+        ],
+        [
+          464.40254794898794,
+          322.1433212099579
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.7979365065693855,
+      "worldX": -78140.48175048828,
+      "worldZ": -22971.437957763672,
+      "position": [
+        -78075.48175048828,
+        101.04999923706055,
+        -23042.437957763672
+      ],
+      "orientation": [
+        -0.09567829097921265,
+        0.8989866382427466,
+        0.24620241710328947,
+        0.349360928995788
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "Souris",
+    "road": 12905,
+    "point": 2,
+    "pose": "near",
+    "properScope": true,
+    "changed": 1771,
+    "strong": 1666,
+    "connectedStrong": 1660,
+    "old": "a9fc223375e4322d7175e9a4d9ee2e33ea1b7eee1b5868027472061717301dc6",
+    "bevel": "1597fac1bdb2a54ed4455d33c0481ddf8ded9acd87cec676cb82d5a4db633711",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480,
+          319.9999999998087
+        ],
+        [
+          541.9171866022377,
+          350.73833502251836
+        ],
+        [
+          537.4699611148301,
+          293.65912717816127
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.730438720434904,
+      "worldX": 73112.53186035156,
+      "worldZ": 16459.621704101562,
+      "position": [
+        73124.53186035156,
+        60.04999923706055,
+        16445.621704101562
+      ],
+      "orientation": [
+        -0.12135817936191926,
+        0.8786372200650416,
+        0.32806239756946226,
+        0.325029061961099
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "Souris",
+    "road": 12905,
+    "point": 2,
+    "pose": "pass",
+    "properScope": true,
+    "changed": 76,
+    "strong": 58,
+    "connectedStrong": 58,
+    "old": "61401af3b6e358ee2345cc3431db10ae664073564f92e105bcdb5d766f0dbaf1",
+    "bevel": "e57f0a9db16a5dd1560573316f4f5afd64e543ccb1eb2743c6b4b9a942cffb65",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          479.9999999999583,
+          319.9999999999583
+        ],
+        [
+          493.2804922923118,
+          324.78585768600334
+        ],
+        [
+          492.69234662228916,
+          315.15513064414506
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.730438720434904,
+      "worldX": 73112.53186035156,
+      "worldZ": 16459.621704101562,
+      "position": [
+        73177.53186035156,
+        101.04999923706055,
+        16388.621704101562
+      ],
+      "orientation": [
+        -0.09567829097921265,
+        0.8989866382427466,
+        0.24620241710328947,
+        0.349360928995788
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "Kensington",
+    "road": 3764,
+    "point": 2,
+    "pose": "near",
+    "properScope": true,
+    "changed": 1706,
+    "strong": 1638,
+    "connectedStrong": 1637,
+    "old": "f59633dbba2ce17a036013175181f00e7467879e9feddeaa331d4677cddad037",
+    "bevel": "2e2a0f3e0e4eb2b2cef79c74e65f13bea4bb5e0724492d5040844595b6fa2d7a",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480,
+          320
+        ],
+        [
+          411.95562897778933,
+          305.25945928088845
+        ],
+        [
+          424.14556287241226,
+          356.0368448156505
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.488025799393654,
+      "worldX": -34266.82165527344,
+      "worldZ": 6839.741455078125,
+      "position": [
+        -34254.82165527344,
+        60.04999923706055,
+        6825.741455078125
+      ],
+      "orientation": [
+        -0.12135817936191926,
+        0.8786372200650416,
+        0.32806239756946226,
+        0.325029061961099
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  },
+  {
+    "town": "Kensington",
+    "road": 3764,
+    "point": 2,
+    "pose": "pass",
+    "properScope": true,
+    "changed": 71,
+    "strong": 61,
+    "connectedStrong": 61,
+    "old": "a5fa52d9c378b041fc07f7ce36d3e0cb425dbc48b552c3121460e79a500b1e43",
+    "bevel": "924a67bd734db7b71b74b15f368d9bec29ffd91bd4b44b1e67d849d0cd855abf",
+    "geometry": {
+      "width": 960,
+      "height": 640,
+      "samples": 4,
+      "footprint": [
+        [
+          480.0000000000209,
+          320
+        ],
+        [
+          464.6838317551893,
+          317.7005030642282
+        ],
+        [
+          468.75071983711484,
+          326.023841040352
+        ]
+      ],
+      "triangles": 8,
+      "calls": 3,
+      "sourceArea": 3.488025799393654,
+      "worldX": -34266.82165527344,
+      "worldZ": 6839.741455078125,
+      "position": [
+        -34201.82165527344,
+        101.04999923706055,
+        6768.741455078125
+      ],
+      "orientation": [
+        -0.09567829097921265,
+        0.8989866382427466,
+        0.24620241710328947,
+        0.349360928995788
+      ],
+      "repair": false,
+      "ground": "neutral fixed grade stand-in"
+    }
+  }
+]

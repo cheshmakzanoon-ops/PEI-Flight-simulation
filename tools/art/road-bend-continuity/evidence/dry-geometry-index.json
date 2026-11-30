@@ -1,0 +1,195 @@
+{
+  "roadSHA": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "rendererSHA": "46856159b46e771f32dd2d4b26123bc8e5928b3331c19701136cef9697c3dc0c",
+  "exactStockEmitterCasesByPlace": {
+    "charlottetown": 27,
+    "kensington": 4,
+    "oleary": 3,
+    "souris": 5
+  },
+  "scope": "Actual CPU stock Float32 emitted boundary; constant illustrative grade, no WebGL, terrain, surveyed road edge or runtime change.",
+  "terrainSHA": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "projectedScope": "Exact runtime motion step and ordinary Chase nominal pose against available CPU terrain; no world render, HUD/occlusion, site activation, road binding, grade survey or art.",
+  "furtherTestingCandidates": [
+    {
+      "route": "souris-waterfront-pass",
+      "dt": 0.016666666666666666,
+      "row": 12846,
+      "point": 2,
+      "town": "souris",
+      "time": 16.377777777777784,
+      "areaPx2": 39.14439726463086,
+      "pixels": [
+        [
+          1023.3261923212441,
+          701.0885964311148
+        ],
+        [
+          1024.7706917923458,
+          695.3336526199259
+        ],
+        [
+          1011.3271094992642,
+          694.6955535206
+        ]
+      ],
+      "eye": [
+        72558.8112897705,
+        107.86234703570639,
+        15958.712649327646
+      ],
+      "distance": 192.6251642773793
+    },
+    {
+      "route": "souris-waterfront-pass",
+      "dt": 0.1,
+      "row": 12846,
+      "point": 2,
+      "town": "souris",
+      "time": 16.28888888888888,
+      "areaPx2": 37.28912740412672,
+      "pixels": [
+        [
+          1017.0043064252901,
+          694.1433186664098
+        ],
+        [
+          1018.5175988238059,
+          688.5731968563803
+        ],
+        [
+          1005.2967335386322,
+          687.9543972531025
+        ]
+      ],
+      "eye": [
+        72559.07114465052,
+        107.84384100901546,
+        15961.288770121648
+      ],
+      "distance": 194.67969171810583
+    },
+    {
+      "route": "harbour-low",
+      "dt": 0.016666666666666666,
+      "row": 309,
+      "point": 1,
+      "town": "charlottetown",
+      "time": 38.61111111111459,
+      "areaPx2": 21.06592064503784,
+      "pixels": [
+        [
+          128.9798464364703,
+          702.2014061249289
+        ],
+        [
+          125.81283860229095,
+          698.1998185937945
+        ],
+        [
+          118.24662485229005,
+          701.9430915223397
+        ]
+      ],
+      "eye": [
+        6266.743685447991,
+        132.85979303802458,
+        29601.182200773816
+      ],
+      "distance": 310.0975040981191
+    },
+    {
+      "route": "harbour-low",
+      "dt": 0.1,
+      "row": 309,
+      "point": 1,
+      "town": "charlottetown",
+      "time": 38.48888888889235,
+      "areaPx2": 19.96542306982657,
+      "pixels": [
+        [
+          137.83573413687725,
+          694.5977209720744
+        ],
+        [
+          134.63924872510307,
+          690.7362607809234
+        ],
+        [
+          127.28791334408751,
+          694.3477139011347
+        ]
+      ],
+      "eye": [
+        6264.146788590807,
+        132.82901713175502,
+        29604.767623113945
+      ],
+      "distance": 313.3977658467188
+    },
+    {
+      "route": "harbour-low",
+      "dt": 0.016666666666666666,
+      "row": 23,
+      "point": 1,
+      "town": "charlottetown",
+      "time": 48.05555555556051,
+      "areaPx2": 13.619877786297204,
+      "pixels": [
+        [
+          70.67109013266082,
+          557.2193065221102
+        ],
+        [
+          73.09287612999285,
+          554.3716942499175
+        ],
+        [
+          60.86353423421005,
+          557.503543430246
+        ]
+      ],
+      "eye": [
+        6560.4339378223085,
+        136.34118741147583,
+        29195.694352823994
+      ],
+      "distance": 490.1489776616494
+    },
+    {
+      "route": "harbour-low",
+      "dt": 0.1,
+      "row": 23,
+      "point": 1,
+      "town": "charlottetown",
+      "time": 47.98888888889383,
+      "areaPx2": 13.431582528515566,
+      "pixels": [
+        [
+          73.31866658409909,
+          555.6371851394388
+        ],
+        [
+          75.70142243842004,
+          552.8157477010387
+        ],
+        [
+          63.56012207118802,
+          555.9183544311958
+        ]
+      ],
+      "eye": [
+        6559.400780229941,
+        136.3289426110212,
+        29197.120804793787
+      ],
+      "distance": 491.494743423826
+    }
+  ],
+  "syntheticVisualEvidenceScope": "Fixed artificial colour, lighting, ground, base pavement shader and test cameras. Existing signed source corners only; no retail route integration.",
+  "visualRawSeal": "878d57ce231f9ad354119212cf589dbaeb577f327f026ee4661d4f1746a63aca",
+  "additionalSourcePins": {
+    "src/render/road-surface.ts": "78c97876fbe2b6446764a1f9d381261ce7c02f7b6c6b99d97700a210fb8fb8ee",
+    "package-lock.json": "7eb1585db79015dc886e5663ae98cf1c983d78b11c977f28a152bd024457bcd2"
+  }
+}
