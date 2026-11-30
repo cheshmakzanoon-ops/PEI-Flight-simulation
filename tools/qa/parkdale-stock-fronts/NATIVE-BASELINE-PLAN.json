@@ -1,0 +1,49 @@
+{
+  "kind": "independent prospective Parkdale original-only native baseline, not a render authorization or authored study",
+  "base": "aa2296f27c0fab2f6d59eb22caa6d3e957aab888",
+  "subjects": {
+    "q1200031/137": {"marker":1,"datedRole":"school","prospectiveAppearance":true},
+    "q1200031/222": {"marker":2,"datedRole":"apartments","prospectiveAppearance":true},
+    "q1200031/99": {"marker":3,"datedRole":"commercial","independentUnmodifiedFutureControl":true},
+    "q1200031/336": {"marker":4,"datedRole":"residential","prospectiveAppearance":true}
+  },
+  "frozenInputs": {
+    "joinSha256": "3e6834c574aa4db30baee493332d0f7eaf9010babb3b78678f1aba359f3699dc",
+    "forecastSha256": "a477565f601a62d16f31e8f090f4fdd1691a3651134f86e76fed9fcb1a723c83",
+    "derivedDatedGeoPackageSha256": "457b423c15b475509226fbbac9ac4db5ac0c1d7602a84bfee59e18b400c60ce3",
+    "datedPbfSha256": "a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7",
+    "packedAtlasSha256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "originalQWireSha256": "11560f74d476f94fecac4bb98299bd989ce89b0ed48d9d5f1a50a84ea4b0c571",
+    "originalQWireRange": [2260351,18543,3844984],
+    "archivedCameraAndOldPeerDataNotLiveAuthoritySha256": "81ca6898ddc2c1264ad3c84c519377dd2ed9ca1e3bad472ef6de24e599d6a06f"
+  },
+  "route": {
+    "query": "?departure=charlottetown-north-roofs&diagnostics",
+    "profile": "ordinary Stock Standard, neutral Chase",
+    "cutDistanceMeters": [[748,756],[848,856]],
+    "minimumSimulatedAglMeters": 34,
+    "firstCompletedCrossingRequireEarlierAdvancingPaint": true,
+    "oneGenuineUiBeginFromOldDispatch": true,
+    "layout": {"cssAndBacking":[1080,700],"devicePixelRatio":1,"multisamples":4,"colorBits":[8,8,8,8],"depthBits":24}
+  },
+  "ownership": {
+    "nativeOldMaterial": "generic nonindexed opaque original building draw",
+    "fullOwnerVertexCount":24762,
+    "onlyStockWall": {"topFlag":0,"facadeStyle":0},
+    "paletteLow":[11,19,117],"paletteHigh":[248,244,143],"oppositionXor":7,
+    "requireOriginalNeutralAndExactRestore":true,
+    "requireActualProgramsNativeVertexBuffersSortedFullOldPeersAndOpaqueAlpha":true,
+    "requireAllActiveCanopyAndSeparateProjectedBlendSupportAndActualHud":true,
+    "rawExteriorOutsideIndependentClosedStockPanelUnion":0
+  },
+  "admission": {
+    "sameFourRolesIncludingControlEachCut":true,
+    "eachRoleMinimumAuthenticatedClosedPure":256,
+    "eachRoleMinimumOneFourConnectedComponent":128,
+    "patch12x6MinimumPixelsFromSameComponent":54,
+    "unknownOrSameColorCoincidenceExcluded":true,
+    "strictNoRetakeOrAlternateAperture":true,
+    "outputCanOnlyEstablishParkdaleStockAperture":true,
+    "widerLayoutDefaultProductionArtAndSurveyAreNotAuthorized":true
+  }
+}

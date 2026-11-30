@@ -1,0 +1,110 @@
+{
+  "scope": "Strict independent Parkdale untouched-current-wall eligibility only",
+  "receiptSha256": "79b7f245794b914063ec39798238b3cca39fa27acffb3c461088cddef915c36f",
+  "photosOfActualCurrentBuildings": false,
+  "artAuthorized": false,
+  "terminal": {
+    "state": "ready",
+    "reason": null
+  },
+  "errors": [],
+  "cuts": {
+    "748": {
+      "actualDistance": 748.0949582545164,
+      "priorDistance": 743.0058002759953,
+      "actualTime": 14.711111111111062,
+      "AGL": 47.18147793751735,
+      "SDL": {
+        "q1200031/137": {
+          "eligible": 1125,
+          "largest4": 817,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 1489,
+          "qualified": true
+        },
+        "q1200031/222": {
+          "eligible": 2826,
+          "largest4": 2824,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 3043,
+          "qualified": true
+        },
+        "q1200031/99": {
+          "eligible": 537,
+          "largest4": 537,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 537,
+          "qualified": true
+        },
+        "q1200031/336": {
+          "eligible": 54,
+          "largest4": 47,
+          "best12x6WithinComponentAtLeast128": 0,
+          "pureBeforeExclusions": 54,
+          "qualified": false
+        }
+      },
+      "changedRGB": 5737,
+      "strictExterior": 0,
+      "excludedPossibleShadeAirHud": [
+        581,
+        0,
+        0
+      ],
+      "actualCallCount": 284,
+      "allFiveSourcesAndAlphaExact": true
+    },
+    "848": {
+      "actualDistance": 848.1893129015208,
+      "priorDistance": 843.099435262398,
+      "actualTime": 16.67777777777783,
+      "AGL": 48.50209375922745,
+      "SDL": {
+        "q1200031/137": {
+          "eligible": 2220,
+          "largest4": 2083,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 2918,
+          "qualified": true
+        },
+        "q1200031/222": {
+          "eligible": 1453,
+          "largest4": 1374,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 3190,
+          "qualified": true
+        },
+        "q1200031/99": {
+          "eligible": 817,
+          "largest4": 817,
+          "best12x6WithinComponentAtLeast128": 72,
+          "pureBeforeExclusions": 817,
+          "qualified": true
+        },
+        "q1200031/336": {
+          "eligible": 74,
+          "largest4": 60,
+          "best12x6WithinComponentAtLeast128": 0,
+          "pureBeforeExclusions": 74,
+          "qualified": false
+        }
+      },
+      "changedRGB": 7786,
+      "strictExterior": 0,
+      "excludedPossibleShadeAirHud": [
+        950,
+        0,
+        1632
+      ],
+      "actualCallCount": 283,
+      "allFiveSourcesAndAlphaExact": true
+    }
+  },
+  "commonEligible": [
+    "q1200031/137",
+    "q1200031/222",
+    "q1200031/99"
+  ],
+  "qualified": false,
+  "verdict": "HOLD same four robust old roles not supported"
+}

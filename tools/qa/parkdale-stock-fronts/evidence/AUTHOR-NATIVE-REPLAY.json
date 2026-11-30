@@ -1,0 +1,81 @@
+{
+  "classification": "Parkdale prospective original-only stock wall aperture",
+  "qualified": false,
+  "commonClosedCompactRoots": [
+    "q1200031/137",
+    "q1200031/222",
+    "q1200031/99"
+  ],
+  "cuts": [
+    {
+      "window": 748,
+      "distance": 748.0949582545164,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200031/137": 1125,
+        "q1200031/222": 2826,
+        "q1200031/99": 537,
+        "q1200031/336": 54
+      },
+      "fullEndpointClosedPreExclusions": 5123,
+      "possibleClosedFootprint": 9332,
+      "unknownOrMixedResponse": 1195,
+      "compact": {
+        "q1200031/137": {
+          "largest": 817,
+          "fill12x6": 72
+        },
+        "q1200031/222": {
+          "largest": 2824,
+          "fill12x6": 72
+        },
+        "q1200031/99": {
+          "largest": 537,
+          "fill12x6": 72
+        },
+        "q1200031/336": {
+          "largest": 47,
+          "fill12x6": 0
+        }
+      },
+      "excludedPotentialTransparentShadow": 581,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    },
+    {
+      "window": 848,
+      "distance": 848.1893129015208,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200031/137": 2220,
+        "q1200031/222": 1453,
+        "q1200031/99": 817,
+        "q1200031/336": 74
+      },
+      "fullEndpointClosedPreExclusions": 6999,
+      "possibleClosedFootprint": 13194,
+      "unknownOrMixedResponse": 3222,
+      "compact": {
+        "q1200031/137": {
+          "largest": 2083,
+          "fill12x6": 72
+        },
+        "q1200031/222": {
+          "largest": 1374,
+          "fill12x6": 72
+        },
+        "q1200031/99": {
+          "largest": 817,
+          "fill12x6": 72
+        },
+        "q1200031/336": {
+          "largest": 60,
+          "fill12x6": 0
+        }
+      },
+      "excludedPotentialTransparentShadow": 950,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    }
+  ],
+  "candidatePlayback": false,
+  "nearSceneMaterialOrAppRelease": false
+}

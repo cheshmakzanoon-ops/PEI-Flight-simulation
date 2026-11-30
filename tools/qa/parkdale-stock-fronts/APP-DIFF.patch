@@ -1,0 +1,110 @@
+--- Q696/src/main.ts
++++ parkdale-original-only/src/main.ts
+@@ -1,3 +1,4 @@
++import {ParkdaleOld} from './parkdale-old/observer.ts';
+ import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
+ import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
+ import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+@@ -193,6 +194,10 @@
+ async function run(){
+  const frontChoice=sourisCivicFrontOption(location.search);
+  const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const parkdaleOldQuery=originalSearch==='?departure=charlottetown-north-roofs&diagnostics';
++ let parkdaleOld:ParkdaleOld|undefined,parkdaleTrusted=false,parkdaleNeutral=true,parkdaleBegins=0,parkdaleEarly=false;
++ let parkdalePrior:{time:number;distance:number}|undefined;
++ const parkdaleTaken=new Set<number>();
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -957,6 +962,9 @@
+  let sourisCivicOpted=false;
+  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
+  const start=(i:number,trustedBegin=false)=>{
++  if(parkdaleOldQuery&&SITES[i]?.id==='charlottetown-north-roofs'){
++   parkdaleBegins++;parkdaleTrusted=parkdaleOld?.state==='ready'&&trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&view===0&&f.time===0;
++  }
+   const origin=civicFrontPreview&&SITES[i]?.id===SOURIS_CIVIC_ROUTE?spawn(SITES[i],sceneSurface):undefined;
+   sourisCivicOpted=civicFrontPreview?.arm(frontChoice.asked&&trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&view===0&&
+    !!origin&&f.time===0&&f.x===origin.x&&f.y===origin.y&&f.z===origin.z&&f.heading===origin.heading&&f.pitch===origin.pitch&&
+@@ -1362,6 +1370,11 @@
+  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
+   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
+   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
++  const parkdalePlants=parkdaleOldQuery&&vegetation.stockBordenCanopyOwners();
++  if(parkdalePlants&&gl instanceof WebGL2RenderingContext){
++   parkdaleOld=new ParkdaleOld(renderer,gl,scene,camera,parkdalePlants,aircraft.root,v.observeParkdaleOldOwner());
++   Object.assign(window,{__parkdaleStock:parkdaleOld});
++  }
+   if(capeVisitorOption.requested)visitorRead=v.observeNorthCapeVisitorOwner();
+   if(hangar9Apron){
+    const read=v.observeHangar9Owner();
+@@ -1681,12 +1694,40 @@
+  }).catch(()=>{/** The literal option remains stock if loading fails. */});
+  let beforeShoulderPaint:(()=>boolean)|undefined,shoulderDrawFault:(()=>boolean)|undefined;
+  let beforeWoodPaint:(()=>boolean)|undefined;
+- const drawWorld=()=>{
++ const stockDrawWorld=()=>{
+   if(beforeShoulderPaint&&!beforeShoulderPaint())return;
+   if(kingsShoulder?.measured){if(!kingsShoulder.draw(standardWorld,renderer,scene,camera)&&shoulderDrawFault?.())standardWorld();return;}
+   if(beforeWoodPaint&&!beforeWoodPaint())return;
+   if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();
+  };
++
++ const drawWorld=()=>{
++  const old=parkdaleOld;
++  if(!old||!parkdaleOldQuery||SITES[activeSite]?.id!=='charlottetown-north-roofs'||old.state==='held'){stockDrawWorld();return;}
++  if(ui.mode==='dispatch'){
++   stockDrawWorld();void old.poll();return;
++  }
++  if(location.search!==originalSearch||ui.mode!=='flight'||f.status!=='flying'||view!==0||parkdaleBegins!==1||!parkdaleTrusted||!parkdaleNeutral){
++   old.refuse('departed original neutral Chase scope');stockDrawWorld();return;
++  }
++  const o=projectSite(SITES[activeSite].lon,SITES[activeSite].lat),distance=Math.hypot(f.x-o.x,f.z-o.z),p=parkdalePrior;
++  if(!p)parkdaleEarly=f.time<=.17&&distance<=9;
++  if(p&&(f.time<p.time||(f.time>p.time&&distance<=p.distance))){old.refuse('nonmonotone original flight paint');stockDrawWorld();return;}
++  if(p&&f.time===p.time){stockDrawWorld();return;}
++  parkdalePrior={distance,time:f.time};
++  for(const [start,end]of [[748,756],[848,856]])if(distance>=start&&!parkdaleTaken.has(start)){
++   if(!parkdaleEarly||!p||p.distance>=start||distance>=end){old.refuse('missed literal first paint');stockDrawWorld();return;}
++   parkdaleTaken.add(start);
++   const hud=Array.from(document.querySelectorAll('.bar,#telemetry,#inflight,#modal,footer,#touch,.location,#annun:not(:empty)')).flatMap(e=>{
++    const b=e.getBoundingClientRect(),s=getComputedStyle(e);
++    return s.visibility==='hidden'||s.display==='none'||b.width<=0||b.height<=0?[]:[[b.left,b.top,b.right,b.bottom]];});
++   try{old.record(stockDrawWorld,start,{distance,priorDistance:p.distance,time:f.time,priorTime:p.time,
++    agl:f.y-world.groundHeight(f.x,f.z),neutral:parkdaleNeutral,trusted:parkdaleTrusted,view:'Chase'},hud);}
++   catch(e){old.refuse(e);stockDrawWorld();}
++   return;
++  }
++  stockDrawWorld();
++ };
+  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
+  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
+  const basinContactReady=()=>basinRaster()&&world.basinStandardCoastReady({x:f.x,z:f.z,reserve:basinSweep});
+@@ -1717,6 +1758,7 @@
+   };
+   time+=delta;
+   const u=input.poll(pause);
++  if(parkdaleOldQuery&&SITES[activeSite]?.id==='charlottetown-north-roofs'&&ui.mode==='flight'&&(u.pitch||u.roll||u.yaw||u.power||u.brake))parkdaleNeutral=false;
+   if(basinCoastLeaving)return;
+   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
+    eastWallPreview?.freshDispatch();
+--- Q696/src/render/buildings.ts
++++ parkdale-original-only/src/render/buildings.ts
+@@ -1147,6 +1147,8 @@
+  /** Exact original streamed building leases. The original mesh keeps its stock place in the draw order. */
+  observeEastRimOwner(){return this.observeExactOpticalOwner('q1333',3260377,9073);}
+  observeHangar9Owner(){return this.observeExactOpticalOwner('q0322',1073076,15510);}
++ /** Detached old-only cohort fixture; passive existing wanted tile. */
++ observeParkdaleOldOwner(){return this.observeExactOpticalOwner('q1200031',2260351,18543);}
+  observeNorthCapeVisitorOwner(){return this.observeExactOpticalOwner('q2232',3842247,787);}
+  private observeExactOpticalOwner(id:string,offset:number,size:number){
+   const q=this.opticalOwnerObserver={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
+--- Q696/vite.config.ts
++++ parkdale-original-only/vite.config.ts
+@@ -1,5 +1,6 @@
+ import { defineConfig } from 'vite';
+ export default defineConfig({
++ publicDir:false,
+  base:'./',
+  build:{
+   target:'es2022',
