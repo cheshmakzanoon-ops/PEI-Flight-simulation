@@ -1,0 +1,242 @@
+{
+  "scope": "Detached original aftercare study for the same Kensington V3 virtual lots, no street connection or real property features",
+  "prelockSHA256": "ddf8dc4ab184552ddcc8dceb51e4b763a723883f05fa405a477ffb903f930598",
+  "inputSHA256": {
+    "V3": "584d5711e992ab324271f04ab102b1b7e4a2fae47cb2396aa078773b61bf3cca",
+    "mapped": "71fbeddc6ada3a2d0cc0ca3627081b14a8c48f1069393b9218dd1cd98f4af485",
+    "AEBwire": "f85f4770827eb4dafbef690ce3b4bb6d47d59418676a09d6188f45bd4d187daa",
+    "AEBP": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
+    "coverPacked": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+  },
+  "ground": {
+    "id": "10-12",
+    "seams": 112,
+    "positionWords": 38307,
+    "indexWords": 75264,
+    "matrixTranslation": [
+      -33511.66958390932,
+      0.0,
+      6568.609494547921
+    ],
+    "hashes": {
+      "P": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+      "UV": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
+      "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+    }
+  },
+  "chart": {
+    "bytes": 262144,
+    "shape": [
+      256,
+      256,
+      4
+    ],
+    "type": "RGBA8/RGBAFormat + linear; no mip; texture Y increases with world Z",
+    "sha256": "f99eadf3e7d7b67ff76b846f3c76f09695377d6194fc27dd43293327941b3747",
+    "maximumWords": [
+      243,
+      231,
+      242,
+      234
+    ],
+    "maskOrder": [
+      "85 aggregate",
+      "132 planting color",
+      "wall ambient recess",
+      "variation"
+    ]
+  },
+  "roles": [
+    {
+      "lot": 85,
+      "materialSupportM2": 26.91650390625,
+      "closedSupportM2": 26.91650390625,
+      "centres": 653,
+      "forbiddenNearBodyCellsRejected": 40,
+      "supportBoundsXZ": [
+        -33808.650390625,
+        6541.916015625,
+        -33797.166015625,
+        6554.748046875
+      ],
+      "footprintDistanceM": 0.025023522422998212,
+      "alternativeSeparateFloat32BodyClearanceM": 0.025390624999999997,
+      "otherBuildingDistanceM": [
+        18.9323705316493,
+        "q032122/433"
+      ],
+      "stockRoadDistanceM": [
+        9.308891532429994,
+        "-7,1/636"
+      ],
+      "mappedBroadwayCentrelineDistanceM": 5.933428088788241,
+      "shippedFloorChecks": [
+        {
+          "facet": 12421,
+          "totalAreaM2": 26.91650390625,
+          "sourceIndices": [
+            [
+              1337,
+              1544
+            ],
+            [
+              1338,
+              1545
+            ]
+          ],
+          "coverR": [
+            30,
+            50
+          ],
+          "coverGSigned": 255
+        }
+      ],
+      "continuousToe": [
+        {
+          "edge": 2,
+          "groundFacet": 12421,
+          "fraction": [
+            0.0,
+            0.9999999999999998
+          ],
+          "floorAboveOldToeM": [
+            0.8144499299210111,
+            0.8007901174107701
+          ]
+        },
+        {
+          "edge": 3,
+          "groundFacet": 12421,
+          "fraction": [
+            0.0,
+            1.0
+          ],
+          "floorAboveOldToeM": [
+            0.8007901174107701,
+            0.867970494767178
+          ]
+        }
+      ]
+    },
+    {
+      "lot": 132,
+      "materialSupportM2": 16.789169311523438,
+      "closedSupportM2": 16.789169311523438,
+      "centres": 428,
+      "forbiddenNearBodyCellsRejected": 13,
+      "supportBoundsXZ": [
+        -33778.025390625,
+        6516.427734375,
+        -33768.263671875,
+        6520.119140625
+      ],
+      "footprintDistanceM": 0.02587680933138284,
+      "alternativeSeparateFloat32BodyClearanceM": 0.026178600663546717,
+      "otherBuildingDistanceM": [
+        14.407821616255324,
+        "q032122/332"
+      ],
+      "stockRoadDistanceM": [
+        12.861067891564982,
+        "-7,1/639"
+      ],
+      "mappedBroadwayCentrelineDistanceM": 23.2591054234879,
+      "shippedFloorChecks": [
+        {
+          "facet": 12422,
+          "totalAreaM2": 16.789169311523438,
+          "sourceIndices": [
+            [
+              1337,
+              1543
+            ],
+            [
+              1339,
+              1544
+            ]
+          ],
+          "coverR": [
+            30,
+            50
+          ],
+          "coverGSigned": 255
+        }
+      ],
+      "continuousToe": [
+        {
+          "edge": 3,
+          "groundFacet": 12199,
+          "fraction": [
+            0.0,
+            0.0072101641160718455
+          ],
+          "floorAboveOldToeM": [
+            0.6968705376311846,
+            0.6969744322317837
+          ]
+        },
+        {
+          "edge": 3,
+          "groundFacet": 12422,
+          "fraction": [
+            0.0072101641160718455,
+            1.0000000000000002
+          ],
+          "floorAboveOldToeM": [
+            0.6969744322317837,
+            0.7028820184875713
+          ]
+        }
+      ]
+    }
+  ],
+  "v3Camera": {
+    "d": 236.19835964447196,
+    "time": 4.6333333333333195,
+    "view": 3,
+    "position": [
+      -33751.350639617594,
+      99.1157701485896,
+      6575.5525715166705
+    ],
+    "projection": [
+      1.270270148564046,
+      0,
+      0,
+      0,
+      0,
+      2.0056897082590197,
+      0,
+      0,
+      0,
+      0,
+      -1.0000004571429617,
+      -1,
+      0,
+      0,
+      -0.16000003657143694,
+      0
+    ],
+    "inverse": [
+      0.9186529306362115,
+      -0.20438042696325165,
+      0.3380908666435972,
+      0,
+      -2.7755575615628907e-17,
+      0.8557842162012527,
+      0.5173329443412696,
+      0,
+      -0.39506555536201804,
+      -0.4752494254337675,
+      0.7861686782054941,
+      0,
+      33603.55150649345,
+      -3857.909584458426,
+      6190.254061318618,
+      0.9999999999999998
+    ]
+  },
+  "native": false,
+  "materialLive": false,
+  "realPrivateAccess": false
+}

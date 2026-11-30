@@ -1,0 +1,224 @@
+{
+  "scope": "Archived 1x perspective only; physical four-corner chart extent + conservative analytic existing AEB/NRN occlusion. No current trees, aircraft, alpha or retime. The recorded historical UI boxes plus 4px are also shown separately as a proxy, not the live V3 UI. Modeled cut capacity is not actual optical eligibility.",
+  "testedV3FootageReceipt": "584d5711e992ab324271f04ab102b1b7e4a2fae47cb2396aa078773b61bf3cca",
+  "sameNoBrowserSource": "f99eadf3e7d7b67ff76b846f3c76f09695377d6194fc27dd43293327941b3747",
+  "results": [
+    {
+      "name": "V3 existing one actual 1x",
+      "d": 236.19835964447196,
+      "rows": [
+        {
+          "lot": 85,
+          "facet": 12421,
+          "screenRect": [
+            113,
+            650,
+            312,
+            760
+          ],
+          "positiveCentres": 1439,
+          "closedWithLODNoCoowner": 930,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 930,
+          "componentLargestAndNumber": [
+            726,
+            3
+          ],
+          "historicalUIProxyAndTypedPeers": 169,
+          "historicalUIProxyLargestAndNumber": [
+            169,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.10388706344585086,
+            0.10738901404318346,
+            0.1177315983879391
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.2006106122406754,
+            0.6305332387510079,
+            0.8811823175682919
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        },
+        {
+          "lot": 132,
+          "facet": 12422,
+          "screenRect": [
+            577,
+            580,
+            669,
+            632
+          ],
+          "positiveCentres": 1006,
+          "closedWithLODNoCoowner": 696,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 696,
+          "componentLargestAndNumber": [
+            696,
+            1
+          ],
+          "historicalUIProxyAndTypedPeers": 696,
+          "historicalUIProxyLargestAndNumber": [
+            696,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.1441925955865068,
+            0.14613346993771276,
+            0.14857312640823095
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.25413939900692084,
+            0.7130740996704832,
+            0.8159565225379488
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        }
+      ]
+    },
+    {
+      "name": "V2 separate wall-only prior 190",
+      "d": 194.83600245133582,
+      "rows": [
+        {
+          "lot": 85,
+          "facet": 12421,
+          "screenRect": [
+            285,
+            423,
+            412,
+            497
+          ],
+          "positiveCentres": 896,
+          "closedWithLODNoCoowner": 541,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 541,
+          "componentLargestAndNumber": [
+            541,
+            1
+          ],
+          "historicalUIProxyAndTypedPeers": 541,
+          "historicalUIProxyLargestAndNumber": [
+            541,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.21651634226458405,
+            0.220562012581745,
+            0.2376733126386148
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.1804233974140927,
+            0.5860920819827794,
+            0.7968036664454367
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        },
+        {
+          "lot": 132,
+          "facet": 12422,
+          "screenRect": [
+            591,
+            392,
+            657,
+            419
+          ],
+          "positiveCentres": 370,
+          "closedWithLODNoCoowner": 223,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 223,
+          "componentLargestAndNumber": [
+            223,
+            1
+          ],
+          "historicalUIProxyAndTypedPeers": 223,
+          "historicalUIProxyLargestAndNumber": [
+            223,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.28420341108402575,
+            0.28680628841800254,
+            0.29000319932989627
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.1556218548910345,
+            0.4489586227854394,
+            0.5179996336325727
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        }
+      ]
+    },
+    {
+      "name": "V2 separate wall-only prior 235",
+      "d": 237.33165282632058,
+      "rows": [
+        {
+          "lot": 85,
+          "facet": 12421,
+          "screenRect": [
+            107,
+            658,
+            308,
+            760
+          ],
+          "positiveCentres": 987,
+          "closedWithLODNoCoowner": 661,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 661,
+          "componentLargestAndNumber": [
+            661,
+            1
+          ],
+          "historicalUIProxyAndTypedPeers": 136,
+          "historicalUIProxyLargestAndNumber": [
+            136,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.10317202115976234,
+            0.1085423880767494,
+            0.11648008084654331
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.20386764686756353,
+            0.6559202557550122,
+            0.8884436640396112
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        },
+        {
+          "lot": 132,
+          "facet": 12422,
+          "screenRect": [
+            576,
+            586,
+            669,
+            640
+          ],
+          "positiveCentres": 1028,
+          "closedWithLODNoCoowner": 717,
+          "pureCellsAfterTypedOriginalAEBAndRoad": 717,
+          "componentLargestAndNumber": [
+            717,
+            1
+          ],
+          "historicalUIProxyAndTypedPeers": 717,
+          "historicalUIProxyLargestAndNumber": [
+            717,
+            1
+          ],
+          "footprintQ10Q50Q90M": [
+            0.14165237041056622,
+            0.14352830880112177,
+            0.14595513475598748
+          ],
+          "visibleBlendQ10Q50Q90": [
+            0.24973949823621688,
+            0.7154940464598403,
+            0.8173539315690718
+          ],
+          "modelMeetsWeakCapacityFloor": true
+        }
+      ]
+    }
+  ],
+  "native": false
+}

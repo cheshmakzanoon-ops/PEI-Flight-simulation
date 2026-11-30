@@ -1,0 +1,58 @@
+{
+  "scope": "Original production decoded strips/park footprints & conservative trail width bound, not public access or native enrolment.",
+  "V3": "584d5711e992ab324271f04ab102b1b7e4a2fae47cb2396aa078773b61bf3cca",
+  "openingOrPrivatePathMapped": false,
+  "byKind": {
+    "walk": {
+      "source": {
+        "serve": "6edf682da449ff8ead094135af7288346cb9255a852ffcb242ad3efd140d38b7",
+        "decode": "e2dce7c86c4b5cd45ea45fb92ed89c2ae504306e4349e1291e627a669630e384"
+      },
+      "sourceSegmentBounds": 8275,
+      "perLot": [
+        {
+          "clearanceAtLeastM": 400.7175541101291,
+          "moduleID": "-40,8/11/0"
+        },
+        {
+          "clearanceAtLeastM": 425.52117006546365,
+          "moduleID": "-40,8/11/0"
+        }
+      ]
+    },
+    "park": {
+      "source": {
+        "serve": "2a048af5189beb73c9e107034b80640a8567f4049620a429e79fbfeb9cb30cc1",
+        "decode": "071f8b599e27afcda8a1924cb152135f342c47756de1667fea28c0fdbb294303"
+      },
+      "sourceSegmentBounds": 1162,
+      "perLot": [
+        {
+          "clearanceAtLeastM": 415.4644804300771,
+          "moduleID": "-33,6/0/rim/0"
+        },
+        {
+          "clearanceAtLeastM": 448.3634584290992,
+          "moduleID": "-33,6/0/rim/0"
+        }
+      ]
+    },
+    "trail": {
+      "source": {
+        "serve": "3982ff7d7d1cae2941e278a7bb8327779a7e9fb9e92e29cfff0985237bc825b4",
+        "decode": "2848f6ba638caaaa7bcd9d355289aa6712e05148a433f57335eaa4d3639da1ab"
+      },
+      "sourceSegmentBounds": 3141,
+      "perLot": [
+        {
+          "clearanceAtLeastM": 369.0232024306748,
+          "moduleID": "-39,7/1023893985/2"
+        },
+        {
+          "clearanceAtLeastM": 388.87990018027676,
+          "moduleID": "-39,7/1023893985/2"
+        }
+      ]
+    }
+  }
+}
