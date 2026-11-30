@@ -1,0 +1,161 @@
+{
+  "receipt": "27a61ec01b959eab3e16590bb8ec0c526e890d8c413b5c8a15cbd03fdc6c02e4",
+  "scope": "Actual same-frame road density comparison, not neutral-equivalent or active art.",
+  "artAndRoadSeatNotSubmitted": true,
+  "sameOriginalGroundProgramVAOEveryArm": true,
+  "sameOriginalRoadProgramForInt8SplitAndBothRecuts": true,
+  "oldOpaqueRGBAEqualUnsplitInt8Control": true,
+  "restoreRepeatExact": true,
+  "controls": {
+    "original": {
+      "absoluteLuma709CodeMax": 0.0,
+      "absoluteLuma709AtChangedP50": 0,
+      "lumaAtLeast2Codes": 0,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155
+      ],
+      "selectedVAOs": [
+        1,
+        6
+      ]
+    },
+    "road-int8-split": {
+      "absoluteLuma709CodeMax": 0.0,
+      "absoluteLuma709AtChangedP50": 0,
+      "lumaAtLeast2Codes": 0,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        18
+      ]
+    },
+    "road-coarse": {
+      "absoluteLuma709CodeMax": 6.4974,
+      "absoluteLuma709AtChangedP50": 0.2126,
+      "lumaAtLeast2Codes": 34,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 3986,
+      "strong3": 37,
+      "bins": {
+        "1": 3938,
+        "4": 10,
+        "5": 10,
+        "6": 3,
+        "8": 1,
+        "2": 11,
+        "3": 6,
+        "7": 7
+      },
+      "outsideExactNoPad": 0,
+      "max": 8,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        23
+      ]
+    },
+    "road-neutral": {
+      "absoluteLuma709CodeMax": 6.4974,
+      "absoluteLuma709AtChangedP50": 0.2126,
+      "lumaAtLeast2Codes": 35,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 4671,
+      "strong3": 40,
+      "bins": {
+        "1": 4623,
+        "4": 9,
+        "5": 9,
+        "6": 4,
+        "8": 1,
+        "3": 10,
+        "2": 8,
+        "7": 7
+      },
+      "outsideExactNoPad": 0,
+      "max": 8,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        28
+      ]
+    },
+    "repeat": {
+      "absoluteLuma709CodeMax": 6.4974,
+      "absoluteLuma709AtChangedP50": 0.2126,
+      "lumaAtLeast2Codes": 34,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 3986,
+      "strong3": 37,
+      "bins": {
+        "1": 3938,
+        "4": 10,
+        "5": 10,
+        "6": 3,
+        "8": 1,
+        "2": 11,
+        "3": 6,
+        "7": 7
+      },
+      "outsideExactNoPad": 0,
+      "max": 8,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        23
+      ]
+    },
+    "restored": {
+      "absoluteLuma709CodeMax": 0.0,
+      "absoluteLuma709AtChangedP50": 0,
+      "lumaAtLeast2Codes": 0,
+      "pixelsInIndependentOwnerMask": 28274,
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155
+      ],
+      "selectedVAOs": [
+        1,
+        6
+      ]
+    }
+  },
+  "transportAborted": []
+}

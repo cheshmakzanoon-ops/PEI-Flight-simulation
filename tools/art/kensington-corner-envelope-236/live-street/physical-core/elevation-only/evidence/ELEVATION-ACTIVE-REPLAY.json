@@ -1,0 +1,388 @@
+{
+  "receipt": "304a957273fc40c8ef39cbe38dd93c629d665e2581af5bcb1b313cdb3d328d5f",
+  "neutral": "27a61ec01b959eab3e16590bb8ec0c526e890d8c413b5c8a15cbd03fdc6c02e4",
+  "width": 1200,
+  "height": 760,
+  "mounted": {
+    "flat": true,
+    "seated": true,
+    "repeat": true
+  },
+  "scope": "One real paused private geometry-only A/B. The paired comparison is never a stock-neutral gate or an authoritative actual grade.",
+  "distance": 242.43152288819724,
+  "time": 4.755555555555541,
+  "linkedGroundProgram": 2,
+  "linkedRoadProgram": 7,
+  "comparisonPositionOnly": true,
+  "sameOpaqueStockAndCoarseAcrossBothBatches": true,
+  "exactRestorationAndSeatRepeat": true,
+  "otherOrderedNativeTuplesExact": true,
+  "roadProjectionSupports": [
+    28274,
+    28274,
+    28320,
+    28393
+  ],
+  "alphaAndExteriorClosed": true,
+  "typedYRange": [
+    -0.4651069641113281,
+    0.0
+  ],
+  "scores": {
+    "stockToFlat": {
+      "support": 28274,
+      "outside": 0,
+      "alpha": 0,
+      "max": 8,
+      "maxLuma": 6.4974,
+      "absoluteLuma2": 34,
+      "thresholds": {
+        "1": {
+          "pixels": 3986,
+          "components": 1691,
+          "largest": 35,
+          "bounds": [
+            355,
+            281,
+            517,
+            759
+          ]
+        },
+        "2": {
+          "pixels": 48,
+          "components": 46,
+          "largest": 2,
+          "bounds": [
+            380,
+            288,
+            517,
+            692
+          ]
+        },
+        "3": {
+          "pixels": 37,
+          "components": 35,
+          "largest": 2,
+          "bounds": [
+            390,
+            288,
+            517,
+            692
+          ]
+        },
+        "4": {
+          "pixels": 31,
+          "components": 30,
+          "largest": 2,
+          "bounds": [
+            398,
+            288,
+            517,
+            590
+          ]
+        },
+        "5": {
+          "pixels": 21,
+          "components": 21,
+          "largest": 1,
+          "bounds": [
+            414,
+            289,
+            506,
+            545
+          ]
+        },
+        "7": {
+          "pixels": 8,
+          "components": 8,
+          "largest": 1,
+          "bounds": [
+            414,
+            296,
+            479,
+            532
+          ]
+        },
+        "8": {
+          "pixels": 1,
+          "components": 1,
+          "largest": 1,
+          "bounds": [
+            479,
+            296,
+            479,
+            296
+          ]
+        },
+        "9": {
+          "pixels": 0,
+          "components": 0,
+          "largest": 0,
+          "bounds": null
+        },
+        "12": {
+          "pixels": 0,
+          "components": 0,
+          "largest": 0,
+          "bounds": null
+        },
+        "16": {
+          "pixels": 0,
+          "components": 0,
+          "largest": 0,
+          "bounds": null
+        }
+      }
+    },
+    "flatToSeated": {
+      "support": 28393,
+      "outside": 0,
+      "alpha": 0,
+      "max": 20,
+      "maxLuma": 16.9266,
+      "absoluteLuma2": 3225,
+      "thresholds": {
+        "1": {
+          "pixels": 10933,
+          "components": 133,
+          "largest": 10626,
+          "bounds": [
+            402,
+            294,
+            514,
+            577
+          ]
+        },
+        "2": {
+          "pixels": 5132,
+          "components": 164,
+          "largest": 4348,
+          "bounds": [
+            408,
+            303,
+            513,
+            554
+          ]
+        },
+        "3": {
+          "pixels": 2456,
+          "components": 323,
+          "largest": 347,
+          "bounds": [
+            408,
+            307,
+            511,
+            554
+          ]
+        },
+        "4": {
+          "pixels": 1123,
+          "components": 276,
+          "largest": 118,
+          "bounds": [
+            408,
+            309,
+            509,
+            554
+          ]
+        },
+        "5": {
+          "pixels": 543,
+          "components": 163,
+          "largest": 59,
+          "bounds": [
+            409,
+            318,
+            508,
+            549
+          ]
+        },
+        "7": {
+          "pixels": 209,
+          "components": 88,
+          "largest": 13,
+          "bounds": [
+            411,
+            343,
+            507,
+            543
+          ]
+        },
+        "8": {
+          "pixels": 149,
+          "components": 81,
+          "largest": 5,
+          "bounds": [
+            414,
+            343,
+            507,
+            532
+          ]
+        },
+        "9": {
+          "pixels": 110,
+          "components": 74,
+          "largest": 4,
+          "bounds": [
+            414,
+            343,
+            507,
+            532
+          ]
+        },
+        "12": {
+          "pixels": 51,
+          "components": 45,
+          "largest": 3,
+          "bounds": [
+            414,
+            352,
+            506,
+            532
+          ]
+        },
+        "16": {
+          "pixels": 5,
+          "components": 5,
+          "largest": 1,
+          "bounds": [
+            500,
+            363,
+            504,
+            385
+          ]
+        }
+      }
+    },
+    "stockToSeated": {
+      "support": 28393,
+      "outside": 0,
+      "alpha": 0,
+      "max": 20,
+      "maxLuma": 16.9266,
+      "absoluteLuma2": 3235,
+      "thresholds": {
+        "1": {
+          "pixels": 13277,
+          "components": 944,
+          "largest": 10643,
+          "bounds": [
+            355,
+            281,
+            517,
+            759
+          ]
+        },
+        "2": {
+          "pixels": 5141,
+          "components": 180,
+          "largest": 4230,
+          "bounds": [
+            380,
+            288,
+            517,
+            692
+          ]
+        },
+        "3": {
+          "pixels": 2471,
+          "components": 332,
+          "largest": 434,
+          "bounds": [
+            390,
+            288,
+            517,
+            692
+          ]
+        },
+        "4": {
+          "pixels": 1128,
+          "components": 280,
+          "largest": 109,
+          "bounds": [
+            398,
+            288,
+            517,
+            590
+          ]
+        },
+        "5": {
+          "pixels": 542,
+          "components": 170,
+          "largest": 59,
+          "bounds": [
+            409,
+            289,
+            508,
+            549
+          ]
+        },
+        "7": {
+          "pixels": 202,
+          "components": 94,
+          "largest": 8,
+          "bounds": [
+            411,
+            296,
+            507,
+            543
+          ]
+        },
+        "8": {
+          "pixels": 145,
+          "components": 84,
+          "largest": 4,
+          "bounds": [
+            416,
+            296,
+            507,
+            532
+          ]
+        },
+        "9": {
+          "pixels": 106,
+          "components": 72,
+          "largest": 4,
+          "bounds": [
+            416,
+            343,
+            507,
+            532
+          ]
+        },
+        "12": {
+          "pixels": 45,
+          "components": 40,
+          "largest": 3,
+          "bounds": [
+            416,
+            356,
+            505,
+            525
+          ]
+        },
+        "16": {
+          "pixels": 5,
+          "components": 5,
+          "largest": 1,
+          "bounds": [
+            500,
+            363,
+            504,
+            385
+          ]
+        }
+      }
+    }
+  },
+  "panels1x": {
+    "sourceCrop": [
+      315,
+      245,
+      644,
+      625
+    ],
+    "name": "ELEVATION-1X.png",
+    "sha": "c7e5fea46037d5fb8ce7b1eaf2e5215da9cc5ee44c020e2bbe93202026d17f26"
+  }
+}

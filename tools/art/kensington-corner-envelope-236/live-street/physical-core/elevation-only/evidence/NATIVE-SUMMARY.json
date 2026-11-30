@@ -1,0 +1,141 @@
+{
+  "source": "b92afcb3f3ad6c554ba7a0617c15f2962c4aef777b649582704f697b594d8006",
+  "build": "f4d7f56d6efde77c8925b1394b1e9111490a06eaf5955a44f8f024c4c0e35dba",
+  "assets": "b0fa0b44a8f10a9367e55669e2f31b322ac573435783976a0726afe82d343ffa",
+  "observer": "abdadce1dc3165a86a1a56ee070969167e838e084201173621a3d8844dd13fa0",
+  "nativeObserver": "dff247c03424e298568561f08d6e288beb14fadd551564031647a87c046a2621",
+  "raster": "1200x760",
+  "browser": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "complete": true,
+  "grantSHA256": "275a38ea279634e5a228440ba7e59913603371f806b3347cf634a8a3a87ba09b",
+  "retriedExactPayloads": [
+    {
+      "path": "world/detail/index.json",
+      "requestedRange": null,
+      "status": 200,
+      "bytes": 41987,
+      "range": null,
+      "sha": "a92bad71e77dfb72cf02c7e4934543a86f9ac528f0cee057ddcdb16c724e1207"
+    },
+    {
+      "path": "world/woodland/hedgerows-v1/hedge-01.pack",
+      "requestedRange": "bytes=177221-198834",
+      "status": 206,
+      "bytes": 21614,
+      "range": "bytes 177221-198834/532044",
+      "sha": "3b67547cf30a5fd44f9fab40df1499cbcaad33c69a03bcb1f5e46db5b94b56ac"
+    }
+  ],
+  "postErrors": [],
+  "originalReceiptSHA256": "304a957273fc40c8ef39cbe38dd93c629d665e2581af5bcb1b313cdb3d328d5f",
+  "take": {
+    "d": 242.43152288819724,
+    "time": 4.755555555555541,
+    "held": true,
+    "rawEqual": true,
+    "ground": "unchanged original only; no recut, no pigment"
+  },
+  "frames": {
+    "original": {
+      "sha256": "79395598a9a8e15ef53668150e9c497a29de4b6bdf86dd05b8f430e0dc6b3cde",
+      "nativeCalls": 167,
+      "triangles": 251080,
+      "raster": [
+        1200,
+        760,
+        1200,
+        760,
+        1
+      ],
+      "format": [
+        8,
+        8,
+        8,
+        8,
+        24,
+        4
+      ]
+    },
+    "flat": {
+      "sha256": "d8abf21c9efc2683dc003f98127df8fe35e6f2f84c165c83ddb5a4520225b4a7",
+      "nativeCalls": 168,
+      "triangles": 251381,
+      "raster": [
+        1200,
+        760,
+        1200,
+        760,
+        1
+      ],
+      "format": [
+        8,
+        8,
+        8,
+        8,
+        24,
+        4
+      ]
+    },
+    "seated": {
+      "sha256": "39cc3cd66db5c42dd193d6e48609b1d1dd0b0cb92b95aaf38cfdf44401fcb1c6",
+      "nativeCalls": 168,
+      "triangles": 251381,
+      "raster": [
+        1200,
+        760,
+        1200,
+        760,
+        1
+      ],
+      "format": [
+        8,
+        8,
+        8,
+        8,
+        24,
+        4
+      ]
+    },
+    "repeat": {
+      "sha256": "39cc3cd66db5c42dd193d6e48609b1d1dd0b0cb92b95aaf38cfdf44401fcb1c6",
+      "nativeCalls": 168,
+      "triangles": 251381,
+      "raster": [
+        1200,
+        760,
+        1200,
+        760,
+        1
+      ],
+      "format": [
+        8,
+        8,
+        8,
+        8,
+        24,
+        4
+      ]
+    },
+    "restored": {
+      "sha256": "79395598a9a8e15ef53668150e9c497a29de4b6bdf86dd05b8f430e0dc6b3cde",
+      "nativeCalls": 167,
+      "triangles": 251080,
+      "raster": [
+        1200,
+        760,
+        1200,
+        760,
+        1
+      ],
+      "format": [
+        8,
+        8,
+        8,
+        8,
+        24,
+        4
+      ]
+    }
+  },
+  "transportFailures": []
+}

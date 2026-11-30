@@ -1,0 +1,147 @@
+diff --git a/src/main.ts b/src/main.ts
+index 44a4aed..6eadcf3 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -207,7 +207,7 @@ async function run(){
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+  const streetStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetLiveStudy=2&sceneryObserver&diagnostics';
+- const physicalStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetPhysical=4&sceneryObserver&diagnostics';
++ const physicalStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetPhysical=5&sceneryObserver&diagnostics';
+  const originalSearch=streetStudy||physicalStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
+   localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+@@ -1778,6 +1778,25 @@ async function run(){
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(physicalStudy&&physicalStage&&physicalGrant&&!physicalElevation&&ui.mode==='paused'&&view===3&&physicalAuthorized()){
++     const draw=()=>renderer.render(scene,camera),stage=physicalStage,pose=physicalPose();
++     const raw:Record<string,ReturnType<typeof kNative>>={},mounted:Record<string,boolean>={};
++     try{
++      raw.original=kNative(draw);
++      raw.flat=kNative(()=>{mounted.flat=stage.measure('road-coarse',draw);});
++      if(!physicalAuthorized())throw Error('local geometry authority drifted');
++      raw.seated=kNative(()=>{mounted.seated=stage.measure('road-seated',draw);});
++      if(!physicalAuthorized())throw Error('local geometry authority drifted after seating');
++      raw.repeat=kNative(()=>{mounted.repeat=stage.measure('road-seated',draw);});
++      raw.restored=kNative(draw);
++      const rawEqual=raw.original.rgba===raw.restored.rgba&&raw.seated.rgba===raw.repeat.rgba&&
++       raw.original.rgba===physicalNeutralRaw?.original.rgba&&raw.flat.rgba===physicalNeutralRaw?.['road-coarse'].rgba&&
++       JSON.stringify(raw.original.trace)===JSON.stringify(raw.restored.trace)&&JSON.stringify(raw.seated.trace)===JSON.stringify(raw.flat.trace);
++      physicalElevation={raw,mounted,pose,held:pose===physicalPose(),rawEqual,context:physicalNonce,grant:physicalGrant,
++       road:stage.coarse,ground:'unchanged original only; no recut, no pigment',d:kD(),time:f.time};
++     }catch(e){draw();physicalElevation={raw,mounted,pose,error:String(e)};}
++     finally{physicalGrant=undefined;stage.close();physicalStage=undefined;}
++    }
+     else if(physicalStudy&&physicalStage&&physicalRequested&&!physicalResult&&ui.mode==='paused'&&view===3&&physicalHeld()){
+      physicalRequested=false;
+      const draw=()=>renderer.render(scene,camera),stage=physicalStage;
+@@ -1789,13 +1808,12 @@ async function run(){
+        raw[phase]=kNative(()=>{mounted[phase]=stage.measure(phase==='repeat'?'road-coarse':phase,draw);});
+       }
+       raw.restored=kNative(draw);
+-      physicalResult={raw,pose,samePose:physicalHeld()&&pose===physicalPose(),mounted,d:kD(),time:f.time,
++      physicalNeutralRaw=raw;physicalResult={raw,pose,samePose:physicalHeld()&&pose===physicalPose(),mounted,d:kD(),time:f.time,
+        road:stage.road,ground:stage.ground,coarse:stage.coarse,
+        restoredSame:raw.original.rgba===raw.restored.rgba&&JSON.stringify(raw.original.trace)===JSON.stringify(raw.restored.trace),
+        eachNeutralSame:Object.fromEntries(['road-int8-split','road-coarse','road-neutral'].map(k=>[k,raw.original.rgba===raw[k].rgba])),
+        bothRepeatSame:raw['road-coarse'].rgba===raw.repeat.rgba};
+      }catch(e){draw();physicalResult={raw,pose,mounted,error:String(e)};}
+-     finally{stage.close();physicalStage=undefined;}
+     }
+     else if(streetStudy&&streetStage&&streetNeutral&&streetVisualRequested&&!streetVisualResult&&ui.mode==='paused'&&view===3&&streetReadyRoute()){
+      streetVisualRequested=false;
+@@ -1951,6 +1969,12 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+  let physicalStage:Awaited<ReturnType<typeof import('./render/kensington-physical/prepare.ts').preparePhysicalNeutral>>|undefined;
+  let physicalLoading=false,physicalRequested=false,physicalResult:unknown,physicalError:string|undefined;
+  const physicalController=new AbortController(),physicalHref=location.href;
++ const physicalNonce=physicalStudy?crypto.randomUUID():'';
++ type ElevationGrant={context:string;seal:string;review:string;neutralReceipt:string;scope:'road-only-no-new-pigment'};
++ let physicalSeal:Readonly<{context:string;fingerprint:string;seal:string}>|undefined,physicalGrant:ElevationGrant|undefined;
++ let physicalElevation:unknown,physicalNeutralRaw:Record<string,ReturnType<typeof kNative>>|undefined;
++ const physicalAuthorized=()=>!!physicalGrant&&!!physicalSeal&&!physicalElevation&&physicalHeld()&&view===3&&ui.mode==='paused'&&
++   physicalGrant.context===physicalNonce&&physicalGrant.seal===physicalSeal.seal&&physicalPose()===physicalSeal.fingerprint;
+  const physicalHeld=()=>physicalStudy&&location.href===physicalHref&&!physicalController.signal.aborted&&f.status==='flying'&&
+   ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE&&!world.buildingShadows&&!world.activeGroundGrade&&
+   (ui.mode==='dispatch'||ui.mode==='flight'||ui.mode==='paused')&&devicePixelRatio===1&&innerWidth===1200&&innerHeight===760;
+@@ -1962,7 +1986,7 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+   if(!r||!g)return;
+   physicalLoading=true;
+   void import('./render/kensington-physical/prepare.ts').then(m=>
+-   m.preparePhysicalNeutral(r,{mesh:g.mesh,resident:g.current},renderer,scene,camera,physicalHeld,physicalController.signal)
++   m.preparePhysicalNeutral(r,{mesh:g.mesh,resident:g.current},renderer,scene,camera,physicalHeld,physicalController.signal,physicalAuthorized)
+   ).then(candidate=>{if(!candidate)physicalError='exact road/ground preparation failed';else physicalStage=candidate;
+   }).catch(e=>{physicalError=String(e);}).finally(()=>{physicalLoading=false;});
+  };
+@@ -1976,6 +2000,23 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+     physicalRequested=true;return true;
+    },
+    result:()=>physicalResult,
++   seal:async()=>{
++    const a=physicalNeutralRaw;
++    if(!a||!physicalStage||!physicalHeld()||physicalSeal||ui.mode!=='paused'||view!==3||
++      a.original.rgba!==a.restored.rgba||a['road-int8-split'].rgba!==a.original.rgba||
++      a['road-coarse'].rgba!==a.repeat.rgba||JSON.stringify(a.original.trace)!==JSON.stringify(a.restored.trace))return;
++    const fingerprint=physicalPose();
++    const seal=await streetHash(JSON.stringify([physicalNonce,fingerprint,await streetHash(a.original.rgba),await streetHash(a['road-coarse'].rgba)]));
++    if(fingerprint!==physicalPose())return;
++    return physicalSeal=Object.freeze({context:physicalNonce,fingerprint,seal});
++   },
++   authorize:(r:ElevationGrant)=>{
++    if(!r||r.scope!=='road-only-no-new-pigment'||physicalGrant||physicalElevation||!physicalSeal||
++       !/^[0-9a-f]{64}$/.test(r.review)||!/^[0-9a-f]{64}$/.test(r.neutralReceipt)||
++       r.context!==physicalNonce||r.seal!==physicalSeal.seal||physicalPose()!==physicalSeal.fingerprint)return false;
++    physicalGrant=r;return true;
++   },
++   elevation:()=>physicalElevation,
+   })});
+   const close=()=>{physicalController.abort();physicalStage?.close();physicalStage=undefined;};
+   window.addEventListener('pagehide',close,{once:true});renderer.domElement.addEventListener('webglcontextlost',close,{once:true});
+diff --git a/src/render/kensington-physical/prepare.ts b/src/render/kensington-physical/prepare.ts
+index b56b4ef..d09d7c7 100644
+--- a/src/render/kensington-physical/prepare.ts
++++ b/src/render/kensington-physical/prepare.ts
+@@ -7,7 +7,7 @@ import {stageGeometryPair,type PhysicalPhase} from './street-geometry-lease.ts';
+ const urls=import.meta.glob<string>(['./ABI/*.bin','./COARSE-ABI/*.bin'],{eager:true,query:'?url',import:'default'});
+ type Offer=Readonly<{mesh:Mesh<BufferGeometry,Material>;resident:()=>boolean}>;
+ export async function preparePhysicalNeutral(road:Offer,ground:Offer,renderer:WebGLRenderer,scene:Scene,camera:PerspectiveCamera,
+- held:()=>boolean,signal:AbortSignal){
++ held:()=>boolean,signal:AbortSignal,approved:()=>boolean){
+  const [roadParts,groundParts,coarse]=await Promise.all([
+   prepareRoadVariants({geometry:road.mesh.geometry,world:road.mesh.matrixWorld,load:async (name,signal)=>{
+    const res=await fetch(urls['./ABI/'+name],{signal,credentials:'same-origin',redirect:'error'});if(res.ok)return res.arrayBuffer();
+@@ -20,7 +20,7 @@ export async function preparePhysicalNeutral(road:Offer,ground:Offer,renderer:We
+  if(!roadParts||!groundParts||!coarse||signal.aborted||!road.resident()||!ground.resident()||!held()){
+   roadParts?.dispose();groundParts?.dispose();coarse?.dispose();return;
+  }
+- const pair=stageGeometryPair({road,ground,roadParts,groundParts,coarse,renderer,scene,camera,held,positive:()=>false});
++ const pair=stageGeometryPair({road,ground,roadParts,groundParts,coarse,renderer,scene,camera,held,positive:approved});
+  return pair?Object.freeze({measure:(phase:Exclude<PhysicalPhase,'seated'>,draw:()=>void)=>pair.draw(phase,draw),close:pair.close,
+   road:roadParts.stats,ground:groundParts.proof,coarse:coarse.stats}):undefined;
+ }
+diff --git a/src/render/kensington-physical/street-geometry-lease.ts b/src/render/kensington-physical/street-geometry-lease.ts
+index 8d5d11b..bb2271b 100644
+--- a/src/render/kensington-physical/street-geometry-lease.ts
++++ b/src/render/kensington-physical/street-geometry-lease.ts
+@@ -5,7 +5,7 @@ type Ground=Readonly<{neutral:BufferGeometry;seated:BufferGeometry;still:()=>boo
+ type Offer=Readonly<{mesh:Mesh<BufferGeometry,Material>;resident:()=>boolean}>;
+ type Arming=Readonly<{road:Offer;ground:Offer;roadParts:Road;groundParts:Ground;coarse:Road;camera:Camera;scene:Scene;renderer:WebGLRenderer;
+  held:()=>boolean;positive:()=>boolean;}>;
+-export type PhysicalPhase='ground-neutral'|'road-neutral'|'road-int8-split'|'road-float-split'|'road-coarse'|'recut-neutral'|'seated';
++export type PhysicalPhase='ground-neutral'|'road-neutral'|'road-int8-split'|'road-float-split'|'road-coarse'|'road-seated'|'recut-neutral'|'seated';
+ /** Private diagnostic, not an automatic scenery mode. Both physical owners
+  * are changed together or neither is changed. Actual native draws, texture
+  * samplers, MSAA and camera/geometry proof still belong in the runner. */
+@@ -41,9 +41,9 @@ export function stageGeometryPair(a:Arming){
+   };
+  const draw=(phase:PhysicalPhase,submit:()=>void)=>{
+   if(busy)throw Error('Physical geometry control is not reentrant');
+-  if(!valid()||(phase==='seated'&&!a.positive())){close();submit();return false;}
++  if(!valid()||((phase==='seated'||phase==='road-seated')&&!a.positive())){close();submit();return false;}
+   const road=a.roadParts.retained,recast=phase==='seated'?a.roadParts.physical:phase==='road-int8-split'?a.roadParts.stockSplit:
+-    phase==='road-float-split'?a.roadParts.floatSplit:phase==='road-coarse'?a.coarse.neutral:a.roadParts.neutral,
++    phase==='road-float-split'?a.roadParts.floatSplit:phase==='road-coarse'?a.coarse.neutral:phase==='road-seated'?a.coarse.physical:a.roadParts.neutral,
+    ground=phase==='seated'?a.groundParts.seated:a.groundParts.neutral;
+   const useRoad=phase!=='ground-neutral',useGround=phase==='ground-neutral'||phase==='recut-neutral'||phase==='seated';
+   let countR=0,countP=0,countG=0;

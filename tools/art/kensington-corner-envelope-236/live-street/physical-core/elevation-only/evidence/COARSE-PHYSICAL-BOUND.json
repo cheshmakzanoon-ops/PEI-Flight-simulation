@@ -1,0 +1,48 @@
+{
+  "scope": "CPU permanent basis, no optical exposure, geometry view current archived neutral pose until live.",
+  "coarseSourceSHA": "bfb602044f62f57b0bac4aaaadf645a5c8d4718b2b2188662073cde8699edf57",
+  "denseSourceSHA": "df4791f5f6e81156fabc20b836e0c4c7e480fd65ab90765c58ecb8cb6e062210",
+  "centralExactlyMatchingTrianglesAllGeometryAndShaderLanes": 17,
+  "coarseTrianglesIncludingLiteralTails": 309,
+  "denseTrianglesIncludingLiteralTails": 1987,
+  "sampledMaxErrorReportedAlreadyM": 0.004352490695499478,
+  "analyticCertificateMethod": "within assigned ground/source affine parents, at each fixed z error is affine in x; along triangle edges solve polynomial derivative (up to degree 5) at each piece and endpoints. F64 estimate, not intervals.",
+  "authoredFrameContinuousNumerical": {
+    "maxAbsPotentialInteriorErrorByBoundaryExtremaM": [
+      0.00435248467762399,
+      0.00435248467762399,
+      [
+        -15.715399960437237,
+        -29.999876551520387
+      ],
+      277
+    ],
+    "minSignedGapToRegisteredParentAtAnyAffinePointM": 0.03699999999999948,
+    "coreMaxAbsErrorM": 4.440892098500626e-16
+  },
+  "actualRoadNativeF32RebasedBackContinuousNumerical": {
+    "maxAbsPotentialInteriorErrorByBoundaryExtremaM": [
+      0.004353311251527304,
+      0.004353311251527304,
+      [
+        -15.715065931523993,
+        -29.999635927014555
+      ],
+      277
+    ],
+    "minSignedGapToRegisteredParentAtAnyAffinePointM": 0.036997270277034255,
+    "coreMaxAbsErrorM": 2.7297229659635157e-06
+  },
+  "archivedEyeScreenVertexMovementPxP10P50P90max": [
+    0.06276911035887278,
+    0.7548957235799376,
+    1.834298627881394,
+    2.390777623717772
+  ],
+  "archivedEyeCentralVertexMovementPxMinP50max": [
+    0.31425282467131993,
+    1.2920363833501654,
+    2.306556873049374
+  ],
+  "originalGroundRemainsAndSurfaceCoverageNotPredicted": true
+}
