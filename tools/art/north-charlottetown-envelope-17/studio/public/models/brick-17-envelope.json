@@ -1,0 +1,146 @@
+{
+  "sha256": "a5850dc3182d630df5795a0f7413a1a1c578f7f5ab675a115e18d342fcec8351",
+  "byteLength": 4743064,
+  "groups": [
+    {
+      "name": "Ten-wall shell · brick returns, flat roof and true toe closure",
+      "vertex": 7470,
+      "primitives": 8,
+      "position": "6258671613a2f73ce9c62c9efbbd4f3772cddf364f1c97466daef0d56c64b654"
+    },
+    {
+      "name": "Exact inherited brick façade with its twenty-seven physical recesses",
+      "vertex": 6714,
+      "primitives": 11,
+      "position": "81b7dd3a7edb9f9abbd74720e4f9c0d9a025d438045a442a33ef22e975794c79"
+    }
+  ],
+  "triangles": 4728,
+  "primitives": 19,
+  "materials": [
+    {
+      "name": "Weathered fired brick and sandstone return · pigment",
+      "width": 1536,
+      "height": 900,
+      "raw": "b8115edae71b9fbdf331ee9a56795e4da0aa5009499eb9341d6abf69ec26ea72",
+      "png": "302591897d976cc80e48bbcaef26632abcd904a109c92f0027f375f35c6f5adb"
+    },
+    {
+      "name": "Weathered fired brick and sandstone return · AO and roughness",
+      "width": 1536,
+      "height": 900,
+      "raw": "da57973e578bfa7c2e188a4fee105cb0bb67c2da68367780e46ab2ce96660ae7",
+      "png": "1eb891a33d9ca331156e315c7b7b1f59068502584482f8322828fbe1766f1242"
+    },
+    {
+      "name": "Weathered fired brick and sandstone return · tangent normal",
+      "width": 1536,
+      "height": 900,
+      "raw": "84102ee3114f9cd2e27c1db2feb4f4814491c1b6f3a772d4823e0f1cc54b2dfe",
+      "png": "fc1d59a5ccecd388517c6a98d23bcbf872936755b7c94f9f82c132f82da78488"
+    },
+    {
+      "name": "Weathered graphite flat cap · pigment",
+      "width": 815,
+      "height": 256,
+      "raw": "ca0733a4f00ee2e129f0f43b3e51a09889c641c4a783b0e7aa636167be2fe158",
+      "png": "956c6888630b66c0fdfc0c7b9f270a068176bf5b8cf50b0a87b3748ea90e69bb"
+    },
+    {
+      "name": "Weathered graphite flat cap · AO and roughness",
+      "width": 815,
+      "height": 256,
+      "raw": "49232f279d5cc4c96b8068bf3b49d8bbe1f5be309ace2d9923b0c36572e1d24e",
+      "png": "3b9519c90e9aa48c78148e34dd9da5a8d3bcc779d23f522aeb9d3a1bf9f84cce"
+    },
+    {
+      "name": "Weathered graphite flat cap · tangent normal",
+      "width": 815,
+      "height": 256,
+      "raw": "2dc6b89066c9e31ea011e63371d48b1ec1b60c9b1fb566e572151b3ef8d9f3e6",
+      "png": "de89d94640f3bee9eb45facf45a2d7ddbaea819f3da924081d4bbb11ee6a3c0d"
+    },
+    {
+      "name": "Fired brick and rubbed sandstone pigment",
+      "width": 1536,
+      "height": 512,
+      "raw": "5f0e13e3236188e04cc7ac6a82d9a20ee41e9276f4875e65f886a67fa96be2ed",
+      "png": "4a1e41cce11b1da5c381788fef9f2a34e418357976e3c1978e0c8846beb55a7f"
+    },
+    {
+      "name": "Fired brick and rubbed sandstone local AO & roughness",
+      "width": 1536,
+      "height": 512,
+      "raw": "2a7e9ff995309f2a66e9485a72430124babb6d52f948a53261231d96c1bd47ca",
+      "png": "50c6957b61fc0561239fc3ad054d7b7c16406d3a9495f0f1be5450c0d1aa3804"
+    },
+    {
+      "name": "Fired brick and rubbed sandstone meter normals",
+      "width": 1536,
+      "height": 512,
+      "raw": "41a1013bb51273e6b531ac32ee550d4ab02096ef001ff930aa065162b9a143bb",
+      "png": "855adebe286875e9ba814815963d9e7e974f7e2dd5348a51570a353bf5e0e05d"
+    }
+  ],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "finish",
+  "schema": "pei-detached-envelope-three-1",
+  "specimen": 17,
+  "originalRange": [
+    1176,
+    1260
+  ],
+  "roof": {
+    "triangles": 8,
+    "flatLocalY": 10.702981948852539,
+    "originalGeometry": true
+  },
+  "plan": {
+    "sides": 10,
+    "areaM2": 290.472294388921,
+    "toes": [
+      0.3233909606933594,
+      0.25726318359375,
+      0.23400020599365234,
+      0.22135448455810547,
+      0.19447803497314453,
+      0.18661785125732422,
+      0.14498329162597656,
+      0.13521099090576172,
+      0,
+      0.35080432891845703
+    ]
+  },
+  "custody": {
+    "signedSourceAllPosition": "e2d41b88f57c7bfb8cf676ac6a48e3bc0818cbe998ff18516b2cb856ede21eb4",
+    "selectedPosition": "c3013b7c2fd8771357d055be3148396c6756b056abf3b5468f23315a0ba65491",
+    "canonicalManifest": "6491e582f2b89061be9b4354c2bfac67406340ef4fdc4b05e3f66f70f45751a6",
+    "virtualOutlineOnly": true,
+    "measuredOpenings": false,
+    "survey": false
+  },
+  "additions": {
+    "retainedEarlierFront": {
+      "positions": 6714,
+      "openings": 27,
+      "modelRef": "Exact independent finish /17"
+    },
+    "separateIllustrativeReturns": 25,
+    "recessM": 0.22,
+    "oldFrontMaxAccessoryProjectionM": 0.115,
+    "newReturnMaxAllowedProjection": 0.091,
+    "newDetailSupports": 152,
+    "layout": {
+      "wall": [
+        1536,
+        900
+      ],
+      "roof": [
+        815,
+        256
+      ],
+      "padding": 16
+    }
+  }
+}
