@@ -1,0 +1,157 @@
+{
+  "scope": "Detached harbor-wall geometry. No surveyed windows, live receiver, shader or optics.",
+  "tileFromArt": [
+    0.8717554527901009,
+    0,
+    0.48994125212184986,
+    0,
+    0,
+    1,
+    0,
+    0,
+    -0.48994125212184986,
+    0,
+    0.8717554527901009,
+    0,
+    971.3538818359375,
+    15.979467391967773,
+    -798.9147338867188,
+    1
+  ],
+  "retired": [
+    3525,
+    3531
+  ],
+  "retainedRoof": [
+    3537,
+    3549
+  ],
+  "existingCrockettExclusion": [
+    6957,
+    7005
+  ],
+  "vertices": 1482,
+  "triangles": 494,
+  "coveredOriginalPerimeter": [
+    {
+      "numberOfSegments": 7,
+      "maxModeledGapM": 7.605818090894445e-7
+    },
+    {
+      "numberOfSegments": 7,
+      "maxModeledGapM": 7.605818090894445e-7
+    },
+    {
+      "numberOfSegments": 8,
+      "maxModeledGapM": 0
+    },
+    {
+      "numberOfSegments": 8,
+      "maxModeledGapM": 0
+    }
+  ],
+  "derivedMaterialGroups": [
+    "Original weathered sage-green thin-panel walls and rough lower mineral foot",
+    "Muted folded fascia, casing and short rain-breaks",
+    "Carved low mortar sill and grade-fitting cast threshold",
+    "Real deep old-facing inward corners",
+    "Rich low gray-green rolled stop and inset muntin",
+    "Subdued blue-green dielectric backed display glass",
+    "Soft worn olive dielectric backed glass",
+    "Hazy upper dielectric glass without transparency"
+  ],
+  "drawGoal": 1,
+  "onlySides": [
+    4
+  ],
+  "parts": [
+    {
+      "side": 4,
+      "kind": "physical showroom",
+      "maxOut": 0
+    },
+    {
+      "side": 4,
+      "kind": "low scraped cast sill",
+      "maxOut": 0.079
+    },
+    {
+      "side": 4,
+      "kind": "small folded caps under the fascia",
+      "maxOut": 0.049
+    },
+    {
+      "side": 4,
+      "kind": "physical clerestory",
+      "maxOut": 0
+    },
+    {
+      "side": 4,
+      "kind": "low scraped cast sill",
+      "maxOut": 0.062
+    },
+    {
+      "side": 4,
+      "kind": "small folded caps under the fascia",
+      "maxOut": 0.049
+    },
+    {
+      "side": 4,
+      "kind": "physical paired",
+      "maxOut": 0
+    },
+    {
+      "side": 4,
+      "kind": "low scraped cast sill",
+      "maxOut": 0.062
+    },
+    {
+      "side": 4,
+      "kind": "small folded caps under the fascia",
+      "maxOut": 0.049
+    },
+    {
+      "side": 4,
+      "kind": "shallow folded fascia beneath the stock roof",
+      "maxOut": 0.062
+    },
+    {
+      "side": 4,
+      "kind": "stone and panel meeting course",
+      "maxOut": 0.044
+    },
+    {
+      "side": 4,
+      "kind": "subtle upper reveal strip, not a second story",
+      "maxOut": 0.037
+    }
+  ],
+  "parentArt": "tools/art/souris-ordinary-envelope-50",
+  "oneOpaqueDrawIntent": true,
+  "boolMount": false,
+  "sharedGlassDepthM": 0.24,
+  "knownAuthoredOpenings": 3,
+  "material": "Opaque matte grouping with physical openings; no inherited photograph or exact studio material",
+  "lanes": {
+    "position.bin": {
+      "bytes": 17784,
+      "sha256": "a6ebf6532bae6130b74131bf52b6030d60b3496349baeb77374b576597f5129c"
+    },
+    "normal.bin": {
+      "bytes": 17784,
+      "sha256": "806d0c723e6060ea59b0a20109e2f2f4dac688e6a4c921286dd6c1f83fa9e85f"
+    },
+    "color.bin": {
+      "bytes": 17784,
+      "sha256": "fe936355a4f06355f52804bfdec62da837a56584a4b6d1a77b26588c0b26f35e"
+    },
+    "sourisRoughness.bin": {
+      "bytes": 5928,
+      "sha256": "6a21edbcdbb15b9fe523cc9cc40ef25004320b42d3d68253dded7a67ec638864"
+    },
+    "old-residual-index.bin": {
+      "bytes": 68394,
+      "sha256": "bea4766fb41c969cafbef8ba60b810f4705cbfac41e51f4731e2a47a303870af"
+    }
+  }
+}

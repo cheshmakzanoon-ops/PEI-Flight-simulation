@@ -1,0 +1,346 @@
+{
+  "r": {
+    "scope": "Detached harbor-wall geometry. No surveyed windows, live receiver, shader or optics.",
+    "tileFromArt": [
+      0.8717554527901009,
+      0,
+      0.48994125212184986,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.48994125212184986,
+      0,
+      0.8717554527901009,
+      0,
+      971.3538818359375,
+      15.979467391967773,
+      -798.9147338867188,
+      1
+    ],
+    "retired": [
+      3525,
+      3531
+    ],
+    "retainedRoof": [
+      3537,
+      3549
+    ],
+    "existingCrockettExclusion": [
+      6957,
+      7005
+    ],
+    "vertices": 1482,
+    "triangles": 494,
+    "coveredOriginalPerimeter": [
+      {
+        "numberOfSegments": 7,
+        "maxModeledGapM": 7.605818090894445e-7
+      },
+      {
+        "numberOfSegments": 7,
+        "maxModeledGapM": 7.605818090894445e-7
+      },
+      {
+        "numberOfSegments": 8,
+        "maxModeledGapM": 0
+      },
+      {
+        "numberOfSegments": 8,
+        "maxModeledGapM": 0
+      }
+    ],
+    "derivedMaterialGroups": [
+      "Original weathered sage-green thin-panel walls and rough lower mineral foot",
+      "Muted folded fascia, casing and short rain-breaks",
+      "Carved low mortar sill and grade-fitting cast threshold",
+      "Real deep old-facing inward corners",
+      "Rich low gray-green rolled stop and inset muntin",
+      "Subdued blue-green dielectric backed display glass",
+      "Soft worn olive dielectric backed glass",
+      "Hazy upper dielectric glass without transparency"
+    ],
+    "drawGoal": 1,
+    "onlySides": [
+      4
+    ],
+    "parts": [
+      {
+        "side": 4,
+        "kind": "physical showroom",
+        "maxOut": 0
+      },
+      {
+        "side": 4,
+        "kind": "low scraped cast sill",
+        "maxOut": 0.079
+      },
+      {
+        "side": 4,
+        "kind": "small folded caps under the fascia",
+        "maxOut": 0.049
+      },
+      {
+        "side": 4,
+        "kind": "physical clerestory",
+        "maxOut": 0
+      },
+      {
+        "side": 4,
+        "kind": "low scraped cast sill",
+        "maxOut": 0.062
+      },
+      {
+        "side": 4,
+        "kind": "small folded caps under the fascia",
+        "maxOut": 0.049
+      },
+      {
+        "side": 4,
+        "kind": "physical paired",
+        "maxOut": 0
+      },
+      {
+        "side": 4,
+        "kind": "low scraped cast sill",
+        "maxOut": 0.062
+      },
+      {
+        "side": 4,
+        "kind": "small folded caps under the fascia",
+        "maxOut": 0.049
+      },
+      {
+        "side": 4,
+        "kind": "shallow folded fascia beneath the stock roof",
+        "maxOut": 0.062
+      },
+      {
+        "side": 4,
+        "kind": "stone and panel meeting course",
+        "maxOut": 0.044
+      },
+      {
+        "side": 4,
+        "kind": "subtle upper reveal strip, not a second story",
+        "maxOut": 0.037
+      }
+    ]
+  },
+  "attrs": {
+    "position": {
+      "name": "position.bin",
+      "sha": "a6ebf6532bae6130b74131bf52b6030d60b3496349baeb77374b576597f5129c",
+      "item": 3,
+      "type": "Float32Array",
+      "count": 1482
+    },
+    "normal": {
+      "name": "normal.bin",
+      "sha": "806d0c723e6060ea59b0a20109e2f2f4dac688e6a4c921286dd6c1f83fa9e85f",
+      "item": 3,
+      "type": "Float32Array",
+      "count": 1482
+    },
+    "color": {
+      "name": "color.bin",
+      "sha": "fe936355a4f06355f52804bfdec62da837a56584a4b6d1a77b26588c0b26f35e",
+      "item": 3,
+      "type": "Float32Array",
+      "count": 1482
+    },
+    "sourisRoughness": {
+      "name": "sourisRoughness.bin",
+      "sha": "6a21edbcdbb15b9fe523cc9cc40ef25004320b42d3d68253dded7a67ec638864",
+      "item": 1,
+      "type": "Float32Array",
+      "count": 1482
+    },
+    "remainingE": {
+      "name": "remainingE.bin",
+      "sha": "bea4766fb41c969cafbef8ba60b810f4705cbfac41e51f4731e2a47a303870af",
+      "item": 1,
+      "type": "Uint16Array",
+      "count": 34197
+    }
+  },
+  "sculptureGroups": [
+    {
+      "start": 0,
+      "count": 282,
+      "materialIndex": 0
+    },
+    {
+      "start": 282,
+      "count": 120,
+      "materialIndex": 3
+    },
+    {
+      "start": 402,
+      "count": 138,
+      "materialIndex": 4
+    },
+    {
+      "start": 540,
+      "count": 54,
+      "materialIndex": 5
+    },
+    {
+      "start": 594,
+      "count": 792,
+      "materialIndex": 6
+    },
+    {
+      "start": 1386,
+      "count": 18,
+      "materialIndex": 9
+    },
+    {
+      "start": 1404,
+      "count": 36,
+      "materialIndex": 10
+    },
+    {
+      "start": 1440,
+      "count": 42,
+      "materialIndex": 11
+    }
+  ],
+  "mat": [
+    {
+      "name": "Original weathered sage-green thin-panel walls and rough lower mineral foot",
+      "color": [
+        0.3371636150376657,
+        0.36130677977297226,
+        0.2917706498067337
+      ],
+      "rough": 1,
+      "vertexColors": false
+    },
+    {
+      "name": "Rain-dark finish on the exact original broad flat roof",
+      "color": [
+        0.07036009568874305,
+        0.09305896283800832,
+        0.07036009568874305
+      ],
+      "rough": 1,
+      "vertexColors": false
+    },
+    {
+      "name": "Unmeasured underside at the original virtual slope",
+      "color": [
+        0.09989872823822872,
+        0.09530746662221588,
+        0.0722718506743852
+      ],
+      "rough": 1,
+      "vertexColors": false
+    },
+    {
+      "name": "Muted folded fascia, casing and short rain-breaks",
+      "color": [
+        0.12743768042608497,
+        0.15292615198613213,
+        0.12213877222015301
+      ],
+      "rough": 0.84,
+      "vertexColors": true
+    },
+    {
+      "name": "Carved low mortar sill and grade-fitting cast threshold",
+      "color": [
+        0.34670405634441115,
+        0.3277780980458375,
+        0.24228112245478564
+      ],
+      "rough": 0.92,
+      "vertexColors": true
+    },
+    {
+      "name": "Real deep old-facing inward corners",
+      "color": [
+        0.23455058215026167,
+        0.2501582847191642,
+        0.20507873637973145
+      ],
+      "rough": 0.96,
+      "vertexColors": true
+    },
+    {
+      "name": "Rich low gray-green rolled stop and inset muntin",
+      "color": [
+        0.08021982030622662,
+        0.10702310296918527,
+        0.09084171117479915
+      ],
+      "rough": 0.78,
+      "vertexColors": true
+    },
+    {
+      "name": "Slightly rubbed slate-green painted entry",
+      "color": [
+        0.09758734713304495,
+        0.13563332964548108,
+        0.09530746662221588
+      ],
+      "rough": 0.81,
+      "vertexColors": true
+    },
+    {
+      "name": "Nonluminous shutter lath and matte backing",
+      "color": [
+        0.07818742179702069,
+        0.09305896283800832,
+        0.07618538147321911
+      ],
+      "rough": 0.92,
+      "vertexColors": true
+    },
+    {
+      "name": "Subdued blue-green dielectric backed display glass",
+      "color": [
+        0.08021982030622662,
+        0.14702726648767014,
+        0.16513219449147767
+      ],
+      "rough": 0.25,
+      "vertexColors": true
+    },
+    {
+      "name": "Soft worn olive dielectric backed glass",
+      "color": [
+        0.12213877222015301,
+        0.16513219449147767,
+        0.14412847084818123
+      ],
+      "rough": 0.34,
+      "vertexColors": true
+    },
+    {
+      "name": "Hazy upper dielectric glass without transparency",
+      "color": [
+        0.19806931954941637,
+        0.23455058215026167,
+        0.22322795730611386
+      ],
+      "rough": 0.42,
+      "vertexColors": true
+    },
+    {
+      "name": "Patinated low-key hardware",
+      "color": [
+        0.158960835050774,
+        0.13013647668074665,
+        0.0722718506743852
+      ],
+      "rough": 0.72,
+      "vertexColors": true
+    }
+  ],
+  "exactHostSource": "ff469d613333fb0d7460c9868bfe33a539b084317ce160efee68dd090bd8af47",
+  "studioSculpture": "d024c51f31ac6dbab298121a718c63ad9625a2821b80459be9064cf887c5ced6",
+  "vertexShader": "aa387ea9e4e2ac02930f0216d7257dc16e900d95b45fb53e8076863c83dc4b57",
+  "fragmentShader": "45fe85b3f5b8e54d9c0d02ac465b13c42e347d1fc1befa77008c2275c5b784b5"
+}
