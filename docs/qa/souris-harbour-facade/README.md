@@ -3,9 +3,18 @@
 The ordinary **Souris · waterfront pass** can use an authored front wall on one
 existing waterfront building. The former repeated flat windows are replaced by
 modeled recessed windows in two distinct patterns, with an opaque ribbed casing.
-The roof, other walls, nearby buildings, terrain, road material and controls stay
+The other walls, nearby buildings, terrain, road material and controls stay
 unchanged. The appearance is an illustrative fit to the dated building footprint,
 not a current storefront or window survey.
+
+At **1280 × 720** only, independent optional preparation can add the
+[flat roof finish](../../../tools/art/souris-ordinary-envelope-50/roof-finish/)
+to the same building. The outline and all four underlying roof triangles stay
+unchanged. The ordinary Begin Flight button does not wait for the finish:
+a flight begun with only the wall ready retains the original roof, even if the roof
+finish arrives later. At 1080 × 700 the optional roof module is not requested.
+The [normal flight activation record](roof-retail-verification.json) covers
+these three cases and records the view-change return to the original building.
 
 In Chase at **1080 × 700** or **1280 × 720**, with device pixel ratio 1 and
 the supported four-sample WebGL 2 renderer, Dispatch gives a short readiness

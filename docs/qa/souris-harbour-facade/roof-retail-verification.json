@@ -1,0 +1,125 @@
+{
+  "scope": "One Souris waterfront building only. Ordinary route selector and actual trusted Begin, no diagnostics or test route in the app.",
+  "sourceTested": "2d620c4171179dc8a86155d87b0b48ee0ffc6c48955b96acac0d01ab831f5b75",
+  "builtAppSha256": "ec71c130ea79b117179d3f5abc4a74920c85be25bda4a1fd581a6a85abc04b5d",
+  "nativeReceiptSha256": "d76ac4026cda547da0cdb0bfa771ef41d6e64b8a1253ee54347858340b33b43c",
+  "testDriverSha256": "0dc3600b5b07d4c860640119e9391ff69ae35e505d84c304e1cf80e929a51a0a",
+  "nativeBrowserSha256": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "originalTileRangeSha256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+  "cases": {
+    "wide-ready": {
+      "viewport": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1,
+      "rawNativeSha256": "02220612acca7e046e56f794943e388dc7c74714dbed1bcb90874a7b155a8656",
+      "roofRequests": 1,
+      "verified": {
+        "dispatchExactOld": 29,
+        "FlightNativeRows": 117,
+        "continuousObservedPairs": 4,
+        "witnesses": {
+          "early": {
+            "ordinal": 157,
+            "index": 108,
+            "station": -2.8491656932098097,
+            "lateral": 0.0009635656961062022
+          },
+          "later": {
+            "ordinal": 160,
+            "index": 111,
+            "station": 12.607544418654822,
+            "lateral": 0.0013891796544147927
+          }
+        },
+        "afterRealViews": [
+          {
+            "view": "Cockpit V",
+            "ordinal": 165,
+            "oldNativeRows": 8
+          },
+          {
+            "view": "Wide chase V",
+            "ordinal": 173,
+            "oldNativeRows": 8
+          },
+          {
+            "view": "Chase V",
+            "ordinal": 181,
+            "oldNativeRows": 8
+          }
+        ]
+      }
+    },
+    "wide-roof-deferred": {
+      "viewport": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1,
+      "rawNativeSha256": "ea8d5e6fe3a115c51b979bec91444c20d407d25dba424c4986d40068466e4695",
+      "roofRequests": 1,
+      "verified": {
+        "dispatchExactOld": 22,
+        "FlightNativeRows": 112,
+        "continuousObservedPairs": 3,
+        "witnesses": {
+          "early": {
+            "ordinal": 149,
+            "index": 104,
+            "station": 1.1601230022289255,
+            "lateral": 0.002117814975773069
+          },
+          "later": {
+            "ordinal": 151,
+            "index": 106,
+            "station": 11.46260933364976,
+            "lateral": 0.00020085035244252848
+          }
+        },
+        "afterRealViews": [],
+        "deferredRoof": {
+          "releaseOrdinal": 51,
+          "physicalBefore": 7,
+          "physicalAfter": 105
+        }
+      }
+    },
+    "narrow-wall-only": {
+      "viewport": [
+        1080,
+        700
+      ],
+      "devicePixelRatio": 1,
+      "rawNativeSha256": "f8d837213cb00603f96f4e246433b2ebb6f0642c19dc8cd3365fd8ff85fb543f",
+      "roofRequests": 0,
+      "verified": {
+        "dispatchExactOld": 23,
+        "FlightNativeRows": 116,
+        "continuousObservedPairs": 3,
+        "witnesses": {
+          "early": {
+            "ordinal": 171,
+            "index": 109,
+            "station": 1.1716165858020042,
+            "lateral": 0.003407297668832999
+          },
+          "later": {
+            "ordinal": 173,
+            "index": 111,
+            "station": 11.464466515801591,
+            "lateral": 0.0010633782479775925
+          }
+        },
+        "afterRealViews": []
+      }
+    }
+  },
+  "unchanged": [
+    "other building walls and roofs",
+    "terrain and scenery outside the existing four roof triangles",
+    "aircraft and physics"
+  ],
+  "limitations": "Original illustrative finish on a dated outline, not a roof survey or a town-wide improvement."
+}

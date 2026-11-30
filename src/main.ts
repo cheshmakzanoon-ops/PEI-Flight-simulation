@@ -1092,6 +1092,7 @@ async function run(){
   reposition(i);
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
    if(!side4?.begin(side4Departure,trustedBegin&&!requestedBuildingPreview,f))retireSide4();
+   else side4Art?.sealRoof();
   }else retireSide4();
   princeDispatchClearance=princeReadyAtClick?f:undefined;
   princeMeasuredFlight=undefined;princeHeldFlight=undefined;
@@ -1762,7 +1763,8 @@ async function run(){
   void (async()=>{
    const m=await import('./render/souris-side4/assembled-side4.mjs');
    if(!dispatch())return;
-   const art=await m.prepareSide4ForVerifiedOwner(offer,scene,()=>side4PaintPermit===run&&run.phase==='active');
+   const art=await m.prepareSide4WithOptionalWideRoof(offer,scene,
+    ()=>side4PaintPermit===run&&run.phase==='active',innerWidth===1280&&innerHeight===720);
    if(!art)return;
    if(!dispatch()){art.retire();return;}
    if(run.accept(token,side4DispatchState(offer),{present:art.ready,dispose:art.retire}))side4Art=art;

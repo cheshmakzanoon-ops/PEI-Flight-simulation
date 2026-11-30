@@ -110,8 +110,10 @@ the playable scenery. The previously packaged private updates are unchanged.
 
 On **Souris · waterfront pass**, Chase at 1080×700 or 1280×720 (DPR 1) can
 use the authored [harbour-facing façade](docs/qa/souris-harbour-facade/)
-when Dispatch shows that it is ready. It replaces one wall only and leaves the rest of the town
-unchanged.
+when Dispatch shows that it is ready. At 1280×720, a separate optional finish
+adds restrained weathering to the same building’s flat roof if it is ready when
+you begin. An early departure does not wait for that finish. No other buildings,
+street surfaces, or terrain are changed.
 
 ### Essential controls
 
