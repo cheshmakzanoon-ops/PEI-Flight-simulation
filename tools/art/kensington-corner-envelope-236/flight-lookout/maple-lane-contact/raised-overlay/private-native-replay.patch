@@ -1,0 +1,5967 @@
+diff --git a/src/main.ts b/src/main.ts
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -166,6 +166,7 @@
+ import { DALTON_CAMPUS_LABEL, DALTON_CAMPUS_ROUTE, daltonCampusReloadFallback, daltonCampusRequested,
+  daltonCampusSiteAdmitted, daltonCampusTakeReady } from './app/dalton-campus-option.ts';
+ import { clamp, RAD, geographic } from './sim/geo.ts';
++import {terrainLookout,type LookoutSide} from './sim/lookout-view.ts';
+ import {observerView} from './sim/observer-view.ts';
+ import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
+ import {verifyDecodedCover} from './sim/cover-proof.ts';
+@@ -206,7 +207,10 @@
+  // Strip only our exact authorized literal flag inside the inherited
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+- const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const portState=frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&mapleContactOverlay=1&sceneryObserver&diagnostics';
++ const terrainSide:LookoutSide|undefined=portState||frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=port&sceneryObserver&diagnostics'?'port':
++  frontChoice.stockSearch==='?departure=kensington-broadway-low&terrainLookout=starboard&sceneryObserver&diagnostics'?'starboard':undefined;
++ const originalSearch=terrainSide?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -239,7 +243,7 @@
+  if(withLightStock!==standardURL.search)standardURL.search=withLightStock;
+  const datedCapeStand=northCapeStandOption(standardSearch);
+  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
+- const kChoice=kensingtonEnvelopeChoice(originalSearch);
++ const kChoice=terrainSide?'stock':kensingtonEnvelopeChoice(originalSearch);
+  const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+   standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
+  // Keep the same Point Prim approach in Standard and in its stock comparison.
+@@ -1717,6 +1721,23 @@
+    if(princeRequest===request){princeSourceFinished=!request.signal.aborted;princeRequest=undefined;}
+   });
+  };
++ let lookoutRadius=0,lookoutIsMounted=false,lookoutMargin=0,lookoutQueued=false;
++ let lookoutCapture:unknown;
++ const lookoutFrame=()=>({
++   side:terrainSide,mode:ui.mode,view,d:kD(),time:f.time,active:lookoutIsMounted,marginM:lookoutMargin,airframeRadiusM:lookoutRadius,
++   eye:camera.position.toArray(),inverse:camera.matrixWorldInverse.toArray(),projection:camera.projectionMatrix.toArray(),
++   route:SITES[activeSite]?.id,airframe:[f.x,f.y,f.z],heading:f.heading,
++ });
++ if(terrainSide){
++  Object.defineProperty(window,'kensingtonLookoutState',{value:lookoutFrame});
++  Object.defineProperty(window,'kensingtonLookoutNative',{value:Object.freeze({
++   request:()=>{
++    if(lookoutQueued||lookoutCapture||view!==3||ui.mode!=='flight'||kD()>=230||!kRaster())return false;
++    lookoutQueued=true;return true;
++   },
++   result:()=>lookoutCapture,
++  })});
++ }
+  const tgt=new THREE.Vector3(),eye=new THREE.Vector3(),forward=new THREE.Vector3(),up=new THREE.Vector3(),right=new THREE.Vector3(),rot=new THREE.Quaternion(),aim=new THREE.Vector3(),groundY=new THREE.Vector3();
+  const liveCasters=(x:number,z:number,d:number,out:THREE.Mesh[])=>buildings?.drawableCasters(x,z,d,out);
+  const diagnostic=import.meta.env.DEV||new URLSearchParams(standardSearch).has('diagnostics');
+@@ -1741,10 +1762,13 @@
+    format:[gl.RED_BITS,gl.GREEN_BITS,gl.BLUE_BITS,gl.ALPHA_BITS,gl.DEPTH_BITS,gl.SAMPLES].map(x=>gl.getParameter(x))};
+  };
+  const kNative=(paint:()=>void)=>{
+-  const arrays=gl.drawArrays,elements=gl.drawElements,trace:number[][]=[];
++  if(!(gl instanceof WebGL2RenderingContext))throw Error('Native geometry study requires WebGL 2');
++  const arrays=gl.drawArrays,elements=gl.drawElements,arraysI=gl.drawArraysInstanced,elementsI=gl.drawElementsInstanced,trace:number[][]=[];
+   gl.drawArrays=function(mode,start,count){Reflect.apply(arrays,this,[mode,start,count]);trace.push([0,mode,start,count]);};
+   gl.drawElements=function(mode,count,type,offset){Reflect.apply(elements,this,[mode,count,type,offset]);trace.push([1,mode,count,type,offset]);};
+-  try{paint();}finally{gl.drawArrays=arrays;gl.drawElements=elements;}
++  gl.drawArraysInstanced=function(mode,start,count,instances){Reflect.apply(arraysI,this,[mode,start,count,instances]);trace.push([2,mode,start,count,instances]);};
++  gl.drawElementsInstanced=function(mode,count,type,offset,instances){Reflect.apply(elementsI,this,[mode,count,type,offset,instances]);trace.push([3,mode,count,type,offset,instances]);};
++  try{paint();}finally{gl.drawArrays=arrays;gl.drawElements=elements;gl.drawArraysInstanced=arraysI;gl.drawElementsInstanced=elementsI;}
+   return {...kReadCurrent(),trace};
+  };
+  const submitWorld=()=>{
+@@ -1758,6 +1782,60 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(portState&&portStage&&portHeld()&&ui.mode==='paused'&&view===3&&lookoutIsMounted&&portRequest&&!portResult){
++     const paint=()=>renderer.render(scene,camera),pose=portPose();portRequest=false;
++     const native=portStage;let proof:ReturnType<typeof native.draw>;
++     const raw={original:kNative(()=>{proof=native.draw('stock',paint);}),restore:kNative(paint)};
++     portNeutralRaw=raw;
++     const exact=pose===portPose()&&raw.original.rgba===raw.restore.rgba&&
++       JSON.stringify(raw.original.trace)===JSON.stringify(raw.restore.trace);
++     void Promise.resolve(proof!).then(stock=>{portResult={raw,pose,actual:lookoutFrame(),d:kD(),exact,stock,road:native.stockRoad,mesh:native.proof};});
++
++    }
++    else if(portState&&portStage&&portAuthorized()&&portPermit&&!portActive){
++     const paint=()=>renderer.render(scene,camera),stage=portStage,pose=portPose(),permit=portPermit;
++     if(!maplePrecheck&&!mapleChecking){
++      mapleChecking=true;
++      const old=kNative(paint);let evidence:ReturnType<typeof stage.draw>;
++      const neutral=kNative(()=>{evidence=stage.draw('neutral',paint);}),restored=kNative(paint);
++      const base=old.trace.map(a=>a.join(',')).join(';'),control=restored.trace.map(a=>a.join(',')).join(';');
++      const rejoin=neutral.trace.map(a=>a.join(',')).join(';');
++      // The original sorted command list must remain identical: one
++      // later 1524-vertex no-depth/no-color control is the only inserted slot.
++      const extra=[0,4,0,1524].join(',');
++      const ordered=neutral.trace.length===old.trace.length+1&&neutral.trace.filter(x=>x.join(',')===extra).length===1&&
++       neutral.trace.filter(x=>x.join(',')!==extra).map(x=>x.join(',')).join(';')===base;
++      const exact=old.rgba===neutral.rgba&&old.rgba===restored.rgba&&base===control&&ordered&&
++       old.rgba===portNeutralRaw?.original.rgba&&pose===portPose();
++      void Promise.resolve(evidence!).then(native=>{
++       mapleChecking=false;
++       if(!exact||!native?.stockSourceExact||native.matches!==1||native.roadDraws!==1||native.overlayDraws!==1||!portAuthorized()){
++        portActive={raw:{original:old,neutral,restore:restored},pose,permit,stable:false,
++          diagnostic:{check:'native-neutral-refused',exact,ordered,base,control,rejoin,native}};
++        portPermit=undefined;stage.close();portStage=undefined;return;
++       }
++       maplePrecheck={old,neutral,restored,native};
++      });
++     }else if(maplePrecheck){
++      const raw:Record<string,ReturnType<typeof kNative>>={},reads:Record<string,ReturnType<typeof stage.draw>>={};
++      try{
++       raw.original=kNative(paint);raw.neutral=maplePrecheck.neutral;
++       if(raw.original.rgba!==maplePrecheck.old.rgba||JSON.stringify(raw.original.trace)!==JSON.stringify(maplePrecheck.old.trace)||
++          raw.original.rgba!==portNeutralRaw?.original.rgba||pose!==portSeal?.fingerprint)
++        throw Error('original native frame moved after Maple neutral gate');
++       for(const k of ['raised','finished','repeat'] as const){
++        raw[k]=kNative(()=>{reads[k]=stage.draw(k==='repeat'?'finished':k,paint);});
++       }
++       raw.restore=kNative(paint);
++       portActive={raw,pose,actual:lookoutFrame(),permit,stable:pose===portPose()&&raw.original.rgba===raw.restore.rgba&&
++        raw.finished.rgba===raw.repeat.rgba&&JSON.stringify(raw.original.trace)===JSON.stringify(raw.restore.trace)&&
++        JSON.stringify(raw.finished.trace)===JSON.stringify(raw.repeat.trace)};
++       const neutral=maplePrecheck.native;
++       void Promise.all(Object.entries(reads).map(async([k,v])=>[k,await v])).then(v=>{portProof={neutral,...Object.fromEntries(v)};});
++      }catch(e){paint();portActive={raw,pose,error:String(e)};}
++      finally{portPermit=undefined;stage.close();portStage=undefined;}
++     }else paint();
++    }
+     else if(kPilot){
+      const eligible=kRequested&&!kConsumed&&kPilot.active()&&kFlight()&&ui.mode==='flight'&&view===3&&kD()>=235&&kD()<241&&
+       kRaster()&&gl.drawingBufferWidth===innerWidth&&gl.drawingBufferHeight===innerHeight&&gl.getParameter(gl.SAMPLES)===4;
+@@ -1785,7 +1863,71 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ let portStage:Awaited<ReturnType<typeof import('./render/kensington-maple/stage.ts').prepareMaple>>;
++ let portBusy=false,portRequest=false,portResult:unknown,portActive:unknown,portProof:unknown,portError:string|undefined;
++ const portCtx=portState?crypto.randomUUID():'',portHref=location.href;
++ type PortGrant={context:string;seal:string;review:string;neutralReceipt:string;scope:'maple-raised-overlay-only'};
++ let portSeal:Readonly<{context:string;fingerprint:string;seal:string}>|undefined,portPermit:PortGrant|undefined;
++ let portNeutralRaw:Record<string,ReturnType<typeof kNative>>|undefined;
++ let mapleChecking=false;
++ let maplePrecheck:Readonly<{
++  old:ReturnType<typeof kNative>;neutral:ReturnType<typeof kNative>;restored:ReturnType<typeof kNative>;
++  native:NonNullable<Awaited<ReturnType<NonNullable<typeof portStage>['draw']>>>;
++ }>|undefined;
++ const portHeld=()=>portState&&location.href===portHref&&!world.activeGroundGrade&&!world.buildingShadows&&
++  ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE&&kRaster()&&innerWidth===1200&&innerHeight===760&&
++  ['dispatch','flight','paused'].includes(ui.mode)&&f.status==='flying';
++ const portPose=()=>JSON.stringify([lookoutFrame(),world.visualGroundEpoch]);
++ const portAuthorized=()=>!!portPermit&&!!portSeal&&!portActive&&portHeld()&&ui.mode==='paused'&&view===3&&lookoutIsMounted&&
++   portPermit.context===portCtx&&portPermit.seal===portSeal.seal&&portPose()===portSeal.fingerprint;
++ const portDigest=(x:string)=>crypto.subtle.digest('SHA-256',new TextEncoder().encode(x)).then(
++   b=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join(''));
++ const portObserve=()=>{
++  if(!portHeld()||portStage||portBusy||portResult||portError)return;
++  const road=roads?.kensingtonOriginalRoad(),ground=world.kensingtonGroundOwner();
++  if(!road||!ground||terrainSha!==KENSINGTON_TILE.terrain)return;
++  portBusy=true;
++  void import('./render/kensington-maple/stage.ts').then(m=>m.prepareMaple(road,ground,renderer,scene,camera,portHeld,portAuthorized))
++   .then(q=>{if(!q)portError='signed stock geometry did not prepare';else portStage=q;})
++   .catch(e=>{portError=String(e);}).finally(()=>{portBusy=false;});
++ };
++ if(portState){
++  const close=()=>{portStage?.close();portStage=undefined;};
++  window.addEventListener('pagehide',close,{once:true});renderer.domElement.addEventListener('webglcontextlost',close,{once:true});
++  Object.defineProperty(window,'kensingtonMapleOverlay',{value:Object.freeze({
++   state:()=>({ready:!!portStage,loading:portBusy,pose:lookoutFrame(),error:portError,checked:!!portResult}),
++   request:()=>{
++    if(!portStage||!portHeld()||portRequest||portResult||ui.mode!=='paused'||view!==3||!lookoutIsMounted||kD()<235||kD()>255)return false;
++    portRequest=true;return true;
++   },
++   result:()=>portResult,
++   native:()=>portProof,
++   finish:()=>portActive,
++   seal:async()=>{
++    const raw=portNeutralRaw;
++    if(!raw||!portStage||portSeal||!portHeld()||ui.mode!=='paused'||view!==3||!lookoutIsMounted||
++       raw.original.rgba!==raw.restore.rgba||JSON.stringify(raw.original.trace)!==JSON.stringify(raw.restore.trace))return;
++    const fingerprint=portPose(),seal=await portDigest(JSON.stringify([portCtx,fingerprint,await portDigest(raw.original.rgba)]));
++    if(portPose()!==fingerprint)return;
++    return portSeal=Object.freeze({context:portCtx,fingerprint,seal});
++   },
++   authorize:(q:PortGrant)=>{
++    if(!q||q.scope!=='maple-raised-overlay-only'||portPermit||portActive||!portSeal||!portStage||
++       q.context!==portCtx||q.seal!==portSeal.seal||portSeal.fingerprint!==portPose()||
++       !/^[a-f0-9]{64}$/.test(q.review)||!/^[a-f0-9]{64}$/.test(q.neutralReceipt))return false;
++    portPermit=q;return true;
++   },
++  })});
++ }
++ const standardBody=()=>{
++   if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
++   if(portState)portObserve();
++   if(terrainSide&&lookoutQueued&&!lookoutCapture&&lookoutIsMounted&&view===3&&ui.mode==='flight'&&kD()>=235&&kD()<257&&kRaster()){
++    const pose=lookoutFrame();lookoutQueued=false;
++    try{lookoutCapture={pose,raster:kReadCurrent()};}
++    catch(e){lookoutCapture={pose,error:String(e)};}
++   }
++ };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+@@ -2164,6 +2306,20 @@
+   aircraft.needles[3].rotation.z=-dialAngle(DIALS[3],f.vertical*196.85);
+   rE.set(f.pitch,-f.heading,-f.bank+phase,'YXZ');rot.setFromEuler(rE);
+   forward.set(Math.sin(f.heading),0,-Math.cos(f.heading));right.set(Math.cos(f.heading),0,Math.sin(f.heading));
++  lookoutIsMounted=false;lookoutMargin=0;
++  let lookout:ReturnType<typeof terrainLookout>|undefined;
++  if(terrainSide&&view===3&&!cinematic&&SITES[activeSite]===KENSINGTON_ROUTE&&
++      (ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'){
++   if(!lookoutRadius){
++    aircraft.root.updateWorldMatrix(true,true);
++    const b=new THREE.Box3().setFromObject(aircraft.root,true),c=aircraft.root.position;
++    const bound=Math.hypot(Math.max(Math.abs(b.min.x-c.x),Math.abs(b.max.x-c.x)),
++     Math.max(Math.abs(b.min.y-c.y),Math.abs(b.max.y-c.y)),Math.max(Math.abs(b.min.z-c.z),Math.abs(b.max.z-c.z)));
++    if(Number.isFinite(bound)&&bound>0&&bound<37)lookoutRadius=bound+2;
++   }
++   if(lookoutRadius)lookout=terrainLookout({airframe:f,aspect:camera.aspect,radius:lookoutRadius,side:terrainSide,
++     groundAt:(x,z)=>world.groundHeight(x,z)});
++  }
+   if(cinematic){
+    // Dispatch backdrop deliberately offsets the aircraft to the right of the pilot desk.
+    eye.copy(aircraft.root.position).addScaledVector(forward,-15).addScaledVector(right,8.8);eye.y+=5.5;
+@@ -2172,6 +2328,9 @@
+   }else if(view===1){
+    eye.set(0,.73,-.36).applyQuaternion(rot).add(aircraft.root.position);
+    tgt.set(0,-.02,-50).applyQuaternion(rot).add(eye);up.copy(cameraUp).applyQuaternion(rot);
++  }else if(lookout){
++   eye.set(...lookout.eye);tgt.set(...lookout.target);up.copy(cameraUp);
++   lookoutIsMounted=true;lookoutMargin=lookout.airframeBackPlaneMargin;
+   }else if(view===3&&options.has('sceneryObserver')){
+    const v=observerView(f,camera.aspect);
+    eye.set(...v.eye);tgt.set(...v.target);up.copy(cameraUp);
+@@ -2181,7 +2340,7 @@
+    up.copy(cameraUp);
+   }
+   eye.y=Math.max(eye.y,world.groundHeight(eye.x,eye.z)+.58);
+-  if(snap||view===1){camera.position.copy(eye);aim.copy(tgt);}else{
++  if(snap||view===1||lookout){camera.position.copy(eye);aim.copy(tgt);}else{
+     camera.position.lerp(eye,1-Math.exp(-delta*7));aim.lerp(tgt,1-Math.exp(-delta*10));
+   }
+   snap=false;camera.up.copy(up);camera.lookAt(aim);camera.updateMatrixWorld();
+diff --git a/src/render/roads.ts b/src/render/roads.ts
+--- a/src/render/roads.ts
++++ b/src/render/roads.ts
+@@ -96,6 +96,23 @@
+    const base=this.tileMaterial(t);if((m.material!==base&&m.material!==ours)||
+     base.customProgramCacheKey()!=='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1')return;
+    return {mesh:m,base:base as THREE.Material};
++  }
++  /** Read-only Kensington local candidate; does not stream, allocate,
++   * replace or mutate a road. The detached studio is not a source owner. */
++  kensingtonOriginalRoad(){
++   const key='-7,1',t=this.tiles.get(key),m=this.visible.get(key);
++   if(!t||!m||!(m.material instanceof THREE.MeshStandardMaterial))return;
++   const geometry=m.geometry,mat=m.material;
++   const resident=()=>this.sourceGeometrySha256==='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'&&
++    this.tiles.get(key)===t&&this.visible.get(key)===m&&this.root.visible&&m.visible&&m.parent===this.root&&
++    m.geometry===geometry&&m.material===mat&&mat===this.material&&mat===this.tileMaterial(t)&&this.pavement.state==='ready'&&
++    !this.seat&&!this.crossingsEnabled&&!this.nearPatches&&m.userData.inlandMode===''&&
++    m.position.x===t.x&&m.position.y===0&&m.position.z===t.z&&m.layers.mask===1&&m.matrixAutoUpdate&&m.matrixWorldAutoUpdate&&
++    m.quaternion.x===0&&m.quaternion.y===0&&m.quaternion.z===0&&m.quaternion.w===1&&
++    m.scale.x===1&&m.scale.y===1&&m.scale.z===1&&geometry.index===null&&geometry.groups.length===0&&
++    geometry.drawRange.start===0&&geometry.drawRange.count===Infinity&&geometry.getAttribute('position')?.count===9258;
++   if(!resident())return;
++   return Object.freeze({mesh:m as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,resident});
+   }
+   get pavementStatus(){return this.pavement.state;}
+   bordenStockRoads(){
+diff --git a/src/sim/lookout-view.ts b/src/sim/lookout-view.ts
+new file mode 100644
+--- /dev/null
++++ b/src/sim/lookout-view.ts
+@@ -0,0 +1,31 @@
++export type Vec3=readonly [number,number,number];
++export type LookoutSide='port'|'starboard';
++type Position=Readonly<{x:number;y:number;z:number;heading:number}>;
++type Inputs=Readonly<{airframe:Position;aspect:number;radius:number;side:LookoutSide;groundAt:(x:number,z:number)=>number}>;
++const add=(a:Vec3,b:Vec3):Vec3=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
++const mul=(a:Vec3,s:number):Vec3=>[a[0]*s,a[1]*s,a[2]*s];
++const neg=(a:Vec3):Vec3=>mul(a,-1);
++const dot=(a:Vec3,b:Vec3)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
++/** Optional stable wing-side eye. The airframe is still rendered normally;
++ * a conservative root-centred sphere stays entirely behind the view plane.
++ * No change to actual aircraft, height, physics, collision or world state. */
++export function terrainLookout(a:Inputs){
++ const s=a.side==='port'?-1:a.side==='starboard'?1:0,
++  {x,y,z,heading}=a.airframe,c:Vec3=[x,y,z],radius=a.radius;
++ if(!s||a.aspect<.2||a.aspect>8||!Number.isFinite(x+y+z+heading+radius+a.aspect)||radius<1||radius>40)return;
++ const f:Vec3=[Math.sin(heading),0,-Math.cos(heading)],side:Vec3=[s*Math.cos(heading),0,s*Math.sin(heading)];
++ const landscape=Math.max(1,1.05/a.aspect),margin=2.2,
++   toward=add(add(mul(side,35),mul(f,25)),[0,-28,0]),unit=mul(toward,1/Math.hypot(...toward));
++ let lateral=(radius+9)*Math.min(1.6,landscape),eye:Vec3|undefined,back=Infinity;
++ for(let pass=0;pass<3;pass++){
++  const p=add(add(c,mul(side,lateral)),add(mul(f,2.5),[0,5.1,0])),floor=a.groundAt(p[0],p[2]);
++  if(!Number.isFinite(floor))return;
++  eye=[p[0],Math.max(p[1],floor+.65),p[2]];
++  back=dot(add(c,neg(eye)),unit)+radius;
++  if(back<=-margin)break;
++  lateral+=((back+margin)/dot(side,unit))+1.1;
++  if(lateral>110)return;
++ }
++ if(!eye||back> -margin)return;
++ return Object.freeze({eye,target:add(eye,toward),unit,airframeBackPlaneMargin:-back,side:a.side,lateral});
++}
+diff --git a/src/render/kensington-maple/FIT.json b/src/render/kensington-maple/FIT.json
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/FIT.json
+@@ -0,0 +1,5121 @@
++{
++  "scope": "Separate Maple Lane broad earth/aggregate support below unchanged exact original road; no continuation, shoulder survey, transport change, or use of Broadway Q750 shape",
++  "prelock": "4a981c753f42bc709e2b845ea8cd56bee3e16ae06432e483870d8dc0c84d6d91",
++  "association": "a561e967d56acb80dbab13bb4b05adfe290b76b27f2f29aba02bb4d5ab23836a",
++  "origin": [
++    -33777.84387575147,
++    6559.6155523169155
++  ],
++  "along": [
++    -0.9545238312988331,
++    0.2981346264401318
++  ],
++  "across": [
++    0.2981346264401318,
++    0.9545238312988331
++  ],
++  "chordLength": 123.04225804493987,
++  "typedGroundMatrix": [
++    1,
++    0,
++    0,
++    0,
++    0,
++    1,
++    0,
++    0,
++    0,
++    0,
++    1,
++    0,
++    -33511.66958390932,
++    0.0,
++    6568.609494547921,
++    1
++  ],
++  "typedRoadMatrix": [
++    1,
++    0,
++    0,
++    0,
++    0,
++    1,
++    0,
++    0,
++    0,
++    0,
++    1,
++    0,
++    -32500,
++    0,
++    7500,
++    1
++  ],
++  "originalFloorFP": {
++    "position": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
++    "uv": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
++    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
++  },
++  "roadTopFromLiteralTypedStations": [
++    32.73337173461914,
++    33.720279693603516,
++    34.860130310058594,
++    36.49525451660156,
++    38.06487274169922,
++    39.20654296875
++  ],
++  "railP": {
++    "-1": [
++      [
++        -33778.6787109375,
++        32.73337173461914,
++        6556.94287109375
++      ],
++      [
++        -33802.16796875,
++        33.720279693603516,
++        6564.279541015625
++      ],
++      [
++        -33825.65734863281,
++        34.860130310058594,
++        6571.616149902344
++      ],
++      [
++        -33849.146728515625,
++        36.49525451660156,
++        6578.9527587890625
++      ],
++      [
++        -33872.63610839844,
++        38.06487274169922,
++        6586.2894287109375
++      ],
++      [
++        -33896.12536621094,
++        39.20654296875,
++        6593.626037597656
++      ]
++    ],
++    "1": [
++      [
++        -33777.00915527344,
++        32.73337173461914,
++        6562.2882080078125
++      ],
++      [
++        -33800.49841308594,
++        33.720279693603516,
++        6569.6248779296875
++      ],
++      [
++        -33823.98779296875,
++        34.860130310058594,
++        6576.961486816406
++      ],
++      [
++        -33847.47717285156,
++        36.49525451660156,
++        6584.298095703125
++      ],
++      [
++        -33870.966552734375,
++        38.06487274169922,
++        6591.634765625
++      ],
++      [
++        -33894.455810546875,
++        39.20654296875,
++        6598.971374511719
++      ]
++    ]
++  },
++  "widthAt": {
++    "-1": [
++      [
++        45,
++        1.48
++      ],
++      [
++        49.21690321797595,
++        1.5063556451123497
++      ],
++      [
++        53,
++        1.53
++      ],
++      [
++        54,
++        1.5823076923076924
++      ],
++      [
++        59.5,
++        1.87
++      ],
++      [
++        66,
++        1.97
++      ],
++      [
++        72.5,
++        2.18
++      ],
++      [
++        73.82535482696392,
++        2.2440588166365893
++      ],
++      [
++        78.5,
++        2.47
++      ],
++      [
++        84,
++        2.67
++      ],
++      [
++        91,
++        2.88
++      ],
++      [
++        98.4338064359519,
++        3.0683230963774477
++      ],
++      [
++        98.5,
++        3.07
++      ],
++      [
++        104,
++        2.62
++      ],
++      [
++        107,
++        2.374
++      ],
++      [
++        109,
++        2.21
++      ],
++      [
++        116,
++        1.88
++      ]
++    ],
++    "1": [
++      [
++        45,
++        1.37
++      ],
++      [
++        49.21690321797595,
++        1.3963556451123498
++      ],
++      [
++        53,
++        1.42
++      ],
++      [
++        54,
++        1.4507692307692308
++      ],
++      [
++        59.5,
++        1.62
++      ],
++      [
++        66,
++        1.86
++      ],
++      [
++        72.5,
++        2.07
++      ],
++      [
++        73.82535482696392,
++        2.125223117790163
++      ],
++      [
++        78.5,
++        2.32
++      ],
++      [
++        84,
++        2.51
++      ],
++      [
++        91,
++        2.68
++      ],
++      [
++        98.4338064359519,
++        2.907970064035858
++      ],
++      [
++        98.5,
++        2.91
++      ],
++      [
++        104,
++        2.8
++      ],
++      [
++        107,
++        2.548
++      ],
++      [
++        109,
++        2.38
++      ],
++      [
++        116,
++        1.75
++      ]
++    ]
++  },
++  "originalClippedFaceCount": 3,
++  "parts": {
++    "12642": {
++      "oldVertices": [
++        [
++          6377,
++          [
++            -33892.484006516745,
++            38.074546813964844,
++            6568.609494547921
++          ],
++          [
++            0.326171875,
++            0.5681818127632141
++          ],
++          [
++            112.10814244593702,
++            -25.593260363934327
++          ]
++        ],
++        [
++          6490,
++          [
++            -33892.484006516745,
++            39.17844009399414,
++            6620.9418233443075
++          ],
++          [
++            0.326171875,
++            0.5685876607894897
++          ],
++          [
++            127.71022174238992,
++            24.359194619582972
++          ]
++        ],
++        [
++          6378,
++          [
++            -33838.08193742495,
++            35.175193786621094,
++            6568.609494547921
++          ],
++          [
++            0.3264508843421936,
++            0.5681818127632141
++          ],
++          [
++            60.18007102585124,
++            -9.37411981768123
++          ]
++        ]
++      ],
++      "affineYuv": [
++        [
++          0.05716007966586292,
++          -4.895421639743755e-06,
++          2.312095648865792e-06
++        ],
++        [
++          0.004245580814014445,
++          1.5290290865197883e-06,
++          7.402529600258484e-06
++        ],
++        [
++          31.77509471573237,
++          0.32675982446603663,
++          0.5681120628822736
++        ]
++      ],
++      "coverBilinearIndices": [
++        [
++          1335,
++          1545
++        ],
++        [
++          1337,
++          1546
++        ]
++      ],
++      "wholeNativeTriangleAreaM2": 1423.4934834578298,
++      "pureSupportAreaM2": 191.70867141335918,
++      "skin": [
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                72.5,
++                -3.2199496652379
++              ],
++              [
++                72.5,
++                -3.5148
++              ],
++              [
++                71.92244450619788,
++                -3.508455775037312
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                71.92244450619788,
++                -3.508455775037312
++              ],
++              [
++                72.5,
++                -3.5148
++              ],
++              [
++                72.5,
++                -4.1364
++              ],
++              [
++                70.73610449989151,
++                -4.101067816290135
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                70.73610449989151,
++                -4.101067816290135
++              ],
++              [
++                72.5,
++                -4.1364
++              ],
++              [
++                72.5,
++                -4.6026
++              ],
++              [
++                69.87311046843651,
++                -4.532158946868997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                69.87311046843651,
++                -4.532158946868997
++              ],
++              [
++                72.5,
++                -4.6026
++              ],
++              [
++                72.5,
++                -4.98
++              ],
++              [
++                69.19062304890046,
++                -4.873081667733707
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                73.42076544311416,
++                -2.76
++              ],
++              [
++                73.82535482696392,
++                -2.76
++              ],
++              [
++                73.82535482696392,
++                -3.0569276461627566
++              ],
++              [
++                72.83876088875928,
++                -3.0507285475843706
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                72.83876088875928,
++                -3.0507285475843706
++              ],
++              [
++                73.82535482696392,
++                -3.0569276461627566
++              ],
++              [
++                73.82535482696392,
++                -3.5365799976564403
++              ],
++              [
++                72.5,
++                -3.5148
++              ],
++              [
++                72.5,
++                -3.2199496652379
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                -3.5365799976564403
++              ],
++              [
++                73.82535482696392,
++                -4.176116466314685
++              ],
++              [
++                72.5,
++                -4.1364
++              ],
++              [
++                72.5,
++                -3.5148
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                -4.176116466314685
++              ],
++              [
++                73.82535482696392,
++                -4.655768817808369
++              ],
++              [
++                72.5,
++                -4.6026
++              ],
++              [
++                72.5,
++                -4.1364
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                -4.655768817808369
++              ],
++              [
++                73.82535482696392,
++                -5.044058816636589
++              ],
++              [
++                72.5,
++                -4.98
++              ],
++              [
++                72.5,
++                -4.6026
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                78.5,
++                -2.76
++              ],
++              [
++                78.5,
++                -3.0862999999999996
++              ],
++              [
++                73.82535482696392,
++                -3.0569276461627566
++              ],
++              [
++                73.82535482696392,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                78.5,
++                -3.0862999999999996
++              ],
++              [
++                78.5,
++                -3.6134
++              ],
++              [
++                73.82535482696392,
++                -3.5365799976564403
++              ],
++              [
++                73.82535482696392,
++                -3.0569276461627566
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                78.5,
++                -3.6134
++              ],
++              [
++                78.5,
++                -4.3162
++              ],
++              [
++                73.82535482696392,
++                -4.176116466314685
++              ],
++              [
++                73.82535482696392,
++                -3.5365799976564403
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                78.5,
++                -4.3162
++              ],
++              [
++                78.5,
++                -4.843299999999999
++              ],
++              [
++                73.82535482696392,
++                -4.655768817808369
++              ],
++              [
++                73.82535482696392,
++                -4.176116466314685
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                78.5,
++                -4.843299999999999
++              ],
++              [
++                78.5,
++                -5.27
++              ],
++              [
++                73.82535482696392,
++                -5.044058816636589
++              ],
++              [
++                73.82535482696392,
++                -4.655768817808369
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                84.0,
++                -2.76
++              ],
++              [
++                84.0,
++                -3.1123
++              ],
++              [
++                78.5,
++                -3.0862999999999996
++              ],
++              [
++                78.5,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                84.0,
++                -3.1123
++              ],
++              [
++                84.0,
++                -3.6814
++              ],
++              [
++                78.5,
++                -3.6134
++              ],
++              [
++                78.5,
++                -3.0862999999999996
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                84.0,
++                -3.6814
++              ],
++              [
++                84.0,
++                -4.4402
++              ],
++              [
++                78.5,
++                -4.3162
++              ],
++              [
++                78.5,
++                -3.6134
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                84.0,
++                -4.4402
++              ],
++              [
++                84.0,
++                -5.0093
++              ],
++              [
++                78.5,
++                -4.843299999999999
++              ],
++              [
++                78.5,
++                -4.3162
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                84.0,
++                -5.0093
++              ],
++              [
++                84.0,
++                -5.47
++              ],
++              [
++                78.5,
++                -5.27
++              ],
++              [
++                78.5,
++                -4.843299999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                91.0,
++                -2.76
++              ],
++              [
++                91.0,
++                -3.1395999999999997
++              ],
++              [
++                84.0,
++                -3.1123
++              ],
++              [
++                84.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                91.0,
++                -3.1395999999999997
++              ],
++              [
++                91.0,
++                -3.7527999999999997
++              ],
++              [
++                84.0,
++                -3.6814
++              ],
++              [
++                84.0,
++                -3.1123
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                91.0,
++                -3.7527999999999997
++              ],
++              [
++                91.0,
++                -4.570399999999999
++              ],
++              [
++                84.0,
++                -4.4402
++              ],
++              [
++                84.0,
++                -3.6814
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                91.0,
++                -4.570399999999999
++              ],
++              [
++                91.0,
++                -5.1836
++              ],
++              [
++                84.0,
++                -5.0093
++              ],
++              [
++                84.0,
++                -4.4402
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                91.0,
++                -5.1836
++              ],
++              [
++                91.0,
++                -5.68
++              ],
++              [
++                84.0,
++                -5.47
++              ],
++              [
++                84.0,
++                -5.0093
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                -2.76
++              ],
++              [
++                98.4338064359519,
++                -3.164082002529068
++              ],
++              [
++                91.0,
++                -3.1395999999999997
++              ],
++              [
++                91.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                -3.164082002529068
++              ],
++              [
++                98.4338064359519,
++                -3.816829852768332
++              ],
++              [
++                91.0,
++                -3.7527999999999997
++              ],
++              [
++                91.0,
++                -3.1395999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                -3.816829852768332
++              ],
++              [
++                98.4338064359519,
++                -4.6871603197540175
++              ],
++              [
++                91.0,
++                -4.570399999999999
++              ],
++              [
++                91.0,
++                -3.7527999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                -4.6871603197540175
++              ],
++              [
++                98.4338064359519,
++                -5.339908169993281
++              ],
++              [
++                91.0,
++                -5.1836
++              ],
++              [
++                91.0,
++                -4.570399999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                -5.339908169993281
++              ],
++              [
++                98.4338064359519,
++                -5.8683230963774475
++              ],
++              [
++                91.0,
++                -5.68
++              ],
++              [
++                91.0,
++                -5.1836
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.5,
++                -2.76
++              ],
++              [
++                98.5,
++                -3.1643
++              ],
++              [
++                98.4338064359519,
++                -3.164082002529068
++              ],
++              [
++                98.4338064359519,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.5,
++                -3.1643
++              ],
++              [
++                98.5,
++                -3.8174
++              ],
++              [
++                98.4338064359519,
++                -3.816829852768332
++              ],
++              [
++                98.4338064359519,
++                -3.164082002529068
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.5,
++                -3.8174
++              ],
++              [
++                98.5,
++                -4.6882
++              ],
++              [
++                98.4338064359519,
++                -4.6871603197540175
++              ],
++              [
++                98.4338064359519,
++                -3.816829852768332
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.5,
++                -4.6882
++              ],
++              [
++                98.5,
++                -5.3412999999999995
++              ],
++              [
++                98.4338064359519,
++                -5.339908169993281
++              ],
++              [
++                98.4338064359519,
++                -4.6871603197540175
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                98.5,
++                -5.3412999999999995
++              ],
++              [
++                98.5,
++                -5.869999999999999
++              ],
++              [
++                98.4338064359519,
++                -5.8683230963774475
++              ],
++              [
++                98.4338064359519,
++                -5.339908169993281
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                104.0,
++                -2.76
++              ],
++              [
++                104.0,
++                -3.1058
++              ],
++              [
++                98.5,
++                -3.1643
++              ],
++              [
++                98.5,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                104.0,
++                -3.1058
++              ],
++              [
++                104.0,
++                -3.6643999999999997
++              ],
++              [
++                98.5,
++                -3.8174
++              ],
++              [
++                98.5,
++                -3.1643
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                104.0,
++                -3.6643999999999997
++              ],
++              [
++                104.0,
++                -4.4092
++              ],
++              [
++                98.5,
++                -4.6882
++              ],
++              [
++                98.5,
++                -3.8174
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                104.0,
++                -4.4092
++              ],
++              [
++                104.0,
++                -4.9678
++              ],
++              [
++                98.5,
++                -5.3412999999999995
++              ],
++              [
++                98.5,
++                -4.6882
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                104.0,
++                -4.9678
++              ],
++              [
++                104.0,
++                -5.42
++              ],
++              [
++                98.5,
++                -5.869999999999999
++              ],
++              [
++                98.5,
++                -5.3412999999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                107.0,
++                -2.76
++              ],
++              [
++                107.0,
++                -3.07382
++              ],
++              [
++                104.0,
++                -3.1058
++              ],
++              [
++                104.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                107.0,
++                -3.07382
++              ],
++              [
++                107.0,
++                -3.5807599999999997
++              ],
++              [
++                104.0,
++                -3.6643999999999997
++              ],
++              [
++                104.0,
++                -3.1058
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                107.0,
++                -3.5807599999999997
++              ],
++              [
++                107.0,
++                -4.256679999999999
++              ],
++              [
++                104.0,
++                -4.4092
++              ],
++              [
++                104.0,
++                -3.6643999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                107.0,
++                -4.256679999999999
++              ],
++              [
++                107.0,
++                -4.7636199999999995
++              ],
++              [
++                104.0,
++                -4.9678
++              ],
++              [
++                104.0,
++                -4.4092
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                107.0,
++                -4.7636199999999995
++              ],
++              [
++                107.0,
++                -5.1739999999999995
++              ],
++              [
++                104.0,
++                -5.42
++              ],
++              [
++                104.0,
++                -4.9678
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                109.0,
++                -2.76
++              ],
++              [
++                109.0,
++                -3.0524999999999998
++              ],
++              [
++                107.0,
++                -3.07382
++              ],
++              [
++                107.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                109.0,
++                -3.0524999999999998
++              ],
++              [
++                109.0,
++                -3.525
++              ],
++              [
++                107.0,
++                -3.5807599999999997
++              ],
++              [
++                107.0,
++                -3.07382
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                109.0,
++                -3.525
++              ],
++              [
++                109.0,
++                -4.154999999999999
++              ],
++              [
++                107.0,
++                -4.256679999999999
++              ],
++              [
++                107.0,
++                -3.5807599999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                109.0,
++                -4.154999999999999
++              ],
++              [
++                109.0,
++                -4.6274999999999995
++              ],
++              [
++                107.0,
++                -4.7636199999999995
++              ],
++              [
++                107.0,
++                -4.256679999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                109.0,
++                -4.6274999999999995
++              ],
++              [
++                109.0,
++                -5.01
++              ],
++              [
++                107.0,
++                -5.1739999999999995
++              ],
++              [
++                107.0,
++                -4.7636199999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                116.0,
++                -2.76
++              ],
++              [
++                116.0,
++                -3.0096
++              ],
++              [
++                109.0,
++                -3.0524999999999998
++              ],
++              [
++                109.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                116.0,
++                -3.0096
++              ],
++              [
++                116.0,
++                -3.4128
++              ],
++              [
++                109.0,
++                -3.525
++              ],
++              [
++                109.0,
++                -3.0524999999999998
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                116.0,
++                -3.4128
++              ],
++              [
++                116.0,
++                -3.9503999999999997
++              ],
++              [
++                109.0,
++                -4.154999999999999
++              ],
++              [
++                109.0,
++                -3.525
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                116.0,
++                -3.9503999999999997
++              ],
++              [
++                116.0,
++                -4.3536
++              ],
++              [
++                109.0,
++                -4.6274999999999995
++              ],
++              [
++                109.0,
++                -4.154999999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                116.0,
++                -4.3536
++              ],
++              [
++                116.0,
++                -4.68
++              ],
++              [
++                109.0,
++                -5.01
++              ],
++              [
++                109.0,
++                -4.6274999999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                85.14200188190684,
++                3.095105463084306
++              ],
++              [
++                91.0,
++                3.1136
++              ],
++              [
++                91.0,
++                2.76
++              ],
++              [
++                84.47115993217479,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                86.24388356867648,
++                3.645528067181357
++              ],
++              [
++                91.0,
++                3.6848
++              ],
++              [
++                91.0,
++                3.1136
++              ],
++              [
++                85.14200188190684,
++                3.095105463084306
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                87.74914621101318,
++                4.397451430091541
++              ],
++              [
++                91.0,
++                4.4464
++              ],
++              [
++                91.0,
++                3.6848
++              ],
++              [
++                86.24388356867648,
++                3.645528067181357
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                88.90611830497019,
++                4.975393327547327
++              ],
++              [
++                91.0,
++                5.0176
++              ],
++              [
++                91.0,
++                4.4464
++              ],
++              [
++                87.74914621101318,
++                4.397451430091541
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                89.8609021519652,
++                5.452336195119155
++              ],
++              [
++                91.0,
++                5.48
++              ],
++              [
++                91.0,
++                5.0176
++              ],
++              [
++                88.90611830497019,
++                4.975393327547327
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                91.0,
++                3.1136
++              ],
++              [
++                98.4338064359519,
++                3.143236108324661
++              ],
++              [
++                98.4338064359519,
++                2.76
++              ],
++              [
++                91.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                91.0,
++                3.6848
++              ],
++              [
++                98.4338064359519,
++                3.7623098217721918
++              ],
++              [
++                98.4338064359519,
++                3.143236108324661
++              ],
++              [
++                91.0,
++                3.1136
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                91.0,
++                4.4464
++              ],
++              [
++                98.4338064359519,
++                4.587741439702231
++              ],
++              [
++                98.4338064359519,
++                3.7623098217721918
++              ],
++              [
++                91.0,
++                3.6848
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                91.0,
++                5.0176
++              ],
++              [
++                98.4338064359519,
++                5.206815153149762
++              ],
++              [
++                98.4338064359519,
++                4.587741439702231
++              ],
++              [
++                91.0,
++                4.4464
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                91.0,
++                5.48
++              ],
++              [
++                98.4338064359519,
++                5.707970064035858
++              ],
++              [
++                98.4338064359519,
++                5.206815153149762
++              ],
++              [
++                91.0,
++                5.0176
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                3.143236108324661
++              ],
++              [
++                98.5,
++                3.1435
++              ],
++              [
++                98.5,
++                2.76
++              ],
++              [
++                98.4338064359519,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                3.7623098217721918
++              ],
++              [
++                98.5,
++                3.763
++              ],
++              [
++                98.5,
++                3.1435
++              ],
++              [
++                98.4338064359519,
++                3.143236108324661
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                4.587741439702231
++              ],
++              [
++                98.5,
++                4.589
++              ],
++              [
++                98.5,
++                3.763
++              ],
++              [
++                98.4338064359519,
++                3.7623098217721918
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                5.206815153149762
++              ],
++              [
++                98.5,
++                5.2085
++              ],
++              [
++                98.5,
++                4.589
++              ],
++              [
++                98.4338064359519,
++                4.587741439702231
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.4338064359519,
++                5.707970064035858
++              ],
++              [
++                98.5,
++                5.71
++              ],
++              [
++                98.5,
++                5.2085
++              ],
++              [
++                98.4338064359519,
++                5.206815153149762
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.5,
++                3.1435
++              ],
++              [
++                104.0,
++                3.1292
++              ],
++              [
++                104.0,
++                2.76
++              ],
++              [
++                98.5,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.5,
++                3.763
++              ],
++              [
++                104.0,
++                3.7256
++              ],
++              [
++                104.0,
++                3.1292
++              ],
++              [
++                98.5,
++                3.1435
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.5,
++                4.589
++              ],
++              [
++                104.0,
++                4.5207999999999995
++              ],
++              [
++                104.0,
++                3.7256
++              ],
++              [
++                98.5,
++                3.763
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.5,
++                5.2085
++              ],
++              [
++                104.0,
++                5.1171999999999995
++              ],
++              [
++                104.0,
++                4.5207999999999995
++              ],
++              [
++                98.5,
++                4.589
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                98.5,
++                5.71
++              ],
++              [
++                104.0,
++                5.6
++              ],
++              [
++                104.0,
++                5.1171999999999995
++              ],
++              [
++                98.5,
++                5.2085
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                104.0,
++                3.1292
++              ],
++              [
++                107.0,
++                3.09644
++              ],
++              [
++                107.0,
++                2.76
++              ],
++              [
++                104.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                104.0,
++                3.7256
++              ],
++              [
++                107.0,
++                3.63992
++              ],
++              [
++                107.0,
++                3.09644
++              ],
++              [
++                104.0,
++                3.1292
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                104.0,
++                4.5207999999999995
++              ],
++              [
++                107.0,
++                4.36456
++              ],
++              [
++                107.0,
++                3.63992
++              ],
++              [
++                104.0,
++                3.7256
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                104.0,
++                5.1171999999999995
++              ],
++              [
++                107.0,
++                4.90804
++              ],
++              [
++                107.0,
++                4.36456
++              ],
++              [
++                104.0,
++                4.5207999999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                104.0,
++                5.6
++              ],
++              [
++                107.0,
++                5.348
++              ],
++              [
++                107.0,
++                4.90804
++              ],
++              [
++                104.0,
++                5.1171999999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                107.0,
++                3.09644
++              ],
++              [
++                109.0,
++                3.0745999999999998
++              ],
++              [
++                109.0,
++                2.76
++              ],
++              [
++                107.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                107.0,
++                3.63992
++              ],
++              [
++                109.0,
++                3.5827999999999998
++              ],
++              [
++                109.0,
++                3.0745999999999998
++              ],
++              [
++                107.0,
++                3.09644
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                107.0,
++                4.36456
++              ],
++              [
++                109.0,
++                4.2604
++              ],
++              [
++                109.0,
++                3.5827999999999998
++              ],
++              [
++                107.0,
++                3.63992
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                107.0,
++                4.90804
++              ],
++              [
++                109.0,
++                4.768599999999999
++              ],
++              [
++                109.0,
++                4.2604
++              ],
++              [
++                107.0,
++                4.36456
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                107.0,
++                5.348
++              ],
++              [
++                109.0,
++                5.18
++              ],
++              [
++                109.0,
++                4.768599999999999
++              ],
++              [
++                107.0,
++                4.90804
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                109.0,
++                3.0745999999999998
++              ],
++              [
++                116.0,
++                2.9926999999999997
++              ],
++              [
++                116.0,
++                2.76
++              ],
++              [
++                109.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                109.0,
++                3.5827999999999998
++              ],
++              [
++                116.0,
++                3.3686
++              ],
++              [
++                116.0,
++                2.9926999999999997
++              ],
++              [
++                109.0,
++                3.0745999999999998
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                109.0,
++                4.2604
++              ],
++              [
++                116.0,
++                3.8697999999999997
++              ],
++              [
++                116.0,
++                3.3686
++              ],
++              [
++                109.0,
++                3.5827999999999998
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                109.0,
++                4.768599999999999
++              ],
++              [
++                116.0,
++                4.245699999999999
++              ],
++              [
++                116.0,
++                3.8697999999999997
++              ],
++              [
++                109.0,
++                4.2604
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                109.0,
++                5.18
++              ],
++              [
++                116.0,
++                4.55
++              ],
++              [
++                116.0,
++                4.245699999999999
++              ],
++              [
++                109.0,
++                4.768599999999999
++              ]
++            ]
++          ]
++        }
++      ],
++      "retained": [
++        [
++          [
++            [
++              127.71022174238992,
++              24.359194619582972
++            ],
++            [
++              112.10814244593702,
++              -25.593260363934327
++            ],
++            [
++              60.18007102585124,
++              -9.37411981768123
++            ],
++            [
++              69.19062304890046,
++              -4.873081667733707
++            ],
++            [
++              72.5,
++              -4.98
++            ],
++            [
++              73.82535482696392,
++              -5.044058816636589
++            ],
++            [
++              78.5,
++              -5.27
++            ],
++            [
++              84.0,
++              -5.47
++            ],
++            [
++              91.0,
++              -5.68
++            ],
++            [
++              98.4338064359519,
++              -5.8683230963774475
++            ],
++            [
++              98.5,
++              -5.869999999999999
++            ],
++            [
++              104.0,
++              -5.42
++            ],
++            [
++              107.0,
++              -5.1739999999999995
++            ],
++            [
++              109.0,
++              -5.01
++            ],
++            [
++              116.0,
++              -4.68
++            ],
++            [
++              116.0,
++              -2.76
++            ],
++            [
++              109.0,
++              -2.76
++            ],
++            [
++              107.0,
++              -2.76
++            ],
++            [
++              104.0,
++              -2.76
++            ],
++            [
++              98.5,
++              -2.76
++            ],
++            [
++              98.4338064359519,
++              -2.76
++            ],
++            [
++              91.0,
++              -2.76
++            ],
++            [
++              84.0,
++              -2.76
++            ],
++            [
++              78.5,
++              -2.76
++            ],
++            [
++              73.82535482696392,
++              -2.76
++            ],
++            [
++              73.42076544311416,
++              -2.76
++            ],
++            [
++              84.47115993217479,
++              2.76
++            ],
++            [
++              91.0,
++              2.76
++            ],
++            [
++              98.4338064359519,
++              2.76
++            ],
++            [
++              98.5,
++              2.76
++            ],
++            [
++              104.0,
++              2.76
++            ],
++            [
++              107.0,
++              2.76
++            ],
++            [
++              109.0,
++              2.76
++            ],
++            [
++              116.0,
++              2.76
++            ],
++            [
++              116.0,
++              4.55
++            ],
++            [
++              109.0,
++              5.18
++            ],
++            [
++              107.0,
++              5.348
++            ],
++            [
++              104.0,
++              5.6
++            ],
++            [
++              98.5,
++              5.71
++            ],
++            [
++              98.4338064359519,
++              5.707970064035858
++            ],
++            [
++              91.0,
++              5.48
++            ],
++            [
++              89.8609021519652,
++              5.452336195119155
++            ]
++          ]
++        ]
++      ]
++    },
++    "12643": {
++      "oldVertices": [
++        [
++          6490,
++          [
++            -33892.484006516745,
++            39.17844009399414,
++            6620.9418233443075
++          ],
++          [
++            0.326171875,
++            0.5685876607894897
++          ],
++          [
++            127.71022174238992,
++            24.359194619582972
++          ]
++        ],
++        [
++          6491,
++          [
++            -33838.08193742495,
++            36.287437438964844,
++            6620.9418233443075
++          ],
++          [
++            0.3264508843421936,
++            0.5685876607894897
++          ],
++          [
++            75.78215032230415,
++            40.578335165836066
++          ]
++        ],
++        [
++          6378,
++          [
++            -33838.08193742495,
++            35.175193786621094,
++            6568.609494547921
++          ],
++          [
++            0.3264508843421936,
++            0.5681818127632141
++          ],
++          [
++            60.18007102585124,
++            -9.37411981768123
++          ]
++        ]
++      ],
++      "affineYuv": [
++        [
++          0.05706113796425875,
++          -4.895421639743275e-06,
++          2.3120956488660088e-06
++        ],
++        [
++          0.004443650530345059,
++          1.529029086519553e-06,
++          7.4025296002573494e-06
++        ],
++        [
++          31.782905763615464,
++          0.3267598244660366,
++          0.5681120628822736
++        ]
++      ],
++      "coverBilinearIndices": [
++        [
++          1336,
++          1545
++        ],
++        [
++          1337,
++          1546
++        ]
++      ],
++      "wholeNativeTriangleAreaM2": 1423.4934834578303,
++      "pureSupportAreaM2": 70.38312365059417,
++      "skin": [
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                62.245915875834164,
++                -2.76
++              ],
++              [
++                66.0,
++                -2.76
++              ],
++              [
++                66.0,
++                -3.0212999999999997
++              ],
++              [
++                62.16669637986802,
++                -3.013633392759736
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                62.16669637986802,
++                -3.013633392759736
++              ],
++              [
++                66.0,
++                -3.0212999999999997
++              ],
++              [
++                66.0,
++                -3.4433999999999996
++              ],
++              [
++                62.03893515743613,
++                -3.422680583900435
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                62.03893515743613,
++                -3.422680583900435
++              ],
++              [
++                66.0,
++                -3.4433999999999996
++              ],
++              [
++                66.0,
++                -4.0062
++              ],
++              [
++                61.86898676345572,
++                -3.9667964891283467
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                61.86898676345572,
++                -3.9667964891283467
++              ],
++              [
++                66.0,
++                -4.0062
++              ],
++              [
++                66.0,
++                -4.428299999999999
++              ],
++              [
++                61.74182439007647,
++                -4.373926372980976
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                61.74182439007647,
++                -4.373926372980976
++              ],
++              [
++                66.0,
++                -4.428299999999999
++              ],
++              [
++                66.0,
++                -4.77
++              ],
++              [
++                61.63907049033688,
++                -4.7029087767744135
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                72.5,
++                -2.76
++              ],
++              [
++                72.5,
++                -3.0486
++              ],
++              [
++                66.0,
++                -3.0212999999999997
++              ],
++              [
++                66.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                71.92244450619788,
++                -3.508455775037312
++              ],
++              [
++                66.0,
++                -3.4433999999999996
++              ],
++              [
++                66.0,
++                -3.0212999999999997
++              ],
++              [
++                72.5,
++                -3.0486
++              ],
++              [
++                72.5,
++                -3.2199496652379
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                70.73610449989151,
++                -4.101067816290135
++              ],
++              [
++                66.0,
++                -4.0062
++              ],
++              [
++                66.0,
++                -3.4433999999999996
++              ],
++              [
++                71.92244450619788,
++                -3.508455775037312
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                69.87311046843651,
++                -4.532158946868997
++              ],
++              [
++                66.0,
++                -4.428299999999999
++              ],
++              [
++                66.0,
++                -4.0062
++              ],
++              [
++                70.73610449989151,
++                -4.101067816290135
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                69.19062304890046,
++                -4.873081667733707
++              ],
++              [
++                66.0,
++                -4.77
++              ],
++              [
++                66.0,
++                -4.428299999999999
++              ],
++              [
++                69.87311046843651,
++                -4.532158946868997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                72.83876088875928,
++                -3.0507285475843706
++              ],
++              [
++                72.5,
++                -3.0486
++              ],
++              [
++                72.5,
++                -2.76
++              ],
++              [
++                73.42076544311416,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                72.5,
++                -3.2199496652379
++              ],
++              [
++                72.5,
++                -3.0486
++              ],
++              [
++                72.83876088875928,
++                -3.0507285475843706
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.04424039328251,
++                2.9976123538877557
++              ],
++              [
++                66.0,
++                3.0069999999999997
++              ],
++              [
++                66.0,
++                2.76
++              ],
++              [
++                63.970024885988686,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.16459891383614,
++                3.3829586571336967
++              ],
++              [
++                66.0,
++                3.4059999999999997
++              ],
++              [
++                66.0,
++                3.0069999999999997
++              ],
++              [
++                64.04424039328251,
++                2.9976123538877557
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.32599032148156,
++                3.8996780553594546
++              ],
++              [
++                66.0,
++                3.9379999999999997
++              ],
++              [
++                66.0,
++                3.4059999999999997
++              ],
++              [
++                64.16459891383614,
++                3.3829586571336967
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.44772449596036,
++                4.289428726091585
++              ],
++              [
++                66.0,
++                4.337
++              ],
++              [
++                66.0,
++                3.9379999999999997
++              ],
++              [
++                64.32599032148156,
++                3.8996780553594546
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.54670811349116,
++                4.60633999188275
++              ],
++              [
++                66.0,
++                4.66
++              ],
++              [
++                66.0,
++                4.337
++              ],
++              [
++                64.44772449596036,
++                4.289428726091585
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                66.0,
++                3.0069999999999997
++              ],
++              [
++                72.5,
++                3.0343
++              ],
++              [
++                72.5,
++                2.76
++              ],
++              [
++                66.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                66.0,
++                3.4059999999999997
++              ],
++              [
++                72.5,
++                3.4774
++              ],
++              [
++                72.5,
++                3.0343
++              ],
++              [
++                66.0,
++                3.0069999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                66.0,
++                3.9379999999999997
++              ],
++              [
++                72.5,
++                4.068199999999999
++              ],
++              [
++                72.5,
++                3.4774
++              ],
++              [
++                66.0,
++                3.4059999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                66.0,
++                4.337
++              ],
++              [
++                72.5,
++                4.511299999999999
++              ],
++              [
++                72.5,
++                4.068199999999999
++              ],
++              [
++                66.0,
++                3.9379999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                66.0,
++                4.66
++              ],
++              [
++                72.5,
++                4.869999999999999
++              ],
++              [
++                72.5,
++                4.511299999999999
++              ],
++              [
++                66.0,
++                4.337
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                72.5,
++                3.0343
++              ],
++              [
++                73.82535482696392,
++                3.0414790053127208
++              ],
++              [
++                73.82535482696392,
++                2.76
++              ],
++              [
++                72.5,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                72.5,
++                3.4774
++              ],
++              [
++                73.82535482696392,
++                3.4961758600486554
++              ],
++              [
++                73.82535482696392,
++                3.0414790053127208
++              ],
++              [
++                72.5,
++                3.0343
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                72.5,
++                4.068199999999999
++              ],
++              [
++                73.82535482696392,
++                4.102438333029901
++              ],
++              [
++                73.82535482696392,
++                3.4961758600486554
++              ],
++              [
++                72.5,
++                3.4774
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                72.5,
++                4.511299999999999
++              ],
++              [
++                73.82535482696392,
++                4.5571351877658355
++              ],
++              [
++                73.82535482696392,
++                4.102438333029901
++              ],
++              [
++                72.5,
++                4.068199999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                72.5,
++                4.869999999999999
++              ],
++              [
++                73.82535482696392,
++                4.925223117790162
++              ],
++              [
++                73.82535482696392,
++                4.5571351877658355
++              ],
++              [
++                72.5,
++                4.511299999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                3.0414790053127208
++              ],
++              [
++                78.5,
++                3.0667999999999997
++              ],
++              [
++                78.5,
++                2.76
++              ],
++              [
++                73.82535482696392,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                3.4961758600486554
++              ],
++              [
++                78.5,
++                3.5624
++              ],
++              [
++                78.5,
++                3.0667999999999997
++              ],
++              [
++                73.82535482696392,
++                3.0414790053127208
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                4.102438333029901
++              ],
++              [
++                78.5,
++                4.223199999999999
++              ],
++              [
++                78.5,
++                3.5624
++              ],
++              [
++                73.82535482696392,
++                3.4961758600486554
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                4.5571351877658355
++              ],
++              [
++                78.5,
++                4.7188
++              ],
++              [
++                78.5,
++                4.223199999999999
++              ],
++              [
++                73.82535482696392,
++                4.102438333029901
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                73.82535482696392,
++                4.925223117790162
++              ],
++              [
++                78.5,
++                5.119999999999999
++              ],
++              [
++                78.5,
++                4.7188
++              ],
++              [
++                73.82535482696392,
++                4.5571351877658355
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                78.5,
++                3.0667999999999997
++              ],
++              [
++                84.0,
++                3.0915
++              ],
++              [
++                84.0,
++                2.76
++              ],
++              [
++                78.5,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                78.5,
++                3.5624
++              ],
++              [
++                84.0,
++                3.627
++              ],
++              [
++                84.0,
++                3.0915
++              ],
++              [
++                78.5,
++                3.0667999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                78.5,
++                4.223199999999999
++              ],
++              [
++                84.0,
++                4.340999999999999
++              ],
++              [
++                84.0,
++                3.627
++              ],
++              [
++                78.5,
++                3.5624
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                78.5,
++                4.7188
++              ],
++              [
++                84.0,
++                4.8765
++              ],
++              [
++                84.0,
++                4.340999999999999
++              ],
++              [
++                78.5,
++                4.223199999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                78.5,
++                5.119999999999999
++              ],
++              [
++                84.0,
++                5.31
++              ],
++              [
++                84.0,
++                4.8765
++              ],
++              [
++                78.5,
++                4.7188
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                84.47115993217479,
++                2.76
++              ],
++              [
++                84.0,
++                2.76
++              ],
++              [
++                84.0,
++                3.0915
++              ],
++              [
++                85.14200188190684,
++                3.095105463084306
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                85.14200188190684,
++                3.095105463084306
++              ],
++              [
++                84.0,
++                3.0915
++              ],
++              [
++                84.0,
++                3.627
++              ],
++              [
++                86.24388356867648,
++                3.645528067181357
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                86.24388356867648,
++                3.645528067181357
++              ],
++              [
++                84.0,
++                3.627
++              ],
++              [
++                84.0,
++                4.340999999999999
++              ],
++              [
++                87.74914621101318,
++                4.397451430091541
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                87.74914621101318,
++                4.397451430091541
++              ],
++              [
++                84.0,
++                4.340999999999999
++              ],
++              [
++                84.0,
++                4.8765
++              ],
++              [
++                88.90611830497019,
++                4.975393327547327
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                88.90611830497019,
++                4.975393327547327
++              ],
++              [
++                84.0,
++                4.8765
++              ],
++              [
++                84.0,
++                5.31
++              ],
++              [
++                89.8609021519652,
++                5.452336195119155
++              ]
++            ]
++          ]
++        }
++      ],
++      "retained": [
++        [
++          [
++            [
++              75.78215032230415,
++              40.578335165836066
++            ],
++            [
++              127.71022174238992,
++              24.359194619582972
++            ],
++            [
++              89.8609021519652,
++              5.452336195119155
++            ],
++            [
++              84.0,
++              5.31
++            ],
++            [
++              78.5,
++              5.119999999999999
++            ],
++            [
++              73.82535482696392,
++              4.925223117790162
++            ],
++            [
++              72.5,
++              4.869999999999999
++            ],
++            [
++              66.0,
++              4.66
++            ],
++            [
++              64.54670811349116,
++              4.60633999188275
++            ]
++          ]
++        ],
++        [
++          [
++            [
++              63.970024885988686,
++              2.76
++            ],
++            [
++              66.0,
++              2.76
++            ],
++            [
++              72.5,
++              2.76
++            ],
++            [
++              73.82535482696392,
++              2.76
++            ],
++            [
++              78.5,
++              2.76
++            ],
++            [
++              84.0,
++              2.76
++            ],
++            [
++              84.47115993217479,
++              2.76
++            ],
++            [
++              73.42076544311416,
++              -2.76
++            ],
++            [
++              72.5,
++              -2.76
++            ],
++            [
++              66.0,
++              -2.76
++            ],
++            [
++              62.245915875834164,
++              -2.76
++            ]
++          ]
++        ],
++        [
++          [
++            [
++              60.18007102585124,
++              -9.37411981768123
++            ],
++            [
++              61.63907049033688,
++              -4.7029087767744135
++            ],
++            [
++              66.0,
++              -4.77
++            ],
++            [
++              69.19062304890046,
++              -4.873081667733707
++            ]
++          ]
++        ]
++      ]
++    },
++    "12644": {
++      "oldVertices": [
++        [
++          6378,
++          [
++            -33838.08193742495,
++            35.175193786621094,
++            6568.609494547921
++          ],
++          [
++            0.3264508843421936,
++            0.5681818127632141
++          ],
++          [
++            60.18007102585124,
++            -9.37411981768123
++          ]
++        ],
++        [
++          6491,
++          [
++            -33838.08193742495,
++            36.287437438964844,
++            6620.9418233443075
++          ],
++          [
++            0.3264508843421936,
++            0.5685876607894897
++          ],
++          [
++            75.78215032230415,
++            40.578335165836066
++          ]
++        ],
++        [
++          6379,
++          [
++            -33783.67989885073,
++            32.5485725402832,
++            6568.609494547921
++          ],
++          [
++            0.3267299234867096,
++            0.5681818127632141
++          ],
++          [
++            8.252028735521048,
++            6.845011630225117
++          ]
++        ]
++      ],
++      "affineYuv": [
++        [
++          0.052422399899181654,
++          -4.89594728959254e-06,
++          2.3120956488640098e-06
++        ],
++        [
++          0.005892507431386032,
++          1.529193267251268e-06,
++          7.402529600258616e-06
++        ],
++        [
++          32.075647108031156,
++          0.3267598576387317,
++          0.5681120628822737
++        ]
++      ],
++      "coverBilinearIndices": [
++        [
++          1336,
++          1544
++        ],
++        [
++          1338,
++          1546
++        ]
++      ],
++      "wholeNativeTriangleAreaM2": 1423.4926849298645,
++      "pureSupportAreaM2": 58.31570493604661,
++      "skin": [
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                -2.76
++              ],
++              [
++                49.21690321797595,
++                -2.9610262338646054
++              ],
++              [
++                45.0,
++                -2.9576
++              ],
++              [
++                45.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                -2.9610262338646054
++              ],
++              [
++                49.21690321797595,
++                -3.2857609193381987
++              ],
++              [
++                45.0,
++                -3.2767999999999997
++              ],
++              [
++                45.0,
++                -2.9576
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                -3.2857609193381987
++              ],
++              [
++                49.21690321797595,
++                -3.7187404999696567
++              ],
++              [
++                45.0,
++                -3.7024
++              ],
++              [
++                45.0,
++                -3.2767999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                -3.7187404999696567
++              ],
++              [
++                49.21690321797595,
++                -4.04347518544325
++              ],
++              [
++                45.0,
++                -4.021599999999999
++              ],
++              [
++                45.0,
++                -3.7024
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                -4.04347518544325
++              ],
++              [
++                49.21690321797595,
++                -4.306355645112349
++              ],
++              [
++                45.0,
++                -4.279999999999999
++              ],
++              [
++                45.0,
++                -4.021599999999999
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                53.0,
++                -2.76
++              ],
++              [
++                53.0,
++                -2.9640999999999997
++              ],
++              [
++                49.21690321797595,
++                -2.9610262338646054
++              ],
++              [
++                49.21690321797595,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                53.0,
++                -2.9640999999999997
++              ],
++              [
++                53.0,
++                -3.2938
++              ],
++              [
++                49.21690321797595,
++                -3.2857609193381987
++              ],
++              [
++                49.21690321797595,
++                -2.9610262338646054
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                53.0,
++                -3.2938
++              ],
++              [
++                53.0,
++                -3.7333999999999996
++              ],
++              [
++                49.21690321797595,
++                -3.7187404999696567
++              ],
++              [
++                49.21690321797595,
++                -3.2857609193381987
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                53.0,
++                -3.7333999999999996
++              ],
++              [
++                53.0,
++                -4.0630999999999995
++              ],
++              [
++                49.21690321797595,
++                -4.04347518544325
++              ],
++              [
++                49.21690321797595,
++                -3.7187404999696567
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                53.0,
++                -4.0630999999999995
++              ],
++              [
++                53.0,
++                -4.33
++              ],
++              [
++                49.21690321797595,
++                -4.306355645112349
++              ],
++              [
++                49.21690321797595,
++                -4.04347518544325
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                54.0,
++                -2.76
++              ],
++              [
++                54.0,
++                -2.9709
++              ],
++              [
++                53.0,
++                -2.9640999999999997
++              ],
++              [
++                53.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                54.0,
++                -2.9709
++              ],
++              [
++                54.0,
++                -3.311584615384615
++              ],
++              [
++                53.0,
++                -3.2938
++              ],
++              [
++                53.0,
++                -2.9640999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                54.0,
++                -3.311584615384615
++              ],
++              [
++                54.0,
++                -3.765830769230769
++              ],
++              [
++                53.0,
++                -3.7333999999999996
++              ],
++              [
++                53.0,
++                -3.2938
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                54.0,
++                -3.765830769230769
++              ],
++              [
++                54.0,
++                -4.106515384615385
++              ],
++              [
++                53.0,
++                -4.0630999999999995
++              ],
++              [
++                53.0,
++                -3.7333999999999996
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                54.0,
++                -4.106515384615385
++              ],
++              [
++                54.0,
++                -4.382307692307692
++              ],
++              [
++                53.0,
++                -4.33
++              ],
++              [
++                53.0,
++                -4.0630999999999995
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                59.5,
++                -2.76
++              ],
++              [
++                59.5,
++                -3.0082999999999998
++              ],
++              [
++                54.0,
++                -2.9709
++              ],
++              [
++                54.0,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                59.5,
++                -3.0082999999999998
++              ],
++              [
++                59.5,
++                -3.4093999999999998
++              ],
++              [
++                54.0,
++                -3.311584615384615
++              ],
++              [
++                54.0,
++                -2.9709
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                59.5,
++                -3.4093999999999998
++              ],
++              [
++                59.5,
++                -3.9442
++              ],
++              [
++                54.0,
++                -3.765830769230769
++              ],
++              [
++                54.0,
++                -3.311584615384615
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                59.5,
++                -3.9442
++              ],
++              [
++                59.5,
++                -4.3453
++              ],
++              [
++                54.0,
++                -4.106515384615385
++              ],
++              [
++                54.0,
++                -3.765830769230769
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                59.5,
++                -4.3453
++              ],
++              [
++                59.5,
++                -4.67
++              ],
++              [
++                54.0,
++                -4.382307692307692
++              ],
++              [
++                54.0,
++                -4.106515384615385
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                62.16669637986802,
++                -3.013633392759736
++              ],
++              [
++                59.5,
++                -3.0082999999999998
++              ],
++              [
++                59.5,
++                -2.76
++              ],
++              [
++                62.245915875834164,
++                -2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                62.03893515743613,
++                -3.422680583900435
++              ],
++              [
++                59.5,
++                -3.4093999999999998
++              ],
++              [
++                59.5,
++                -3.0082999999999998
++              ],
++              [
++                62.16669637986802,
++                -3.013633392759736
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                61.86898676345572,
++                -3.9667964891283467
++              ],
++              [
++                59.5,
++                -3.9442
++              ],
++              [
++                59.5,
++                -3.4093999999999998
++              ],
++              [
++                62.03893515743613,
++                -3.422680583900435
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                61.74182439007647,
++                -4.373926372980976
++              ],
++              [
++                59.5,
++                -4.3453
++              ],
++              [
++                59.5,
++                -3.9442
++              ],
++              [
++                61.86898676345572,
++                -3.9667964891283467
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": -1,
++          "rings": [
++            [
++              [
++                61.63907049033688,
++                -4.7029087767744135
++              ],
++              [
++                59.5,
++                -4.67
++              ],
++              [
++                59.5,
++                -4.3453
++              ],
++              [
++                61.74182439007647,
++                -4.373926372980976
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                45.0,
++                2.9433
++              ],
++              [
++                49.21690321797595,
++                2.9467262338646054
++              ],
++              [
++                49.21690321797595,
++                2.76
++              ],
++              [
++                45.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                45.0,
++                3.2394
++              ],
++              [
++                49.21690321797595,
++                3.248360919338199
++              ],
++              [
++                49.21690321797595,
++                2.9467262338646054
++              ],
++              [
++                45.0,
++                2.9433
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                45.0,
++                3.6342
++              ],
++              [
++                49.21690321797595,
++                3.6505404999696567
++              ],
++              [
++                49.21690321797595,
++                3.248360919338199
++              ],
++              [
++                45.0,
++                3.2394
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                45.0,
++                3.9303
++              ],
++              [
++                49.21690321797595,
++                3.95217518544325
++              ],
++              [
++                49.21690321797595,
++                3.6505404999696567
++              ],
++              [
++                45.0,
++                3.6342
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                45.0,
++                4.17
++              ],
++              [
++                49.21690321797595,
++                4.19635564511235
++              ],
++              [
++                49.21690321797595,
++                3.95217518544325
++              ],
++              [
++                45.0,
++                3.9303
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                2.9467262338646054
++              ],
++              [
++                53.0,
++                2.9497999999999998
++              ],
++              [
++                53.0,
++                2.76
++              ],
++              [
++                49.21690321797595,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                3.248360919338199
++              ],
++              [
++                53.0,
++                3.2563999999999997
++              ],
++              [
++                53.0,
++                2.9497999999999998
++              ],
++              [
++                49.21690321797595,
++                2.9467262338646054
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                3.6505404999696567
++              ],
++              [
++                53.0,
++                3.6651999999999996
++              ],
++              [
++                53.0,
++                3.2563999999999997
++              ],
++              [
++                49.21690321797595,
++                3.248360919338199
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                3.95217518544325
++              ],
++              [
++                53.0,
++                3.9718
++              ],
++              [
++                53.0,
++                3.6651999999999996
++              ],
++              [
++                49.21690321797595,
++                3.6505404999696567
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                49.21690321797595,
++                4.19635564511235
++              ],
++              [
++                53.0,
++                4.22
++              ],
++              [
++                53.0,
++                3.9718
++              ],
++              [
++                49.21690321797595,
++                3.95217518544325
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                53.0,
++                2.9497999999999998
++              ],
++              [
++                54.0,
++                2.9537999999999998
++              ],
++              [
++                54.0,
++                2.76
++              ],
++              [
++                53.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                53.0,
++                3.2563999999999997
++              ],
++              [
++                54.0,
++                3.266861538461538
++              ],
++              [
++                54.0,
++                2.9537999999999998
++              ],
++              [
++                53.0,
++                2.9497999999999998
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                53.0,
++                3.6651999999999996
++              ],
++              [
++                54.0,
++                3.684276923076923
++              ],
++              [
++                54.0,
++                3.266861538461538
++              ],
++              [
++                53.0,
++                3.2563999999999997
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                53.0,
++                3.9718
++              ],
++              [
++                54.0,
++                3.9973384615384613
++              ],
++              [
++                54.0,
++                3.684276923076923
++              ],
++              [
++                53.0,
++                3.6651999999999996
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                53.0,
++                4.22
++              ],
++              [
++                54.0,
++                4.25076923076923
++              ],
++              [
++                54.0,
++                3.9973384615384613
++              ],
++              [
++                53.0,
++                3.9718
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                54.0,
++                2.9537999999999998
++              ],
++              [
++                59.5,
++                2.9758
++              ],
++              [
++                59.5,
++                2.76
++              ],
++              [
++                54.0,
++                2.76
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                54.0,
++                3.266861538461538
++              ],
++              [
++                59.5,
++                3.3244
++              ],
++              [
++                59.5,
++                2.9758
++              ],
++              [
++                54.0,
++                2.9537999999999998
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                54.0,
++                3.684276923076923
++              ],
++              [
++                59.5,
++                3.7892
++              ],
++              [
++                59.5,
++                3.3244
++              ],
++              [
++                54.0,
++                3.266861538461538
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                54.0,
++                3.9973384615384613
++              ],
++              [
++                59.5,
++                4.1378
++              ],
++              [
++                59.5,
++                3.7892
++              ],
++              [
++                54.0,
++                3.684276923076923
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                54.0,
++                4.25076923076923
++              ],
++              [
++                59.5,
++                4.42
++              ],
++              [
++                59.5,
++                4.1378
++              ],
++              [
++                54.0,
++                3.9973384615384613
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                63.970024885988686,
++                2.76
++              ],
++              [
++                59.5,
++                2.76
++              ],
++              [
++                59.5,
++                2.9758
++              ],
++              [
++                64.04424039328251,
++                2.9976123538877557
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.04424039328251,
++                2.9976123538877557
++              ],
++              [
++                59.5,
++                2.9758
++              ],
++              [
++                59.5,
++                3.3244
++              ],
++              [
++                64.16459891383614,
++                3.3829586571336967
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.16459891383614,
++                3.3829586571336967
++              ],
++              [
++                59.5,
++                3.3244
++              ],
++              [
++                59.5,
++                3.7892
++              ],
++              [
++                64.32599032148156,
++                3.8996780553594546
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.32599032148156,
++                3.8996780553594546
++              ],
++              [
++                59.5,
++                3.7892
++              ],
++              [
++                59.5,
++                4.1378
++              ],
++              [
++                64.44772449596036,
++                4.289428726091585
++              ]
++            ]
++          ]
++        },
++        {
++          "sign": 1,
++          "rings": [
++            [
++              [
++                64.44772449596036,
++                4.289428726091585
++              ],
++              [
++                59.5,
++                4.1378
++              ],
++              [
++                59.5,
++                4.42
++              ],
++              [
++                64.54670811349116,
++                4.60633999188275
++              ]
++            ]
++          ]
++        }
++      ],
++      "retained": [
++        [
++          [
++            [
++              60.18007102585124,
++              -9.37411981768123
++            ],
++            [
++              8.252028735521048,
++              6.845011630225117
++            ],
++            [
++              75.78215032230415,
++              40.578335165836066
++            ],
++            [
++              64.54670811349116,
++              4.60633999188275
++            ],
++            [
++              59.5,
++              4.42
++            ],
++            [
++              54.0,
++              4.25076923076923
++            ],
++            [
++              53.0,
++              4.22
++            ],
++            [
++              49.21690321797595,
++              4.19635564511235
++            ],
++            [
++              45.0,
++              4.17
++            ],
++            [
++              45.0,
++              2.76
++            ],
++            [
++              49.21690321797595,
++              2.76
++            ],
++            [
++              53.0,
++              2.76
++            ],
++            [
++              54.0,
++              2.76
++            ],
++            [
++              59.5,
++              2.76
++            ],
++            [
++              63.970024885988686,
++              2.76
++            ],
++            [
++              62.245915875834164,
++              -2.76
++            ],
++            [
++              59.5,
++              -2.76
++            ],
++            [
++              54.0,
++              -2.76
++            ],
++            [
++              53.0,
++              -2.76
++            ],
++            [
++              49.21690321797595,
++              -2.76
++            ],
++            [
++              45.0,
++              -2.76
++            ],
++            [
++              45.0,
++              -4.279999999999999
++            ],
++            [
++              49.21690321797595,
++              -4.306355645112349
++            ],
++            [
++              53.0,
++              -4.33
++            ],
++            [
++              54.0,
++              -4.382307692307692
++            ],
++            [
++              59.5,
++              -4.67
++            ],
++            [
++              61.63907049033688,
++              -4.7029087767744135
++            ]
++          ]
++        ]
++      ]
++    }
++  },
++  "scopeM2": 320.4074999999999,
++  "rawTargetMinusOriginalFloorAtAllClippedVerticesM": [
++    0.17968796291182088,
++    0.688208248222125
++  ],
++  "allFourBilinearContributorsDryG255": true,
++  "surfacesUnchangedOutsideScope": true,
++  "protectedSourcePlanBufferClearanceM": {
++    "otherAEB": [
++      5.903310075837982,
++      "q032122/311"
++    ],
++    "otherNRN": [
++      31.28949133254407,
++      "3760"
++    ],
++    "oldMappedWalk": [
++      384.5039745311419,
++      "-40,8"
++    ],
++    "oldMappedTrail": [
++      366.580502845517,
++      "-39,7"
++    ],
++    "oldMappedParking": [
++      397.28941373327353,
++      "-33,6"
++    ],
++    "explicitBroadwayWalk": [
++      34.01830135460837,
++      "separate old official ODbL plan only"
++    ]
++  }
++}
+diff --git a/src/render/kensington-maple/PRELOCK.json b/src/render/kensington-maple/PRELOCK.json
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/PRELOCK.json
+@@ -0,0 +1,20 @@
++{
++ "scope":"Separate Maple Lane broad earth/aggregate support below unchanged exact original road; no continuation, shoulder survey, transport change, or use of Broadway Q750 shape",
++ "originalRoad":"-7,1 / NRN 3754 chord 0, native faces 512–521 only, every old P/N/C/S unchanged",
++ "originalFloor":"10-12 N112 P/UV/E exact, same old world grade/collision",
++ "intervalM":[45,116],
++ "innerTuckUnderExistingRoadM":0.04,
++ "topClearanceBelowOldRoadM":0.012,
++ "liftUpperM":0.70,
++ "worldFootprintMaxM":7.0,
++ "fadeInM":[45,54],
++ "fadeOutM":[107,116],
++ "stations":[45,53,59.5,66,72.5,78.5,84,91,98.5,104,109,116],
++ "widthNegativeM":[1.48,1.53,1.87,1.97,2.18,2.47,2.67,2.88,3.07,2.62,2.21,1.88],
++ "widthPositiveM":[1.37,1.42,1.62,1.86,2.07,2.32,2.51,2.68,2.91,2.80,2.38,1.75],
++ "crossFractions":[0,0.13,0.34,0.62,0.83,1],
++ "maxNewTriangles":650,
++ "maxSideGradeMPerM":0.58,
++ "appearance":"Compacted irregular sandy/stone shoulder and diffuse green-brown vegetated toe under stock light. Fades to unmodified original dry floor; no texture, stripes, plants, curb, markings or invented property access.",
++ "native":"Held until exact original sorted receiver/native peer/output proofs and current UI can certify original/recut-zero/geometry-only/finished/repeat/restore in independent exact genuine port frames."
++}
+diff --git a/src/render/kensington-maple/finish.ts b/src/render/kensington-maple/finish.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/finish.ts
+@@ -0,0 +1,60 @@
++/** Optional optical recipe, not a material loan or scope grant. The most
++ * substantial effect is the actually recut render-only physical roadbed. */
++const main=' void main(){';
++const bound='p=w.xyz;vuv=uv;gl_Position=projectionMatrix*viewMatrix*w;';
++const tex=' col=stationGround(col,p.xz,coast);';
++const end='gl_FragColor=vec4(peiairSurface(mist(col,d,p.y),col,p,cameraPosition,d),1.);';
++export const MAPLE_LINKED_OLD=Object.freeze({
++ V:'82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48',
++ F:'30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046'
++});
++export const mapleFragment=`
++ if(mapleGroundGain>0.&&abs(mapleRoadbed.w)>.5&&mapleRoadbed.z>0.&&coast>=253.9){
++  float mpPixel=max(length(terrainDx.xz),length(terrainDy.xz));
++  float s=mapleRoadbed.x,u=clamp(mapleRoadbed.y,0.,1.0);
++  float blend=clamp(mapleGroundGain,0.,1.)*(1.-smoothstep(.43,1.47,mpPixel))*(1.-smoothstep(155.,240.,d));
++  blend*=smoothstep(0.,.15,mapleRoadbed.z)*(1.-smoothstep(.72,1.,u));
++  if(blend>0.){
++   // Irregular compacted mineral edge, and a broader variable earth/
++   // green-brown toe, not an opaque new road lane or painted stripe.
++   // Stable metres in the fixed chord chart; u still describes only
++   // coverage across a variable-width silhouette, not texture period.
++   float transverse=dot(p.xz-vec2(-33777.84387575147,6559.6155523169155),vec2(.2981346264401318,.9545238312988331));
++   vec2 local=vec2(s,transverse);
++   float cloud=noise(local*vec2(.241,.44)+vec2(.20,3.1));
++   float coarse=.5+(noise(local*vec2(.83,1.45)+2.)-.5)*(1.-smoothstep(.22,.70,mpPixel));
++   float grains=(noise(local*vec2(8.9,11.3))-.5)*(1.-smoothstep(.07,.27,mpPixel));
++   float inner=1.-smoothstep(.16+.12*cloud,.54+.18*cloud,u);
++   float protectedToe=smoothstep(.26,.73,u)*(1.-smoothstep(.63,1.,u));
++   vec3 minMix=vec3(1.11,1.025,.918)*(.97+.155*(cloud-.5)+.100*(coarse-.5)+.129*grains);
++   vec3 soilMix=vec3(.929,1.082,.945)*(.986+.167*(coarse-.5)+.089*grains);
++   vec3 value=mix(mix(vec3(1.),soilMix,protectedToe),minMix,inner*.71);
++   col*=mix(vec3(1.),value,blend*.82);
++  }
++ }
++`;
++function inject(s:string,k:string,added:string,before=false){
++ const i=s.indexOf(k);
++ if(i<0||i!==s.lastIndexOf(k))return;
++ const j=i+(before?0:k.length);
++ return s.slice(0,j)+'\n'+added+'\n'+s.slice(j);
++}
++export function mapleGroundFinish(V:string,F:string){
++ if((V+F).includes('mapleRoadbed')||!F.includes(end)||!F.includes('vec3 terrainDx=dFdx(p),terrainDy=dFdy(p);')||
++    /SURVEY_LIGHT\s+1|\bkvGain\b|\bksShoulder\b|\bkgLotGain\b/.test(V+F))return;
++ const a=inject(V,main,'attribute vec4 mapleRoadbedChart;varying vec4 mapleRoadbed;',true);
++ const b=inject(F,main,'varying vec4 mapleRoadbed;uniform float mapleGroundGain;',true);
++ if(!a||!b)return;
++ const vertexShader=inject(a,bound,'mapleRoadbed=mapleRoadbedChart;'),fragmentShader=inject(b,tex,mapleFragment);
++ if(vertexShader&&fragmentShader)return {vertexShader,fragmentShader};
++}
++
++/** Bind expanded WebGL source as a separate cold check. Not a live
++ * draw/VAO/uniform/coverage grant, and never accepts a merely similar shader. */
++export async function exactMapleGroundSources(V:string,F:string) {
++ const digest=async(s:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),a=>a.toString(16).padStart(2,'0')).join('');
++ if(typeof V!=='string'||typeof F!=='string'||V.length>50000||F.length>50000||!globalThis.crypto?.subtle)return;
++ const [v,f]=await Promise.all([digest(V),digest(F)]);
++ if(v!==MAPLE_LINKED_OLD.V||f!==MAPLE_LINKED_OLD.F)return;
++ return mapleGroundFinish(V,F);
++}
+diff --git a/src/render/kensington-maple/maple.ts b/src/render/kensington-maple/maple.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/maple.ts
+@@ -0,0 +1,214 @@
++import {BufferAttribute,BufferGeometry,Matrix4,PlaneGeometry,ShapeUtils,Vector2}from'three';
++
++type Pair=readonly[number,number];
++type Trip=readonly[number,number,number];
++type Poly=readonly (readonly Pair[])[];
++type OldVertex=readonly [number,Trip,Pair,Pair];
++type Part=Readonly<{oldVertices:readonly OldVertex[];affineYuv:readonly Trip[];
++ skin:readonly Readonly<{sign:number;rings:Poly}>[];retained:readonly Poly[];wholeNativeTriangleAreaM2:number}>;
++type Fit=Readonly<{origin:Pair;along:Pair;across:Pair;chordLength:number;typedGroundMatrix:readonly number[];
++ originalFloorFP:Readonly<Record<string,string>>;roadTopFromLiteralTypedStations:readonly number[];
++ widthAt:Readonly<Record<string,readonly Pair[]>>;parts:Readonly<Record<string,Part>>}>;
++type Pack=Readonly<{intervalM:Pair;innerTuckUnderExistingRoadM:number;topClearanceBelowOldRoadM:number;liftUpperM:number;
++ fadeInM:Pair;fadeOutM:Pair;maxNewTriangles:number;maxSideGradeMPerM:number}>;
++export const FIT_SHA='9e37d9bdf4ba4755f917c06aa6aa8a3d900b0d5547fc19cbfb86f9b0a94a425f';
++export const PRELOCK_SHA='4a981c753f42bc709e2b845ea8cd56bee3e16ae06432e483870d8dc0c84d6d91';
++const roleNames=['position','uv','index','normal'] as const;
++const worldAnchor=Object.freeze([1,0,0,0,0,1,0,0,0,0,1,0,-33511.66958390932,0,6568.609494547921,1]);
++const normalSHA='25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11';
++const H=async(b:Uint8Array)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(b))),x=>x.toString(16).padStart(2,'0')).join('');
++const same=(x:readonly unknown[],y:readonly unknown[])=>x.length===y.length&&x.every((v,i)=>Object.is(v,y[i]));
++const b=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
++const smooth=(a:number,b:number,p:number)=>{const f=Math.max(0,Math.min(1,(p-a)/(b-a)));return f*f*(3-2*f)};
++const interp=(p:number,knots:readonly Pair[])=>{
++ let j=1;while(j<knots.length-1&&knots[j][0]<p)j++;
++ const [a,b]=[knots[j-1],knots[j]],s=Math.max(0,Math.min(1,(p-a[0])/(b[0]-a[0])));
++ return a[1]+(b[1]-a[1])*s;
++};
++const cross=(a:Pair,b:Pair,c:Pair)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
++const len=(u:Pair,v:Pair)=>Math.hypot(u[0]-v[0],u[1]-v[1]);
++const U32=Uint32Array;
++const key=(a:readonly number[])=>Array.from(new U32(Float32Array.from(a).buffer)).join(':');
++const exactLaneVersion=(x:number)=>Number.isInteger(x)&&x>=0;
++
++type XYTriangle=readonly [Pair,Pair,Pair];
++function triangles(rings:Poly,all:readonly Pair[]):XYTriangle[]{
++ const xy=rings.map(r=>r.map(v=>new Vector2(...v)));
++ const ids=xy.flat(),t=ShapeUtils.triangulateShape(xy[0],xy.slice(1));
++ const out:XYTriangle[]=[];
++ for(const w of t){
++  const q=w.map(i=>ids[i].toArray() as [number,number]) as unknown as XYTriangle;
++  const edgeVisit=(tri:XYTriangle,depth:number)=>{
++   if(depth>12)throw Error('collinear common topology did not converge');
++   for(let j=0;j<3;j++){
++    const [v,u,o]=[tri[j],tri[(j+1)%3],tri[(j+2)%3]],distance=len(v,u);
++    if(distance<1e-8)continue;
++    const candidates=all.flatMap(p=>{
++     const angle=Math.abs(cross(v,u,p))/distance,
++       t=((p[0]-v[0])*(u[0]-v[0])+(p[1]-v[1])*(u[1]-v[1]))/distance;
++     return angle<1e-9&&t>1e-7&&t<distance-1e-7?[{p,t}]:[];
++    }).sort((a,b)=>a.t-b.t).filter((r,j,t)=>j===0||r.t-t[j-1].t>1e-7);
++    if(candidates.length){
++     const L=[v,...candidates.map(r=>r.p),u];
++     for(let i=1;i<L.length;i++)edgeVisit([L[i-1],L[i],o],depth+1);
++     return;
++    }
++   }
++   if(Math.abs(cross(...tri))<1e-11)return;
++   out.push(tri);
++  };
++  edgeVisit(q,0);
++ }
++ return out;
++}
++
++export type RoadbedMeshes=Readonly<{
++ originalIndices:()=>Uint16Array;
++ neutral:BufferGeometry; raised:BufferGeometry;
++ support:readonly Readonly<{face:number;role:number;plan:XYTriangle;neutral:readonly Trip[];raised:readonly Trip[]}>[];
++ innerSkirts:readonly Readonly<{plan:readonly Pair[];raised:readonly Trip[]}>[];
++ metrics:Readonly<{changedFaces:number[];additionalTriangles:number;maxLift:number;maxSideGrade:number;verifiedExteriorEdges:number;innerSkirtTriangles:number}>;
++ still:()=>boolean;dispose:()=>void
++}>;
++/** Entire old terrain grade and pavement stay untouched. Independent
++ * optional copies replace only exact local clipped original render facets.
++ * The full original vertex records and all unrelated index words survive. */
++export async function mapleRoadbedReceiver(g:BufferGeometry,model:Matrix4,fitSource:string,prelockSource:string):Promise<RoadbedMeshes|undefined>{
++ const encoder=new TextEncoder();
++ if(!globalThis.crypto?.subtle||typeof fitSource!=='string'||typeof prelockSource!=='string'||fitSource.length>500000||prelockSource.length>2000||
++  await H(encoder.encode(fitSource))!==FIT_SHA||await H(encoder.encode(prelockSource))!==PRELOCK_SHA)return;
++ const fit=JSON.parse(fitSource) as Fit,p=JSON.parse(prelockSource) as Pack;
++ const valid=()=>g instanceof PlaneGeometry&&g.parameters.widthSegments===112&&g.parameters.heightSegments===112&&
++  same(Object.keys(g.attributes).sort(),['normal','position','uv'])&&g.groups.length===0&&!g.indirect&&
++  Object.keys(g.morphAttributes).length===0&&g.drawRange.count===Infinity&&g.drawRange.start===0&&
++  same(model.elements,worldAnchor)&&same(model.elements,fit.typedGroundMatrix);
++ if(!valid())return;
++ const lanes=roleNames.map((name,i)=>{
++  const a=name==='index'?g.index:g.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.normalized||a.count!==(i===2?75264:12769)||a.itemSize!==[3,2,1,3][i]||
++    !exactLaneVersion(a.version)||!(a.array instanceof (i===2?Uint16Array:Float32Array)))return;
++  return {name,a,raw:Uint8Array.from(b(a.array)),version:a.version,array:a.array};
++ });
++ if(lanes.some(x=>!x))return;
++ const slots=lanes as NonNullable<typeof lanes[number]>[];
++ const still=()=>valid()&&slots.every(q=>(q.name==='index'?g.index:g.getAttribute(q.name))===q.a&&
++  q.a.array===q.array&&q.a.version===q.version&&!q.a.normalized);
++ const hh=await Promise.all(slots.map(x=>H(x.raw)));
++ if(!still()||!slots.every((a,i)=>hh[i]===(a.name==='normal'?normalSHA:fit.originalFloorFP[a.name])&&
++   b(a.array).every((v,j)=>v===a.raw[j])))return;
++ const P=Array.from(slots[0].array),UV=Array.from(slots[1].array),E=Uint16Array.from(slots[2].array),N=Array.from(slots[3].array);
++ const PN=P.slice(),PC=Array(12769*4).fill(0),NC=PC.slice(),Ex:number[]=[];
++ const touched=Object.keys(fit.parts).map(Number);
++ if(!same(touched,[12642,12643,12644]))return;
++ for(let h=0;h<E.length;h+=3)if(!touched.includes(h/3))Ex.push(E[h],E[h+1],E[h+2]);
++ const [ox,oz]=fit.origin,A=fit.along,B=fit.across;
++ const ret:Array<RoadbedMeshes['support'][number]>=[];
++ const allPoints=touched.flatMap(i=>{
++  const z=fit.parts[i];return [...z.retained,...z.skin.map(x=>x.rings)].flatMap(x=>x.flat());
++ });
++ type Points={old:Trip;rise:Trip;vary:Pair;s:number;cover:number;lab:number};
++ const skirts:Array<{p:readonly Pair[];a:Points;b:Points}>=[];
++ const road=fit.roadTopFromLiteralTypedStations.map((v,i)=>[i*fit.chordLength/5,v] as Pair);
++ const oldEdges=new Map<string,{n:number;forward:number}>(),newEdges=new Map<string,{n:number;forward:number}>();
++ let maxLift=0,maxSide=0;
++ const orient=(x:Pair,y:Pair,z:Pair)=>cross(x,y,z);
++ const originalEdges=new Map<string,number>();
++ const byPair=(a:string,b:string)=>a<b?[a+'|'+b,1] as const:[b+'|'+a,-1] as const;
++ const id=(i:number)=>key([P[i*3],P[i*3+1],P[i*3+2]]);
++ for(const i of touched){
++  const q=[E[3*i],E[3*i+1],E[3*i+2]];
++  for(let j=0;j<3;j++){
++   const [h]=byPair(id(q[j]),id(q[(j+1)%3]));originalEdges.set(h,1+(originalEdges.get(h)??0));
++  }
++ }
++ for(const f of touched){
++  const z=fit.parts[f],U=z.affineYuv;let accum=0;
++  const base=(q:Pair)=>[0,1,2].map(i=>q[0]*U[0][i]+q[1]*U[1][i]+U[2][i]) as unknown as Trip;
++  function pack(q:Pair,role:number){
++   const hit=z.oldVertices.find(v=>len(v[3],q)<1e-7);
++   const [s,a]=q,[y,u,v]=base(q);
++   const N0=[Math.fround(ox+s*A[0]+a*B[0]-model.elements[12]),Math.fround(y),Math.fround(oz+s*A[1]+a*B[1]-model.elements[14])] as const;
++   const old:Trip=hit?[P[3*hit[0]],P[3*hit[0]+1],P[3*hit[0]+2]]:N0;
++   const vary:Pair=hit?[UV[2*hit[0]],UV[2*hit[0]+1]]:[Math.fround(u),Math.fround(v)];
++   const cover=role?Math.max(0,Math.min(1,(Math.abs(a)-2.8+p.innerTuckUnderExistingRoadM)/(interp(s,fit.widthAt[role])+p.innerTuckUnderExistingRoadM))):1.;
++   const station=smooth(...p.fadeInM,s)*(1-smooth(...p.fadeOutM,s));
++   const lab=role?(1-smooth(0,1,cover))*station*(interp(s,road)-p.topClearanceBelowOldRoadM-old[1]):0;
++   if(lab<0||lab>p.liftUpperM)throw Error('physical apron lift outside prelock');
++   const rise:Trip=[old[0],Math.fround(old[1]+lab),old[2]];
++   return {old,rise,vary,cover,lab,s};
++  }
++  for(const culled of [...z.retained.map(r=>({rings:r,sign:0})),...z.skin]){
++   for(const triangle of triangles(culled.rings,allPoints)){
++    const t=orient(...triangle)>0?triangle:[triangle[0],triangle[2],triangle[1]] as const;
++    const b=t.map(q=>pack(q,culled.sign));
++    accum+=Math.abs(cross(...t))*.5;
++    const d=orient(...t);
++    if(!(d>1e-10))throw Error('wrong old ground triangle hand');
++    const slope=(K:readonly Trip[])=>{
++     const [a,x,y]=K,v1=[x[0]-a[0],x[1]-a[1],x[2]-a[2]],v2=[y[0]-a[0],y[1]-a[1],y[2]-a[2]];
++     const nx=v1[1]*v2[2]-v1[2]*v2[1],ny=v1[2]*v2[0]-v1[0]*v2[2],nz=v1[0]*v2[1]-v1[1]*v2[0];
++     // XZ map reverses one basis orientation. The actual mesh is +Y.
++     if(!(ny>1e-10))throw Error('nonpositive F32 receiver face');
++     return Math.abs((nx*B[0]+nz*B[1])/ny);
++    };
++    maxSide=Math.max(maxSide,culled.sign?slope(b.map(a=>a.rise)):0);
++    // Check that actual emitted xyz remain upward even at retained triangles.
++    slope(b.map(a=>a.old));
++    const es=Array.from({length:3},(_,j)=>{
++     const q=b[j],meshID=P.length/3,val0=key(q.old),val1=key(b[(j+1)%3].old),[edge,dir]=byPair(val0,val1);
++     const before=oldEdges.get(edge)??{n:0,forward:0};
++     before.n++;before.forward+=dir;oldEdges.set(edge,before);
++     const [raised,forw]=byPair(key(q.rise),key(b[(j+1)%3].rise));
++     const w=newEdges.get(raised)??{n:0,forward:0};w.n++;w.forward+=forw;newEdges.set(raised,w);
++     const other=b[(j+1)%3],near=2.8-p.innerTuckUnderExistingRoadM;
++     if(culled.sign&&Math.abs(Math.abs(t[j][1])-near)<1e-9&&Math.abs(Math.abs(t[(j+1)%3][1])-near)<1e-9&&
++        (q.lab>1e-7||other.lab>1e-7))skirts.push({p:[t[j],t[(j+1)%3]],a:q,b:other});
++     P.push(...q.old);PN.push(...q.rise);UV.push(...q.vary);
++     const k=3*z.oldVertices[0][0];N.push(slots[3].array[k],slots[3].array[k+1],slots[3].array[k+2]);
++     NC.push(q.s,q.cover,0,0);PC.push(q.s,q.cover,q.lab,culled.sign);
++     maxLift=Math.max(maxLift,q.lab);
++     return meshID;
++    });
++    Ex.push(...es);
++    ret.push(Object.freeze({face:f,role:culled.sign,plan:t,neutral:b.map(k=>k.old),raised:b.map(k=>k.rise)}));
++   }
++  }
++  if(Math.abs(accum-z.wholeNativeTriangleAreaM2)>1e-6)throw Error('floor clipped support no longer exact');
++ }
++ // A hidden inward return closes the positive embankment where its
++ // ground bottom continues beneath the separately retained pavement.
++ // Never imply a slope across the actual road lane or leave an open gap
++ // under it. These are vertical, strictly INSIDE the original pavement.
++ const UV1=UV.slice(),N1=N.slice(),Ex1=Ex.slice(),innerSkirts:Array<RoadbedMeshes['innerSkirts'][number]>=[];
++ for(const q of skirts){
++  const a={p:q.a.rise,uv:q.a.vary,x:q.p[0]},b={p:q.b.rise,uv:q.b.vary,x:q.p[1]},
++   c={p:q.a.old,uv:q.a.vary,x:q.p[0]},d={p:q.b.old,uv:q.b.vary,x:q.p[1]};
++  for(const s of [[b,a,c],[b,c,d]]){
++   const ks=s.map(v=>key(v.p));if(new Set(ks).size!==3)continue;
++   for(let j=0;j<3;j++){
++    const [e,dir]=byPair(ks[j],ks[(j+1)%3]),w=newEdges.get(e)??{n:0,forward:0};
++    w.n++;w.forward+=dir;newEdges.set(e,w);
++    const q=s[j];Ex1.push(PN.length/3);PN.push(...q.p);UV1.push(...q.uv);
++    N1.push(slots[3].array[0],slots[3].array[1],slots[3].array[2]);PC.push(q.x[0],0,0,0);
++   }
++   innerSkirts.push(Object.freeze({plan:s.map(x=>x.x),raised:s.map(x=>x.p)}));
++  }
++ }
++ const exterior=new Set([...originalEdges].filter(([,n])=>n===1).map(([a])=>a));
++ for(const plane of [oldEdges,newEdges])for(const [e,u]of plane)if(exterior.has(e)?u.n!==1:u.n!==2||u.forward!==0)throw Error('physical ground split or raised apron cracked at '+e);
++ if([...exterior].some(e=>!oldEdges.has(e)||!newEdges.has(e))||PN.length/3>=65536||ret.length+innerSkirts.length>p.maxNewTriangles||maxSide>p.maxSideGradeMPerM||
++   !still())return;
++ const make=(p:number[],C:number[],uv:number[],n:number[],ex:number[])=>{
++  const f=new BufferGeometry();
++  f.setAttribute('position',new BufferAttribute(Float32Array.from(p),3));
++  f.setAttribute('uv',new BufferAttribute(Float32Array.from(uv),2));
++  f.setAttribute('normal',new BufferAttribute(Float32Array.from(n),3));
++  f.setAttribute('mapleRoadbedChart',new BufferAttribute(Float32Array.from(C),4));
++  f.setIndex(new BufferAttribute(Uint16Array.from(ex),1));
++  f.computeBoundingBox();f.computeBoundingSphere();return f;
++ };
++ const neutral=make(P,NC,UV,N,Ex),raised=make(PN,PC,UV1,N1,Ex1);
++ return Object.freeze({originalIndices:()=>E.slice(),neutral,raised,support:Object.freeze(ret),innerSkirts:Object.freeze(innerSkirts),
++  metrics:Object.freeze({changedFaces:touched,additionalTriangles:ret.length+innerSkirts.length-touched.length,maxLift,maxSideGrade:maxSide,verifiedExteriorEdges:exterior.size,innerSkirtTriangles:innerSkirts.length}),
++  still,dispose(){neutral.dispose();raised.dispose();}});
++}
+diff --git a/src/render/kensington-maple/overlay.ts b/src/render/kensington-maple/overlay.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/overlay.ts
+@@ -0,0 +1,81 @@
++import {BufferAttribute,BufferGeometry,Matrix4}from 'three';
++import {mapleRoadbedReceiver}from './maple.ts';
++
++type Row=Readonly<{lanes:readonly number[];lift:number}>;
++const PHYSICAL_CLIP=.0042,ATTR=[['position',3],['uv',2],['normal',3],['mapleRoadbedChart',4]] as const;
++const key=(x:number,z:number)=>[x,z].join(',');
++const clip=(a:readonly Row[])=>{
++ const rim:Row[]=[];
++ for(let k=0;k<3;k++){
++  const p=a[k],q=a[(k+1)%3],pIn=p.lift>=PHYSICAL_CLIP,qIn=q.lift>=PHYSICAL_CLIP;
++  if(pIn)rim.push(p);
++  if(pIn!==qIn){
++   const t=(PHYSICAL_CLIP-p.lift)/(q.lift-p.lift);
++   if(!(t>=0&&t<=1))throw Error('Maple skin positive clip crossed original plane');
++   rim.push({lift:PHYSICAL_CLIP,lanes:p.lanes.map((v,j)=>v+(q.lanes[j]-v)*t)});
++  }
++ }
++ return rim.length===3?rim:rim.length===4?[rim[0],rim[1],rim[2],rim[0],rim[2],rim[3]]:[];
++};
++/** Compact raised-only skin. All original floor, including behind the skin,
++ * remains in stock. Closed offset is real elevation, not polygonOffset.
++ * Threshold includes the original F32 affine residual and clipped rounding. */
++export async function mapleRoadbedOverlay(old:BufferGeometry,world:Matrix4,fit:string,prelock:string){
++ const solved=await mapleRoadbedReceiver(old,world,fit,prelock);
++ if(!solved)return;
++ const stock=12769,full=solved.raised;
++ const witness=['position','uv','normal','index'].map(name=>{
++  const a=name==='index'?old.getIndex():old.getAttribute(name);
++  return a instanceof BufferAttribute?{name,a,version:a.version,array:a.array}:undefined;
++ });
++ if(witness.some(x=>!x)){solved.dispose();return;}
++ try{
++  const source=full.getIndex(),lanes=ATTR.map(([n,k])=>{
++   const a=full.getAttribute(n);
++   return a instanceof BufferAttribute&&a.itemSize===k&&!a.normalized&&a.array instanceof Float32Array?{a,k}:undefined;
++  });
++  if(!source||!(source.array instanceof Uint16Array)||!solved.still()||lanes.some(x=>!x))return;
++  const emit=(i:number)=>lanes.flatMap(v=>v?Array.from(v.a.array.subarray(i*v.k,(i+1)*v.k)):[]);
++  const chart=full.getAttribute('mapleRoadbedChart'),position=full.getAttribute('position'),visible:Row[]=[],curtain:Row[]=[];
++  const floorAt=new Map<string,number>();
++  for(let i=0;i<solved.support.length;i++){
++   const t=solved.support[i],first=stock+i*3;
++   for(let j=0;j<3;j++){
++    const p=t.neutral[j],k=key(p[0],p[2]);
++    floorAt.set(k,Math.max(p[1],floorAt.get(k)??-Infinity));
++   }
++   const r=[first,first+1,first+2];
++   if(t.role===0||!r.some(k=>chart.getZ(k)>0))continue;
++   if(r.some(k=>chart.getZ(k)<0||Math.abs(chart.getW(k))!==1))return;
++   for(let j=0;j<3;j++){
++    const a=r[j],p=t.raised[j];
++    if(![position.getX(a),position.getY(a),position.getZ(a)].every((v,i)=>Object.is(p[i],v)))return;
++   }
++   visible.push(...clip(r.map((k,j)=>({lanes:emit(k),lift:t.raised[j][1]-t.neutral[j][1]}))));
++  }
++  for(let i=0;i<solved.innerSkirts.length;i++){
++   const a=stock+3*(solved.support.length+i),memo:Row[]=[];
++   for(let j=0;j<3;j++){
++    const k=a+j,p=solved.innerSkirts[i].raised[j],oldY=floorAt.get(key(p[0],p[2]));
++    if(oldY===undefined||chart.getW(k)!==0||![position.getX(k),position.getY(k),position.getZ(k)].every((v,i)=>Object.is(p[i],v)))return;
++    memo.push({lanes:emit(k),lift:p[1]-oldY});
++   }
++   curtain.push(...clip(memo));
++  }
++  const rows=[...visible,...curtain];
++  if(!visible.length||!curtain.length||rows.length%3||rows.length>2100||!solved.still())return;
++  const out=new BufferGeometry();
++  let off=0;
++  for(const [name,n]of ATTR){
++   const dest=new Float32Array(rows.length*n);
++   for(let i=0;i<rows.length;i++)for(let j=0;j<n;j++)dest[i*n+j]=rows[i].lanes[off+j];
++   out.setAttribute(name,new BufferAttribute(dest,n));off+=n;
++  }
++  out.computeBoundingBox();out.computeBoundingSphere();
++  const check=()=>!out.getIndex()&&out.getAttribute('position').count===rows.length&&witness.every(x=>x&&
++   (x.name==='index'?old.getIndex():old.getAttribute(x.name))===x.a&&x.a.array===x.array&&x.a.version===x.version);
++  return Object.freeze({mesh:out,world:world.clone(),still:check,metric:Object.freeze({
++   raisedCount:visible.length/3,curtainCount:curtain.length/3,triangles:rows.length/3,
++   rawClipMetres:PHYSICAL_CLIP,oldVertices:stock,bytes:rows.length*4*(3+2+3+4)})});
++ }finally{solved.dispose();}
++}
+diff --git a/src/render/kensington-maple/stage.ts b/src/render/kensington-maple/stage.ts
+new file mode 100644
+--- /dev/null
++++ b/src/render/kensington-maple/stage.ts
+@@ -0,0 +1,132 @@
++import {BufferAttribute,BufferGeometry,Material,Mesh,MeshStandardMaterial,ShaderMaterial, type PerspectiveCamera,type Scene,type WebGLRenderer}from 'three';
++import fit from './FIT.json?raw';
++import prelock from './PRELOCK.json?raw';
++import {mapleRoadbedOverlay}from './overlay.ts';
++import {MAPLE_LINKED_OLD,mapleGroundFinish}from './finish.ts';
++
++type Floor=Readonly<{mesh:Mesh<BufferGeometry,ShaderMaterial>;current:()=>boolean}>;
++type Road=Readonly<{mesh:Mesh<BufferGeometry,MeshStandardMaterial>;resident:()=>boolean}>;
++type Phase='stock'|'neutral'|'raised'|'finished';
++const hash=async(b:Uint8Array<ArrayBuffer>)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
++const utf8=(s:string)=>new TextEncoder().encode(s);
++const roadPins={
++ position:'781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423',
++ color:'ec4ea0a32c92f24b63956eb3391e043b5d6be8e71e6963e81f2ef2fa673f5f42',
++ normal:'979a9eeaa2e729b6f4459df5cbf80503d9aa4825a8836dcf3d960aa8ca584009',
++ roadSurface:'a38a02d9d4e31ec6f891d596e0e3ea0c9a0d3860b79b5f9a23de315457009f72',
++};
++const same=(a:readonly number[],b:readonly number[])=>a.length===b.length&&a.every((n,i)=>Object.is(n,b[i]));
++// Archived evidence hashes pin original live model and all native lane bytes.
++// Current linked program evidence is taken independently from the dispatch.
++export async function prepareMaple(road:Road,floor:Floor,r:WebGLRenderer,s:Scene,c:PerspectiveCamera,held:()=>boolean,active:()=>boolean){
++ const q=floor.mesh,old=q.material,original=q.geometry,gl=r.getContext(),matR=road.mesh.material,
++  wr=road.mesh.matrixWorld.clone(),wf=q.matrixWorld.clone(),rr=road.mesh.geometry,ga=q.onAfterRender,gb=q.onBeforeRender;
++ if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.SAMPLES)!==4||q.parent!==s||q.castShadow||old.wireframe||
++     !same(wr.elements,JSON.parse(fit).typedRoadMatrix))return;
++ const sources=[old.vertexShader,old.fragmentShader] as const;
++ const still=()=>held()&&floor.current()&&road.resident()&&r.getContext()===gl&&!gl.isContextLost()&&!r.getRenderTarget()&&!r.xr.isPresenting&&
++  !r.shadowMap.enabled&&!r.getScissorTest()&&!s.overrideMaterial&&q.parent===s&&q.geometry===original&&q.material===old&&
++  q.onAfterRender===ga&&q.onBeforeRender===gb&&q.matrixWorld.equals(wf)&&road.mesh.matrixWorld.equals(wr)&&road.mesh.material===matR&&
++  road.mesh.geometry===rr&&sources[0]===old.vertexShader&&sources[1]===old.fragmentShader;
++ if(!still())return;
++ const stockRoad:{name:string;attribute:BufferAttribute;array:BufferAttribute['array'];version:number;hash:string}[]=[];
++ for(const name of ['position','normal','color','roadSurface'] as const){
++  const a=rr.getAttribute(name),packed=name==='roadSurface';
++  if(!(a instanceof BufferAttribute)||a.count!==9258||a.itemSize!==(packed?2:3)||
++   a.normalized!==packed||!(packed?a.array instanceof Int8Array:a.array instanceof Float32Array))return;
++  const copied=Uint8Array.from(new Uint8Array(a.array.buffer,a.array.byteOffset,a.array.byteLength));
++  const frozen=a.array,version=a.version,seen=await hash(copied);
++  if(seen!==roadPins[name]||a.array!==frozen||a.version!==version||
++     new Uint8Array(frozen.buffer,frozen.byteOffset,frozen.byteLength).some((x,i)=>x!==copied[i]))return;
++  stockRoad.push({name,attribute:a,array:frozen,version,hash:seen});
++ }
++ const ground=await mapleRoadbedOverlay(original,wf,fit,prelock);
++ if(!ground||!still()){ground?.mesh.dispose();return;}
++ const finish=mapleGroundFinish(...sources);
++ if(!finish){ground.mesh.dispose();return;}
++ const patch=new Mesh(ground.mesh,old);
++ patch.name='Detached Maple Lane raised shoulder diagnostic';patch.matrixAutoUpdate=false;patch.matrix.copy(q.matrix);
++ patch.renderOrder=q.renderOrder+1;patch.visible=false;
++ let styled:ShaderMaterial|undefined,invisible:ShaderMaterial|undefined;
++ // Do not clone a ShaderMaterial with texture uniforms: Three r187's
++ // cloneUniforms may increment the incumbent textures' shared Source versions.
++ // No alternate material exists even temporarily before a successful neutral.
++ function prepareStyle(phase:'neutral'|'finished'){
++  const cached=phase==='neutral'?invisible:styled;
++  if(cached)return cached;
++  const q=new ShaderMaterial();
++  Material.prototype.copy.call(q,old);
++  q.uniforms=phase==='neutral'?{...old.uniforms}:{...old.uniforms,mapleGroundGain:{value:1}};
++  q.uniformsGroups=old.uniformsGroups.slice();q.defines={...old.defines};
++  q.wireframe=old.wireframe;q.wireframeLinewidth=old.wireframeLinewidth;
++  q.fog=old.fog;q.lights=old.lights;q.clipping=old.clipping;
++  q.extensions={...old.extensions};q.glslVersion=old.glslVersion;
++  q.defaultAttributeValues={...old.defaultAttributeValues};q.index0AttributeName=old.index0AttributeName;
++  q.uniformsNeedUpdate=old.uniformsNeedUpdate;
++  q.vertexShader=phase==='neutral'?sources[0]:finish!.vertexShader;
++  q.fragmentShader=phase==='neutral'?sources[1]:finish!.fragmentShader;
++  q.onBeforeCompile=old.onBeforeCompile.bind(old);
++  if(phase==='neutral'){q.colorWrite=false;q.depthWrite=false;}
++  q.customProgramCacheKey=()=>old.customProgramCacheKey()+'|local-direct-overlay-'+phase;
++  if(phase==='neutral')invisible=q;else styled=q;
++  return q;
++ }
++ let closed=false,busy=false,retire=false;
++ function close(){if(closed)return;if(busy){retire=true;return;}closed=true;patch.removeFromParent();invisible?.dispose();styled?.dispose();ground?.mesh.dispose();}
++ const valid=()=>!closed&&!busy&&!retire&&still()&&ground.still()&&!patch.parent&&!patch.visible&&stockRoad.every(x=>rr.getAttribute(x.name)===x.attribute&&x.attribute.array===x.array&&x.attribute.version===x.version);
++ type Native=Readonly<{v:string;f:string;position:number;uv:number;elements:number;samples:number;mapleGain:number|null}>;
++ const present=()=>{
++  const p=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null;
++  if(!p||!gl.getProgramParameter(p,gl.LINK_STATUS)||gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING))return;
++  const shaders=gl.getAttachedShaders(p);
++  if(!shaders?.length)return;
++  let v='',f='';
++  for(const h of shaders){const a=gl.getShaderSource(h)??'';
++   if(gl.getShaderParameter(h,gl.SHADER_TYPE)===gl.VERTEX_SHADER)v=a;else f=a;
++  }
++  const pos=gl.getAttribLocation(p,'position'),uv=gl.getAttribLocation(p,'uv');
++  if(!v||!f||pos<0||uv<0)return;
++  const size=(t:number,b:WebGLBuffer)=>{
++   const restore=gl.getParameter(gl.COPY_READ_BUFFER_BINDING);
++   try{gl.bindBuffer(gl.COPY_READ_BUFFER,b);return gl.getBufferParameter(gl.COPY_READ_BUFFER,t) as number;}
++   finally{gl.bindBuffer(gl.COPY_READ_BUFFER,restore);}
++  };
++  const keys=[gl.getVertexAttrib(pos,gl.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),gl.getVertexAttrib(uv,gl.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
++   gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING)] as (WebGLBuffer|null)[];
++  if(!keys[0]||!keys[1])return;
++  const [position,tex,elements]=keys.map(x=>x?size(gl.BUFFER_SIZE,x):0);
++  const samples=gl.getParameter(gl.SAMPLES) as number, gain=gl.getUniformLocation(p,'mapleGroundGain');
++  const mapleGain=gain?gl.getUniform(p,gain) as number:null;
++  return Promise.all([hash(utf8(v)),hash(utf8(f))]).then(([v,f]):Native=>({v,f,position,uv:tex,elements,samples,mapleGain}));
++ };
++ let stockBound:Native|undefined;
++ const draw=(phase:Phase,paint:()=>void)=>{
++  if(!valid()||(phase!=='stock'&&(!active()||stockBound?.v!==MAPLE_LINKED_OLD.V||stockBound.f!==MAPLE_LINKED_OLD.F))){paint();return;}
++  const fn=r.renderBufferDirect;
++  const material=phase==='neutral'||phase==='finished'?prepareStyle(phase):old;
++  let matches=0,overlayDraws=0,roadDraws=0,native:Promise<Native|undefined>|undefined,skin:Promise<Native|undefined>|undefined;
++  const hook:typeof fn=(C,S,G,M,O,H)=>{
++   if(C===c&&S===s&&H===null&&O===road.mesh&&G===rr&&M===matR)roadDraws++;
++   if(C===c&&S===s&&H===null&&O===q&&G===original&&M===old){
++    Reflect.apply(fn,r,[C,S,G,M,O,H]);matches++;native=present();
++   }else if(C===c&&S===s&&H===null&&O===patch&&G===ground.mesh&&M===old){
++    Reflect.apply(fn,r,[C,S,G,material,O,H]);overlayDraws++;skin=present();
++   }else Reflect.apply(fn,r,[C,S,G,M,O,H]);
++  };
++  busy=true;
++  try{
++   if(phase!=='stock'){s.add(patch);patch.visible=true;}
++   r.renderBufferDirect=hook;paint();
++  }finally{
++   r.renderBufferDirect=fn;patch.visible=false;patch.removeFromParent();
++   busy=false;if(retire||!still())close();
++  }
++  if(matches!==1||roadDraws!==1||overlayDraws!==Number(phase!=='stock')||!native||phase!=='stock'&&!skin)return;
++  return Promise.all([native,skin]).then(([a,b])=>{
++   if(phase==='stock'&&a?.elements===75264*2&&a.position===12769*12&&a.uv===12769*8&&a.samples===4)stockBound=a;
++   if(phase!=='stock'&&(b?.elements!==0||b.position!==ground.mesh.getAttribute('position').count*12||b.uv!==ground.mesh.getAttribute('position').count*8||b.samples!==4||b.mapleGain!==(phase==='finished'?1:null)))return;
++   return a?{...a,stockSourceExact:a.v===MAPLE_LINKED_OLD.V&&a.f===MAPLE_LINKED_OLD.F,roadDraws,matches,overlayDraws,skin:b}:undefined;
++  });
++ };
++ return Object.freeze({draw,close,proof:ground.metric,stockRoad:stockRoad.map(x=>[x.name,x.hash])});
++}

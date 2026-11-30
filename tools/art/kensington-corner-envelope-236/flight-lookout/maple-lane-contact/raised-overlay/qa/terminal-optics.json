@@ -1,0 +1,152 @@
+{
+  "scope": "No-pad typed projected overlay bound only. Old three complete floor parents are deliberately excluded; they remain stock.",
+  "capsule": "eb84ee03986d0d4bb873ae6e38fb363d420cbfa407373c06f9bca37de82b0a38",
+  "pins": {
+    "position": "6ae5bb8ffefd89e2e70ad4cec8685a98ce4f9eb06947a8fa2e6bda4b591120d6",
+    "uv": "f4f74565459a5a4e94a53e85af41b7cac0bf22ca2e17c3c62cca05d76cd49db8",
+    "normal": "c6670cf780706935e80fe7e8e93ac380ea120f79b5d0b4f1136fd4c7465e44c6",
+    "mapleRoadbedChart": "c8e60e2ab69114c78626ed1fa8bd53063187fcc1a67b8139f6b82dc69b55b7df"
+  },
+  "case": "4c3a3792d452b7c1d11bb93f08b137800b07d1d14751d097bf1c4e6dcf67ba6f",
+  "geometry": {
+    "f8": {
+      "sameSubstrateMin": 0.004196070142143071,
+      "sameSubstrateMax": 0.6630104830809671,
+      "unchangedRoadIntersectionM2": 5.657987808973929,
+      "minContinueWorldDeckReserveM": 0.011996406324167097
+    },
+    "f4": {
+      "sameSubstrateMin": 0.004025628300539097,
+      "sameSubstrateMax": 0.6630530203742211,
+      "unchangedRoadIntersectionM2": 5.669521552696014,
+      "minContinueWorldDeckReserveM": 0.011713802572336895
+    }
+  },
+  "masks": {
+    "overlay": {
+      "pixels": 17179,
+      "box": [
+        215,
+        358,
+        421,
+        759
+      ]
+    },
+    "top": {
+      "pixels": 17052,
+      "box": [
+        215,
+        358,
+        421,
+        759
+      ]
+    },
+    "innerCurtain": {
+      "pixels": 1191,
+      "box": [
+        227,
+        360,
+        413,
+        759
+      ]
+    },
+    "pavedCore": {
+      "pixels": 26054,
+      "box": [
+        168,
+        225,
+        412,
+        759
+      ]
+    },
+    "sideMinusBroadHudAndRoadExclusion": {
+      "pixels": 5843,
+      "box": [
+        267,
+        358,
+        387,
+        634
+      ]
+    },
+    "sidePlusBroadHudAndRoadExclusion": {
+      "pixels": 5683,
+      "box": [
+        215,
+        370,
+        303,
+        634
+      ]
+    }
+  },
+  "effect": {
+    "raised": {
+      "RGB": 14760,
+      "alpha": 0,
+      "exterior": 0,
+      "protectedRoad": 0,
+      "bbox": [
+        215,
+        358,
+        421,
+        759
+      ],
+      "peak": 31,
+      "regionStrong": {
+        "1": {
+          "strong": 977,
+          "biggest": 178
+        },
+        "-1": {
+          "strong": 541,
+          "biggest": 68
+        }
+      }
+    },
+    "pigment": {
+      "RGB": 12994,
+      "alpha": 0,
+      "exterior": 0,
+      "protectedRoad": 0,
+      "bbox": [
+        217,
+        359,
+        420,
+        759
+      ],
+      "peak": 7,
+      "regionStrong": {
+        "1": {
+          "strong": 1381,
+          "biggest": 205
+        },
+        "-1": {
+          "strong": 1002,
+          "biggest": 87
+        }
+      }
+    },
+    "finished": {
+      "RGB": 15536,
+      "alpha": 0,
+      "exterior": 0,
+      "protectedRoad": 0,
+      "bbox": [
+        215,
+        358,
+        421,
+        759
+      ],
+      "peak": 32,
+      "regionStrong": {
+        "1": {
+          "strong": 3172,
+          "biggest": 3073
+        },
+        "-1": {
+          "strong": 2446,
+          "biggest": 777
+        }
+      }
+    }
+  }
+}
