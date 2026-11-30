@@ -1,0 +1,140 @@
+{
+  "scope": "Local standard-gameplay admission and original stock retirement; not a new same-pose material comparison.",
+  "qualifiedViewportWidths": [
+    1200,
+    1280
+  ],
+  "firstRunSignedGains": [
+    11,
+    11
+  ],
+  "firstRunHold": "An incidental element screenshot stalled. The run did not reach retirement in the two positive contexts.",
+  "delayedModuleStock": {
+    "whileHeld": {
+      "look1": 0,
+      "old": 6,
+      "warm": 0
+    },
+    "afterModule": {
+      "look1": 0,
+      "old": 6,
+      "warm": 0
+    },
+    "postRelease": {
+      "look1": 0,
+      "old": 15,
+      "warm": 0
+    },
+    "physicalModuleSHA256": "fb249067da4be220b82746ab6b18f487406248961de5e4c8743457bebf9cdb15"
+  },
+  "unsupportedRaster": {
+    "size": [
+      1160,
+      720
+    ],
+    "flight": {
+      "look1": 0,
+      "old": 12,
+      "warm": 0
+    }
+  },
+  "physicalMenuAndViewRetirement": {
+    "route": "Georgetown harbour \u00b7 low pass",
+    "selectedIndex": 43,
+    "trustedEvents": 86,
+    "active": {
+      "look1": 11,
+      "old": 18,
+      "warm": 1
+    },
+    "retirement": {
+      "look1": 13,
+      "old": 31,
+      "warm": 1
+    },
+    "views": {
+      "Cockpit V": 4,
+      "Wide chase V": 4,
+      "Chase V": 4
+    }
+  },
+  "directResizeRetirement": {
+    "nativeResizeEvents": [
+      {
+        "epoch": 1,
+        "inside": [
+          1200,
+          760
+        ],
+        "gain": 14,
+        "lastOwner": {
+          "kind": "gain",
+          "epoch": 0,
+          "inside": [
+            1280,
+            720
+          ],
+          "css": [
+            1280,
+            720
+          ],
+          "buf": [
+            1280,
+            720
+          ],
+          "view": "Chase V",
+          "after": 14
+        },
+        "trusted": true
+      },
+      {
+        "epoch": 2,
+        "inside": [
+          1280,
+          720
+        ],
+        "gain": 14,
+        "lastOwner": {
+          "kind": "stock",
+          "epoch": 1,
+          "inside": [
+            1200,
+            760
+          ],
+          "css": [
+            1200,
+            760
+          ],
+          "buf": [
+            1200,
+            760
+          ],
+          "view": "Chase V",
+          "after": 24
+        },
+        "trusted": true
+      }
+    ],
+    "stockAt1200": {
+      "look1": 14,
+      "old": 24,
+      "warm": 1
+    },
+    "stockAt1280": {
+      "look1": 14,
+      "old": 28,
+      "warm": 1
+    }
+  },
+  "exactSceneOwner": {
+    "status": 206,
+    "range": "bytes=1987101-2011604",
+    "sha256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849"
+  },
+  "drawsNoNewViewGain": true,
+  "nativeReceipts": {
+    "initial-native.json": "453dec51355be7102edc0448a4cdfbef155a4359525cd758215135b4111d8aaf",
+    "retirement-native.json": "6bc30d01a4434bf221ae48ea4e8804af7366d17faa4cbece472390ef5986b4f0"
+  },
+  "diagnosticLimit": "Other optional source request failures are recorded, not certified clean. Headless WebGL2 SwiftShader, no real-hardware throughput or frame pacing claim."
+}

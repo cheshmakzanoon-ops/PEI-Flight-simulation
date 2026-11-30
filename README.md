@@ -96,11 +96,17 @@ return to your original profile.
 
 ### Streets and buildings in development
 
-The [Georgetown façade comparison](tools/art/ordinary-envelope-lab-v2/evidence/georgetown/)
-shows two matched views from a real flight, with different finishes for
-houses, rows and larger blocks. The [Kensington sidewalk study](tools/art/broadway-west-walk/)
-uses a mapped path and retains original downward Scenery views for reference.
-These are checked development studies, not scenery shipped in the current build.
+On a build from this source, choose **Georgetown harbour · low pass** and
+**Begin flight** to see the differentiated façade finish when the local scenery
+is ready. It applies only to selected ordinary building faces, not the roofs,
+footprints, St. David’s Church, or the school. The checked Chase view is
+1200×760 or 1280×720 at 1×. Starting early, changing views, or resizing keeps
+or restores original scenery without interrupting the flight.
+
+The [Georgetown comparison](tools/art/ordinary-envelope-lab-v2/evidence/georgetown/)
+shows the finish in two matched flight views. The
+[Kensington sidewalk study](tools/art/broadway-west-walk/) is detached from
+the playable scenery. The previously packaged private updates are unchanged.
 
 ### Essential controls
 

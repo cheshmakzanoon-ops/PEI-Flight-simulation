@@ -192,6 +192,7 @@ function makeRenderer(){
 }
 import {envelopeRoute as ORDINARY_V2_SITE,observeEnvelopeOption} from './ordinary-flight/product-option.ts';
 import {pickGeorgetownPreviewViewport} from './ordinary-flight/preview-viewport.ts';
+import {mayTryStandardEnvelope,standardEnvelopeSearch,StandardEnvelopeAttempt} from './ordinary-flight/standard-option.ts';
 async function run(){
  const productProfile=observeEnvelopeOption(location.search);
  const ordinaryViewport=pickGeorgetownPreviewViewport(innerWidth,innerHeight,devicePixelRatio);
@@ -199,6 +200,15 @@ async function run(){
   import('./ordinary-flight/owner.ts'),import('./ordinary-flight/product-seat.ts')
  ]).catch(()=>undefined):undefined;
  const ordinaryGrant=!!enabledModules;
+ const standardEnvelopeURL=location.search;
+ const standardEnvelope=ordinaryViewport&&!ordinaryGrant&&standardEnvelopeSearch(standardEnvelopeURL)?new StandardEnvelopeAttempt():undefined;
+ let standardModules:typeof enabledModules,standardModuleJob:Promise<typeof enabledModules>|undefined;
+ const loadStandardEnvelope=()=>standardModuleJob??=(Promise.all([
+  import('./ordinary-flight/owner.ts'),import('./ordinary-flight/product-seat.ts')
+ ]).then(modules=>(standardModules=modules)).catch(()=>undefined));
+ // Bookmarked Standard starts fetching alongside the world, never in its critical path.
+ if(standardEnvelope&&new URLSearchParams(location.search).get('departure')===ORDINARY_V2_SITE)void loadStandardEnvelope();
+ let normalEnvelopeBegin:(trusted:boolean,site:number)=>void=()=>{};
  let ordinaryBegin:(trusted:boolean)=>boolean=()=>false;
  let ordinaryClose:()=>void=()=>{};
  let ordinaryPreviewFeedback:HTMLElement|undefined;
@@ -977,6 +987,7 @@ async function run(){
    }
    if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='';
   }else if(ordinaryGrant)ordinaryClose();
+  else if(standardEnvelope)normalEnvelopeBegin(trustedBegin,i);
   const origin=civicFrontPreview&&SITES[i]?.id===SOURIS_CIVIC_ROUTE?spawn(SITES[i],sceneSurface):undefined;
   sourisCivicOpted=civicFrontPreview?.arm(frontChoice.asked&&trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&view===0&&
    !!origin&&f.time===0&&f.x===origin.x&&f.y===origin.y&&f.z===origin.z&&f.heading===origin.heading&&f.pitch===origin.pitch&&
@@ -1381,6 +1392,7 @@ async function run(){
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
+  else if(standardModules&&standardEnvelope?.state==='requested')v.qaEnableOrdinaryV2(standardModules[0]);
   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
   if(capeVisitorOption.requested)visitorRead=v.observeNorthCapeVisitorOwner();
@@ -1691,7 +1703,7 @@ async function run(){
  };
  const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
  let envelopeInputNeutral=true;
- const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+ const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1])=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
   const peers=buildings?.stDavidsActive===true&&buildings.georgetownSchoolWallsActive===true&&
    buildings.georgetownSchoolWallStage==='linked'&&!!mainland&&!world.buildingShadows&&terrainSha===CANOPY_FENCE.pins.terrain&&
@@ -1703,6 +1715,42 @@ async function run(){
    dispatchSettle:ui.selected===activeSite&&!!bd&&bd.ready>0&&bd.loading===0&&bd.pending===0&&bd.failed===0&&wd.ready>0&&wd.loading===0,
    peers};
  }):undefined;
+ const envelopeStudy=enabledModules?makeEnvelopeStudy(enabledModules[1]):undefined;
+ let standardEnvelopeStudy:typeof envelopeStudy;
+ const resetStandardEnvelope=()=>{
+  standardEnvelopeStudy?.close();
+  standardEnvelopeStudy=undefined;
+  standardEnvelope?.leaveDispatch();
+ };
+ const standardEnvelopeAtDispatch=()=>location.search===standardEnvelopeURL&&ui.mode==='dispatch'&&
+  ui.selected===activeSite&&SITES[activeSite]?.id===ORDINARY_V2_SITE;
+ const demandStandardEnvelope=()=>{
+  if(!standardEnvelope||!standardEnvelopeAtDispatch())return;
+  const token=standardEnvelope.requestInDispatch();
+  if(token===undefined)return;
+  void loadStandardEnvelope().then(modules=>{
+   if(!modules||!standardEnvelope.canAttach(token)||!standardEnvelopeAtDispatch())return;
+   buildings?.qaEnableOrdinaryV2(modules[0]);
+   standardEnvelopeStudy=makeEnvelopeStudy(modules[1]);
+  });
+ };
+ normalEnvelopeBegin=(trusted,i)=>{
+  // An early, synthetic or stale click remains an immediate normal stock
+  // departure; a module that resolves afterward cannot latch onto the flight.
+  const accepted=!!standardEnvelopeStudy&&mayTryStandardEnvelope({
+   trusted,dispatch:standardEnvelopeAtDispatch(),selected:i===activeSite&&i===ui.selected,exactSite:SITES[i]?.id===ORDINARY_V2_SITE
+  })&&standardEnvelopeStudy.begin(true);
+  standardEnvelope?.consume();
+  if(!accepted){standardEnvelopeStudy?.close();standardEnvelopeStudy=undefined;}
+ };
+ if(standardEnvelope){
+  window.addEventListener('pagehide',resetStandardEnvelope,{once:true});
+  renderer.domElement.addEventListener('webglcontextlost',resetStandardEnvelope,{once:true});
+  if(diagnostic)Object.defineProperty(window,'islandAirStandardNeighborhoodFacade',{
+   value:()=>standardEnvelopeStudy?.status()??{phase:standardEnvelope.state==='consumed'?'stock':'waiting',ready:false,strokes:0},
+   configurable:false,writable:false
+  });
+ }
  const ordinaryButton=envelopeStudy?document.createElement('button'):undefined;
  if(envelopeStudy){
   ordinaryBegin=trusted=>envelopeStudy.begin(trusted);
@@ -1726,7 +1774,11 @@ async function run(){
   });
  }
  const standardWorld=()=>{
-  if(!envelopeStudy){standardBody();return;}
+  if(!envelopeStudy){
+   if(location.search!==standardEnvelopeURL&&standardEnvelopeStudy)resetStandardEnvelope();
+   if(standardEnvelopeStudy)standardEnvelopeStudy.paint(standardBody);else standardBody();
+   return;
+  }
   envelopeStudy.paint(standardBody);
   if(ui.mode==='dispatch'&&SITES[activeSite].id===ORDINARY_V2_SITE){
    const status=envelopeStudy.status(),
@@ -1797,6 +1849,14 @@ async function run(){
    quaySeat?.reset();quayAdmitted=false;quayCandidate=undefined;
   }
   if(ui.mode==='dispatch'&&ui.selected!==activeSite)reposition(ui.selected);
+  if(standardEnvelopeStudy){
+   if(ui.mode==='dispatch')envelopeInputNeutral=true;
+   else if(u.pitch||u.yaw||u.roll||u.power||u.brake||input.keys.size||input.gamepad)envelopeInputNeutral=false;
+  }
+  if(standardEnvelope&&ui.mode==='dispatch'){
+   if(standardEnvelope.state!=='off'&&(oldMode!=='dispatch'||!standardEnvelopeAtDispatch()))resetStandardEnvelope();
+   if(standardEnvelopeAtDispatch()&&f.time===0)demandStandardEnvelope();
+  }
   const dispatch=ui.mode==='dispatch',playing=ui.mode==='flight';
   beforeShoulderPaint=undefined;shoulderDrawFault=undefined;
   const fieldRoute=shoulderAllowed&&SITES[activeSite]?.id==='kings-fields'&&ui.selected===activeSite;
