@@ -579,7 +579,8 @@ export class Buildings {
  private terminalWallFactory?:(owner:THREE.Mesh,tileId:string,bytes:ArrayBuffer,rows:readonly Bldg[])=>TerminalWallPreview;
  private terminalWall?:TerminalWallPreview;
  private sourisEastShadows?:BuildingShadows;
- private sourisEast?:{owner:THREE.Mesh;seated:()=>boolean;dispose:()=>void;
+ private retainOrdinarySourisFace=false;
+ private sourisEast?:{owner:THREE.Mesh;seated:()=>boolean;dispose:()=>void;wire?:ArrayBuffer;
   variant:NonNullable<ReturnType<typeof authenticatedOwnerVariant>>;
   caster?:THREE.Mesh;neighborsCaster?:THREE.Mesh};
 
@@ -869,6 +870,21 @@ export class Buildings {
   return (this.meshes.get('q032001')?.userData.measuredDowntownRoofs??0)+(this.meshes.get('q03200300')?.userData.measuredDowntownRoofs??0);
  }
  get sourisEastActive(){return this.sourisEast?.variant.visible??false;}
+ /** Borrow only the exact body that the existing Crockett layer already
+  * authenticated. No second read and no change to the original owner. */
+ enableOrdinarySourisFaceSource(){this.retainOrdinarySourisFace=true;}
+ ordinarySourisFaceSource(){
+  const site=this.sourisEast,owner=site?.owner,wire=site?.wire;
+  if(!site||!owner||!wire||wire.byteLength!==16254||!(owner.material instanceof THREE.ShaderMaterial))return;
+  const geometry=owner.geometry,material=owner.material,ix=geometry.index;
+  if(!ix||ix.count!==34203||ix.itemSize!==1||ix.normalized||!(ix.array instanceof Uint16Array)||
+    geometry.getAttribute('position')?.count!==34251||geometry.getAttribute('topFlag')?.count!==34251)return;
+  const still=()=>this.retainOrdinarySourisFace&&!this.shadowedBuildings&&this.sourisEast===site&&site.wire===wire&&site.variant.visible&&
+    this.meshes.get('q130331')===owner&&this.wanted.has('q130331')&&owner.parent===this.scene&&owner.visible&&
+    owner.geometry===geometry&&owner.material===material&&geometry.index===ix;
+  if(!still())return;
+  return {mesh:owner as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,wire,still};
+ }
  syncIndianRiver(){
   this.indianVariant?.sync(((this.standardChurchArt??this.churchArt)?.active()??false)&&
    (!(this.strictIndianLens||this.standardChurchArt)||this.indianRiverLensDrawReady));
@@ -1517,7 +1533,7 @@ export class Buildings {
    this.scene.add(art.group);
    const neighborsCaster=art.caster?new THREE.Mesh(owner.geometry,owner.material):undefined;
    neighborsCaster?.position.copy(owner.position);
-   this.sourisEast={owner,variant,seated,dispose:art.dispose,caster:art.caster,neighborsCaster};
+   this.sourisEast={owner,variant,seated,dispose:art.dispose,wire:this.retainOrdinarySourisFace?raw:undefined,caster:art.caster,neighborsCaster};
    this.syncSourisEast();
   }catch{/** Optional art cannot remove or delay the stock tile. */}
  }

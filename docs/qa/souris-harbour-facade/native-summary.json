@@ -1,0 +1,113 @@
+{
+  "schema": "pei/souris-harbour-facing-wall/verified-ordinary-flight-v1",
+  "scope": "Illustrative one-wall art only, not surveyed fenestration or a hardware performance claim. Genuine natural Chase in the compiled marker-free simulator; actor details also scored in two separate pixel-isolated actual flight draws using the same signed model.",
+  "base": "a5a7268d99c2a960fbccdcc5614489a5a61da467",
+  "compiledCandidateSha256": "f05bd57d97539f0f88eefd74695928dc1f7be9cde6c0892980d52c4da8fd9868",
+  "signedOrdinarySourceManifestSha256": "2e96600fb37d54cc0d595a429e604eb82bf1a4bf349e36e19d08f5bf9c2712c3",
+  "nativeGateReceiptSha256": "725ce24ceb5dd6e0d69073cf6bcff1ba5e0377b1d9b3db7f2642e6b295154458",
+  "independentRetailCloseSha256": "a720c6da09d1b4f914f49a0d76930329d82cb4fdb58b42b50b91bc3621b75b81",
+  "independentMatchedFlightCloseSha256": "4236bd841d68cb2a5ef414039865ab505a6e0eb705e245235dd3fcdc4bcfe3bc",
+  "geometry": {
+    "tile": "q130331",
+    "row": 50,
+    "oldIndexCount": 34203,
+    "unmodifiedOriginalIndexCount": 34197,
+    "oldRemovedIndexSpan": [
+      3525,
+      3531
+    ],
+    "originalRoofIndexRange": [
+      3537,
+      3549
+    ],
+    "authoredTriangles": 494,
+    "netTriangles": 492,
+    "authoredNonIndexedVertices": 1482,
+    "optionalExtraDraws": 1
+  },
+  "matchedOptical": {
+    "early": {
+      "unscaledComparison": "matched-early-1x.png",
+      "changedRGB": 2097,
+      "onlyTargetUnion": true,
+      "visibleWindowPatternPixels": {
+        "broad": 49,
+        "paired": 49
+      }
+    },
+    "later": {
+      "unscaledComparison": "matched-later-1x.png",
+      "changedRGB": 2340,
+      "onlyTargetUnion": true,
+      "visibleWindowPatternPixels": {
+        "broad": 55,
+        "paired": 65
+      }
+    }
+  },
+  "normalDaylightCases": {
+    "normal": {
+      "physicalDPR1Viewport": [
+        1080,
+        700
+      ],
+      "trustedNormalBegin": true,
+      "optionalFacadeRequests": 1,
+      "optionalFacadeResponses": 1,
+      "actorDraws": 113,
+      "physicalSourceBankSha256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+      "checks": {
+        "naturalWitnesses": {
+          "early": -1.1350060948026341,
+          "later": 9.171334573830995
+        },
+        "contiguousPhysical": 3,
+        "literalStableStockAfterEvents": {
+          "1": 5,
+          "2": 5
+        }
+      },
+      "unrelatedOptionalRequestAborts": 2
+    },
+    "late-module": {
+      "physicalDPR1Viewport": [
+        1080,
+        700
+      ],
+      "trustedNormalBegin": true,
+      "optionalFacadeRequests": 1,
+      "optionalFacadeResponses": 1,
+      "actorDraws": 0,
+      "physicalSourceBankSha256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+      "checks": {
+        "exactOldNativeAdvances": 8,
+        "stockFramesObserved": 9,
+        "zeroActor": true
+      },
+      "unrelatedOptionalRequestAborts": 2
+    },
+    "unsupported": {
+      "physicalDPR1Viewport": [
+        1200,
+        760
+      ],
+      "trustedNormalBegin": true,
+      "optionalFacadeRequests": 0,
+      "optionalFacadeResponses": 0,
+      "actorDraws": 0,
+      "physicalSourceBankSha256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+      "checks": {
+        "exactOldNativeAdvances": 8,
+        "stockFramesObserved": 9,
+        "zeroActor": true
+      },
+      "unrelatedOptionalRequestAborts": 2
+    }
+  },
+  "staticProjectChecks": {
+    "nodeTests": 1187,
+    "failed": 0,
+    "strictTypescript": true,
+    "viteProductionApp": true
+  }
+}

@@ -3,8 +3,9 @@
 This is a detached, playable-integration candidate for **one** harbor-facing
 wall of the [full original art specimen](../). It keeps the other five
 original wall sides, flat roof, footprint, terrain, and separately rendered
-Crockett building unchanged in the signed old indexed geometry. Nothing is
-inserted into the flight simulator.
+Crockett building unchanged in the signed old indexed geometry. This folder keeps the original detached authoring proof.
+See the [separate player validation](../../../../docs/qa/souris-harbour-facade/)
+for the limited ordinary-flight use.
 
 The source-only derivation retains three genuinely recessed joinery groups
 on side 4 of the signed virtual envelope. It uses 494 authored triangles and
