@@ -1,0 +1,248 @@
+{
+  "rawComplete": true,
+  "hold": null,
+  "receiptSHA256": "e83215b4a2a91008bbf4a5967d71a96aa918ae42f389c724cd1ef7deb2fdc1dd",
+  "attempted": [
+    {
+      "name": "original",
+      "error": null,
+      "nativeCommands": 178,
+      "raw": true
+    },
+    {
+      "name": "zero-road",
+      "error": null,
+      "nativeCommands": 178,
+      "raw": true
+    },
+    {
+      "name": "zero-ground",
+      "error": null,
+      "nativeCommands": 178,
+      "raw": true
+    },
+    {
+      "name": "restored",
+      "error": null,
+      "nativeCommands": 178,
+      "raw": true
+    }
+  ],
+  "phasesRGBA": {
+    "original": "c815a5f8a2fef328f85474bc7ad85113b38ce88b370437623c2803d5bec98301",
+    "zero-road": "c815a5f8a2fef328f85474bc7ad85113b38ce88b370437623c2803d5bec98301",
+    "zero-ground": "c815a5f8a2fef328f85474bc7ad85113b38ce88b370437623c2803d5bec98301",
+    "restored": "c815a5f8a2fef328f85474bc7ad85113b38ce88b370437623c2803d5bec98301"
+  },
+  "errors": [],
+  "failedRequests": [],
+  "watchedTransport": [
+    {
+      "url": "/world/detail/index.json",
+      "range": null,
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=488825-510735",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=167845-177220",
+      "finished": true
+    },
+    {
+      "url": "/world/detail/index.json",
+      "range": null,
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=33000-58794",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=198835-229963",
+      "finished": true
+    }
+  ],
+  "neutralProofOnly": true,
+  "nativeHostReceiptSHA256": "645a6bc3e7a7c28015ca3f58a6b0a7732185dfc5e3a55e487536c9a462027d5d",
+  "d": 235.06507057241285,
+  "sim": 4.611111111111097,
+  "realDrawCommandsPerArm": [
+    178,
+    178,
+    178,
+    178
+  ],
+  "attestedPrograms": {
+    "road": {
+      "original": {
+        "program": 571,
+        "vao": 572,
+        "source": {
+          "vertex": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+          "fragment": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e"
+        }
+      },
+      "zero-road": {
+        "program": 610,
+        "vao": 611,
+        "source": {
+          "vertex": "604d5e070d42fe5f934da2cebf783ba809238c34fa1281f5ba7d575bc39aa31d",
+          "fragment": "5751b76f9133e44cc682aafa633e8f2eabcb671830330fc6c0fe700ab50c6045"
+        }
+      },
+      "zero-ground": {
+        "program": 571,
+        "vao": 572,
+        "source": {
+          "vertex": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+          "fragment": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e"
+        }
+      },
+      "restored": {
+        "program": 571,
+        "vao": 572,
+        "source": {
+          "vertex": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+          "fragment": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e"
+        }
+      }
+    },
+    "ground": {
+      "original": {
+        "program": 400,
+        "vao": 545,
+        "source": {
+          "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+          "fragment": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+        }
+      },
+      "zero-road": {
+        "program": 400,
+        "vao": 545,
+        "source": {
+          "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+          "fragment": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+        }
+      },
+      "zero-ground": {
+        "program": 612,
+        "vao": 613,
+        "source": {
+          "vertex": "485870f35ffb1aab88037595efe0c8b80d06cfad7c68856ecec984105931d40c",
+          "fragment": "8cccd0d8694bbd51e9b98bca31e14c52f7c96d26bf15d42d569f6d28c9a7778d"
+        }
+      },
+      "restored": {
+        "program": 400,
+        "vao": 545,
+        "source": {
+          "vertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+          "fragment": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+        }
+      }
+    }
+  },
+  "aggregateNativeBindings": [
+    {
+      "name": "aggregateMap",
+      "unit": 0,
+      "handle": 621,
+      "kind": "r187-inactive-aggregate",
+      "params": [
+        9728,
+        9728,
+        10497,
+        10497,
+        0,
+        1000,
+        0
+      ],
+      "route": {
+        "unit": 0,
+        "target": 3553,
+        "observedNativeBind": true
+      },
+      "nativeGain": 0
+    },
+    {
+      "name": "aggregateMap",
+      "unit": 0,
+      "handle": 621,
+      "kind": "r187-inactive-aggregate",
+      "params": [
+        9728,
+        9728,
+        10497,
+        10497,
+        0,
+        1000,
+        0
+      ],
+      "route": {
+        "unit": 0,
+        "target": 3553,
+        "observedNativeBind": true
+      },
+      "nativeGain": 0
+    },
+    {
+      "name": "aggregateMap",
+      "unit": 0,
+      "handle": 621,
+      "kind": "r187-inactive-aggregate",
+      "params": [
+        9728,
+        9728,
+        10497,
+        10497,
+        0,
+        1000,
+        0
+      ],
+      "route": {
+        "unit": 0,
+        "target": 3553,
+        "observedNativeBind": true
+      },
+      "nativeGain": 0
+    },
+    {
+      "name": "aggregateMap",
+      "unit": 0,
+      "handle": 621,
+      "kind": "r187-inactive-aggregate",
+      "params": [
+        9728,
+        9728,
+        10497,
+        10497,
+        0,
+        1000,
+        0
+      ],
+      "route": {
+        "unit": 0,
+        "target": 3553,
+        "observedNativeBind": true
+      },
+      "nativeGain": 0
+    }
+  ],
+  "limitations": "Observer read native selected VBOs and compared exact hashes in context; raw VBOs, GLSL or per-peer full trace not exported to this compact bridge. All four raw pixel arms decoded independently. No positive glaze, install, future lease or appearance change."
+}

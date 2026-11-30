@@ -1,0 +1,128 @@
+{
+  "status": "HOLD V5 stock-only technical branch; no optical changes or approval",
+  "terminalSHA256": "ca33a044221f60df5e7d7e569d28b5b5743e07addc84216d02eba8427bcf1984",
+  "consumedMatchesScopeSHA256": "dc58ec6ac04f7cf1280d2bece08c9ffb89143e68129b34e270358af88448333e",
+  "rawExactOpaqueRGBA": "ca958ab3e072a1f4011cdd1b6830b1f466a895f90b3f4715fe543364e809f956",
+  "raster": [
+    1200,
+    760,
+    1
+  ],
+  "attemptedPhases": [
+    {
+      "name": "original",
+      "error": "missing live linked uniform cameraPosition",
+      "nativeCommands": 178,
+      "raw": true
+    },
+    {
+      "name": "restored",
+      "error": "missing live linked uniform cameraPosition",
+      "nativeCommands": 178,
+      "raw": true
+    }
+  ],
+  "watchedFinished": [
+    {
+      "url": "/world/detail/index.json",
+      "range": null,
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=488825-510735",
+      "finished": true
+    },
+    {
+      "url": "/world/detail/index.json",
+      "range": null,
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=167845-177220",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=33000-58794",
+      "finished": true
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=198835-229963",
+      "finished": true
+    }
+  ],
+  "orderedAggregateCheck": "In original road draw uniforms() passed, then actualMatrices() failed at cameraPosition; cannot distinguish real-texture vs narrowly allowed original inactive texture from the surviving compact archive.",
+  "shaderPreprocessorSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "sourcePreprocessingWithVersionOnly310Compatibility": [
+    {
+      "route": "road stock",
+      "stage": "V",
+      "sourceSHA256": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "road stock",
+      "stage": "F",
+      "sourceSHA256": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "road calibrated",
+      "stage": "V",
+      "sourceSHA256": "604d5e070d42fe5f934da2cebf783ba809238c34fa1281f5ba7d575bc39aa31d",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "road calibrated",
+      "stage": "F",
+      "sourceSHA256": "9806b115ce690b3c1dedc20455ef5d4a46d9020c9fba735043976830d0247035",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "ground stock",
+      "stage": "V",
+      "sourceSHA256": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "ground stock",
+      "stage": "F",
+      "sourceSHA256": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 2
+    },
+    {
+      "route": "ground calibrated",
+      "stage": "V",
+      "sourceSHA256": "485870f35ffb1aab88037595efe0c8b80d06cfad7c68856ecec984105931d40c",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 0
+    },
+    {
+      "route": "ground calibrated",
+      "stage": "F",
+      "sourceSHA256": "8cccd0d8694bbd51e9b98bca31e14c52f7c96d26bf15d42d569f6d28c9a7778d",
+      "afterGLSLPreprocessingDeclarations": 1,
+      "afterGLSLPreprocessingActualUses": 2
+    }
+  ],
+  "limits": "Real road cameraPosition is inactive for this exact old plus graft pair only. Source test does not reproduce WebGL linkage; actual V5 witnessed original absence. No neutral draw, no visible effect or next-stage authorization. Exact held phase time not durable."
+}
