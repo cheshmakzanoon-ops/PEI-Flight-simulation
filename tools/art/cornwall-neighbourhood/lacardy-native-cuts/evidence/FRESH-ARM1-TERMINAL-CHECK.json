@@ -1,0 +1,267 @@
+{
+  "neutralReceipt": "7d0d5f5f3a24deb1928452c9429d98e4af151cd5988d4bd285fc03b3529ae1e4",
+  "context": "9ca48b66-baa5-487e-b866-2fd7dd15e40e",
+  "seal": "eb1fc1e186e89e9f044fbb93a545376bff141873c6ccc2bbbf79cfdb54b3e3d9",
+  "arm": 1,
+  "d": 285.5648022025584,
+  "terminalReceipt": "82457111e1e7d1279796c0558d2df4fb001d79dd08e8edff6a32b3b3a9c1ed60",
+  "originalRGBA": "9dbf471d8092d5bf71aac9fc62e06514ad59e33e82268369bb6b4bf4c4991d3f",
+  "peerDrawCount": 179,
+  "qOrdinal": 157,
+  "transport": [
+    {
+      "path": "world/detail/index.json",
+      "range": null,
+      "mode": "natural-recovery-before-Begin",
+      "sameFrameNoResidencyClaim": true
+    },
+    {
+      "path": "world/woodland/hedgerows-v1/hedge-04.pack",
+      "range": "bytes=493149-532821",
+      "mode": "natural-recovery-before-Begin",
+      "sameFrameNoResidencyClaim": true
+    },
+    {
+      "path": "world/woodland/hedgerows-v1/hedge-05.pack",
+      "range": "bytes=0-12602",
+      "mode": "natural-recovery-before-Begin",
+      "sameFrameNoResidencyClaim": true
+    }
+  ],
+  "allSixNativeOriginal": true,
+  "authorNative": [
+    {
+      "arm": "fitted",
+      "slot": 176,
+      "program": 806,
+      "vao": 810,
+      "links": {
+        "35633": "acb604f23f1495e32292c7aabea510fd166d0c930631d5460c52ae649e012f7e",
+        "35632": "2a43a791538fd5961c4c0c5affc26f97b0b53360ed9414a9473d9897ada381df"
+      },
+      "nativeMV": [
+        -0.3587929606437683,
+        -0.5011287927627563,
+        0.7874881029129028,
+        0,
+        -1.3877787807814457e-16,
+        0.8436614871025085,
+        0.5368754863739014,
+        0,
+        -0.9334172010421753,
+        0.19262714684009552,
+        -0.3026998043060303,
+        0,
+        -21.67899513244629,
+        -116.46302795410156,
+        3.8639841079711914,
+        1
+      ]
+    },
+    {
+      "arm": "repeat",
+      "slot": 176,
+      "program": 806,
+      "vao": 810,
+      "links": {
+        "35633": "acb604f23f1495e32292c7aabea510fd166d0c930631d5460c52ae649e012f7e",
+        "35632": "2a43a791538fd5961c4c0c5affc26f97b0b53360ed9414a9473d9897ada381df"
+      },
+      "nativeMV": [
+        -0.3587929606437683,
+        -0.5011287927627563,
+        0.7874881029129028,
+        0,
+        -1.3877787807814457e-16,
+        0.8436614871025085,
+        0.5368754863739014,
+        0,
+        -0.9334172010421753,
+        0.19262714684009552,
+        -0.3026998043060303,
+        0,
+        -21.67899513244629,
+        -116.46302795410156,
+        3.8639841079711914,
+        1
+      ]
+    }
+  ],
+  "faces": {
+    "71": {
+      "old": {
+        "pixels": 2708,
+        "bounds": [
+          370,
+          387,
+          452,
+          424
+        ]
+      },
+      "authored": {
+        "pixels": 2707,
+        "bounds": [
+          370,
+          387,
+          452,
+          424
+        ]
+      },
+      "union": {
+        "pixels": 2708,
+        "bounds": [
+          370,
+          387,
+          452,
+          424
+        ]
+      },
+      "ownWhollyInteriorExcludingNearSameTile": {
+        "pixels": 2034,
+        "bounds": [
+          374,
+          390,
+          448,
+          421
+        ]
+      },
+      "usableInterior": 2014,
+      "qualifiedApertures": 5,
+      "apertures": [
+        {
+          "bboxWidthHeightPx": [
+            17.32029928577299,
+            8.126587506006274
+          ],
+          "usable": 145,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            10.611402531106876,
+            6.666101392609619
+          ],
+          "usable": 86,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            8.679749689597827,
+            8.277759964974564
+          ],
+          "usable": 77,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            17.665078555622017,
+            9.509604996942528
+          ],
+          "usable": 174,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            9.95486890677995,
+            8.198015927904862
+          ],
+          "usable": 86,
+          "qualifies": true
+        }
+      ]
+    },
+    "85": {
+      "old": {
+        "pixels": 2758,
+        "bounds": [
+          764,
+          342,
+          833,
+          387
+        ]
+      },
+      "authored": {
+        "pixels": 2758,
+        "bounds": [
+          764,
+          342,
+          833,
+          387
+        ]
+      },
+      "union": {
+        "pixels": 2758,
+        "bounds": [
+          764,
+          342,
+          833,
+          387
+        ]
+      },
+      "ownWhollyInteriorExcludingNearSameTile": {
+        "pixels": 2112,
+        "bounds": [
+          768,
+          345,
+          829,
+          384
+        ]
+      },
+      "usableInterior": 2105,
+      "qualifiedApertures": 6,
+      "apertures": [
+        {
+          "bboxWidthHeightPx": [
+            18.199180319998618,
+            8.860437210309897
+          ],
+          "usable": 175,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            14.867923642235155,
+            7.056608454914169
+          ],
+          "usable": 120,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            8.826538996078284,
+            8.617149320503017
+          ],
+          "usable": 79,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            20.28156253535724,
+            8.163233632408264
+          ],
+          "usable": 178,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            10.110021776608392,
+            8.208941532208542
+          ],
+          "usable": 89,
+          "qualifies": true
+        },
+        {
+          "bboxWidthHeightPx": [
+            12.63615410350792,
+            6.916194314827806
+          ],
+          "usable": 103,
+          "qualifies": true
+        }
+      ]
+    }
+  },
+  "exteriorChanged": 0,
+  "actualRGBChanges": 4942,
+  "scope": "cornwall-lacardy-two-facade-only"
+}
