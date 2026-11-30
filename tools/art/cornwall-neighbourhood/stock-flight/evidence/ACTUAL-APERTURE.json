@@ -1,0 +1,641 @@
+{
+  "scope": "Directional geometry from two genuine stock native observations; not replacement, surveyed eaves or proof of visible per-sample ownership.",
+  "receipt": "998b5e474bf0db5a121672668a69e2a423ecedc35a8efcfb24954d15317e1f47",
+  "nativeP": "ff57e31b415c70459afa686b8fa6c0f9e9fccd64ac9369801fd0578d0ea0ee69",
+  "faces": "f6ab07f67d180f2fc9d4c5e766f891d3233d192cc60faa4ed96de420977cdeee",
+  "held": "60d7803469b1bd35e00a38740001a36ca15dba1a697cfa7a4c38da2b7ff73af6",
+  "coowners": "896849446b6bf92e58104a5859828d8891787def80704a4fcfa0a10f77636857",
+  "method": [
+    "Conservative closed square SAT (no pad), signed GPU P/V/M plus JS and float32 sequential/composite arithmetic.",
+    "Requires wholly enclosed single cap triangle from the original DoubleSide material. Continuous log depth via affine reciprocal clip W and archived stock far350000 model, with strict two D24 code margin over worst gray-model competitors.",
+    "Other typed q031111 interiors and reconstructed archived N112 floor, opaque historical billboards and four reposed stock airframe geometry bounds. Actual current tree/shade/road/airframe parts and full material source not attested by native ledger.",
+    "Protect all closed overlaps with untouched typed AEB as prospective geometric exclusion, then independently mark actual pure peers; near-near depth hint cannot rule out foreground. Behind-target overlap alone is not proof of altered co-owner.",
+    "No exhaustive shader roundoff or distinct live marked roof coverage, no HUD DOM."
+  ],
+  "modeledFourCornerTopDeltaM": {
+    "404": [
+      1.9072341918945312,
+      1.4805412292480469,
+      1.5007190704345703,
+      1.8602943420410156
+    ],
+    "537": [
+      1.1608943939208984,
+      1.1182098388671875,
+      0.7732868194580078,
+      1.4711723327636719
+    ],
+    "554": [
+      1.584014892578125,
+      1.5840187072753906,
+      1.3582572937011719,
+      1.3582630157470703
+    ]
+  },
+  "stages": [
+    {
+      "travel": 222.8291899442585,
+      "time": 4.422222222222209,
+      "agl": 75.78466136167371,
+      "raw": "12d1fa3d5d0326709eaa5cfb2962c7c3fe3e1ef8e86ce302aec61aea3f7f5dcc",
+      "ids": [
+        {
+          "id": 404,
+          "roofClosedOuter": {
+            "pixels": 2430,
+            "largest": 2430,
+            "box": [
+              500,
+              350,
+              579,
+              382
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 4271,
+            "largest": 4271,
+            "box": [
+              500,
+              350,
+              580,
+              404
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 1610,
+            "largest": 813,
+            "box": [
+              502,
+              357,
+              577,
+              381
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 1345,
+            "largest": 767,
+            "box": [
+              501,
+              352,
+              577,
+              374
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 1610,
+            "largest": 813,
+            "box": [
+              502,
+              357,
+              577,
+              381
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 1345,
+            "largest": 767,
+            "box": [
+              501,
+              352,
+              577,
+              374
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 965,
+            "largest": 522,
+            "box": [
+              503,
+              357,
+              576,
+              374
+            ]
+          }
+        },
+        {
+          "id": 537,
+          "roofClosedOuter": {
+            "pixels": 485,
+            "largest": 485,
+            "box": [
+              474,
+              156,
+              509,
+              177
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 1107,
+            "largest": 1107,
+            "box": [
+              474,
+              156,
+              510,
+              191
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 634,
+            "largest": 334,
+            "box": [
+              474,
+              156,
+              509,
+              191
+            ]
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 291,
+            "largest": 291,
+            "box": [
+              486,
+              156,
+              509,
+              170
+            ]
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 334,
+            "largest": 334,
+            "box": [
+              474,
+              179,
+              503,
+              191
+            ]
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 244,
+            "largest": 93,
+            "box": [
+              477,
+              157,
+              507,
+              176
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 227,
+            "largest": 72,
+            "box": [
+              476,
+              159,
+              507,
+              173
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 244,
+            "largest": 93,
+            "box": [
+              477,
+              157,
+              507,
+              176
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 227,
+            "largest": 72,
+            "box": [
+              476,
+              159,
+              507,
+              173
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 152,
+            "largest": 28,
+            "box": [
+              479,
+              159,
+              506,
+              173
+            ]
+          }
+        },
+        {
+          "id": 554,
+          "roofClosedOuter": {
+            "pixels": 336,
+            "largest": 336,
+            "box": [
+              493,
+              87,
+              528,
+              96
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 631,
+            "largest": 631,
+            "box": [
+              493,
+              87,
+              528,
+              105
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 170,
+            "largest": 170,
+            "box": [
+              512,
+              94,
+              528,
+              105
+            ]
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 29,
+            "largest": 29,
+            "box": [
+              516,
+              94,
+              525,
+              96
+            ]
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 170,
+            "largest": 170,
+            "box": [
+              512,
+              94,
+              528,
+              105
+            ]
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 147,
+            "largest": 147,
+            "box": [
+              495,
+              90,
+              525,
+              95
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 101,
+            "largest": 59,
+            "box": [
+              495,
+              88,
+              525,
+              92
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 147,
+            "largest": 147,
+            "box": [
+              495,
+              90,
+              525,
+              95
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 101,
+            "largest": 59,
+            "box": [
+              495,
+              88,
+              525,
+              92
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 54,
+            "largest": 42,
+            "box": [
+              496,
+              90,
+              524,
+              92
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "travel": 286.12499718487845,
+      "time": 5.67777777777776,
+      "agl": 76.66768629422124,
+      "raw": "5446edb62858976eb96beb3365970985fb5a2b9102f071785a105604e5850c83",
+      "ids": [
+        {
+          "id": 404,
+          "roofClosedOuter": {
+            "pixels": 8110,
+            "largest": 8110,
+            "box": [
+              451,
+              591,
+              578,
+              660
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 11625,
+            "largest": 11625,
+            "box": [
+              451,
+              591,
+              578,
+              686
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 0,
+            "largest": 0,
+            "box": null
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 6175,
+            "largest": 2532,
+            "box": [
+              454,
+              600,
+              576,
+              658
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 5995,
+            "largest": 2650,
+            "box": [
+              452,
+              592,
+              576,
+              650
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 6175,
+            "largest": 2532,
+            "box": [
+              454,
+              600,
+              576,
+              658
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 5995,
+            "largest": 2650,
+            "box": [
+              452,
+              592,
+              576,
+              650
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 4646,
+            "largest": 1661,
+            "box": [
+              455,
+              600,
+              574,
+              650
+            ]
+          }
+        },
+        {
+          "id": 537,
+          "roofClosedOuter": {
+            "pixels": 919,
+            "largest": 919,
+            "box": [
+              444,
+              219,
+              490,
+              251
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 1907,
+            "largest": 1907,
+            "box": [
+              444,
+              219,
+              491,
+              267
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 707,
+            "largest": 360,
+            "box": [
+              445,
+              219,
+              491,
+              267
+            ]
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 355,
+            "largest": 355,
+            "box": [
+              462,
+              219,
+              490,
+              234
+            ]
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 347,
+            "largest": 347,
+            "box": [
+              445,
+              256,
+              474,
+              267
+            ]
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 554,
+            "largest": 201,
+            "box": [
+              448,
+              221,
+              488,
+              249
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 541,
+            "largest": 157,
+            "box": [
+              446,
+              222,
+              488,
+              246
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 554,
+            "largest": 201,
+            "box": [
+              448,
+              221,
+              488,
+              249
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 541,
+            "largest": 157,
+            "box": [
+              446,
+              222,
+              488,
+              246
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 400,
+            "largest": 67,
+            "box": [
+              450,
+              222,
+              487,
+              246
+            ]
+          }
+        },
+        {
+          "id": 554,
+          "roofClosedOuter": {
+            "pixels": 463,
+            "largest": 463,
+            "box": [
+              478,
+              118,
+              518,
+              130
+            ]
+          },
+          "wholeClosedOuter": {
+            "pixels": 878,
+            "largest": 878,
+            "box": [
+              478,
+              118,
+              519,
+              139
+            ]
+          },
+          "untouchedAEBClosedEnvelopeOverlap": {
+            "pixels": 194,
+            "largest": 194,
+            "box": [
+              498,
+              129,
+              519,
+              139
+            ]
+          },
+          "untouchedAEBClosedCapOverlap": {
+            "pixels": 13,
+            "largest": 13,
+            "box": [
+              505,
+              129,
+              514,
+              130
+            ]
+          },
+          "untouchedAEBNearNearDepthHintOnly": {
+            "pixels": 194,
+            "largest": 194,
+            "box": [
+              498,
+              129,
+              519,
+              139
+            ]
+          },
+          "oldPureRoofGeometry": {
+            "pixels": 249,
+            "largest": 249,
+            "box": [
+              479,
+              121,
+              515,
+              128
+            ]
+          },
+          "newPureRoofGeometry": {
+            "pixels": 175,
+            "largest": 132,
+            "box": [
+              479,
+              119,
+              514,
+              125
+            ]
+          },
+          "oldPureKnownPeers": {
+            "pixels": 249,
+            "largest": 249,
+            "box": [
+              479,
+              121,
+              515,
+              128
+            ]
+          },
+          "newPureKnownPeers": {
+            "pixels": 175,
+            "largest": 132,
+            "box": [
+              479,
+              119,
+              514,
+              125
+            ]
+          },
+          "samePixelWholeSquareBoth": {
+            "pixels": 105,
+            "largest": 69,
+            "box": [
+              481,
+              121,
+              514,
+              125
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

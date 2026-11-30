@@ -1,0 +1,65 @@
+diff --git a/src/main.ts b/src/main.ts
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -167,6 +167,7 @@
+  daltonCampusSiteAdmitted, daltonCampusTakeReady } from './app/dalton-campus-option.ts';
+ import { clamp, RAD, geographic } from './sim/geo.ts';
+ import {observerView} from './sim/observer-view.ts';
++import {CORNWALL_STOCK_OPT,CORNWALL_STOCK_PASS,CORNWALL_STOCK_RANGES} from './sim/cornwall-roof-pass.ts';
+ import {duneSandRequested,standardDuneReliefRequested,shoreFoamDetailRequested,orbyClosureRequested,canopyLightRequested,standardDuneGrassRequested,explicitDuneGrassRequested,standardBasinSandRequested,standardMeadowRequested,standardGravelSurfaceRequested,standardMiscoucheRequested,standardNearshoreRequested,standardOpenCoastRequested,standardOpenRipplesRequested,forestFloorProfile,standardTracadieOrtho,standardCountyOrtho,standardInlandOrtho,coastalMarshRequested} from './app/scenery-profile.ts';
+ import {verifyDecodedCover} from './sim/cover-proof.ts';
+ import {MappedFieldPass,QUEENS_MAPPED_PASS,PRINCE_MAPPED_PASS,KINGS_DUNES_MAPPED_PASS} from './render/kings-field-pass.ts';
+@@ -207,6 +208,8 @@
+  // scenery graph; the URL and original rejected requests stay unchanged.
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+  const originalSearch=frontChoice.stockSearch,localShadow=localBuildingShadowOption(originalSearch);
++ const cornAsked=originalSearch===CORNWALL_STOCK_OPT;
++ const cornOrigin=cornAsked?projectSite(CORNWALL_STOCK_PASS.lon,CORNWALL_STOCK_PASS.lat):undefined;
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -246,6 +249,7 @@
+  const pointPrimSites=pointPrimDepartureAvailable(options)?[...STOCK_SITES,POINT_PRIM_DEPARTURE]:STOCK_SITES;
+  const SITES=[...pointPrimSites,...REGIONAL_CANOPY_DEPARTURES,KINGS_MAPPED_FARMLAND_DEPARTURE,PRINCE_MAPPED_FARMLAND_DEPARTURE,WOOD_ISLANDS_HARBOUR_DEPARTURE];
+  if(kChoice)SITES.push(KENSINGTON_ROUTE);
++ if(cornAsked)SITES.push(CORNWALL_STOCK_PASS);
+  const wantsPointPrim=pointPrimRequested(options);
+  let woodSkyAddon:Readonly<{runtime:typeof import('./render/wood-sky-optional-runtime.ts');
+   bounds:import('./render/wood-stock-shadow-bounds.ts').WoodStockShadowBounds}>|undefined;
+@@ -1785,7 +1789,22 @@
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+  };
+- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++ const cornReceipt:Array<Readonly<{arm:number;pose:ReturnType<typeof cornPose>;native:ReturnType<typeof kNative>}>>=[];
++ const cornPose=()=>({t:f.time,x:f.x,y:f.y,z:f.z,heading:f.heading,pitch:f.pitch,bank:f.bank,view,
++    speed:f.speed,status:f.status,mode:ui.mode,d:cornOrigin?Math.hypot(f.x-cornOrigin.x,f.z-cornOrigin.z):null,
++    route:SITES[activeSite].id,eye:camera.position.toArray(),projection:camera.projectionMatrix.toArray(),
++    inverse:camera.matrixWorldInverse.toArray(),ground:world.groundHeight(f.x,f.z)});
++ if(cornAsked)Object.defineProperty(window,'cornwallStockWitness',{value:Object.freeze({
++    state:cornPose,receipts:()=>cornReceipt.slice()
++ })});
++ const standardBody=()=>{
++  const paint=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
++  if(!cornAsked||!cornOrigin||ui.mode!=='flight'||view!==3||!kRaster()||SITES[activeSite]!==CORNWALL_STOCK_PASS||
++    f.status!=='flying'||world.activeGroundGrade||world.buildingShadows){paint();return;}
++  const pose=cornPose(),arm=CORNWALL_STOCK_RANGES.findIndex(x=>pose.d!==null&&pose.d>=x[0]&&pose.d<x[1]);
++  if(arm<0||cornReceipt.some(q=>q.arm===arm)){paint();return;}
++  cornReceipt.push({arm,pose,native:kNative(paint)});
++ };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+diff --git a/src/sim/cornwall-roof-pass.ts b/src/sim/cornwall-roof-pass.ts
+new file mode 100644
+--- /dev/null
++++ b/src/sim/cornwall-roof-pass.ts
+@@ -0,0 +1,8 @@
++import type {Site} from './places.ts';
++export const CORNWALL_STOCK_PASS=Object.freeze({
++ id:'cornwall-roof-low',name:'Cornwall · neighbourhood low pass',region:'Queens County',
++ lon:-63.210003053572606,lat:46.2397464876677,heading:248.97391439894218,height:68,
++ note:'Virtual sightseeing above Cornwall. The ordinary flight model and existing Scenery view are unchanged.',
++} satisfies Site);
++export const CORNWALL_STOCK_OPT='?departure=cornwall-roof-low&sceneryObserver&diagnostics';
++export const CORNWALL_STOCK_RANGES=Object.freeze([[220,228],[285,293]] as const);

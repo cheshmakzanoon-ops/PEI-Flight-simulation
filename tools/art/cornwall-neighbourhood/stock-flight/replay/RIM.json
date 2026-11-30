@@ -1,0 +1,98 @@
+{
+  "scope": "Physically closed detached model with same original wall foot; no installed physical walls or whole-rate truth.",
+  "sourceSHA": {
+    "clip-source-report.json": "fbacc6468d992cbcff6547f233706d4bb0e3a440a49b532553143444aca37266",
+    "clip-source-report.json.faces.json": "f6ab07f67d180f2fc9d4c5e766f891d3233d192cc60faa4ed96de420977cdeee",
+    "roof-holdout.json": "60d7803469b1bd35e00a38740001a36ca15dba1a697cfa7a4c38da2b7ff73af6"
+  },
+  "roofGeometryContinuityIsNotMeasuredEaves": true,
+  "candidate": [
+    {
+      "owner": [
+        "q031111",
+        404
+      ],
+      "actualStockNativeLikeWholeOriginalRoofAndWallsTriangles": 14,
+      "detachedOldShapeCompatibleCompleteModelTriangles": 18,
+      "wholeDetachedModelRimEdgesBitSharedWithOwnOriginalWallShapeEditedOnlyAtTop": 6,
+      "unchangedOriginalToePWords": 12,
+      "originalAndCandidateActualTriangleHeldHeightP90M": [
+        1.4212265881184871,
+        0.29740896617569956
+      ],
+      "modelSamplingAbsoluteDatumDifferenceM": 0.7178490628698899,
+      "heldRasterSupportsCount": 14,
+      "minHeldSampleDistanceInwardExactStockOutlineM": 0.9989627801000031,
+      "heldRasterSupportsAtStrictWholePerimeterCentres": 0,
+      "newCurrentMeasuredEaveOrOverhang": false,
+      "atTwoRafsPredictedRealFullStockWindowSameXYMeanAndP90DisplacementPx": [
+        [
+          4.760664516361506,
+          6.39176030492476
+        ],
+        [
+          6.058325021917882,
+          8.127574973244341
+        ]
+      ]
+    },
+    {
+      "owner": [
+        "q031111",
+        537
+      ],
+      "actualStockNativeLikeWholeOriginalRoofAndWallsTriangles": 14,
+      "detachedOldShapeCompatibleCompleteModelTriangles": 18,
+      "wholeDetachedModelRimEdgesBitSharedWithOwnOriginalWallShapeEditedOnlyAtTop": 6,
+      "unchangedOriginalToePWords": 12,
+      "originalAndCandidateActualTriangleHeldHeightP90M": [
+        0.4121575269336262,
+        0.11547740436700948
+      ],
+      "modelSamplingAbsoluteDatumDifferenceM": 0.3444068775712843,
+      "heldRasterSupportsCount": 21,
+      "minHeldSampleDistanceInwardExactStockOutlineM": 1.4901846964441359,
+      "heldRasterSupportsAtStrictWholePerimeterCentres": 0,
+      "newCurrentMeasuredEaveOrOverhang": false,
+      "atTwoRafsPredictedRealFullStockWindowSameXYMeanAndP90DisplacementPx": [
+        [
+          0.6721369340202742,
+          1.3053157449175214
+        ],
+        [
+          0.8161140672404388,
+          1.5855564772484083
+        ]
+      ]
+    },
+    {
+      "owner": [
+        "q031111",
+        554
+      ],
+      "actualStockNativeLikeWholeOriginalRoofAndWallsTriangles": 14,
+      "detachedOldShapeCompatibleCompleteModelTriangles": 18,
+      "wholeDetachedModelRimEdgesBitSharedWithOwnOriginalWallShapeEditedOnlyAtTop": 6,
+      "unchangedOriginalToePWords": 12,
+      "originalAndCandidateActualTriangleHeldHeightP90M": [
+        1.1365578979682813,
+        0.1326600179840437
+      ],
+      "modelSamplingAbsoluteDatumDifferenceM": 0.7791059483524982,
+      "heldRasterSupportsCount": 12,
+      "minHeldSampleDistanceInwardExactStockOutlineM": 1.3263952023421648,
+      "heldRasterSupportsAtStrictWholePerimeterCentres": 0,
+      "newCurrentMeasuredEaveOrOverhang": false,
+      "atTwoRafsPredictedRealFullStockWindowSameXYMeanAndP90DisplacementPx": [
+        [
+          2.2993402691370615,
+          2.611371741472528
+        ],
+        [
+          2.658499470924499,
+          3.016683520970066
+        ]
+      ]
+    }
+  ]
+}
