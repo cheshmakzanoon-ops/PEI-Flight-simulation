@@ -1,0 +1,220 @@
+{
+  "scope": "separate local historical Tignish roof interiors only, no absolute coordinates, stock or model change",
+  "Q718": "2ef28aa4e450b1779d948ebd3b3e3ce3a088bd36",
+  "supportLock": "820cb9319dbb30a50eb0d6ce33109506b6ac2232603611499e840f48290b7763",
+  "evidenceDigests": {
+    "HISTORIC-RESULT.json": "09756900792b25f4f053b3227db67f27d2c44bafa1a854c032dd069146c290c9",
+    "HISTORIC-RELATIVE-SURFACE.json": "a92cf32bcb03c72a903d71b29cfbc35d7571ff181baf3dde7bcd1d5da5928c49",
+    "LIDAR-PLAN-IDS.json": "6a7b84b33c2ff69e341f7c80b011d4fdade2baaae6b43465cfdde769a0070505",
+    "LIDAR-SOURCE.sha256": "fc51cedbb6c2c189fe879faa6c0af2c2079a4d5549402264ed84cb30cddafbc1",
+    "HISTORICAL-PRELOCK.md": "99933aab48a07338075e042645911851b5248dabae8e7c02d2f03315e81e0b6c"
+  },
+  "stockIndex": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+  "stockAtlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "stockTile": "8e9d176981e278c8e9faba0aada6287d5330a073419a9fb1c3af2befa7c9bce4",
+  "historicalEffectiveXYCRS": "EPSG:2961",
+  "allSignedOuterRingsExamined": 85866,
+  "rawHeightRead": false,
+  "historicallyAcceptedRows": [
+    48,
+    262,
+    354,
+    371
+  ],
+  "localCellSideM": 0.5,
+  "rows": {
+    "48": {
+      "qualifiedHistoricalRawXY": 787,
+      "authorGroupCountXY": 384,
+      "heldGroupCountXY": 214,
+      "heldSidesXY": [
+        104,
+        110
+      ],
+      "sourceIDs": {
+        "30711": 787
+      },
+      "nearSignedNeighbors": 0,
+      "latticeCells": {
+        "own": 299,
+        "neighbor": 0,
+        "density": 0,
+        "valid": 366
+      },
+      "fullyClosedRectangles": 2025,
+      "qualifiedRectangles": 2025,
+      "status": "qualified independent historical relative core",
+      "localCellBounds": [
+        -6,
+        19,
+        -7,
+        7
+      ],
+      "closedCells": 350,
+      "chartAreaM2": 87.5,
+      "oldPlanAreaM2": 132.53326470309366,
+      "oldPlanAreaCoveredFraction": 0.6602116094855206,
+      "minOwnReserveM": 0.7149368311681896,
+      "otherSignedPlansProvedReserveM": 0.18,
+      "minDistanceToNearbyBoxQualifiedPlansM": null,
+      "maxWitnessDistanceM": 0.32279637958942875,
+      "continuousNearestReturnCeilingM": 0.4995730748860656,
+      "authorXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        40,
+        122,
+        38,
+        129
+      ],
+      "heldXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        17,
+        71,
+        23,
+        67
+      ],
+      "relativeCoefficients": {
+        "along": -0.005127308994138596,
+        "negativeDrop": 0.3442902184937543,
+        "positiveDrop": 0.39699825899949304
+      }
+    },
+    "90": {
+      "status": "HOLD previous fixed historical height screen; not re-opened"
+    },
+    "237": {
+      "status": "HOLD previous fixed historical height screen; not re-opened"
+    },
+    "262": {
+      "qualifiedHistoricalRawXY": 915,
+      "authorGroupCountXY": 430,
+      "heldGroupCountXY": 236,
+      "heldSidesXY": [
+        180,
+        56
+      ],
+      "sourceIDs": {
+        "30711": 915
+      },
+      "nearSignedNeighbors": 0,
+      "latticeCells": {
+        "own": 423,
+        "neighbor": 0,
+        "density": 4,
+        "valid": 431
+      },
+      "fullyClosedRectangles": 0,
+      "qualifiedRectangles": 0,
+      "status": "HOLD no fixed closed two-side slab with old split support"
+    },
+    "354": {
+      "qualifiedHistoricalRawXY": 598,
+      "authorGroupCountXY": 270,
+      "heldGroupCountXY": 152,
+      "heldSidesXY": [
+        76,
+        76
+      ],
+      "sourceIDs": {
+        "30711": 598
+      },
+      "nearSignedNeighbors": 0,
+      "latticeCells": {
+        "own": 152,
+        "neighbor": 0,
+        "density": 0,
+        "valid": 280
+      },
+      "fullyClosedRectangles": 1600,
+      "qualifiedRectangles": 1535,
+      "status": "qualified independent historical relative core",
+      "localCellBounds": [
+        -10,
+        10,
+        -7,
+        7
+      ],
+      "closedCells": 280,
+      "chartAreaM2": 70.0,
+      "oldPlanAreaM2": 99.00736108561853,
+      "oldPlanAreaCoveredFraction": 0.707018137161197,
+      "minOwnReserveM": 0.7295850012403324,
+      "otherSignedPlansProvedReserveM": 0.18,
+      "minDistanceToNearbyBoxQualifiedPlansM": null,
+      "maxWitnessDistanceM": 0.32239806954361777,
+      "continuousNearestReturnCeilingM": 0.4991747648402547,
+      "authorXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        64,
+        62,
+        60,
+        61
+      ],
+      "heldXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        34,
+        34,
+        36,
+        33
+      ],
+      "relativeCoefficients": {
+        "along": 0.0019450135367008112,
+        "negativeDrop": 0.5210521021700095,
+        "positiveDrop": 0.5010831171930329
+      }
+    },
+    "371": {
+      "qualifiedHistoricalRawXY": 327,
+      "authorGroupCountXY": 152,
+      "heldGroupCountXY": 76,
+      "heldSidesXY": [
+        45,
+        31
+      ],
+      "sourceIDs": {
+        "30711": 327
+      },
+      "nearSignedNeighbors": 0,
+      "latticeCells": {
+        "own": 120,
+        "neighbor": 0,
+        "density": 0,
+        "valid": 144
+      },
+      "fullyClosedRectangles": 135,
+      "qualifiedRectangles": 132,
+      "status": "qualified independent historical relative core",
+      "localCellBounds": [
+        -9,
+        9,
+        -5,
+        3
+      ],
+      "closedCells": 144,
+      "chartAreaM2": 36.0,
+      "oldPlanAreaM2": 61.18236447611506,
+      "oldPlanAreaCoveredFraction": 0.588404850127262,
+      "minOwnReserveM": 0.7704124405821445,
+      "otherSignedPlansProvedReserveM": 0.18,
+      "minDistanceToNearbyBoxQualifiedPlansM": null,
+      "maxWitnessDistanceM": 0.31119889851211213,
+      "continuousNearestReturnCeilingM": 0.487975593808749,
+      "authorXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        40,
+        35,
+        12,
+        32
+      ],
+      "heldXYGroupsByNegativeZNegXPosXThenPositiveZNegXPosX": [
+        18,
+        18,
+        17,
+        7
+      ],
+      "relativeCoefficients": {
+        "along": -0.001490964004100786,
+        "negativeDrop": 0.3968039511601409,
+        "positiveDrop": 0.399719970902441
+      }
+    },
+    "573": {
+      "status": "HOLD previous fixed historical height screen; not re-opened"
+    }
+  }
+}

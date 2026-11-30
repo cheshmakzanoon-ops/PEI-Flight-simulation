@@ -1,0 +1,95 @@
+{
+  "scope": "CPU exact typed source metrology, no same-scene comparison, placement or optics",
+  "rows": [
+    {
+      "ordinal": 48,
+      "originalLocalCellBounds": [
+        -6,
+        19,
+        -7,
+        7
+      ],
+      "openAnalyticPlanes": 2,
+      "vertices": 8,
+      "triangles": 4,
+      "localDimensionsM": [
+        12.5,
+        3.5,
+        3.5
+      ],
+      "chartAreaM2": 87.5,
+      "dropDegrees": [
+        18.998084514231483,
+        21.65299145977612
+      ],
+      "ownModeledRidgeRiseAboveOuterCutsM": [
+        1.20501576472814,
+        1.3894939064982257
+      ],
+      "float32MaxYQuantizationM": 3.048632635227477e-8,
+      "normalMaxUnitVectorError": 3.1523193677233125e-8,
+      "worldPlacement": false,
+      "absoluteDatum": false
+    },
+    {
+      "ordinal": 354,
+      "originalLocalCellBounds": [
+        -10,
+        10,
+        -7,
+        7
+      ],
+      "openAnalyticPlanes": 2,
+      "vertices": 8,
+      "triangles": 4,
+      "localDimensionsM": [
+        10,
+        3.5,
+        3.5
+      ],
+      "chartAreaM2": 70,
+      "dropDegrees": [
+        27.52186161019579,
+        26.61467609992394
+      ],
+      "ownModeledRidgeRiseAboveOuterCutsM": [
+        1.8236823575950334,
+        1.753790910175615
+      ],
+      "float32MaxYQuantizationM": 4.3653229031548335e-8,
+      "normalMaxUnitVectorError": 2.981939178949548e-8,
+      "worldPlacement": false,
+      "absoluteDatum": false
+    },
+    {
+      "ordinal": 371,
+      "originalLocalCellBounds": [
+        -9,
+        9,
+        -5,
+        3
+      ],
+      "openAnalyticPlanes": 2,
+      "vertices": 8,
+      "triangles": 4,
+      "localDimensionsM": [
+        9,
+        2.5,
+        1.5
+      ],
+      "chartAreaM2": 36,
+      "dropDegrees": [
+        21.643373554044587,
+        21.78757669794443
+      ],
+      "ownModeledRidgeRiseAboveOuterCutsM": [
+        0.9920098779003522,
+        0.5995799563536615
+      ],
+      "float32MaxYQuantizationM": 2.6832136956755903e-8,
+      "normalMaxUnitVectorError": 8.51748936907658e-9,
+      "worldPlacement": false,
+      "absoluteDatum": false
+    }
+  ]
+}

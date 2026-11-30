@@ -1,0 +1,39 @@
+{
+  "scope": "necessary closed six-row strip only; no altered model, pose, threshold or sample selection",
+  "row": 262,
+  "sourceSupport": "8c33d9198e73ff5c640b5226373913ddd97f0f8ce2a3fde600f75ace48476bbe",
+  "geometryOnlyCounterfactual": "128f7216542569eb1254666d45f41f3baa2c6f2a2391b3948499c72b74ecd091",
+  "methodLock": "820cb9319dbb30a50eb0d6ce33109506b6ac2232603611499e840f48290b7763",
+  "absoluteOrRawZAccess": false,
+  "forbiddenWidthGrowth": true,
+  "requiredAcrossRows": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "minRequiredClosedStripWidthM": 5,
+  "geometryOnlyMaxContiguousM": 8.5,
+  "afterPreregisteredRawXYWitnessMaxContiguousM": 0.0,
+  "geometryEligibleColumns": 17,
+  "geometryAndWitnessEligibleColumns": 15,
+  "absentMandatoryCells": [
+    {
+      "cell": [
+        -1,
+        2
+      ],
+      "witnessMaxM": 0.44080429146302014
+    },
+    {
+      "cell": [
+        0,
+        2
+      ],
+      "witnessMaxM": 0.44080429146302014
+    }
+  ],
+  "status": "HOLD, no model; split evaluation cannot overcome horizontal extent"
+}
