@@ -1,0 +1,192 @@
+{
+  "scope": "Independent old source lane plus binary GLB and physical virtual source receiver verification only. No old role, game, actual material or current entrance claim.",
+  "nativeArchivedOldP_E_top": {
+    "position": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd",
+    "index": "0c77660bb3d009ed83d18c28328a1c8535e6d43fa8ad8fe1b61c3092f771e731",
+    "topFlag": "5ccbd1960a79bb3063f462165e58d6f1bc31f6e2c51cb422b7e17543fb5cf5bc"
+  },
+  "priorNativeArchivedMatrices": 4,
+  "authenticatedOldAEBRow": 50,
+  "models": {
+    "control": "b405f37f15df4cd14bd85c4982e29dae957bfc1a7287ce2150c326455da925d3",
+    "envelope": "28f9cdbadfefd37fab436a011aeafc874416a9e6fc4d96fe7a1e14778ee95e10"
+  },
+  "oldCapFacesStillExact": 4,
+  "additionalDetachedUndersideOnly": 4,
+  "originalWallPlanes": [
+    {
+      "side": 0,
+      "allFacingOut": true,
+      "baseTriangles": 22,
+      "omittedWallAreaM2": 1.6512006917365518,
+      "unchangedToe": [
+        0.6867084503173828,
+        0.6270256042480469
+      ]
+    },
+    {
+      "side": 1,
+      "allFacingOut": true,
+      "baseTriangles": 4,
+      "omittedWallAreaM2": 3.8221405889160565e-06,
+      "unchangedToe": [
+        0.6685333251953125,
+        0.6867084503173828
+      ]
+    },
+    {
+      "side": 2,
+      "allFacingOut": true,
+      "baseTriangles": 52,
+      "omittedWallAreaM2": 1.8555991751237144,
+      "unchangedToe": [
+        0.8668193817138672,
+        0.6685333251953125
+      ]
+    },
+    {
+      "side": 3,
+      "allFacingOut": true,
+      "baseTriangles": 92,
+      "omittedWallAreaM2": 11.830897022686969,
+      "unchangedToe": [
+        0.24800491333007812,
+        0.8668193817138672
+      ]
+    },
+    {
+      "side": 4,
+      "allFacingOut": true,
+      "baseTriangles": 94,
+      "omittedWallAreaM2": 25.185824122677786,
+      "unchangedToe": [
+        0.0,
+        0.24800491333007812
+      ]
+    },
+    {
+      "side": 5,
+      "allFacingOut": true,
+      "baseTriangles": 52,
+      "omittedWallAreaM2": 7.384702054348736,
+      "unchangedToe": [
+        0.6270256042480469,
+        0.0
+      ]
+    }
+  ],
+  "maxLiteralOutwardPadM": 0.08600057497439438,
+  "maxLiteralRecessM": -0.24000091163928958,
+  "actualDoorFootTriangles": 10,
+  "doorOuterFrameBounds": [
+    [
+      3.39,
+      1.021,
+      0.0
+    ],
+    [
+      4.95,
+      1.225,
+      0.086
+    ]
+  ],
+  "floorMetrologyAtActualEmittedPad": {
+    "F64": {
+      "facet": 3119,
+      "minWholePadAndRecessBarycentric": 0.02105410343711108,
+      "fullGradeYRange": [
+        1.0633694709336952,
+        1.110717875224225
+      ],
+      "upperFrontMinimumPositiveAgainstFloorM": 0.0977699587094718,
+      "lowerFrontMinimumBurialM": 0.028445158494882827
+    },
+    "F32": {
+      "facet": 3119,
+      "minWholePadAndRecessBarycentric": 0.021044323591779865,
+      "fullGradeYRange": [
+        1.0634256848222026,
+        1.1107755933056735
+      ],
+      "upperFrontMinimumPositiveAgainstFloorM": 0.09771225311242948,
+      "lowerFrontMinimumBurialM": 0.02850174393171523
+    }
+  },
+  "glass": [
+    {
+      "name": "Subdued blue-green dielectric backed display glass",
+      "ior": 1.47,
+      "specular": 0.78,
+      "colorMode": "OPAQUE"
+    },
+    {
+      "name": "Soft worn olive dielectric backed glass",
+      "ior": 1.45,
+      "specular": 0.64,
+      "colorMode": "OPAQUE"
+    },
+    {
+      "name": "Hazy upper dielectric glass without transparency",
+      "ior": 1.44,
+      "specular": 0.57,
+      "colorMode": "OPAQUE"
+    }
+  ],
+  "textures": [
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base \u00b7 pigment",
+      "size": [
+        1536,
+        864
+      ],
+      "hashPNG": "3248e2715fb3a05aec121267905849b99fa278d710849820de545208a80c70e7",
+      "hashRGB": "4d55683365006584dccecf53db978593332492f6410f4ab5741be26b2444e5c9"
+    },
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base \u00b7 occlusion and roughness",
+      "size": [
+        1536,
+        864
+      ],
+      "hashPNG": "997e8914ea22aa4ae8b5eeb5ea08aa8e58b5a961053bd71da92bb996ae7a88a8",
+      "hashRGB": "ceba7e122b595dbbed0ed258650085870096e4412b1e492a04def669120e48df"
+    },
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base \u00b7 true-scale tangent topography",
+      "size": [
+        1536,
+        864
+      ],
+      "hashPNG": "9c38e366898e8f195c4ac20fb4a6e4dbb20edc476a3ff96ec3ebf51ca29c97e8",
+      "hashRGB": "d283917f333ea93817026e7278c189d10b85d7d0a6632def8b175b365f6597ed"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap \u00b7 pigment",
+      "size": [
+        896,
+        644
+      ],
+      "hashPNG": "43fd26b91875b63d4c8f72be308bfdd90059a0fa7b8e60ea27c3fc703a882ed3",
+      "hashRGB": "229e762224d5194b0aef990426ba2648c92c80bc39bb841a04149a8a10f36e98"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap \u00b7 occlusion and roughness",
+      "size": [
+        896,
+        644
+      ],
+      "hashPNG": "62ee823bb8cc013b7e9eda4dc8fe3d2df35ea8ffbf2533590beee66243d58507",
+      "hashRGB": "03f841babcdc0af673b7ffe428c082a992bfba33fa375dde7fedbdec005be4c9"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap \u00b7 true-scale tangent topography",
+      "size": [
+        896,
+        644
+      ],
+      "hashPNG": "bcbae7bc90457155203e4c0e5ecf34d99993b2444da15bdc0d506b354c003a27",
+      "hashRGB": "3d266a4bf9dd0d0f4b9d6f1b8b8891ef6637a5c3e0d27f29f5778cd07ac5c0af"
+    }
+  ],
+  "limitations": "CPU regular source floor, 4 archived old views with no fresh native floor or selective wall attribution. Old structure bounded but all apertures/materials authored. GLB has no world transforms or picture references."
+}

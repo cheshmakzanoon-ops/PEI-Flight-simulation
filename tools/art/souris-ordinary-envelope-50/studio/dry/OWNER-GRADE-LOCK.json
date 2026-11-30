@@ -1,0 +1,466 @@
+{
+  "scope": "Ordinary 50 detached source-and-geometry authority only. Standard N112 recreates virtual older terrain, not native floor, as-built entry, current view or install.",
+  "row": 50,
+  "nativeAebP": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd",
+  "nativeAebE": "0c77660bb3d009ed83d18c28328a1c8535e6d43fa8ad8fe1b61c3092f771e731",
+  "nativeAebRoof": "5ccbd1960a79bb3063f462165e58d6f1bc31f6e2c51cb422b7e17543fb5cf5bc",
+  "signedRoadReconstruction": {
+    "id": "14,3",
+    "P": "1a19b242a331db7f24f31002f19bd7b83f72f1c41239ff9cc0a44a7f1664a54c",
+    "surface": "c7f6868fa1f43d92879ac8bfe94b3f97f7ffabae640e5a67dfe85a4c6d8880a4",
+    "M": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      72500,
+      0,
+      17500,
+      1
+    ],
+    "count": 8424,
+    "rawRoadInput": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1"
+  },
+  "distanceOldSourceRoadTriM": 6.977607297084118,
+  "closestOtherSourceRowMAndOrdinal": [
+    14.286232867234986,
+    273
+  ],
+  "frontAndReturnGeometry": [
+    {
+      "side": 0,
+      "oldWidthM": 5.833900854945144,
+      "midToNRNM": 44.056920609291836,
+      "outwardAlignmentToNRN": -0.5037458112546449
+    },
+    {
+      "side": 1,
+      "oldWidthM": 0.6349954893156603,
+      "midToNRNM": 41.39733206500287,
+      "outwardAlignmentToNRN": 0.8978800152564975
+    },
+    {
+      "side": 2,
+      "oldWidthM": 24.619114092790227,
+      "midToNRNM": 30.179354871811647,
+      "outwardAlignmentToNRN": -0.4359568872017698
+    },
+    {
+      "side": 3,
+      "oldWidthM": 21.567064545821985,
+      "midToNRNM": 14.439358619388027,
+      "outwardAlignmentToNRN": 0.9017265823785048
+    },
+    {
+      "side": 4,
+      "oldWidthM": 31.08345107796462,
+      "midToNRNM": 23.782403667457245,
+      "outwardAlignmentToNRN": 0.43358586052375486
+    },
+    {
+      "side": 5,
+      "oldWidthM": 21.684623915930956,
+      "midToNRNM": 42.181988464169834,
+      "outwardAlignmentToNRN": -0.9141691670792067
+    }
+  ],
+  "fourArchivedEyeForecasts": [
+    {
+      "cut": "520",
+      "d": 523.3631717929501,
+      "archivedImage": "82232000f3080f551404a7e4b82ef063a4a5461c9b15e3b6b632c2f5ef8c80cf",
+      "sourcePureOwnerFive": 6127,
+      "wallsFive": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 233,
+        "4": 2206,
+        "5": 0
+      },
+      "projectedBox": [
+        749,
+        552,
+        888,
+        628
+      ],
+      "notNativeRole": true
+    },
+    {
+      "cut": "534",
+      "d": 534.2389051481088,
+      "archivedImage": "accd2ba107e7f6e79749eb5dfd7770671b8cd039b62daba03a3658a8339d6088",
+      "sourcePureOwnerFive": 7126,
+      "wallsFive": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 225,
+        "4": 2519,
+        "5": 0
+      },
+      "projectedBox": [
+        760,
+        567,
+        907,
+        651
+      ],
+      "notNativeRole": true
+    },
+    {
+      "cut": "536",
+      "d": 541.1079257946252,
+      "archivedImage": "15a710d333f1057e763a1ea8962af45b490aacbb10023834cc04ac2da2fe92ff",
+      "sourcePureOwnerFive": 7877,
+      "wallsFive": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 216,
+        "4": 2755,
+        "5": 0
+      },
+      "projectedBox": [
+        768,
+        578,
+        921,
+        667
+      ],
+      "notNativeRole": true
+    },
+    {
+      "cut": "561",
+      "d": 561.1431632426802,
+      "archivedImage": "ba500eecbfac573b429014316c089f3c4cbc74c19b9ef7bd0193ae29c0535edb",
+      "sourcePureOwnerFive": 7923,
+      "wallsFive": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 62,
+        "4": 1542,
+        "5": 0
+      },
+      "projectedBox": [
+        790,
+        609,
+        961,
+        700
+      ],
+      "notNativeRole": true
+    }
+  ],
+  "virtualGrade": {
+    "scope": "No native Souris floor/road capture enrolled. Local old source-only virtual proof from the ordinary N112 and existing NRN generator, not as-built access.",
+    "tile": "27-14",
+    "P": "55d795287b359d6e3ae29b6c25ec279c092a6179a532953137ffc2f721bf4914",
+    "E": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "UV": "1d7a4490178daedf40a84666bcec893486fecd8e9ee94e282d75b2754cc57c91",
+    "checks": [
+      {
+        "cut": "520",
+        "world": "CPU64",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000022,
+            "Y": [
+              1.0652746977203538,
+              1.11071776533257
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.1341698760359998,
+            "Y": [
+              1.0652745878286989,
+              1.110717875224225
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085600000000017,
+          "Y": [
+            1.0633695808253503,
+            1.11071776533257
+          ]
+        }
+      },
+      {
+        "cut": "520",
+        "world": "F32World",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000045,
+            "Y": [
+              1.0653308614511956,
+              1.1107753782570673
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416987603599925,
+            "Y": [
+              1.0653307515553487,
+              1.1107754881529144
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085599999999991,
+          "Y": [
+            1.0634256255925432,
+            1.1107753782570673
+          ]
+        }
+      },
+      {
+        "cut": "534",
+        "world": "CPU64",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000022,
+            "Y": [
+              1.0652746977203538,
+              1.11071776533257
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.1341698760359998,
+            "Y": [
+              1.0652745878286989,
+              1.110717875224225
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085600000000017,
+          "Y": [
+            1.0633695808253503,
+            1.11071776533257
+          ]
+        }
+      },
+      {
+        "cut": "534",
+        "world": "F32World",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000045,
+            "Y": [
+              1.0653308614511956,
+              1.1107753782570673
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416987603599925,
+            "Y": [
+              1.0653307515553487,
+              1.1107754881529144
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085599999999991,
+          "Y": [
+            1.0634256255925432,
+            1.1107753782570673
+          ]
+        }
+      },
+      {
+        "cut": "536",
+        "world": "CPU64",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000022,
+            "Y": [
+              1.0652746977203538,
+              1.11071776533257
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.1341698760359998,
+            "Y": [
+              1.0652745878286989,
+              1.110717875224225
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085600000000017,
+          "Y": [
+            1.0633695808253503,
+            1.11071776533257
+          ]
+        }
+      },
+      {
+        "cut": "536",
+        "world": "F32World",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000045,
+            "Y": [
+              1.0653308614511956,
+              1.1107753782570673
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416987603599925,
+            "Y": [
+              1.0653307515553487,
+              1.1107754881529144
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085599999999991,
+          "Y": [
+            1.0634256255925432,
+            1.1107753782570673
+          ]
+        }
+      },
+      {
+        "cut": "561",
+        "world": "CPU64",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000022,
+            "Y": [
+              1.0652746977203538,
+              1.11071776533257
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.1341698760359998,
+            "Y": [
+              1.0652745878286989,
+              1.110717875224225
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085600000000017,
+          "Y": [
+            1.0633695808253503,
+            1.11071776533257
+          ]
+        }
+      },
+      {
+        "cut": "561",
+        "world": "F32World",
+        "entirePadAndF32Reserve": [
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416000000000045,
+            "Y": [
+              1.0653308614511956,
+              1.1107753782570673
+            ]
+          },
+          {
+            "faces": [
+              3119
+            ],
+            "areaM2": 0.13416987603599925,
+            "Y": [
+              1.0653307515553487,
+              1.1107754881529144
+            ]
+          }
+        ],
+        "includingDoorRecess": {
+          "faces": [
+            3119
+          ],
+          "areaM2": 0.5085599999999991,
+          "Y": [
+            1.0634256255925432,
+            1.1107753782570673
+          ]
+        }
+      }
+    ],
+    "lockedSillM": 1.225,
+    "nominalHeadM": 3.38,
+    "thresholdFaceHeightM": 0.204,
+    "worstBevelTopClearanceM": 0.0972245118470858,
+    "fullOuterFootMinimumBurialM": 0.02727458782869885,
+    "minDatedDryDistanceM": 193.04878584112623,
+    "shortestToeDepthM": 0.8668193817138672
+  },
+  "noFreshBrowser": true
+}

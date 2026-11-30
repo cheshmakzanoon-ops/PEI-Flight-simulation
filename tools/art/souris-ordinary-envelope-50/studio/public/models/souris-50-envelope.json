@@ -1,0 +1,139 @@
+{
+  "sha256": "28f9cdbadfefd37fab436a011aeafc874416a9e6fc4d96fe7a1e14778ee95e10",
+  "byteLength": 2169504,
+  "groups": [
+    {
+      "name": "Six original walls, exact cap, illustrated low-rise joinery",
+      "vertex": 4728,
+      "primitives": 13,
+      "position": "bc3a1587ee8df519579cb1962642bef49a8326c43ddca0f0b6bcaf96bedaa7c8"
+    }
+  ],
+  "triangles": 1576,
+  "primitives": 13,
+  "materials": [
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base · pigment",
+      "width": 1536,
+      "height": 864,
+      "raw": "4d55683365006584dccecf53db978593332492f6410f4ab5741be26b2444e5c9",
+      "png": "3248e2715fb3a05aec121267905849b99fa278d710849820de545208a80c70e7"
+    },
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base · occlusion and roughness",
+      "width": 1536,
+      "height": 864,
+      "raw": "ceba7e122b595dbbed0ed258650085870096e4412b1e492a04def669120e48df",
+      "png": "997e8914ea22aa4ae8b5eeb5ea08aa8e58b5a961053bd71da92bb996ae7a88a8"
+    },
+    {
+      "name": "Painted sage-gray cladding and a muted weathered base · true-scale tangent topography",
+      "width": 1536,
+      "height": 864,
+      "raw": "d283917f333ea93817026e7278c189d10b85d7d0a6632def8b175b365f6597ed",
+      "png": "9c38e366898e8f195c4ac20fb4a6e4dbb20edc476a3ff96ec3ebf51ca29c97e8"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap · pigment",
+      "width": 896,
+      "height": 644,
+      "raw": "229e762224d5194b0aef990426ba2648c92c80bc39bb841a04149a8a10f36e98",
+      "png": "43fd26b91875b63d4c8f72be308bfdd90059a0fa7b8e60ea27c3fc703a882ed3"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap · occlusion and roughness",
+      "width": 896,
+      "height": 644,
+      "raw": "03f841babcdc0af673b7ffe428c082a992bfba33fa375dde7fedbdec005be4c9",
+      "png": "62ee823bb8cc013b7e9eda4dc8fe3d2df35ea8ffbf2533590beee66243d58507"
+    },
+    {
+      "name": "Original weathered rain-dark flat cap · true-scale tangent topography",
+      "width": 896,
+      "height": 644,
+      "raw": "3d266a4bf9dd0d0f4b9d6f1b8b8891ef6637a5c3e0d27f29f5778cd07ac5c0af",
+      "png": "bcbae7bc90457155203e4c0e5ecf34d99993b2444da15bdc0d506b354c003a27"
+    }
+  ],
+  "localOnly": true,
+  "nativeRender": false,
+  "mode": "finish",
+  "schema": "pei-souris-ordinary-detached-1",
+  "specimen": "q130331/50",
+  "buildingUseVerified": false,
+  "realLandmarkIdentity": false,
+  "realMaterialsVerified": false,
+  "approvedGameplay": false,
+  "worldAnchor": false,
+  "native": false,
+  "original": {
+    "signedWholePosition": "147766e2211c88bfcfbf2ffccbbb652b2ae8031adf9a249847658ec25723cacd",
+    "originalRowPosition": "e897f442cb2440e11efd32fd7991d43fdeddb97c9d4b78b99f495603c5c63f2e",
+    "originalRowSpan": [
+      3501,
+      3549
+    ],
+    "stockWalls": 6,
+    "stockCapTriangles": 4,
+    "stockFlatCap": true,
+    "originalPlanAreaM2": 664.639684645459,
+    "roofY": 5.63618278503418,
+    "toeRangeM": 0.8668193817138672,
+    "priorCrockettIndexOmissionUnmodified": true
+  },
+  "studioRoles": {
+    "primaryOldVisibleSide": 4,
+    "secondaryStreetSide": 3,
+    "virtualNamedRouteContextOnly": true,
+    "notAddressed": true
+  },
+  "authored": {
+    "closedOwningWallPrisms": true,
+    "recessM": 0.24,
+    "maxOutwardTrimM": 0.087,
+    "openingStyles": [
+      "showroom",
+      "clerestory",
+      "paired",
+      "entry",
+      "utility",
+      "louvre"
+    ],
+    "perSide": [
+      1,
+      0,
+      2,
+      3,
+      3,
+      2
+    ],
+    "illustratedEntry": {
+      "side": 3,
+      "station": 4.17,
+      "width": 1.42,
+      "b": 1.225,
+      "head": 3.38,
+      "depth": 0.24,
+      "maxOut": 0.086,
+      "footHeight": 0.204,
+      "bevel": 0.017,
+      "overX": 0.07
+    },
+    "entryGradeAuthority": "signed original Standard N112 CPU reconstruction only",
+    "backingOpaque": true,
+    "glareOptInInModel": true,
+    "maps": 6,
+    "photoPixels": 0,
+    "layout": {
+      "wall": [
+        1536,
+        864
+      ],
+      "roof": [
+        896,
+        644
+      ],
+      "guard": 12
+    }
+  }
+}
