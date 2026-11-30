@@ -1,0 +1,147 @@
+{
+  "scope": "Independent CPU exact detached East /193 GLBs and current Standard /49 replay. Absolutely no current native, other old owners, light or painter effect. Five-sample Q-only figures are diagnostic, not whole-square visibility or art acceptance.",
+  "sealed": {
+    "source": "1197415dea4c0867bd5d2dda4b2d34fc802e32d65a35141e9f381f95fe52ec8d",
+    "output": "6c951a02acdfd3ae003868faafd1baaf48097f5bf3fb246b2365f9757351a11b",
+    "authorNativeUnlaunched": true,
+    "input": "69d7849cf60313ed3166d717d770512d599f4904aa9945b2a483234452a008dc",
+    "exactPromotedCPU149": "a3aa1412706fcc8ef4fea7defee79d3a88f73f09e5a2d0729846cb659dfa97c8"
+  },
+  "portable": {
+    "old": [
+      {
+        "lanes": {
+          "position": "7e69a96cc24aaa372327c7c23534f5ed1a90d637647082216befaa1bf8d4e7a0",
+          "normal": "0bd2621d40f5ab1c6f3acdeefac4f5ec497cd1d11e1fb8789b3ac21275612379",
+          "uv": "8951d13e8cc01e6b472b7e74579ccf3941c3b66a62d53d23d9e6da5e64343c48"
+        },
+        "triangleCount": 14,
+        "shapeCoverAreaM2": 355.8154143292006,
+        "minimumSignedUnitOrientation": 0.9999999805636886
+      }
+    ],
+    "inset": [
+      {
+        "lanes": {
+          "position": "00847765ad9610bd6e89f1255ceaaa083b19a104eb4a956b0355b46de55093b8",
+          "normal": "aafcbcbb1eefe9c35677f09e12b542dae06f5f3e0f5d0ddd60f8491443df823f",
+          "uv": "5a59a2ff4dc3c9d3fb09a62dbea96d63d3923a6ed317b6b1a9a7de69cd4264ec"
+        },
+        "triangleCount": 10,
+        "shapeCoverAreaM2": 262.81320424040075,
+        "minimumSignedUnitOrientation": 0.9999999805636886
+      },
+      {
+        "lanes": {
+          "position": "c09f097c7ad4076df61da1f7a185db9e55e425407c9ee5f324aafcf1a8bb83b7",
+          "normal": "f6f9a02aebaf252f2cba306265446d0aa3350d8851a351a0de0e6bda703310b4",
+          "uv": "4f6b5689dd19a7be8e2915fec6a24b38b376c7b7e3a1f9b02e6f8fbc06b8d40a",
+          "color": "fdb9fdf6806bf1cd169ce0e2cde0cede142d3ade9e5d21788914e3115847fb4b"
+        },
+        "triangleCount": 220,
+        "shapeCoverAreaM2": 108.411675360219,
+        "minimumSignedUnitOrientation": 0.9999999715795758
+      }
+    ]
+  },
+  "oldCapRoofGableSurvivors": 10,
+  "nativeSourceSelectedScheduledRows": [
+    10872,
+    10884
+  ],
+  "retainedSameHouse": [
+    10884,
+    10914
+  ],
+  "physicalWallDiskProof": [
+    {
+      "face": 0,
+      "triangles": 146,
+      "outerOriginalBoundaryEdges": 4,
+      "topologicalDisk": 1,
+      "maxRenderedInwardM": 0.7600000289709441,
+      "maxFloat32OutwardExcursionM": 9.537583409961804e-08,
+      "completeSourceConvexPlanFloat32MaxOutM": 9.537583410456338e-08
+    },
+    {
+      "face": 1,
+      "triangles": 74,
+      "outerOriginalBoundaryEdges": 4,
+      "topologicalDisk": 1,
+      "maxRenderedInwardM": 0.5600001456419231,
+      "maxFloat32OutwardExcursionM": 3.199144006676232e-08,
+      "completeSourceConvexPlanFloat32MaxOutM": 3.199144025375659e-08
+    }
+  ],
+  "authoredTrianglesByRole": {
+    "wall": 22,
+    "ledge": 12,
+    "rim": 90,
+    "end": 12,
+    "head": 6,
+    "back": 60,
+    "panel": 6,
+    "glass": 12
+  },
+  "separateActualArchivedQ49EyesProjected": [
+    {
+      "oldUnchangedFlightDistance": 259.59392629488127,
+      "fullApertureNominalUnionXY": [
+        668,
+        447,
+        732,
+        477
+      ],
+      "q1333WithReal49SourceProjection": [
+        {
+          "face": 0,
+          "oldPhysicalClosedUnionExterior": 530,
+          "oldSameFaceFiveTraceAllClipPatterns": 414,
+          "oldLargestComponentPixels": 414,
+          "newReliefFamiliesSameOldFiveTraceProjectedQOnly": 30,
+          "principalShelteredReliefFamiliesSameOldFiveTraceProjectedQOnly": 29,
+          "candidateTouchedClosedExterior": 530
+        },
+        {
+          "face": 1,
+          "oldPhysicalClosedUnionExterior": 615,
+          "oldSameFaceFiveTraceAllClipPatterns": 495,
+          "oldLargestComponentPixels": 495,
+          "newReliefFamiliesSameOldFiveTraceProjectedQOnly": 9,
+          "principalShelteredReliefFamiliesSameOldFiveTraceProjectedQOnly": 9,
+          "candidateTouchedClosedExterior": 615
+        }
+      ]
+    },
+    {
+      "oldUnchangedFlightDistance": 296.3766073946782,
+      "fullApertureNominalUnionXY": [
+        705,
+        506,
+        787,
+        550
+      ],
+      "q1333WithReal49SourceProjection": [
+        {
+          "face": 0,
+          "oldPhysicalClosedUnionExterior": 770,
+          "oldSameFaceFiveTraceAllClipPatterns": 616,
+          "oldLargestComponentPixels": 616,
+          "newReliefFamiliesSameOldFiveTraceProjectedQOnly": 62,
+          "principalShelteredReliefFamiliesSameOldFiveTraceProjectedQOnly": 50,
+          "candidateTouchedClosedExterior": 770
+        },
+        {
+          "face": 1,
+          "oldPhysicalClosedUnionExterior": 1076,
+          "oldSameFaceFiveTraceAllClipPatterns": 907,
+          "oldLargestComponentPixels": 907,
+          "newReliefFamiliesSameOldFiveTraceProjectedQOnly": 21,
+          "principalShelteredReliefFamiliesSameOldFiveTraceProjectedQOnly": 21,
+          "candidateTouchedClosedExterior": 1076
+        }
+      ]
+    }
+  ],
+  "materialLimits": "FrontSide, opaque diffuse studio only. 6 old lanes checked in CPU source, GLB preserves only literal emitted selected P/N/UV relative lanes and new own P/N/UV/color. No current facade, grade, windows, installed physics or flight."
+}

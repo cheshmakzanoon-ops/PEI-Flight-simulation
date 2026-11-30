@@ -1,0 +1,209 @@
+{
+  "scope": "CPU-only five-ray pixel footprint, both f64 and float32 local model-view/projection, exact archived Chase eyes and signed tile opacity only. No current HUD, ground, tree, aircraft, live native qualification or optical/lighting claim.",
+  "frames": [
+    {
+      "virtualTravelM": 259.59392629488127,
+      "size": [
+        1080,
+        640
+      ],
+      "bayProjectedMetersToPixels": [
+        {
+          "role": "shelter",
+          "depthM": 0.76,
+          "projectedMouthBBoxWidthPx": 9.705070689169133,
+          "projectedMouthBBoxHeightPx": 13.861828626342117,
+          "displacementOfInteriorPointPx": 2.9103041099894953
+        },
+        {
+          "role": "long-pair",
+          "depthM": 0.34,
+          "projectedMouthBBoxWidthPx": 6.618120732218699,
+          "projectedMouthBBoxHeightPx": 10.710688700985827,
+          "displacementOfInteriorPointPx": 1.3248078829304435
+        },
+        {
+          "role": "return-pair",
+          "depthM": 0.56,
+          "projectedMouthBBoxWidthPx": 14.11021874875405,
+          "projectedMouthBBoxHeightPx": 12.015111822215829,
+          "displacementOfInteriorPointPx": 1.384273571969433
+        }
+      ],
+      "facadeGeometryOnly": [
+        {
+          "face": 0,
+          "oldClosedSquares": 414,
+          "oldApertureBounds": [
+            703,
+            448,
+            731,
+            475
+          ],
+          "refusedAndProtectedRoofsDisjoint": [
+            [
+              362,
+              437,
+              442,
+              494
+            ],
+            [
+              193,
+              356,
+              248,
+              389
+            ]
+          ],
+          "allRevealsClosedSquares": 30,
+          "materialClosedSquares": {
+            "wall": 238,
+            "rim": 0,
+            "head": 0,
+            "end": 6,
+            "ledge": 5,
+            "back": 0,
+            "panel": 2,
+            "glass": 13
+          }
+        },
+        {
+          "face": 1,
+          "oldClosedSquares": 495,
+          "oldApertureBounds": [
+            669,
+            452,
+            702,
+            476
+          ],
+          "refusedAndProtectedRoofsDisjoint": [
+            [
+              362,
+              437,
+              442,
+              494
+            ],
+            [
+              193,
+              356,
+              248,
+              389
+            ]
+          ],
+          "allRevealsClosedSquares": 9,
+          "materialClosedSquares": {
+            "wall": 352,
+            "rim": 0,
+            "head": 0,
+            "end": 0,
+            "ledge": 2,
+            "back": 0,
+            "panel": 0,
+            "glass": 24
+          }
+        }
+      ]
+    },
+    {
+      "virtualTravelM": 296.3766073946782,
+      "size": [
+        1080,
+        640
+      ],
+      "bayProjectedMetersToPixels": [
+        {
+          "role": "shelter",
+          "depthM": 0.76,
+          "projectedMouthBBoxWidthPx": 11.274540901381215,
+          "projectedMouthBBoxHeightPx": 19.596875792189962,
+          "displacementOfInteriorPointPx": 4.079491072413548
+        },
+        {
+          "role": "long-pair",
+          "depthM": 0.34,
+          "projectedMouthBBoxWidthPx": 7.8370755718896135,
+          "projectedMouthBBoxHeightPx": 15.14456952900423,
+          "displacementOfInteriorPointPx": 1.8759408379441573
+        },
+        {
+          "role": "return-pair",
+          "depthM": 0.56,
+          "projectedMouthBBoxWidthPx": 19.526271806193563,
+          "projectedMouthBBoxHeightPx": 17.128655952203644,
+          "displacementOfInteriorPointPx": 1.784856088008288
+        }
+      ],
+      "facadeGeometryOnly": [
+        {
+          "face": 0,
+          "oldClosedSquares": 616,
+          "oldApertureBounds": [
+            753,
+            508,
+            786,
+            548
+          ],
+          "refusedAndProtectedRoofsDisjoint": [
+            [
+              301,
+              497,
+              408,
+              583
+            ],
+            [
+              131,
+              376,
+              195,
+              415
+            ]
+          ],
+          "allRevealsClosedSquares": 62,
+          "materialClosedSquares": {
+            "wall": 365,
+            "rim": 0,
+            "head": 0,
+            "end": 19,
+            "ledge": 22,
+            "back": 0,
+            "panel": 1,
+            "glass": 15
+          }
+        },
+        {
+          "face": 1,
+          "oldClosedSquares": 907,
+          "oldApertureBounds": [
+            706,
+            514,
+            753,
+            549
+          ],
+          "refusedAndProtectedRoofsDisjoint": [
+            [
+              301,
+              497,
+              408,
+              583
+            ],
+            [
+              131,
+              376,
+              195,
+              415
+            ]
+          ],
+          "allRevealsClosedSquares": 21,
+          "materialClosedSquares": {
+            "wall": 661,
+            "rim": 0,
+            "head": 0,
+            "end": 0,
+            "ledge": 11,
+            "back": 0,
+            "panel": 0,
+            "glass": 51
+          }
+        }
+      ]
+    }
+  ]
+}
