@@ -1,0 +1,69 @@
+{
+  "scope": "Detached one-draw buffer candidate strictly for original no-crossings Scenery ABI. There was no WebGL draw, shader install, frame timing, or visually verified change.",
+  "material": "Exact original active material must remain linked and be proved separately. Do not use this packet with mapped crossing slot.",
+  "oldRootP": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+  "candidate": "2afdb512c2a5d3d05afa90bba3d8a08cea8c4ce6c215eb3d6fb9528a0958ec44",
+  "oldDroppedHalfOpen": [
+    12750,
+    12798
+  ],
+  "layout": {
+    "oldPrefixCount": 37260,
+    "appendedCandidateRows": 150,
+    "finalVertexBankRows": 37410,
+    "elementsCount": 37362,
+    "type": "Uint16Array"
+  },
+  "queue": "Original road q keeps one call, retained peer source sequence unchanged; place candidate triangles into the old index position. Any later native proof requires exact stock/neutral/preview/repeat/restore.",
+  "nativeElements": {
+    "file": "combined-E.bin",
+    "bytes": 74724,
+    "sha256": "7247669e5782c19ac499d01abf2b4b2f45ab8d04f86ce2eb71e1de6f93aaf166"
+  },
+  "combination": {
+    "position": {
+      "published": {
+        "file": "combined-position.bin",
+        "bytes": 448920,
+        "sha256": "8604cf5fc337d1c1fd7cb82c0e2d6f8168ae67de6262ecb2eda1624203d6238d"
+      },
+      "oldPrefixSHA": "63a4d97c0b4fe9de43d833b85849c7674cbf19aa8ec27e3e1fc817171cf0f93a",
+      "newSuffixSHA": "1c3d1d257a8c65c73fa2433039766f9fa60cce9bd6c35f987703a2e6932bf1e7",
+      "bytesPerRow": 12,
+      "normalized": false
+    },
+    "normal": {
+      "published": {
+        "file": "combined-normal.bin",
+        "bytes": 448920,
+        "sha256": "50839165f261fea48f23e93ffc573bb3f655cf8680745d046353b8d21a7ac413"
+      },
+      "oldPrefixSHA": "741a6565e96b1195c76295002e101c23f893998cfb8b867997221f9ebe067801",
+      "newSuffixSHA": "5c9f3688804e89ad0fe8b9d2e2be372bcdef703e8d20ab9685a3e819b12cd9aa",
+      "bytesPerRow": 12,
+      "normalized": false
+    },
+    "color": {
+      "published": {
+        "file": "combined-color.bin",
+        "bytes": 448920,
+        "sha256": "fad1dfa72f598421cbe3e4b8aa97ead8d4a984250655b43ee9c9d4f7d7b32bf2"
+      },
+      "oldPrefixSHA": "afe16cf51a0d082b62bc9fb858a96e243e1b2eea18e86493a86d7b2e83cc3fa5",
+      "newSuffixSHA": "4d72ee927cbb9212ccfa32c7d4bf87b1fb4a0a5d41f4066e981a41cda2237cee",
+      "bytesPerRow": 12,
+      "normalized": false
+    },
+    "roadSurface": {
+      "published": {
+        "file": "combined-roadSurface.bin",
+        "bytes": 74820,
+        "sha256": "d604d3a5d29a5e4f75d85a6ffada5b25b2e2136073c083d20d505cc3522f3b65"
+      },
+      "oldPrefixSHA": "6a0c5df4fd78702ef02f7400dd7172bbe85a7bd9a4d9e3e5a08861155d5159d8",
+      "newSuffixSHA": "6dbac91e49c6b0bef44a7af5b8bbe0776bdeb5ac3dcf40543f13f6c6d9572e74",
+      "bytesPerRow": 2,
+      "normalized": true
+    }
+  }
+}
