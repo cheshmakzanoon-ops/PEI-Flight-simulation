@@ -1,0 +1,60 @@
+{
+  "scope": "Same single already-verified Souris wall, normal marker-free runtime at a second exact screen size. Not a new art or pixel/appearance comparison, or a hardware frame-rate claim.",
+  "previous1080BranchUnchanged": true,
+  "unchangedActorBundleSHA256": "1a7081dbf0cdba899a70d747cc0b33348215507fc4b5321a2fc18880908b3aad",
+  "qualifiedBackbuffer": {
+    "width": 1280,
+    "height": 720,
+    "devicePixelRatio": 1,
+    "samples": 4,
+    "depthBits": 24,
+    "alphaBits": 8
+  },
+  "trueChaseFlight": {
+    "singleOldSourceSHA256": "a7ee1263f0c19b2b570f24cf1874c0e882b895d778ad63ab3939d8adcaca7d55",
+    "quietAdvancingPairedDraws": 113,
+    "consecutivePairedWorldPaintsAcrossWitnesses": 4,
+    "witnessStationsM": {
+      "early": -2.4820648334057602,
+      "later": 10.726709504016487
+    },
+    "exactOldAfterRealViewChanges": [
+      {
+        "view": "Cockpit V",
+        "worldPaints": 5,
+        "exactQStock": 5,
+        "afterPhysicalKeyEpoch": 294
+      },
+      {
+        "view": "Wide chase V",
+        "worldPaints": 6,
+        "exactQStock": 6,
+        "afterPhysicalKeyEpoch": 299
+      },
+      {
+        "view": "Chase V",
+        "worldPaints": 7,
+        "exactQStock": 7,
+        "afterPhysicalKeyEpoch": 305
+      }
+    ]
+  },
+  "unsupported1200x760": {
+    "freshUnsupportedTarget": [
+      1200,
+      760
+    ],
+    "exactStockRows": 8,
+    "exactStockAdvances": 7,
+    "noAuthorActor": true,
+    "optionalArtRequests": 0
+  },
+  "evidence": {
+    "terminalActualSHA256": "8f829b5d02c497bdb6f402522078536ca0289f4f4bebe133993a931207218ff0",
+    "independentCloseSHA256": "e96bfdea4820d7a745a39c6e3dad18f2106e0fcd68b5de7450a9e2c1027d72be",
+    "appBuildManifestSHA256": "b74d4c96593cd64811b78cafa76dcb6f3e80ad27d80397c1b390929bc12e3113",
+    "rootSourceSHA256": "323cce1f706d8256fa52fbee5c00ef1e6d388d7ae0a89f908458f07e53833f59"
+  },
+  "typescriptAndVitePassed": true,
+  "nodeTestsPassed": 1187
+}

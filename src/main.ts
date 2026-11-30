@@ -1721,8 +1721,10 @@ async function run(){
  // Keep all existing aircraft/terrain/Crockett states and only use the
  // qualified normal renderer lane. Exact four-sample opacity matters here.
  const side4Raster=()=>{
-  if(!(gl instanceof WebGL2RenderingContext)||location.href!==side4URL||view!==0||window.devicePixelRatio!==1||renderer.getPixelRatio()!==1||
-   innerWidth!==1080||innerHeight!==700||gl.drawingBufferWidth!==1080||gl.drawingBufferHeight!==700||
+  const w=innerWidth,h=innerHeight;
+  const verified=(w===1080&&h===700)||(w===1280&&h===720);
+  if(!verified||!(gl instanceof WebGL2RenderingContext)||location.href!==side4URL||view!==0||
+   window.devicePixelRatio!==1||renderer.getPixelRatio()!==1||gl.drawingBufferWidth!==w||gl.drawingBufferHeight!==h||
    renderer.renderBufferDirect!==side4Native||renderer.getContext()!==gl||gl.isContextLost()||
    renderer.getRenderTarget()!==null||renderer.xr.enabled||renderer.xr.isPresenting||renderer.getScissorTest()||
    !renderer.sortObjects||!renderer.autoClear||!renderer.autoClearColor||!renderer.autoClearDepth||renderer.shadowMap.enabled||
@@ -1730,9 +1732,9 @@ async function run(){
    !renderer.capabilities.logarithmicDepthBuffer||renderer.capabilities.reversedDepthBuffer||
    renderer.outputColorSpace!==THREE.SRGBColorSpace||renderer.toneMapping!==THREE.ACESFilmicToneMapping||renderer.toneMappingExposure!==1||
    camera.parent||camera.layers.mask!==1||camera.reversedDepth||camera.fov!==53||camera.near!==.08||
-   camera.far!==350000||camera.zoom!==1||camera.aspect!==1080/700||camera.view!==null||camera.filmOffset!==0)return false;
+   camera.far!==350000||camera.zoom!==1||camera.aspect!==w/h||camera.view!==null||camera.filmOffset!==0)return false;
   const q=renderer.getViewport(side4Viewport),a=gl.getContextAttributes();
-  return q.x===0&&q.y===0&&q.z===1080&&q.w===700&&a?.antialias===true&&a.depth===true&&
+  return q.x===0&&q.y===0&&q.z===w&&q.w===h&&a?.antialias===true&&a.depth===true&&
    gl.getParameter(gl.SAMPLES)===4&&gl.getParameter(gl.DEPTH_BITS)===24&&gl.getParameter(gl.ALPHA_BITS)===8&&
    gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null&&gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null;
  };

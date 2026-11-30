@@ -108,9 +108,9 @@ shows the finish in two matched flight views. The
 [Kensington sidewalk study](tools/art/broadway-west-walk/) is detached from
 the playable scenery. The previously packaged private updates are unchanged.
 
-On **Souris · waterfront pass**, a supported Chase view can use the authored
-[harbour-facing façade](docs/qa/souris-harbour-facade/) when Dispatch shows
-that it is ready. It replaces one wall only and leaves the rest of the town
+On **Souris · waterfront pass**, Chase at 1080×700 or 1280×720 (DPR 1) can
+use the authored [harbour-facing façade](docs/qa/souris-harbour-facade/)
+when Dispatch shows that it is ready. It replaces one wall only and leaves the rest of the town
 unchanged.
 
 ### Essential controls

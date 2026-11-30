@@ -7,7 +7,8 @@ The roof, other walls, nearby buildings, terrain, road material and controls sta
 unchanged. The appearance is an illustrative fit to the dated building footprint,
 not a current storefront or window survey.
 
-In a supported 1080 × 700, DPR 1 Chase view, Dispatch gives a short readiness
+In Chase at **1080 × 700** or **1280 × 720**, with device pixel ratio 1 and
+the supported four-sample WebGL 2 renderer, Dispatch gives a short readiness
 notice when it has received and certified the existing world tile. Begin Flight
 does not wait. If the finish is not ready, the original building is used for
 that flight. Changing the viewport or view also returns to the original wall.
@@ -20,4 +21,5 @@ These are unscaled crops from two matched draws in a normal advancing flight.
 The left side is original. The right side is the authored wall in the same
 world, with the existing terrain, weather, aircraft, roof, and neighbors.
 The separate marker-free build uses the same geometry. See the verified
-numbers and scope in [the native summary](native-summary.json).
+numbers and scope in [the original native summary](native-summary.json)
+and [the 1280 × 720 runtime verification](wide-verification.json).
