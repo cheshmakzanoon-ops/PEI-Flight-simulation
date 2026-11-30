@@ -1,0 +1,10 @@
+PEI FLIGHT SIM · KENSINGTON BUILDING UPDATE V3
+
+1. Extract this update ZIP.
+2. Put the original “PEI Flight Sim - Kensington Playtest.zip” next to play-v3.py. Leave the original ZIP intact. The V2 update is not needed.
+3. Windows: Open PowerShell in this folder and run  py -3 play-v3.py
+   macOS/Linux: Open Terminal in this folder and run  python3 play-v3.py
+4. At Dispatch, click “Begin with detailed buildings · Scenery view”.
+   This preview is tested at browser content viewports of 1200×760 and 1280×720 (not monitor size) at device pixel ratio 1. Use the ordinary “Begin flight” button if the preview is unavailable or you want the original scenery.
+
+This low pass shows one detailed corner building and selected walls on two nearby houses. Their original roofs and footprints are unchanged. It does not change the road or the rest of the island. Leaving Scenery view ends the preview; reload to fly it again.

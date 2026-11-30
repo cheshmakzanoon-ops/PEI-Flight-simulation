@@ -1,0 +1,294 @@
+{
+  "receiptSHA": "584d5711e992ab324271f04ab102b1b7e4a2fae47cb2396aa078773b61bf3cca",
+  "referenceMathSHA": "86975755966e5a4ec78246b31cfe11daae77c23ed17cd27a8329227fe4bd7159",
+  "lotGeometrySHA": "a90ce77350f48a84a2f38edbfc65f9b228e2da637f5f4864e8834f5481a482ca",
+  "heroGLBSHA": "d9fbb529b4504568c30731c5217a96204fbfc661d351a9e129fc5affd54ded8f",
+  "d": 236.19835964447196,
+  "time": 4.6333333333333195,
+  "mounted": true,
+  "driverComplete": true,
+  "scope": "Native pixel replay over no-pad F64/F32 raster union, not proof of pure roles in regions with projected overlap.",
+  "restoredExact": true,
+  "rgbaAlphaOpaqueAndSame": true,
+  "changedAlpha": 0,
+  "changesAgreeNumericFullOwnerSet": true,
+  "numericPeerSequenceUnchangedAfterRemovingExactTargetDraws": true,
+  "semanticNativeStockAndBothRolesBeforeRestore": [
+    {
+      "old": true,
+      "remaining": true,
+      "hero": 663,
+      "lot": 51,
+      "error": 0
+    },
+    {
+      "old": false,
+      "remaining": true,
+      "hero": 13,
+      "lot": 1,
+      "error": 0
+    },
+    {
+      "old": true,
+      "remaining": false,
+      "hero": 0,
+      "lot": 0,
+      "error": 0
+    }
+  ],
+  "numericDraws": {
+    "deltaAdded": [
+      [
+        [
+          1,
+          4,
+          28584,
+          5123,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          882
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          4608
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          24
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          1740
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          1560
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          630
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          1650
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          4770
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          96
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          246
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          264
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          66
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          4,
+          0,
+          30
+        ],
+        1
+      ]
+    ],
+    "deltaRemoved": [
+      [
+        [
+          0,
+          4,
+          0,
+          28686
+        ],
+        1
+      ]
+    ],
+    "reportedCalls": [
+      177,
+      191,
+      177
+    ],
+    "reportedTriangles": [
+      252360,
+      257856,
+      252360
+    ]
+  },
+  "allUnchangedOutsideExactClosedSupport": true,
+  "changedOutsideSupport": 0,
+  "outsideExamples": [],
+  "allChanged": 29576,
+  "scopeByRole": {
+    "hero": {
+      "projectedSupport": 14003,
+      "bounds": [
+        569,
+        308,
+        744,
+        415
+      ],
+      "changed": 13329,
+      "strong4": 13282,
+      "strong16": 10258
+    },
+    "lots": {
+      "projectedSupport": 17654,
+      "bounds": [
+        83,
+        550,
+        669,
+        759
+      ],
+      "changed": 16247,
+      "strong4": 16247,
+      "strong16": 15988
+    },
+    "all": {
+      "projectedSupport": 31657,
+      "bounds": [
+        83,
+        308,
+        744,
+        759
+      ],
+      "changed": 29576,
+      "strong4": 29529,
+      "strong16": 26246
+    },
+    "overlap": {
+      "projectedSupport": 0,
+      "bounds": null,
+      "changed": 0,
+      "strong4": 0,
+      "strong16": 0
+    },
+    "heroExclusive": {
+      "projectedSupport": 14003,
+      "bounds": [
+        569,
+        308,
+        744,
+        415
+      ],
+      "changed": 13329,
+      "strong4": 13282,
+      "strong16": 10258
+    },
+    "lotsExclusive": {
+      "projectedSupport": 17654,
+      "bounds": [
+        83,
+        550,
+        669,
+        759
+      ],
+      "changed": 16247,
+      "strong4": 16247,
+      "strong16": 15988
+    },
+    "wall85Exclusive": {
+      "projectedSupport": 13619,
+      "bounds": [
+        83,
+        613,
+        278,
+        759
+      ],
+      "changed": 12659,
+      "strong4": 12659,
+      "strong16": 12581
+    },
+    "wall132Exclusive": {
+      "projectedSupport": 4035,
+      "bounds": [
+        582,
+        550,
+        669,
+        610
+      ],
+      "changed": 3588,
+      "strong4": 3588,
+      "strong16": 3407
+    }
+  },
+  "changeBBox": [
+    84,
+    308,
+    744,
+    759
+  ]
+}

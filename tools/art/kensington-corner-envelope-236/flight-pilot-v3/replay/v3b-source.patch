@@ -1,0 +1,883 @@
+diff --git a/src/main.ts b/src/main.ts
+index d9a811d..7e26068 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -682,7 +682,7 @@ async function run(){
+  const names=options.has('sceneryObserver')?['Chase','Cockpit','Wide chase','Scenery']:['Chase','Cockpit','Wide chase'];let ui:UI;
+  const pause=()=>{if(ui?.mode==='flight')ui.set('paused');else if(ui?.mode==='paused')ui.set('flight');};
+  let seacowClay:SeacowClayPreview|undefined,forestPreview:GeorgetownWoodlandAir|undefined;
+- const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
++ const cameraCycle=()=>{forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;if(view!==3)kPilot?.leave();ui.setCamera(names[view]);snap=true;};
+  const input=new Input(code=>{if(!ui)return;
+   if(code==='Escape'){
+    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
+@@ -979,7 +979,7 @@ async function run(){
+  const kRaster=()=>devicePixelRatio===1&&renderer.getPixelRatio()===1&&
+    ((innerWidth===1200&&innerHeight===760)||(innerWidth===1280&&innerHeight===720));
+  const kOrigin=kChoice?projectSite(KENSINGTON_ROUTE.lon,KENSINGTON_ROUTE.lat):undefined;
+- let kRequested=false,kConsumed=false,kReadback:unknown,kWorldFrames=0,kSeenScenery=false;
++ let kRequested=false,kConsumed=false,kReadback:unknown,kWorldFrames=0;
+  const kD=()=>kOrigin?Math.hypot(f.x-kOrigin.x,f.z-kOrigin.z):Infinity;
+  if(kChoice&&new URLSearchParams(originalSearch).has('diagnostics'))Object.assign(window,{islandAirKensingtonPilot:Object.freeze({
+    sample:()=>{if(kChoice!=='art'||kConsumed||kRequested)return false;kRequested=true;return true;},
+@@ -991,10 +991,9 @@ async function run(){
+ 
+  const kScoped=()=>ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE;
+  const kDispatch=()=>kEligible()&&kScoped()&&ui.mode==='dispatch'&&f.time===0;
+- const kFlight=()=>kEligible()&&kScoped()&&(ui.mode==='flight'||ui.mode==='paused')&&(!kSeenScenery||view===3)&&f.status==='flying';
++ const kFlight=()=>kEligible()&&kScoped()&&(ui.mode==='flight'||ui.mode==='paused')&&view===3&&f.status==='flying';
+  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false,requestedKensington=false)=>{
+   if(requestedKensington){
+-   kSeenScenery=false;
+    if(!kPilot?.begin(trustedBegin&&!requestedBuildingPreview&&i===activeSite&&!showBuildingShadows&&kRaster()))return;
+    view=3;ui.setCamera(names[view]);snap=true;
+   }else if(kPilot)kPilot.begin(false);
+@@ -1199,7 +1198,7 @@ async function run(){
+   const begin=document.querySelector<HTMLButtonElement>('#dispatch #start');
+   if(begin){
+    const b=kButton=document.createElement('button');b.id='kensington-preview-begin';b.type='button';
+-   b.className='gold';b.hidden=true;b.disabled=true;b.textContent='Begin with detailed building · Scenery view';
++   b.className='gold';b.hidden=true;b.disabled=true;b.textContent='Begin with detailed buildings · Scenery view';
+    begin.insertAdjacentElement('afterend',b);
+    b.addEventListener('click',e=>start(ui.selected,e.isTrusted,false,true));
+   }
+@@ -1774,11 +1773,13 @@ async function run(){
+       if(kDrawn&&identical)kDrawn=candidate.draw(paint);
+       else{candidate.stop();kDrawn=false;}
+ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe changed camera');
+-      const q1=first.trace.filter(v=>v.join(',')==='0,4,0,28686'),q2=final.trace.filter(v=>v.join(',')==='1,4,28602,5123,0');
+-      kReadback={source:first,finish:final,restored,mounted:kDrawn&&identical&&q1.length===1&&q2.length===1,ground:kGround?.phase()??'none',
++      const q1=first.trace.filter(v=>v.join(',')==='0,4,0,28686'),q2=final.trace.filter(v=>v.join(',')==='1,4,28584,5123,0');
++      const lot=final.trace.filter(v=>v.join(',')==='0,4,0,882');
++      kReadback={source:first,finish:final,restored,mounted:kDrawn&&identical&&q1.length===1&&q2.length===1,
++       ordinaryDraws:lot.length,ground:kGround?.phase()??'none',
+        position:camera.position.toArray(),view,d:kD(),time:f.time,vit:[[f.x,f.y,f.z],f.heading,f.bank,f.pitch],projection:now[0],inverse:now[1]};
+      }else kDrawn=kPilot.draw(paint);
+-     if(kDrawn){kSeenScenery=true;kWorldFrames++;}
++     if(kDrawn)kWorldFrames++;
+     }
+     else renderer.render(scene,camera);
+    }finally{stopSouth21?.();}
+@@ -1829,8 +1830,8 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+    if(dispatch){
+     if(kDispatch())kPilot.prepare();
+     const phase=!kRaster()||kGround?.phase()==='stock'?'stock':!kGround?.ready()?'waiting':kPilot.phase();
+-    ui.setLocalScenery(label,phase,false,phase==='ready'?'The detailed Kensington building is ready for this pass.':
+-      phase==='waiting'?'Checking the original ground and detailed building. Begin flight still uses stock.':'This screen or scene uses the original building.','replace');kLabel=true;
++    ui.setLocalScenery(label,phase,false,phase==='ready'?'The detailed Kensington buildings are ready for this pass.':
++      phase==='waiting'?'Checking the original ground and detailed buildings. Begin flight still uses stock.':'This screen or scene uses the original buildings.','replace');kLabel=true;
+     if(kButton){kButton.hidden=phase!=='ready';kButton.disabled=phase!=='ready';}
+    }else if(kLabel){ui.setLocalScenery(label,'other');if(kButton){kButton.hidden=true;kButton.disabled=true;}kLabel=false;}
+    return;
+diff --git a/src/render/kensington/frame-owner.ts b/src/render/kensington/frame-owner.ts
+index a76592e..4f3ee1e 100644
+--- a/src/render/kensington/frame-owner.ts
++++ b/src/render/kensington/frame-owner.ts
+@@ -1,12 +1,14 @@
+-import {Box3, BufferAttribute, BufferGeometry, InterleavedBufferAttribute, FrontSide, Frustum, Group, Matrix4, Mesh, PerspectiveCamera, Scene, ShaderMaterial} from 'three';
++import {Box3, BufferAttribute, BufferGeometry, InterleavedBufferAttribute, FrontSide, Frustum, Group, Matrix4, Mesh, PerspectiveCamera, Scene, ShaderMaterial, WebGLCoordinateSystem} from 'three';
+ import {detachOrdinaryKensingtonOwner as freezeSigned} from './virtual-owner.ts';
+ 
+ type Stock = Mesh<BufferGeometry, ShaderMaterial>;
++type Ordinary = Readonly<{group:Group;dispose:()=>void;still:()=>boolean;tris:number;removed:readonly number[]}>;
+ type Replacement = Readonly<{group:Group;dispose:()=>void}>;
+ type Inputs = Readonly<{
+- owner:Stock; stockMaterial:ShaderMaterial; scene:Scene; allowed:()=>boolean;
++ owner:Stock; stockMaterial:ShaderMaterial; scene:Scene; camera:PerspectiveCamera; allowed:()=>boolean;
+  matchesPaint:(renderer:unknown,camera:unknown)=>boolean;
+  load:(signal:AbortSignal)=>Promise<Replacement|undefined>;
++ loadOrdinary?:(g:BufferGeometry,world:Matrix4,signal:AbortSignal)=>Promise<Ordinary|undefined>;
+ }>;
+ /** Single-frame route study, not a default scenery feature. Retain the exact
+  * original tile object, shader, render ordering, and all other vertex IDs.
+@@ -14,6 +16,7 @@ type Inputs = Readonly<{
+ export function stageKensingtonEnvelope(i:Inputs){
+  const {owner,scene}=i,stock=owner.geometry,mat=owner.material,before=owner.onBeforeRender,after=owner.onAfterRender;
+  const [version,vertex,fragment]=[mat.version,mat.vertexShader,mat.fragmentShader],world=owner.matrixWorld.clone();
++ const identityWorld=new Matrix4();
+  const layer=owner.layers.mask,order=owner.renderOrder,position=owner.position.clone(),
+    rotation=owner.quaternion.clone(),scale=owner.scale.clone();
+  const materialPin=()=>[mat.side,mat.visible,mat.colorWrite,mat.transparent,mat.blending,mat.depthWrite,mat.depthTest,
+@@ -21,21 +24,21 @@ export function stageKensingtonEnvelope(i:Inputs){
+    mat.stencilWrite,mat.fog,mat.lights,mat.toneMapped,mat.clippingPlanes,mat.onBeforeCompile,mat.customProgramCacheKey];
+  const initialMaterial=materialPin();
+  const controller=new AbortController();
+- let candidate:Replacement|undefined,residual:Awaited<ReturnType<typeof freezeSigned>>;
+- let artIntact:(()=>boolean)|undefined,placement:typeof world|undefined;
+- const range=new Box3(),clip=new Frustum(),pv=new Matrix4();
+- let usable=false,busy=false,unavailable=false,staged=false,artPaints=0,residualPaints=0;
+- const untouched=(geometry=stock)=>owner.parent===scene&&owner.visible&&owner.geometry===geometry&&owner.material===mat&&mat===i.stockMaterial&&
++ let candidate:Replacement|undefined,lots:Ordinary|undefined,residual:Awaited<ReturnType<typeof freezeSigned>>;
++ let artIntact:(()=>boolean)|undefined,lotsIntact:(()=>boolean)|undefined,placement:typeof world|undefined;
++ const artRange=new Box3(),lotRange=new Box3(),clip=new Frustum(),pv=new Matrix4();
++ let usable=false,busy=false,unavailable=false,staged=false,artPaints=0,lotPaints=0,residualPaints=0;
++ const untouched=(geometry=stock)=>owner.parent===scene&&scene.matrixWorld.equals(identityWorld)&&owner.visible&&owner.geometry===geometry&&owner.material===mat&&mat===i.stockMaterial&&
+    mat.isShaderMaterial&&mat.visible&&mat.colorWrite&&!mat.transparent&&mat.depthWrite&&mat.depthTest&&
+    mat.version===version&&mat.vertexShader===vertex&&mat.fragmentShader===fragment&&
+    owner.onBeforeRender===before&&owner.onAfterRender===after&&owner.layers.mask===layer&&order===owner.renderOrder&&
+    !owner.castShadow&&owner.matrixWorld.equals(world)&&owner.matrixAutoUpdate&&owner.position.equals(position)&&
+    owner.quaternion.equals(rotation)&&owner.scale.equals(scale)&&
+    materialPin().every((v,index)=>Object.is(v,initialMaterial[index]));
+- const clear=()=>{const r=residual,c=candidate;residual=candidate=undefined;c?.dispose();r?.dispose();};
++ const clear=()=>{const r=residual,c=candidate,l=lots;residual=candidate=lots=undefined;l?.dispose();c?.dispose();r?.dispose();};
+  const stop=()=>{unavailable=true;controller.abort();usable=false;if(!busy)clear();};
+  const still=()=>!unavailable&&i.allowed()&&untouched();
+- const nodeSafe=(g:Group)=>{let count=0,passes=0;const checks:(()=>boolean)[]=[];
++ const nodeSafe=(g:Group,expectedPasses:number,triangles:number)=>{let count=0,passes=0;const checks:(()=>boolean)[]=[];
+    if(g.parent||g.children.length<1||g.matrixAutoUpdate||g.visible)return false;
+    g.traverse(o=>{
+     if(o===g)return;
+@@ -44,7 +47,7 @@ export function stageKensingtonEnvelope(i:Inputs){
+         !o.visible||o.customDepthMaterial||o.customDistanceMaterial||o.renderOrder!==0||o.layers.mask!==layer||Array.isArray(o.material))return;
+     const n=o.geometry.index?.count??o.geometry.getAttribute('position')?.count??0,m=o.material;
+     if(n<=0||n%3||m.transparent||m.side!==FrontSide||!m.visible||!m.depthTest||!m.depthWrite||m.alphaTest)return;
+-    const geometry=o.geometry, idx=geometry.index, attrs=Object.entries(geometry.attributes as Record<string,BufferAttribute|InterleavedBufferAttribute>).map(([name,a])=>
++    const geometry=o.geometry, idx=geometry.index, culled=o.frustumCulled, attrs=Object.entries(geometry.attributes as Record<string,BufferAttribute|InterleavedBufferAttribute>).map(([name,a])=>
+      ({name,a,array:a.array,version:'version'in a?a.version:a.data.version,gpuType:'gpuType'in a?a.gpuType:undefined}));
+     if(geometry.groups.length||geometry.drawRange.start!==0||geometry.drawRange.count!==Infinity||
+        geometry.indirect||Object.keys(geometry.morphAttributes).length)return;
+@@ -55,7 +58,7 @@ export function stageKensingtonEnvelope(i:Inputs){
+      const t=v as import('three').Texture,vv=t.version,source=t.source,sv=source.version;
+      return ()=>t.version===vv&&t.source===source&&source.version===sv;
+     });
+-    checks.push(()=>o.parent===g&&o.geometry===geometry&&o.material===m&&o.visible&&!o.castShadow&&!o.receiveShadow&&
++    checks.push(()=>o.parent===g&&o.geometry===geometry&&o.material===m&&o.visible&&o.frustumCulled===culled&&!o.castShadow&&!o.receiveShadow&&
+      o.position.equals(zeroPosition)&&o.quaternion.equals(unitQuaternion)&&o.scale.equals(unitScale)&&
+      o.layers.mask===layer&&o.renderOrder===0&&o.matrixAutoUpdate&&geometry.index===idx&&!geometry.indirect&&
+      !geometry.groups.length&&geometry.drawRange.start===0&&geometry.drawRange.count===Infinity&&
+@@ -65,67 +68,96 @@ export function stageKensingtonEnvelope(i:Inputs){
+      keys.every((k,j)=>Object.is(records[k],original[j]))&&tex.every(t=>t()));
+     count+=n/3;passes++;
+    });
+-   if(count!==5236||passes!==13||g.children.length!==13)return;
++   if(count!==triangles||passes!==expectedPasses||g.children.length!==expectedPasses)return;
+    const nodes=g.children.slice();
+-   return ()=>g.children.length===13&&!g.matrixAutoUpdate&&nodes.every((n,j)=>g.children[j]===n)&&checks.every(p=>p());
++   return ()=>g.children.length===expectedPasses&&!g.matrixAutoUpdate&&nodes.every((n,j)=>g.children[j]===n)&&checks.every(p=>p());
+  };
+  const identity=new Group(),zeroPosition=identity.position,unitQuaternion=identity.quaternion,unitScale=identity.scale;
+  const prepare=async()=>{
+    if(staged||!still())return false;staged=true;
+-   let q:typeof residual,c:Replacement|undefined;
++   let q:typeof residual,c:Replacement|undefined,l:Ordinary|undefined;
+    try{
+-    q=await freezeSigned(stock,world);
++    q=await freezeSigned(stock,world,!!i.loadOrdinary);
+     if(!q?.verified()||!still())return false;
++    if(i.loadOrdinary){
++     l=await i.loadOrdinary(stock,world,controller.signal);
++     const expected=[5901,5902,5903,5904,5905,5906,5907,5908,5909,5910,5911,5912,8718,8719,8720,8721,8722,8723];
++     if(!l?.still()||l.tris!==294||l.removed.length!==expected.length||!l.removed.every((n,k)=>n===expected[k])||
++       !l.group.matrix.equals(world)||!still())return false;
++     const lotPin=nodeSafe(l.group,1,294);if(!lotPin)return false;lotsIntact=lotPin;
++    }
+     c=await i.load(controller.signal);
+-    const pin=c?nodeSafe(c.group):undefined;
++    const pin=c?nodeSafe(c.group,13,5236):undefined;
+     if(!q.verified()||!c||!pin||!still())return false;
+     artIntact=pin;placement=q.placement;
+     c.group.matrix.copy(placement);c.group.matrixWorldNeedsUpdate=true;
+-    c.group.updateWorldMatrix(true,true);range.setFromObject(c.group,true);
+-    if(range.isEmpty())return false;
+-    for(const o of c.group.children){
+-     if(!(o instanceof Mesh))return false;
+-     const previous=o.onAfterRender,geometry=o.geometry,material=o.material;
+-     o.onAfterRender=(r,s,c,g,m,group)=>{
+-      previous.call(o,r,s,c,g,m,group);
+-      if(busy&&s===scene&&g===geometry&&m===material&&i.matchesPaint(r,c))artPaints++;
+-     };
++    c.group.updateWorldMatrix(true,true);artRange.setFromObject(c.group,true);
++    if(l){
++     l.group.matrixWorldNeedsUpdate=true;l.group.updateWorldMatrix(true,true);
++     if(!l.group.matrixWorld.equals(world)||l.group.children.some(o=>!o.matrixWorld.equals(world)))return false;
++     lotRange.setFromObject(l.group,true);
+     }
+-    residual=q;candidate=c;q=c=undefined;usable=true;return true;
+-   }catch{return false;}finally{c?.dispose();q?.dispose();}
++    if(artRange.isEmpty()||l&&lotRange.isEmpty())return false;
++    const confirm=(g:Group,lot:boolean)=>{
++     for(const o of g.children){
++      if(!(o instanceof Mesh))return false;
++      const previous=o.onAfterRender,geometry=o.geometry,material=o.material;
++      o.onAfterRender=(r,s,c,g,m,group)=>{
++       previous.call(o,r,s,c,g,m,group);
++       if(busy&&s===scene&&g===geometry&&m===material&&i.matchesPaint(r,c)){
++        if(lot)lotPaints++;else artPaints++;
++       }
++      };
++     }
++     return true;
++    };
++    if(!confirm(c.group,false)||(l&&!confirm(l.group,true)))return false;
++    residual=q;candidate=c;lots=l;q=c=l=undefined;usable=true;return true;
++   }catch{return false;}finally{l?.dispose();c?.dispose();q?.dispose();}
++ };
++ const updateClip=()=>{
++   i.camera.updateMatrixWorld();
++   clip.setFromProjectionMatrix(pv.multiplyMatrices(i.camera.projectionMatrix,i.camera.matrixWorldInverse),
++    WebGLCoordinateSystem,i.camera.reversedDepth);
+  };
++ const paintable=(g:Group)=>g.children.reduce((n,o)=>n+Number(!o.frustumCulled||clip.intersectsObject(o)),0);
+  const draw=(submit:()=>void)=>{
+    if(busy)throw new Error('Kensington submission is not reentrant');
+    if(!usable||!candidate||!residual){submit();return false;}
+    if(!still()){stop();submit();return false;}
+-   const r=residual,c=candidate;
+-   if(c.group.parent||c.group.visible||!placement||!c.group.matrix.equals(placement)||!artIntact?.()||!r.shape()){stop();submit();return false;}
+-   busy=true;artPaints=residualPaints=0;
++   const r=residual,c=candidate,l=lots;
++   const lotSafe=()=>!l||(l.still()&&l.group.matrix.equals(world)&&lotsIntact?.());
++   if(c.group.parent||c.group.visible||!placement||!c.group.matrix.equals(placement)||!artIntact?.()||!r.shape()||!lotSafe()||!!l?.group.parent||l?.group.visible){stop();submit();return false;}
++   updateClip();
++   const artExpected=paintable(c.group),lotExpected=l?paintable(l.group):0;
++   if(!artExpected&&!lotExpected){submit();return false;}
++   busy=true;artPaints=lotPaints=residualPaints=0;
+    const afterResidual:typeof owner.onAfterRender=(r,s,c,g,m,group)=>{
+     after.call(owner,r,s,c,g,m,group);
+     if(busy&&s===scene&&g===rGeo&&m===mat&&i.matchesPaint(r,c))residualPaints++;
+    };
+    const rGeo=r.geometry;let mounted=false;
+    try{
+-    scene.add(c.group);
+-    if(!still()||c.group.parent!==scene||!artIntact?.()||!r.shape()){stop();submit();return false;}
+-    owner.geometry=rGeo;owner.onAfterRender=afterResidual;c.group.visible=true;submit();
+-    mounted=residualPaints===1&&artPaints>=1&&artPaints<=13;
++    scene.add(c.group);if(l)scene.add(l.group);
++    if(!still()||c.group.parent!==scene||!c.group.matrix.equals(placement)||c.group.visible||
++       (l&&(l.group.parent!==scene||l.group.visible))||!lotSafe()||!artIntact?.()||!r.shape()){stop();submit();return false;}
++    owner.geometry=rGeo;owner.onAfterRender=afterResidual;c.group.visible=true;if(l)l.group.visible=true;submit();
++    mounted=residualPaints===1&&artPaints===artExpected&&lotPaints===lotExpected;
+    }finally{
+-    c.group.visible=false;
++    c.group.visible=false;if(l)l.group.visible=false;
+     if(owner.geometry===rGeo)owner.geometry=stock;
+     if(owner.onAfterRender===afterResidual)owner.onAfterRender=after;
+     if(scene.children.includes(c.group))scene.remove(c.group);
++    if(l&&scene.children.includes(l.group))scene.remove(l.group);
+     busy=false;if(unavailable||!untouched())stop();
+    }
+    if(!mounted){stop();submit();}
+    return mounted;
+  };
+- const visible=(camera:PerspectiveCamera)=>{
+-   if(!usable||range.isEmpty())return false;
+-   camera.updateMatrixWorld();
+-   return clip.setFromProjectionMatrix(pv.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse))
+-    .intersectsBox(range);
++ const visible=()=>{
++   if(!usable||!candidate||artRange.isEmpty())return false;
++   updateClip();
++   return paintable(candidate.group)>0||!!lots&&paintable(lots.group)>0;
+  };
+  return Object.freeze({prepare,draw,visible,dispose:stop});
+ }
+diff --git a/src/render/kensington/pilot.ts b/src/render/kensington/pilot.ts
+index 9f22cab..456fae1 100644
+--- a/src/render/kensington/pilot.ts
++++ b/src/render/kensington/pilot.ts
+@@ -1,10 +1,12 @@
+ import {PerspectiveCamera,Scene,WebGLRenderer} from 'three';
+ import type {Buildings} from '../buildings.ts';
++import lotPlan from '../kensington-lots/LOT-PLAN.json';
++import {buildKensingtonLotBatch,type LotManifest} from '../kensington-lots/lot-batch.ts';
+ import {stageKensingtonEnvelope} from './frame-owner.ts';
+ import {admitKensingtonPortable,KENSINGTON_PORTABLE_BYTES} from './portable-art.ts';
+ 
+ type Source=ReturnType<Buildings['observeKensingtonStock']>;
+-const label='Kensington Broadway buildings';
++const label='Kensington Broadway and two neighboring houses';
+ export const KENSINGTON_PREVIEW_LABEL=label;
+ /** Internal real-scene pilot. Own no lights, shaders, physics or tile
+  * streaming. No rebuild or timer while an inactive/default route is drawn. */
+@@ -25,7 +27,15 @@ export function makeKensingtonPilot(r:WebGLRenderer,scene:Scene,camera:Perspecti
+   if(closed||state!=='waiting'||lease||!preparation()||!normal())return;
+   const q=source();if(!q)return;
+   const nonce=serial;
+-  const session=stageKensingtonEnvelope({...q,scene,matchesPaint:(renderer,c)=>renderer===r&&c===camera,allowed:()=>q.current()&&current(nonce),load:async signal=>{
++  const session=stageKensingtonEnvelope({...q,scene,camera,matchesPaint:(renderer,c)=>renderer===r&&c===camera,allowed:()=>q.current()&&current(nonce),loadOrdinary:async (geometry,world,signal)=>{
++   const lots=await buildKensingtonLotBatch(geometry,world,lotPlan as unknown as LotManifest,false);
++   if(!lots)return;
++   try{
++    await r.compileAsync(lots.group,camera,scene);
++    if(!signal.aborted&&current(nonce))return lots;
++   }catch{/* Keep the original tile if the new finish cannot link. */}
++   lots.dispose();
++  },load:async signal=>{
+    const url=new URL(baseUrl+'pilot/broadway-236-corner-flight-lod1.glb',location.href);
+    if(url.origin!==location.origin)return;
+    const response=await fetch(url,{signal,credentials:'same-origin',redirect:'error'});
+@@ -57,10 +67,10 @@ export function makeKensingtonPilot(r:WebGLRenderer,scene:Scene,camera:Perspecti
+  const draw=(paint:()=>void)=>{
+   if(!admitted){paint();return false;}
+   if(!live()||!normal()||!source()){retire();paint();return false;}
+-  if(!visualRange()||!lease?.visible(camera)){paint();return false;}
++  if(!visualRange()||!lease?.visible()){paint();return false;}
+   const mounted=lease.draw(paint);
+   if(!mounted)retire();
+   return mounted;
+  };
+- return Object.freeze({prepare,begin,draw,close,stop,phase:()=>state,active:()=>admitted});
++ return Object.freeze({prepare,begin,draw,close,stop,leave:()=>{if(admitted)retire();},phase:()=>state,active:()=>admitted});
+ }
+diff --git a/src/render/kensington/retained-triangles.ts b/src/render/kensington/retained-triangles.ts
+new file mode 100644
+index 0000000..83c50e7
+--- /dev/null
++++ b/src/render/kensington/retained-triangles.ts
+@@ -0,0 +1,22 @@
++export type TriangleSpan=readonly [start:number,end:number];
++/** A private alternate index derived from the exact original nonindexed primitive order. */
++export function orderRetainedTriangles(size:number,spans:readonly TriangleSpan[]){
++ if(!Number.isInteger(size)||size<=0||size>65_536||size%3)return;
++ let end=0,omitted=0;
++ for(const [a,b] of spans){
++  if(!Number.isInteger(a)||!Number.isInteger(b)||a%3||b%3||a<end||a>=b||b>size)return;
++  end=b;omitted+=b-a;
++ }
++ if(omitted===size)return;
++ const next=new Uint16Array(size-omitted);
++ let out=0,incoming=0;
++ for(const [a,b] of spans){
++  while(incoming<a)next[out++]=incoming++;
++  incoming=b;
++ }
++ while(incoming<size)next[out++]=incoming++;
++ return next;
++}
++export const KENSINGTON_ORDINARY_SPANS:readonly TriangleSpan[]=Object.freeze([
++ Object.freeze([5901,5913] as const),Object.freeze([8718,8724] as const),
++]);
+diff --git a/src/render/kensington/virtual-owner.ts b/src/render/kensington/virtual-owner.ts
+index 7c0dfaa..5c2e3e5 100644
+--- a/src/render/kensington/virtual-owner.ts
++++ b/src/render/kensington/virtual-owner.ts
+@@ -1,4 +1,5 @@
+ import {BufferAttribute,BufferGeometry,FloatType,Matrix4,Vector3} from 'three';
++import {orderRetainedTriangles,KENSINGTON_ORDINARY_SPANS} from './retained-triangles.ts';
+ import {SHELL} from './exact-shell.generated.ts';
+ const spec=[['position',3],['normal',3],['uv',2],['color',3],['topFlag',1],['facadeStyle',1]] as const;
+ const RAW=28686,EPS=1e-6;
+@@ -10,7 +11,7 @@ const pin=async(v:ArrayBufferView)=>[...new Uint8Array(await crypto.subtle.diges
+  * same triangle order, except for the independently authored whole row.
+  * It makes no assumptions that the old material is compatible or that a new
+  * draw was authorized. Never mutates the source, camera, or scene. */
+-export async function detachOrdinaryKensingtonOwner(g:BufferGeometry,signedWorld:Matrix4){
++export async function detachOrdinaryKensingtonOwner(g:BufferGeometry,signedWorld:Matrix4,ordinary=false){
+  if(!globalThis.crypto?.subtle||!(g instanceof BufferGeometry)||!(signedWorld instanceof Matrix4)||
+   g.index||g.indirect||g.groups.length||g.drawRange.start!==0||g.drawRange.count!==Infinity||
+   Object.keys(g.morphAttributes).length||Object.keys(g.attributes).length!==spec.length||
+@@ -49,8 +50,10 @@ export async function detachOrdinaryKensingtonOwner(g:BufferGeometry,signedWorld
+   if(!r.every((k,i)=>check(SHELL.roofSpan[0]+j*3+i,corner(k,true))))return;
+  }
+  if(exact!==hi-lo||err>EPS||!still())return;
+- const q=new BufferGeometry(),retained=new Uint16Array(RAW-(hi-lo));
+- for(let i=0,j=0;i<RAW;i++)if(i<lo||i>=hi)retained[j++]=i;
++ const spans=ordinary?[...KENSINGTON_ORDINARY_SPANS,[lo,hi] as const]:[[lo,hi] as const];
++ const retained=orderRetainedTriangles(RAW,spans);
++ if(!retained||retained.length!==(ordinary?28_584:28_602))return;
++ const stableIndex=retained.slice(),q=new BufferGeometry();
+  const local=a.map(x=>{const clone=x.a.clone();return {source:x,clone,array:clone.array};});
+  for(const x of local)q.setAttribute(x.source.name,x.clone);
+  const index=new BufferAttribute(retained,1);q.setIndex(index);
+@@ -80,7 +83,7 @@ export async function detachOrdinaryKensingtonOwner(g:BufferGeometry,signedWorld
+    clone.itemSize===x.size&&clone.count===RAW&&!clone.normalized&&clone.gpuType===FloatType
+   );
+  const verified=()=>shape()&&still()&&
+-  retained.every((v,i)=>v===(i<lo?i:i+hi-lo))&&local.every(({source:x,clone,array})=>q.getAttribute(x.name)===clone&&clone!==x.a&&
++  retained.every((v,i)=>v===stableIndex[i])&&local.every(({source:x,clone,array})=>q.getAttribute(x.name)===clone&&clone!==x.a&&
+    clone.array===array&&array!==x.raw&&clone.version===0&&clone.itemSize===x.size&&clone.count===RAW&&!clone.normalized&&
+    bytes(clone.array).every((v,i)=>v===x.bytes[i]));
+  return Object.freeze({geometry:q,retired:[lo,hi] as const,get placement(){return new Matrix4().multiplyMatrices(signedWorld,fit);},shape,verified,dispose:destroy,
+diff --git a/src/render/kensington-lots/LOT-PLAN.json b/src/render/kensington-lots/LOT-PLAN.json
+new file mode 100644
+index 0000000..071c6eb
+--- /dev/null
++++ b/src/render/kensington-lots/LOT-PLAN.json
+@@ -0,0 +1 @@
++{"owners":[{"id":85,"side":2,"begin":5901,"ring":[[1194.9249267578125,32.94440460205078,-338.0408630371094],[1194.2340087890625,32.97343063354492,-340.375244140625],[1203.829345703125,32.570281982421875,-343.9324035644531],[1206.8231201171875,32.444496154785156,-335.5953063964844],[1196.460205078125,32.87989807128906,-331.927001953125],[1195.6925048828125,32.91215133666992,-334.0390625],[1192.852294921875,33.0314826965332,-333.0386047363281],[1191.8543701171875,33.07341003417969,-337.1515808105469]],"count":66},{"id":85,"side":3,"begin":5907,"ring":[[1194.9249267578125,32.94440460205078,-338.0408630371094],[1194.2340087890625,32.97343063354492,-340.375244140625],[1203.829345703125,32.570281982421875,-343.9324035644531],[1206.8231201171875,32.444496154785156,-335.5953063964844],[1196.460205078125,32.87989807128906,-331.927001953125],[1195.6925048828125,32.91215133666992,-334.0390625],[1192.852294921875,33.0314826965332,-333.0386047363281],[1191.8543701171875,33.07341003417969,-337.1515808105469]],"count":82},{"id":132,"side":3,"begin":8718,"ring":[[1231.617431640625,31.402355194091797,-376.6137390136719],[1232.9991455078125,31.34470558166504,-372.50079345703125],[1235.9161376953125,31.222148895263672,-373.5012512207031],[1236.6837158203125,31.189895629882812,-369.8329162597656],[1227.08837890625,31.582674026489258,-367.83203125],[1226.6278076171875,31.592519760131836,-371.61151123046875],[1225.4764404296875,31.636981964111328,-371.3891906738281],[1225.24609375,31.63689613342285,-374.5016784667969]],"count":34}],"inputSHA":{"position":"c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf","uv":"8cbf7a714e1eccd9c233c728f5d0d70d5b0eac6ffd4c88ea76ddbf1a4ed78b6e","color":"7cb8b12f0f03c26fdf1b893fdcc1a758d14cfde83a701ac1f874ae10dcc0208b","topFlag":"5bbcbddbbf403a16697195b083d01a80f96f9c44438d2c869e88a22dea733126","facadeStyle":"20f4406aff0f83316eafae433604e2177a1a680a4694996ee80dd35b1ba858ce","normal":"5dda5182442ff64d7d2a2fb81260c41a5d64ec1beef5966ecc3034d05baf4a06"}}
+diff --git a/src/render/kensington-lots/facade-art.ts b/src/render/kensington-lots/facade-art.ts
+new file mode 100644
+index 0000000..1e6b4f4
+--- /dev/null
++++ b/src/render/kensington-lots/facade-art.ts
+@@ -0,0 +1,75 @@
++import type {Opening} from './facade-plan.ts';
++
++type Bay=readonly [floor:number,station:number,widthM:number,leaves:1|2|3,recessM:number];
++type Datum=readonly [sillY:number,headY:number];
++type Palette=Readonly<{side:readonly[number,number,number];trim:readonly[number,number,number];
++ base:readonly[number,number,number];reveal:readonly[number,number,number];
++ paneLow:readonly[number,number,number];paneHigh:readonly[number,number,number];
++ wash:readonly[number,number,number];baseY:number;pitch:number;phase:number}>;
++const freeze=<T extends object>(q:T)=>Object.freeze(q);
++export const LOT_PALETTES:readonly Palette[]=freeze([
++ freeze({side:freeze([.474,.425,.346] as const),trim:freeze([.696,.652,.546] as const),
++ base:freeze([.237,.222,.205] as const),reveal:freeze([.433,.393,.320] as const),
++ paneLow:freeze([.052,.080,.095] as const),paneHigh:freeze([.148,.223,.248] as const),
++ wash:freeze([.983,.966,.938] as const),baseY:33.51,pitch:.218,phase:.037}),
++ freeze({side:freeze([.544,.454,.306] as const),trim:freeze([.753,.680,.526] as const),
++ base:freeze([.276,.240,.188] as const),reveal:freeze([.478,.403,.300] as const),
++ paneLow:freeze([.063,.088,.101] as const),paneHigh:freeze([.166,.239,.241] as const),
++ wash:freeze([.979,.951,.897] as const),baseY:32.38,pitch:.232,phase:.116}),
++]);
++// The modeled /85 corner has one eave and uses these exact three horizontal
++// authored datums on both sides. Not site observations or actual storeys.
++const tiers85:readonly Datum[]=[[34.27,35.98],[37.12,38.68],[39.81,41.13]];
++const tiers132:readonly Datum[]=[[32.98,34.76],[35.89,37.36]];
++const side2:readonly Bay[]=[
++ [0,.268,1.94,2,.111],[0,.739,1.24,1,.102],
++ [1,.268,1.23,1,.109],[1,.739,1.86,2,.111],
++ [2,.268,1.14,1,.100],[2,.739,1.02,1,.096],
++];
++const side3:readonly Bay[]=[
++ [0,.153,1.24,1,.106],[0,.431,2.42,3,.119],[0,.774,1.50,1,.109],
++ [1,.290,2.01,2,.117],[1,.774,1.39,1,.104],
++ [2,.290,1.33,1,.101],[2,.774,1.21,1,.100],
++];
++const short3:readonly Bay[]=[
++ [0,.174,1.27,1,.103],[0,.466,2.24,3,.116],[0,.819,1.14,1,.102],
++ [1,.271,1.90,2,.110],[1,.761,1.40,1,.106],
++];
++export const LOT_OUTLINE_BUDGET=350;
++export const LOT_AUTHORED_TRIANGLES=294;
++export type Sash=Opening&Readonly<{floor:number;leaves:1|2|3;sillY:number;headY:number}>;
++type Input=Readonly<{id:number;side:number;widthM:number;toeL:number;toeR:number;eaveL:number;eaveR:number}>;
++export function authoredLotFacade(b:Input){
++ const k=b.id+':'+b.side,lot=b.id===85?0:1,
++  pattern=k==='85:2'?side2:k==='85:3'?side3:k==='132:3'?short3:undefined;
++ if(!pattern||![b.widthM,b.toeL,b.toeR,b.eaveL,b.eaveR].every(Number.isFinite)||
++    b.widthM<8||b.widthM>12||Math.max(b.toeL,b.toeR)>=LOT_PALETTES[lot].baseY-.34||
++    Math.min(b.eaveL,b.eaveR)<=LOT_PALETTES[lot].baseY+4)return;
++ const roof=Math.min(b.eaveL,b.eaveR),toe=Math.max(b.toeL,b.toeR),layers=lot===0?tiers85:tiers132;
++ const openings:Sash[]=pattern.map(([floor,station,widthM,leaves,recessM])=>{
++  // Shared absolute bands; the mesher expects heights above its higher toe.
++  const [sillY,headY]=layers[floor],center=station*b.widthM;
++  return freeze({role:leaves===3?'picture':'sash',left:center-widthM/2,right:center+widthM/2,
++   bottom:sillY-toe,top:headY-toe,recessM,mullions:(leaves-1) as 0|1|2,floor,leaves,sillY,headY});
++ });
++ if(openings.some(o=>o.left<.49||o.right>b.widthM-.49||o.sillY<toe+.70||o.headY>roof-.68)||
++    openings.some((p,i)=>openings.slice(i+1).some(q=>p.right+.19>q.left&&q.right+.19>p.left&&p.top+.18>q.bottom&&q.top+.18>p.bottom)))return;
++ return freeze({lot,sideKey:k,openings:freeze(openings),patchTris:2+16*openings.length});
++}
++
++export const lotSaturate=(x:number)=>Math.min(1,Math.max(0,x));
++/** Exact integral of a constant coloured strip over a derivative pixel
++ * interval; mirrored in GLSL. Not external images or renderer evidence. */
++export function lotBand(x:number,footprint:number,lo:number,hi:number){
++ const d=Math.max(.0001,footprint);
++ return lotSaturate((Math.min(x+d*.5,hi)-Math.max(x-d*.5,lo))/d);
++}
++const scl=(x:number,p:number)=>lotBand(x,p,0,.138);
++export function lotSashMask(u:number,v:number,w:number,h:number,leaves:1|2|3,fu:number,fv:number){
++ const edge=Math.max(lotBand(u,fu,0,.148),lotBand(w-u,fu,0,.148),
++   lotBand(h-v,fv,0,.130),scl(v,fv),lotBand(v,fv,.138,.211)*.55);
++ const bars=leaves===1?lotBand(v-.49*h,fv,-.063,.063):
++  leaves===2?Math.max(lotBand(u-.535*w,fu,-.075,.075),lotBand(v-.72*h,fv,-.048,.048)):
++   Math.max(lotBand(u-.245*w,fu,-.073,.073),lotBand(u-.755*w,fu,-.073,.073),lotBand(v-.739*h,fv,-.051,.051));
++ return Math.max(edge,bars);
++}
+diff --git a/src/render/kensington-lots/facade-plan.ts b/src/render/kensington-lots/facade-plan.ts
+new file mode 100644
+index 0000000..b2c72aa
+--- /dev/null
++++ b/src/render/kensington-lots/facade-plan.ts
+@@ -0,0 +1,67 @@
++/** Proposed local joinery on an existing virtual wall. The physical support
++ * is in metres; no present-day building identity, actual usage, entrance
++ * survey, frontage, current condition or road access follows from it. */
++type Frontage=Readonly<{distanceM:number;outwardCosine:number;mapped:boolean}>;
++type Wall=Readonly<{widthM:number;eaveM:number;key:number;frontage?:Frontage}>;
++export type Opening=Readonly<{
++ role:'panel-door'|'picture'|'sash'|'utility';left:number;right:number;bottom:number;top:number;
++ recessM:number;mullions:0|1|2;
++}>;
++const family=['painted clapboard','weathered cedar','smooth plaster','vertical siding'] as const;
++const margin=.48;
++const clamp=(x:number,a:number,b:number)=>Math.max(a,Math.min(b,x));
++const round=(x:number)=>Math.round(x*1000)/1000;
++function split(x:number){
++ let s=x>>>0;
++ return ()=>{s=(s+0x6d2b79f5)|0;let t=Math.imul(s^(s>>>15),s|1);t^=t+Math.imul(t^(t>>>7),t|61);
++  return ((t^(t>>>14))>>>0)/4294967296;};
++}
++const finite=(v:number)=>Number.isFinite(v);
++function intervalFits(a:number,b:number,from:number,to:number){
++ return a>=from&&b<=to&&b>a;
++}
++const conflicts=(a:Opening,b:Opening)=>
++ a.right+.19>b.left&&b.right+.19>a.left&&a.top+.17>b.bottom&&b.top+.17>a.bottom;
++export function ordinaryFacadePlan(wall:Wall){
++ const {widthM:w,eaveM:h,key}=wall;
++ if(!finite(w)||!finite(h)||!Number.isSafeInteger(key)||w<2.2||w>27||h<2.7||h>10.75)return;
++ const r=split(key),skin=family[Math.floor(r()*family.length)],tone=.92+.16*r();
++ const f=wall.frontage;
++ const front=!!f?.mapped&&finite(f.distanceM)&&f.distanceM>=2&&f.distanceM<=31&&
++   finite(f.outwardCosine)&&f.outwardCosine>=.57&&f.outwardCosine<=1;
++ const ground=.33+.14*r(), floors=h<5.45?1:h<8.15?2:3;
++ const openings:Opening[]=[];
++ const add=(a:Opening)=>{
++  const rect={...a,left:round(a.left),right:round(a.right),bottom:round(a.bottom),top:round(a.top),recessM:round(a.recessM)};
++  if(!intervalFits(rect.left,rect.right,margin,w-margin)||!intervalFits(rect.bottom,rect.top,ground,h-.4)||openings.some(a=>conflicts(a,rect)))return false;
++  openings.push(Object.freeze(rect));return true;
++ };
++ // A single illustrated door only on a confidently street-facing wall
++ // with room for a safe margin. No stair/open passage or modeled street access.
++ if(front&&w>4.4){
++  const door=.86+.17*r(), center=w*(r()<.5?.26:.72);
++  add({role:'panel-door',left:center-door/2,right:center+door/2,bottom:ground+.08,top:ground+2.16,
++   recessM:.082+.038*r(),mullions:0});
++ }
++ const nominal=(h-ground-.5)/floors;
++ for(let floor=0;floor<floors;floor++){
++  const row=ground+floor*nominal;
++  const slots=clamp(Math.floor(w/(front?3.08:3.8)),1,6);
++  const span=(w-2*margin)/slots;
++  for(let i=0;i<slots;i++){
++   // Relatively few secondary apertures; a short utility aperture is not
++   // another office grid position. Wide street bays are grouped selectively.
++   if(!front&&slots>1&&r()<.24)continue;
++   const utility=!front&&r()<.28, picture=!utility&&front&&floor===0&&w>5.75&&r()<.41;
++   const aperture=Math.min(span-.32,(utility?.55:picture?1.72:1.02)+r()*(picture?.30:.23));
++   const center=margin+span*(i+.5)+(r()-.5)*Math.min(.37,span*.20);
++   const foot=row+(utility?1.35:picture?.71:.83)+(r()-.5)*.10;
++   const head=Math.min(foot+(utility?.55:picture?1.17:1.33)+(r()-.5)*.14,row+nominal-.16,h-.44);
++   if(aperture<.47||head-foot<.44)continue;
++   add({role:utility?'utility':picture?'picture':'sash',left:center-aperture/2,right:center+aperture/2,
++    bottom:foot,top:head,recessM:.063+.067*r(),mullions:picture?2:utility?0:1});
++  }
++ }
++ return Object.freeze({front,floors,skin,nearTone:round(tone),baseM:round(ground),
++   openings:Object.freeze(openings.sort((a,b)=>a.bottom-b.bottom||a.left-b.left))});
++}
+diff --git a/src/render/kensington-lots/lot-batch.ts b/src/render/kensington-lots/lot-batch.ts
+new file mode 100644
+index 0000000..3030b6d
+--- /dev/null
++++ b/src/render/kensington-lots/lot-batch.ts
+@@ -0,0 +1,107 @@
++import {BufferAttribute,BufferGeometry,Group,Matrix4,Mesh,MeshStandardMaterial} from 'three';
++import {authoredLotFacade,LOT_AUTHORED_TRIANGLES,LOT_OUTLINE_BUDGET,LOT_PALETTES} from './facade-art.ts';
++import {ordinaryWallMesh} from './wall-mesh.ts';
++import {ordinaryWindowWallFinish} from './lot-finish.ts';
++
++type Trip=readonly [number,number,number];
++type Sample=Readonly<{id:number;side:number;begin:number;ring:readonly Trip[];count:number}>;
++export type LotManifest=Readonly<{owners:readonly Sample[];inputSHA:Readonly<Record<string,string>>}>;
++const count=28_686,world=[1,0,0,0,0,1,0,0,0,0,1,0,-35005.16259676461,0,6886.095655302002,1] as const;
++const layout=[['position',3],['normal',3],['uv',2],['color',3],['topFlag',1],['facadeStyle',1]] as const;
++const raw=(a:ArrayBufferView)=>new Uint8Array(a.buffer,a.byteOffset,a.byteLength);
++const sha=async(a:Uint8Array)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(a))),v=>v.toString(16).padStart(2,'0')).join('');
++const targets=['85:2','85:3','132:3'];
++const manifestSHA='2fe7ee01815a889383352441bcb1729ee7a28b8906fcd9f539d28f3848473562';
++const same=(p:readonly number[],q:readonly number[])=>p.length===q.length&&p.every((v,i)=>Object.is(v,q[i]));
++
++/** CPU builder for one scoped near-flight ordinary envelope workbench.
++ * It makes no scene/clock mutations, adds no metadata to public rows and
++ * never drops a native roof or neighboring atlas triangle. */
++export async function buildKensingtonLotBatch(original:BufferGeometry,matrix:Matrix4,plan:LotManifest,makeResidual=true){
++ if(!globalThis.crypto?.subtle||!(matrix instanceof Matrix4)||!same(matrix.elements,world)||original.index||original.indirect||
++  original.groups.length||Object.keys(original.morphAttributes).length||Object.keys(original.attributes).length!==layout.length||
++  original.drawRange.start!==0||original.drawRange.count!==Infinity||plan.owners.length!==3)return;
++ if(!same(plan.owners.map(o=>o.id*16+o.side),[85*16+2,85*16+3,132*16+3])||
++  !plan.owners.every((x,i)=>targets[i]===x.id+':'+x.side))return;
++ if(await sha(new TextEncoder().encode(JSON.stringify(plan)))!==manifestSHA)return;
++ const refs=layout.map(([name,size])=>{
++  const a=original.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.itemSize!==size||a.count!==count||a.normalized||
++   (name==='facadeStyle'?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
++  return {name,a,source:a.array,version:a.version,bytes:raw(a.array).slice()};
++ });
++ if(refs.some(x=>!x))return;
++ const checked=refs as NonNullable<typeof refs[number]>[];
++ const shape=()=>!original.index&&!original.indirect&&original.groups.length===0&&same(matrix.elements,world)&&
++  checked.every(x=>original.getAttribute(x.name)===x.a&&x.a.array===x.source&&x.a.version===x.version&&!x.a.normalized);
++ const all=await Promise.all(checked.map(x=>sha(x.bytes)));
++ if(!shape()||!all.every((x,i)=>x===plan.inputSHA[checked[i].name])||checked.some(x=>!raw(x.source).every((v,i)=>v===x.bytes[i])))return;
++ const points=checked[0].source,oldCap=checked[4].source,oldStyle=checked[5].source;
++ const point=(i:number):Trip=>[points[i*3],points[i*3+1],points[i*3+2]];
++ const sameXZ=(a:Trip,b:Trip)=>a[0]===b[0]&&a[2]===b[2];
++ const excluded=new Set<number>();
++ const bucket=()=>({p:[] as number[],n:[] as number[],c:[] as number[],chart:[] as number[],joinery:[] as number[]});
++ const buckets={wall:bucket(),reveal:bucket(),glass:bucket()};
++ let tris=0;const elevations=[];
++ for(const row of plan.owners){
++  const j=row.begin;
++  if(!Number.isInteger(j)||j<0||j+6>=count||j%3||row.ring.length<4||row.ring.length>8)return;
++  const [l,h,u,r]=[j,j+1,j+2,j+5].map(point);
++  if(!same(l,point(j+3))||!same(u,point(j+4))||!sameXZ(l,h)||!sameXZ(u,r)||
++   !sameXZ(row.ring[row.side],l)||!sameXZ(row.ring[(row.side+1)%row.ring.length],r))return;
++  for(let i=j;i<j+6;i++){
++   if(oldCap[i]||oldStyle[i]||excluded.has(i))return;
++   excluded.add(i);
++  }
++  const area=row.ring.reduce((s,p,i)=>{const n=row.ring[(i+1)%row.ring.length];return s+p[0]*n[2]-p[2]*n[0];},0);
++  if(!area)return;
++  const widthM=Math.hypot(l[0]-r[0],l[2]-r[2]),eaveM=Math.min(h[1],u[1])-Math.max(l[1],r[1]);
++  const decor=authoredLotFacade({id:row.id,side:row.side,widthM,toeL:l[1],toeR:r[1],eaveL:h[1],eaveR:u[1]});
++  if(!decor)return;
++  const mesh=ordinaryWallMesh({wall:{leftXZ:[l[0],l[2]],rightXZ:[r[0],r[2]],toeL:l[1],toeR:r[1],eaveL:h[1],eaveR:u[1],outward:area>0?1:-1},
++    openings:decor.openings});
++  if(!mesh||mesh.triangles!==decor.patchTris||mesh.roles.find(x=>x.role==='door')?.position.length||
++    mesh.roles.find(x=>x.role==='sash')?.position.length!==18*decor.openings.length)return;
++  tris+=mesh.triangles;
++  elevations.push(Object.freeze({side:decor.sideKey,widthM,eaveM,triangles:mesh.triangles,
++   areaM2:mesh.originalAreaM2,apertureM2:mesh.apertureAreaM2,openings:decor.openings}));
++  const vx=(r[0]-l[0])/widthM,vz=(r[2]-l[2])/widthM,p=LOT_PALETTES[decor.lot];
++  for(const v of mesh.roles){
++   const key=v.role==='skin'?'wall':v.role==='sash'?'glass':'reveal',b=buckets[key];
++   for(let k=0;k<v.position.length;k+=3){
++    const X=v.position[k],Y=v.position[k+1],Z=v.position[k+2],along=(X-l[0])*vx+(Z-l[2])*vz;
++    const t=along/widthM,toe=l[1]+(r[1]-l[1])*t,head=h[1]+(u[1]-h[1])*t;
++    const aperture=key==='glass'?decor.openings[Math.floor(k/18)]:undefined;
++    const role=key==='wall'?0:key==='reveal'?1:1+aperture!.leaves;
++    b.chart.push(along,Y-toe,head-Y,role+8*decor.lot);
++    if(aperture)b.joinery.push(along-aperture.left,Y-aperture.sillY,aperture.right-aperture.left,aperture.headY-aperture.sillY);
++    else b.joinery.push(0,0,widthM,0);
++    b.p.push(X,Y,Z);b.n.push(v.normal[k],v.normal[k+1],v.normal[k+2]);
++    b.c.push(...(key==='glass'?p.paneLow:key==='reveal'?p.reveal:p.side));
++   }
++  }
++ }
++ if(excluded.size!==18||tris!==LOT_AUTHORED_TRIANGLES||tris>LOT_OUTLINE_BUDGET||!shape())return;
++ const residual=makeResidual?new BufferGeometry():undefined;
++ if(residual){
++  const rest=new Uint16Array(count-excluded.size);
++  for(let i=0,h=0;i<count;i++)if(!excluded.has(i))rest[h++]=i;
++  for(const x of checked)residual.setAttribute(x.name,x.a.clone());
++  residual.setIndex(new BufferAttribute(rest,1));
++  residual.boundingSphere=original.boundingSphere?.clone()??null;
++  residual.boundingBox=original.boundingBox?.clone()??null;
++ }
++ const group=new Group();group.matrixAutoUpdate=false;group.matrix.copy(matrix);group.matrixWorldNeedsUpdate=true;group.visible=false;
++ const resources:Array<readonly [BufferGeometry,MeshStandardMaterial]>=[];
++ const lists=Object.values(buckets),g=new BufferGeometry(),m=new MeshStandardMaterial({vertexColors:true,roughness:.91,metalness:0});
++ g.setAttribute('position',new BufferAttribute(Float32Array.from(lists.flatMap(r=>r.p)),3));
++ g.setAttribute('normal',new BufferAttribute(Float32Array.from(lists.flatMap(r=>r.n)),3));
++ g.setAttribute('color',new BufferAttribute(Float32Array.from(lists.flatMap(r=>r.c)),3));
++ g.setAttribute('lotFacadeChart',new BufferAttribute(Float32Array.from(lists.flatMap(r=>r.chart)),4));
++ g.setAttribute('lotJoineryChart',new BufferAttribute(Float32Array.from(lists.flatMap(r=>r.joinery)),4));
++ g.computeBoundingSphere();ordinaryWindowWallFinish(m);
++ const o=new Mesh(g,m);o.name='Kensington ordinary windows';group.add(o);resources.push([g,m]);
++ let closed=false;
++ return Object.freeze({group,residual,stockRows:count,removed:[...excluded].sort((a,b)=>a-b),tris,elevations:Object.freeze(elevations),nativeMaterialBuckets:group.children.length,still:()=>!closed&&shape(),
++  dispose(){if(closed)return;closed=true;group.removeFromParent();group.clear();for(const [g,m]of resources){g.dispose();m.dispose();}residual?.dispose();}});
++}
+diff --git a/src/render/kensington-lots/lot-finish.ts b/src/render/kensington-lots/lot-finish.ts
+new file mode 100644
+index 0000000..d82fa07
+--- /dev/null
++++ b/src/render/kensington-lots/lot-finish.ts
+@@ -0,0 +1,103 @@
++import type {MeshStandardMaterial} from 'three';
++import {LOT_PALETTES} from './facade-art.ts';
++
++const VDECL=`
++attribute vec4 lotFacadeChart,lotJoineryChart;
++varying vec4 lotFace,lotJoinery;
++varying vec3 lotXYZ;`;
++const FDECL=`
++varying vec4 lotFace,lotJoinery;
++varying vec3 lotXYZ;
++float lotArtBand(float x,float fp,float a,float b){
++ float d=max(0.0001,fp);
++ return clamp((min(x+d*.5,b)-max(x-d*.5,a))/d,0.,1.);
++}
++float lotTotal(float x,float a,float b){return floor(x)*(b-a)+clamp(fract(x)-a,0.,b-a);}
++float lotLapped(float x,float fp,float a,float b){
++ float d=max(.0001,fp);
++ return clamp((lotTotal(x+d*.5,a,b)-lotTotal(x-d*.5,a,b))/d,0.,1.);
++}
++float lotHash(vec2 p){
++ vec3 p3=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973));
++ p3+=dot(p3,p3.yzx+33.33);
++ return fract((p3.x+p3.y)*p3.z);
++}
++float lotPatch(vec2 p){
++ vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
++ return mix(mix(lotHash(i),lotHash(i+vec2(1,0)),f.x),mix(lotHash(i+vec2(0,1)),lotHash(i+vec2(1,1)),f.x),f.y);
++}`;
++const vec=(a:readonly number[])=>'vec3('+a.map(x=>x.toFixed(5)).join(',')+')';
++const [a,b]=LOT_PALETTES;
++const FCOLOUR=`
++ // All derivatives are defined uniformly, before any surface branch.
++ vec2 lotP=max(vec2(0.0001),abs(dFdx(lotFace.xy))+abs(dFdy(lotFace.xy)));
++ vec2 lotJ=max(vec2(0.0001),abs(dFdx(lotJoinery.xy))+abs(dFdy(lotJoinery.xy)));
++ float lotYFoot=max(0.0001,abs(dFdx(lotXYZ.y))+abs(dFdy(lotXYZ.y)));
++ float lotLot=step(7.5,lotFace.w),lotRole=lotFace.w-8.*lotLot;
++ vec3 lotTrim=mix(${vec(a.trim)},${vec(b.trim)},lotLot);
++ vec3 lotBase=mix(${vec(a.base)},${vec(b.base)},lotLot);
++ vec3 lotWash=mix(${vec(a.wash)},${vec(b.wash)},lotLot);
++ float lotBaseY=mix(${a.baseY},${b.baseY},lotLot);
++ float lotGrainPitch=mix(${a.pitch},${b.pitch},lotLot);
++ float lotLayer=mix(${a.phase},${b.phase},lotLot);
++ float lotGlazed=0.;
++ if(lotRole<.5){
++  // Large, smooth irregular variation in local stock metres, continuous in
++  // XZ through the common right-angle corner. Board pitch/paint join there.
++  float lotTex=lotPatch(lotXYZ.xz*.161+vec2(3.7*lotLot,lotXYZ.y*.144));
++  float lotFine=lotPatch(lotXYZ.xz*.437+vec2(lotXYZ.y*.701,7.14));
++  float lotWear=(.64*lotTex+.36*lotFine-.5);
++  float lotGrain=lotLapped((lotXYZ.y+lotLayer)/lotGrainPitch,lotYFoot/lotGrainPitch,.035,.183);
++  float lotGrainFade=1.-smoothstep(.19,.55,lotYFoot);
++  float lotLow=1.-smoothstep(.42,1.49,lotFace.y);
++  diffuseColor.rgb*=mix(vec3(1.),lotWash,lotLow*.42)*
++    (1.+lotWear*.142-.107*lotGrainFade*lotGrain-.064*lotLow*lotTex);
++  // Paint/finish follows the existing closed wall plane; never a protruding
++  // lip or roof change. Matte board, stone-tone base, and wrapping fascia.
++  float lotToBase=lotXYZ.y-lotBaseY;
++  float lotFoundation=1.-smoothstep(-lotYFoot*.5,lotYFoot*.5,lotToBase);
++  diffuseColor.rgb=mix(diffuseColor.rgb,lotBase*(.92+.15*lotTex),lotFoundation*.92);
++  float lotWaterTable=lotArtBand(lotToBase,lotYFoot,-.068,.134);
++  float lotWest=lotArtBand(lotFace.x,lotP.x,0.,.224),lotEast=lotArtBand(lotJoinery.z-lotFace.x,lotP.x,0.,.224);
++  float lotFascia=lotArtBand(lotFace.z,lotYFoot,0.,.322);
++  float lotDrip=lotArtBand(lotFace.z,lotYFoot,.316,.398);
++  float lotTrimMask=max(max(lotWest,lotEast)*.88,max(lotFascia*.91,lotWaterTable*.79));
++  diffuseColor.rgb=mix(diffuseColor.rgb,lotTrim*(.958+.048*lotTex),lotTrimMask)*(1.-.086*lotDrip);
++ }else if(lotRole<1.5){
++  diffuseColor.rgb=mix(diffuseColor.rgb,lotTrim,.265);
++ }else{
++  float u=lotJoinery.x,v=lotJoinery.y,w=lotJoinery.z,h=lotJoinery.w;
++  float lotEdge=max(max(lotArtBand(u,lotJ.x,0.,.148),lotArtBand(w-u,lotJ.x,0.,.148)),
++   max(lotArtBand(h-v,lotJ.y,0.,.130),max(lotArtBand(v,lotJ.y,0.,.138),.55*lotArtBand(v,lotJ.y,.138,.211))));
++  float lotBars=lotArtBand(v-.49*h,lotJ.y,-.063,.063);
++  if(lotRole>2.5)lotBars=max(lotArtBand(u-.535*w,lotJ.x,-.075,.075),lotArtBand(v-.72*h,lotJ.y,-.048,.048));
++  if(lotRole>3.5)lotBars=max(max(lotArtBand(u-.245*w,lotJ.x,-.073,.073),lotArtBand(u-.755*w,lotJ.x,-.073,.073)),
++   lotArtBand(v-.739*h,lotJ.y,-.051,.051));
++  float lotFrame=max(lotEdge,lotBars);
++  vec3 lotGlassHigh=mix(${vec(a.paneHigh)},${vec(b.paneHigh)},lotLot);
++  float lotSky=smoothstep(.07,.96,v/h)*(.74+.18*smoothstep(.05,.86,u/w));
++  // Modest static body colour gradient; original PBR handles the lighting.
++  // No photography, emissive impostors, custom reflectance probe or alpha.
++  vec3 lotPane=mix(diffuseColor.rgb,lotGlassHigh,lotSky);
++  float lotSill=lotArtBand(v,lotJ.y,0.,.138);
++  diffuseColor.rgb=mix(lotPane,lotTrim*(.82+.11*lotSill),lotFrame);
++  lotGlazed=1.-lotFrame;
++ }`;
++const ROSS=`
++ if(lotRole>1.5)roughnessFactor=mix(.83,.49,lotGlazed); `;
++/** Authored mat with the same scene light and ordinary opacity as V1.
++ * The wall assembly remains one material, no fetched art or extra draw. */
++export function ordinaryWindowWallFinish(material:MeshStandardMaterial){
++ const common='#include <common>',vStage='#include <begin_vertex>',fColor='#include <color_fragment>',fRough='#include <roughnessmap_fragment>';
++ const one=(s:string,p:string)=>s.split(p).length===2;
++ material.onBeforeCompile=shader=>{
++  if(!one(shader.vertexShader,common)||!one(shader.vertexShader,vStage)||
++    !one(shader.fragmentShader,common)||!one(shader.fragmentShader,fColor)||!one(shader.fragmentShader,fRough))
++   throw Error('changed original lot ShaderLib anchors');
++  shader.vertexShader=shader.vertexShader.replace(common,common+'\n'+VDECL)
++   .replace(vStage,vStage+'\nlotFace=lotFacadeChart;lotJoinery=lotJoineryChart;lotXYZ=position;');
++  shader.fragmentShader=shader.fragmentShader.replace(common,common+'\n'+FDECL)
++   .replace(fColor,fColor+'\n'+FCOLOUR).replace(fRough,fRough+'\n'+ROSS);
++ };
++ material.customProgramCacheKey=()=> 'pei-original-ordinary-lot-recess-joinery-v3';
++}
+diff --git a/src/render/kensington-lots/wall-mesh.ts b/src/render/kensington-lots/wall-mesh.ts
+new file mode 100644
+index 0000000..9345e04
+--- /dev/null
++++ b/src/render/kensington-lots/wall-mesh.ts
+@@ -0,0 +1,104 @@
++import {ShapeUtils,Vector2} from 'three';
++import type {Opening} from './facade-plan.ts';
++type V3=readonly [number,number,number];
++type Role='skin'|'left-reveal'|'right-reveal'|'head-and-sill'|'sash'|'door';
++type RealWall=Readonly<{leftXZ:readonly [number,number];rightXZ:readonly [number,number];
++ toeL:number;toeR:number;eaveL:number;eaveR:number;outward:1|-1}>;
++type Input=Readonly<{wall:RealWall;openings:readonly Opening[]}>;
++const xyz=(p:V3)=>p.every(Number.isFinite);
++/** Exact existing plane replacement candidate for an ordinary walls-only
++ * lane. Assumes a single planar old quadrangle, not an arbitrary real
++ * property or an arbitrary atlas roof/corner. Metres, not texture pixels. */
++export function ordinaryWallMesh(i:Input){
++ const w=i.wall;
++ const [l,r]=[w.leftXZ,w.rightXZ],ax=r[0]-l[0],az=r[1]-l[1],dx=Math.hypot(ax,az);
++ if(![...l,...r,w.toeL,w.toeR,w.eaveL,w.eaveR].every(Number.isFinite)||dx<2.2||dx>27||
++   ![1,-1].includes(w.outward)||w.eaveL-w.toeL<2.6||w.eaveR-w.toeR<2.6)return;
++ const nx=w.outward*az/dx,nz=-w.outward*ax/dx;
++ const base=Math.max(w.toeL,w.toeR),bottom=(u:number)=>w.toeL+(w.toeR-w.toeL)*(u/dx),
++  top=(u:number)=>w.eaveL+(w.eaveR-w.eaveL)*(u/dx);
++ const plan=i.openings.map(o=>({o,left:o.left,right:o.right,b:o.bottom+base,t:o.top+base}));
++ if(plan.some(({o,left,right,b,t})=>![left,right,b,t,o.recessM].every(Number.isFinite)||left<.46||
++   right>dx-.46||right-left<.44||t-b<.42||o.recessM<.06||o.recessM>.14||
++   b<Math.max(bottom(left),bottom(right))+.28||t>Math.min(top(left),top(right))-.30))return;
++ if(plan.some((p,i)=>plan.slice(i+1).some(q=>p.right+.18>q.left&&q.right+.18>p.left&&p.t+.16>q.b&&q.t+.16>p.b)))return;
++ const makeRoles=():Record<Role,number[]>=>({skin:[],'left-reveal':[],'right-reveal':[],'head-and-sill':[],sash:[],door:[]});
++ const data=makeRoles(),normals=makeRoles();
++ const normal:V3=[nx,0,nz],right:V3=[ax/dx,0,az/dx],left:V3=[-ax/dx,0,-az/dx];
++ const P=(u:number,y:number,d=0):V3=>d===0&&u===0?[l[0],y,l[1]]:d===0&&u===dx?[r[0],y,r[1]]:
++  [l[0]+ax*u/dx-nx*d,y,l[1]+az*u/dx-nz*d];
++ let outer=0,back=0;
++ function put(q:Role,a:V3,b:V3,c:V3,d:V3,unit:V3){
++  if(![a,b,c,d].every(xyz))throw Error('unexpected nonfinite old receiver');
++  // With u to the right and +Y toward the eave, this order makes the
++  // old (+dz,-dx) outward face. Every role follows the same handedness.
++  if(w.outward===1)data[q].push(...a,...d,...c,...a,...c,...b);
++  else data[q].push(...a,...b,...c,...a,...c,...d);
++  for(let i=0;i<6;i++)normals[q].push(...unit);
++ }
++ // The four original outer rails are legal constrained polygon edges.
++ // Vertices only on the original rails or on the closed aperture loops.
++ // This avoids T-junctions between window strips and the original roof.
++ const outline=[new Vector2(0,w.toeL),new Vector2(dx,w.toeR),new Vector2(dx,w.eaveR),new Vector2(0,w.eaveL)];
++ const holes=plan.map(q=>[new Vector2(q.left,q.b),new Vector2(q.left,q.t),new Vector2(q.right,q.t),new Vector2(q.right,q.b)]);
++ const all=[...outline,...holes.flat()],rough=ShapeUtils.triangulateShape(outline,holes);
++ // Earcut can elide the exact collinear vertices of same-datum adjacent
++ // aperture rails. Restore those original vertices in its horizontal edge
++ // before welding the physical reveals. No vertex positions or holes move.
++ const triangles:number[][]=[];
++ for(const tri of rough){
++  let split=false;
++  for(let side=0;side<3;side++){
++   const a=tri[side],b=tri[(side+1)%3],tip=tri[(side+2)%3],p=all[a],q=all[b];
++   if(p.y!==q.y||p.x===q.x)continue;
++   const mids=all.flatMap((t,i)=>t.y===p.y&&t.x>Math.min(p.x,q.x)&&t.x<Math.max(p.x,q.x)?[i]:[])
++    .sort((a,b)=>Math.sign(q.x-p.x)*(all[a].x-all[b].x));
++   if(!mids.length)continue;
++   if(split)return;split=true;
++   const line=[a,...mids,b];for(let i=1;i<line.length;i++)triangles.push([line[i-1],line[i],tip]);
++  }
++  if(!split)triangles.push(tri);
++ }
++ if(triangles.length!==2+6*plan.length)return;
++ for(const tri of triangles){
++  const [a,b,c]=tri.map(j=>all[j]),v=(b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x);
++  if(Math.abs(v)<1e-12)return;
++  const t0=P(a.x,a.y),t1=P(b.x,b.y),t2=P(c.x,c.y);
++  if(v*w.outward<0)data.skin.push(...t0,...t1,...t2);
++  else data.skin.push(...t0,...t2,...t1);
++  normals.skin.push(...normal,...normal,...normal);
++  outer+=Math.abs(v)*.5;
++ }
++ for(const {o,left:l,right:r,b,t}of plan){
++  const a=P(l,b),bb=P(r,b),c=P(r,t),d=P(l,t),rev=o.recessM,
++   e=P(l,b,rev),f=P(r,b,rev),g=P(r,t,rev),h=P(l,t,rev);
++  put('left-reveal',a,e,h,d,right);
++  put('right-reveal',f,bb,c,g,left);
++  put('head-and-sill',a,bb,f,e,[0,1,0]);
++  put('head-and-sill',h,g,c,d,[0,-1,0]);
++  put(o.role==='panel-door'?'door':'sash',e,f,g,h,normal);
++  back+=(r-l)*(t-b);
++ }
++ const original=dx*(w.eaveL+w.eaveR-w.toeL-w.toeR)/2;
++ if(Math.abs(outer+back-original)>2e-10)return;
++ const roles=Object.entries(data).map(([name,source])=>({role:name as Role,position:Float32Array.from(source),normal:Float32Array.from(normals[name as Role])}));
++ const key=(p:readonly number[])=>new Uint32Array(Float32Array.from(p).buffer).join(':');
++ const rim=outline.map(q=>key(P(q.x,q.y)));
++ const edge=(a:string,b:string)=>a<b?[a+'|'+b,1] as const:[b+'|'+a,-1] as const;
++ const expected=new Set(rim.map((v,j)=>edge(v,rim[(j+1)%4])[0]));
++ const count=new Map<string,{sum:number,n:number}>();
++ for(const {position:s,normal:face}of roles)for(let j=0;j<s.length;j+=9){
++  const ax=s[j+3]-s[j],ay=s[j+4]-s[j+1],az=s[j+5]-s[j+2],bx=s[j+6]-s[j],by=s[j+7]-s[j+1],bz=s[j+8]-s[j+2];
++  // The emitted F32 triangle cannot face away from its analytic structural
++  // normal. Lighting uses that analytic normal, not skinny triangle edges.
++  if((ay*bz-az*by)*face[j]+(az*bx-ax*bz)*face[j+1]+(ax*by-ay*bx)*face[j+2]<=0)return;
++  const t=[j,j+3,j+6].map(k=>key([...s.subarray(k,k+3)]));
++  if(new Set(t).size!==3)return;
++  for(let i=0;i<3;i++){
++   const [k,dir]=edge(t[i],t[(i+1)%3]),v=count.get(k)??{sum:0,n:0};v.sum+=dir;v.n++;count.set(k,v);
++  }
++ }
++ if([...count].some(([k,v])=>expected.has(k)?v.n!==1:v.n!==2||v.sum!==0)||[...expected].some(k=>!count.has(k)))return;
++ return Object.freeze({outerAreaM2:outer,apertureAreaM2:back,originalAreaM2:original,
++  triangles:roles.reduce((n,x)=>n+x.position.length/9,0),roles,unitOutward:Object.freeze([nx,0,nz] as const)});
++}
