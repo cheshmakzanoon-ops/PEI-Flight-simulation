@@ -1,0 +1,120 @@
+{
+  "publicSubject": "20 Kent Street, Georgetown, Mair Family Museum",
+  "scope": "Unique strongest stock locator only; no actual dimensions, ownership or model mount",
+  "primaryCivicSourceSHA256": "76ca92f6a16196d1e5d853b28b21762b7db5224d1934b8237e813b2f86fb9065",
+  "independentProvincialGeometrySummarySHA256": "df44ddd7e466d8342bffb37e55dfa7df12a44fe64d4ca207aaff6f3973f30473",
+  "currentAtlasSHA256": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+  "matchedTileWireSHA256": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+  "nearStockSummary": [
+    {
+      "tile": "q11220",
+      "row": 90,
+      "pointToOutlineM": 6.220936767024266,
+      "contains": false
+    },
+    {
+      "tile": "q11220",
+      "row": 182,
+      "pointToOutlineM": 32.99245269543786,
+      "contains": false
+    }
+  ],
+  "oldRoofOutlineOnly": {
+    "row": 90,
+    "count": 6,
+    "areaM2": 215.75723495964033,
+    "oldHeightFieldM": 11.93
+  },
+  "modernCorridorAndParcel": {
+    "exactModernNRNStreetTie": {
+      "2026PEIRouteIds": {
+        "Kent": 14516,
+        "Richmond": [
+          14507,
+          14539
+        ]
+      },
+      "oneExactSharedNode": true,
+      "uniqueKentRightAddressRange": [
+        20,
+        20
+      ]
+    },
+    "nearestPEIFootprint": {
+      "row": 109783,
+      "distM": 3.712519,
+      "pointInterior": false,
+      "areaM2": 136.57779,
+      "overlap": [
+        {
+          "stockOrdinal": 90,
+          "stockHeightM": 11.93,
+          "overlapM2": 109.28585,
+          "ofProv": 0.8001729,
+          "ofOld": 0.5065223,
+          "iou": 0.449645
+        }
+      ]
+    },
+    "secondaryPotentialStockMerge": {
+      "row": 109784,
+      "distM": 13.756787,
+      "pointInterior": false,
+      "areaM2": 100.91617,
+      "overlap": [
+        {
+          "stockOrdinal": 90,
+          "stockHeightM": 11.93,
+          "overlapM2": 70.54178,
+          "ofProv": 0.6990136,
+          "ofOld": 0.3269498,
+          "iou": 0.2866018
+        }
+      ]
+    }
+  },
+  "oldNRNDecodedSHA256": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "knownKentStockHistorical": {
+    "ordinal": 14584,
+    "nid": "2418350faafa44b58cdeab46bf3ef19f",
+    "street": "Kent St",
+    "rightRange": [
+      20,
+      20
+    ],
+    "endpointsPacked": [
+      [
+        246776,
+        118087
+      ],
+      [
+        246742,
+        118172
+      ]
+    ]
+  },
+  "namedRichmondOldOrdinals": [
+    14575,
+    14608
+  ],
+  "signedPackedIntersection": [
+    [
+      246742,
+      118172
+    ]
+  ],
+  "ODbLCorroborationWithoutSemanticUse": {
+    "datedWay": 824276879,
+    "derivativeDBSHA256": "047830cb159bdd78b6429a52c4197e2917ccaa6481ae65f5220026331f2b9c7b",
+    "stockOverlapM2": 79.17305142577794,
+    "proportionOfMapped": 0.7488700665053273,
+    "proportionOfAtlas": 0.366954329205174
+  },
+  "declined": [
+    "transfer complete stock outline into model",
+    "align any opening, ridge axis, toe, yard or current palette",
+    "game placement"
+  ],
+  "usesNoPhotographs": true,
+  "sourcedPolygonsCopied": false
+}

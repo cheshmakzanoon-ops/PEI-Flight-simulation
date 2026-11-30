@@ -1,0 +1,42 @@
+{
+  "scope": "Original detached geometry/material, not georeference, aerial paint or rendered proof",
+  "output": "mair-exterior.glb",
+  "byteLength": 528076,
+  "sha256": "cfb4259af8e64bf6536a0df0e269e2f551f7f298a113fe4a5804281580384e47",
+  "roles": {
+    "stoneBase": 88,
+    "shingleField": 468,
+    "wallReturns": 120,
+    "architecturalTrim": 756,
+    "cornice": 224,
+    "woodBrackets": 1872,
+    "shopDoors": 132,
+    "houseDoor": 132,
+    "sash": 1128,
+    "glazedPanes": 118,
+    "bayFrame": 86,
+    "hood": 26,
+    "roof": 4,
+    "brickStack": 36
+  },
+  "triangles": 5190,
+  "detached": {
+    "unit": "model unit, not surveyed metre",
+    "width": 10.8,
+    "depth": 10.2,
+    "grade": 0,
+    "firstCornice": 3.14,
+    "eave": 6.04,
+    "ridge": 8.63,
+    "commercialWrap": true,
+    "roofDirection": "illustrative only",
+    "colors": "invented scale-study palette",
+    "geoTransform": null,
+    "oldTileBinding": null
+  },
+  "originalMeshSourceSHA256": "28c6399e7e97101165dcf6d71282daf9545c0dbaa7b3116e01892fa2ce64beb5",
+  "textureCount": 0,
+  "externalFiles": 0,
+  "photoPixels": 0,
+  "staticMaterialFallback": true
+}

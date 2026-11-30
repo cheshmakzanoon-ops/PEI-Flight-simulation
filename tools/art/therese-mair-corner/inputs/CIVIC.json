@@ -1,0 +1,41 @@
+{
+ "objectIdFieldName": "OBJECTID",
+ "globalIdFieldName": "",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "STREET_NO",
+   "alias": "STREET_NO",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "name": "STREET_NM",
+   "alias": "STREET_NM",
+   "type": "esriFieldTypeString",
+   "length": 50
+  },
+  {
+   "name": "COMM_NM",
+   "alias": "COMM_NM",
+   "type": "esriFieldTypeString",
+   "length": 50
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "STREET_NO": 20.0,
+    "STREET_NM": "KENT ST",
+    "COMM_NM": "GEORGETOWN"
+   },
+   "geometry": {
+    "x": -62.532247702680664,
+    "y": 46.181497753658086
+   }
+  }
+ ]
+}

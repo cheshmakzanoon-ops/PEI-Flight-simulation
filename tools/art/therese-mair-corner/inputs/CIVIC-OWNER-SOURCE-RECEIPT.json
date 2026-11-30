@@ -1,0 +1,141 @@
+{
+  "scope": "Public museum identity plausibility, not legal property boundary, measured facade, current openings or named scenery release",
+  "sourceSHA256": {
+    "PEI Civic Address": "76ca92f6a16196d1e5d853b28b21762b7db5224d1934b8237e813b2f86fb9065",
+    "PEI Footprints 2026": "7f4a48aeb47e11719cfc2cfbe4a54e704c99ea3277f0489fa5764f5f1ceae176",
+    "originalNRCanTile": "44a3bb73d0752c7c7416ced2240a7ec9d65756cbf1ec4cf1b988f02f2ca9a849",
+    "PEI NRN 26": "391ffabd6e4534a6229a28f2ce522cac9a725b92d04a4e245895f09400280e63"
+  },
+  "address": {
+    "attributes": {
+      "STREET_NO": 20.0,
+      "STREET_NM": "KENT ST",
+      "COMM_NM": "GEORGETOWN"
+    },
+    "geometry": {
+      "x": -62.5322477,
+      "y": 46.1814978
+    }
+  },
+  "nearProvince": [
+    {
+      "row": 109783,
+      "distM": 3.712519,
+      "pointInterior": false,
+      "areaM2": 136.57779,
+      "overlap": [
+        {
+          "stockOrdinal": 90,
+          "stockHeightM": 11.93,
+          "overlapM2": 109.28585,
+          "ofProv": 0.8001729,
+          "ofOld": 0.5065223,
+          "iou": 0.449645
+        }
+      ]
+    },
+    {
+      "row": 109786,
+      "distM": 10.505741,
+      "pointInterior": false,
+      "areaM2": 42.10665,
+      "overlap": []
+    },
+    {
+      "row": 109785,
+      "distM": 11.909745,
+      "pointInterior": false,
+      "areaM2": 22.2951,
+      "overlap": []
+    },
+    {
+      "row": 109784,
+      "distM": 13.756787,
+      "pointInterior": false,
+      "areaM2": 100.91617,
+      "overlap": [
+        {
+          "stockOrdinal": 90,
+          "stockHeightM": 11.93,
+          "overlapM2": 70.54178,
+          "ofProv": 0.6990136,
+          "ofOld": 0.3269498,
+          "iou": 0.2866018
+        }
+      ]
+    },
+    {
+      "row": 109787,
+      "distM": 21.181683,
+      "pointInterior": false,
+      "areaM2": 53.63321,
+      "overlap": []
+    },
+    {
+      "row": 109793,
+      "distM": 25.773051,
+      "pointInterior": false,
+      "areaM2": 32.55834,
+      "overlap": []
+    }
+  ],
+  "nearOriginal": [
+    {
+      "row": 90,
+      "distM": 6.220937,
+      "pointInterior": false,
+      "areaM2": 215.75723,
+      "stockHeightM": 11.93
+    },
+    {
+      "row": 182,
+      "distM": 32.992453,
+      "pointInterior": false,
+      "areaM2": 210.69289,
+      "stockHeightM": 10.61
+    },
+    {
+      "row": 189,
+      "distM": 45.233088,
+      "pointInterior": false,
+      "areaM2": 137.88922,
+      "stockHeightM": 9.65
+    },
+    {
+      "row": 348,
+      "distM": 45.685654,
+      "pointInterior": false,
+      "areaM2": 86.25596,
+      "stockHeightM": 6.87
+    },
+    {
+      "row": 251,
+      "distM": 50.907761,
+      "pointInterior": false,
+      "areaM2": 77.44989,
+      "stockHeightM": 6.54
+    },
+    {
+      "row": 366,
+      "distM": 52.078479,
+      "pointInterior": false,
+      "areaM2": 87.43352,
+      "stockHeightM": 12.26
+    }
+  ],
+  "streetTie": {
+    "2026PEIRouteIds": {
+      "Kent": 14516,
+      "Richmond": [
+        14507,
+        14539
+      ]
+    },
+    "oneExactSharedNode": true,
+    "uniqueKentRightAddressRange": [
+      20,
+      20
+    ]
+  },
+  "interpretation": "Unique strong location tie. New and old footprints differ substantially: not swappable and not approval to place the whole model."
+}
