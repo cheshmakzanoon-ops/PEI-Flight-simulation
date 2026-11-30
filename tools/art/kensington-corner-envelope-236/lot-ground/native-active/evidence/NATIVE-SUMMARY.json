@@ -1,0 +1,211 @@
+{
+  "source": "b7dc863f03ff10f50128e98288ca74e8f625f0959fd0a40de868d356f97ad5dd",
+  "build": "6ba53e8372b78fc92fa5a453b78e6451441fc6596c46f447758ee96dba8a73e8",
+  "assets": "9a60511ee778ea8ddd45c7cf1267a997d13fe26014f24d894dc6b34ef3420228",
+  "browser": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "observer": "346f93395f99861bbbe3ef0bd99faa59a2d444c2f668a942b649539b36bc373b",
+  "raster": "1200x760",
+  "complete": true,
+  "grantSHA256": "9498a4e8354af72535814d71a62072c381602e907b4c0496b295c144e53b7f17",
+  "trustedClicks": [
+    {
+      "trusted": true,
+      "id": "kensington-preview-begin"
+    }
+  ],
+  "trustedPause": [
+    [
+      "KeyP",
+      true,
+      false
+    ]
+  ],
+  "frames": {
+    "original": {
+      "file": "original.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    "gain-zero": {
+      "file": "gain-zero.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    "restore": {
+      "file": "restore.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    "active-original": {
+      "file": "active-original.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    "active-zero": {
+      "file": "active-zero.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    "finish": {
+      "file": "finish.rgba.gz",
+      "sha256": "8b4341a8cb202a44dac8e1badb10d0d3d71f3a33db1ae428a657f1640e920722"
+    },
+    "repeat": {
+      "file": "repeat.rgba.gz",
+      "sha256": "8b4341a8cb202a44dac8e1badb10d0d3d71f3a33db1ae428a657f1640e920722"
+    },
+    "active-restore": {
+      "file": "active-restore.rgba.gz",
+      "sha256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    }
+  },
+  "clockPolicy": {
+    "onlyScalar": "detailClock",
+    "currentMustBeMonotone": true,
+    "maxSecondsDrift": 260,
+    "olderRawAndAllNonclockNativeStateMustMatch": true,
+    "freshGainZeroSamePaintRequiredBeforeAnyPositive": true
+  },
+  "failedRequests": [],
+  "receiptSHA256": "8fcbc166216077cd3c4269721e46935e83c640a01513eecfb91eeb70fdcb34e6",
+  "clock": [
+    7.249800205230713,
+    35.449501037597656
+  ],
+  "cut": {
+    "route": "kensington-broadway-low",
+    "selected": true,
+    "mode": "paused",
+    "entered": true,
+    "nearReady": true,
+    "neutral": true,
+    "raster": true,
+    "view": 3,
+    "t": 4.666666666666653,
+    "d": 237.89830095708427,
+    "status": "flying",
+    "vit": [
+      -33760.48490419617,
+      94.9629871352186,
+      6553.868955851659,
+      5.875486831463286,
+      0,
+      0.04000739572743296,
+      0.3577719134502183,
+      52.04894139976329,
+      0.56
+    ],
+    "before": {
+      "route": "kensington-broadway-low",
+      "selected": true,
+      "mode": "flight",
+      "entered": true,
+      "nearReady": true,
+      "neutral": true,
+      "raster": true,
+      "view": 3,
+      "t": 4.666666666666653,
+      "d": 237.89830095708427,
+      "status": "flying",
+      "vit": [
+        -33760.48490419617,
+        94.9629871352186,
+        6553.868955851659,
+        5.875486831463286,
+        0,
+        0.04000739572743296,
+        0.3577719134502183,
+        52.04894139976329,
+        0.56
+      ]
+    }
+  },
+  "gainSubmitted": true,
+  "native": [
+    {
+      "label": "dispatch-old",
+      "gain": null,
+      "count": 222,
+      "chartUpload": [],
+      "originalV3": false,
+      "rawSHA256": null
+    },
+    {
+      "label": "original",
+      "gain": null,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    {
+      "label": "gain-zero",
+      "gain": 0,
+      "count": 181,
+      "chartUpload": [
+        [
+          3553,
+          1,
+          32856,
+          256,
+          256
+        ],
+        [
+          3553,
+          0,
+          0,
+          0,
+          256,
+          256,
+          6408,
+          5121
+        ]
+      ],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    {
+      "label": "restore",
+      "gain": null,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    {
+      "label": "active-original",
+      "gain": null,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    {
+      "label": "active-zero",
+      "gain": 0,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    },
+    {
+      "label": "finish",
+      "gain": 1,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "8b4341a8cb202a44dac8e1badb10d0d3d71f3a33db1ae428a657f1640e920722"
+    },
+    {
+      "label": "repeat",
+      "gain": 1,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "8b4341a8cb202a44dac8e1badb10d0d3d71f3a33db1ae428a657f1640e920722"
+    },
+    {
+      "label": "active-restore",
+      "gain": null,
+      "count": 181,
+      "chartUpload": [],
+      "originalV3": true,
+      "rawSHA256": "7d17f894c6961bc386949adac7d21316d272e07e979f6d30a56c5fa9096d2dc8"
+    }
+  ]
+}
