@@ -1,0 +1,36 @@
+{
+  "verifiedWholeRawSHA256": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "sourceZipSHA256": "c39fe4d569cc70090f14706b76a6626db03f1784e77988fe88225442e926f2bd",
+  "rawRowsReplayed": 19465,
+  "sourceLayer": "NRN_PE_22_1_ROADSEG",
+  "sourceGeometrySHA256": "47dbfc17f20846fc1f077e214d0e6ac3f2676dfa2f79b754a2cd941e768a7e6a",
+  "owner": {
+    "ordinal": 10046,
+    "fid": 10047,
+    "sourceProperties": {
+      "R_PLACENAM": "Green Bay",
+      "STRUCTTYPE": "None",
+      "PAVSTATUS": "Paved",
+      "ROADCLASS": "Collector",
+      "NID": "c20bc30c914e4ead90d4b1052004162c",
+      "L_PLACENAM": "Green Bay",
+      "RTNUMBER1": "245",
+      "PAVSURF": "Flexible"
+    },
+    "packedOffset": 339012,
+    "packedBytes": 19,
+    "packedSHA256": "546b7ecdd913d526886cc4b1e26149ef77125819dc6c7ad77b3c3f0879146645",
+    "flags": 10,
+    "quantizedLonLat": [
+      [
+        165220,
+        125067
+      ],
+      [
+        165019,
+        125602
+      ]
+    ]
+  },
+  "scope": "Original historical NRN road keys and source class only; not optical, as-built condition, width, ramps, surface or grade authority."
+}

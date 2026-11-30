@@ -1,0 +1,191 @@
+{
+  "stage": "CPU detached stock geometry split; never a browser, native promise or installed scenery",
+  "stockSHA256": "e6ddcd76b6ea8aeae087426c6f9544e1ffcf9663af62cbc4c55565fae6cb1500",
+  "geometry": {
+    "roadSpan": {
+      "start": 4584,
+      "end": 4626
+    },
+    "roadVerts": 5400,
+    "cutTriangles": 78,
+    "oldTriangles": 14,
+    "totalTriangles": 1864,
+    "areaM2": 1407.5304203630658,
+    "exactTwoTerminalEdges": true,
+    "joinEdges": 94,
+    "explicitOuterEdges": 46,
+    "witness": {
+      "edgeRecode": 0.00001694317346179197,
+      "xzIntrusion": 0.000060995179012828284,
+      "sharedY": 0,
+      "areaResidual": 0.001428455114364624,
+      "positiveOverlap": 0,
+      "minYDiff": -0.9325637817382812,
+      "maxYDiff": 0.0226287841796875,
+      "minClearance": 0.06199813815560162,
+      "maxClearance": 0.9185078876987944,
+      "maxFullDeviation": 0.0000018618443983764443,
+      "minOldGap": 0.03936951500299557,
+      "maxOldGap": 1.0090064227219315,
+      "originalProjectedM2": 1407.5304203630658,
+      "areaByOriginalFaceAndReceiver": [
+        [
+          "0:1373",
+          1.1850747860044202
+        ],
+        [
+          "0:1596",
+          99.35303323292095
+        ],
+        [
+          "1:1373",
+          26.626631384840074
+        ],
+        [
+          "1:1596",
+          73.91112980292085
+        ],
+        [
+          "2:1371",
+          2.996530592170679
+        ],
+        [
+          "2:1372",
+          73.42306745877545
+        ],
+        [
+          "2:1373",
+          24.118537792172575
+        ],
+        [
+          "3:1371",
+          3.0154695999419276
+        ],
+        [
+          "3:1372",
+          93.57421845243682
+        ],
+        [
+          "3:1373",
+          3.9487333698640272
+        ],
+        [
+          "4:1147",
+          3.075931068904619
+        ],
+        [
+          "4:1370",
+          9.847250272981515
+        ],
+        [
+          "4:1371",
+          59.074201953627444
+        ],
+        [
+          "4:1372",
+          28.540888849689953
+        ],
+        [
+          "5:1147",
+          37.6222237460417
+        ],
+        [
+          "5:1370",
+          12.02022446092053
+        ],
+        [
+          "5:1371",
+          22.53397304116975
+        ],
+        [
+          "5:1372",
+          28.361538207844788
+        ],
+        [
+          "6:1147",
+          100.53789096372202
+        ],
+        [
+          "7:1147",
+          100.53783762454987
+        ],
+        [
+          "8:923",
+          5.851820475465851
+        ],
+        [
+          "8:1146",
+          55.27824620287998
+        ],
+        [
+          "8:1147",
+          39.4076112057555
+        ],
+        [
+          "9:923",
+          47.732778223126644
+        ],
+        [
+          "9:1146",
+          44.334538405799506
+        ],
+        [
+          "9:1147",
+          8.470171788772673
+        ],
+        [
+          "10:922",
+          7.137440766816165
+        ],
+        [
+          "10:923",
+          93.40084409280387
+        ],
+        [
+          "11:922",
+          35.616693409878934
+        ],
+        [
+          "11:923",
+          64.91971575955667
+        ],
+        [
+          "12:699",
+          9.512602060726376
+        ],
+        [
+          "12:922",
+          91.02533355478963
+        ],
+        [
+          "13:699",
+          56.95838379418893
+        ],
+        [
+          "13:922",
+          43.5794443290059
+        ]
+      ]
+    }
+  },
+  "unchanged": {
+    "stock": "Original whole normalized signed Int8 remains untouched; off must use the same original object.",
+    "abi": "Peer position/color/normal byte-exact at all anchors; candidate whole roadSurface Float32 after exact SNORM mathematical values. Actual driver old/ABI-only and recut-neutral RGBA not proven.",
+    "source": "No texture, road floor, grade, route, cover/property/lanes or physics change; strict coplanar receiver cap only and static bounding."
+  },
+  "files": {
+    "abi-only-position.bin": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+    "abi-only-normal.bin": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+    "abi-only-color.bin": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+    "abi-only-roadSurface.bin": "162d2bfda5d2369fba410da0ecb9f2dc1f2c88620784dceb8bcf6fdb99257479",
+    "recut-neutral-position.bin": "901ca1f41a35069eb58fa87b769bbfefd02d80f4cc8b61a3c779ef12c8fadf40",
+    "recut-neutral-normal.bin": "c9a4dadceeb166e4f11c276d07e339068551a09559dcd05658cef73a861d28ad",
+    "recut-neutral-color.bin": "6b6cad88ae5f564ca846a31efb4c36db340d686b72eb93b74a8db68aee8edd75",
+    "recut-neutral-roadSurface.bin": "3e692276be54ab824b06761408182073b0348279868e7c256eb4b3e65fde22ad",
+    "seat-position.bin": "fc67775315227857dc4b60986b0bceb32955c6d8bf491040e41b0cd161cd31c0",
+    "seat-normal.bin": "c9a4dadceeb166e4f11c276d07e339068551a09559dcd05658cef73a861d28ad",
+    "seat-color.bin": "6b6cad88ae5f564ca846a31efb4c36db340d686b72eb93b74a8db68aee8edd75",
+    "seat-roadSurface.bin": "3e692276be54ab824b06761408182073b0348279868e7c256eb4b3e65fde22ad",
+    "AUDIT.json": "f4f39fffe71297da3a8bbf64873fb4f8352e166cba9ecb81cdd1031a51779532"
+  }
+}

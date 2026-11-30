@@ -1,0 +1,11 @@
+{
+ "schema": "green-bay-road-10046/source-measurement-v1",
+ "scope": "CPU-only isolated original exact stock road and terrain replay plus candidate geometry feasibility. No diagnostic PNG read, game/physics/URL changes, render or assumed live approval.",
+ "revision": "7c6c01bef1703c64a121024587345f624910c807",
+ "sourceSearch": "5b9a9fdcc314a8545e17a47b0ea12fe95bccdd19860154672bef4ea366175bd4",
+ "sourceNRN": {"ordinal":10046,"flags":10,"sourceBytesSHA256":"546b7ecdd913d526886cc4b1e26149ef77125819dc6c7ad77b3c3f0879146645","packedOffset":339012,"length":19,"chunkStations":[[0,9],[0,10],[1,0],[1,1],[1,2],[1,3],[1,4]]},
+ "owners": {"road":"-3,5","terrain":"14-16","terrainSubdivision":112,"minOriginalTileEdgeM":126,"coverMinSignedDryM":110},
+ "geometry": {"originalTerminalsExactXYZOneSegmentEach":true,"transverseMaxRoundoffM":0.0005,"transitionalSubchords":"only full first and last selected old quads, literal endpoints retained","wholeMinRenderClearanceM":0.04,"targetCoreM":0.062,"coreToleranceM":0.0005,"maxAbsOriginalVerticalDeltaM":1.10,"completeNoHoles":true,"preserveStockPolarityAndColorAndNormal":true},
+ "qualification": {"route":"queens-meadow-low","camera":"ordinary Chase, trusted neutral start, natural first paint","device":{"width":1080,"height":700,"pixelRatio":1,"samples":4},"firstTravelWindows":[[638,646],[718,726],[960,968]],"stockEligibilityIsNotCandidateAdmission":true},
+ "forbidden": ["new footprint or width","normal/profile/color retuning","grade/physics changes","global seatedRoads/other query rewrite","switch via loose projection/crop","new road names or paint","new model/author pose/native"]
+}

@@ -1,0 +1,23 @@
+{
+  "continuousInnerEdges": 94,
+  "unchangedStockTerminalEdges": 2,
+  "stockTriangles": 14,
+  "authoredTriangles": 78,
+  "actualFloorFacets": 10,
+  "fullVertexInstances": 134,
+  "paintEdgeMaxAbs": 1.694317346179197e-05,
+  "fullLiftM": [
+    0.06199813815560162,
+    0.0620015935780458
+  ],
+  "verticalCorrectionM": [
+    -0.9325637817382812,
+    0.0226287841796875
+  ],
+  "maxParentPlanLossM2": 0.001428455114364624,
+  "maxParentCandidateOverlapM2": 0.0,
+  "kind": [
+    0.5039370059967041
+  ],
+  "scope": "Bounded geometry, floor, plan and stable paint only; no assertions about date, camera, whole road network or optical release."
+}

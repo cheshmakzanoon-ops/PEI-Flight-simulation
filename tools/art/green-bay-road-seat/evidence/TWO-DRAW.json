@@ -1,0 +1,316 @@
+{
+  "scope": "Detached CPU two-draw transport only; no scene, license change, program or render performed.",
+  "source": "e6ddcd76b6ea8aeae087426c6f9544e1ffcf9663af62cbc4c55565fae6cb1500",
+  "sourceMode": "published ordinary useful stock owner with target siblings only after independently proven native; current real elevation remains untouched",
+  "limits": {
+    "oneExtraDraw": 1,
+    "peerTypedABIIdentical": true,
+    "stockSiblingsMustUseExactSameMaterialPointerAndWorldMatrix": true,
+    "originalStockHasOriginalGeometryIdentityOnly": true,
+    "stockSplitHasNoNewPaintOrPositions": true,
+    "oldDrawOrderAndGLBlendMustTestInActualDevice": true
+  },
+  "definition": {
+    "sourceCount": 5400,
+    "start": 4584,
+    "end": 4626,
+    "subjectCount": 234
+  },
+  "arms": {
+    "stock-split": {
+      "peer": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "1e06a9aebc733692d6987aa25a49b30c4a1e543463c5f54a6a77a68288503e08"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "cff57f9ea07d5561de82a6b1d3b5562dcd60ea0a39c99a87f222fdcdf3264543"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "d9c52ec72a1e8fa6d3760b591a2aec19459be71c92031e61c6203b1e60d0fce3"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "normalized": true,
+          "itemSize": 2,
+          "count": 5358,
+          "length": 10716,
+          "sha": "f283e7ff325966527a16c7efd21610188dfbe90eb602211ea18f418f7c52695b"
+        }
+      },
+      "subject": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 42,
+          "length": 504,
+          "sha": "2039c37c0e2a8d9bf79860c7daf6d577c8bc9240d8fb8e56e9dfde6d289b1adc"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 42,
+          "length": 504,
+          "sha": "ad25473420cc8066d9c421b773cc1749d26c13000c53ff6e7cb107048294ff97"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 42,
+          "length": 504,
+          "sha": "7aa0053ddec788883356b8ec51808c68023a91eaeec5e38e28856bfb7377eacd"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "normalized": true,
+          "itemSize": 2,
+          "count": 42,
+          "length": 84,
+          "sha": "59dda4f68d1f205144fa7f6da8d58e5d5fce5d4fed086d0796b910984b585b17"
+        }
+      },
+      "oldBounds": {
+        "radius": 3401.328446190538,
+        "center": [
+          -39.156005859375,
+          62.96868133544922,
+          71.2196044921875
+        ]
+      },
+      "tightBounds": {
+        "center": [
+          1066.8223266601562,
+          54.770111083984375,
+          -122.11142158508301
+        ],
+        "r": 97.81813583207365
+      },
+      "totalTriangles": 1800
+    },
+    "recut-neutral": {
+      "peer": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "1e06a9aebc733692d6987aa25a49b30c4a1e543463c5f54a6a77a68288503e08"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "cff57f9ea07d5561de82a6b1d3b5562dcd60ea0a39c99a87f222fdcdf3264543"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "d9c52ec72a1e8fa6d3760b591a2aec19459be71c92031e61c6203b1e60d0fce3"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "normalized": true,
+          "itemSize": 2,
+          "count": 5358,
+          "length": 10716,
+          "sha": "f283e7ff325966527a16c7efd21610188dfbe90eb602211ea18f418f7c52695b"
+        }
+      },
+      "subject": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "f5aa20dff51efa7e652996cf76ef51f86e2e5e0c576bb96aa46e899989e2ee21"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "805183bd79848954ef333115cc4ac132364bef5e8d2a6be71e930bbcb55132f4"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "6208c7dc1e2a7585debc83d16d59cb1a05282e4cc632046efdd7a7d473372bdc"
+        },
+        "roadSurface": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 2,
+          "count": 234,
+          "length": 1872,
+          "sha": "6f23c6a0f029f7ad25f85435e7f990bd51e8dd3d0932fffa14cf645541c7d8d2"
+        }
+      },
+      "oldBounds": {
+        "radius": 3401.328446190538,
+        "center": [
+          -39.156005859375,
+          62.96868133544922,
+          71.2196044921875
+        ]
+      },
+      "tightBounds": {
+        "center": [
+          1066.8223266601562,
+          54.770111083984375,
+          -122.11142158508301
+        ],
+        "r": 97.81813583207365
+      },
+      "totalTriangles": 1864
+    },
+    "seat": {
+      "peer": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "1e06a9aebc733692d6987aa25a49b30c4a1e543463c5f54a6a77a68288503e08"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "cff57f9ea07d5561de82a6b1d3b5562dcd60ea0a39c99a87f222fdcdf3264543"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 5358,
+          "length": 64296,
+          "sha": "d9c52ec72a1e8fa6d3760b591a2aec19459be71c92031e61c6203b1e60d0fce3"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "normalized": true,
+          "itemSize": 2,
+          "count": 5358,
+          "length": 10716,
+          "sha": "f283e7ff325966527a16c7efd21610188dfbe90eb602211ea18f418f7c52695b"
+        }
+      },
+      "subject": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "0516948895741b261d28305f19bf8457777175b3aa8174884001725797f330d7"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "805183bd79848954ef333115cc4ac132364bef5e8d2a6be71e930bbcb55132f4"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 3,
+          "count": 234,
+          "length": 2808,
+          "sha": "6208c7dc1e2a7585debc83d16d59cb1a05282e4cc632046efdd7a7d473372bdc"
+        },
+        "roadSurface": {
+          "type": "Float32Array",
+          "normalized": false,
+          "itemSize": 2,
+          "count": 234,
+          "length": 1872,
+          "sha": "6f23c6a0f029f7ad25f85435e7f990bd51e8dd3d0932fffa14cf645541c7d8d2"
+        }
+      },
+      "oldBounds": {
+        "radius": 3401.328446190538,
+        "center": [
+          -39.156005859375,
+          62.96868133544922,
+          71.2196044921875
+        ]
+      },
+      "tightBounds": {
+        "center": [
+          1066.8223266601562,
+          54.37796974182129,
+          -122.11142158508301
+        ],
+        "r": 97.82336241749069
+      },
+      "totalTriangles": 1864
+    }
+  },
+  "original": {
+    "position": {
+      "type": "Float32Array",
+      "normalized": false,
+      "itemSize": 3,
+      "count": 5400,
+      "length": 64800,
+      "sha": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83"
+    },
+    "color": {
+      "type": "Float32Array",
+      "normalized": false,
+      "itemSize": 3,
+      "count": 5400,
+      "length": 64800,
+      "sha": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0"
+    },
+    "normal": {
+      "type": "Float32Array",
+      "normalized": false,
+      "itemSize": 3,
+      "count": 5400,
+      "length": 64800,
+      "sha": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7"
+    },
+    "roadSurface": {
+      "type": "Int8Array",
+      "normalized": true,
+      "itemSize": 2,
+      "count": 5400,
+      "length": 10800,
+      "sha": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e"
+    }
+  }
+}

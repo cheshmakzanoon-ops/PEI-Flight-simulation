@@ -1,0 +1,780 @@
+{
+  "scope": "Old-only CPU projection and closed plan/facet diagnostics. Geometry counts neither actual antialias roles nor visible native colors. No ray, material, art, grade, shoreline or route changes.",
+  "inputSHA": "a01252cf8e5b069a5b038e1a6f77084203bbe671ce2d355a192279b970c602ed",
+  "stockAffineGround": [
+    {
+      "oldAbsoluteVertex": 4584,
+      "area": 100.5378843593644,
+      "receiverFaces": [
+        4119,
+        4788
+      ],
+      "oldClearance": [
+        0.3401575881981742,
+        0.900957585564619
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.00031470182338466657
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4587,
+      "area": 100.53789769415744,
+      "receiverFaces": [
+        4119,
+        4788
+      ],
+      "oldClearance": [
+        0.17318771844651337,
+        0.7342119591092171
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.0004769061906557681
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4590,
+      "area": 100.53790434054099,
+      "receiverFaces": [
+        4113,
+        4116,
+        4119
+      ],
+      "oldClearance": [
+        0.17318771844651337,
+        0.7347555498949703
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.03154035106743436,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4593,
+      "area": 100.53787767095491,
+      "receiverFaces": [
+        4113,
+        4116,
+        4119
+      ],
+      "oldClearance": [
+        0.1371899080641512,
+        0.7347555498949703
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.03154035106744146,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4596,
+      "area": 100.53789096372202,
+      "receiverFaces": [
+        3441,
+        4110,
+        4113,
+        4116
+      ],
+      "oldClearance": [
+        0.1371899080641512,
+        0.7649393634348627
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.009009193305921315,
+        0.061118553626478445
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4599,
+      "area": 100.53789096372202,
+      "receiverFaces": [
+        3441,
+        4110,
+        4113,
+        4116
+      ],
+      "oldClearance": [
+        0.04620978836460665,
+        0.6845674252559917
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.06988099533712244
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4602,
+      "area": 100.53789096372202,
+      "receiverFaces": [
+        3441
+      ],
+      "oldClearance": [
+        0.04620978836460665,
+        0.6845674252559917
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4605,
+      "area": 100.53783762454987,
+      "receiverFaces": [
+        3441
+      ],
+      "oldClearance": [
+        0.03936951500299557,
+        0.6777270354535432
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4608,
+      "area": 100.53783762454987,
+      "receiverFaces": [
+        2769,
+        3438,
+        3441
+      ],
+      "oldClearance": [
+        0.03936951500299557,
+        0.9565958757508
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.02602170154267469,
+        0.049563225315850445
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4611,
+      "area": 100.53794430289418,
+      "receiverFaces": [
+        2769,
+        3438,
+        3441
+      ],
+      "oldClearance": [
+        0.03936951500299557,
+        0.9565958757508
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.026021701542688902,
+        0.04843598554624151
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4614,
+      "area": 100.53794430289418,
+      "receiverFaces": [
+        2766,
+        2769
+      ],
+      "oldClearance": [
+        0.26705149090989977,
+        0.9945619198938829
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.017883839209623886,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4617,
+      "area": 100.53783762454987,
+      "receiverFaces": [
+        2766,
+        2769
+      ],
+      "oldClearance": [
+        0.26705149090989977,
+        0.9945619198938829
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        -0.017883839209623886,
+        0.0
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4620,
+      "area": 100.53783762454987,
+      "receiverFaces": [
+        2097,
+        2766
+      ],
+      "oldClearance": [
+        0.29291120726757924,
+        1.009006422722024
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.06790035184707222
+      ]
+    },
+    {
+      "oldAbsoluteVertex": 4623,
+      "area": 100.53794430289418,
+      "receiverFaces": [
+        2097,
+        2766
+      ],
+      "oldClearance": [
+        0.19511028915778184,
+        0.9185078876987873
+      ],
+      "oldBelowGroundAreaM2": 0.0,
+      "idealInteriorResidualIfKeepingOldTriangle": [
+        0.0,
+        0.07526912880073411
+      ]
+    }
+  ],
+  "groundSummary": {
+    "stockPlanAreaM2": 1407.5304203630658,
+    "receiverFaces": 10,
+    "oldClearanceM": [
+      0.03936951500299557,
+      1.009006422722024
+    ],
+    "oldBelowGroundAreaM2": 0.0,
+    "oldTrianglePlaneMaxResidualYOnlyM": 0.07526912880073411
+  },
+  "stockTerminalReceiverSubArcs": [
+    [
+      {
+        "ebo": 4788,
+        "s": [
+          0.0,
+          1.0
+        ],
+        "oldClearance": [
+          0.3401575881981742,
+          0.900957585564619
+        ]
+      }
+    ],
+    [
+      {
+        "ebo": 2097,
+        "s": [
+          0.0,
+          1.0
+        ],
+        "oldClearance": [
+          0.19511028915778184,
+          0.9185078876987873
+        ]
+      }
+    ]
+  ],
+  "otherRoadProjectedPlanOverlaps": [],
+  "signedAEBPlanOverlaps": [],
+  "sourceLookup": {
+    "seamReserve": 199.48905318116886,
+    "span": [
+      -11461.208862304688,
+      27282.37127685547,
+      -11405.146484375,
+      27473.405879974365
+    ],
+    "fixedCoverCells": [
+      1806,
+      1981,
+      1808,
+      1986
+    ],
+    "rectCoverRange": [
+      254,
+      254
+    ],
+    "rectCoverClasses": [
+      10,
+      30
+    ],
+    "closestRunway": 17135.23650878493
+  },
+  "cuts": [
+    {
+      "distance": 638.4706553708181,
+      "time": 11.833333333333295,
+      "flightAgl": 49.058016080669574,
+      "screenForSameRoad": {
+        "alone": {
+          "centres": 3585,
+          "nominal4": 3066,
+          "largest8ConnectedNominal4": 3066,
+          "approxHudExcludedNominal4": 3066,
+          "boundaries": [
+            252,
+            391,
+            914,
+            436
+          ],
+          "perQuadFullSamples": [
+            311,
+            343,
+            384,
+            416,
+            463,
+            525,
+            590
+          ]
+        },
+        "withStockN112NoPolygonOffset": {
+          "centres": 3585,
+          "nominal4": 3066,
+          "largest8ConnectedNominal4": 3066,
+          "approxHudExcludedNominal4": 3066,
+          "boundaries": [
+            252,
+            391,
+            914,
+            436
+          ],
+          "perQuadFullSamples": [
+            311,
+            343,
+            384,
+            416,
+            463,
+            525,
+            590
+          ]
+        },
+        "withNearbyStockBuildingsAndRoadsAndAircraft": {
+          "centres": 2956,
+          "nominal4": 2520,
+          "largest8ConnectedNominal4": 1482,
+          "approxHudExcludedNominal4": 2520,
+          "boundaries": [
+            252,
+            391,
+            914,
+            436
+          ],
+          "perQuadFullSamples": [
+            311,
+            343,
+            384,
+            403,
+            20,
+            441,
+            590
+          ]
+        },
+        "seededTreatedFullyOpaque": {
+          "centres": 2336,
+          "nominal4": 1985,
+          "largest8ConnectedNominal4": 1482,
+          "approxHudExcludedNominal4": 1985,
+          "boundaries": [
+            358,
+            391,
+            914,
+            429
+          ],
+          "perQuadFullSamples": [
+            311,
+            343,
+            384,
+            403,
+            20,
+            441,
+            55
+          ]
+        },
+        "settledEFIandHedgesTreatedFullyOpaque": {
+          "centres": 2336,
+          "nominal4": 1985,
+          "largest8ConnectedNominal4": 1482,
+          "approxHudExcludedNominal4": 1985,
+          "boundaries": [
+            358,
+            391,
+            914,
+            429
+          ],
+          "perQuadFullSamples": [
+            311,
+            343,
+            384,
+            403,
+            20,
+            441,
+            55
+          ]
+        }
+      },
+      "trees": [
+        2442,
+        2944
+      ]
+    },
+    {
+      "distance": 645.6699809058172,
+      "time": 11.966666666666628,
+      "flightAgl": 48.414085730569006,
+      "screenForSameRoad": {
+        "alone": {
+          "centres": 4008,
+          "nominal4": 3479,
+          "largest8ConnectedNominal4": 3479,
+          "approxHudExcludedNominal4": 3479,
+          "boundaries": [
+            240,
+            395,
+            926,
+            443
+          ],
+          "perQuadFullSamples": [
+            348,
+            388,
+            434,
+            472,
+            526,
+            596,
+            680
+          ]
+        },
+        "withStockN112NoPolygonOffset": {
+          "centres": 4008,
+          "nominal4": 3479,
+          "largest8ConnectedNominal4": 3479,
+          "approxHudExcludedNominal4": 3479,
+          "boundaries": [
+            240,
+            395,
+            926,
+            443
+          ],
+          "perQuadFullSamples": [
+            348,
+            388,
+            434,
+            472,
+            526,
+            596,
+            680
+          ]
+        },
+        "withNearbyStockBuildingsAndRoadsAndAircraft": {
+          "centres": 3208,
+          "nominal4": 2762,
+          "largest8ConnectedNominal4": 1440,
+          "approxHudExcludedNominal4": 2762,
+          "boundaries": [
+            240,
+            395,
+            926,
+            443
+          ],
+          "perQuadFullSamples": [
+            348,
+            388,
+            434,
+            246,
+            47,
+            590,
+            680
+          ]
+        },
+        "seededTreatedFullyOpaque": {
+          "centres": 2514,
+          "nominal4": 2154,
+          "largest8ConnectedNominal4": 1440,
+          "approxHudExcludedNominal4": 2154,
+          "boundaries": [
+            349,
+            395,
+            926,
+            436
+          ],
+          "perQuadFullSamples": [
+            348,
+            388,
+            434,
+            246,
+            47,
+            590,
+            72
+          ]
+        },
+        "settledEFIandHedgesTreatedFullyOpaque": {
+          "centres": 2514,
+          "nominal4": 2154,
+          "largest8ConnectedNominal4": 1440,
+          "approxHudExcludedNominal4": 2154,
+          "boundaries": [
+            349,
+            395,
+            926,
+            436
+          ],
+          "perQuadFullSamples": [
+            348,
+            388,
+            434,
+            246,
+            47,
+            590,
+            72
+          ]
+        }
+      },
+      "trees": [
+        2442,
+        2944
+      ]
+    },
+    {
+      "distance": 718.2681410015351,
+      "time": 13.311111111111067,
+      "flightAgl": 43.32115935503166,
+      "screenForSameRoad": {
+        "alone": {
+          "centres": 17096,
+          "nominal4": 16259,
+          "largest8ConnectedNominal4": 16259,
+          "approxHudExcludedNominal4": 16259,
+          "boundaries": [
+            0,
+            457,
+            1079,
+            579
+          ],
+          "perQuadFullSamples": [
+            938,
+            1577,
+            1863,
+            2167,
+            2589,
+            3157,
+            3880
+          ]
+        },
+        "withStockN112NoPolygonOffset": {
+          "centres": 17096,
+          "nominal4": 16259,
+          "largest8ConnectedNominal4": 16259,
+          "approxHudExcludedNominal4": 16259,
+          "boundaries": [
+            0,
+            457,
+            1079,
+            579
+          ],
+          "perQuadFullSamples": [
+            938,
+            1577,
+            1863,
+            2167,
+            2589,
+            3157,
+            3880
+          ]
+        },
+        "withNearbyStockBuildingsAndRoadsAndAircraft": {
+          "centres": 17096,
+          "nominal4": 16259,
+          "largest8ConnectedNominal4": 16259,
+          "approxHudExcludedNominal4": 16259,
+          "boundaries": [
+            0,
+            457,
+            1079,
+            579
+          ],
+          "perQuadFullSamples": [
+            938,
+            1577,
+            1863,
+            2167,
+            2589,
+            3157,
+            3880
+          ]
+        },
+        "seededTreatedFullyOpaque": {
+          "centres": 16091,
+          "nominal4": 15274,
+          "largest8ConnectedNominal4": 15274,
+          "approxHudExcludedNominal4": 15274,
+          "boundaries": [
+            38,
+            457,
+            1079,
+            575
+          ],
+          "perQuadFullSamples": [
+            938,
+            1577,
+            1863,
+            2167,
+            2589,
+            3157,
+            2895
+          ]
+        },
+        "settledEFIandHedgesTreatedFullyOpaque": {
+          "centres": 16091,
+          "nominal4": 15274,
+          "largest8ConnectedNominal4": 15274,
+          "approxHudExcludedNominal4": 15274,
+          "boundaries": [
+            38,
+            457,
+            1079,
+            575
+          ],
+          "perQuadFullSamples": [
+            938,
+            1577,
+            1863,
+            2167,
+            2589,
+            3157,
+            2895
+          ]
+        }
+      },
+      "trees": [
+        2442,
+        2944
+      ]
+    },
+    {
+      "distance": 725.4684340091557,
+      "time": 13.4444444444444,
+      "flightAgl": 42.76579708218414,
+      "screenForSameRoad": {
+        "alone": {
+          "centres": 19723,
+          "nominal4": 18880,
+          "largest8ConnectedNominal4": 18880,
+          "approxHudExcludedNominal4": 17803,
+          "boundaries": [
+            0,
+            470,
+            1079,
+            600
+          ],
+          "perQuadFullSamples": [
+            705,
+            1872,
+            2235,
+            2629,
+            3179,
+            3926,
+            4234
+          ]
+        },
+        "withStockN112NoPolygonOffset": {
+          "centres": 19723,
+          "nominal4": 18880,
+          "largest8ConnectedNominal4": 18880,
+          "approxHudExcludedNominal4": 17803,
+          "boundaries": [
+            0,
+            470,
+            1079,
+            600
+          ],
+          "perQuadFullSamples": [
+            705,
+            1872,
+            2235,
+            2629,
+            3179,
+            3926,
+            4234
+          ]
+        },
+        "withNearbyStockBuildingsAndRoadsAndAircraft": {
+          "centres": 19723,
+          "nominal4": 18880,
+          "largest8ConnectedNominal4": 18880,
+          "approxHudExcludedNominal4": 17803,
+          "boundaries": [
+            0,
+            470,
+            1079,
+            600
+          ],
+          "perQuadFullSamples": [
+            705,
+            1872,
+            2235,
+            2629,
+            3179,
+            3926,
+            4234
+          ]
+        },
+        "seededTreatedFullyOpaque": {
+          "centres": 19520,
+          "nominal4": 18675,
+          "largest8ConnectedNominal4": 18675,
+          "approxHudExcludedNominal4": 17763,
+          "boundaries": [
+            0,
+            470,
+            1079,
+            600
+          ],
+          "perQuadFullSamples": [
+            705,
+            1872,
+            2235,
+            2629,
+            3179,
+            3926,
+            4029
+          ]
+        },
+        "settledEFIandHedgesTreatedFullyOpaque": {
+          "centres": 19520,
+          "nominal4": 18675,
+          "largest8ConnectedNominal4": 18675,
+          "approxHudExcludedNominal4": 17763,
+          "boundaries": [
+            0,
+            470,
+            1079,
+            600
+          ],
+          "perQuadFullSamples": [
+            705,
+            1872,
+            2235,
+            2629,
+            3179,
+            3926,
+            4029
+          ]
+        }
+      },
+      "trees": [
+        2442,
+        2944
+      ]
+    }
+  ]
+}
