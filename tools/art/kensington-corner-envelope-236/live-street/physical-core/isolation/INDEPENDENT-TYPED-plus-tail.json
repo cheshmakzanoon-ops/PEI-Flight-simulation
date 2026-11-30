@@ -1,0 +1,255 @@
+{
+  "scope": "True typed emitted mesh and parent faces; archived V9 paused camera F32 analysis only, no current native, no mounting.",
+  "v9RawSHA": "2584e032a95ec7a93a9b95ad5ca31889c666689f9b3eb66f99371a75da974742",
+  "fitSHA": "0a538cfaf6e685f8569557e2172ce8a5fae556ea2a140b6162ad6ef654d08e89",
+  "roadABIsha": "ae253a8f62708df5596fe59d6702ec414d89d70e393464a9f0de50645b8b6156",
+  "terrain": {
+    "neutral": {
+      "whole_stock_prefix_position_uv_bytes_exact": true,
+      "untouched_index_bytes_exact": true,
+      "n112_top": 98,
+      "caps": 0,
+      "outerExactDirectedTopology": 4,
+      "pairedInternal": 145,
+      "capMinDoubleArea": null,
+      "symmetricPlanDifferenceM2": 0.0,
+      "minAllTopYNormalUnnormalized": 0.0006155967712402344,
+      "maxYResidualM": 2.430123501540038e-06,
+      "maxUVResidual": 2.8492082471132107e-08,
+      "leastLandingBary": -2.0470866424204814e-07
+    },
+    "seated": {
+      "whole_stock_prefix_position_uv_bytes_exact": true,
+      "untouched_index_bytes_exact": true,
+      "n112_top": 98,
+      "caps": 24,
+      "outerExactDirectedTopology": 4,
+      "pairedInternal": 181,
+      "capMinDoubleArea": 0.0025734941009432077,
+      "symmetricPlanDifferenceM2": 0.0,
+      "minAllTopYNormalUnnormalized": 0.0006155967712402344
+    }
+  },
+  "roadEdgeClosure": {
+    "originalGuardEdges": 10,
+    "newGuardEdges": 431,
+    "exactTypedLiteralOldBoundaryCountInActiveRoad": 2,
+    "actualParentBoundarySharedWithUntouchedOtherFaces": 1,
+    "allActualNeighborEdgesExactlyRetained": true,
+    "exactSharedEdgeKeys": [
+      "((np.float32(-1291.57), np.float32(33.171997), np.float32(-962.2586)), (np.float32(-1284.9973), np.float32(33.171997), np.float32(-965.198)))"
+    ],
+    "postF32PlanSymmetricDifferenceM2": 0.004095044744342857,
+    "worstTupleOfLaneParentNegativeBarycenters": -1.121093941236495e-05
+  },
+  "roadRetainedOldIndexExact": 9234,
+  "roadFaces": {
+    "638": {
+      "triangles": 23,
+      "residualY_RGB_N_S": [
+        1.9308647623006436e-06,
+        3.191891195797325e-15,
+        2.842170943040401e-14,
+        1.4502826303441907e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.00046144831934746833,
+      "nonzeroOldFacing": 23
+    },
+    "639": {
+      "triangles": 56,
+      "residualY_RGB_N_S": [
+        1.922597860470887e-06,
+        4.773959005888173e-15,
+        4.263256414560601e-14,
+        1.6859937375102163e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0007859616102567912,
+      "nonzeroOldFacing": 56
+    },
+    "640": {
+      "triangles": 629,
+      "residualY_RGB_N_S": [
+        1.909920406717447e-06,
+        3.982925100842749e-15,
+        3.552713678800501e-14,
+        1.8563582642627807e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.001001370381414346,
+      "nonzeroOldFacing": 629
+    },
+    "641": {
+      "triangles": 237,
+      "residualY_RGB_N_S": [
+        1.9170133072066164e-06,
+        4.7878367936959876e-15,
+        4.2743586448068527e-14,
+        1.8220587428174895e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0010935031462724343,
+      "nonzeroOldFacing": 237
+    },
+    "642": {
+      "triangles": 25,
+      "residualY_RGB_N_S": [
+        2.0416389503452592e-06,
+        4.773959005888173e-15,
+        4.263256414560601e-14,
+        1.69110090055824e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0005377912820065944,
+      "nonzeroOldFacing": 25
+    },
+    "643": {
+      "triangles": 47,
+      "residualY_RGB_N_S": [
+        2.0416372095155566e-06,
+        4.773959005888173e-15,
+        4.263256414560601e-14,
+        1.6641080854640222e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0008306604363497172,
+      "nonzeroOldFacing": 47
+    },
+    "644": {
+      "triangles": 637,
+      "residualY_RGB_N_S": [
+        2.5492799622384155e-06,
+        6.369904603786836e-15,
+        5.684341886080802e-14,
+        2.0850372003167195e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0011639442649509224,
+      "nonzeroOldFacing": 637
+    },
+    "645": {
+      "triangles": 333,
+      "residualY_RGB_N_S": [
+        2.598693910726979e-06,
+        5.564992910933597e-15,
+        4.973799150320701e-14,
+        2.1843012625311076e-05
+      ],
+      "symmetricPlanDifferenceM2": 0.0010785828298561784,
+      "nonzeroOldFacing": 333
+    }
+  },
+  "roadGroundRails": [
+    {
+      "railZ": [
+        -14.999998442819537,
+        5.668301480464534
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.03432544315434776,
+        0.003394979926713074
+      ],
+      "F64ScreenPx": [
+        0.00020184405566652113,
+        2.401845396766008e-05
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.020554662530744026,
+        0.01508433077410215
+      ]
+    },
+    {
+      "railZ": [
+        5.668301480464534,
+        6.101704777506305
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.003394979926713074,
+        0.03337611589065928
+      ],
+      "F64ScreenPx": [
+        2.401845396766008e-05,
+        0.00015188298053710848
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.01508433077410215,
+        0.03522475945351129
+      ]
+    },
+    {
+      "railZ": [
+        -15.000005068284517,
+        3.6666768368513
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.059633295477795986,
+        0.06411626199546429
+      ],
+      "F64ScreenPx": [
+        0.0002962065140541114,
+        0.00041737503810154454
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.0222860437702568,
+        0.016049747637683923
+      ]
+    },
+    {
+      "railZ": [
+        6.101704777506305,
+        14.999996704153732
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.03337611589065928,
+        0.010402989591682621
+      ],
+      "F64ScreenPx": [
+        0.00015188298053710848,
+        7.100651433373007e-05
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.03522475945351129,
+        0.034149080187079246
+      ]
+    },
+    {
+      "railZ": [
+        3.6666768368513,
+        5.823975349969028
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.06411626199546429,
+        0.003394979926713074
+      ],
+      "F64ScreenPx": [
+        0.00041737503810154454,
+        2.344059358130577e-05
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.016049747637683923,
+        0.028279506705602343
+      ]
+    },
+    {
+      "railZ": [
+        5.823975349969028,
+        14.999996974359954
+      ],
+      "oppositeDirectedWorldPair": true,
+      "distMm": [
+        0.003394979926713074,
+        0.033107275019681914
+      ],
+      "F64ScreenPx": [
+        2.344059358130577e-05,
+        0.0002366205662879707
+      ],
+      "mixedF32ProjectionSpreadPx": [
+        0.028279506705602343,
+        0.023022725192295083
+      ]
+    }
+  ],
+  "maxRailWorldMismatchMm": 0.06411626199546429,
+  "maxF32CrossOwnerScreenSpreadPx": 0.03522475945351129,
+  "allSixOpposed": true
+}
