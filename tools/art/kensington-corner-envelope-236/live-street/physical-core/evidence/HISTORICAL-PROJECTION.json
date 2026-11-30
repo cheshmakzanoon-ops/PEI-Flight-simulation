@@ -1,0 +1,64 @@
+{
+  "scope": "Historical V9 paused numeric P/V projected closed square support, ignores depth and is not a fresh optical or material assertion.",
+  "v9ReceiptSHA": "2584e032a95ec7a93a9b95ad5ca31889c666689f9b3eb66f99371a75da974742",
+  "d": 245.26481981118621,
+  "cameraSHA": "3f5af52fae99c45eb529f30f110f3605f6dd8b42ef8b33dd18ccafb7f77a2d1a",
+  "seatTopChartTriangles": 60,
+  "topLiftMeters": [
+    0.0,
+    0.0370025634765625
+  ],
+  "topWidthPx": [
+    1.6223554527948119,
+    2.032592299626725,
+    5.0348801234863165,
+    5.9621239801515795,
+    6.236512903710172
+  ],
+  "lipHeightPx": [
+    0.18975769461582748,
+    0.1918235500297271,
+    0.20310490168133918,
+    0.21474171225974414,
+    0.21726989099947583
+  ],
+  "mask": {
+    "bothFacetWholeSupport": {
+      "count": 91715,
+      "bounds": [
+        158,
+        323,
+        688,
+        642
+      ]
+    },
+    "actualShoulderTop": {
+      "count": 1424,
+      "bounds": [
+        425,
+        365,
+        505,
+        481
+      ]
+    },
+    "actualCaps": {
+      "count": 317,
+      "bounds": [
+        425,
+        365,
+        505,
+        481
+      ]
+    },
+    "newRoadWhole": {
+      "count": 28105,
+      "bounds": [
+        352,
+        286,
+        517,
+        759
+      ]
+    }
+  },
+  "topAndRoadProjectionOverlap": 291
+}

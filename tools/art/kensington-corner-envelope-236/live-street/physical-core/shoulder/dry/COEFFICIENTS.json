@@ -1,0 +1,3381 @@
+{
+  "scope": "Old/neutral/seated actual uploaded-shape typed coefficients in one original native ground model basis; only CPU, no submission/optical/collision claim.",
+  "renderContract": {
+    "owner": "ground:10-12",
+    "model": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -33511.66958390932,
+      0,
+      6568.609494547921,
+      1
+    ],
+    "sourceP": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+    "sourceUV": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
+    "sourceE": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "count": 12769,
+    "removedFacets": [
+      12196,
+      12197
+    ],
+    "stockCommand": [
+      4,
+      75264,
+      5123,
+      0
+    ],
+    "material": {
+      "kind": "original stock regular N112 terrain ShaderMaterial source plus optional shoulder chart",
+      "oldVertex": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+      "oldFragment": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046",
+      "depthTest": true,
+      "depthWrite": true,
+      "depthFunc": 515,
+      "blend": false,
+      "alphaCoverage": false,
+      "cull": true,
+      "cullFace": 1029,
+      "frontFace": 2305,
+      "scissor": false,
+      "offset": false,
+      "uniformGainStarts": 0,
+      "neutral": "shader must execute literal original old chain"
+    },
+    "basis": "old ground model coordinates (not a separate world root)",
+    "geometricPhases": "stock original -> neutral F32 recut -> seated core -> exact original restore"
+  },
+  "authenticator": {
+    "originalIndexSHA": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "untouchedIndexSHA": "83475df4d4e338cf27725920b23c8add43954b3c282e3e245e3fcc51602f7646",
+    "neutralIndexSHA": "1bcd9c7f6784ba0c0623f6a6e600ef470026f462aeb0353665903d1d86c68af4",
+    "seatedIndexSHA": "5c3f728861e40386b29accf67b13b26d355368d4a392e4f7f3892d5fdef3cbd2",
+    "neutralPositionSHA": "7c62c6a4f3b25ccae0fc93a267dfd88cd39ae32c0fc7404ec070fea5b8243a3b",
+    "seatedPositionSHA": "21f9661817cb176c5a85e986235b474ab49fe91108b540a8d5b49b6cc3fd23ba",
+    "neutralUvSHA": "ac4239c86fec453ba7d415a67dc2c39e228f049d107d15d519ddf9bb454b4740",
+    "seatedUvSHA": "3788af91f53614974b021f22b5bd770bca403d2522a41b75ff5c94b086d9be50",
+    "exactOriginalIndexWords": 75264,
+    "retainedOriginalIndexWords": 75258,
+    "neutralIndexWords": 75552,
+    "seatedIndexWords": 75624,
+    "sourceModel": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -33511.66958390932,
+      0,
+      6568.609494547921,
+      1
+    ],
+    "topTriangles": 98,
+    "neutralTriangles": 98,
+    "capTriangles": 24,
+    "unalteredOuterEdges": 4,
+    "railSegments": 6,
+    "terminalCrossSegments": 8,
+    "area": 42.974001934629534,
+    "surfaceHeightM": 0.037,
+    "12196:receiver": 1393.7980291301137,
+    "12196:inner": 13.656052643625147,
+    "12196:outer": 16.038603156126378,
+    "12197:receiver": 1410.2133387949868,
+    "12197:inner": 6.111989291004406,
+    "12197:outer": 7.167356843873606
+  },
+  "old": [
+    {
+      "face": 12196,
+      "index": [
+        6152,
+        6265,
+        6153
+      ],
+      "coefficients": [
+        -0.021007606109120936,
+        0.026899234514060684,
+        29.182153044725816
+      ],
+      "pos": [
+        [
+          -326.412353515625,
+          33.22389602661133,
+          -104.66465759277344
+        ],
+        [
+          -326.412353515625,
+          34.631595611572266,
+          -52.33232879638672
+        ],
+        [
+          -272.01031494140625,
+          32.08103942871094,
+          -104.66465759277344
+        ]
+      ]
+    },
+    {
+      "face": 12197,
+      "index": [
+        6265,
+        6266,
+        6153
+      ],
+      "coefficients": [
+        -0.038877741290194466,
+        0.00832234703730102,
+        22.376948379181968
+      ],
+      "pos": [
+        [
+          -326.412353515625,
+          34.631595611572266,
+          -52.33232879638672
+        ],
+        [
+          -272.01031494140625,
+          32.51656723022461,
+          -52.33232879638672
+        ],
+        [
+          -272.01031494140625,
+          32.08103942871094,
+          -104.66465759277344
+        ]
+      ]
+    }
+  ],
+  "neutral": {
+    "rows": [
+      {
+        "firstVertex": 12769,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007549258194716,
+          0.026899234514060684,
+          29.182171601570445
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 5.685092622012555e-8
+      },
+      {
+        "firstVertex": 12772,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007692784437315,
+          0.026899082275422755,
+          29.1821135341408
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013420633848681973,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.7518337063710897e-7
+      },
+      {
+        "firstVertex": 12775,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100075917576401,
+          0.02689622904131331,
+          29.183918552009196
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          -7.514571862543562e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000074775238434532255
+      },
+      {
+        "firstVertex": 12778,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100797131107479,
+          0.026899358306463624,
+          29.182054094852692
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013916728462959327,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 3.8561253367227274e-7
+      },
+      {
+        "firstVertex": 12781,
+        "facet": 12196,
+        "coefficients": [
+          -0.021024959459732897,
+          0.026906656928739895,
+          29.17749126739315
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          4.470071957030086e-7,
+          0.000001456041545111475
+        ],
+        "nativeModeledSlopeDifference": 0.000018874083213014844
+      },
+      {
+        "firstVertex": 12784,
+        "facet": 12196,
+        "coefficients": [
+          -0.02108273702395162,
+          0.026933574222418565,
+          29.162147986933395
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 0.00008260671845194946
+      },
+      {
+        "firstVertex": 12787,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007524825158268,
+          0.02689929847653027,
+          29.182181849412082
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0343249055518039e-7
+      },
+      {
+        "firstVertex": 12790,
+        "facet": 12196,
+        "coefficients": [
+          -0.021006267491014148,
+          0.02689919762331915,
+          29.182553869595434
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 0.0000013391263430429844
+      },
+      {
+        "firstVertex": 12793,
+        "facet": 12196,
+        "coefficients": [
+          -0.0210076352370309,
+          0.026899311347251684,
+          29.182151578735798
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 8.21691814374242e-8
+      },
+      {
+        "firstVertex": 12796,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007832896121303,
+          0.026898552745927198,
+          29.182019999294173
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0.00000135085228691878
+        ],
+        "nativeModeledSlopeDifference": 7.18498525657964e-7
+      },
+      {
+        "firstVertex": 12799,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100759905963011,
+          0.026899314729941306,
+          29.182162443002838
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.0000010567321169219213
+        ],
+        "nativeModeledSlopeDifference": 8.05250447055787e-8
+      },
+      {
+        "firstVertex": 12802,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007430389182555,
+          0.026899104938116286,
+          29.182196839862613
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.000001456041545111475
+        ],
+        "nativeModeledSlopeDifference": 2.183287019869819e-7
+      },
+      {
+        "firstVertex": 12805,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100768368152955,
+          0.02689911742636248,
+          29.18211968928668
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 1.4045286628947593e-7
+      },
+      {
+        "firstVertex": 12808,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007472100570784,
+          0.026899158781302262,
+          29.182188860228834
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 1.5392771749165319e-7
+      },
+      {
+        "firstVertex": 12811,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007606109120936,
+          0.026899586190589943,
+          29.18218985282933
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 3.516765292588264e-7
+      },
+      {
+        "firstVertex": 12814,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007624194546253,
+          0.026899401179105213,
+          29.18216458535939
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 1.6764343016303133e-7
+      },
+      {
+        "firstVertex": 12817,
+        "facet": 12196,
+        "coefficients": [
+          -0.021002237705869037,
+          0.02687407977794179,
+          29.18127254602317
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -5.042764783524945e-7,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000025721207255613337
+      },
+      {
+        "firstVertex": 12820,
+        "facet": 12196,
+        "coefficients": [
+          -0.021010601669793915,
+          0.02690543666163342,
+          29.18182440236849
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000010864325403758812
+        ],
+        "nativeModeledSlopeDifference": 0.000006887671468608814
+      },
+      {
+        "firstVertex": 12823,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007027840788978,
+          0.02689643673484775,
+          29.18204897004967
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 0.0000028569149073893807
+      },
+      {
+        "firstVertex": 12826,
+        "facet": 12196,
+        "coefficients": [
+          -0.02101104445477812,
+          0.026906348507763828,
+          29.18177530994271
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          2.7580407646610183e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007901337055628587
+      },
+      {
+        "firstVertex": 12829,
+        "facet": 12196,
+        "coefficients": [
+          -0.0210076365984571,
+          0.026899235437645413,
+          29.18214318929652
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 3.050332159681891e-8
+      },
+      {
+        "firstVertex": 12832,
+        "facet": 12196,
+        "coefficients": [
+          -0.021004329394505587,
+          0.026898738919529114,
+          29.183101073220907
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 0.0000033139813834972933
+      },
+      {
+        "firstVertex": 12835,
+        "facet": 12196,
+        "coefficients": [
+          -0.020982316684472105,
+          0.02688764932044651,
+          29.188869738181758
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          6.60588696632658e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000027816752329249885
+      },
+      {
+        "firstVertex": 12838,
+        "facet": 12196,
+        "coefficients": [
+          -0.02096289846983875,
+          0.0268798698989174,
+          29.194122810248547
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013688872400052787,
+          0.0000012380901921460463
+        ],
+        "nativeModeledSlopeDifference": 0.0000487212615788398
+      },
+      {
+        "firstVertex": 12841,
+        "facet": 12196,
+        "coefficients": [
+          -0.021013208067475562,
+          0.026901778085592874,
+          29.180665563680154
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          0.0000012380901921460463
+        ],
+        "nativeModeledSlopeDifference": 0.000006152373001235382
+      },
+      {
+        "firstVertex": 12844,
+        "facet": 12196,
+        "coefficients": [
+          -0.021027274934421882,
+          0.026907640709806602,
+          29.176878223055038
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          0.0000012380901921460463
+        ],
+        "nativeModeledSlopeDifference": 0.00002138987647551606
+      },
+      {
+        "firstVertex": 12847,
+        "facet": 12196,
+        "coefficients": [
+          -0.02101639625857234,
+          0.02690287578196932,
+          29.179785560933745
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          0.0000012380901921460463
+        ],
+        "nativeModeledSlopeDifference": 0.000009514492070545667
+      },
+      {
+        "firstVertex": 12850,
+        "facet": 12196,
+        "coefficients": [
+          -0.021001149594582477,
+          0.026896430434354388,
+          29.183878617881774
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          0.0000010567321169219213
+        ],
+        "nativeModeledSlopeDifference": 0.000007039136522656064
+      },
+      {
+        "firstVertex": 12853,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100266265241708,
+          0.026897585557845896,
+          29.18351310715749
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 0.0000052112206613405145
+      },
+      {
+        "firstVertex": 12856,
+        "facet": 12196,
+        "coefficients": [
+          -0.021096795543419644,
+          0.026939811823839612,
+          29.158434544580192
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000018244158184188564,
+          1.3768182327567047e-7
+        ],
+        "nativeModeledSlopeDifference": 0.00009798608707065844
+      },
+      {
+        "firstVertex": 12859,
+        "facet": 12196,
+        "coefficients": [
+          -0.021009309188318285,
+          0.026901219347399627,
+          29.181793283295
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 0.000002615347421629078
+      },
+      {
+        "firstVertex": 12862,
+        "facet": 12196,
+        "coefficients": [
+          -0.02102466655643109,
+          0.026906534448151585,
+          29.177570200986715
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000010599948225831213
+        ],
+        "nativeModeledSlopeDifference": 0.00001855661338051793
+      },
+      {
+        "firstVertex": 12865,
+        "facet": 12196,
+        "coefficients": [
+          -0.021011768141796852,
+          0.02690080499294868,
+          29.181017259555617
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          4.470071957030086e-7,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.000004448473888091247
+      },
+      {
+        "firstVertex": 12868,
+        "facet": 12196,
+        "coefficients": [
+          -0.021012667425882457,
+          0.026901073239103,
+          29.1807648757487
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          2.7580407646610183e-7,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.000005384963987036844
+      },
+      {
+        "firstVertex": 12871,
+        "facet": 12196,
+        "coefficients": [
+          -0.020908287372707345,
+          0.026855537396861494,
+          29.208684776901414
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015986405585977082,
+          6.60588696632658e-7
+        ],
+        "nativeModeledSlopeDifference": 0.00010850644890656082
+      },
+      {
+        "firstVertex": 12874,
+        "facet": 12196,
+        "coefficients": [
+          -0.021005870705743522,
+          0.02689875637908453,
+          29.18263862416719
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015986405585977082,
+          1.3768182327567047e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000018000660926091922
+      },
+      {
+        "firstVertex": 12877,
+        "facet": 12196,
+        "coefficients": [
+          -0.021010632875676182,
+          0.02690033607692659,
+          29.181323698510596
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.000003220986887197849
+      },
+      {
+        "firstVertex": 12880,
+        "facet": 12196,
+        "coefficients": [
+          -0.021008385409917382,
+          0.02689988433775394,
+          29.1819748799009
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          2.7580407646610183e-7,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.0000010146824940129465
+      },
+      {
+        "firstVertex": 12883,
+        "facet": 12196,
+        "coefficients": [
+          -0.021008606000355572,
+          0.02689964275903815,
+          29.181881706929293
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015986405585977082,
+          -0.000001275463418437539
+        ],
+        "nativeModeledSlopeDifference": 0.0000010800215010491108
+      },
+      {
+        "firstVertex": 12886,
+        "facet": 12196,
+        "coefficients": [
+          -0.021008585667385685,
+          0.026899461343896668,
+          29.181873572093288
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.0000010054780795868265
+      },
+      {
+        "firstVertex": 12889,
+        "facet": 12196,
+        "coefficients": [
+          -0.021048536836982778,
+          0.02691561188436314,
+          29.171070411579585
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013688872400052787,
+          0.0000012380901921460463
+        ],
+        "nativeModeledSlopeDifference": 0.00004408562964644992
+      },
+      {
+        "firstVertex": 12892,
+        "facet": 12196,
+        "coefficients": [
+          -0.021004757541663418,
+          0.02689792106207696,
+          29.18288391754717
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013916728462959327,
+          -2.141931574328737e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000031367965623515456
+      },
+      {
+        "firstVertex": 12895,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100628176581739,
+          0.026898012853033487,
+          29.18243165296354
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          -5.042764783524945e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000018017604865851641
+      },
+      {
+        "firstVertex": 12898,
+        "facet": 12196,
+        "coefficients": [
+          -0.02098782010548778,
+          0.026890280085417453,
+          29.187244115601764
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          3.1223844842998005e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000021717912701224598
+      },
+      {
+        "firstVertex": 12901,
+        "facet": 12196,
+        "coefficients": [
+          -0.021033666338719843,
+          0.0269110425289472,
+          29.17544723016929
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015144756773111112,
+          -2.141931574328737e-7
+        ],
+        "nativeModeledSlopeDifference": 0.00002861057116360984
+      },
+      {
+        "firstVertex": 12904,
+        "facet": 12196,
+        "coefficients": [
+          -0.021013828898533513,
+          0.026902199449933238,
+          29.180563661551314
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          -2.141931574328737e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000006893036544342481
+      },
+      {
+        "firstVertex": 12907,
+        "facet": 12196,
+        "coefficients": [
+          -0.020997803084019436,
+          0.026894888643165523,
+          29.184683199992886
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          -2.141931574328737e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000010723147624557093
+      },
+      {
+        "firstVertex": 12910,
+        "facet": 12196,
+        "coefficients": [
+          -0.020993858853606332,
+          0.02689177814363598,
+          29.185570061841304
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000015639197360932996
+      },
+      {
+        "firstVertex": 12913,
+        "facet": 12196,
+        "coefficients": [
+          -0.02099086090405386,
+          0.026889543651582387,
+          29.186254230352823
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000019347214484563522
+      },
+      {
+        "firstVertex": 12916,
+        "facet": 12196,
+        "coefficients": [
+          -0.02099875134866995,
+          0.02689526709497473,
+          29.184429550777203
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          -7.514571862543562e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000009702947843204048
+      },
+      {
+        "firstVertex": 12919,
+        "facet": 12196,
+        "coefficients": [
+          -0.021009682059309174,
+          0.026900543971370004,
+          29.181649181879244
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015144756773111112,
+          -2.141931574328737e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000024544342788058026
+      },
+      {
+        "firstVertex": 12922,
+        "facet": 12196,
+        "coefficients": [
+          -0.021005509864464283,
+          0.026898040453534947,
+          29.182669812671207
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000015144756773111112,
+          3.1223844842998005e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000002412472217387645
+      },
+      {
+        "firstVertex": 12925,
+        "facet": 12196,
+        "coefficients": [
+          -0.020960241354895826,
+          0.026876904197877676,
+          29.194256414377122
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001998165338079616,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.00005236471105275223
+      },
+      {
+        "firstVertex": 12928,
+        "facet": 12196,
+        "coefficients": [
+          -0.021011492552771287,
+          0.02690083102203072,
+          29.181138350042833
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000004201580886492951
+      },
+      {
+        "firstVertex": 12931,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100760974390276,
+          0.026899295763077685,
+          29.18215572004016
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          -0.0000013420633848681973
+        ],
+        "nativeModeledSlopeDifference": 6.135677405500079e-8
+      },
+      {
+        "firstVertex": 12934,
+        "facet": 12196,
+        "coefficients": [
+          -0.021011125228126037,
+          0.0269006463294252,
+          29.181231053472715
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000003791757006395173
+      },
+      {
+        "firstVertex": 12937,
+        "facet": 12196,
+        "coefficients": [
+          -0.0210104675855544,
+          0.02690027234017082,
+          29.18139313559556
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          3.1223844842998005e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000003043867673562894
+      },
+      {
+        "firstVertex": 12940,
+        "facet": 12197,
+        "coefficients": [
+          -0.038877643105020246,
+          0.00832239621564658,
+          22.376983001653116
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 1.0981274110306376e-7
+      },
+      {
+        "firstVertex": 12943,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878013039412226,
+          0.008322535426853468,
+          22.376882377397227
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.306633648058687e-7
+      },
+      {
+        "firstVertex": 12946,
+        "facet": 12197,
+        "coefficients": [
+          -0.03551251311392997,
+          0.0068845201702176385,
+          23.248450149429633
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0036595227527686266
+      },
+      {
+        "firstVertex": 12949,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887768326724327,
+          0.00832234703730102,
+          22.3769641620232
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013028036534024068,
+          0
+        ],
+        "nativeModeledSlopeDifference": 5.80229511937258e-8
+      },
+      {
+        "firstVertex": 12952,
+        "facet": 12197,
+        "coefficients": [
+          -0.0388779831849062,
+          0.008322010111736807,
+          22.376851789660403
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -2.2928031739866128e-7,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 4.147672689417436e-7
+      },
+      {
+        "firstVertex": 12955,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887631752948029,
+          0.008322772923384058,
+          22.377402287235878
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.000001486093377599735
+      },
+      {
+        "firstVertex": 12958,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887977765057597,
+          0.008323877159217462,
+          22.376474542996494
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013028036534024068,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0000025471624766677082
+      },
+      {
+        "firstVertex": 12961,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878029463660195,
+          0.008321943364566362,
+          22.376833190668528
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 4.959794583018979e-7
+      },
+      {
+        "firstVertex": 12964,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878095084770976,
+          0.008322344498201632,
+          22.37684483167292
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.5380368764868995e-7
+      },
+      {
+        "firstVertex": 12967,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887650957498746,
+          0.008321330961813337,
+          22.377230244826844
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0000015967253200999368
+      },
+      {
+        "firstVertex": 12970,
+        "facet": 12197,
+        "coefficients": [
+          -0.038877741290194466,
+          0.008322450542032385,
+          22.376953795825607
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0350473136390426e-7
+      },
+      {
+        "firstVertex": 12973,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887780803925055,
+          0.008322423524485733,
+          22.3769342255027
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0151712127993793e-7
+      },
+      {
+        "firstVertex": 12976,
+        "facet": 12197,
+        "coefficients": [
+          -0.038872970150760015,
+          0.008315183296424262,
+          22.37787128307919
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 0.000008607145569369192
+      },
+      {
+        "firstVertex": 12979,
+        "facet": 12197,
+        "coefficients": [
+          -0.038883191093597246,
+          0.008327341322052137,
+          22.37572733899371
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -3.0872428169459454e-7,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007392106418618375
+      },
+      {
+        "firstVertex": 12982,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886789062897142,
+          0.008307525818381439,
+          22.37885223174197
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.800274027161322e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.00001779618096090912
+      },
+      {
+        "firstVertex": 12985,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886968485170324,
+          0.008314864403646838,
+          22.378748229908624
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000010995272055099786
+      },
+      {
+        "firstVertex": 12988,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887797591346511,
+          0.00832259622130007,
+          22.3768975996112
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.4225830086426067e-7
+      },
+      {
+        "firstVertex": 12991,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887641622475761,
+          0.008321380061528442,
+          22.377273108182536
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014518973046051542,
+          3.366938088333882e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000016403781749032838
+      },
+      {
+        "firstVertex": 12994,
+        "facet": 12197,
+        "coefficients": [
+          -0.038875824720744016,
+          0.008321556776642498,
+          22.377464679440493
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          3.366938088333882e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.0000020731016296376807
+      },
+      {
+        "firstVertex": 12997,
+        "facet": 12197,
+        "coefficients": [
+          -0.038863990212476274,
+          0.008315763607258168,
+          22.380579231940796
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014518973046051542,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.000015245776121303412
+      },
+      {
+        "firstVertex": 13000,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886152170288869,
+          0.008314366055045715,
+          22.381215823116662
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014518973046051542,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.0000180768108395611
+      },
+      {
+        "firstVertex": 13003,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888425898681662,
+          0.008325311401537623,
+          22.37521295115808
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -2.2928031739866128e-7,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 0.000007160155346476401
+      },
+      {
+        "firstVertex": 13006,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887984316309796,
+          0.008322902215682076,
+          22.376358923052724
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -2.735455382207874e-7,
+          0.0000012794658346138021
+        ],
+        "nativeModeledSlopeDifference": 0.000002173957850843975
+      },
+      {
+        "firstVertex": 13009,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887101536493845,
+          0.008319312310420782,
+          22.378736841154307
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          -4.800274027161322e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007378864261332424
+      },
+      {
+        "firstVertex": 13012,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888129838237363,
+          0.008323828168586655,
+          22.375991374191976
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.0000012794658346138021
+        ],
+        "nativeModeledSlopeDifference": 0.000003853135691399466
+      },
+      {
+        "firstVertex": 13015,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888020789967036,
+          0.008323210993836672,
+          22.376272669623095
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014518973046051542,
+          0.0000012794658346138021
+        ],
+        "nativeModeledSlopeDifference": 0.00000261353844472574
+      },
+      {
+        "firstVertex": 13018,
+        "facet": 12197,
+        "coefficients": [
+          -0.0388810482477209,
+          0.008323696384232767,
+          22.376056646299897
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.0000012794658346138021
+        ],
+        "nativeModeledSlopeDifference": 0.0000035716530100021024
+      },
+      {
+        "firstVertex": 13021,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887446081586936,
+          0.008321942574679162,
+          22.377881706588912
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          7.457604738192458e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000033053141772266097
+      },
+      {
+        "firstVertex": 13024,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887646798884088,
+          0.008322236491890659,
+          22.377312390074145
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000002025660663207418,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.00000127809100802367
+      },
+      {
+        "firstVertex": 13027,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886803241615245,
+          0.008318355259340555,
+          22.37947994535374
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.000010497453331613205
+      },
+      {
+        "firstVertex": 13030,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888116787608791,
+          0.008323718695569958,
+          22.37605141075879
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          7.457604738192458e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000036909263460418677
+      },
+      {
+        "firstVertex": 13033,
+        "facet": 12197,
+        "coefficients": [
+          -0.03957710310438663,
+          0.008624382926572109,
+          22.19576559484045
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000002025660663207418,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.0007617956586630875
+      },
+      {
+        "firstVertex": 13036,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886810557505058,
+          0.008318380584568172,
+          22.37946052197993
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.000010420160920835351
+      },
+      {
+        "firstVertex": 13039,
+        "facet": 12197,
+        "coefficients": [
+          -0.027465323604144873,
+          0.0033225599495519827,
+          25.32766393867678
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000002025660663207418,
+          -2.9660265710163003e-7
+        ],
+        "nativeModeledSlopeDifference": 0.012459580585384067
+      },
+      {
+        "firstVertex": 13042,
+        "facet": 12197,
+        "coefficients": [
+          -0.038881222541327455,
+          0.0083218215224912,
+          22.3758783225477
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          -2.9660265710163003e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000003520692441307332
+      },
+      {
+        "firstVertex": 13045,
+        "facet": 12197,
+        "coefficients": [
+          -0.03882372197956482,
+          0.008300316072826006,
+          22.39102208143922
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.00005833908909643612
+      },
+      {
+        "firstVertex": 13048,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888445226033686,
+          0.00832467740706256,
+          22.37516890774824
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007104065278250212
+      },
+      {
+        "firstVertex": 13051,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888222943248816,
+          0.008324291407022729,
+          22.375785848489258
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          -2.9660265710163003e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000004891216092460693
+      },
+      {
+        "firstVertex": 13054,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887901224356267,
+          0.008323137337148182,
+          22.37663720730926
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000014966283147682998
+      },
+      {
+        "firstVertex": 13057,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878663592418906,
+          0.008323168284872557,
+          22.376742342313104
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.0000012349449246672391
+      },
+      {
+        "firstVertex": 13060,
+        "facet": 12197,
+        "coefficients": [
+          -0.038900128735668955,
+          0.008331077603753961,
+          22.371079332618972
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000011979986567212109
+        ],
+        "nativeModeledSlopeDifference": 0.000024029575640498525
+      }
+    ],
+    "maxLift": 0.0000017724366117022328,
+    "maxSlopeDelta": 0.012459580585384067
+  },
+  "seated": {
+    "rows": [
+      {
+        "firstVertex": 12769,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007549258194716,
+          0.026899234514060684,
+          29.182171601570445
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 5.685092622012555e-8
+      },
+      {
+        "firstVertex": 12772,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007692784437315,
+          0.026899082275422755,
+          29.1821135341408
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013420633848681973,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.7518337063710897e-7
+      },
+      {
+        "firstVertex": 12775,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100075917576401,
+          0.02689622904131331,
+          29.183918552009196
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          -7.514571862543562e-7
+        ],
+        "nativeModeledSlopeDifference": 0.0000074775238434532255
+      },
+      {
+        "firstVertex": 12778,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100797131107479,
+          0.026899358306463624,
+          29.182054094852692
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013916728462959327,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 3.8561253367227274e-7
+      },
+      {
+        "firstVertex": 12781,
+        "facet": 12196,
+        "coefficients": [
+          -0.021024959459732897,
+          0.026906656928739895,
+          29.17749126739315
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          4.470071957030086e-7,
+          0.000001456041545111475
+        ],
+        "nativeModeledSlopeDifference": 0.000018874083213014844
+      },
+      {
+        "firstVertex": 12784,
+        "facet": 12196,
+        "coefficients": [
+          -0.02108273702395162,
+          0.026933574222418565,
+          29.162147986933395
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 0.00008260671845194946
+      },
+      {
+        "firstVertex": 12787,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007524825158268,
+          0.02689929847653027,
+          29.182181849412082
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0343249055518039e-7
+      },
+      {
+        "firstVertex": 12790,
+        "facet": 12196,
+        "coefficients": [
+          -0.021006267491014148,
+          0.02689919762331915,
+          29.182553869595434
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.0000012790302648113538
+        ],
+        "nativeModeledSlopeDifference": 0.0000013391263430429844
+      },
+      {
+        "firstVertex": 12793,
+        "facet": 12196,
+        "coefficients": [
+          -0.0210076352370309,
+          0.026899311347251684,
+          29.182151578735798
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014296772690158832
+        ],
+        "nativeModeledSlopeDifference": 8.21691814374242e-8
+      },
+      {
+        "firstVertex": 12796,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007832896121303,
+          0.026898552745927198,
+          29.182019999294173
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0.00000135085228691878
+        ],
+        "nativeModeledSlopeDifference": 7.18498525657964e-7
+      },
+      {
+        "firstVertex": 12799,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100759905963011,
+          0.026899314729941306,
+          29.182162443002838
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.0000010567321169219213
+        ],
+        "nativeModeledSlopeDifference": 8.05250447055787e-8
+      },
+      {
+        "firstVertex": 12802,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007430389182555,
+          0.026899104938116286,
+          29.182196839862613
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.000001456041545111475
+        ],
+        "nativeModeledSlopeDifference": 2.183287019869819e-7
+      },
+      {
+        "firstVertex": 12805,
+        "facet": 12196,
+        "coefficients": [
+          -0.02100768368152955,
+          0.02689911742636248,
+          29.18211968928668
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 1.4045286628947593e-7
+      },
+      {
+        "firstVertex": 12808,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007472100570784,
+          0.026899158781302262,
+          29.182188860228834
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 1.5392771749165319e-7
+      },
+      {
+        "firstVertex": 12811,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007606109120936,
+          0.026899586190589943,
+          29.18218985282933
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 3.516765292588264e-7
+      },
+      {
+        "firstVertex": 12814,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007624194546253,
+          0.026899401179105213,
+          29.18216458535939
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 1.6764343016303133e-7
+      },
+      {
+        "firstVertex": 12817,
+        "facet": 12196,
+        "coefficients": [
+          -0.021002237705869037,
+          0.02687407977794179,
+          29.18127254602317
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -5.042764783524945e-7,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000025721207255613337
+      },
+      {
+        "firstVertex": 12820,
+        "facet": 12196,
+        "coefficients": [
+          -0.021010601669793915,
+          0.02690543666163342,
+          29.18182440236849
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000010864325403758812
+        ],
+        "nativeModeledSlopeDifference": 0.000006887671468608814
+      },
+      {
+        "firstVertex": 12823,
+        "facet": 12196,
+        "coefficients": [
+          -0.021007027840788978,
+          0.02689643673484775,
+          29.18204897004967
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 0.0000028569149073893807
+      },
+      {
+        "firstVertex": 12826,
+        "facet": 12196,
+        "coefficients": [
+          -0.02101104445477812,
+          0.026906348507763828,
+          29.18177530994271
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          2.7580407646610183e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007901337055628587
+      },
+      {
+        "firstVertex": 12829,
+        "facet": 12196,
+        "coefficients": [
+          -0.0210076365984571,
+          0.026899235437645413,
+          29.18214318929652
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 3.050332159681891e-8
+      },
+      {
+        "firstVertex": 12832,
+        "facet": 12196,
+        "coefficients": [
+          0.016515978705696915,
+          0.010230578668151276,
+          39.212693811858834
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713943834167026,
+          0.037000027809561686
+        ],
+        "nativeModeledSlopeDifference": 0.041059268199326183
+      },
+      {
+        "firstVertex": 12835,
+        "facet": 12196,
+        "coefficients": [
+          -0.02102980419678456,
+          0.026909287093087687,
+          29.196962393651965
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714466741040383,
+          0.020716022209050777
+        ],
+        "nativeModeledSlopeDifference": 0.000024368205535411957
+      },
+      {
+        "firstVertex": 12838,
+        "facet": 12196,
+        "coefficients": [
+          -0.02103651678222244,
+          0.026911627471260465,
+          29.195116406302986
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714466741040383,
+          0.02071625196236937
+        ],
+        "nativeModeledSlopeDifference": 0.0000314549265988287
+      },
+      {
+        "firstVertex": 12841,
+        "facet": 12196,
+        "coefficients": [
+          0.09693647107783147,
+          -0.019414375879331643,
+          61.22385375733644
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714081956420216,
+          0.03699823218953213
+        ],
+        "nativeModeledSlopeDifference": 0.12671130908941286
+      },
+      {
+        "firstVertex": 12844,
+        "facet": 12196,
+        "coefficients": [
+          -0.020988002250091908,
+          0.026890699203361637,
+          29.20811204197349
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714466741040383,
+          0.020715796433790956
+        ],
+        "nativeModeledSlopeDifference": 0.000021381366129396025
+      },
+      {
+        "firstVertex": 12847,
+        "facet": 12196,
+        "coefficients": [
+          0.039879238268004255,
+          0.00023046842395777275,
+          45.47494785710194
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020715044242535896,
+          0.03699823218953213
+        ],
+        "nativeModeledSlopeDifference": 0.0664712787824402
+      },
+      {
+        "firstVertex": 12850,
+        "facet": 12196,
+        "coefficients": [
+          0.016973882859034634,
+          0.009913437626432776,
+          39.32586998890899
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020715796433790956,
+          0.0369998055114138
+        ],
+        "nativeModeledSlopeDifference": 0.041606619667378324
+      },
+      {
+        "firstVertex": 12853,
+        "facet": 12196,
+        "coefficients": [
+          0.016969993218419025,
+          0.009916407119829425,
+          39.324930364972545
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020715796433790956,
+          0.037000027809561686
+        ],
+        "nativeModeledSlopeDifference": 0.04160185665310402
+      },
+      {
+        "firstVertex": 12856,
+        "facet": 12196,
+        "coefficients": [
+          -0.020933917787696786,
+          0.026865596273792522,
+          29.222454623843415
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713943834167026,
+          0.020716022209050777
+        ],
+        "nativeModeledSlopeDifference": 0.00008100308588348623
+      },
+      {
+        "firstVertex": 12859,
+        "facet": 12196,
+        "coefficients": [
+          0.01966485110198262,
+          0.008978760359714049,
+          40.06398702182012
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.020713943834167026
+        ],
+        "nativeModeledSlopeDifference": 0.04444538411922723
+      },
+      {
+        "firstVertex": 12862,
+        "facet": 12196,
+        "coefficients": [
+          -0.02102466655643109,
+          0.026906534448151585,
+          29.177570200986715
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000010599948225831213
+        ],
+        "nativeModeledSlopeDifference": 0.00001855661338051793
+      },
+      {
+        "firstVertex": 12865,
+        "facet": 12196,
+        "coefficients": [
+          -0.021011768141796852,
+          0.02690080499294868,
+          29.181017259555617
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          4.470071957030086e-7,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.000004448473888091247
+      },
+      {
+        "firstVertex": 12868,
+        "facet": 12196,
+        "coefficients": [
+          0.10999799098945258,
+          -0.01653490393831667,
+          65.54175358755276
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000010864325403758812,
+          0.020714081956420216
+        ],
+        "nativeModeledSlopeDifference": 0.13801808162068496
+      },
+      {
+        "firstVertex": 12871,
+        "facet": 12196,
+        "coefficients": [
+          -0.021084992360022387,
+          0.026933226233388247,
+          29.182190466622583
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714466741040383,
+          0.02071625196236937
+        ],
+        "nativeModeledSlopeDifference": 0.00008452259349680529
+      },
+      {
+        "firstVertex": 12874,
+        "facet": 12196,
+        "coefficients": [
+          0.021344820272785295,
+          0.00777540662792669,
+          40.477002523052676
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.020716022209050777
+        ],
+        "nativeModeledSlopeDifference": 0.04646986995304874
+      },
+      {
+        "firstVertex": 12877,
+        "facet": 12196,
+        "coefficients": [
+          -0.021010632875676182,
+          0.02690033607692659,
+          29.181323698510596
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.0000015473762289275328
+        ],
+        "nativeModeledSlopeDifference": 0.000003220986887197849
+      },
+      {
+        "firstVertex": 12880,
+        "facet": 12196,
+        "coefficients": [
+          0.04037598204155583,
+          0.0027956406083630447,
+          45.86809505893816
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000015473762289275328,
+          0.020715044242535896
+        ],
+        "nativeModeledSlopeDifference": 0.06594640349118888
+      },
+      {
+        "firstVertex": 12883,
+        "facet": 12196,
+        "coefficients": [
+          0.02569979748782101,
+          0.006364163946835934,
+          41.68212218737796
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.02071625196236937
+        ],
+        "nativeModeledSlopeDifference": 0.05102225665303844
+      },
+      {
+        "firstVertex": 12886,
+        "facet": 12196,
+        "coefficients": [
+          0.0395393576956524,
+          0.00102848075080998,
+          45.444857019463214
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.020715044242535896
+        ],
+        "nativeModeledSlopeDifference": 0.06584246901700515
+      },
+      {
+        "firstVertex": 12889,
+        "facet": 12196,
+        "coefficients": [
+          0.08542612835129632,
+          -0.017521568066875992,
+          57.85305817721826
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.000001275463418437539,
+          0.02071625196236937
+        ],
+        "nativeModeledSlopeDifference": 0.11533146809576804
+      },
+      {
+        "firstVertex": 12892,
+        "facet": 12196,
+        "coefficients": [
+          -0.06077831178722337,
+          0.0446854563634381,
+          18.95003372777716
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713591959186317,
+          0.037001171803716204
+        ],
+        "nativeModeledSlopeDifference": 0.043566715710614684
+      },
+      {
+        "firstVertex": 12895,
+        "facet": 12196,
+        "coefficients": [
+          -0.13818151948902602,
+          0.08570496112539377,
+          -0.39891182721522256
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020715622684271295,
+          0.03699803088643705
+        ],
+        "nativeModeledSlopeDifference": 0.13110240066088932
+      },
+      {
+        "firstVertex": 12898,
+        "facet": 12196,
+        "coefficients": [
+          -0.021033180840221162,
+          0.02691122048560471,
+          29.19632542838554
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071411839079218,
+          0.02071692734419628
+        ],
+        "nativeModeledSlopeDifference": 0.00002824412124147319
+      },
+      {
+        "firstVertex": 12901,
+        "facet": 12196,
+        "coefficients": [
+          -0.020984785033102377,
+          0.02688847015656424,
+          29.208703681677147
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713591959186317,
+          0.02071692734419628
+        ],
+        "nativeModeledSlopeDifference": 0.000025232378067794588
+      },
+      {
+        "firstVertex": 12904,
+        "facet": 12196,
+        "coefficients": [
+          -0.08386334288485305,
+          0.05557321197973918,
+          13.04538433675436
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713591959186317,
+          0.03699803088643705
+        ],
+        "nativeModeledSlopeDifference": 0.06908719584208323
+      },
+      {
+        "firstVertex": 12907,
+        "facet": 12196,
+        "coefficients": [
+          -0.020948321471711752,
+          0.02687204587464064,
+          29.218094250254314
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713591959186317,
+          0.02071692734419628
+        ],
+        "nativeModeledSlopeDifference": 0.00006522185482069409
+      },
+      {
+        "firstVertex": 12910,
+        "facet": 12196,
+        "coefficients": [
+          -0.14803000569734445,
+          0.09064763869334312,
+          -2.8869416887798582
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000017724366117022328,
+          0.020717116573131023
+        ],
+        "nativeModeledSlopeDifference": 0.14212159945819453
+      },
+      {
+        "firstVertex": 12913,
+        "facet": 12196,
+        "coefficients": [
+          -0.02099086090405386,
+          0.026889543651582387,
+          29.186254230352823
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000014862004960036757,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000019347214484563522
+      },
+      {
+        "firstVertex": 12916,
+        "facet": 12196,
+        "coefficients": [
+          -0.02099875134866995,
+          0.02689526709497473,
+          29.184429550777203
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          -7.514571862543562e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000009702947843204048
+      },
+      {
+        "firstVertex": 12919,
+        "facet": 12196,
+        "coefficients": [
+          -0.06411830690840248,
+          0.045769160927441245,
+          18.055063617268562
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013420633848681973,
+          0.020716106373932064
+        ],
+        "nativeModeledSlopeDifference": 0.04705960737460069
+      },
+      {
+        "firstVertex": 12922,
+        "facet": 12196,
+        "coefficients": [
+          -0.021050600067931104,
+          0.02691886217363059,
+          29.191821080730637
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071411839079218,
+          0.02071692734419628
+        ],
+        "nativeModeledSlopeDifference": 0.0000472623054279264
+      },
+      {
+        "firstVertex": 12925,
+        "facet": 12196,
+        "coefficients": [
+          -0.19835995814359317,
+          0.11291595166779018,
+          -15.891588876359227
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000017724366117022328,
+          0.020715622684271295
+        ],
+        "nativeModeledSlopeDifference": 0.19711096469264228
+      },
+      {
+        "firstVertex": 12928,
+        "facet": 12196,
+        "coefficients": [
+          -0.021011492552771287,
+          0.02690083102203072,
+          29.181138350042833
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.0000017724366117022328
+        ],
+        "nativeModeledSlopeDifference": 0.000004201580886492951
+      },
+      {
+        "firstVertex": 12931,
+        "facet": 12196,
+        "coefficients": [
+          -0.06910845461388973,
+          0.048774853847830694,
+          16.83531674204067
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.020716106373932064
+        ],
+        "nativeModeledSlopeDifference": 0.05284159675969994
+      },
+      {
+        "firstVertex": 12934,
+        "facet": 12196,
+        "coefficients": [
+          -0.111187656867769,
+          0.07224184191935443,
+          6.422960172376921
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.02071411839079218
+        ],
+        "nativeModeledSlopeDifference": 0.10093757279201308
+      },
+      {
+        "firstVertex": 12937,
+        "facet": 12196,
+        "coefficients": [
+          -0.07114702957679159,
+          0.04947147243419223,
+          16.291344841087735
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017430635352866375,
+          0.020716106373932064
+        ],
+        "nativeModeledSlopeDifference": 0.05498606833001818
+      },
+      {
+        "firstVertex": 12940,
+        "facet": 12197,
+        "coefficients": [
+          -0.038877643105020246,
+          0.00832239621564658,
+          22.376983001653116
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 1.0981274110306376e-7
+      },
+      {
+        "firstVertex": 12943,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878013039412226,
+          0.008322535426853468,
+          22.376882377397227
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.306633648058687e-7
+      },
+      {
+        "firstVertex": 12946,
+        "facet": 12197,
+        "coefficients": [
+          -0.03551251311392997,
+          0.0068845201702176385,
+          23.248450149429633
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0036595227527686266
+      },
+      {
+        "firstVertex": 12949,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887768326724327,
+          0.00832234703730102,
+          22.3769641620232
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013028036534024068,
+          0
+        ],
+        "nativeModeledSlopeDifference": 5.80229511937258e-8
+      },
+      {
+        "firstVertex": 12952,
+        "facet": 12197,
+        "coefficients": [
+          -0.0388779831849062,
+          0.008322010111736807,
+          22.376851789660403
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -2.2928031739866128e-7,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 4.147672689417436e-7
+      },
+      {
+        "firstVertex": 12955,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887631752948029,
+          0.008322772923384058,
+          22.377402287235878
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.000001486093377599735
+      },
+      {
+        "firstVertex": 12958,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887977765057597,
+          0.008323877159217462,
+          22.376474542996494
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000013028036534024068,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0000025471624766677082
+      },
+      {
+        "firstVertex": 12961,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878029463660195,
+          0.008321943364566362,
+          22.376833190668528
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 4.959794583018979e-7
+      },
+      {
+        "firstVertex": 12964,
+        "facet": 12197,
+        "coefficients": [
+          -0.038878095084770976,
+          0.008322344498201632,
+          22.37684483167292
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.5380368764868995e-7
+      },
+      {
+        "firstVertex": 12967,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887650957498746,
+          0.008321330961813337,
+          22.377230244826844
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.0000015967253200999368
+      },
+      {
+        "firstVertex": 12970,
+        "facet": 12197,
+        "coefficients": [
+          -0.038877741290194466,
+          0.008322450542032385,
+          22.376953795825607
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0350473136390426e-7
+      },
+      {
+        "firstVertex": 12973,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887780803925055,
+          0.008322423524485733,
+          22.3769342255027
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          0
+        ],
+        "nativeModeledSlopeDifference": 1.0151712127993793e-7
+      },
+      {
+        "firstVertex": 12976,
+        "facet": 12197,
+        "coefficients": [
+          -0.038872970150760015,
+          0.008315183296424262,
+          22.37787128307919
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0
+        ],
+        "nativeModeledSlopeDifference": 0.000008607145569369192
+      },
+      {
+        "firstVertex": 12979,
+        "facet": 12197,
+        "coefficients": [
+          -0.038883191093597246,
+          0.008327341322052137,
+          22.37572733899371
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -3.0872428169459454e-7,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000007392106418618375
+      },
+      {
+        "firstVertex": 12982,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886789062897142,
+          0.008307525818381439,
+          22.37885223174197
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.800274027161322e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 0.00001779618096090912
+      },
+      {
+        "firstVertex": 12985,
+        "facet": 12197,
+        "coefficients": [
+          -0.03886968485170324,
+          0.008314864403646838,
+          22.378748229908624
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          7.973056597165851e-7
+        ],
+        "nativeModeledSlopeDifference": 0.000010995272055099786
+      },
+      {
+        "firstVertex": 12988,
+        "facet": 12197,
+        "coefficients": [
+          -0.03887797591346511,
+          0.00832259622130007,
+          22.3768975996112
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.0000016938730311721883
+        ],
+        "nativeModeledSlopeDifference": 3.4225830086426067e-7
+      },
+      {
+        "firstVertex": 12991,
+        "facet": 12197,
+        "coefficients": [
+          -0.038849058041632724,
+          0.008309228289905032,
+          22.40528510347849
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071353260680553,
+          0.02071616895230477
+        ],
+        "nativeModeledSlopeDifference": 0.000031540930254106906
+      },
+      {
+        "firstVertex": 12994,
+        "facet": 12197,
+        "coefficients": [
+          -0.0014305190223277717,
+          -0.008424567475715811,
+          32.37849578594302
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714142846152583,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": 0.04102137980718476
+      },
+      {
+        "firstVertex": 12997,
+        "facet": 12197,
+        "coefficients": [
+          0.06308454628098456,
+          -0.04318277622175655,
+          49.13794710242481
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071616895230477,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": 0.11423259521116783
+      },
+      {
+        "firstVertex": 13000,
+        "facet": 12197,
+        "coefficients": [
+          0.026437654957134446,
+          -0.02243505690696053,
+          39.687269755660004
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714142846152583,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": 0.07219500595149267
+      },
+      {
+        "firstVertex": 13003,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888425898681662,
+          0.008325311401537623,
+          22.37521295115808
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -2.2928031739866128e-7,
+          0.0000014153819662965361
+        ],
+        "nativeModeledSlopeDifference": 0.000007160155346476401
+      },
+      {
+        "firstVertex": 13006,
+        "facet": 12197,
+        "coefficients": [
+          0.0016973264491815642,
+          -0.009700388877952017,
+          33.22161679308273
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000012794658346138021,
+          0.020714142846152583
+        ],
+        "nativeModeledSlopeDifference": 0.04439769286715139
+      },
+      {
+        "firstVertex": 13009,
+        "facet": 12197,
+        "coefficients": [
+          0.07162843420934085,
+          -0.047498657232969664,
+          51.37863589668905
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.02071714082220666
+        ],
+        "nativeModeledSlopeDifference": 0.12380468222678685
+      },
+      {
+        "firstVertex": 13012,
+        "facet": 12197,
+        "coefficients": [
+          -0.03888129838237363,
+          0.008323828168586655,
+          22.375991374191976
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.0000012794658346138021
+        ],
+        "nativeModeledSlopeDifference": 0.000003853135691399466
+      },
+      {
+        "firstVertex": 13015,
+        "facet": 12197,
+        "coefficients": [
+          0.006012767181882783,
+          -0.013353748388747175,
+          34.242138429042114
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.0000012794658346138021,
+          0.02071616895230477
+        ],
+        "nativeModeledSlopeDifference": 0.049849883287734854
+      },
+      {
+        "firstVertex": 13018,
+        "facet": 12197,
+        "coefficients": [
+          0.04492743083359797,
+          -0.03583110642114822,
+          44.24570178323419
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.02071616895230477
+        ],
+        "nativeModeledSlopeDifference": 0.09472504593298395
+      },
+      {
+        "firstVertex": 13021,
+        "facet": 12197,
+        "coefficients": [
+          -0.07864947690693389,
+          0.026107958253121656,
+          12.144474828118597
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071350954968665,
+          0.03700121610879137
+        ],
+        "nativeModeledSlopeDifference": 0.04356740662798446
+      },
+      {
+        "firstVertex": 13024,
+        "facet": 12197,
+        "coefficients": [
+          -0.03895216206329397,
+          0.008354360327018485,
+          22.378373633214785
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713420134782723,
+          0.020715595188946168
+        ],
+        "nativeModeledSlopeDifference": 0.00008101420978607746
+      },
+      {
+        "firstVertex": 13027,
+        "facet": 12197,
+        "coefficients": [
+          -0.15259085235294859,
+          0.05339582534607683,
+          -7.364632365204437
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020714603458003467,
+          0.03699814760521747
+        ],
+        "nativeModeledSlopeDifference": 0.12232044013337239
+      },
+      {
+        "firstVertex": 13030,
+        "facet": 12197,
+        "coefficients": [
+          -0.07864546477316998,
+          0.026106895785458845,
+          12.145569702990544
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071350954968665,
+          0.036999494539770694
+        ],
+        "nativeModeledSlopeDifference": 0.04356331031032886
+      },
+      {
+        "firstVertex": 13033,
+        "facet": 12197,
+        "coefficients": [
+          -0.03810322398942606,
+          0.007988258762033795,
+          22.598348315103994
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071350954968665,
+          0.020715595188946168
+        ],
+        "nativeModeledSlopeDifference": 0.00084349986654451
+      },
+      {
+        "firstVertex": 13036,
+        "facet": 12197,
+        "coefficients": [
+          -0.10570944430010813,
+          0.03716700888895759,
+          5.082180486174776
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.02071350954968665,
+          0.03699814760521747
+        ],
+        "nativeModeledSlopeDifference": 0.07279073460641619
+      },
+      {
+        "firstVertex": 13039,
+        "facet": 12197,
+        "coefficients": [
+          -0.052778695617819976,
+          0.014412315002198405,
+          18.803523179204973
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          0.020713420134782723,
+          0.020715595188946168
+        ],
+        "nativeModeledSlopeDifference": 0.015176437033513722
+      },
+      {
+        "firstVertex": 13042,
+        "facet": 12197,
+        "coefficients": [
+          -0.0823143466667472,
+          0.02685309867308808,
+          11.125718199777426
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.02071350954968665
+        ],
+        "nativeModeledSlopeDifference": 0.047224225169139565
+      },
+      {
+        "firstVertex": 13045,
+        "facet": 12197,
+        "coefficients": [
+          -0.03882372197956482,
+          0.008300316072826006,
+          22.39102208143922
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.0000014949812623399339
+        ],
+        "nativeModeledSlopeDifference": 0.00005833908909643612
+      },
+      {
+        "firstVertex": 13048,
+        "facet": 12197,
+        "coefficients": [
+          -0.1649793133604362,
+          0.05109914363397332,
+          -11.127252844141742
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -4.627144036817299e-7,
+          0.020714603458003467
+        ],
+        "nativeModeledSlopeDifference": 0.13315953141123413
+      },
+      {
+        "firstVertex": 13051,
+        "facet": 12197,
+        "coefficients": [
+          -0.08256187793395486,
+          0.027460288081241926,
+          11.102984639524603
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.02071350954968665
+        ],
+        "nativeModeledSlopeDifference": 0.04769239542853858
+      },
+      {
+        "firstVertex": 13054,
+        "facet": 12197,
+        "coefficients": [
+          -0.09346281884572097,
+          0.030852808713412287,
+          8.175562176507928
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.020714603458003467
+        ],
+        "nativeModeledSlopeDifference": 0.05905211592383088
+      },
+      {
+        "firstVertex": 13057,
+        "facet": 12197,
+        "coefficients": [
+          -0.08803041125815535,
+          0.029182695925138308,
+          9.636116174160481
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.02071500415100047
+        ],
+        "nativeModeledSlopeDifference": 0.05339605903717593
+      },
+      {
+        "firstVertex": 13060,
+        "facet": 12197,
+        "coefficients": [
+          -0.13738451522601275,
+          0.047368334932549994,
+          -3.3846573636447257
+        ],
+        "vertical": false,
+        "originalLiftMinMaxM": [
+          -0.0000024301234873291833,
+          0.02071500415100047
+        ],
+        "nativeModeledSlopeDifference": 0.10596307697475728
+      },
+      {
+        "firstVertex": 13063,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          0.03699823218953213
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13066,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          0.020714081956420216
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13069,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          0.0000010567321169219213,
+          0.0369998055114138
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13072,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -5.165897647430029e-7,
+          0.03699823218953213
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13075,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          0.0000012790302648113538,
+          0.037000027809561686
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13078,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          0.0000010567321169219213,
+          0.0369998055114138
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13081,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          2.7580407646610183e-7,
+          0.020714081956420216
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13084,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.037001171803716204
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13087,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -0.0000013916728462959327,
+          0.037001171803716204
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13090,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -5.042764783524945e-7,
+          0.03699803088643705
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13093,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -7.178928598250423e-7,
+          0.03699803088643705
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13096,
+        "facet": 12196,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -5.042764783524945e-7,
+          0.020717116573131023
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13099,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          0.0000016938730311721883,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13102,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          0.0000011506507604508442,
+          0.036999899430057326
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13105,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -4.800274027161322e-7,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13108,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -4.800274027161322e-7,
+          0.03700044265232805
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13111,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -0.0000017150860003312118,
+          0.02071714082220666
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13114,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.03700121610879137
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13117,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -0.0000013473677711317578,
+          0.036999494539770694
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13120,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.03699814760521747
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13123,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.020714603458003467
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13126,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          7.457604738192458e-7,
+          0.036999494539770694
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13129,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -6.01174079406519e-7,
+          0.03699814760521747
+        ],
+        "nativeModeledSlopeDifference": null
+      },
+      {
+        "firstVertex": 13132,
+        "facet": 12197,
+        "coefficients": null,
+        "vertical": true,
+        "originalLiftMinMaxM": [
+          -3.0872428169459454e-7,
+          0.020714603458003467
+        ],
+        "nativeModeledSlopeDifference": null
+      }
+    ],
+    "maxLift": 0.03700121610879137,
+    "maxSlopeDelta": 0.19711096469264228
+  }
+}

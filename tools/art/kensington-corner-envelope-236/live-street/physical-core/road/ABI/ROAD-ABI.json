@@ -1,0 +1,77 @@
+{
+  "scope": "Exact original tile lanes; standalone typed geometry fit, no game or physical raster claim.",
+  "roadMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -32500,
+    0,
+    7500,
+    1
+  ],
+  "sourceSHA256": {
+    "position": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423",
+    "color": "ec4ea0a32c92f24b63956eb3391e043b5d6be8e71e6963e81f2ef2fa673f5f42",
+    "normal": "979a9eeaa2e729b6f4459df5cbf80503d9aa4825a8836dcf3d960aa8ca584009",
+    "roadSurface": "a38a02d9d4e31ec6f891d596e0e3ea0c9a0d3860b79b5f9a23de315457009f72"
+  },
+  "roadFaceIDs": [
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645
+  ],
+  "originalDrawVertices": 9258,
+  "retainedDrawVertices": 9234,
+  "retainedStockABI": "Float32 P/N/C, normalized Int8 roadSurface unchanged",
+  "replacementTriangles": 1987,
+  "replacementVertices": 5961,
+  "insideTriangles": 1980,
+  "fullStockTailTriangles": 7,
+  "nearCoreZ": [
+    -15.0,
+    15.0
+  ],
+  "oldUnmodifiedZ": [
+    -39.0,
+    35.0
+  ],
+  "nativeMaterialEntries": "Exact original barycentric color and normal plus normalized roadSurface values encoded Float32, inherited stock program not yet bound",
+  "triangleAttribution": {
+    "638": 23,
+    "639": 56,
+    "640": 629,
+    "641": 237,
+    "642": 25,
+    "643": 47,
+    "644": 637,
+    "645": 333
+  },
+  "matchedAlignedRimEdges": [
+    2,
+    3
+  ],
+  "oldEndVertexCopies": 9,
+  "maxLoweringF32M": 0.4664955139160156,
+  "hashes": {
+    "road-retained-u16.bin": "eb6e6a665af8fb6843996955b54c27266f2c0bf3231e863c007b941d1106df20",
+    "recut-neutral-position.bin": "18a8b96dd89560b94bbba014ca3b401b711720c332c51199a5ef60783bdea4e2",
+    "physical-position.bin": "283f62d73f4dbf076b1cb33a8d8db4d3cbec8bf1743942ebb1544678b58d902c",
+    "recut-color.bin": "6602c31aecb34fbaf2de46a66168332f94dd21f1fc412154af8f34f5d767fb56",
+    "recut-normal.bin": "b8fc5b36069609cce0179b6dd5a27e8fafdb32418188383a96c842dfd73b6f3a",
+    "recut-snorm-f32.bin": "98cd1fbdf28aaa673d723a5f63975585369ee65c1758b64474c676f601777695"
+  }
+}

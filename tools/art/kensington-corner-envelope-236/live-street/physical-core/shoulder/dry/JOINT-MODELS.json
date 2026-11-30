@@ -1,0 +1,171 @@
+{
+  "scope": "Closed original detached shared rail compared to explicit proposed road/ground anchors, with one hypothetical sequential F32 math order. Actual WebGL clip arithmetic and seam pixels are not yet qualified.",
+  "nativeV9Pose": "3f5af52fae99c45eb529f30f110f3605f6dd8b42ef8b33dd18ccafb7f77a2d1a",
+  "proposalRoadPositions": "283f62d73f4dbf076b1cb33a8d8db4d3cbec8bf1743942ebb1544678b58d902c",
+  "matches": [
+    {
+      "sign": -1,
+      "stationM": -15.0,
+      "closestRoadVertex": 2888,
+      "roadNativeLocal32": [
+        -1320.88916015625,
+        33.12128448486328,
+        -1027.818115234375
+      ],
+      "candidateGroundNativeLocal32": [
+        -309.21954345703125,
+        33.12128448486328,
+        -96.42761993408203
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 3.432544315434776e-05,
+      "simulatedF32WorldDeltaM": 0.00390625,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.01411605774004494,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.0031148958951234818
+    },
+    {
+      "sign": -1,
+      "stationM": 5.668302787967493,
+      "closestRoadVertex": 226,
+      "roadNativeLocal32": [
+        -1312.4493408203125,
+        33.45162582397461,
+        -1008.9462280273438
+      ],
+      "candidateGroundNativeLocal32": [
+        -300.7797546386719,
+        33.45162582397461,
+        -77.55572509765625
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 3.394979926713074e-06,
+      "simulatedF32WorldDeltaM": 0.0,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.010099970756154857,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.001496606389991939
+    },
+    {
+      "sign": -1,
+      "stationM": 6.101708691905083,
+      "closestRoadVertex": 227,
+      "roadNativeLocal32": [
+        -1312.2723388671875,
+        33.458553314208984,
+        -1008.5504760742188
+      ],
+      "candidateGroundNativeLocal32": [
+        -300.602783203125,
+        33.458553314208984,
+        -77.15998840332031
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 3.337611589065928e-05,
+      "simulatedF32WorldDeltaM": 0.003936649300158024,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.03466585430125379,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.002704596146941185
+    },
+    {
+      "sign": -1,
+      "stationM": 15.0,
+      "closestRoadVertex": 1931,
+      "roadNativeLocal32": [
+        -1308.6387939453125,
+        33.38490676879883,
+        -1000.4255981445312
+      ],
+      "candidateGroundNativeLocal32": [
+        -296.9692077636719,
+        33.38490676879883,
+        -69.03510284423828
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 1.040298959168262e-05,
+      "simulatedF32WorldDeltaM": 0.00390625,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.033536541200281524,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.0034488998353481293
+    },
+    {
+      "sign": 1,
+      "stationM": -15.0,
+      "closestRoadVertex": 3029,
+      "roadNativeLocal32": [
+        -1314.3800048828125,
+        32.90165328979492,
+        -1030.899658203125
+      ],
+      "candidateGroundNativeLocal32": [
+        -302.7104797363281,
+        32.90165328979492,
+        -99.50916290283203
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 5.963329547779599e-05,
+      "simulatedF32WorldDeltaM": 0.00048828125,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.022174717320688334,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.0005910195759497583
+    },
+    {
+      "sign": 1,
+      "stationM": 3.6666756964808638,
+      "closestRoadVertex": 2963,
+      "roadNativeLocal32": [
+        -1306.7576904296875,
+        33.20000457763672,
+        -1013.8554077148438
+      ],
+      "candidateGroundNativeLocal32": [
+        -295.0880432128906,
+        33.20000457763672,
+        -82.46491241455078
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 6.411626199546429e-05,
+      "simulatedF32WorldDeltaM": 0.0,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.007083396330443524,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.0018018459668383002
+    },
+    {
+      "sign": 1,
+      "stationM": 5.823976657471985,
+      "closestRoadVertex": 2810,
+      "roadNativeLocal32": [
+        -1305.876708984375,
+        33.18214797973633,
+        -1011.8856201171875
+      ],
+      "candidateGroundNativeLocal32": [
+        -294.2071228027344,
+        33.18214797973633,
+        -80.4951171875
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 3.394979926713074e-06,
+      "simulatedF32WorldDeltaM": 0.0,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.028402297148320745,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 9.1552734375e-05
+    },
+    {
+      "sign": 1,
+      "stationM": 15.0,
+      "closestRoadVertex": 2807,
+      "roadNativeLocal32": [
+        -1302.1297607421875,
+        33.106204986572266,
+        -1003.5071411132812
+      ],
+      "candidateGroundNativeLocal32": [
+        -290.46014404296875,
+        33.106201171875,
+        -72.11663818359375
+      ],
+      "cpuSeparateModelPhysicalDeltaM": 3.3107275019681914e-05,
+      "simulatedF32WorldDeltaM": 3.814697265625e-06,
+      "oneSequentialFloat32ProjectionDeltaPx": 0.022660253787802235,
+      "roadWorldWordMatchPossibleByMillimetricTopOnlySnap": true,
+      "proposedSnapNotAppliedMaxLocalDeltaM": 0.0007958101923577487
+    }
+  ],
+  "maxCpuPhysicalDeltaM": 6.411626199546429e-05,
+  "maxSeparateNativeModelFloat32WorldDeltaM": 0.003936649300158024,
+  "maxOneF32ProjectionDifferencePx": 0.03466585430125379,
+  "allCanSnapButNoGeometryChanged": true
+}
