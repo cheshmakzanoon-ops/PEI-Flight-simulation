@@ -1,0 +1,120 @@
+{
+  "originalGroup": [
+    -33743.46574839676,
+    0,
+    6660.827719074809
+  ],
+  "set": [
+    {
+      "name": "Broadway modeled dry contact 1",
+      "vertices": 462,
+      "capVertices": 150,
+      "stationRange": [
+        0.3582898681007222,
+        91.77949137526831
+      ],
+      "laneNames": [
+        "color",
+        "contactRole",
+        "normal",
+        "position",
+        "uv"
+      ],
+      "laneDigests": {
+        "position": "b40523f9d4f9507e6bfa9447911c107da10240c7ee7334b3f5f055254f6b4b2a",
+        "uv": "be7f935b3d070133208a47ceef64ea774d92f53de3b99d84f000431b67d073ad",
+        "normal": "c21b2f58fe6eda118b747644744248dfb9f4dc676efd30ec9c7846d5a71031b2",
+        "contactRole": "7a166e8313a4b19f5d2ea0bab683347f370e3f53bf5d80cc80b08d49ee9240be",
+        "color": "963f07d50b22521c68e575d1d6397fc806d325172bb64b87bc5828087ae832fb"
+      },
+      "initialLaneVersions": {
+        "position": 0,
+        "uv": 0,
+        "color": 0,
+        "contactRole": 0,
+        "normal": 1
+      },
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "cpuProofOnly": true
+    },
+    {
+      "name": "Broadway modeled dry contact 2",
+      "vertices": 612,
+      "capVertices": 216,
+      "stationRange": [
+        99.05351279919208,
+        283.50969051011975
+      ],
+      "laneNames": [
+        "color",
+        "contactRole",
+        "normal",
+        "position",
+        "uv"
+      ],
+      "laneDigests": {
+        "position": "4ed375e2c740362b009fa4868e6d7f042fe71427d19f25d8f5796b0135b63651",
+        "uv": "cae9741febc269863a28b66e39aa1b0f3daaed635a3202de33795aa1f84f71dc",
+        "normal": "806251d725247e3e7906b2322072b9b60a7a52e6cd84b765b7be416ebc58cf73",
+        "contactRole": "bd65ab4abb5fbe039230d641f13edd6b37080923bba5c91a8c9724fd3e55ff36",
+        "color": "5a3d24c27079d653b0f1f0b913f2335a9e0977dfd78a7a85291a60a507dd4f67"
+      },
+      "initialLaneVersions": {
+        "position": 0,
+        "uv": 0,
+        "color": 0,
+        "contactRole": 0,
+        "normal": 1
+      },
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "cpuProofOnly": true
+    },
+    {
+      "name": "Broadway modeled dry contact 3",
+      "vertices": 426,
+      "capVertices": 138,
+      "stationRange": [
+        290.7476912246163,
+        359.61283740334727
+      ],
+      "laneNames": [
+        "color",
+        "contactRole",
+        "normal",
+        "position",
+        "uv"
+      ],
+      "laneDigests": {
+        "position": "bff22901ca081aa99a72629e53221e9797ebe397249531640b6a7746501de4c6",
+        "uv": "d8a37c5f2fe82b803a9ac208dadc5861445400d8c59e0844390ab018d0227817",
+        "normal": "2f0d02a525993438fa3108f778a59aaa19f5f52ad49a158017336e40e4514b9c",
+        "contactRole": "21d7d1608729aabc67d06c1324cf8d6bb256a7a8a379c42d47b858556060a3bd",
+        "color": "6c5d9bf14a8773ef1d7aadb958d839d398b6d595cc04115dc8dd9e0e6d5b1753"
+      },
+      "initialLaneVersions": {
+        "position": 0,
+        "uv": 0,
+        "color": 0,
+        "contactRole": 0,
+        "normal": 1
+      },
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "cpuProofOnly": true
+    }
+  ],
+  "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+  "source": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+  "grade": "c81e74d9f28fce76389e3c25e022394d5ba662d61bfd77fbe5c8cbda10884019"
+}

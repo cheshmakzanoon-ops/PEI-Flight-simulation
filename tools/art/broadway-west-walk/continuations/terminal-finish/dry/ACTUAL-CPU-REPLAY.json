@@ -1,0 +1,69 @@
+{
+  "state": "detached CPU-only model; no ramp or crossing asserted",
+  "planHash": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+  "reports": [
+    {
+      "run": 1,
+      "capAreaM2": 122.94358298563748,
+      "vertices": 462,
+      "capTriangles": 50,
+      "maxFacetErrorM": 2.4120524244608532e-8,
+      "maxAdditionalSlope": 0.07464836658850128,
+      "minCapLiftM": 0.01799921035181029,
+      "maxCapLiftM": 0.08200189318215934,
+      "stationRangeM": [
+        0.3582898681007222,
+        91.77949137526831
+      ],
+      "digests": {
+        "position": "b40523f9d4f9507e6bfa9447911c107da10240c7ee7334b3f5f055254f6b4b2a",
+        "uv": "be7f935b3d070133208a47ceef64ea774d92f53de3b99d84f000431b67d073ad",
+        "normal": "c21b2f58fe6eda118b747644744248dfb9f4dc676efd30ec9c7846d5a71031b2",
+        "contactRole": "7a166e8313a4b19f5d2ea0bab683347f370e3f53bf5d80cc80b08d49ee9240be",
+        "color": "963f07d50b22521c68e575d1d6397fc806d325172bb64b87bc5828087ae832fb"
+      }
+    },
+    {
+      "run": 2,
+      "capAreaM2": 248.4957098275704,
+      "vertices": 612,
+      "capTriangles": 72,
+      "maxFacetErrorM": 3.224403144486132e-8,
+      "maxAdditionalSlope": 0.060289947847141076,
+      "minCapLiftM": 0.01799832270664581,
+      "maxCapLiftM": 0.08200152112284798,
+      "stationRangeM": [
+        99.05351279919208,
+        283.50969051011975
+      ],
+      "digests": {
+        "position": "4ed375e2c740362b009fa4868e6d7f042fe71427d19f25d8f5796b0135b63651",
+        "uv": "cae9741febc269863a28b66e39aa1b0f3daaed635a3202de33795aa1f84f71dc",
+        "normal": "806251d725247e3e7906b2322072b9b60a7a52e6cd84b765b7be416ebc58cf73",
+        "contactRole": "bd65ab4abb5fbe039230d641f13edd6b37080923bba5c91a8c9724fd3e55ff36",
+        "color": "5a3d24c27079d653b0f1f0b913f2335a9e0977dfd78a7a85291a60a507dd4f67"
+      }
+    },
+    {
+      "run": 3,
+      "capAreaM2": 91.74480793662951,
+      "vertices": 426,
+      "capTriangles": 46,
+      "maxFacetErrorM": 9.764605124473746e-9,
+      "maxAdditionalSlope": 0.06684607001933696,
+      "minCapLiftM": 0.017998928078057475,
+      "maxCapLiftM": 0.0820009408007607,
+      "stationRangeM": [
+        290.7476912246163,
+        359.61283740334727
+      ],
+      "digests": {
+        "position": "bff22901ca081aa99a72629e53221e9797ebe397249531640b6a7746501de4c6",
+        "uv": "d8a37c5f2fe82b803a9ac208dadc5861445400d8c59e0844390ab018d0227817",
+        "normal": "2f0d02a525993438fa3108f778a59aaa19f5f52ad49a158017336e40e4514b9c",
+        "contactRole": "21d7d1608729aabc67d06c1324cf8d6bb256a7a8a379c42d47b858556060a3bd",
+        "color": "6c5d9bf14a8773ef1d7aadb958d839d398b6d595cc04115dc8dd9e0e6d5b1753"
+      }
+    }
+  ]
+}

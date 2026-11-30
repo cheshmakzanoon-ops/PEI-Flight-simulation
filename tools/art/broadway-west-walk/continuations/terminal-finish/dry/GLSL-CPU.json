@@ -1,0 +1,55 @@
+{
+  "scope": "CPU GLSL grammar and SPIR-V only. Both inputs use the same offline FrontSide/vertex-color r187 template reconstructed from historical expanded stages, plus mirrored ES310 compatibility transforms. No terminal native program here.",
+  "libSHA256": "31400b359d2f4b4a43168978412a72913474725befb87966068cfac1922ac6c9",
+  "sources": {
+    "historicalV": "156c6c6bf9a026cbcac972ae1ba87a902a131ad3f66ae37c0a4e2fabe2849902",
+    "historicalF": "e8e3ce360a603f167316063d7e8ae74a0ab54269e01afed8c47ba7db321a4a45",
+    "neutralAbiV": "de4c22e66f72955dc3312156f19cce646736bf383d7f15a0fa57bd76736fd712",
+    "neutralAbiF": "f570984a5d1399750790c402d0ff401a07d82b3ca8c3c2af2acea1933810ccec",
+    "expandedTerminalV": "2f2f43dcf45f80b97662b29878ba6b7a6a48c9f3483278c889c8b9c3a2c36071",
+    "expandedTerminalF": "026f91c1d428772444c3049995bb0e3f68d0c60ec1a74eae36e44a69d6b6eeb6",
+    "r187HookedV": "24b32a443b7a94d9c632c7d38f626c43c08d6b3bd320c9c49bfdb883dfecf841",
+    "r187HookedF": "db6e98df467291c25658c5c858c482854bac642bd3c8dbc252f829696b15cb23"
+  },
+  "checks": [
+    {
+      "stage": "vertex",
+      "arm": "old",
+      "compatibilitySHA256": "7ddbe178619e10ae419499473e6bbaaebbc834587d833a3cad8cc9abacac44df",
+      "status": 0,
+      "diagnostics": []
+    },
+    {
+      "stage": "vertex",
+      "arm": "detached",
+      "compatibilitySHA256": "1992c0e9ff3f86d0074f762a92d281ced62f64335965a661935e116a2ad7ffb8",
+      "status": 0,
+      "diagnostics": []
+    },
+    {
+      "stage": "fragment",
+      "arm": "old",
+      "compatibilitySHA256": "fc1e1109a98316959b8e831d3c219c117ae9064d3f27231eb5e2c9d00d769782",
+      "status": 0,
+      "diagnostics": []
+    },
+    {
+      "stage": "fragment",
+      "arm": "detached",
+      "compatibilitySHA256": "407b25bbef785e4bf962b499fee139298ebcf16fada8a30698337faa6015d354",
+      "status": 0,
+      "diagnostics": []
+    },
+    {
+      "stage": "fragment",
+      "arm": "reserved-canary",
+      "compatibilitySHA256": "e94206f846035c6b1e82ab123a9e82848ccd13612a7be60901c419aff441ade8",
+      "status": 2,
+      "diagnostics": [
+        "broadway-terminal-authored.glsl:326: error: 'patch' : Reserved word.",
+        "broadway-terminal-authored.glsl:326: error: '' :  syntax error, unexpected PATCH, expecting RIGHT_PAREN"
+      ]
+    }
+  ],
+  "renderer": false
+}

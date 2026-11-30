@@ -1,0 +1,184 @@
+{
+  "registeredTrueOldGround": {
+    "position": "bad335ec0dbf24b60b78439d60bf3ee278ffbc46946012942436699009e0c98b",
+    "uv": "ad45a06b38450170b20b3d76b1b5e60ed3c162a579f0b3361fe6013e3b66185a",
+    "index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa"
+  },
+  "cleanup": [
+    {
+      "geometry": 1,
+      "materials": 1,
+      "calls": 3
+    },
+    {
+      "geometry": 1,
+      "materials": 1,
+      "calls": 3
+    }
+  ],
+  "actualRoadHash": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423",
+  "allNearOldRoadTriangles": 3086,
+  "exactVerifiedLocalSurveyCardLayouts": 89,
+  "geometryEvidenceOnly": true,
+  "cases": [
+    {
+      "run": 1,
+      "convention": "CPU world real input",
+      "capTriangles": 50,
+      "actualProjectedCapAreaM2": 122.94358298563748,
+      "analyticAreaErrorM2": 0.00016095096124502106,
+      "oldCapUnionOutsideM2": 2.0102414229880572e-05,
+      "maxStationOverM": 3.397368703417225e-06,
+      "maxLateralOverM": 2.855695420578286e-06,
+      "oldReceiverTriangleCount": 5,
+      "largestContinuousReceiverCoverageErrorM2": 9.592326932761353e-14,
+      "effectiveExactCapGapM": [
+        0.017999099613363323,
+        0.08200210850313217
+      ],
+      "skirtFootMinMaxM": [
+        -0.02500194497302033,
+        -0.024997884114355884
+      ],
+      "coincidentSkirtTopMinimumM": 0.017999099613362546,
+      "closestOriginalRoadM": 0.731155734812029,
+      "exactSkirtTopology": {
+        "capBoundary": 52,
+        "skirtQuads": 52,
+        "sameOrientedJoins": 52,
+        "unmatchedExactTop": 0,
+        "capAndSkirtMaxIncidence": 2,
+        "totalBottomOpenEdges": 52
+      }
+    },
+    {
+      "run": 2,
+      "convention": "CPU world real input",
+      "capTriangles": 72,
+      "actualProjectedCapAreaM2": 248.4957098275704,
+      "analyticAreaErrorM2": -4.2582181947636855e-05,
+      "oldCapUnionOutsideM2": 2.639959341826925e-07,
+      "maxStationOverM": 1.935194518409844e-06,
+      "maxLateralOverM": 1.5673519488945686e-06,
+      "oldReceiverTriangleCount": 12,
+      "largestContinuousReceiverCoverageErrorM2": 1.1723955140041653e-13,
+      "effectiveExactCapGapM": [
+        0.017998727400178494,
+        0.08200177551955028
+      ],
+      "skirtFootMinMaxM": [
+        -0.025001734107753748,
+        -0.024997734810575878
+      ],
+      "coincidentSkirtTopMinimumM": 0.01799872740017605,
+      "closestOriginalRoadM": 0.7213818933548884,
+      "exactSkirtTopology": {
+        "capBoundary": 66,
+        "skirtQuads": 66,
+        "sameOrientedJoins": 66,
+        "unmatchedExactTop": 0,
+        "capAndSkirtMaxIncidence": 2,
+        "totalBottomOpenEdges": 66
+      }
+    },
+    {
+      "run": 3,
+      "convention": "CPU world real input",
+      "capTriangles": 46,
+      "actualProjectedCapAreaM2": 91.74480793662951,
+      "analyticAreaErrorM2": -3.9404657314889846e-05,
+      "oldCapUnionOutsideM2": 3.9699893552347376e-05,
+      "maxStationOverM": 3.5285017929709284e-06,
+      "maxLateralOverM": 3.1174034536007866e-06,
+      "oldReceiverTriangleCount": 3,
+      "largestContinuousReceiverCoverageErrorM2": 1.0302869668521453e-13,
+      "effectiveExactCapGapM": [
+        0.017999183191514057,
+        0.08200095211865288
+      ],
+      "skirtFootMinMaxM": [
+        -0.025001919199347356,
+        -0.02499793318864363
+      ],
+      "coincidentSkirtTopMinimumM": 0.01799918319151317,
+      "closestOriginalRoadM": 0.7449439424463262,
+      "exactSkirtTopology": {
+        "capBoundary": 48,
+        "skirtQuads": 48,
+        "sameOrientedJoins": 48,
+        "unmatchedExactTop": 0,
+        "capAndSkirtMaxIncidence": 2,
+        "totalBottomOpenEdges": 48
+      }
+    },
+    {
+      "run": 1,
+      "convention": "F32 world",
+      "capTriangles": 50,
+      "actualProjectedCapAreaM2": 122.94244003295898,
+      "analyticAreaErrorM2": -0.0009820017172472717,
+      "oldCapUnionOutsideM2": 0.003059076678064654,
+      "maxStationOverM": 0.000657700197994493,
+      "maxLateralOverM": 0.002321944995453906,
+      "oldReceiverTriangleCount": 5,
+      "largestContinuousReceiverCoverageErrorM2": 2.5579538487363607e-13,
+      "effectiveExactCapGapM": [
+        0.0179799709736973,
+        0.08203583858414354
+      ],
+      "skirtFootMinMaxM": [
+        -0.02504090363501632,
+        -0.024960113930475814
+      ],
+      "coincidentSkirtTopMinimumM": 0.0179799709736983,
+      "closestOriginalRoadM": 0.7309996961390153,
+      "exactSkirtTopology": {}
+    },
+    {
+      "run": 2,
+      "convention": "F32 world",
+      "capTriangles": 72,
+      "actualProjectedCapAreaM2": 248.61608219146729,
+      "analyticAreaErrorM2": 0.12032978171492914,
+      "oldCapUnionOutsideM2": 0.003573385355346407,
+      "maxStationOverM": 0.0009012404710517785,
+      "maxLateralOverM": 0.0020342493177027965,
+      "oldReceiverTriangleCount": 12,
+      "largestContinuousReceiverCoverageErrorM2": 5.1514348342607263e-14,
+      "effectiveExactCapGapM": [
+        0.01799008163421778,
+        0.08206838080465828
+      ],
+      "skirtFootMinMaxM": [
+        -0.02506058700713254,
+        -0.024870957826728102
+      ],
+      "coincidentSkirtTopMinimumM": 0.017990081634216892,
+      "closestOriginalRoadM": 0.7206780628013361,
+      "exactSkirtTopology": {}
+    },
+    {
+      "run": 3,
+      "convention": "F32 world",
+      "capTriangles": 46,
+      "actualProjectedCapAreaM2": 91.73133563995361,
+      "analyticAreaErrorM2": -0.013511701333214887,
+      "oldCapUnionOutsideM2": 0.03951234554846867,
+      "maxStationOverM": 0.0005410496613080795,
+      "maxLateralOverM": 0.0021282441898191617,
+      "oldReceiverTriangleCount": 3,
+      "largestContinuousReceiverCoverageErrorM2": 3.375077994860476e-14,
+      "effectiveExactCapGapM": [
+        0.017969000894325626,
+        0.08210394344838279
+      ],
+      "skirtFootMinMaxM": [
+        -0.02503209082983915,
+        -0.02487477662766935
+      ],
+      "coincidentSkirtTopMinimumM": 0.017969000894325404,
+      "closestOriginalRoadM": 0.7442870825063559,
+      "exactSkirtTopology": {}
+    }
+  ]
+}

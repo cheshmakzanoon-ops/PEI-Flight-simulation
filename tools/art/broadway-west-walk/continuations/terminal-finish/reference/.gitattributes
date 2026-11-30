@@ -1,0 +1,3 @@
+# Preserve the exact captured shader bytes, including driver whitespace.
+old-shape.vert -text -diff
+old-shape.frag -text -diff
