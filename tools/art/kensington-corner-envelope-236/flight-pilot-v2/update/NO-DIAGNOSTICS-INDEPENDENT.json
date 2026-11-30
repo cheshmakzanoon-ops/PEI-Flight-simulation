@@ -1,0 +1,106 @@
+{
+  "scope": "actual same compiled V2 app bits without diagnostics at 1200\u00d7760, NOT the delivered ZIP/launcher or device-validation",
+  "previous": [
+    {
+      "sha": "bc0c1b85274dc1f247163fa95e1e03d56864e00b958988aa57f9ab37012ea593",
+      "default": "pass",
+      "ordinary": "technical timeout after reported click, not fully observed",
+      "preview": "unattempted"
+    },
+    {
+      "sha": "66d9c6c48641cbf5c85850e7ec37005d7705b62127acf9f7972567dc104fa022",
+      "default": "pass",
+      "ordinary": "technical locator stability timeout before mouse",
+      "preview": "unattempted"
+    }
+  ],
+  "current": {
+    "sha": "9e8bd9f5a6e5e4da8526443ed83e10fac09f0d3f31861db2e17f0bb5f76d24e3",
+    "terminal": true,
+    "cases": [
+      {
+        "choice": "ordinary-begin",
+        "beforeRealStart": {
+          "old": 49,
+          "remaining": 0,
+          "oldPose": 1,
+          "artPose": 0
+        },
+        "realClicks": [
+          {
+            "id": "start",
+            "trust": true
+          }
+        ],
+        "ordinaryNative": {
+          "old": 66,
+          "remaining": 0,
+          "oldPose": 16,
+          "artPose": 0
+        },
+        "previewResourceRequests": [
+          "/assets/pilot-DhsAejgw.js",
+          "/assets/ground-owner-CQLxVDXQ.js",
+          "/pilot/broadway-236-corner-flight-lod1.glb"
+        ],
+        "complete": true
+      },
+      {
+        "choice": "preview-begin",
+        "beforeRealStart": {
+          "old": 47,
+          "remaining": 0,
+          "oldPose": 1,
+          "artPose": 0
+        },
+        "realClicks": [
+          {
+            "id": "kensington-preview-begin",
+            "trust": true
+          }
+        ],
+        "previewNative": {
+          "old": 49,
+          "remaining": 8,
+          "oldPose": 1,
+          "artPose": 8
+        },
+        "exitNative": {
+          "before": {
+            "old": 52,
+            "remaining": 9,
+            "oldPose": 4,
+            "artPose": 9
+          },
+          "after": {
+            "old": 61,
+            "remaining": 9,
+            "oldPose": 13,
+            "artPose": 9
+          }
+        },
+        "realReentryNative": {
+          "before": {
+            "old": 61,
+            "remaining": 9,
+            "oldPose": 13,
+            "artPose": 9
+          },
+          "after": {
+            "old": 70,
+            "remaining": 9,
+            "oldPose": 22,
+            "artPose": 9
+          }
+        },
+        "previewResourceRequests": [
+          "/assets/pilot-DhsAejgw.js",
+          "/assets/ground-owner-CQLxVDXQ.js",
+          "/pilot/broadway-236-corner-flight-lod1.glb"
+        ],
+        "complete": true
+      }
+    ]
+  },
+  "status": "positive trusted independent native no-dia normal versus dedicated V2 at exact 1200. Packaged smoke still needed."
+}

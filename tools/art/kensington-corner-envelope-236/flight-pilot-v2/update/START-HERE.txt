@@ -1,0 +1,20 @@
+KENSINGTON PLAYTEST UPDATE
+
+This small update uses the original Kensington Playtest ZIP. It reads the
+old ZIP without changing it or needing to extract the original copy.
+
+1. Keep your original "PEI Flight Sim - Kensington Playtest.zip".
+2. Extract this update. Put the original ZIP beside play-v2.py.
+3. Open a terminal in the extracted update folder.
+   Mac/Linux: python3 play-v2.py
+   Windows:   py -3 play-v2.py
+   If the old ZIP is elsewhere, add its path in quotes after play-v2.py.
+4. Wait for Ready in Dispatch, then click
+   "Begin with detailed building · Scenery view".
+   The ordinary Begin flight button keeps the original building.
+5. V leaves Scenery view and returns to stock for that flight.
+
+The development pilot was tested at 1200 × 760 and 1280 × 720 at 1×.
+The detailed building is just one block, not the complete street or
+province. This remains a local playtest, not the public simulator.
+Ctrl+C stops the local server.
