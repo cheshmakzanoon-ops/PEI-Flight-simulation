@@ -1,0 +1,8 @@
+{
+  "scope":"Belvedere 184m source-only clearance, must support a physically joined sidewalk and original road, no substitution.",
+  "originalRoadOrdinal":796,"sourceWay":"390626820","nominalSourceTravelM":[12,196],
+  "fixedOriginalCoverReserveM":9,"curbToleranceAboveOwnFloorM":[0.0,0.16],
+  "acceptableOldEdgeAboveOwnFloorM":[-0.025,0.165],
+  "existing2DPlanning":"9b98e9b8896723e847d28675bc9b82bc12d2834426048901b1bcd9c3eb4cd4ce",
+  "obligation":"Do not model a floating sidewalk over a placeholder road; hold if either cannot be simultaneously grounded. Existing grade/contact/physical preview not conveyed."
+}

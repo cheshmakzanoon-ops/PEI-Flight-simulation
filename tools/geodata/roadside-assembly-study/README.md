@@ -43,10 +43,24 @@ existing terrain-seating algorithm can follow that same local regular
 ground on eight checked original road quads. The modeled pavement surface
 height and raster precision approximation matched the existing terrain
 reference to better than 0.025 mm at the 400 CPU samples; that is numerical
-agreement between game models, not a height survey. End transitions,
-neighboring road geometry, verified sidewalk geometry, and actual flight
-visibility remain unqualified. Neither side nor curb is inferred from the
-look of a different street.
+agreement between game models, not a height survey.
+
+A follow-up [anchored shoulder replay](belvedere/ramp/BELVEDERE-ANCHORED-RAMP.json)
+tests where that lower surface rejoins the unchanged stock road. The eight
+original road quads cover 209.53 m. The two modeled 24 m transitions keep
+both stock ends fixed: all ten emitted end-anchor samples retained exactly
+zero height displacement. The detached seat produced 50 triangles. The
+129 core and 11 transition vertex samples agreed with the virtual ground
+blend within 0.005 mm; duplicate sampled seams had no height gap. This
+tests emitted vertices, not the grade between them or the in-flight look.
+The model does not add a sidewalk or curb. It cannot establish their width,
+position or material from the side tag. Neighboring streets and the current
+player remain unchanged.
+
+For the anchored result run
+`bash tools/geodata/roadside-assembly-study/belvedere/ramp/replay.sh`
+with Node 24 and the locked dependencies. It replays the existing atlas
+and directly compares the resulting receipt, without a browser.
 
 ## Data notices
 
