@@ -1,0 +1,81 @@
+{
+  "verdict": "DETACHED_ART_PROGRESS_HOLD_CLOSE_PHOTOREALISM_AND_APP_PLACEMENT",
+  "asset": "McLean House Inn 16 Washington Street, Souris (not the Main Street shop)",
+  "baseQ809": "04145c5d4e6beed93f666b50345b9684c86bef07",
+  "sourceReadQ810": "20e27f61f8c931e74f2b759de533a1e4333af117",
+  "notRecoveredLostV2Bytes": true,
+  "proof": {
+    "twoClosedHoodsPerTier": true,
+    "exactPinnedSixFitTrianglesAnd116mmPaneSeats": true,
+    "properHoodFlashCrossingsBeforeAfter": [
+      16,
+      0
+    ],
+    "nearMidTriangleCounts": [
+      1176,
+      688
+    ],
+    "completeDeterministicRebuild": true,
+    "strictQ809TypeCheck": true,
+    "independentParsedGLBDiff": true
+  },
+  "digests": {
+    "SOURCE.sha256": "c3cb1ef6c592706dff1481853716c11e3ecdd371fa8a41571c9417f4730855c2",
+    "ARTIFACTS.sha256": "2c36692137bfa17b741966a7d9486edc9633e223f8826f35642860e383da5f4e",
+    "out/mclean-recovered-r1-matched.png": "0b378cc12b536ee4dfbcd55497fb7e71e31c6cb96a1673b3cce6502c4f3b1b58",
+    "out/R1-LIGHT.json": "27d9bb1fea8ce1bbf38a70413d627f457c7dfff14b084b0c8059b233b52fa47d",
+    "out/BINARY-R1.json": "b7c62a2076ac2685ff81911f96735982f72f3afa465f2871347292f8f8440d12",
+    "GEOMETRY.ndjson": "9c6025eef745237d912bf7639c3c825b5b51ed84a3b80789bc30899d74240c5c"
+  },
+  "sameConditionCPU": [
+    {
+      "setup": "Warm local slant light",
+      "samePanePixels": 13642,
+      "samePaintPixels": 34506,
+      "oldPaneP10_P50_P90": [
+        73.50468000000008,
+        89.874,
+        89.874
+      ],
+      "r1PaneP10_P50_P90": [
+        54.443599999999996,
+        64.1588,
+        65.4436
+      ],
+      "paneMedianMaxRGBDelta": 25.0,
+      "paintMedianMaxRGBDelta": 6.0,
+      "noWhiteClippingPixels": true
+    },
+    {
+      "setup": "Cool diffuse soft light",
+      "samePanePixels": 10221,
+      "samePaintPixels": 35772,
+      "oldPaneP10_P50_P90": [
+        92.59319999999998,
+        94.3806,
+        94.3806
+      ],
+      "r1PaneP10_P50_P90": [
+        67.9502,
+        68.9502,
+        70.73759999999999
+      ],
+      "paneMedianMaxRGBDelta": 26.0,
+      "paintMedianMaxRGBDelta": 6.0,
+      "noWhiteClippingPixels": true
+    }
+  ],
+  "reflectionOnlyProbe": {
+    "count": 233,
+    "RGBMedianDelta": 3.0,
+    "RGBMaxDelta": 3
+  },
+  "held": [
+    "very close photorealism",
+    "surveyed/as-built finish/dimensions",
+    "placement/terrain/foundation",
+    "native scene optics and performance",
+    "whole property model",
+    "all publishing and application work"
+  ]
+}
