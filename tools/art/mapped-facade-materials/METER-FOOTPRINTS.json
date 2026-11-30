@@ -1,0 +1,258 @@
+{
+  "scope": "double precision CPU material prediction on actual source panel widths/rims; not game imagery/GPU",
+  "controls": {
+    "stockSolarCosine": 0.38,
+    "scales": [
+      {
+        "m": 0.25,
+        "d": 162.5
+      },
+      {
+        "m": 0.65,
+        "d": 422.5
+      },
+      {
+        "m": 1,
+        "d": 650
+      }
+    ],
+    "deviceProjection": "flat unrolled panel, conservative pure-side box"
+  },
+  "cases": {
+    "house": [
+      {
+        "closed": 1496,
+        "strong": 1002,
+        "strongRatio": 0.6697860962566845,
+        "bright": 1176,
+        "dark": 131,
+        "bounds": [
+          0.0950010436452006,
+          0.38509587858114913
+        ],
+        "oldMeanLuma": 120.01472312834136,
+        "newMeanLuma": 141.32477205882668,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 208,
+        "strong": 178,
+        "strongRatio": 0.8557692307692307,
+        "bright": 184,
+        "dark": 20,
+        "bounds": [
+          0.09597179129431288,
+          0.32691417702502545
+        ],
+        "oldMeanLuma": 121.36819615384614,
+        "newMeanLuma": 143.0116625,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 88,
+        "strong": 69,
+        "strongRatio": 0.7840909090909091,
+        "bright": 77,
+        "dark": 9,
+        "bounds": [
+          0.11172257989026818,
+          0.3125471754882654
+        ],
+        "oldMeanLuma": 124.80609090909087,
+        "newMeanLuma": 141.3147227272727,
+        "exactNeutral": true,
+        "deterministic": true
+      }
+    ],
+    "residential": [
+      {
+        "closed": 1680,
+        "strong": 1680,
+        "strongRatio": 1,
+        "bright": 917,
+        "dark": 312,
+        "bounds": [
+          0.11065629191201151,
+          0.3829786156904341
+        ],
+        "oldMeanLuma": 118.71221761904812,
+        "newMeanLuma": 133.8997398809513,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 216,
+        "strong": 216,
+        "strongRatio": 1,
+        "bright": 143,
+        "dark": 15,
+        "bounds": [
+          0.11148707598260205,
+          0.36093355761040624
+        ],
+        "oldMeanLuma": 118.46353240740729,
+        "newMeanLuma": 135.7841499999998,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 85,
+        "strong": 85,
+        "strongRatio": 1,
+        "bright": 57,
+        "dark": 6,
+        "bounds": [
+          0.12544226433131617,
+          0.3303166939443847
+        ],
+        "oldMeanLuma": 122.96128235294117,
+        "newMeanLuma": 135.5714894117647,
+        "exactNeutral": true,
+        "deterministic": true
+      }
+    ],
+    "row": [
+      {
+        "closed": 2835,
+        "strong": 2812,
+        "strongRatio": 0.9918871252204585,
+        "bright": 2556,
+        "dark": 236,
+        "bounds": [
+          0.09558418900053957,
+          0.3930041535172763
+        ],
+        "oldMeanLuma": 94.13547604938442,
+        "newMeanLuma": 118.60570793651105,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 389,
+        "strong": 387,
+        "strongRatio": 0.9948586118251928,
+        "bright": 350,
+        "dark": 31,
+        "bounds": [
+          0.0961770777117737,
+          0.38550784425473467
+        ],
+        "oldMeanLuma": 96.21146580976863,
+        "newMeanLuma": 120.53304884318769,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 160,
+        "strong": 160,
+        "strongRatio": 1,
+        "bright": 147,
+        "dark": 6,
+        "bounds": [
+          0.10121684095200664,
+          0.3548283613563837
+        ],
+        "oldMeanLuma": 98.84318875000001,
+        "newMeanLuma": 119.91915374999999,
+        "exactNeutral": true,
+        "deterministic": true
+      }
+    ],
+    "apartments": [
+      {
+        "closed": 3136,
+        "strong": 3114,
+        "strongRatio": 0.9929846938775511,
+        "bright": 2642,
+        "dark": 373,
+        "bounds": [
+          0.12386956035095817,
+          0.40248654177710186
+        ],
+        "oldMeanLuma": 120.63269515306412,
+        "newMeanLuma": 143.53973839285686,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 420,
+        "strong": 406,
+        "strongRatio": 0.9666666666666667,
+        "bright": 349,
+        "dark": 48,
+        "bounds": [
+          0.12546075801759898,
+          0.33761652811692644
+        ],
+        "oldMeanLuma": 122.83403761904779,
+        "newMeanLuma": 145.2227219047618,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 162,
+        "strong": 152,
+        "strongRatio": 0.9382716049382716,
+        "bright": 132,
+        "dark": 13,
+        "bounds": [
+          0.13028858350261327,
+          0.3310042054187918
+        ],
+        "oldMeanLuma": 125.50205061728389,
+        "newMeanLuma": 143.69136296296293,
+        "exactNeutral": true,
+        "deterministic": true
+      }
+    ],
+    "school": [
+      {
+        "closed": 10393,
+        "strong": 9579,
+        "strongRatio": 0.9216780525353604,
+        "bright": 7703,
+        "dark": 1214,
+        "bounds": [
+          0.14912968782955438,
+          0.5074608686258038
+        ],
+        "oldMeanLuma": 140.30077577215044,
+        "newMeanLuma": 161.81176526508366,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 1484,
+        "strong": 1352,
+        "strongRatio": 0.9110512129380054,
+        "bright": 1116,
+        "dark": 194,
+        "bounds": [
+          0.1495708808499014,
+          0.4919172971324459
+        ],
+        "oldMeanLuma": 142.84927762803358,
+        "newMeanLuma": 163.17092681940736,
+        "exactNeutral": true,
+        "deterministic": true
+      },
+      {
+        "closed": 552,
+        "strong": 508,
+        "strongRatio": 0.9202898550724637,
+        "bright": 424,
+        "dark": 80,
+        "bounds": [
+          0.15799917570743843,
+          0.4792732143961358
+        ],
+        "oldMeanLuma": 142.70828586956492,
+        "newMeanLuma": 160.87820072463774,
+        "exactNeutral": true,
+        "deterministic": true
+      }
+    ]
+  }
+}

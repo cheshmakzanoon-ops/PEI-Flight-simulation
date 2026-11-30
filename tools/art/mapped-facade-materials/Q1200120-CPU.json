@@ -1,0 +1,523 @@
+{
+  "scope": "detached CPU source compatibility only; no native/attribution authorization, no cue changes",
+  "wire": "03606b8f069e387ad0550df8b1ba51b63991ba0f71475f0b423c7b0066079840",
+  "rows": 255,
+  "vertices": 15438,
+  "wholeAttributes": {
+    "P": "9a184770e50ac32aee6ae7f53b9cd59b247a6d46047c0c4102854377c8a77472",
+    "uv": "22c9abf2b111359556f43444745c3c9ae2133ead4b003ce1bbe92b60b0170f72",
+    "roof": "bcd6375867f360dfc4144989a9fe938f597a6ea5a393640fcb4f0d1f8f3d90c3",
+    "facade": "388f866f826f51f37c5c34303076227a63f1b7564c96257c66b5aeff518f19a8"
+  },
+  "oldV": "0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5",
+  "oldF": "cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d",
+  "forkV": "ae24c65ce591400cea03d156e66142ef88eb7ac6441e553f1d01c38c32be5f20",
+  "forkF": "22342fd39cc8795cce8330b8ccd0cffc781ac7f814de55161d4757631246b337",
+  "authoredFullAttribute": {
+    "bytes": 123504,
+    "whole": "98da4b9ae1a212f9046fef7917141af6e2a32f6ca57a9cf078d4548b057de247",
+    "walls": 29
+  },
+  "results": [
+    {
+      "ordinal": 7,
+      "kind": "apartments",
+      "sourceRow": [
+        345,
+        411
+      ],
+      "groups": 0,
+      "width": 22.477149963378906,
+      "wallCount": 8,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            345,
+            351
+          ],
+          "pack": [
+            1797,
+            826,
+            939,
+            2503
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            351,
+            357
+          ],
+          "pack": [
+            662,
+            826,
+            939,
+            2516
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            357,
+            363
+          ],
+          "pack": [
+            219,
+            826,
+            939,
+            2533
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            363,
+            369
+          ],
+          "pack": [
+            359,
+            826,
+            939,
+            2546
+          ]
+        },
+        {
+          "edge": 4,
+          "span": [
+            369,
+            375
+          ],
+          "pack": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "edge": 5,
+          "span": [
+            375,
+            381
+          ],
+          "pack": [
+            649,
+            826,
+            939,
+            2512
+          ]
+        },
+        {
+          "edge": 6,
+          "span": [
+            381,
+            387
+          ],
+          "pack": [
+            1798,
+            826,
+            939,
+            2529
+          ]
+        },
+        {
+          "edge": 7,
+          "span": [
+            387,
+            393
+          ],
+          "pack": [
+            1658,
+            826,
+            939,
+            2558
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    },
+    {
+      "ordinal": 232,
+      "kind": "apartments",
+      "sourceRow": [
+        14496,
+        14538
+      ],
+      "groups": 0,
+      "width": 27.37950325012207,
+      "wallCount": 4,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            14496,
+            14502
+          ],
+          "pack": [
+            2190,
+            546,
+            998,
+            2123
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            14502,
+            14508
+          ],
+          "pack": [
+            1503,
+            546,
+            998,
+            2136
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            14508,
+            14514
+          ],
+          "pack": [
+            2190,
+            546,
+            998,
+            2153
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            14514,
+            14520
+          ],
+          "pack": [
+            1503,
+            546,
+            998,
+            2174
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    },
+    {
+      "ordinal": 114,
+      "kind": "apartments",
+      "sourceRow": [
+        9051,
+        9099
+      ],
+      "groups": 0,
+      "width": 41.515018463134766,
+      "wallCount": 6,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            9051,
+            9057
+          ],
+          "pack": [
+            1162,
+            817,
+            1031,
+            2498
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            9057,
+            9063
+          ],
+          "pack": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            9063,
+            9069
+          ],
+          "pack": [
+            2183,
+            817,
+            1031,
+            2528
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            9069,
+            9075
+          ],
+          "pack": [
+            1422,
+            817,
+            1031,
+            2551
+          ]
+        },
+        {
+          "edge": 4,
+          "span": [
+            9075,
+            9081
+          ],
+          "pack": [
+            3321,
+            817,
+            1031,
+            2502
+          ]
+        },
+        {
+          "edge": 5,
+          "span": [
+            9081,
+            9087
+          ],
+          "pack": [
+            1399,
+            817,
+            1031,
+            2517
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    },
+    {
+      "ordinal": 211,
+      "kind": "apartments",
+      "sourceRow": [
+        13614,
+        13656
+      ],
+      "groups": 0,
+      "width": 22.44193458557129,
+      "wallCount": 4,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            13614,
+            13620
+          ],
+          "pack": [
+            1793,
+            435,
+            952,
+            2203
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            13620,
+            13626
+          ],
+          "pack": [
+            811,
+            435,
+            952,
+            2184
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            13626,
+            13632
+          ],
+          "pack": [
+            1795,
+            435,
+            952,
+            2233
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            13632,
+            13638
+          ],
+          "pack": [
+            803,
+            435,
+            952,
+            2222
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    },
+    {
+      "ordinal": 94,
+      "kind": "apartments",
+      "sourceRow": [
+        7413,
+        7455
+      ],
+      "groups": 0,
+      "width": 19.400028228759766,
+      "wallCount": 4,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            7413,
+            7419
+          ],
+          "pack": [
+            1552,
+            582,
+            1025,
+            2474
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            7419,
+            7425
+          ],
+          "pack": [
+            1326,
+            582,
+            1025,
+            2489
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            7425,
+            7431
+          ],
+          "pack": [
+            1552,
+            582,
+            1025,
+            2440
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            7431,
+            7437
+          ],
+          "pack": [
+            1326,
+            582,
+            1025,
+            2463
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    },
+    {
+      "ordinal": 104,
+      "kind": "house",
+      "sourceRow": [
+        8211,
+        8259
+      ],
+      "groups": 0,
+      "width": 17.19064712524414,
+      "wallCount": 6,
+      "seatedSides": [
+        {
+          "edge": 0,
+          "span": [
+            8211,
+            8217
+          ],
+          "pack": [
+            949,
+            420,
+            1031,
+            912
+          ]
+        },
+        {
+          "edge": 1,
+          "span": [
+            8217,
+            8223
+          ],
+          "pack": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "edge": 2,
+          "span": [
+            8223,
+            8229
+          ],
+          "pack": [
+            419,
+            420,
+            1031,
+            946
+          ]
+        },
+        {
+          "edge": 3,
+          "span": [
+            8229,
+            8235
+          ],
+          "pack": [
+            625,
+            420,
+            1031,
+            933
+          ]
+        },
+        {
+          "edge": 4,
+          "span": [
+            8235,
+            8241
+          ],
+          "pack": [
+            1375,
+            420,
+            1031,
+            916
+          ]
+        },
+        {
+          "edge": 5,
+          "span": [
+            8241,
+            8247
+          ],
+          "pack": [
+            698,
+            420,
+            1031,
+            903
+          ]
+        }
+      ],
+      "readyOnlyForSourceFixture": true
+    }
+  ]
+}
