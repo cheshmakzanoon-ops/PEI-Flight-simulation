@@ -1,0 +1,66 @@
+{
+  "classification": "Gower prospective original-only stock wall aperture",
+  "qualified": false,
+  "commonRootsAtLeast128": [
+    "q1200031/346"
+  ],
+  "strictGeometricExit": true,
+  "cuts": [
+    {
+      "window": 748,
+      "distance": 750.9222850103963,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200031/74": 19,
+        "q1200031/123": 0,
+        "q1200031/145": 91,
+        "q1200031/200": 10,
+        "q1200031/237": 0,
+        "q1200031/346": 481
+      },
+      "fullEndpointClosedPreExclusions": 2148,
+      "possibleClosedFootprint": 8466,
+      "unknownOrMixedResponse": 2094,
+      "excludedPotentialTransparentShadow": 1547,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    },
+    {
+      "window": 848,
+      "distance": 851.5825837218557,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200031/74": 0,
+        "q1200031/123": 0,
+        "q1200031/145": 219,
+        "q1200031/200": 0,
+        "q1200031/237": 0,
+        "q1200031/346": 390
+      },
+      "fullEndpointClosedPreExclusions": 9932,
+      "possibleClosedFootprint": 33095,
+      "unknownOrMixedResponse": 11275,
+      "excludedPotentialTransparentShadow": 6318,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    },
+    {
+      "window": 948,
+      "distance": 948.2969462798238,
+      "exactEndpointClosedAfterHUDShadowAir": {
+        "q1200031/74": 0,
+        "q1200031/123": 0,
+        "q1200031/145": 0,
+        "q1200031/200": 0,
+        "q1200031/237": 0,
+        "q1200031/346": 0
+      },
+      "fullEndpointClosedPreExclusions": 0,
+      "possibleClosedFootprint": 0,
+      "unknownOrMixedResponse": 0,
+      "excludedPotentialTransparentShadow": 0,
+      "excludedAirframeBlendBox": 0,
+      "markOutside": 0
+    }
+  ],
+  "candidatePlayback": false,
+  "nearSceneMaterialOrAppRelease": false
+}

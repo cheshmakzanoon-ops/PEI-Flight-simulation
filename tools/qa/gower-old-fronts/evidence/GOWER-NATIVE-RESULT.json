@@ -1,0 +1,89 @@
+{
+  "scope": "independent Gower original wall evidence only",
+  "receiptSHA256": "81ca6898ddc2c1264ad3c84c519377dd2ed9ca1e3bad472ef6de24e599d6a06f",
+  "terminal": {
+    "state": "ready",
+    "reason": null
+  },
+  "reportedErrors": [],
+  "marks": {
+    "748": {
+      "travel": 750.9222850103963,
+      "counts": {
+        "q1200031/74": 19,
+        "q1200031/123": 0,
+        "q1200031/145": 91,
+        "q1200031/200": 10,
+        "q1200031/237": 0,
+        "q1200031/346": 481
+      },
+      "purePreExclusion": 2148,
+      "anyChanges": 2695,
+      "protectedShadeAirHud": [
+        1547,
+        0,
+        0
+      ],
+      "nativeCalls": 284,
+      "independentProjectedTriangles": [
+        74,
+        74,
+        74
+      ]
+    },
+    "848": {
+      "travel": 851.5825837218557,
+      "counts": {
+        "q1200031/74": 0,
+        "q1200031/123": 0,
+        "q1200031/145": 219,
+        "q1200031/200": 0,
+        "q1200031/237": 0,
+        "q1200031/346": 390
+      },
+      "purePreExclusion": 9932,
+      "anyChanges": 11884,
+      "protectedShadeAirHud": [
+        6318,
+        0,
+        5745
+      ],
+      "nativeCalls": 283,
+      "independentProjectedTriangles": [
+        74,
+        74,
+        74
+      ]
+    },
+    "948": {
+      "travel": 948.2969462798238,
+      "counts": {
+        "q1200031/74": 0,
+        "q1200031/123": 0,
+        "q1200031/145": 0,
+        "q1200031/200": 0,
+        "q1200031/237": 0,
+        "q1200031/346": 0
+      },
+      "purePreExclusion": 0,
+      "anyChanges": 0,
+      "protectedShadeAirHud": [
+        0,
+        0,
+        0
+      ],
+      "nativeCalls": 280,
+      "independentProjectedTriangles": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "strictExit": true,
+  "commonSameRoots": [
+    "q1200031/346"
+  ],
+  "qualified": false,
+  "verdict": "HOLD fixed shared-wall/exit capacity"
+}

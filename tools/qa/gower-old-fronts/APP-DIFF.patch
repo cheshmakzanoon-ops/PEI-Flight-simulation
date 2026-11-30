@@ -1,0 +1,110 @@
+--- Q693/src/main.ts
++++ held-old-only/src/main.ts
+@@ -1,3 +1,4 @@
++import {GowerOld} from './gower-old/observer.ts';
+ import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
+ import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+ import {georgetownAirOption,GEORGETOWN_AIR_ROUTE,GEORGETOWN_AIR_LABEL} from './render/georgetown-woodland-air/option.ts';
+@@ -191,6 +192,10 @@
+ }
+ async function run(){
+  const originalSearch=location.search,localShadow=localBuildingShadowOption(originalSearch);
++ const gowerOldQuery=originalSearch==='?departure=charlottetown-north-roofs&diagnostics';
++ let gowerOld:GowerOld|undefined,gowerTrusted=false,gowerNeutral=true,gowerBegins=0,gowerEarly=false;
++ let gowerPrior:{time:number;distance:number}|undefined;
++ const gowerTaken=new Set<number>();
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+  // legacy retain their existing setup order; all old selectors see one profile.
+  const shadowRenderer=localShadow.requested?makeRenderer():undefined;
+@@ -953,6 +958,9 @@
+   return v[0]===0&&v[1]===0&&v[2]===width&&v[3]===height;
+  };
+  const start=(i:number,trustedBegin=false)=>{
++  if(gowerOldQuery&&SITES[i]?.id==='charlottetown-north-roofs'){
++   gowerBegins++;gowerTrusted=gowerOld?.state==='ready'&&trustedBegin&&ui.mode==='dispatch'&&i===ui.selected&&i===activeSite&&view===0&&f.time===0;
++  }
+   capeLightDispatchCamera(i,true);
+   if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
+     !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
+@@ -1351,6 +1359,11 @@
+  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
+   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
+   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
++  const gowerPlants=gowerOldQuery&&vegetation.stockBordenCanopyOwners();
++  if(gowerPlants&&gl instanceof WebGL2RenderingContext){
++   gowerOld=new GowerOld(renderer,gl,scene,camera,gowerPlants,aircraft.root,v.observeGowerOldOwner());
++   Object.assign(window,{__gowerStock:gowerOld});
++  }
+   if(capeVisitorOption.requested)visitorRead=v.observeNorthCapeVisitorOwner();
+   if(hangar9Apron){
+    const read=v.observeHangar9Owner();
+@@ -1670,12 +1683,40 @@
+  }).catch(()=>{/** The literal option remains stock if loading fails. */});
+  let beforeShoulderPaint:(()=>boolean)|undefined,shoulderDrawFault:(()=>boolean)|undefined;
+  let beforeWoodPaint:(()=>boolean)|undefined;
+- const drawWorld=()=>{
++ const stockDrawWorld=()=>{
+   if(beforeShoulderPaint&&!beforeShoulderPaint())return;
+   if(kingsShoulder?.measured){if(!kingsShoulder.draw(standardWorld,renderer,scene,camera)&&shoulderDrawFault?.())standardWorld();return;}
+   if(beforeWoodPaint&&!beforeWoodPaint())return;
+   if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();
+  };
++
++ const drawWorld=()=>{
++  const old=gowerOld;
++  if(!old||!gowerOldQuery||SITES[activeSite]?.id!=='charlottetown-north-roofs'||old.state==='held'){stockDrawWorld();return;}
++  if(ui.mode==='dispatch'){
++   stockDrawWorld();void old.poll();return;
++  }
++  if(location.search!==originalSearch||ui.mode!=='flight'||f.status!=='flying'||view!==0||gowerBegins!==1||!gowerTrusted||!gowerNeutral){
++   old.refuse('departed original neutral Chase scope');stockDrawWorld();return;
++  }
++  const o=projectSite(SITES[activeSite].lon,SITES[activeSite].lat),distance=Math.hypot(f.x-o.x,f.z-o.z),p=gowerPrior;
++  if(!p)gowerEarly=f.time<=.17&&distance<=9;
++  if(p&&(f.time<p.time||(f.time>p.time&&distance<=p.distance))){old.refuse('nonmonotone original flight paint');stockDrawWorld();return;}
++  if(p&&f.time===p.time){stockDrawWorld();return;}
++  gowerPrior={distance,time:f.time};
++  for(const [start,end]of [[748,756],[848,856],[948,956]])if(distance>=start&&!gowerTaken.has(start)){
++   if(!gowerEarly||!p||p.distance>=start||distance>=end){old.refuse('missed literal first paint');stockDrawWorld();return;}
++   gowerTaken.add(start);
++   const hud=Array.from(document.querySelectorAll('.bar,#telemetry,#inflight,#modal,footer,#touch,.location,#annun:not(:empty)')).flatMap(e=>{
++    const b=e.getBoundingClientRect(),s=getComputedStyle(e);
++    return s.visibility==='hidden'||s.display==='none'||b.width<=0||b.height<=0?[]:[[b.left,b.top,b.right,b.bottom]];});
++   try{old.record(stockDrawWorld,start,{distance,priorDistance:p.distance,time:f.time,priorTime:p.time,
++    agl:f.y-world.groundHeight(f.x,f.z),neutral:gowerNeutral,trusted:gowerTrusted,view:'Chase'},hud);}
++   catch(e){old.refuse(e);stockDrawWorld();}
++   return;
++  }
++  stockDrawWorld();
++ };
+  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
+  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
+  const basinContactReady=()=>basinRaster()&&world.basinStandardCoastReady({x:f.x,z:f.z,reserve:basinSweep});
+@@ -1706,6 +1747,7 @@
+   };
+   time+=delta;
+   const u=input.poll(pause);
++  if(gowerOldQuery&&SITES[activeSite]?.id==='charlottetown-north-roofs'&&ui.mode==='flight'&&(u.pitch||u.roll||u.yaw||u.power||u.brake))gowerNeutral=false;
+   if(basinCoastLeaving)return;
+   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
+    eastWallPreview?.freshDispatch();
+--- Q693/src/render/buildings.ts
++++ held-old-only/src/render/buildings.ts
+@@ -1146,6 +1146,8 @@
+  /** Exact original streamed building leases. The original mesh keeps its stock place in the draw order. */
+  observeEastRimOwner(){return this.observeExactOpticalOwner('q1333',3260377,9073);}
+  observeHangar9Owner(){return this.observeExactOpticalOwner('q0322',1073076,15510);}
++ /** Detached old-only cohort fixture; passive existing wanted tile. */
++ observeGowerOldOwner(){return this.observeExactOpticalOwner('q1200031',2260351,18543);}
+  observeNorthCapeVisitorOwner(){return this.observeExactOpticalOwner('q2232',3842247,787);}
+  private observeExactOpticalOwner(id:string,offset:number,size:number){
+   const q=this.opticalOwnerObserver={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
+--- Q693/vite.config.ts
++++ held-old-only/vite.config.ts
+@@ -1,5 +1,6 @@
+ import { defineConfig } from 'vite';
+ export default defineConfig({
++ publicDir:false,
+  base:'./',
+  build:{
+   target:'es2022',

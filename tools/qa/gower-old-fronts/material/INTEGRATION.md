@@ -1,0 +1,21 @@
+# Gower Street, low residential treatments
+
+One six-house visual cohort; source/art preparation only, not a user-visible option, photoreal local reconstruction or existing hold retune. Existing OSM source dated Nov 1 2026 (pinned a1940199…, ODbL) corroborates six specific plans independently against NRCan AEB 2020 (OGL Canada) with IoU .810–.879 and bilateral≥.85 at ≤2m centroid shift. No cladding, storey, palette, door/window positions or current condition is claimed. Gower Street is the closest mapped street to these source footprints; no house numbers or occupants identified.
+
+Ordinary q1200031 CPU emitter = 24,762 vertices and 8,254 tris. Only the 37 verified vertical wall faces (222 exact slots) of six plain pre-existing shells receive a shader style. Original gables, windows-as-layout, receivers, colliders, stock heights/UV/normal/tint maps, old atlas widths and all other scenery are unchanged. The original office-glazing tint is less dominant on these houses, but the retained generic lower paint is not certified glazing or a fabricated door. Exact old eave/toe fit operates as visual matte material/trim only, not shape. No geometry, asset, light, texture, render target, shadow pass or draw is added. Existing vertex lane code compacts contiguous faces to at most eight literal ordinal case ranges. Relative wall metrics are 37 vec4 band uniforms + 37 widths and two control scalars; a driver needs to validate shader links and set actual compiled bounds/cost, not claim FPS. Unavailable source leaves stock. The existing derived no-photo shader has no application registration.
+
+## Proposed qualification/adoption mechanism
+
+1. Separate passive original-only qualification using exact current original q owner and regular real Standard charlottetown-north-roofs; no new route or camera pose, frozen natural [748,756), [848,856), then separately predeclared [948,956) exit. Require exact actual old typed geom/raster/renderer/shader/native current program, stride/VAO/wire, complete foreground buildings/terrain/canopy/shade/hull, same HDR/scene, no skip/retry. Use reversible old RGB role marks and a separate strict terminal capture; marker is not artwork.
+2. Candidate only after the separate old role gate validates enough wall area: 4 same houses each ≥128 conservative full samples on both before any art. Same-RAF original/neutral/repeat/restore precise alpha/RGB/fog/shadow and unchanged older coowners. Use full-screen real readbacks and independently closed no-pad projection. 4 same houses each≥64 original-strength RGB>3 and total≥600 in both; exact original neutral, shake-free actual moving match and visual realism mandatory. Retain all before/after failures. No role rerank after viewing, no visibly flat/empty façade given a pass, no threshold adaptation.
+3. Later opt-in only, separate literal route owner, e.g. gowerHouseFinish=1, and only authorize if exact qualified Standard selection and source/program/view agree. Don't mutate old query family or enable unrelated defaults: strip only valid exact owned key for the minimum legitimate peer admission, invalid/duplicates/foreign left raw. No rearm or automatic late-flight enable. Use same pre-enrolled old sorted mesh and original geometry: create and validate local linked draft during tracked Dispatch, borrow just for that exact sorted role in synchronous scope, restore exact pointer and verify active program before forwarding candidate. No detached geometry VBO, other actors, late mount, camera retime, new home type/LOD assumptions, or wide automatic release. Explicit compare-off leaves same exact shader, original assets and role identities. Active range is local, fades out by 334m. Show truthful ready/stock/held, not installed visual proof before native.
+
+## Exact replay
+
+Pinned ordinary repo a362dd79e3542364aef79e04acb969866c4e07a4 and original node deps. C is the checkout path. From material-v1:
+
+    PEI_STOCK_ROOT="$C" node --experimental-transform-types --test gower.test.mjs
+    ../node_modules/.bin/tsc -p tsconfig.json
+    node --experimental-transform-types exact-faces.mjs "$C" ../CANDIDATES.json /tmp/gower-exact-roles.json
+
+The parent contains stock camera forecast source and original identity program authenticated by the archived PBF. No actual browser optics, no capture permission, no invented visible assertion.
