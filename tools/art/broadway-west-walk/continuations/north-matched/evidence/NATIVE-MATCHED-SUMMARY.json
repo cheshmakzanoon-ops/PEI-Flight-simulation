@@ -1,0 +1,90 @@
+{
+  "scope": "one detached Broadway north same-frame all-three sidewalk visibility trial",
+  "source": "7985cc61356da5c00f33b53c0fe40ca0816e3f44d5ce07a707d78efa83aa3572",
+  "build": "c685fbd2f2a467a762410629e99f48e37ab41a7a378f0768323d00d911dae334",
+  "lock": "dd7d6e900568888adae6ecd49159c83ecc1fa954492510fa032e56c8215e62d1",
+  "status": "complete-detached-matched",
+  "receiptSHA256": "efc957fc450727a1f6014e6729d1e438b097caca7c6c2c69c1508291c81319de",
+  "archiveOnly": true,
+  "runtimeChanged": false,
+  "frameMetrics": [
+    {
+      "firstWindowM": 190,
+      "actualM": 190.87004312939578,
+      "sameFirstNativeView": "Scenery",
+      "oldOrderedGLOperations": 177,
+      "detachedNativeShapeSubmitted": true,
+      "sameRGBAExactRestore": true,
+      "sameRGBAExactActiveRepeat": true,
+      "actualDirectRgbaSHA256": {
+        "original": "7479e253476ad8140dddb0faed8398ca133dc47b26f2eea9abd38b0d4571ec02",
+        "active": "43b9282727a4afb86b8272ed1f25690abdbe3de21e1ee7198779a964a19fbf90",
+        "repeat": "43b9282727a4afb86b8272ed1f25690abdbe3de21e1ee7198779a964a19fbf90",
+        "restore": "7479e253476ad8140dddb0faed8398ca133dc47b26f2eea9abd38b0d4571ec02"
+      },
+      "pure": {
+        "pure": 3223,
+        "largest": 1846,
+        "shadowTouched": 0,
+        "earlyMiddlePure": 1377,
+        "northPure": 1846
+      },
+      "rgbDelta": {
+        "changed": 4975,
+        "strong": 3163,
+        "allStrong": 4844,
+        "largest": 1724
+      }
+    },
+    {
+      "firstWindowM": 235,
+      "actualM": 235.06507057241285,
+      "sameFirstNativeView": "Scenery",
+      "oldOrderedGLOperations": 178,
+      "detachedNativeShapeSubmitted": true,
+      "sameRGBAExactRestore": true,
+      "sameRGBAExactActiveRepeat": true,
+      "actualDirectRgbaSHA256": {
+        "original": "45b2148ffd77158836321114c4f19da2c16465d286ab2208e0dc1bdf62355991",
+        "active": "7703d75d56f5da6b8a74c031eaf7cb1b4c50a6d039674074d7ce5b0463ce72a6",
+        "repeat": "7703d75d56f5da6b8a74c031eaf7cb1b4c50a6d039674074d7ce5b0463ce72a6",
+        "restore": "45b2148ffd77158836321114c4f19da2c16465d286ab2208e0dc1bdf62355991"
+      },
+      "pure": {
+        "pure": 2827,
+        "largest": 2493,
+        "shadowTouched": 0,
+        "earlyMiddlePure": 0,
+        "northPure": 2827
+      },
+      "rgbDelta": {
+        "changed": 4429,
+        "strong": 2815,
+        "allStrong": 4360,
+        "largest": 2487
+      }
+    },
+    {
+      "firstWindowM": 330,
+      "actualM": 333.67609553165295,
+      "sameFirstNativeView": "Scenery",
+      "oldOrderedGLOperations": 178,
+      "detachedNativeShapeSubmitted": false,
+      "sameRGBAExactRestore": true,
+      "sameRGBAExactActiveRepeat": true,
+      "actualDirectRgbaSHA256": {
+        "original": "14632a5d8080d019fe1587af17e8293a04c62f40202f28517689254e0acfa75d",
+        "active": "14632a5d8080d019fe1587af17e8293a04c62f40202f28517689254e0acfa75d",
+        "repeat": "14632a5d8080d019fe1587af17e8293a04c62f40202f28517689254e0acfa75d",
+        "restore": "14632a5d8080d019fe1587af17e8293a04c62f40202f28517689254e0acfa75d"
+      },
+      "pure": {
+        "pure": 0,
+        "largest": 0,
+        "shadowTouched": 0,
+        "exit": 1
+      },
+      "rgbDelta": null
+    }
+  ]
+}
