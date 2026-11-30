@@ -1,0 +1,103 @@
+{
+  "receiptSHA": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "status": "complete-detached-cast-mineral",
+  "errors": [],
+  "cuts": {
+    "190": {
+      "contextErrors": [],
+      "matchedErrors": [],
+      "actualDistance": 193.13629924414712,
+      "allRecordedAssetCount": 339,
+      "physicalTracePerArm": {
+        "floorLow": 0,
+        "floorHigh": 0,
+        "pathLow": 1,
+        "pathHigh": 1,
+        "neutral": 1,
+        "castZero": 1,
+        "legacy": 1,
+        "active": 1,
+        "repeat": 1,
+        "restore": 0
+      },
+      "untouchedDraws": 178,
+      "independentClosed": 5279,
+      "actualChanged": 4911,
+      "actualExterior": 0,
+      "paintedPureCounts": [
+        0,
+        1203,
+        1953
+      ],
+      "pureConnected": 1953,
+      "physicalSideSamples": 878,
+      "isolatedCapSamples": 2751,
+      "strong": 3139,
+      "largestStrong": 1854,
+      "activeSideLumaP10": 82.4184,
+      "activeSideLumaP90": 101.92379999999999,
+      "activeCapMedian": 100.06819999999999,
+      "activeSideDarkCount": 69,
+      "legacySideP10": 65.41839999999999,
+      "legacyDarkCount": 381,
+      "p10Rise": 17.000000000000014,
+      "sideGate": true
+    },
+    "235": {
+      "contextErrors": [],
+      "matchedErrors": [],
+      "actualDistance": 238.46495011369254,
+      "allRecordedAssetCount": 339,
+      "physicalTracePerArm": {
+        "floorLow": 0,
+        "floorHigh": 0,
+        "pathLow": 1,
+        "pathHigh": 1,
+        "neutral": 1,
+        "castZero": 1,
+        "legacy": 1,
+        "active": 1,
+        "repeat": 1,
+        "restore": 0
+      },
+      "untouchedDraws": 179,
+      "independentClosed": 4625,
+      "actualChanged": 4327,
+      "actualExterior": 0,
+      "paintedPureCounts": [
+        0,
+        0,
+        2696
+      ],
+      "pureConnected": 2362,
+      "physicalSideSamples": 672,
+      "isolatedCapSamples": 2366,
+      "strong": 2696,
+      "largestStrong": 2362,
+      "activeSideLumaP10": 83.4184,
+      "activeSideLumaP90": 101.06819999999999,
+      "activeCapMedian": 99.0682,
+      "activeSideDarkCount": 59,
+      "legacySideP10": 66.20859999999999,
+      "legacyDarkCount": 311,
+      "p10Rise": 17.209800000000016,
+      "sideGate": true
+    },
+    "330": {
+      "contextErrors": [],
+      "matchedErrors": [],
+      "actualDistance": 334.24290941015045,
+      "allRecordedAssetCount": 314,
+      "physicalTracePerArm": {
+        "active": 0,
+        "repeat": 0,
+        "restore": 0
+      },
+      "untouchedDraws": 178,
+      "independentClosed": 0,
+      "actualChanged": 0,
+      "actualExterior": 0
+    }
+  },
+  "onlyDetached": true
+}

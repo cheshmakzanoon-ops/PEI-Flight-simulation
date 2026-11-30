@@ -1,0 +1,184 @@
+{
+  "scope": "one detached Broadway north cast-mineral same-frame material comparison",
+  "source": "869a56be9bb95d6d8de3a5e896096449a66535581303167737ef2c4da8a8e3f8",
+  "build": "47427138ef6c9a369bfec35226585f69e40ac16f9b0fb73866f6d151dc0853b6",
+  "lock": "7b180d73ab750f90d67bdae0786d253c48af96d297de30ef15e81230c4a8e00d",
+  "status": "complete-detached-cast-mineral",
+  "noRelaunch": true,
+  "trustedPhysicalOnly": true,
+  "receiptSHA256": "495ca5363c45701ce672e5ceff5892652add8b8bed8021a1ada46938004b5436",
+  "frames": {
+    "190": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-north-scout",
+        "selected": true,
+        "now": 57318.7,
+        "time": 3.7888888888888776,
+        "view": 3,
+        "snap": false,
+        "x": -33744.039438162254,
+        "y": 94.64901459029704,
+        "z": 6595.500475695788,
+        "d": 193.13629924414712,
+        "agl": 62.62569713909489,
+        "heading": 5.875486831463286,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "activeSubmitted": true,
+      "aperture": {
+        "pure": 3156,
+        "largest": 1953,
+        "shadowTouched": 0,
+        "earlyMiddlePure": 1203,
+        "northPure": 1953,
+        "sideSamples": 878,
+        "oldDark": 381,
+        "newDark": 69,
+        "sideP10Rise": 17.000000000000014,
+        "newSideP90": 101.92379999999999,
+        "cleanCapMedian": 100.06819999999999
+      },
+      "score": {
+        "changed": 4911,
+        "strong": 3139,
+        "allStrong": 4785,
+        "largest": 1854
+      },
+      "nativeRGBASHA256": {
+        "world": "9cc8daadc18076603a3cb4dd83f94943de3bae8b4e1af32e4c2de7248b860529",
+        "legacy": "c5818dd5dc79c5e3fc142f87f27dd049832e195ac6bd7e57c3c11ff4df8769c8",
+        "active": "e797c26632869fb7e5bf820c1dd53b20e224b85679fc0552753ee83f16a92958",
+        "repeat": "e797c26632869fb7e5bf820c1dd53b20e224b85679fc0552753ee83f16a92958",
+        "restore": "9cc8daadc18076603a3cb4dd83f94943de3bae8b4e1af32e4c2de7248b860529",
+        "neutral": "9cc8daadc18076603a3cb4dd83f94943de3bae8b4e1af32e4c2de7248b860529",
+        "castZero": "9cc8daadc18076603a3cb4dd83f94943de3bae8b4e1af32e4c2de7248b860529"
+      },
+      "contact": {
+        "file": "190-original-legacy-cast-1x.png",
+        "sha256": "78b0a23565f630b9e61c7bc2af355ea2daab022f444870a8cadb2d17b91ef39e",
+        "pixelOrder": [
+          "original",
+          "legacy",
+          "cast"
+        ],
+        "literalBoxTopLeft": [
+          300,
+          245,
+          552,
+          760
+        ],
+        "nativeViewport": [
+          1200,
+          760
+        ],
+        "interpolation": "none"
+      }
+    },
+    "235": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-north-scout",
+        "selected": true,
+        "now": 75501.3,
+        "time": 4.677777777777764,
+        "view": 3,
+        "snap": false,
+        "x": -33760.69309113097,
+        "y": 94.96696245190665,
+        "z": 6553.341936433691,
+        "d": 238.46495011369254,
+        "agl": 63.214291342552954,
+        "heading": 5.875486831463286,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "activeSubmitted": true,
+      "aperture": {
+        "pure": 2696,
+        "largest": 2362,
+        "shadowTouched": 0,
+        "earlyMiddlePure": 0,
+        "northPure": 2696,
+        "sideSamples": 672,
+        "oldDark": 311,
+        "newDark": 59,
+        "sideP10Rise": 17.209800000000016,
+        "newSideP90": 101.0682,
+        "cleanCapMedian": 99.0682
+      },
+      "score": {
+        "changed": 4327,
+        "strong": 2696,
+        "allStrong": 4226,
+        "largest": 2362
+      },
+      "nativeRGBASHA256": {
+        "world": "c9e1f3ae245bc08c1c9764155c8fbc94c53002587fd4cb337192d8cce6e11c4c",
+        "legacy": "90ddb350d08b1a240750de6a184534c4e6d4cefbd0a6dd91a2d44cccbcf80092",
+        "active": "954cb76e7122ca397ea35109e71b1e3e8297fc22e75c06ec630b76d7f9b14fbe",
+        "repeat": "954cb76e7122ca397ea35109e71b1e3e8297fc22e75c06ec630b76d7f9b14fbe",
+        "restore": "c9e1f3ae245bc08c1c9764155c8fbc94c53002587fd4cb337192d8cce6e11c4c",
+        "neutral": "c9e1f3ae245bc08c1c9764155c8fbc94c53002587fd4cb337192d8cce6e11c4c",
+        "castZero": "c9e1f3ae245bc08c1c9764155c8fbc94c53002587fd4cb337192d8cce6e11c4c"
+      },
+      "contact": {
+        "file": "235-original-legacy-cast-1x.png",
+        "sha256": "57b0c3fc3a695235fc3b47bc1ed47f57f810f29f84a9dae59e694f91c3980df6",
+        "pixelOrder": [
+          "original",
+          "legacy",
+          "cast"
+        ],
+        "literalBoxTopLeft": [
+          300,
+          245,
+          552,
+          760
+        ],
+        "nativeViewport": [
+          1200,
+          760
+        ],
+        "interpolation": "none"
+      }
+    },
+    "330": {
+      "flight": {
+        "mode": "flight",
+        "site": "detached-broadway-north-scout",
+        "selected": true,
+        "now": 106550,
+        "time": 6.555555555555535,
+        "view": 3,
+        "snap": false,
+        "x": -33795.882336729606,
+        "y": 95.64062457814015,
+        "z": 6464.262564617781,
+        "d": 334.24290941015045,
+        "agl": 63.29653926670591,
+        "heading": 5.875486831463286,
+        "flying": true,
+        "exactQuery": true,
+        "neutral": true
+      },
+      "activeSubmitted": false,
+      "aperture": {
+        "pure": 0,
+        "largest": 0,
+        "shadowTouched": 0,
+        "exit": 1
+      },
+      "score": null,
+      "nativeRGBASHA256": {
+        "world": "0cee428742b33ec41fe24bb6e3676ea7e6819597a1658b9926cde4a2fd5334ff",
+        "active": "0cee428742b33ec41fe24bb6e3676ea7e6819597a1658b9926cde4a2fd5334ff",
+        "repeat": "0cee428742b33ec41fe24bb6e3676ea7e6819597a1658b9926cde4a2fd5334ff",
+        "restore": "0cee428742b33ec41fe24bb6e3676ea7e6819597a1658b9926cde4a2fd5334ff"
+      }
+    }
+  }
+}
