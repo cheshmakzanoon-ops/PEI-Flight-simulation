@@ -1,0 +1,804 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1,3 +1,4 @@
++import {KENSINGTON_ROUTE,KENSINGTON_TILE,kensingtonEnvelopeChoice} from './render/kensington/route-option.ts';
+ import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
+ import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
+ import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
+@@ -238,11 +239,13 @@
+  if(withLightStock!==standardURL.search)standardURL.search=withLightStock;
+  const datedCapeStand=northCapeStandOption(standardSearch);
+  const options=sceneryOptions(datedCapeStand.stockSearch),showBuildingShadows=options.has('buildingShadows');
++ const kChoice=kensingtonEnvelopeChoice(originalSearch);
+  const reviewCapeSky=!seatStock&&capeTryonSkySeatRequested(options),
+   standardCapeSky=capeTryonSkySeatStandardQuery(seatQuery);
+  // Keep the same Point Prim approach in Standard and in its stock comparison.
+  const pointPrimSites=pointPrimDepartureAvailable(options)?[...STOCK_SITES,POINT_PRIM_DEPARTURE]:STOCK_SITES;
+  const SITES=[...pointPrimSites,...REGIONAL_CANOPY_DEPARTURES,KINGS_MAPPED_FARMLAND_DEPARTURE,PRINCE_MAPPED_FARMLAND_DEPARTURE,WOOD_ISLANDS_HARBOUR_DEPARTURE];
++ if(kChoice)SITES.push(KENSINGTON_ROUTE);
+  const wantsPointPrim=pointPrimRequested(options);
+  let woodSkyAddon:Readonly<{runtime:typeof import('./render/wood-sky-optional-runtime.ts');
+   bounds:import('./render/wood-stock-shadow-bounds.ts').WoodStockShadowBounds}>|undefined;
+@@ -969,7 +972,24 @@
+  };
+  let sourisCivicOpted=false;
+  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
++ let kPilot:ReturnType<typeof import('./render/kensington/pilot.ts').makeKensingtonPilot>|undefined;
++ let kLabel=false,kDrawn=false,kEligible=()=>false;
++ const kOrigin=kChoice?projectSite(KENSINGTON_ROUTE.lon,KENSINGTON_ROUTE.lat):undefined;
++ let kRequested=false,kConsumed=false,kReadback:unknown,kWorldFrames=0;
++ const kD=()=>kOrigin?Math.hypot(f.x-kOrigin.x,f.z-kOrigin.z):Infinity;
++ if(kChoice&&new URLSearchParams(originalSearch).has('diagnostics'))Object.assign(window,{islandAirKensingtonPilot:Object.freeze({
++   sample:()=>{if(kChoice!=='art'||kConsumed||kRequested)return false;kRequested=true;return true;},
++   result:()=>kReadback,
++   state:()=>({phase:kPilot?.phase()??'missing',admitted:kPilot?.active()??false,choice:kChoice,drawn:kDrawn,
++    mode:ui.mode,route:SITES[activeSite]?.id??'',selected:SITES[ui.selected]?.id??'',view,d:kD(),simTime:f.time,
++    count:kWorldFrames,probeConsumed:kConsumed,ownerNear:Math.hypot(camera.position.x+33799,camera.position.z-6475)})
++ })});
++
++ const kScoped=()=>ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE;
++ const kDispatch=()=>kEligible()&&kScoped()&&ui.mode==='dispatch'&&f.time===0;
++ const kFlight=()=>kEligible()&&kScoped()&&(ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying';
+  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
++  if(kPilot)kPilot.begin(trustedBegin&&!requestedBuildingPreview&&i===activeSite&&!showBuildingShadows);
+   if(requestedBuildingPreview){
+    if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
+     if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='The building preview changed while you clicked. Try it when ready, or choose Begin flight for original scenery.';
+@@ -1104,6 +1124,9 @@
+    }
+   },
+   modeChanged:(before,after)=>{
++   if(kPilot&&((after==='dispatch'&&before!=='dispatch')||(after!=='dispatch'&&after!=='flight'&&after!=='paused'))){
++    kPilot.stop();if(after==='dispatch'&&kScoped()&&f.time>0)reposition(activeSite);
++   }
+    if(civicAsked){
+     clearCivicReady();
+     if(civicSite&&ui&&after==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]===MONTAGUE_CIVIC_SITE&&!civicAtOwnSpawn())
+@@ -1380,6 +1403,19 @@
+  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
+   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
+  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
++  if(kChoice==='art'&&terrainSha===KENSINGTON_TILE.terrain&&!world.buildingShadows){
++   const href=location.href;
++   kEligible=()=>href===location.href&&!!mainland&&!showBuildingShadows&&!world.activeGroundGrade&&
++    roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&v.sourceAtlasSha256===KENSINGTON_TILE.atlas;
++   const source=v.observeKensingtonStock(renderer,camera,kDispatch);
++   void import('./render/kensington/pilot.ts').then(m=>{
++    kPilot=m.makeKensingtonPilot(renderer,scene,camera,source,kDispatch,kFlight,
++     ()=>view===3&&kD()>173&&kD()<800&&Math.hypot(camera.position.x+33799,camera.position.z-6475)<450&&camera.position.y<205,
++     import.meta.env.BASE_URL);
++    window.addEventListener('pagehide',()=>kPilot?.close(),{once:true});
++    renderer.domElement.addEventListener('webglcontextlost',()=>kPilot?.close(),{once:true});
++   }).catch(()=>{});
++  }
+   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
+   if(eastRoofChoice(peerSearch)==='standard'&&terrainSha==='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d'&&terrain.coastalRefinements.includes('east-cliff-v1'))v.enableStandardEastRoofs();
+   if(eastRimAsked)eastRimRead=v.observeEastRimOwner();
+@@ -1674,6 +1710,23 @@
+   !renderer.xr.isPresenting&&!renderer.shadowMap.enabled&&!scene.overrideMaterial&&!renderer.clippingPlanes.length&&
+   !renderer.localClippingEnabled&&renderer.capabilities.logarithmicDepthBuffer&&!camera.reversedDepth&&camera.layers.mask===1&&
+   gl.getContextAttributes()?.depth===true&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
++ const kReadCurrent=()=>{
++  if(!(gl instanceof WebGL2RenderingContext)||gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)!==null||gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null||gl.isContextLost())throw Error('Kensington readback not on current default framebuffer');
++  const data=new Uint8Array(1200*760*4);
++  gl.readPixels(0,0,1200,760,gl.RGBA,gl.UNSIGNED_BYTE,data);
++  if(gl.getError()!==gl.NO_ERROR)throw Error('Kensington native readback fault');
++  let ascii='';for(let i=0;i<data.length;i+=32768)ascii+=String.fromCharCode(...data.subarray(i,i+32768));
++  return {rgba:btoa(ascii),nativeCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,
++   raster:[gl.drawingBufferWidth,gl.drawingBufferHeight,innerWidth,innerHeight,devicePixelRatio],
++   format:[gl.RED_BITS,gl.GREEN_BITS,gl.BLUE_BITS,gl.ALPHA_BITS,gl.DEPTH_BITS,gl.SAMPLES].map(x=>gl.getParameter(x))};
++ };
++ const kNative=(paint:()=>void)=>{
++  const arrays=gl.drawArrays,elements=gl.drawElements,trace:number[][]=[];
++  gl.drawArrays=function(mode,start,count){Reflect.apply(arrays,this,[mode,start,count]);trace.push([0,mode,start,count]);};
++  gl.drawElements=function(mode,count,type,offset){Reflect.apply(elements,this,[mode,count,type,offset]);trace.push([1,mode,count,type,offset]);};
++  try{paint();}finally{gl.drawArrays=arrays;gl.drawElements=elements;}
++  return {...kReadCurrent(),trace};
++ };
+  const submitWorld=()=>{
+   const stopWest2=world.beginWest2RimDraw(camera);
+   try{
+@@ -1685,6 +1738,21 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(kPilot){
++     const eligible=kRequested&&!kConsumed&&kPilot.active()&&kFlight()&&ui.mode==='flight'&&view===3&&kD()>=182&&kD()<=270&&
++      gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&gl.getParameter(gl.SAMPLES)===4;
++     const paint=()=>renderer.render(scene,camera);
++     const token=()=>[camera.projectionMatrix.toArray(),camera.matrixWorldInverse.toArray(),camera.position.toArray()];
++     if(eligible){
++      kConsumed=true;kRequested=false;const first=kNative(paint),old=token();
++      const candidate=kPilot, final=kNative(()=>{kDrawn=candidate.draw(paint);});
++      const now=token();if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe changed camera');
++      const q1=first.trace.filter(v=>v.join(',')==='0,4,0,28686'),q2=final.trace.filter(v=>v.join(',')==='1,4,28602,5123,0');
++      kReadback={source:first,finish:final,mounted:kDrawn&&q1.length===1&&q2.length===1,
++       position:camera.position.toArray(),view,d:kD(),time:f.time,vit:[[f.x,f.y,f.z],f.heading,f.bank,f.pitch],projection:now[0],inverse:now[1]};
++     }else kDrawn=kPilot.draw(paint);
++     if(kDrawn)kWorldFrames++;
++    }
+     else renderer.render(scene,camera);
+    }finally{stopSouth21?.();}
+   }finally{stopWest2?.();}
+@@ -1726,6 +1794,16 @@
+   });
+  }
+  const standardWorld=()=>{
++  if(kPilot&&!envelopeStudy){
++   kDrawn=false;standardBody();
++   const label='Kensington Broadway buildings';
++   if(kDispatch()){
++    kPilot.prepare();const phase=kPilot.phase();
++    ui.setLocalScenery(label,phase,false,phase==='ready'?'The detailed Kensington building is ready for this pass.':
++      phase==='waiting'?'Loading the Kensington building. You can begin with original scenery.':'The original Kensington buildings will be used.','replace');kLabel=true;
++   }else if(kLabel){ui.setLocalScenery(label,'other');kLabel=false;}
++   return;
++  }
+   if(!envelopeStudy){standardBody();return;}
+   envelopeStudy.paint(standardBody);
+   if(ui.mode==='dispatch'&&SITES[activeSite].id===ORDINARY_V2_SITE){
+--- a/src/render/buildings.ts
++++ b/src/render/buildings.ts
+@@ -1,3 +1,4 @@
++import {KENSINGTON_TILE as Q236,signedKensingtonAtlasOwner} from './kensington/route-option.ts';
+ import type {ReadyOwner,studyRows} from '../ordinary-flight/owner.ts';
+ import {SOURIS_CIVIC_FRONT,type FrontOwner} from './souris-civic-front.ts';
+ import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
+@@ -260,6 +261,13 @@
+    p.mesh.parent===this.scene&&p.mesh.visible&&p.mesh.geometry===p.geometry&&this.montagueCivicWhole(p.geometry)&&p.mesh.material===p.material&&
+    p.material===this.montagueMat&&p.material.visible&&this.scene.environment===p.sky&&this.montagueMat.uniforms.montagueSky.value===p.sky;
+  }
++ private kensingtonObserver?:Readonly<{renderer:THREE.WebGLRenderer;camera:THREE.PerspectiveCamera;eligible:()=>boolean}>;
++ private kensingtonPaint?:Readonly<{owner:THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>;stockMaterial:THREE.ShaderMaterial;current:()=>boolean}>;
++ observeKensingtonStock(renderer:THREE.WebGLRenderer,camera:THREE.PerspectiveCamera,eligible:()=>boolean){
++  if(this.shadowedBuildings||this.atlasHash!==Q236.atlas||!globalThis.crypto?.subtle)return ()=>undefined;
++  this.kensingtonObserver={renderer,camera,eligible};
++  return ()=>{const q=this.kensingtonPaint;return q?.current()?q:undefined;};
++ }
+  private tiles:BoundTile[]=[];private pack:PackedBytes;private t:Terrain;private scene:THREE.Scene;
+  private meshes=new Map<string,THREE.Mesh>();private loading=new Set<string>();private wanted=new Set<string>();private work:BoundTile[]=[];private failed=new Set<string>();
+  private readonly fitted:boolean;private readonly farms:boolean;private readonly homes:boolean;private readonly atlasHash:string|undefined;
+@@ -913,6 +921,7 @@
+    const near=this.tiles.filter(t=>d(t)<5300).sort((a,b)=>d(a)-d(b));this.wanted=new Set(near.map(a=>a.id));
+    this.work=near.filter(t=>!this.meshes.has(t.id)&&!this.loading.has(t.id)&&!this.failed.has(t.id));
+    for(const [id,m] of this.meshes)if(!this.wanted.has(id)){
++    if(this.kensingtonPaint?.owner===m)this.kensingtonPaint=undefined;
+     if(this.seawardRoofSource?.mesh===m)this.seawardRoofSource=undefined;
+     if(this.ridgeOwner?.mesh===m)this.ridgeOwner=undefined;
+     if(id===FOUNDERS_WEST.id){this.foundersWest?.dispose();this.foundersWest=undefined;}
+@@ -1269,14 +1278,18 @@
+    const nativeChurch=this.standardIndianRiver&&!!this.residentProofIndex&&indianRiverResidentTile(this.atlasHash,tile);
+    let primBytes:ArrayBuffer|undefined;
+    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
++   const kensington=this.kensingtonObserver&&tile.id===Q236.id&&tile.offset===Q236.offset&&tile.bytes===Q236.bytes&&tile.count===Q236.count?
++    this.kensingtonObserver:undefined;
++   let kensingtonWire:ArrayBuffer|undefined;
+    let terminalBytes:ArrayBuffer|undefined;
+-   if(ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
++   if(kensington||ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+     const raw=await this.pack.read(tile.offset,tile.bytes);
+     if(this.qaOrdinaryTile(tile))qaEnvelopeWire=raw; // borrow existing signed read; never change read/decode path
+     // Only the signed downtown chunk needs this check, with no duplicate
+     // download and an unchanged stock decoder on a crypto or pin failure.
+     const downtownCheck=downtown?downtownWireAllows(downtown,raw):undefined;
+     features=await Buildings.decodeChunk(raw);
++    if(kensington)kensingtonWire=raw;
+     if(schoolLink)schoolWire=raw;
+     if(foundersWest)foundersWire=raw;
+     if(tapped||eastVillageTap||rimTap)observed=raw;
+@@ -1333,6 +1346,21 @@
+    if(seawardRoofBytes&&this.residentProofIndex&&this.atlasHash)
+     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};
+    this.meshes.set(tile.id,mesh);this.scene.add(mesh);if(wharf)this.scene.add(wharf);
++   if(kensington&&kensingtonWire&&mesh.material===this.mat&&mesh.onAfterRender===THREE.Object3D.prototype.onAfterRender&&
++     this.mat.vertexShader===buildingV&&this.mat.fragmentShader===buildingF()){
++    const stock=this.pinAuthoredOwner(mesh),wire=kensingtonWire,mat=this.mat,owner=mesh;
++    const isStock=()=>this.kensingtonObserver===kensington&&this.wanted.has(tile.id)&&this.meshes.get(tile.id)===owner&&
++     stock.baseOwner()&&owner.geometry===stock.stock&&!this.shadowedBuildings;
++    let authenticated=false;
++    void signedKensingtonAtlasOwner(this.atlasHash,tile,wire,features).then(ok=>authenticated=ok).catch(()=>{});
++    const after:typeof mesh.onAfterRender=(r,scene,camera,g,m)=>{
++     if(!authenticated||!kensington.eligible()||r!==kensington.renderer||scene!==this.scene||camera!==kensington.camera||
++       g!==stock.stock||m!==mat||!isStock()||owner.onAfterRender!==after||r.getContext().isContextLost())return;
++     if(this.kensingtonPaint?.owner!==owner)
++      this.kensingtonPaint={owner,stockMaterial:mat,current:()=>authenticated&&isStock()&&owner.onAfterRender===after};
++    };
++    mesh.onAfterRender=after;
++   }
+    const qaRoster=qaEnvelopeWire&&this.qaOrdinaryRows.get(mesh);
+    if(qaRoster&&qaEnvelopeWire&&this.qaOrdinaryModule){
+     const stockGeom=mesh.geometry, still=()=>this.qaOrdinaryTile(tile)&&this.wanted.has(tile.id)&&
+--- /dev/null
++++ b/src/render/kensington/exact-shell.generated.ts
+@@ -0,0 +1,203 @@
++export const SHELL={
++  "schema": "kensington-original-relative-corner-1",
++  "scope": "Exact signed virtual contour and roof support, no location, site identity, surveyed sizes or openings.",
++  "owner": "q032122",
++  "row": 236,
++  "oldSpan": [
++    15333,
++    15417
++  ],
++  "wallSpan": [
++    15333,
++    15393
++  ],
++  "roofSpan": [
++    15393,
++    15417
++  ],
++  "hero": 5,
++  "road": 8,
++  "secondary": 3,
++  "cornerReturn": 7,
++  "signedNativePosition": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
++  "selectedPosition": "ffccb8c9bb06e4f0774a2f021fc2cbcc2c81ff7b46e415e756f03a7d1df78e43",
++  "signedOwner": "f85f4770827eb4dafbef690ce3b4bb6d47d59418676a09d6188f45bd4d187daa",
++  "sourceFeature": "89f6e144275aaed0559c2e9988b559198ef4631238925b757a374ebe55e73b35",
++  "sourceLaneSHA256": {
++    "position": "c36e0eebbe4d8921bcb9231d793d5c94c81a93d33acabbd7b4e014feff2f3ddf",
++    "normal": "5dda5182442ff64d7d2a2fb81260c41a5d64ec1beef5966ecc3034d05baf4a06",
++    "uv": "8cbf7a714e1eccd9c233c728f5d0d70d5b0eac6ffd4c88ea76ddbf1a4ed78b6e",
++    "topFlag": "5bbcbddbbf403a16697195b083d01a80f96f9c44438d2c869e88a22dea733126",
++    "color": "7cb8b12f0f03c26fdf1b893fdcc1a758d14cfde83a701ac1f874ae10dcc0208b",
++    "facadeStyle": "20f4406aff0f83316eafae433604e2177a1a680a4694996ee80dd35b1ba858ce"
++  },
++  "toeRangeM": 0.7314529418945312,
++  "areaM2": 229.93926706165075,
++  "capY": 10.920366287231445,
++  "oldWallLinear": [
++    0.47353148460388184,
++    0.3967552185058594,
++    0.2746773064136505
++  ],
++  "oldCapLinear": [
++    0.0666259378194809,
++    0.09758734703063965,
++    0.08228270709514618
++  ],
++  "corners": [
++    {
++      "xz": [
++        12.372264224476426,
++        -9.270351363810708
++      ],
++      "toe": 0.20599365234375
++    },
++    {
++      "xz": [
++        12.376823591327227,
++        -1.0279045794784798
++      ],
++      "toe": 0.28891754150390625
++    },
++    {
++      "xz": [
++        22.67449062880314,
++        -1.072318268946157
++      ],
++      "toe": 0
++    },
++    {
++      "xz": [
++        22.627600320843417,
++        7.637689799109346
++      ],
++      "toe": 0.04046821594238281
++    },
++    {
++      "xz": [
++        13.214062105490612,
++        7.6087172814666495
++      ],
++      "toe": 0.3205852508544922
++    },
++    {
++      "xz": [
++        13.249154514912199,
++        0
++      ],
++      "toe": 0.27484130859375
++    },
++    {
++      "xz": [
++        0,
++        0
++      ],
++      "toe": 0.6399955749511719
++    },
++    {
++      "xz": [
++        -0.014043798734819035,
++        -0.8675485864124124
++      ],
++      "toe": 0.6376419067382812
++    },
++    {
++      "xz": [
++        -3.849536709298071,
++        -0.8385514184269257
++      ],
++      "toe": 0.7314529418945312
++    },
++    {
++      "xz": [
++        -3.945457363480974,
++        -9.247188139902224
++      ],
++      "toe": 0.6633377075195312
++    }
++  ],
++  "sourceRoofTri": [
++    [
++      1,
++      0,
++      9
++    ],
++    [
++      9,
++      8,
++      7
++    ],
++    [
++      7,
++      6,
++      5
++    ],
++    [
++      5,
++      4,
++      3
++    ],
++    [
++      3,
++      2,
++      1
++    ],
++    [
++      1,
++      9,
++      7
++    ],
++    [
++      5,
++      3,
++      1
++    ],
++    [
++      1,
++      7,
++      5
++    ]
++  ],
++  "roofTri": [
++    [
++      1,
++      0,
++      9
++    ],
++    [
++      9,
++      8,
++      7
++    ],
++    [
++      7,
++      6,
++      5
++    ],
++    [
++      5,
++      4,
++      3
++    ],
++    [
++      3,
++      2,
++      1
++    ],
++    [
++      1,
++      9,
++      7
++    ],
++    [
++      5,
++      3,
++      1
++    ],
++    [
++      1,
++      7,
++      5
++    ]
++  ]
++} as const;
+--- /dev/null
++++ b/src/render/kensington/frame-owner.ts
+@@ -0,0 +1,122 @@
++import {BufferAttribute, BufferGeometry, InterleavedBufferAttribute, FrontSide, Group, Mesh, Scene, ShaderMaterial} from 'three';
++import {detachOrdinaryKensingtonOwner as freezeSigned} from './virtual-owner.ts';
++
++type Stock = Mesh<BufferGeometry, ShaderMaterial>;
++type Replacement = Readonly<{group:Group;dispose:()=>void}>;
++type Inputs = Readonly<{
++ owner:Stock; stockMaterial:ShaderMaterial; scene:Scene; allowed:()=>boolean;
++ matchesPaint:(renderer:unknown,camera:unknown)=>boolean;
++ load:(signal:AbortSignal)=>Promise<Replacement|undefined>;
++}>;
++/** Single-frame route study, not a default scenery feature. Retain the exact
++ * original tile object, shader, render ordering, and all other vertex IDs.
++ * The candidate and signed residual exist only inside a synchronous draw. */
++export function stageKensingtonEnvelope(i:Inputs){
++ const {owner,scene}=i,stock=owner.geometry,mat=owner.material,before=owner.onBeforeRender,after=owner.onAfterRender;
++ const [version,vertex,fragment]=[mat.version,mat.vertexShader,mat.fragmentShader],world=owner.matrixWorld.clone();
++ const layer=owner.layers.mask,order=owner.renderOrder,position=owner.position.clone(),
++   rotation=owner.quaternion.clone(),scale=owner.scale.clone();
++ const materialPin=()=>[mat.side,mat.visible,mat.colorWrite,mat.transparent,mat.blending,mat.depthWrite,mat.depthTest,
++   mat.depthFunc,mat.alphaTest,mat.alphaToCoverage,mat.polygonOffset,mat.polygonOffsetFactor,mat.polygonOffsetUnits,
++   mat.stencilWrite,mat.fog,mat.lights,mat.toneMapped,mat.clippingPlanes,mat.onBeforeCompile,mat.customProgramCacheKey];
++ const initialMaterial=materialPin();
++ const controller=new AbortController();
++ let candidate:Replacement|undefined,residual:Awaited<ReturnType<typeof freezeSigned>>;
++ let artIntact:(()=>boolean)|undefined,placement:typeof world|undefined;
++ let usable=false,busy=false,unavailable=false,staged=false,artPaints=0,residualPaints=0;
++ const untouched=(geometry=stock)=>owner.parent===scene&&owner.visible&&owner.geometry===geometry&&owner.material===mat&&mat===i.stockMaterial&&
++   mat.isShaderMaterial&&mat.visible&&mat.colorWrite&&!mat.transparent&&mat.depthWrite&&mat.depthTest&&
++   mat.version===version&&mat.vertexShader===vertex&&mat.fragmentShader===fragment&&
++   owner.onBeforeRender===before&&owner.onAfterRender===after&&owner.layers.mask===layer&&order===owner.renderOrder&&
++   !owner.castShadow&&owner.matrixWorld.equals(world)&&owner.matrixAutoUpdate&&owner.position.equals(position)&&
++   owner.quaternion.equals(rotation)&&owner.scale.equals(scale)&&
++   materialPin().every((v,index)=>Object.is(v,initialMaterial[index]));
++ const clear=()=>{const r=residual,c=candidate;residual=candidate=undefined;c?.dispose();r?.dispose();};
++ const stop=()=>{unavailable=true;controller.abort();usable=false;if(!busy)clear();};
++ const still=()=>!unavailable&&i.allowed()&&untouched();
++ const nodeSafe=(g:Group)=>{let count=0,passes=0;const checks:(()=>boolean)[]=[];
++   if(g.parent||g.children.length<1||g.matrixAutoUpdate||g.visible)return false;
++   g.traverse(o=>{
++    if(o===g)return;
++    if(!(o instanceof Mesh)||o.parent!==g||!o.matrixAutoUpdate||!o.position.equals(zeroPosition)||
++        !o.quaternion.equals(unitQuaternion)||!o.scale.equals(unitScale)||o.castShadow||o.receiveShadow||
++        !o.visible||o.customDepthMaterial||o.customDistanceMaterial||o.renderOrder!==0||o.layers.mask!==layer||Array.isArray(o.material))return;
++    const n=o.geometry.index?.count??o.geometry.getAttribute('position')?.count??0,m=o.material;
++    if(n<=0||n%3||m.transparent||m.side!==FrontSide||!m.visible||!m.depthTest||!m.depthWrite||m.alphaTest)return;
++    const geometry=o.geometry, idx=geometry.index, attrs=Object.entries(geometry.attributes as Record<string,BufferAttribute|InterleavedBufferAttribute>).map(([name,a])=>
++     ({name,a,array:a.array,version:'version'in a?a.version:a.data.version,gpuType:'gpuType'in a?a.gpuType:undefined}));
++    if(geometry.groups.length||geometry.drawRange.start!==0||geometry.drawRange.count!==Infinity||
++       geometry.indirect||Object.keys(geometry.morphAttributes).length)return;
++    const keys=['map','normalMap','aoMap','roughnessMap','metalnessMap','depthTest','depthWrite','colorWrite','transparent',
++      'alphaTest','alphaToCoverage','side','version','polygonOffset','blending','stencilWrite','customProgramCacheKey','onBeforeCompile'] as const;
++    const records=m as unknown as Record<typeof keys[number],unknown>, original=keys.map(k=>records[k]);
++    const tex=original.filter(v=>!!v&&typeof v==='object'&&'isTexture'in v).map(v=>{
++     const t=v as import('three').Texture,vv=t.version,source=t.source,sv=source.version;
++     return ()=>t.version===vv&&t.source===source&&source.version===sv;
++    });
++    checks.push(()=>o.parent===g&&o.geometry===geometry&&o.material===m&&o.visible&&!o.castShadow&&!o.receiveShadow&&
++     o.position.equals(zeroPosition)&&o.quaternion.equals(unitQuaternion)&&o.scale.equals(unitScale)&&
++     o.layers.mask===layer&&o.renderOrder===0&&o.matrixAutoUpdate&&geometry.index===idx&&!geometry.indirect&&
++     !geometry.groups.length&&geometry.drawRange.start===0&&geometry.drawRange.count===Infinity&&
++     !Object.keys(geometry.morphAttributes).length&&Object.keys(geometry.attributes).length===attrs.length&&
++     attrs.every(p=>geometry.getAttribute(p.name)===p.a&&p.a.array===p.array&&
++      ('version'in p.a?p.a.version:p.a.data.version)===p.version&&('gpuType'in p.a?p.a.gpuType:undefined)===p.gpuType)&&
++     keys.every((k,j)=>Object.is(records[k],original[j]))&&tex.every(t=>t()));
++    count+=n/3;passes++;
++   });
++   if(count!==5236||passes!==13||g.children.length!==13)return;
++   const nodes=g.children.slice();
++   return ()=>g.children.length===13&&!g.matrixAutoUpdate&&nodes.every((n,j)=>g.children[j]===n)&&checks.every(p=>p());
++ };
++ const identity=new Group(),zeroPosition=identity.position,unitQuaternion=identity.quaternion,unitScale=identity.scale;
++ const prepare=async()=>{
++   if(staged||!still())return false;staged=true;
++   let q:typeof residual,c:Replacement|undefined;
++   try{
++    q=await freezeSigned(stock,world);
++    if(!q?.verified()||!still())return false;
++    c=await i.load(controller.signal);
++    const pin=c?nodeSafe(c.group):undefined;
++    if(!q.verified()||!c||!pin||!still())return false;
++    artIntact=pin;placement=q.placement;
++    c.group.matrix.copy(placement);c.group.matrixWorldNeedsUpdate=true;
++    for(const o of c.group.children){
++     if(!(o instanceof Mesh))return false;
++     const previous=o.onAfterRender,geometry=o.geometry,material=o.material;
++     o.onAfterRender=(r,s,c,g,m,group)=>{
++      previous.call(o,r,s,c,g,m,group);
++      if(busy&&s===scene&&g===geometry&&m===material&&i.matchesPaint(r,c))artPaints++;
++     };
++    }
++    residual=q;candidate=c;q=c=undefined;usable=true;return true;
++   }catch{return false;}finally{c?.dispose();q?.dispose();}
++ };
++ const draw=(submit:()=>void)=>{
++   if(busy)throw new Error('Kensington submission is not reentrant');
++   if(!usable||!candidate||!residual){submit();return false;}
++   if(!still()){stop();submit();return false;}
++   const r=residual,c=candidate;
++   if(c.group.parent||c.group.visible||!placement||!c.group.matrix.equals(placement)||!artIntact?.()||!r.shape()){stop();submit();return false;}
++   busy=true;artPaints=residualPaints=0;
++   const afterResidual:typeof owner.onAfterRender=(r,s,c,g,m,group)=>{
++    after.call(owner,r,s,c,g,m,group);
++    if(busy&&s===scene&&g===rGeo&&m===mat&&i.matchesPaint(r,c))residualPaints++;
++   };
++   const rGeo=r.geometry;let mounted=false;
++   try{
++    scene.add(c.group);
++    if(!still()||c.group.parent!==scene||!artIntact?.()||!r.shape()){stop();submit();return false;}
++    owner.geometry=rGeo;owner.onAfterRender=afterResidual;c.group.visible=true;submit();
++    mounted=residualPaints===1&&artPaints>=1&&artPaints<=13;
++   }finally{
++    c.group.visible=false;
++    if(owner.geometry===rGeo)owner.geometry=stock;
++    if(owner.onAfterRender===afterResidual)owner.onAfterRender=after;
++    if(scene.children.includes(c.group))scene.remove(c.group);
++    busy=false;if(unavailable||!untouched())stop();
++   }
++   if(!mounted){stop();submit();}
++   return mounted;
++ };
++ return Object.freeze({prepare,draw,dispose:stop});
++}
+--- /dev/null
++++ b/src/render/kensington/pilot.ts
+@@ -0,0 +1,64 @@
++import {PerspectiveCamera,Scene,WebGLRenderer} from 'three';
++import type {Buildings} from '../buildings.ts';
++import {stageKensingtonEnvelope} from './frame-owner.ts';
++import {admitKensingtonPortable,KENSINGTON_PORTABLE_BYTES} from './portable-art.ts';
++
++type Source=ReturnType<Buildings['observeKensingtonStock']>;
++const label='Kensington Broadway buildings';
++export const KENSINGTON_PREVIEW_LABEL=label;
++/** Internal real-scene pilot. Own no lights, shaders, physics or tile
++ * streaming. No rebuild or timer while an inactive/default route is drawn. */
++export function makeKensingtonPilot(r:WebGLRenderer,scene:Scene,camera:PerspectiveCamera,source:Source,
++ preparation:()=>boolean,live:()=>boolean,visualRange:()=>boolean,baseUrl:string){
++ const context=r.getContext(),environment=scene.environment,environmentVersion=environment?.version, exposure=r.toneMappingExposure;
++ const normal=()=>r.getContext()===context&&!context.isContextLost()&&!r.getRenderTarget()&&!r.xr.isPresenting&&
++  !r.shadowMap.enabled&&!r.localClippingEnabled&&!r.clippingPlanes.length&&!scene.overrideMaterial&&
++  scene.environment===environment&&!!environment&&environment.version===environmentVersion&&scene.fog===null&&
++  r.toneMappingExposure===exposure&&camera.layers.mask===1&&r.capabilities.logarithmicDepthBuffer;
++ let lease:ReturnType<typeof stageKensingtonEnvelope>|undefined,serial=0,
++ state:'waiting'|'ready'|'stock'='waiting',admitted=false,closed=false;
++ const current=(nonce:number)=>!closed&&nonce===serial&&normal()&&(preparation()||admitted&&live());
++ const stop=()=>{serial++;admitted=false;lease?.dispose();lease=undefined;state='waiting';};
++ const retire=()=>{stop();state='stock';};
++ const close=()=>{closed=true;retire();};
++ const prepare=()=>{
++  if(closed||state!=='waiting'||lease||!preparation()||!normal())return;
++  const q=source();if(!q)return;
++  const nonce=serial;
++  const session=stageKensingtonEnvelope({...q,scene,matchesPaint:(renderer,c)=>renderer===r&&c===camera,allowed:()=>q.current()&&current(nonce),load:async signal=>{
++   const url=new URL(baseUrl+'pilot/broadway-236-corner-flight-lod1.glb',location.href);
++   if(url.origin!==location.origin)return;
++   const response=await fetch(url,{signal,credentials:'same-origin',redirect:'error'});
++   if(!response.ok||!response.body)return;
++   const reader=response.body.getReader();const bytes=new Uint8Array(KENSINGTON_PORTABLE_BYTES);let used=0;
++   try{
++    for(;;){const v=await reader.read();if(v.done)break;
++      if(used+v.value.length>bytes.length){await reader.cancel();return;}
++      bytes.set(v.value,used);used+=v.value.length;}
++   }finally{reader.releaseLock();}
++   if(used!==bytes.length||signal.aborted)return;
++   const a=await admitKensingtonPortable(bytes.buffer,signal);if(!a)return;
++   try{
++    await r.compileAsync(a.group,camera,scene);
++    if(!signal.aborted&&current(nonce))return a;
++   }catch{/* The original remains available after a PBR link failure. */}
++   a.dispose();
++  }});
++  lease=session;
++  void session.prepare().then(ready=>{
++   if(lease!==session||serial!==nonce)return;
++   state=ready?'ready':'stock';
++  });
++ };
++ const begin=(trusted:boolean)=>{
++  if(!trusted||state!=='ready'||!preparation()||!normal()||!source()){retire();return false;}
++  admitted=true;return true;
++ };
++ const draw=(paint:()=>void)=>{
++  if(!admitted){paint();return false;}
++  if(!live()||!normal()||!source()){retire();paint();return false;}
++  if(!visualRange()){paint();return false;}
++  return lease?.draw(paint)??(paint(),false);
++ };
++ return Object.freeze({prepare,begin,draw,close,stop,phase:()=>state,active:()=>admitted});
++}
+--- /dev/null
++++ b/src/render/kensington/portable-art.ts
+@@ -0,0 +1,57 @@
++import {BufferGeometry, Group, Mesh, MeshStandardMaterial, Object3D, Texture} from 'three';
++import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
++
++export const KENSINGTON_PORTABLE_BYTES=1329188;
++export const KENSINGTON_PORTABLE_SHA='d9fbb529b4504568c30731c5217a96204fbfc661d351a9e129fc5affd54ded8f';
++const pixelBudget=6_624_684;
++/** The exact original self-contained asset is verified before any loader
++ * work. No environment, fog, light, shader or renderer state is rewritten. */
++export async function admitKensingtonPortable(bytes:ArrayBuffer,signal:AbortSignal){
++ if(signal.aborted||bytes.byteLength!==KENSINGTON_PORTABLE_BYTES||!globalThis.crypto?.subtle)return;
++ const data=bytes.slice(0);
++ const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
++ if(signal.aborted||actual!==KENSINGTON_PORTABLE_SHA)return;
++ const gltf=await new GLTFLoader().parseAsync(data,'');
++ const root=new Group(),geometry=new Set<BufferGeometry>(),materials=new Set<MeshStandardMaterial>(),tex=new Set<Texture>();
++ const photos=new Set<ImageBitmap>();
++ let closed=false,unsafe=false,total=0;
++ const dispose=()=>{
++  if(closed)return;closed=true;
++  root.clear();gltf.scene.clear();
++  for(const g of geometry)g.dispose();for(const m of materials)m.dispose();for(const t of tex)t.dispose();
++  for(const b of photos)b.close();
++ };
++ const meshes:Mesh<BufferGeometry,MeshStandardMaterial>[]=[];
++ try{
++  gltf.scene.traverse(o=>{
++   const idPos=o.position.lengthSq()===0&&o.quaternion.x===0&&o.quaternion.y===0&&o.quaternion.z===0&&o.quaternion.w===1&&
++    o.scale.x===1&&o.scale.y===1&&o.scale.z===1;
++   if(!idPos)unsafe=true;
++   if(!(o instanceof Mesh)){
++    if(o.constructor!==Group&&o.constructor!==Object3D)unsafe=true;
++    return;
++   }
++   geometry.add(o.geometry);
++   const ms=Array.isArray(o.material)?o.material:[o.material];
++   for(const m of ms){
++    materials.add(m);for(const t of [m.map,m.normalMap,m.aoMap,m.roughnessMap,m.metalnessMap]){
++     if(t instanceof Texture){tex.add(t);if(typeof ImageBitmap==='function'&&t.image instanceof ImageBitmap)photos.add(t.image);}
++    }
++   }
++   if(ms.length!==1||o.material.constructor!==MeshStandardMaterial||o.children.length!==0){unsafe=true;return;}
++   meshes.push(o);
++  });
++  const bitmaps=new Set<object>();
++  for(const t of tex){
++   const img=t.image as {width:number;height:number}|undefined;
++   if(!img||!Number.isInteger(img.width)||!Number.isInteger(img.height)||img.width<1||img.height<1){unsafe=true;break;}
++   if(!bitmaps.has(img)){bitmaps.add(img);total+=4*img.width*img.height;}
++  }
++  if(signal.aborted||unsafe||gltf.animations.length||gltf.cameras.length||meshes.length!==13||bitmaps.size!==6||total!==pixelBudget){
++   dispose();return;
++  }
++  for(const m of meshes){m.removeFromParent();root.add(m);}
++  root.visible=false;root.matrixAutoUpdate=false;
++  return Object.freeze({group:root,dispose});
++ }catch(e){dispose();throw e;}
++}
+--- /dev/null
++++ b/src/render/kensington/route-option.ts
+@@ -0,0 +1,42 @@
++export const KENSINGTON_TILE=Object.freeze({
++ id:'q032122',offset:1_025_140,bytes:21_926,count:528,ordinal:236,
++ atlas:'538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557',
++ wire:'f85f4770827eb4dafbef690ce3b4bb6d47d59418676a09d6188f45bd4d187daa',
++ feature:'89f6e144275aaed0559c2e9988b559198ef4631238925b757a374ebe55e73b35',
++ terrain:'661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d',
++});
++export const KENSINGTON_ROUTE=Object.freeze({
++ id:'kensington-broadway-low',name:'Kensington · Broadway low pass',region:'Prince County',
++ lon:-63.638665272027886,lat:46.43905123782805,heading:336.6405980275391,height:59,
++ note:'Start southeast of central Kensington. Virtual sightseeing only.',
++});
++const flag='kensingtonEnvelope';
++/** A proposed opt-in comparison keeps the normal route roster, downloads
++ * and shader path identical when the flag is absent. Both arms inherit the
++ * original Standard scene and departure, not a different scenery profile. */
++export function kensingtonEnvelopeChoice(raw:string):'stock'|'art'|undefined{
++ const params=new URLSearchParams(raw),pieces=raw.replace(/^\?/,'').split('&'),
++  departure=params.getAll('departure'),f=params.getAll(flag),d=params.getAll('diagnostics'),observer=params.getAll('sceneryObserver');
++ if(pieces.length<3||pieces.length>4||
++    pieces.some(x=>x!=='departure='+KENSINGTON_ROUTE.id&&x!==flag+'=0'&&x!==flag+'=1'&&x!=='diagnostics'&&x!=='diagnostics='&&x!=='sceneryObserver')||
++    departure.length!==1||departure[0]!==KENSINGTON_ROUTE.id||!pieces.includes('departure='+KENSINGTON_ROUTE.id)||
++    f.length!==1||!['0','1'].includes(f[0])||!pieces.includes(flag+'='+f[0])||
++    observer.length!==1||observer[0]!==''||d.length>1||d.some(x=>x!=='')||[...params.keys()].some(k=>k!=='departure'&&k!=='diagnostics'&&k!=='sceneryObserver'&&k!==flag))return;
++ return f[0]==='1'?'art':'stock';
++}
++function valid(t:{id:string;offset:number;bytes:number;count:number},atlas?:string){
++ const k=KENSINGTON_TILE;return atlas===k.atlas&&t.id===k.id&&t.offset===k.offset&&t.bytes===k.bytes&&t.count===k.count;
++}
++export async function signedKensingtonAtlasOwner(atlas:string|undefined,
++ t:Parameters<typeof valid>[0],wire:ArrayBuffer,features:readonly unknown[]){
++ const k=KENSINGTON_TILE;
++ if(!valid(t,atlas)||wire.byteLength!==k.bytes||features.length!==k.count||!globalThis.crypto?.subtle)return false;
++ const row=JSON.stringify(features[k.ordinal]);
++ if(!row)return false;
++ const data=wire.slice(0),digest=async(buf:ArrayBufferView|ArrayBuffer)=>{
++  const ab=ArrayBuffer.isView(buf)?Uint8Array.from(new Uint8Array(buf.buffer,buf.byteOffset,buf.byteLength)).buffer:buf;
++  return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',ab)),c=>c.toString(16).padStart(2,'0')).join('');
++ };
++ const [a,b]=await Promise.all([digest(data),digest(new TextEncoder().encode(row))]);
++ return a===k.wire&&b===k.feature&&JSON.stringify(features[k.ordinal])===row;
++}
+--- /dev/null
++++ b/src/render/kensington/virtual-owner.ts
+@@ -0,0 +1,88 @@
++import {BufferAttribute,BufferGeometry,FloatType,Matrix4,Vector3} from 'three';
++import {SHELL} from './exact-shell.generated.ts';
++const spec=[['position',3],['normal',3],['uv',2],['color',3],['topFlag',1],['facadeStyle',1]] as const;
++const RAW=28686,EPS=1e-6;
++const originalM=[1,0,0,0,0,1,0,0,0,0,1,0,-35005.16259676461,0,6886.095655302002,1] as const;
++const bytes=(v:ArrayBufferView)=>new Uint8Array(v.buffer,v.byteOffset,v.byteLength);
++const pin=async(v:ArrayBufferView)=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',Uint8Array.from(bytes(v))))].map(z=>z.toString(16).padStart(2,'0')).join('');
++/** Original AEB tile alternative for one optional scene proof only. It
++ * retains the same source attributes on the same indexed vertex IDs, in the
++ * same triangle order, except for the independently authored whole row.
++ * It makes no assumptions that the old material is compatible or that a new
++ * draw was authorized. Never mutates the source, camera, or scene. */
++export async function detachOrdinaryKensingtonOwner(g:BufferGeometry,signedWorld:Matrix4){
++ if(!globalThis.crypto?.subtle||!(g instanceof BufferGeometry)||!(signedWorld instanceof Matrix4)||
++  g.index||g.indirect||g.groups.length||g.drawRange.start!==0||g.drawRange.count!==Infinity||
++  Object.keys(g.morphAttributes).length||Object.keys(g.attributes).length!==spec.length||
++  !signedWorld.elements.every((v,i)=>Object.is(v,originalM[i])))return;
++ const take=spec.map(([name,size])=>{
++  const a=g.getAttribute(name);
++  if(!(a instanceof BufferAttribute)||a.normalized||a.gpuType!==FloatType||a.count!==RAW||a.itemSize!==size||
++    (name==='facadeStyle'?!(a.array instanceof Uint8Array):!(a.array instanceof Float32Array)))return;
++  return {name,size,a,raw:a.array,bytes:bytes(a.array).slice(),version:a.version};
++ });
++ if(take.some(x=>!x))return;
++ const a=take as NonNullable<typeof take[number]>[];
++ const w=signedWorld.toArray(),still=()=>g.index===null&&g.indirect===null&&g.groups.length===0&&
++  g.drawRange.start===0&&g.drawRange.count===Infinity&&Object.keys(g.attributes).length===spec.length&&
++  Object.keys(g.morphAttributes).length===0&&signedWorld.elements.every((v,i)=>Object.is(v,w[i]))&&a.every(x=>
++   g.getAttribute(x.name)===x.a&&x.a.array===x.raw&&x.a.version===x.version&&x.a.itemSize===x.size&&
++   !x.a.normalized&&x.a.gpuType===FloatType&&x.a.count===RAW&&bytes(x.raw).every((v,i)=>v===x.bytes[i]));
++ const checked=await Promise.all(a.map(async x=>(await pin(x.bytes))===SHELL.sourceLaneSHA256[x.name]));
++ if(!checked.every(Boolean)||!still())return;
++ const position=a[0].a.array;
++ const P=(i:number)=>new Vector3().fromArray(position,3*i);
++ const [lo,hi]=SHELL.oldSpan,hero=lo+6*SHELL.hero,L=P(hero+5),R=P(hero);
++ const base=Math.min(...SHELL.corners.map((_,i)=>P(lo+6*i).y));
++ const u=new Vector3(R.x-L.x,0,R.z-L.z).normalize();
++ if(!u.lengthSq()||!Number.isFinite(base))return;
++ const fit=new Matrix4().set(u.x,0,-u.z,L.x,0,1,0,base,u.z,0,u.x,L.z,0,0,0,1);
++ if(Math.abs(fit.determinant()-1)>1e-12)return;
++ const corner=(i:number,r:boolean)=>{const c=SHELL.corners[i];return new Vector3(c.xz[0],r?SHELL.capY:c.toe,c.xz[1]).applyMatrix4(fit);};
++ let exact=0,err=0;
++ const check=(k:number,v:Vector3)=>{const p=P(k);err=Math.max(err,p.distanceTo(v));if(p.x!==Math.fround(v.x)||p.y!==Math.fround(v.y)||p.z!==Math.fround(v.z))return false;exact++;return true;};
++ for(let i=0;i<SHELL.corners.length;i++){
++  const z=(i+1)%SHELL.corners.length,L=corner(i,false),A=corner(i,true),B=corner(z,true),R=corner(z,false);
++  if(![L,A,B,L,B,R].every((v,k)=>check(lo+6*i+k,v)))return;
++ }
++ for(const [j,r]of SHELL.sourceRoofTri.entries()){
++  if(!r.every((k,i)=>check(SHELL.roofSpan[0]+j*3+i,corner(k,true))))return;
++ }
++ if(exact!==hi-lo||err>EPS||!still())return;
++ const q=new BufferGeometry(),retained=new Uint16Array(RAW-(hi-lo));
++ for(let i=0,j=0;i<RAW;i++)if(i<lo||i>=hi)retained[j++]=i;
++ const local=a.map(x=>{const clone=x.a.clone();return {source:x,clone,array:clone.array};});
++ for(const x of local)q.setAttribute(x.source.name,x.clone);
++ const index=new BufferAttribute(retained,1);q.setIndex(index);
++ q.boundingSphere=g.boundingSphere?.clone()??null;q.boundingBox=g.boundingBox?.clone()??null;
++ const sourceSphere=g.boundingSphere,sourceBox=g.boundingBox,altSphere=q.boundingSphere,altBox=q.boundingBox;
++ const pins=(x:BufferGeometry)=>x.boundingSphere?.center.toArray().concat(x.boundingSphere.radius,
++  ...(x.boundingBox?.min.toArray()??[]),...(x.boundingBox?.max.toArray()??[]))??[];
++ const bounding=pins(g);
++ const same=(x:BufferGeometry)=>{const p=pins(x);return p.length===bounding.length&&p.every((v,i)=>Object.is(v,bounding[i]));};
++ let closed=false;
++ // The derivative owns independent copies of all six arrays. Three may
++ // remove its buffers on dispose without invalidating still-visible stock
++ // buffers. This costs local memory, not a claim of avoided GPU allocation.
++ const destroy=()=>{if(closed)return;closed=true;q.dispose();};
++ const shape=()=>!closed&&g.boundingSphere===sourceSphere&&g.boundingBox===sourceBox&&q.boundingSphere===altSphere&&
++  q.boundingBox===altBox&&same(g)&&same(q)&&q.index===index&&index.array===retained&&index.version===0&&index.itemSize===1&&
++  index.count===retained.length&&!index.normalized&&index.gpuType===FloatType&&
++  !q.indirect&&!q.groups.length&&q.drawRange.start===0&&q.drawRange.count===Infinity&&
++  !Object.keys(q.morphAttributes).length&&Object.keys(q.attributes).length===spec.length&&
++  !g.index&&!g.indirect&&!g.groups.length&&g.drawRange.start===0&&g.drawRange.count===Infinity&&
++  !Object.keys(g.morphAttributes).length&&Object.keys(g.attributes).length===spec.length&&
++  signedWorld.elements.every((v,i)=>Object.is(v,w[i]))&&
++  local.every(({source:x,clone,array})=>
++   g.getAttribute(x.name)===x.a&&x.a.array===x.raw&&x.a.version===x.version&&!x.a.normalized&&
++   x.a.gpuType===FloatType&&x.a.count===RAW&&x.a.itemSize===x.size&&
++   q.getAttribute(x.name)===clone&&clone.array===array&&array!==x.raw&&clone.version===0&&
++   clone.itemSize===x.size&&clone.count===RAW&&!clone.normalized&&clone.gpuType===FloatType
++  );
++ const verified=()=>shape()&&still()&&
++  retained.every((v,i)=>v===(i<lo?i:i+hi-lo))&&local.every(({source:x,clone,array})=>q.getAttribute(x.name)===clone&&clone!==x.a&&
++   clone.array===array&&array!==x.raw&&clone.version===0&&clone.itemSize===x.size&&clone.count===RAW&&!clone.normalized&&
++   bytes(clone.array).every((v,i)=>v===x.bytes[i]));
++ return Object.freeze({geometry:q,retired:[lo,hi] as const,get placement(){return new Matrix4().multiplyMatrices(signedWorld,fit);},shape,verified,dispose:destroy,
++  bodyVertices:exact,maximumLocalNumericalErrorM:err});
++}
