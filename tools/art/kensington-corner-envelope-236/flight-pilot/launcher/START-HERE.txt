@@ -1,0 +1,24 @@
+PEI FLIGHT SIM: KENSINGTON BUILDING PLAYTEST
+
+1. Extract the full ZIP. Keep the sim folder next to play.py.
+2. Open a terminal in the extracted folder.
+   Mac/Linux: python3 play.py
+   Windows:   py -3 play.py
+3. Your browser should open. If it doesn't, open the local address printed
+   in the terminal. Keep the terminal open while flying.
+4. Kensington is selected. Wait for the detailed building Ready message,
+   click Begin flight, then press V three times to reach Scenery.
+   The cream-colored L-shaped corner block appears on the right of Broadway
+   a few seconds into the flight. You can fly past it as usual.
+
+The pilot was verified in a 1200 x 760 browser viewport at 1x with modern
+WebGL2. We have not verified other browsers, GPUs or screen sizes. If the
+preview cannot qualify on your machine, the original building will appear.
+The road, surrounding houses, terrain and flight mechanics stay stock.
+This is a local test build, not a release or the entire island upgrade.
+
+For the original building at the same departure:
+   Mac/Linux: python3 play.py --original
+   Windows:   py -3 play.py --original
+
+To stop, press Ctrl+C in the terminal.

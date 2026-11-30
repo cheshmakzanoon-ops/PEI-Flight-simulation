@@ -1,0 +1,22 @@
+{
+  "launcherOnly": true,
+  "browserNotRerun": true,
+  "modes": [
+    {
+      "route": "art",
+      "root": 200,
+      "lodHEAD": 200,
+      "atlasExactRange": 206,
+      "unknown": 404,
+      "loopbackOnly": true
+    },
+    {
+      "route": "stock",
+      "root": 200,
+      "lodHEAD": 200,
+      "atlasExactRange": 206,
+      "unknown": 404,
+      "loopbackOnly": true
+    }
+  ]
+}
