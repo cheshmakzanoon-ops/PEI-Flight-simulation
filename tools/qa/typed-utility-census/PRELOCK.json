@@ -1,0 +1,23 @@
+{
+ "scope":"Initial typed facade qualification only; no browser/live mount or field survey. No adjustment after geometry match output.",
+ "sourceBase":"6d69447d0d5644c05683278787fa6c91944b5071",
+ "osmSHA256":"76f8fafd4dce797c63d921cf4157e3058d87ada7808d8cdc33ea1526b0958efa",
+ "atlasIndexSHA256":"fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+ "atlasPackSHA256":"538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+ "metric":"Original local scene chart, continuous double polygons with all original vertices/holes and no snapping/refit; retain whole closed 6 m inset relative to bounded OSM rectangle.",
+ "minimumIoU":0.77,
+ "minimumEachCover":0.83,
+ "maximumCentroidDeltaM":1.35,
+ "maximumHausdorffUpperM":2.5,
+ "sampleSpacingM":0.2,
+ "alternateOverlapAreaM2":4,
+ "alternateIndividualFraction":0.12,
+ "minimumViewportFreeFamily":{"author":3,"held":1,"distinct100mBlocks":2},
+ "held":"Use fixed 100 m spatial blocks measured from the immutable bbox NW game origin, hold (3*i+5*j)%4==0. Fixed evidence rosters, no fitting on OSM height or 2020 roof values and no assembling a different camera from holds.",
+ "families":{
+  "semidetached":{"building":["semidetached_house"],"areaM2":[60,440],"highestLiDARHeightM":[3.5,12.2],"levelsIfProvided":[1,2,3],"constraint":"Building type only, no floor count absent explicit tag."},
+  "apartments":{"building":["apartments"],"areaM2":[120,4000],"levelsRequired":[2,3,4,5,6],"roofHeightPerFloorM":[2.15,4.7],"constraint":"No inferring floors from typical height; OSM height tag is never independent corroboration."},
+  "utility":{"building":["garage","garages","shed"],"areaM2":[12,160],"highestLiDARHeightM":[2.1,5.3],"levelsIfProvided":[1],"constraint":"One mainly opaque representative façade family at a time. No exact door position or cladding material claims."}
+ },
+ "exclude":"Named/ambiguous/generic/part/multipolygon/unsupported type; exact stock fits/home/farm/special owners; no whole atlas or route change. Physical match alone cannot identify entrances, current material, occupancy or exact setbacks."
+}

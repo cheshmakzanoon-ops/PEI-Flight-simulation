@@ -1,0 +1,20 @@
+{
+ "scope":"New separate opaque utility typology, No publishing, runtime or actual individual opening claim. Prior campus one-to-one HOLD unchanged.",
+ "base":"cf1546abdc00ed9f71aa1d28b7d243f3b0ece427",
+ "pbf":{"source":"https://download.geofabrik.de/north-america/canada/prince-edward-island.html","snapshot":"2026-11-01","bytes":11586685,"sha256":"a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7"},
+ "gameIndex":"fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+ "gamePack":"538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+ "districts":{
+  "Prince":{"name":"Summerside","bbox":[-63.804,46.3865,-63.778,46.4048],"current":"prince.xml","sha":"7b6204bea6896fed5b1eb20fecd84332c3df074b8df25a12a9ebb45804cf54b9"},
+  "Queens":{"name":"Charlottetown","bbox":[-63.150,46.233,-63.107,46.269],"current":null},
+  "Kings":{"name":"Souris","bbox":[-62.2588,46.344,-62.2374,46.3655],"current":"kings.xml","sha":"edd2835080f2f76e03c4aa4bef0f8e916daa5a632e504878cff15a730f7171c5"}
+ },
+ "wholePlanGate":{"oldOneToOneParentPrelock":"5426bc78dc3744bf70c456ccd108c37e6654bd4b2442b9f61294beb93d83d00d","sameGeometricLimits":true,"sourceInsetM":6,"neverMerge":true,"familyIndependent":true},
+ "classes":{
+  "shed":{"tag":"shed","floorPlanM2":[12,160],"heightMaxAboveGroundM":[2.1,5.30],"levelsAbsentOrLiteral":"1"},
+  "garage":{"tag":"garage","floorPlanM2":[12,160],"heightMaxAboveGroundM":[2.1,5.30],"levelsAbsentOrLiteral":"1"}
+ },
+ "artSourceThreshold":{"sameFamily":true,"minTownAuthor":3,"minTownHold":1,"minDistinct100mBlocks":2,"twoIndependentCurrentTowns":true},
+ "currentRule":"Where two dated snapshots available, same sole literal utility way ID, same building/levels and exact closed WGS ring up to cyclic origin/reverse, complete outline and all neighbour ambiguity gates independently current as well as PBF.",
+ "protected":"Existing HOME/FARM/NEUTRAL/fitted roof owners unchanged; name, use/amenity/part, underground or lifecycle tags refuse; unknown competitor geography requires local ambiguity refusal and any venue without freshly independent secondary source is dated inventory only. Native active role and visible capacity not inferred."
+}

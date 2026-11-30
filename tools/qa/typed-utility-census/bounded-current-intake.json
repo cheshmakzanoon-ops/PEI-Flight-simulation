@@ -1,0 +1,52 @@
+{
+  "prince": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.804,46.3865,-63.778,46.4048",
+    "SHA256": "7b6204bea6896fed5b1eb20fecd84332c3df074b8df25a12a9ebb45804cf54b9",
+    "nodes": 24112,
+    "publicGeometryVersion": "0.6",
+    "prospectiveTagCounts": {
+      "building:yes": 523,
+      "building:school": 4,
+      "explicit-levels": 316,
+      "building:stable": 4,
+      "building:house": 1555,
+      "building:commercial": 17,
+      "building:apartments": 58,
+      "building:college": 2,
+      "building:garage": 40,
+      "building:shed": 22,
+      "building:office": 2,
+      "building:retail": 13,
+      "building:warehouse": 1,
+      "building:garages": 2,
+      "building:residential": 14,
+      "building:service": 2,
+      "building:fire_station": 1,
+      "building:public": 1,
+      "building:civic": 1,
+      "building:industrial": 2,
+      "building:roof": 4
+    }
+  },
+  "kings": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.2588,46.344,-62.2374,46.3655",
+    "SHA256": "edd2835080f2f76e03c4aa4bef0f8e916daa5a632e504878cff15a730f7171c5",
+    "nodes": 3895,
+    "publicGeometryVersion": "0.6",
+    "prospectiveTagCounts": {
+      "building:yes": 166,
+      "building:school": 1,
+      "building:retail": 1,
+      "building:hospital": 1,
+      "explicit-levels": 1,
+      "building:public": 1,
+      "building:industrial": 3,
+      "building:roof": 1,
+      "building:commercial": 6,
+      "building:terrace": 4,
+      "building:service": 1,
+      "building:shed": 12,
+      "building:house": 2
+    }
+  }
+}
