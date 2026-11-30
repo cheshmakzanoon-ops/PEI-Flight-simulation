@@ -1,0 +1,43 @@
+--- make-relief.py	2026-11-29 20:29:41.794734206 -0400
++++ make-relief-fixed.py	2026-11-29 20:29:55.438291455 -0400
+@@ -6,13 +6,13 @@
+ from osgeo import ogr,osr
+ pa=argparse.ArgumentParser()
+ for k in ['training','partition-receipt','ground-control','out']:pa.add_argument('--'+k,type=Path,required=True)
+-a=pa.parse_args()
++args=pa.parse_args()
+ sha=lambda v:hashlib.sha256(v).hexdigest()
+ def pin(path,expected):
+  s=path.read_bytes();assert sha(s)==expected,(str(path),sha(s));return s
+-b=pin(a.training,'8fbf0d3b6fb0e0a3f62584391230de3e5afd4df1809c522082ebe8ffed044202')
+-r=pin(a.partition_receipt,'b11bc4fc642d798bed285b6de73a10c1bf1cd96ce349a8cee735c291bdd8cdfe')
+-g=pin(a.ground_control,'e8342035a63d8f2b47b13bebe3e9ce4b283447304b5990d5f42a61e35560991a')
++b=pin(args.training,'8fbf0d3b6fb0e0a3f62584391230de3e5afd4df1809c522082ebe8ffed044202')
++r=pin(args.partition_receipt,'b11bc4fc642d798bed285b6de73a10c1bf1cd96ce349a8cee735c291bdd8cdfe')
++g=pin(args.ground_control,'e8342035a63d8f2b47b13bebe3e9ce4b283447304b5990d5f42a61e35560991a')
+ assert json.loads(g)['passed'] is True
+ p0=np.load(io.BytesIO(b),allow_pickle=False)
+ assert p0['scope'].tolist()==['93','train','UTM20N 2961; native LAS Z; vertical attribution not established here']
+@@ -87,7 +87,7 @@
+  'medoids':len(f),'rejectedCells':rejected,'rejectedFaces':num,'keptTriangles':len(face),'admittedMeasuredVertices':len(nodes),
+  'totalFaceAreaM2':sum(A3),'componentsByNodeAreaM2':groups,'trainingIntersectionsAbsMax':max(audit) if audit else None,
+  'authorGeomThresholdsPassed':bool(geomPass)}
+-Path(a.out).mkdir(exist_ok=False)
++Path(args.out).mkdir(exist_ok=False)
+ if geomPass:
+  rel=np.asarray(f[nodes],dtype=float);EN=rel[:,:2]+origin
+  # EPSG:2961 -> WGS84 exact local game transform; all roof elevations unchanged
+@@ -118,10 +118,10 @@
+       for j,x,y in zip(nodes,EN,rel[:,2])]
+  soup={'abi':'detached-avc-support-v1','datum':'CGVD2013','originXZ':q0.tolist(),'vertices':position.ravel().tolist(),
+   'indices':E.astype('<u2').ravel().tolist(),'source':exactScene,'shapeAuthorityOnly':True}
+- (a.out/'RELIEF.json').write_text(json.dumps(soup,separators=(',',':'))+'\n')
++ (args.out/'RELIEF.json').write_text(json.dumps(soup,separators=(',',':'))+'\n')
+  report['heightExtentsM']=[float(rel[:,2].min()),float(rel[:,2].max())]
+  report['maxStableGameFloatRoundTripM']=maxRoundTrip
+  report['typed']={'P':sha(position.tobytes()),'E':sha(E.astype('<u2').tobytes())}
+- report['detachedPayload']=sha((a.out/'RELIEF.json').read_bytes())
+-(a.out/'RECEIPT.json').write_text(json.dumps(report,indent=2)+'\n')
++ report['detachedPayload']=sha((args.out/'RELIEF.json').read_bytes())
++(args.out/'RECEIPT.json').write_text(json.dumps(report,indent=2)+'\n')
+ print(json.dumps(report,indent=2))

@@ -1,0 +1,33 @@
+{
+  "scope": "Sparse exact detached surfaces only; no error inference for abstained footprint or walls, no geometric approval for use in player.",
+  "sameAcquisitionSpatialHoldOnly": true,
+  "geometryHash": "ab383a2234e4defcafb65d689e139e2c5dbe474c591aabdc944fc4ee2889c160",
+  "heldValueSHA": "ec3bbed46d2f793c4a1ceb0efbbb97183341271607b74d26ad266110f79ede17",
+  "allEligibleHeld": 4348,
+  "exactCoveredHeld": 68,
+  "abstainedLoad": 4280,
+  "heldSupportRate": 0.015639374425023,
+  "held1mBinsMin3": 6,
+  "held4mCells": 26,
+  "edgeToggleCandidatesDiscarded": 0,
+  "doubleCoverEdge": 0,
+  "rawAbsP90M": 0.02148560234812254,
+  "rawAbsP95M": 0.0910089691021175,
+  "medianSignedBiasM": -0.0026043215412432374,
+  "equal1mMedianAbsP90M": 0.011029232917842968,
+  "stockFlatAbsP90M": 16.06962392578125,
+  "stockP90GainM": 16.04813832343313,
+  "subroles": {
+    "low": {
+      "coveredHeld": 64,
+      "p90M": 0.018662321121708916,
+      "qualifiesSeparateDescribedLevels": true
+    },
+    "high": {
+      "coveredHeld": 4,
+      "p90M": 0.20006640086237937,
+      "qualifiesSeparateDescribedLevels": false
+    }
+  },
+  "registeredOverallPass": false
+}

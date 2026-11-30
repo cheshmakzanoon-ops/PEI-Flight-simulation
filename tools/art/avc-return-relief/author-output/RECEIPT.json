@@ -1,0 +1,80 @@
+{
+  "scope": "Author-only detached source relief. No walls/grading, app, products or held confirmation; sparse genuine supported faces and deliberate uncertainty holes.",
+  "exactData": {
+    "train": "8fbf0d3b6fb0e0a3f62584391230de3e5afd4df1809c522082ebe8ffed044202",
+    "partition": "b11bc4fc642d798bed285b6de73a10c1bf1cd96ce349a8cee735c291bdd8cdfe",
+    "ground": "e8342035a63d8f2b47b13bebe3e9ce4b283447304b5990d5f42a61e35560991a"
+  },
+  "sourceWing": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "literalRoom": [
+    [
+      489451.838798499,
+      5122467.41508241
+    ],
+    [
+      489439.944989479,
+      5122497.99146008
+    ],
+    [
+      489497.098381271,
+      5122521.89321508
+    ],
+    [
+      489513.523622595,
+      5122481.86464006
+    ],
+    [
+      489467.940160291,
+      5122463.16505712
+    ],
+    [
+      489469.321765381,
+      5122459.82931239
+    ],
+    [
+      489465.542413873,
+      5122458.28025442
+    ]
+  ],
+  "originalRoomAreaM2": 2668.364448359478,
+  "medoids": 1012,
+  "rejectedCells": {
+    "few": 159,
+    "mixed": 28,
+    "rim": 0
+  },
+  "rejectedFaces": {
+    "edge": 138,
+    "disk": 104,
+    "slope": 77,
+    "rim": 0,
+    "trainConflict": 0
+  },
+  "keptTriangles": 1685,
+  "admittedMeasuredVertices": 1010,
+  "totalFaceAreaM2": 1118.7679764967233,
+  "componentsByNodeAreaM2": [
+    1024.0914910003653,
+    94.67648549635616
+  ],
+  "trainingIntersectionsAbsMax": 0.11457916647890443,
+  "authorGeomThresholdsPassed": true,
+  "heightExtentsM": [
+    28.407,
+    35.194
+  ],
+  "maxStableGameFloatRoundTripM": 2.0824531986392695e-05,
+  "typed": {
+    "P": "fb8952f25fa5de13bff8fc4c8cbf7ab989a32c3f15752e42f3243b36b92901f2",
+    "E": "3b760c9dd7763830248cc4786716e3e010ad6710e26e6f3f7cb44249c5e0cb8f"
+  },
+  "detachedPayload": "ab383a2234e4defcafb65d689e139e2c5dbe474c591aabdc944fc4ee2889c160"
+}
