@@ -1,0 +1,32 @@
+{
+  "baselineExactDetail": "03fa37ad41045e9b8f76d538201fc07b2684d88f4be90e6c7fb6c16dbbe0f035",
+  "decision": "source review PASS; ordinary project checks required before integration",
+  "exactFiles": {
+    "src/render/detail-packs.ts": "201fe2056cad7aa95fe0f3e80082cdd02b3cd8d8914b26fc91f218e825383b56",
+    "src/render/detail.ts": "1797d6d365a26f24f2ef718cbc0bd915d6c9d738f1aae5c39d26fb29090aa2ae",
+    "test/detail-packs.test.ts": "f6404622edb7bddeb4afc6b934788942c1bbc06b651ceaf298b50a3af1a0e26b"
+  },
+  "independentReproduction": {
+    "deployedDefault": "Successful valid 206 permits independent known-range concurrency. If known server later changes policy, extra simultaneous full responses can still physically download; first accepted full body caches only. No blanket dedupe after first established 206.",
+    "exactRevisedRequests": [
+      "bytes=0-1 failed",
+      "bytes=2-3 full 200; equal independent slices returned to both waiters"
+    ],
+    "method": "Import direct old current DetailImagery class, execute its exact TypeScript private-at-source bytes method via inert prototype receiver and injected deterministic deferred bodies. Run literal revised DetailPacks on identical scenario. No reimplemented old algorithm.",
+    "oldRangeRequests": [
+      "bytes=0-1 failed",
+      "bytes=2-3 full 200",
+      "bytes=4-5 full 200"
+    ],
+    "sameArrival": "Three tile reads, unknown Range policy, first stalls then rejects prior to a valid wire. Host returns full 200 for all subsequent requests.",
+    "tests": "Five repository targeted tests plus direct historical and revised case plus explicit known-range policy change canary pass."
+  },
+  "limits": "No claim about why East analyzer observed either ERR_ABORTED or whether this resolves East. No timeout, asset, visual, geometry, /49, frame, input changes or GPU grant. Existing post-download hash, World optional scheduler and full fallback are preserved.",
+  "scope": "Source-only independent deterministic terrain-detail pack transport regression, no actual network or browser",
+  "unchanged": {
+    "src/render/detail-retry.ts": "d58d9ae27bd15579cd2ad859ad0ff644c08b2a0cf2dcd0b1a8c6a03fa024bbbf",
+    "src/render/world.ts": "cb3e45fedddd45a71d28c127cb9de0418f5a056c687d5950eacc91f608b46371",
+    "src/sim/hedge-stream.ts": "2a4f712e633b79f97be359c14b1bca8f1a75da409bab711bd848cf13274eaa86",
+    "src/sim/packed-bytes.ts": "b3d43a1b2f993cc520133d8650aa63e97ba3383a737b1adbbb8d2626af02e127"
+  }
+}
