@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "scope": "Studio files; no geographic transforms, textures, physics or game activation",
+  "source": "69d7849cf60313ed3166d717d770512d599f4904aa9945b2a483234452a008dc",
+  "old": {
+    "file": "east-193-neutral.glb",
+    "sha256": "3d8238d7deef0c4c7fb0e3caada2f7df82ba972a59b0f79a170a60a441848bb2",
+    "bytes": 2428,
+    "shapes": [
+      {
+        "name": "old-virtual-whole-envelope",
+        "triangles": 14,
+        "attrsSHA": {
+          "position": "7e69a96cc24aaa372327c7c23534f5ed1a90d637647082216befaa1bf8d4e7a0",
+          "normal": "0bd2621d40f5ab1c6f3acdeefac4f5ec497cd1d11e1fb8789b3ac21275612379",
+          "uv": "8951d13e8cc01e6b472b7e74579ccf3941c3b66a62d53d23d9e6da5e64343c48"
+        }
+      }
+    ],
+    "triangles": 14,
+    "rendered": false,
+    "portableLoader": "Three r187 GLTFLoader parse, no browser"
+  },
+  "inset": {
+    "file": "east-193-inset.glb",
+    "sha256": "13482211c9d56637b438b6f37e3323ccc261fddb2acd6f65fbd9f23e39f6cfcd",
+    "bytes": 32060,
+    "shapes": [
+      {
+        "name": "unaltered-originating-virtual-roof-and-returns",
+        "triangles": 10,
+        "attrsSHA": {
+          "position": "00847765ad9610bd6e89f1255ceaaa083b19a104eb4a956b0355b46de55093b8",
+          "normal": "aafcbcbb1eefe9c35677f09e12b542dae06f5f3e0f5d0ddd60f8491443df823f",
+          "uv": "5a59a2ff4dc3c9d3fb09a62dbea96d63d3923a6ed317b6b1a9a7de69cd4264ec"
+        }
+      },
+      {
+        "name": "original-authored-inset-walls",
+        "triangles": 220,
+        "attrsSHA": {
+          "position": "c09f097c7ad4076df61da1f7a185db9e55e425407c9ee5f324aafcf1a8bb83b7",
+          "normal": "f6f9a02aebaf252f2cba306265446d0aa3350d8851a351a0de0e6bda703310b4",
+          "uv": "4f6b5689dd19a7be8e2915fec6a24b38b376c7b7e3a1f9b02e6f8fbc06b8d40a",
+          "color": "fdb9fdf6806bf1cd169ce0e2cde0cede142d3ade9e5d21788914e3115847fb4b"
+        }
+      }
+    ],
+    "triangles": 230,
+    "rendered": false,
+    "portableLoader": "Three r187 GLTFLoader parse, no browser"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "source": "13482211c9d56637b438b6f37e3323ccc261fddb2acd6f65fbd9f23e39f6cfcd",
+  "output": "14187e8b012d27482c11714f4d9b7fccd866e1de25528010a8eeb1b4ae1fa89a",
+  "bytes": 333996,
+  "unchangedOldBinaryPrefix": "942d7e2f76607a167a3f8788df3afcba13922c6baeda5646156bc204f4c882aa",
+  "laneSHA": {
+    "POSITION": "c09f097c7ad4076df61da1f7a185db9e55e425407c9ee5f324aafcf1a8bb83b7",
+    "NORMAL": "f6f9a02aebaf252f2cba306265446d0aa3350d8851a351a0de0e6bda703310b4",
+    "TEXCOORD_0": "4f6b5689dd19a7be8e2915fec6a24b38b376c7b7e3a1f9b02e6f8fbc06b8d40a",
+    "TEXCOORD_1": "1fb7d1e359e2e8de1fe2c2b12a3b5c467b0079f88d620cc3823c4a07cf6144c7",
+    "_SOURCE_COLOR": "fdb9fdf6806bf1cd169ce0e2cde0cede142d3ade9e5d21788914e3115847fb4b"
+  },
+  "maps": [
+    {
+      "file": "wall-base.png",
+      "sha256": "a80fee628703aa58df65bd15a5f4ea37fe8ffeda8c71909df68db83a9ff2d8b7",
+      "decodedSHA": "a8c2ff1cc23e148d6ffff38199a8f2a99a76314fb596945ba9ae443eea4484a1",
+      "width": 2048,
+      "height": 512
+    },
+    {
+      "file": "wall-rough.png",
+      "sha256": "c0c1da71181fc86b2d46766c774e271991814a58bd39e31a6f06b3bfc6586348",
+      "decodedSHA": "9a9dc3a39e43d8ad54a1114efd81f22fe2277daf5513f317564b3382c9fb4d6a",
+      "width": 2048,
+      "height": 512
+    }
+  ],
+  "noGeometryChange": true,
+  "oldTenTrianglesProtected": true,
+  "authoredTriangles": 220,
+  "roles": {
+    "side0": [
+      "wall",
+      "rim",
+      "head",
+      "end",
+      "ledge",
+      "back",
+      "panel",
+      "glass"
+    ],
+    "side1": [
+      "wall",
+      "rim",
+      "head",
+      "end",
+      "ledge",
+      "back",
+      "panel",
+      "glass"
+    ]
+  },
+  "tileLayout": [
+    512,
+    128
+  ],
+  "bleedGuardPixels": 12,
+  "courseM": 0.235,
+  "normalMap": false,
+  "opaque": true,
+  "confirmedNative": false
+}

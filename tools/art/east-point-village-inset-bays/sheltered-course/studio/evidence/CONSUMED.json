@@ -1,0 +1,27 @@
+{
+  "fixture": {
+    "SOURCE.sha256": "b7d258db4c789131e5b454cc47208331432558672788e5b9a3b4a39fce57243a",
+    "BUILD.sha256": "ae9c11d79a416a91c15f4b29ff26c90c69a523a0943fbfdcaaf70369768a654f",
+    "models": {
+      "model/east-193-v1.glb": "13482211c9d56637b438b6f37e3323ccc261fddb2acd6f65fbd9f23e39f6cfcd",
+      "model/east-193-v3.glb": "14187e8b012d27482c11714f4d9b7fccd866e1de25528010a8eeb1b4ae1fa89a"
+    },
+    "shots": [
+      "corner",
+      "main",
+      "return"
+    ],
+    "arms": [
+      "base",
+      "patch",
+      "repeat",
+      "restore"
+    ],
+    "raster": [
+      1200,
+      760,
+      4
+    ]
+  },
+  "review": "c66fa50eac675e3e9fd21ec394510797deceb2d82ba27ee452e3a910110e543b"
+}

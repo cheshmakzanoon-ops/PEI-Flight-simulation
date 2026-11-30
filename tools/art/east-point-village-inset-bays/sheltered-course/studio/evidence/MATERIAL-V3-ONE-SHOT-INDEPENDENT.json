@@ -1,0 +1,74 @@
+{
+  "artistOutput": "bc9e42abf58567ee7d5c988b50e2c0a15d429228cf7d03f58a74663e3e8919e4",
+  "artistSource": "3d8fd3e74ec615cfdac108769383123694f623bc6c5ae4feaeb1c63743033a25",
+  "bundleSHA": "f66a46afb6f7f67914140f745601520ab4e8c6af1719d17cbda6b84f463a27c2",
+  "decision": "go-one-detached-static-v1-v3-still-comparison-only",
+  "driverSHA": "67eb9179743ea6f9365a3d85c480aeedbcb6d64b8eac842e70867474eec8fdcc",
+  "exactEmittedDifference": "Compiled JS file equal after replacing exactly V2 path+content SHA with V3, with HTML only filename update; same frozen 3 cameras/light, no reacquisition outside one distinct scope.",
+  "fixture": {
+    "BUILD.sha256": "ae9c11d79a416a91c15f4b29ff26c90c69a523a0943fbfdcaaf70369768a654f",
+    "SOURCE.sha256": "b7d258db4c789131e5b454cc47208331432558672788e5b9a3b4a39fce57243a",
+    "arms": [
+      "base",
+      "patch",
+      "repeat",
+      "restore"
+    ],
+    "models": {
+      "model/east-193-v1.glb": "13482211c9d56637b438b6f37e3323ccc261fddb2acd6f65fbd9f23e39f6cfcd",
+      "model/east-193-v3.glb": "14187e8b012d27482c11714f4d9b7fccd866e1de25528010a8eeb1b4ae1fa89a"
+    },
+    "raster": [
+      1200,
+      760,
+      4
+    ],
+    "shots": [
+      "corner",
+      "main",
+      "return"
+    ]
+  },
+  "frozenOpticalRule": "8341cee22593b79fc2f352a30328ea6d082abb91efcc001952e2d0568235fa99",
+  "historicalReference": "d7fcb64e42091f9f8c6f991a026f994e991e42216a25096e2aa7ab775cb83f7f",
+  "independentArtAdmission": "Inspect literal 1x and apply same complete frozen V1-vs-V3 rubric (main body adjacency Yprime P99 <=14), original raw V1 Q802 parity, matched opaque/repeat/restore, pure protected/outside exact. Absolute and per-role scores do not inherit V2 or count offline atlas numeric as native.",
+  "priorV2MaterialHold": "5ca088f5c163daea62e77c57511d807b7ee26ae9cb6a76df99a7b587a13b36ac",
+  "priorV2Native": "0ae9c42c11c7e362d4a6974ee4c328755b201f6e762a9e198a343035a8be746d",
+  "runtimeSHA": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963",
+  "scopeLimit": "One distinct closed-loopback static Q801 V1 vs V3 candidate only. No permission for V2 retake, gameplay, ordinary route, flight optics, motion/pattern performance, current site materials, installation, main/publishing or user deployment. No Chromium run by reviewer.",
+  "unsignedModelComparison": {
+    "alphaCoverage": "single opaque front-side material, no normals/depth alterations",
+    "baseLevelUsedUVMinGuardTexelsEachAxis": [
+      12.5,
+      12.5
+    ],
+    "noShaderSamplersNativeProofByThisRunner": true,
+    "sameAllOriginalGeometryLanesV1AndV3": true,
+    "sameV1ProtectedMaterial": true,
+    "sameV2NonImageDataAndMetadataExceptImageOffsets": true,
+    "twoExistingAtlasTextures": [
+      {
+        "changedL0Body": {
+          "(0, 0)": 61903,
+          "(2, 0)": 61632
+        },
+        "newWire": "a80fee628703aa58df65bd15a5f4ea37fe8ffeda8c71909df68db83a9ff2d8b7",
+        "otherTilesExact": 14,
+        "priorWire": "039fe73b1d5f136e7a5a5eed489d9311d8d3cb7d12f83beec617f39616fc1b37",
+        "sRGB": true,
+        "view": 8
+      },
+      {
+        "changedL0Body": {
+          "(0, 0)": 28180,
+          "(2, 0)": 28255
+        },
+        "newWire": "c0c1da71181fc86b2d46766c774e271991814a58bd39e31a6f06b3bfc6586348",
+        "otherTilesExact": 14,
+        "priorWire": "aa548b52a0550c8734e897087aaa6a2d2d4e67e32fc661cfd99a6337b1fdf51a",
+        "sRGB": false,
+        "view": 9
+      }
+    ]
+  }
+}

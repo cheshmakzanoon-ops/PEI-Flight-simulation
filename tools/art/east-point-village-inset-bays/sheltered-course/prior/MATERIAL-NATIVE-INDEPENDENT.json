@@ -1,0 +1,274 @@
+{
+  "scope": "Detached exact V1\u2192V2 static screen material gate. Requires separate 1x artistic reviewer; never actual route, site survey or realism claim.",
+  "currentNativeReceipt": "0ae9c42c11c7e362d4a6974ee4c328755b201f6e762a9e198a343035a8be746d",
+  "baseQ802Receipt": "d7fcb64e42091f9f8c6f991a026f994e991e42216a25096e2aa7ab775cb83f7f",
+  "prelockedRules": "8341cee22593b79fc2f352a30328ea6d082abb91efcc001952e2d0568235fa99",
+  "scopedStills": {
+    "corner": {
+      "actualNativeBaseIsQ802Exact": true,
+      "repeatRestoreExact": true,
+      "allOpaque": true,
+      "onlyAuthoredSupport": true,
+      "zeroPixelDiffProtectedOriginalNativeModel": true,
+      "subjectNoPadMask": 28559,
+      "changedAtLeast1_4_10": [
+        28410,
+        28185,
+        13273
+      ],
+      "structure": {
+        "0": {
+          "body": {
+            "pixels": 7672,
+            "strongRGBdiffCoherentArea": 7672,
+            "strongThreshold": 384,
+            "bodyMedianAbsoluteYDelta": 3.587999999999994,
+            "pureVerticalDeltaDifferentialTargetFraction": 0.2859627994112137,
+            "pureVerticalDeltaDifferential99": 3.9277999999999906,
+            "gate": true
+          },
+          "glaze": {
+            "shelter": {
+              "pixels": 320,
+              "opaque": true,
+              "oldP95minusP5": 1.8596000000000004,
+              "newP95minusP5": 4.791400000000003,
+              "newLuma": [
+                46.959399999999995,
+                49.8912,
+                51.7508
+              ],
+              "oldTrimGlassMedianSeparation": 112.5272,
+              "newTrimGlassMedianSeparation": 118.28019999999998,
+              "gate": null,
+              "RGBChannelLimits": [
+                [
+                  33,
+                  38
+                ],
+                [
+                  49,
+                  56
+                ],
+                [
+                  54,
+                  63
+                ]
+              ]
+            },
+            "long-pair": {
+              "pixels": 376,
+              "opaque": true,
+              "oldP95minusP5": 2.787400000000005,
+              "newP95minusP5": 5.434400000000004,
+              "newLuma": [
+                48.0316,
+                50.8912,
+                53.466
+              ],
+              "oldTrimGlassMedianSeparation": 112.9524,
+              "newTrimGlassMedianSeparation": 118.28020000000001,
+              "gate": null,
+              "RGBChannelLimits": [
+                [
+                  34,
+                  39
+                ],
+                [
+                  50,
+                  58
+                ],
+                [
+                  56,
+                  65
+                ]
+              ]
+            }
+          }
+        },
+        "1": {
+          "body": {
+            "pixels": 12955,
+            "strongRGBdiffCoherentArea": 12955,
+            "strongThreshold": 648,
+            "bodyMedianAbsoluteYDelta": 3.4436000000000035,
+            "pureVerticalDeltaDifferentialTargetFraction": 0.4952358453421529,
+            "pureVerticalDeltaDifferential99": 5.1404,
+            "gate": true
+          },
+          "glaze": {
+            "return-pair": {
+              "pixels": 1133,
+              "opaque": true,
+              "oldP95minusP5": 2.000000000000007,
+              "newP95minusP5": 4.719200000000008,
+              "newLuma": [
+                38.456799999999994,
+                41.1038,
+                43.176
+              ],
+              "oldTrimGlassMedianSeparation": 119.17020000000002,
+              "newTrimGlassMedianSeparation": 115.0676,
+              "gate": null,
+              "RGBChannelLimits": [
+                [
+                  26,
+                  30
+                ],
+                [
+                  40,
+                  47
+                ],
+                [
+                  46,
+                  55
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "main": {
+      "actualNativeBaseIsQ802Exact": true,
+      "repeatRestoreExact": true,
+      "allOpaque": true,
+      "onlyAuthoredSupport": true,
+      "zeroPixelDiffProtectedOriginalNativeModel": true,
+      "subjectNoPadMask": 54967,
+      "changedAtLeast1_4_10": [
+        54499,
+        54186,
+        28492
+      ],
+      "structure": {
+        "0": {
+          "body": {
+            "pixels": 37122,
+            "strongRGBdiffCoherentArea": 37122,
+            "strongThreshold": 1857,
+            "bodyMedianAbsoluteYDelta": 4.4436000000000035,
+            "pureVerticalDeltaDifferentialTargetFraction": 0.44051570429296394,
+            "pureVerticalDeltaDifferential99": 16.140399999999985,
+            "gate": false
+          },
+          "glaze": {
+            "shelter": {
+              "pixels": 3706,
+              "opaque": true,
+              "oldP95minusP5": 2.715200000000003,
+              "newP95minusP5": 6.506599999999999,
+              "newLuma": [
+                47.0316,
+                50.678599999999996,
+                53.538199999999996
+              ],
+              "oldTrimGlassMedianSeparation": 90.31459999999998,
+              "newTrimGlassMedianSeparation": 89.35239999999999,
+              "gate": true,
+              "RGBChannelLimits": [
+                [
+                  34,
+                  39
+                ],
+                [
+                  49,
+                  57
+                ],
+                [
+                  55,
+                  66
+                ]
+              ]
+            },
+            "long-pair": {
+              "pixels": 2107,
+              "opaque": true,
+              "oldP95minusP5": 2.787400000000005,
+              "newP95minusP5": 6.221800000000009,
+              "newLuma": [
+                48.316399999999994,
+                51.8912,
+                54.5382
+              ],
+              "oldTrimGlassMedianSeparation": 82.45899999999999,
+              "newTrimGlassMedianSeparation": 88.99939999999998,
+              "gate": true,
+              "RGBChannelLimits": [
+                [
+                  35,
+                  39
+                ],
+                [
+                  50,
+                  58
+                ],
+                [
+                  56,
+                  66
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "return": {
+      "actualNativeBaseIsQ802Exact": true,
+      "repeatRestoreExact": true,
+      "allOpaque": true,
+      "onlyAuthoredSupport": true,
+      "zeroPixelDiffProtectedOriginalNativeModel": true,
+      "subjectNoPadMask": 55113,
+      "changedAtLeast1_4_10": [
+        54741,
+        54432,
+        27448
+      ],
+      "structure": {
+        "1": {
+          "body": {
+            "pixels": 42215,
+            "strongRGBdiffCoherentArea": 42215,
+            "strongThreshold": 2111,
+            "bodyMedianAbsoluteYDelta": 4.199400000000011,
+            "pureVerticalDeltaDifferentialTargetFraction": 0.4679310427506174,
+            "pureVerticalDeltaDifferential99": 10.0,
+            "gate": true
+          },
+          "glaze": {
+            "return-pair": {
+              "pixels": 4014,
+              "opaque": true,
+              "oldP95minusP5": 2.715200000000003,
+              "newP95minusP5": 5.434400000000004,
+              "newLuma": [
+                37.7416,
+                41.0316,
+                43.176
+              ],
+              "oldTrimGlassMedianSeparation": 61.4,
+              "newTrimGlassMedianSeparation": 64.44179999999999,
+              "gate": true,
+              "RGBChannelLimits": [
+                [
+                  26,
+                  30
+                ],
+                [
+                  39,
+                  47
+                ],
+                [
+                  45,
+                  55
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "predeclaredQuantitativeArtGatesAll": false
+}

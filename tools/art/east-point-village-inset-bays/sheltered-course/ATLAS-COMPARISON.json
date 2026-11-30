@@ -1,0 +1,77 @@
+{
+  "scope": "Level-0 decoded generated texture codes only; not native raster/optics, release or mip-tail isolation",
+  "modelHashes": [
+    "7bc5a1b9fb7dd5421e673e874a062869beb6f3686fe79195ef4edc2a1ddba125",
+    "14187e8b012d27482c11714f4d9b7fccd866e1de25528010a8eeb1b4ae1fa89a"
+  ],
+  "bodyOnlyChanged": {
+    "baseColor": [
+      {
+        "side": 0,
+        "role": 0,
+        "changedL0Pixels": 61903
+      },
+      {
+        "side": 1,
+        "role": 0,
+        "changedL0Pixels": 61632
+      }
+    ],
+    "roughness": [
+      {
+        "side": 0,
+        "role": 0,
+        "changedL0Pixels": 28180
+      },
+      {
+        "side": 1,
+        "role": 0,
+        "changedL0Pixels": 28255
+      }
+    ]
+  },
+  "bodyBySide": [
+    {
+      "side": 0,
+      "prior": {
+        "slots": 50264,
+        "average": 164.122213,
+        "min1": 138.0562,
+        "max99": 178.8396,
+        "adjacentVertical95": 23.8556,
+        "adjacentVertical99": 26.1404
+      },
+      "new": {
+        "slots": 50264,
+        "average": 164.107559,
+        "min1": 146.1244,
+        "max99": 175.1244,
+        "adjacentVertical95": 11.9278,
+        "adjacentVertical99": 14.9278
+      }
+    },
+    {
+      "side": 1,
+      "prior": {
+        "slots": 50264,
+        "average": 164.679863,
+        "min1": 140.0562,
+        "max99": 178.0522,
+        "adjacentVertical95": 23.8556,
+        "adjacentVertical99": 26.1404
+      },
+      "new": {
+        "slots": 50264,
+        "average": 164.764506,
+        "min1": 147.9118,
+        "max99": 175.0522,
+        "adjacentVertical95": 12.9278,
+        "adjacentVertical99": 14.9278
+      }
+    }
+  ],
+  "allOther28MapTilesBitExact": true,
+  "geometryModified": false,
+  "gradeOrLightChanged": false,
+  "nativeApproval": false
+}
