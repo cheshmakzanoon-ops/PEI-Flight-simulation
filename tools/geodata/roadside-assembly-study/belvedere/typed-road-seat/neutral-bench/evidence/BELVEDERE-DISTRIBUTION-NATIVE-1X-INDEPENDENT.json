@@ -1,0 +1,169 @@
+{
+  "status": "PASS for technical archive of one detached unlit static geometry diagnostic only",
+  "receipt": "a33d464129cabeb766607f4413a9ec2332f29eb26182aa5d57345252761cbe32",
+  "numericNativeControl": "d2509ca92df56536c3dbb5f021cc21b709ca9e4fc4b22d90d569f40f90fd9733",
+  "literalScale": "PNG decoded byte-exact to RGBA, cropped unchanged square pixels, no resampling; compare pairs and full untextured context.",
+  "observed": "Both locked model views show a continuous gray road band and restrained contour shift, easiest in low lateral. A pointed pale notch is clearly visible before and after; operation does not repair it. No new visible separate crack in these stills, not temporal/no-flicker evidence.",
+  "scope": "No gameplay, texture or game-shader realism, contact shadow, vegetation/peer occlusion, genuine weather, survey/current site or seam/width perfection inferred. Archive only; default and optional products unchanged. Prior true flight transport HOLD unchanged.",
+  "views": {
+    "model-190": {
+      "exactUnscaledCrop": [
+        0,
+        171,
+        1165,
+        306
+      ],
+      "changedScreenBox": [
+        0,
+        221,
+        1114,
+        255
+      ],
+      "thresholdOnlyForVisualDescription": 126,
+      "sampledColumnsWithAnyRawChangeAndBothContours": 1115,
+      "screenDownTopEdgeShiftMinP10MedianP90Max": [
+        0.0,
+        0.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "screenDownBottomEdgeShiftMinP10MedianP90Max": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "bandThicknessChangeMinP10MedianP90Max": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "oldThresholdedContour": {
+        "components": 2,
+        "mainArea": 23757,
+        "mainSpanColumns": 1165,
+        "interiorPaleHolePixels": 0
+      },
+      "fitThresholdedContour": {
+        "components": 2,
+        "mainArea": 23924,
+        "mainSpanColumns": 1165,
+        "interiorPaleHolePixels": 0
+      },
+      "deltaMinMaxGray": [
+        19,
+        79
+      ]
+    },
+    "model-240": {
+      "exactUnscaledCrop": [
+        0,
+        324,
+        1200,
+        491
+      ],
+      "changedScreenBox": [
+        0,
+        374,
+        1199,
+        440
+      ],
+      "thresholdOnlyForVisualDescription": 126,
+      "sampledColumnsWithAnyRawChangeAndBothContours": 1200,
+      "screenDownTopEdgeShiftMinP10MedianP90Max": [
+        2.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "screenDownBottomEdgeShiftMinP10MedianP90Max": [
+        2.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "bandThicknessChangeMinP10MedianP90Max": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "oldThresholdedContour": {
+        "components": 1,
+        "mainArea": 57241,
+        "mainSpanColumns": 1200,
+        "interiorPaleHolePixels": 2
+      },
+      "fitThresholdedContour": {
+        "components": 1,
+        "mainArea": 57322,
+        "mainSpanColumns": 1200,
+        "interiorPaleHolePixels": 0
+      },
+      "deltaMinMaxGray": [
+        19,
+        79
+      ]
+    },
+    "desk-lateral": {
+      "exactUnscaledCrop": [
+        0,
+        312,
+        1200,
+        460
+      ],
+      "changedScreenBox": [
+        0,
+        362,
+        1199,
+        409
+      ],
+      "thresholdOnlyForVisualDescription": 126,
+      "sampledColumnsWithAnyRawChangeAndBothContours": 1200,
+      "screenDownTopEdgeShiftMinP10MedianP90Max": [
+        6.0,
+        6.0,
+        7.0,
+        9.0,
+        22.0
+      ],
+      "screenDownBottomEdgeShiftMinP10MedianP90Max": [
+        7.0,
+        7.0,
+        8.0,
+        10.0,
+        22.0
+      ],
+      "bandThicknessChangeMinP10MedianP90Max": [
+        -1.0,
+        0.0,
+        1.0,
+        2.0,
+        2.0
+      ],
+      "oldThresholdedContour": {
+        "components": 1,
+        "mainArea": 33754,
+        "mainSpanColumns": 1200,
+        "interiorPaleHolePixels": 0
+      },
+      "fitThresholdedContour": {
+        "components": 1,
+        "mainArea": 34787,
+        "mainSpanColumns": 1200,
+        "interiorPaleHolePixels": 1
+      },
+      "deltaMinMaxGray": [
+        19,
+        79
+      ]
+    }
+  }
+}

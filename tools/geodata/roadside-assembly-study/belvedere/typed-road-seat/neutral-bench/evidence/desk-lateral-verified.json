@@ -1,0 +1,30 @@
+{
+  "scope": "Same-camera low-load geometry-only benchmark. Potential support union over four projection rounding models, no padded exterior. No ordinary game/flight materials, real tree/camera exposure or default improvement claim.",
+  "rows": [
+    {
+      "roadSignedPotentialAreaPixelBoxes": 44810,
+      "potentialExclusiveOldNew": [
+        8448,
+        9517
+      ],
+      "rawSHA": [
+        "4c11e2491e28f6845db3fc35ed871f53fd852ea8b698c94467f1c89a29b0d501",
+        "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+        "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+        "4c11e2491e28f6845db3fc35ed871f53fd852ea8b698c94467f1c89a29b0d501"
+      ],
+      "differentRGBAtLeastDelta1_4_10": [
+        19848,
+        19848,
+        19848
+      ],
+      "exteriorRGBChanges": 0,
+      "strongIsolationOldNewRGBDelta4": [
+        8291,
+        9368
+      ],
+      "exactOpaqueAlpha": true,
+      "repeatRestoreExact": true
+    }
+  ]
+}

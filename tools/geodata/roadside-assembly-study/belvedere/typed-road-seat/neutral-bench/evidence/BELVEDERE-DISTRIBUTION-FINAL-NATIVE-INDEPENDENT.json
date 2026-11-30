@@ -1,0 +1,166 @@
+{
+  "status": "PASS isolated unlit static geometry diagnostic only; no flight/game shader/mount/quality permission",
+  "scope": "one detached Belvedere neutral geometry bench; exact published r187 owner linkage; never actual gameplay",
+  "receipt": "a33d464129cabeb766607f4413a9ec2332f29eb26182aa5d57345252761cbe32",
+  "independentReview": "933327a6c3886c56d30eddbcd41766a2e313e285f836d4a97257282c44d73e33",
+  "sourceBank": "b1bfaafcbf653dd51b76b5ae3d7eace0649b0dabe81ecf388800fd7a1d83e2ca",
+  "boundsMethod": "1a478e9b51a554c6c6c65da20dceafeda89f59e154402e17a4b239c89139cf97",
+  "independentEmittedSourceSHA": "8209571eaaba8579303a3756b37be841d8e5e62b6640fb847a438f1ef1f5ef2e",
+  "priorOriginalHolds": [
+    "1432def991b440bf8faf3b1c0b1e4a02658f79e4a9ceada0565f9de4ae4866fb",
+    "58d009fd4b0727052f71115bea80e05c418b03fee861b482af99f39a8853aa55"
+  ],
+  "nativePair": {
+    "ground-program": [
+      1,
+      2
+    ],
+    "ground-native-sources": [
+      {
+        "type": 35632,
+        "id": 4,
+        "sha256": "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+        "bytes": 13606
+      },
+      {
+        "type": 35633,
+        "id": 3,
+        "sha256": "47e22ce415e7b8819441c90bb14fce0f0358423c22f23d790f154c2f000db088",
+        "bytes": 18064
+      }
+    ],
+    "road-program": [
+      8,
+      9
+    ],
+    "road-native-sources": [
+      {
+        "type": 35632,
+        "id": 11,
+        "sha256": "680a9d6678272e5c9f7d95daf5eaadd286a58fdb8d39f6bddcbbd94bddfc3548",
+        "bytes": 13606
+      },
+      {
+        "type": 35633,
+        "id": 10,
+        "sha256": "8e9e241bb2329e866be1897105c09a106a4227458bb761a1e913125cd9dca900",
+        "bytes": 18083
+      }
+    ]
+  },
+  "physicalRoles": {
+    "floor": [
+      9,
+      0,
+      5,
+      [
+        6,
+        7
+      ]
+    ],
+    "old": [
+      10,
+      1,
+      12,
+      [
+        13,
+        null
+      ]
+    ],
+    "idx": [
+      10,
+      2,
+      14,
+      [
+        15,
+        16
+      ]
+    ],
+    "fit": [
+      10,
+      3,
+      17,
+      [
+        18,
+        19
+      ]
+    ]
+  },
+  "raw": [
+    {
+      "case": "model-190",
+      "mandatory": true,
+      "maskExpected": 26487,
+      "silhouetteSupport": 2165,
+      "fitNativeLaneProof": [
+        "position",
+        "index"
+      ],
+      "shapeOnlyScoredNative": true,
+      "allDifferencesInsideClosedSupport": true,
+      "noPadding": true,
+      "strongAll": 6324,
+      "strongWithConservativeOldOrNewOnlySquare": 2165,
+      "totalRGBDifferences": 6324,
+      "localAppearanceFloor": true,
+      "rawSHA": {
+        "original": "e2463ebd347ea707136617c6034b80e6bc835a6dade0af572c146f5b0a4d1209",
+        "indexed-identity": "e2463ebd347ea707136617c6034b80e6bc835a6dade0af572c146f5b0a4d1209",
+        "fit": "ce97b9931923ef7b55793e85a4ac62157c9953fd8d9a2106ddecd05812b2bf08",
+        "fit-repeat": "ce97b9931923ef7b55793e85a4ac62157c9953fd8d9a2106ddecd05812b2bf08",
+        "restore": "e2463ebd347ea707136617c6034b80e6bc835a6dade0af572c146f5b0a4d1209"
+      },
+      "limits": "Pixel floor neither aesthetic acceptance nor held flight authority."
+    },
+    {
+      "case": "model-240",
+      "mandatory": true,
+      "maskExpected": 62591,
+      "silhouetteSupport": 4804,
+      "fitNativeLaneProof": [
+        "position",
+        "index"
+      ],
+      "shapeOnlyScoredNative": true,
+      "allDifferencesInsideClosedSupport": true,
+      "noPadding": true,
+      "strongAll": 9404,
+      "strongWithConservativeOldOrNewOnlySquare": 4804,
+      "totalRGBDifferences": 9404,
+      "localAppearanceFloor": true,
+      "rawSHA": {
+        "original": "bc91473999b6f80e5fb19a7e69ae52c47c183858f71d2cfb1466c5e872c69eb9",
+        "indexed-identity": "bc91473999b6f80e5fb19a7e69ae52c47c183858f71d2cfb1466c5e872c69eb9",
+        "fit": "33479180d1da657b6c2a88495b00659bf0757598bf1fa0d789e53e88e5310b52",
+        "fit-repeat": "33479180d1da657b6c2a88495b00659bf0757598bf1fa0d789e53e88e5310b52",
+        "restore": "bc91473999b6f80e5fb19a7e69ae52c47c183858f71d2cfb1466c5e872c69eb9"
+      },
+      "limits": "Pixel floor neither aesthetic acceptance nor held flight authority."
+    },
+    {
+      "case": "desk-lateral",
+      "mandatory": false,
+      "maskExpected": 44810,
+      "silhouetteSupport": 13713,
+      "fitNativeLaneProof": [
+        "position",
+        "index"
+      ],
+      "shapeOnlyScoredNative": true,
+      "allDifferencesInsideClosedSupport": true,
+      "noPadding": true,
+      "strongAll": 19848,
+      "strongWithConservativeOldOrNewOnlySquare": 13713,
+      "totalRGBDifferences": 19848,
+      "localAppearanceFloor": true,
+      "rawSHA": {
+        "original": "4c11e2491e28f6845db3fc35ed871f53fd852ea8b698c94467f1c89a29b0d501",
+        "indexed-identity": "4c11e2491e28f6845db3fc35ed871f53fd852ea8b698c94467f1c89a29b0d501",
+        "fit": "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+        "fit-repeat": "4685a26a6e99bc2ab894765c1ee4ff986745b12a64b828a78a3717c5f3a0c5b9",
+        "restore": "4c11e2491e28f6845db3fc35ed871f53fd852ea8b698c94467f1c89a29b0d501"
+      },
+      "limits": "Pixel floor neither aesthetic acceptance nor held flight authority."
+    }
+  ]
+}

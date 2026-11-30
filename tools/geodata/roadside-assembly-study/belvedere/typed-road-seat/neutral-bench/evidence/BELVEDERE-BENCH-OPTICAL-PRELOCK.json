@@ -1,0 +1,207 @@
+{
+  "scope": "Neutral detached geometry bench for one exact signed virtual road, distinct from terminal held full flight. No app, real site grade, sidewalk, shadow palette, in-flight authority or distribution.",
+  "course": "44db950c74b6ebd750970fe5f9890e42739e2584c3177c59c56cd3c5a217436b",
+  "stockCpuSource": "6537749d8dcf9c69d0358228636fd5068dd86609686510d57e5900f28a28bb68",
+  "originalEdgeSource": "e500e73bd37eba1eb8c887464d42ff80650b4e8b3048338c9fce4c12a5a6abec",
+  "cone": [
+    "Perspective",
+    53.0,
+    0.08,
+    350000.0,
+    1.5789473684210527
+  ],
+  "viewport": [
+    1200,
+    760,
+    1,
+    4,
+    24,
+    8
+  ],
+  "candidate": "dee371d7c2843adc836d6476df3abadcf0e15e0f816af9f3796663a5d8b67cab",
+  "strictOrder": [
+    "original nonindexed",
+    "same old geometry with exact scalar identity Uint16 EBO",
+    "fitted",
+    "fitted repeat",
+    "original restore"
+  ],
+  "arms": {
+    "oldRoadArraysCount": 37260,
+    "neutralRoadElementsCount": 37260,
+    "fitRoadElementsCount": 37362,
+    "sameTerrainOnlyOriginalElementsCount": 75264,
+    "noArt": true,
+    "materialScope": "Bench-only neutral road and stock floor geometry, same linked neutral renderer/material/alpha/depth/color/cull/P/MV & local/global scene. Explicitly no proof of actual game GLSL, aggregate lighting or mapped crossing material."
+  },
+  "frozenOwnershipControl": "Observe full native default framebuffer and ordered draw/renderer owner every arm, preserving the actual terrain geometry/role and stock atlas/peers if any. No extra witness draw into the measured frame, no geometry/texture/state mutation outside scoped geometry replacement; exact indexed identity = original, fit repeat = fit, final real original restoration = original, stock alpha unchanged over all arms.",
+  "frozenSilhouetteMetric": "From exact signed old and typed fitted triangles and actual locked matrices, union F64 + sequential binary32 + model-view binary32 + fused profile after full six homogeneous clips; conservative closed unit pixel-square SAT touch, no pad/dilation/viewport rescale. Fit RGBA bytes (outside RGB shape union and everywhere alpha) must be identical to old. Require at least 64 strongly changed (max absolute channel delta >=4) pixels in union for BOTH mandatory model scenes, and at least 16 closed strong pixels attributable to old/new projected silhouette separation, not just internal tint. Optional lateral is visual cross-check only.",
+  "numericLimitations": "Tier floor contact picture can reveal underside/contour or suppress it; no film integration performance, weather, real look, old-user profile equivalence, stakeholder acceptance or exact asphalt material.",
+  "requiredCameras": [
+    {
+      "id": "model-190",
+      "type": "CPU-modeled old ordinary optional Scenery camera exact forecast, not an observed flight",
+      "courseModelFixedStepScheduleHz": 60,
+      "travelM": 190.22552948634512,
+      "simTimeSeconds": 3.566666666666656,
+      "eye": [
+        5206.476141112609,
+        68.4884200187466,
+        27151.54911966974
+      ],
+      "P": [
+        1.2702701485640462,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.00568970825902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004571429617,
+        -1.0,
+        0.0,
+        0.0,
+        -0.16000003657143694,
+        0.0
+      ],
+      "V": [
+        -0.8510478272383768,
+        0.27057154989633847,
+        -0.45000959116393346,
+        0.0,
+        5.551115123125779e-17,
+        0.8570171813783182,
+        0.5152878329849861,
+        0.0,
+        0.5250881790259968,
+        0.43853459066424433,
+        -0.7293626101179755,
+        0.0,
+        -9825.997277519955,
+        -13374.313550775158,
+        22110.997684799575,
+        1.0
+      ],
+      "actualGlF32WordsCanary": {
+        "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+        "viewWordSHA": "fdb63a60d23527aa9a22425106371ba7bb517554b1bc89aa94029acb6ef0f7f1",
+        "mainRoadModelViewWordSHA": "bfb21d2b8959b7c9220efcca674f3dd0192f08ec36f071963e28d40b0942c4f3"
+      }
+    },
+    {
+      "id": "model-240",
+      "type": "CPU-modeled old ordinary optional Scenery camera exact forecast, not an observed flight",
+      "courseModelFixedStepScheduleHz": 60,
+      "travelM": 240.02054448583283,
+      "simTimeSeconds": 4.499999999999987,
+      "eye": [
+        5233.6916634449335,
+        68.83726880009642,
+        27193.24757616607
+      ],
+      "P": [
+        1.2702701485640462,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.00568970825902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0000004571429617,
+        -1.0,
+        0.0,
+        0.0,
+        -0.16000003657143694,
+        0.0
+      ],
+      "V": [
+        -0.8510478328784475,
+        0.2705704317816545,
+        -0.45001025277029766,
+        0.0,
+        0.0,
+        0.857018456289129,
+        0.5152857125709953,
+        0.0,
+        0.525088169884733,
+        0.4385327889967722,
+        -0.7293636999616956,
+        0.0,
+        -9824.730654862682,
+        -13400.207724488384,
+        22153.51171341045,
+        1.0
+      ],
+      "actualGlF32WordsCanary": {
+        "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+        "viewWordSHA": "85fac100a7a62af77256967a9388e06c8554dfdfd7d2d4928147722da88a36dd",
+        "mainRoadModelViewWordSHA": "7af6c7349d7ee7237799d7e67cebaee0425cf237799aed6c46270345412ab3d5"
+      }
+    }
+  ],
+  "optionalCamera": {
+    "id": "desk-lateral",
+    "type": "Optional separate synthetic lateral diagnostic; not a route, flight, extra mandatory view, or substitute for a failed view",
+    "sourceFixedEdgeSampleIndex": 23,
+    "crossOffsetM": 34.0,
+    "eyeAboveThisExactVirtualFloorM": 6.5,
+    "targetAboveThisExactVirtualFloorM": 1.15,
+    "target": [
+      5285.834179852669,
+      24.270000839233393,
+      27236.537465924943
+    ],
+    "eye": [
+      5268.023689887425,
+      29.490358168613472,
+      27207.57565577437
+    ],
+    "P": [
+      1.2702701485640462,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.00568970825902,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0000004571429617,
+      -1.0,
+      0.0,
+      0.0,
+      -0.16000003657143694,
+      0.0
+    ],
+    "V": [
+      -0.851817945605123,
+      0.07949842663407658,
+      -0.5177704005713092,
+      0.0,
+      -2.4403903547820838e-17,
+      0.9884171437044575,
+      0.15176149060655,
+      0.0,
+      0.523837940154269,
+      0.1292731611504426,
+      -0.8419514607512149,
+      0.0,
+      -9764.963271193252,
+      -3965.1576826667138,
+      25630.60930229639,
+      1.0
+    ],
+    "actualGlF32WordsCanary": {
+      "projectionWordSHA": "1f58e0a113163f12d0f7a082bd44120edbde6a41602e8a70b79953e9e0f6adf1",
+      "viewWordSHA": "c75caadfd1aa4ea2624f704ae46cc280aa34d635be6772f0f10c704a9b2cdcdb",
+      "mainRoadModelViewWordSHA": "d3c0eab42e57095df697c20da57967a17baf6ce32b7dd4b275d69dcc46502e38"
+    }
+  }
+}
