@@ -1,0 +1,245 @@
+diff --git a/src/main.ts b/src/main.ts
+index 93db446..f7b3f11 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -208,7 +208,7 @@ async function run(){
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+  const streetStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetLiveStudy=2&sceneryObserver&diagnostics';
+  const physicalStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetPhysical=1&sceneryObserver&diagnostics';
+- const midStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonMidFacade=2&sceneryObserver&diagnostics';
++ const midStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonMidFacade=4&sceneryObserver&diagnostics';
+  const originalSearch=streetStudy||physicalStudy||midStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
+   localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+@@ -1783,6 +1783,25 @@ async function run(){
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(midStudy&&midHeld()&&midStage&&midApproved()&&ui.mode==='paused'&&view===3&&!midActive&&midPermit){
++     const stage=midStage,permit=midPermit,paint=()=>renderer.render(scene,camera),pose=midPose();
++     const raw:Record<string,ReturnType<typeof kNative>>={},mounted:Record<string,boolean>={};
++     let activeWitness:ReturnType<typeof stage.witness>|undefined,zeroWitness:ReturnType<typeof stage.witness>|undefined;
++     try{
++      raw.original=kNative(paint);
++      raw.zero=kNative(()=>{mounted.zero=stage.draw(paint,0);});zeroWitness=stage.witness();
++      if(!midApproved())throw Error('sealed façade context moved before finish');
++      raw.finish=kNative(()=>{mounted.finish=stage.draw(paint,1);});activeWitness=stage.witness();
++      raw.repeat=kNative(()=>{mounted.repeat=stage.draw(paint,1);});
++      raw.restored=kNative(paint);
++      const stable=pose===midPose()&&raw.original.rgba===midZeroRaw?.original.rgba&&raw.zero.rgba===raw.original.rgba&&
++        raw.restored.rgba===raw.original.rgba&&raw.repeat.rgba===raw.finish.rgba&&Object.values(raw).every(x=>
++         JSON.stringify(x.trace)===JSON.stringify(raw.original.trace));
++      midActive={raw,mounted,pose,stable,permit,stats:stage.stats,d:kD(),time:f.time};
++      void Promise.all([zeroWitness,activeWitness]).then(([zero,finish])=>{midActiveWitness={zero,finish};});
++     }catch(e){paint();midActive={raw,mounted,pose,error:String(e)};}
++     finally{midPermit=undefined;stage.dispose();midStage=undefined;}
++    }
+     else if(midStudy&&midHeld()&&midStage&&midQueued&&ui.mode==='paused'&&view===3&&!midResult){
+      const paint=()=>renderer.render(scene,camera),pose=midPose(),stage=midStage;midQueued=false;
+      const raw:Record<string,ReturnType<typeof kNative>>={};
+@@ -1791,11 +1810,12 @@ async function run(){
+       raw.original=kNative(paint);
+       raw.zero=kNative(()=>{mounted=stage.draw(paint,0);});
+       raw.restored=kNative(paint);
++      midZeroRaw=raw;
++      void stage.witness().then(x=>{midZeroWitness=x;});
+       midResult={raw,pose,mounted,samePose:pose===midPose(),proof:midProof,d:kD(),time:f.time,
+        restoredExact:raw.original.rgba===raw.restored.rgba&&JSON.stringify(raw.original.trace)===JSON.stringify(raw.restored.trace),
+        neutralExact:raw.zero.rgba===raw.original.rgba&&JSON.stringify(raw.zero.trace)===JSON.stringify(raw.original.trace)};
+      }catch(e){paint();midResult={raw,pose,error:String(e),mounted};}
+-     finally{stage.dispose();midStage=undefined;}
+     }
+     else if(midStudy&&midHeld()&&!midStage&&!midResult&&!midBusy&&!midError&&ui.mode==='dispatch'&&midWitness&&midOwner?.()){
+      const p=midOwner?.(),w=midWitness,paint=()=>renderer.render(scene,camera);if(!p||!w){paint();return;}
+@@ -1805,7 +1825,7 @@ async function run(){
+      if(task)void task.then(async a=>{
+       if(!a||!midHeld()||!p.current()||!midLease){midError='original native AEB custody not acquired';return;}
+       midProof=a.proof;
+-      midStage=await midLease.prepareMidFacadeLease({...p,scene,renderer,camera,linkedMatched:a.still,authorized:()=>false},a.rawShader);
++      midStage=await midLease.prepareMidFacadeLease({...p,scene,renderer,camera,linkedMatched:a.still,oldVBO:a.buffers,authorized:midApproved},a.rawShader);
+       if(!midStage)midError='exact AEB chart preparation failed';
+      }).catch(e=>{midError=String(e);}).finally(()=>{midBusy=false;});
+      else{midBusy=false;midTries++;if(midTries>=8)midError='no exact enrolled native draw in dispatch';}
+@@ -2011,6 +2031,13 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+  }
+  let midWitness:typeof import('./render/kensington-mid/original-native.ts')|undefined;
+  let midLease:typeof import('./render/kensington-mid/mid-lease.ts')|undefined,midStage:Awaited<ReturnType<NonNullable<typeof midLease>['prepareMidFacadeLease']>>;
++ const midNonce=midStudy?crypto.randomUUID():'';
++ type MidGrant={context:string;seal:string;review:string;neutralReceipt:string;scope:'selected-mid-facades-only'};
++ let midSeal:Readonly<{context:string;fingerprint:string;seal:string}>|undefined,midPermit:MidGrant|undefined;
++ let midActive:unknown,midActiveWitness:unknown,midZeroWitness:unknown,
++    midZeroRaw:Record<string,ReturnType<typeof kNative>>|undefined;
++ const midApproved=()=>!!midPermit&&!!midSeal&&!midActive&&midHeld()&&view===3&&ui.mode==='paused'&&
++   midPermit.context===midNonce&&midPermit.seal===midSeal.seal&&midPose()===midSeal.fingerprint;
+  let midBusy=false,midQueued=false,midResult:unknown,midError:string|undefined,midProof:unknown,midTries=0;
+  const midHref=location.href;let midClosed=false;
+  const midHeld=()=>midStudy&&!midClosed&&location.href===midHref&&f.status==='flying'&&ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE&&
+@@ -2030,6 +2057,24 @@ if(JSON.stringify(old)!==JSON.stringify(now))throw Error('Kensington probe chang
+     midQueued=true;return true;
+    },
+    result:()=>midResult,
++   zeroWitness:()=>midZeroWitness,
++   active:()=>midActive,
++   activeWitness:()=>midActiveWitness,
++   seal:async()=>{
++    const a=midZeroRaw;
++    if(!a||!midStage||!midZeroWitness||!midHeld()||midSeal||ui.mode!=='paused'||view!==3||
++       a.original.rgba!==a.restored.rgba||a.original.rgba!==a.zero.rgba||
++       Object.values(a).some(x=>JSON.stringify(x.trace)!==JSON.stringify(a.original.trace)))return;
++    const fingerprint=midPose(),seal=await streetHash(JSON.stringify([midNonce,fingerprint,await streetHash(a.original.rgba)]));
++    if(fingerprint!==midPose())return;
++    return midSeal=Object.freeze({context:midNonce,fingerprint,seal});
++   },
++   authorize:(r:MidGrant)=>{
++    if(!r||r.scope!=='selected-mid-facades-only'||midPermit||midActive||!midSeal||
++       !/^[0-9a-f]{64}$/.test(r.review)||!/^[0-9a-f]{64}$/.test(r.neutralReceipt)||
++       r.context!==midNonce||r.seal!==midSeal.seal||midPose()!==midSeal.fingerprint)return false;
++    midPermit=r;return true;
++   },
+   })});
+  }
+  const standardBody=()=>{
+diff --git a/src/render/kensington-mid/mid-lease.ts b/src/render/kensington-mid/mid-lease.ts
+index df8004e..630012c 100644
+--- a/src/render/kensington-mid/mid-lease.ts
++++ b/src/render/kensington-mid/mid-lease.ts
+@@ -5,7 +5,7 @@ import {graftMidWalls} from './mid-material.ts';
+ type Owner=Mesh<BufferGeometry,ShaderMaterial>;
+ type Admission=Readonly<{
+  owner:Owner;stockMaterial:ShaderMaterial;scene:Scene;renderer:WebGLRenderer;camera:PerspectiveCamera;
+- current:()=>boolean; linkedMatched:()=>boolean; authorized:()=>boolean;
++ current:()=>boolean; oldVBO:readonly WebGLBuffer[]; linkedMatched:()=>boolean; authorized:()=>boolean;
+ }>;
+ const sha=async(t:string)=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(q=>q.toString(16).padStart(2,'0')).join('');
+ const ALLOCATED_BYTES=458_976,LAYOUT=['position','normal','uv','color','topFlag','facadeStyle'] as const;
+@@ -41,6 +41,8 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+  finish.onBeforeCompile=material.onBeforeCompile;finish.customProgramCacheKey=material.customProgramCacheKey;
+  alternate.setAttribute(chartName,chart.attribute);
+  let closed=false,busy=false,deferred=false;
++ let latest:Readonly<{gain:0|1;carrierBytes:number;vaoPinned:boolean;nativePose:number[][];oldSlots:number;chart:Promise<string>;linked:Promise<string[]>}>|undefined;
++ const hashBytes=async(a:Uint8Array<ArrayBuffer>)=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',a))].map(x=>x.toString(16).padStart(2,'0')).join('');
+  const dispose=()=>{
+   if(closed)return;if(busy){deferred=true;return;}
+   closed=true;for(const {name}of laneRefs)alternate.deleteAttribute(name);
+@@ -49,7 +51,7 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+  const draw=(submit:()=>void,enabled:0|1)=>{
+   if(busy)throw new Error('Mid range façade submission is not reentrant');
+   if(closed||!original()||!chart.still()||(enabled===1&&!o.authorized())){dispose();submit();return false;}
+-  let draws=0,slots=0;busy=true;gain.value=enabled;const node=o.owner,renderer=o.renderer;
++  let draws=0,slots=0;latest=undefined;busy=true;gain.value=enabled;const node=o.owner,renderer=o.renderer;
+   const originalDraw=renderer.renderBufferDirect;
+   const tap:typeof originalDraw=(camera,scene,geometry,shader,object,group)=>{
+    if(camera!==o.camera||scene!==o.scene||geometry!==alternate||shader!==material||object!==node||group!==null){
+@@ -68,7 +70,42 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+        gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_SIZE)!==4||
+        gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_TYPE)!==gl.FLOAT||
+        !gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_ENABLED))return;
++    if(o.oldVBO.length!==LAYOUT.length)return;
++    for(const [j,name]of LAYOUT.entries()){
++     const at=gl.getAttribLocation(p,name),b=at<0?null:gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING);
++     const lane=laneRefs[j].value,word=name==='facadeStyle'?1:4;
++     if(at<0||b!==o.oldVBO[j]||!gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_ENABLED)||
++        gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_SIZE)!==lane.itemSize||
++        gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_TYPE)!==(word===1?gl.UNSIGNED_BYTE:gl.FLOAT)||
++        gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_NORMALIZED)||gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_DIVISOR)!==0||
++        gl.getVertexAttrib(at,gl.VERTEX_ATTRIB_ARRAY_STRIDE)!==word*lane.itemSize||
++        gl.getVertexAttribOffset(at,gl.VERTEX_ATTRIB_ARRAY_POINTER)!==0)return;
++    }
++    const nativePose=['projectionMatrix','viewMatrix','modelMatrix','cameraPosition'].map(key=>{
++     const loc=gl.getUniformLocation(p,key);
++     return loc?Array.from(gl.getUniform(p,loc) as Float32Array):[];
++    });
++    const intended=[camera.projectionMatrix.elements,camera.matrixWorldInverse.elements,object.matrixWorld.elements,
++      [camera.matrixWorld.elements[12],camera.matrixWorld.elements[13],camera.matrixWorld.elements[14]]];
++    if(nativePose.some((m,j)=>m.length!==intended[j].length||m.some((x,i)=>x!==Math.fround(intended[j][i]))))return;
++    const buf=gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING) as WebGLBuffer|null;
++    const bind=gl.getParameter(gl.COPY_READ_BUFFER_BINDING) as WebGLBuffer|null;
++    if(!buf||!gl.getParameter(gl.VERTEX_ARRAY_BINDING)||gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_NORMALIZED)||
++       gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_STRIDE)!==16||
++       gl.getVertexAttribOffset(carrier,gl.VERTEX_ATTRIB_ARRAY_POINTER)!==0)return;
++    const gpu=new Uint8Array(ALLOCATED_BYTES);
++    try{gl.bindBuffer(gl.COPY_READ_BUFFER,buf);
++     if(gl.getBufferParameter(gl.COPY_READ_BUFFER,gl.BUFFER_SIZE)!==ALLOCATED_BYTES)return;
++     gl.getBufferSubData(gl.COPY_READ_BUFFER,0,gpu);
++    }finally{gl.bindBuffer(gl.COPY_READ_BUFFER,bind);}
++    const sh=gl.getAttachedShaders(p)??[],strings=[gl.VERTEX_SHADER,gl.FRAGMENT_SHADER].map(type=>{
++     const obj=sh.find(q=>gl.getShaderParameter(q,gl.SHADER_TYPE)===type);
++     return obj?gl.getShaderSource(obj):null;
++    });
++    if(strings.some(x=>!x))return;
+     draws++;
++    latest=Object.freeze({gain:enabled,carrierBytes:gpu.length,vaoPinned:true,nativePose,oldSlots:o.oldVBO.length,chart:hashBytes(gpu),
++     linked:Promise.all((strings as string[]).map(sha))});
+    };
+    gl.drawArrays=probe;
+    try{Reflect.apply(originalDraw,renderer,[camera,scene,geometry,finish,object,group]);}
+@@ -83,5 +120,10 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+   if(draws!==1||slots!==1){dispose();submit();return false;}
+   return true;
+  };
+- return Object.freeze({draw,dispose,stats:chart.stats});
++ const witness=async()=>{
++  const a=latest;if(!a)return;
++  const [hash,linked]=await Promise.all([a.chart,a.linked]);
++  return {gain:a.gain,carrierBytes:a.carrierBytes,vaoPinned:a.vaoPinned,nativePose:a.nativePose,oldSlots:a.oldSlots,chartSHA256:hash,linked};
++ };
++ return Object.freeze({draw,dispose,witness,stats:chart.stats});
+ }
+diff --git a/src/render/kensington-mid/original-native.ts b/src/render/kensington-mid/original-native.ts
+index 5741754..14c4820 100644
+--- a/src/render/kensington-mid/original-native.ts
++++ b/src/render/kensington-mid/original-native.ts
+@@ -15,7 +15,7 @@ export function checkOriginalMidDraw(r:WebGLRenderer,s:Scene,c:Camera,o:MeshRef,
+  const g=r.getContext();if(!(g instanceof WebGL2RenderingContext)||!globalThis.crypto?.subtle||r.getRenderTarget())return;
+  const call=r.renderBufferDirect,orig=g.drawArrays,node=o.owner,mat=o.stockMaterial,
+    geo=node.geometry,cap=startShape(),watch:letNative={count:0};
+- type letNative={count:number;program?:WebGLProgram;vao?:WebGLVertexArrayObject;source?:readonly [string,string];lanes?:Uint8Array<ArrayBuffer>[]};
++ type letNative={count:number;program?:WebGLProgram;vao?:WebGLVertexArrayObject;source?:readonly [string,string];lanes?:Uint8Array<ArrayBuffer>[];buffers?:WebGLBuffer[];nativePose?:number[][]};
+  function startShape(){return {matrix:node.matrixWorld.clone(),arrays:names.map(k=>geo.getAttribute(k)?.array),
+   refs:names.map(k=>geo.getAttribute(k)),version:mat.version,vert:mat.vertexShader,frag:mat.fragmentShader};}
+  const valid=()=>r.getContext()===g&&!g.isContextLost()&&!r.getRenderTarget()&&!r.xr.isPresenting&&
+@@ -31,7 +31,7 @@ export function checkOriginalMidDraw(r:WebGLRenderer,s:Scene,c:Camera,o:MeshRef,
+   if(sh.length!==2)return;
+   const vs=doc(g.VERTEX_SHADER),fs=doc(g.FRAGMENT_SHADER);if(!vs||!fs)return;
+   const before=g.getParameter(g.COPY_READ_BUFFER_BINDING) as WebGLBuffer|null;
+-  const captures:Uint8Array<ArrayBuffer>[]=[];
++  const captures:Uint8Array<ArrayBuffer>[]=[],buffers:WebGLBuffer[]=[];
+   try{
+    for(const n of names){
+     const w=fixture.lanes[n].width,loc=g.getAttribLocation(p,n),type=n==='facadeStyle'?g.UNSIGNED_BYTE:g.FLOAT,m=n==='facadeStyle'?1:4;
+@@ -40,13 +40,16 @@ export function checkOriginalMidDraw(r:WebGLRenderer,s:Scene,c:Camera,o:MeshRef,
+       g.getVertexAttribOffset(loc,g.VERTEX_ATTRIB_ARRAY_POINTER)!==0||g.getVertexAttrib(loc,g.VERTEX_ATTRIB_ARRAY_DIVISOR)!==0||
+       g.getVertexAttrib(loc,g.VERTEX_ATTRIB_ARRAY_STRIDE)!==m*w)return;
+     const b=g.getVertexAttrib(loc,g.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING) as WebGLBuffer|null;if(!b)return;
+-    g.bindBuffer(g.COPY_READ_BUFFER,b);
++    buffers.push(b);g.bindBuffer(g.COPY_READ_BUFFER,b);
+     const nbytes=fixture.count*w*m;
+     if(g.getBufferParameter(g.COPY_READ_BUFFER,g.BUFFER_SIZE)!==nbytes)return;
+     const raw=new Uint8Array(nbytes);g.getBufferSubData(g.COPY_READ_BUFFER,0,raw);captures.push(raw);
+    }
+   }finally{g.bindBuffer(g.COPY_READ_BUFFER,before);}
+-  watch.program=p;watch.vao=vao;watch.source=[vs,fs];watch.lanes=captures;
++  const nativePose=['projectionMatrix','viewMatrix','modelMatrix','cameraPosition'].map(key=>{
++   const l=g.getUniformLocation(p,key);return l?Array.from(g.getUniform(p,l) as Float32Array):[];
++  });
++  watch.program=p;watch.vao=vao;watch.source=[vs,fs];watch.lanes=captures;watch.buffers=buffers;watch.nativePose=nativePose;
+  };
+  const draw:typeof g.drawArrays=function(mode,first,count){
+   Reflect.apply(orig,g,[mode,first,count]);
+@@ -61,12 +64,12 @@ export function checkOriginalMidDraw(r:WebGLRenderer,s:Scene,c:Camera,o:MeshRef,
+  };
+  r.renderBufferDirect=tap;
+  try{paint();}finally{if(r.renderBufferDirect===tap)r.renderBufferDirect=call;}
+- if(!valid()||watch.count!==1||!watch.program||!watch.vao||!watch.source||!watch.lanes)return;
+- const program=watch.program,vao=watch.vao,stage=watch.source;
++ if(!valid()||watch.count!==1||!watch.program||!watch.vao||!watch.source||!watch.lanes||!watch.buffers||!watch.nativePose)return;
++ const program=watch.program,vao=watch.vao,stage=watch.source,buffers=watch.buffers,nativePose=watch.nativePose;
+  return Promise.all([hash(enc.encode(stage[0])),hash(enc.encode(stage[1])),...watch.lanes.map(hash),
+   hash(enc.encode(cap.vert)),hash(enc.encode(cap.frag))]).then(h=>{
+    if(!valid()||h[0]!==expected[0]||h[1]!==expected[1]||names.some((k,i)=>h[2+i]!==fixture.lanes[k].sha))return;
+-   return Object.freeze({program,vao,still:valid,rawShader:{vertex:h[8],fragment:h[9]},
+-    proof:{linked:h.slice(0,2),typedLaneHashes: h.slice(2,8),draw:[g.TRIANGLES,0,fixture.count]}});
++   return Object.freeze({program,vao,buffers,still:valid,rawShader:{vertex:h[8],fragment:h[9]},
++    proof:{linked:h.slice(0,2),typedLaneHashes: h.slice(2,8),nativePose,draw:[g.TRIANGLES,0,fixture.count]}});
+  });
+ }
