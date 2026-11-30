@@ -1,0 +1,24 @@
+--- sealed-before/sdu-brick.ts
++++ native-logical/sdu-brick.ts
+@@ -5,7 +5,7 @@
+  atlas:'538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557',
+  wire:'11560f74d476f94fecac4bb98299bd989ce89b0ed48d9d5f1a50a84ea4b0c571',
+  wholeWall:Object.freeze([8604,8676] as const),walls:Object.freeze([8664,8676] as const),roof:Object.freeze([8676,8706] as const),
+- transform:Object.freeze([1,0,0,0,0,1,0,0,0,0,1,0,5320.069901440738,0,27496.027549774728,1] as const),
++ transform:Object.freeze([1,0,0,0,0,1,0,0,0,0,1,0,5320.069901440739,0,27496.027549774728,1] as const),
+  referenceSRGB:0xaa685b, strength:.68,
+  vertex:'0d53b72c008f4b429c6569b02263f2c8e25a99c6ccbc344b4dbdebb607c20ac5',
+  fragment:'cfc44caaca0bf2cdb0e2ba67800b16be29e16b4605d35d07b91422f27e1bae5d',
+@@ -99,6 +99,12 @@
+   m.blending===T.NormalBlending&&m.glslVersion===null&&!m.clipping&&!m.clippingPlanes?.length&&
+   !m.defines?.sduBrickGain&&m.onBeforeCompile===T.Material.prototype.onBeforeCompile&&!m.uniformsGroups.length;
+ }
++/** Compare the actual linked material's WebGL getUniform(modelMatrix) result,
++ * not a caller-repacked logical matrix or approximate world position. */
++const nativeFloatMatrix=Object.freeze(SDU_BRICK.transform.map(Math.fround));
++export function exactSduModelUniform(upload:unknown):upload is Float32Array{
++ return upload instanceof Float32Array&&upload.length===16&&upload.every((v,i)=>Object.is(v,nativeFloatMatrix[i]));
++}
+ const sameModel=(m:T.Mesh)=>m.matrixWorld.elements.every((v,i)=>v===SDU_BRICK.transform[i])&&m.matrixAutoUpdate&&m.matrixWorldAutoUpdate&&
+  m.position.x===SDU_BRICK.transform[12]&&m.position.y===0&&m.position.z===SDU_BRICK.transform[14]&&
+  m.quaternion.x===0&&m.quaternion.y===0&&m.quaternion.z===0&&m.quaternion.w===1&&m.scale.x===1&&m.scale.y===1&&m.scale.z===1;
