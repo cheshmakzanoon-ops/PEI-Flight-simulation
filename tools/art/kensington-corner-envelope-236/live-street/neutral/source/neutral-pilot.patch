@@ -1,0 +1,606 @@
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -1761,6 +1761,17 @@
+     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
+     else if(forestPreview)forestPreview.render(()=>renderer.render(scene,camera));
+     else if(capeLightPreview)capeLightPreview.render(renderer,camera,paintCapeWorld);
++    else if(streetStudy&&streetNeutral&&streetRequested&&!streetConsumed&&streetReadyRoute()&&
++      ui.mode==='flight'&&view===3&&kD()>=235&&kD()<241&&devicePixelRatio===1&&
++      gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&gl.getParameter(gl.SAMPLES)===4){
++     streetRequested=false;streetConsumed=true;camera.updateMatrixWorld();
++     streetNeutral.cold({renderer,scene,camera,route:'kensington-broadway-low',view:3,flying:true,selected:true,opted:true},{
++      holds:()=>streetReadyRoute()&&ui.mode==='flight'&&view===3&&location.href===streetHref&&kD()>=235&&kD()<241,
++      stamp:()=>[ui.mode,view,f.time,kD(),f.x,f.y,f.z,f.heading,f.pitch,f.bank,world.visualGroundEpoch,
++       ...camera.projectionMatrix.elements,...camera.matrixWorldInverse.elements],
++      draw:()=>renderer.render(scene,camera),
++     });
++    }
+     else if(kPilot){
+      const eligible=kRequested&&!kConsumed&&kPilot.active()&&kFlight()&&ui.mode==='flight'&&view===3&&kD()>=235&&kD()<241&&
+       kRaster()&&gl.drawingBufferWidth===innerWidth&&gl.drawingBufferHeight===innerHeight&&gl.getParameter(gl.SAMPLES)===4;
+@@ -1791,6 +1802,18 @@
+  // changing World updates, replacing a floor or inventing a road seat.
+  let streetStage:Awaited<ReturnType<typeof import('./render/kensington-street/renderer.ts').prepareKensingtonStreet>>|undefined;
+  let streetLoading=false,streetStages=0,streetError=false;
++ const streetHref=location.href;
++ let streetRequested=false,streetConsumed=false,streetWarmLoading=false;
++ let streetNeutral:Awaited<ReturnType<typeof import('./render/kensington-street/neutral-bridge.ts').makeNeutral>>|undefined;
++ const observeStreetNeutral=()=>{
++  if(!streetReadyRoute()||!streetStage?.study('road')||!streetStage.study('ground')||streetNeutral||streetWarmLoading||streetError)return;
++  const cohort=streetStage;streetWarmLoading=true;
++  void import('./render/kensington-street/neutral-bridge.ts').then(m=>m.makeNeutral(cohort)).then(host=>{
++   if(streetStage!==cohort||!streetReadyRoute()){host.close();return;}
++   streetNeutral=host;
++  }).catch(()=>{streetError=true;}).finally(()=>{streetWarmLoading=false;});
++ };
++
+  const streetReadyRoute=()=>streetStudy&&f.status==='flying'&&ui.selected===activeSite&&SITES[activeSite]===KENSINGTON_ROUTE&&
+   (ui.mode==='dispatch'||ui.mode==='flight')&&!world.buildingShadows&&!world.activeGroundGrade;
+  const streetObserve=()=>{
+@@ -1812,12 +1835,25 @@
+    road:!!streetStage?.study('road'),verge:!!streetStage?.study('ground'),stage:streetLoading?'loading':streetError?'stock':streetStages,
+    view,mode:ui.mode,admitted:false,streetOpticsNeutralWarmRequired:true,
+   })});
+-  const stop=()=>{streetError=true;streetStage?.dispose();streetStage=undefined;};
++  Object.defineProperty(window,'islandAirKensingtonStreetNeutral',{value:Object.freeze({
++    request:()=>{
++     if(streetRequested||streetConsumed||!streetNeutral||ui.mode!=='dispatch'||!streetReadyRoute())return false;
++     streetRequested=true;return true;
++    },
++    status:()=>({warm:streetNeutral?.status(),requested:streetRequested,consumed:streetConsumed,scope:'neutral diagnostic only',
++       mode:ui.mode,view,d:kD(),time:f.time,route:SITES[activeSite]?.id}),
++    receipt:()=>streetNeutral?.receipts(),
++    raw:(phase:'original'|'zero-road'|'zero-ground'|'restored')=>{
++     const bytes=streetNeutral?.raw(phase);if(!bytes)return;
++     let out='';for(let i=0;i<bytes.length;i+=32768)out+=String.fromCharCode(...bytes.subarray(i,i+32768));return btoa(out);
++    },
++  })});
++  const stop=()=>{streetError=true;streetNeutral?.close();streetNeutral=undefined;streetStage?.dispose();streetStage=undefined;};
+   window.addEventListener('pagehide',stop,{once:true});renderer.domElement.addEventListener('webglcontextlost',stop,{once:true});
+  }
+  const standardBody=()=>{
+   if(buildings&&standardIndustrial)buildings.drawStandardIndustrial(submitWorld);else submitWorld();
+-  if(streetStudy)streetObserve();
++  if(streetStudy){streetObserve();observeStreetNeutral();}
+  };
+  let envelopeInputNeutral=true;
+  const envelopeStudy=enabledModules&&ordinaryViewport?enabledModules[1].makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+--- /dev/null
++++ b/src/render/kensington-street/host.ts
+@@ -0,0 +1,272 @@
++import type {BufferGeometry,Camera,Material,Scene,WebGLRenderer} from 'three';
++import {LIVE_SCOPE,type Epoch,type Lane,type NativeProof,prepareKensingtonStreet} from './renderer.ts';
++import {LANES,coldLeaf,currentTextureOwners,eligibleSteadyLeaf,freezeProfiles,rasterCap,same,samePhysical,sha,shaText,type Leaf,type Profiles,type References,type Study} from './native-evidence.ts';
++type Street=Awaited<ReturnType<typeof prepareKensingtonStreet>>;
++export type Phase='original'|'zero-road'|'zero-ground'|'restored';
++const phaseNames:readonly Phase[]=['original','zero-road','zero-ground','restored'];
++type Direct=WebGLRenderer['renderBufferDirect'];
++type Slot=Parameters<Direct>;
++const commands=['clear','drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced','drawRangeElements'] as const;
++type Cmd=typeof commands[number];
++type APIs=Record<Cmd,(...a:number[])=>void>;
++type Row=Readonly<{name:Cmd;args:number[];slot:number[]|null;native:(number|boolean)[];lane:Lane|undefined;
++ program:number;vao:number;clear?:number[]}>;
++type Arm=Readonly<{name:Phase;rows:readonly Row[];raw?:Uint8Array;error?:string;leaves:Partial<Record<Lane,Leaf>>}>;
++type Frame=Readonly<{stamp:()=>readonly(number|string|boolean)[];holds:()=>boolean;draw:()=>void}>;
++export type IndependentGo=Readonly<{receiptSHA256:string;review:string;lanes:readonly Lane[]}>;
++type Stage='idle'|'running'|'checking'|'evidence-only'|'held'|'closed';
++const fmt=(e:unknown)=>e instanceof Error?e.message:String(e);
++const key=(x:object|null|undefined)=>{
++ if(!x)return 0;
++ if(!ids.has(x))ids.set(x,++last);
++ return ids.get(x)!;
++};
++const ids=new WeakMap<object,number>();let last=0;
++const immutable=<X,>(x:X):X=>{
++ if(x&&typeof x==='object'&&!Object.isFrozen(x)){
++  Object.freeze(x);for(const value of Object.values(x as Record<string,unknown>))immutable(value);
++ }
++ return x;
++};
++const matchStudy=(a:ReturnType<Street['study']>,b:Study)=>a?.object===b.object&&a.original===b.original&&a.alternate===b.alternate;
++const materialProgram=(r:WebGLRenderer,m:Material)=>(r.properties.get(m) as {currentProgram?:{program?:WebGLProgram}}).currentProgram?.program;
++const suitable=(e:Epoch,g:WebGL2RenderingContext)=>
++ e.route==='kensington-broadway-low'&&e.view===3&&e.flying===true&&e.selected===true&&e.opted===true&&
++ e.renderer.getContext()===g&&e.renderer.getRenderTarget()===null&&!e.scene.overrideMaterial&&
++ !e.renderer.xr.isPresenting&&!e.renderer.shadowMap.enabled&&rasterCap(g);
++function shaPixelsRaw(a:Uint8Array){
++ if(a.length!==1200*760*4)throw Error('incomplete raw native readback');
++ for(let i=3;i<a.length;i+=4)if(a[i]!==255)throw Error('not a fully opaque trusted original canvas');
++ return sha(a);
++}
++function sameRaw(a:Uint8Array,b:Uint8Array){
++ return a.length===b.length&&a.every((x,i)=>x===b[i]);
++}
++function renderWitness(e:Epoch,g:WebGL2RenderingContext,studies:Record<Lane,Study>,p:Profiles,phase:Phase,draw:()=>void):Arm{
++ const r=e.renderer,leaf=r.renderBufferDirect,x=g as unknown as APIs;
++ const base=Object.fromEntries(commands.map(k=>[k,x[k]])) as APIs;
++ if(commands.some(n=>typeof base[n]!=='function'))return {name:phase,rows:[],leaves:{},error:'native calls unavailable'};
++ const want:Lane|undefined=phase==='zero-road'?'road':phase==='zero-ground'?'ground':undefined;
++ const rows:Row[]=[],leaves:Partial<Record<Lane,Leaf>>={};
++ let error:string|undefined,slot:Slot|undefined,begun=false;
++ const bad=(x:string)=>{error??=x;};
++ const flags=()=>[g.isEnabled(g.DEPTH_TEST),!!g.getParameter(g.DEPTH_WRITEMASK),g.isEnabled(g.CULL_FACE),g.isEnabled(g.BLEND),
++  g.isEnabled(g.SAMPLE_ALPHA_TO_COVERAGE),g.isEnabled(g.POLYGON_OFFSET_FILL),g.isEnabled(g.SCISSOR_TEST),
++  Number(g.getParameter(g.DEPTH_FUNC)),Number(g.getParameter(g.BLEND_SRC_RGB)),Number(g.getParameter(g.BLEND_DST_RGB)),
++  Number(g.getParameter(g.BLEND_SRC_ALPHA)),Number(g.getParameter(g.BLEND_DST_ALPHA))];
++ const owner=():Lane|undefined=>slot&&LANES.find(k=>slot![4]===studies[k].object);
++ const wrapper=Object.fromEntries(commands.map(name=>[name,function(this:WebGL2RenderingContext,...args:number[]){
++  if(this!==g||x[name]!==wrapper[name])throw Error('foreign native callback entered');
++  const id=owner(),alt=!!id&&slot?.[3]===studies[id].alternate;
++  const defaultTarget=g.getParameter(g.DRAW_FRAMEBUFFER_BINDING)===null;
++  if(id){
++   try{
++    if(slot?.[0]!==e.camera||slot[1]!==e.scene||slot[2]!==studies[id].object.geometry||
++       slot[5]!==null||name!==LIVE_SCOPE.owners[id].command.type||!same(args,LIVE_SCOPE.owners[id].command.args)||
++       !!leaves[id]||!defaultTarget)throw Error('unknown original sorted/native owner command '+id);
++    leaves[id]=coldLeaf(g,r,e.camera,studies[id],id,alt,p);
++   }catch(e){bad(fmt(e));if(alt)return;}
++  }
++  if(alt)begun=true;
++  if(!defaultTarget||rows.length>600)bad('unsupported framebuffer or native frame complexity');
++  const row:Row={name,args,slot:slot?[key(slot[0]),key(slot[1]),key(slot[2]),key(id?studies[id].original:slot[3]),key(slot[4]),key(slot[5])]:null,
++    native:name==='clear'?[...Array.from(g.getParameter(g.COLOR_WRITEMASK) as boolean[]),
++     !!g.getParameter(g.DEPTH_WRITEMASK),g.isEnabled(g.SCISSOR_TEST)]:flags(),lane:id,
++    program:name==='clear'?0:key(g.getParameter(g.CURRENT_PROGRAM)),vao:name==='clear'?0:key(g.getParameter(g.VERTEX_ARRAY_BINDING)),
++    ...(name==='clear'?{clear:[...(g.getParameter(g.COLOR_CLEAR_VALUE) as Float32Array),Number(g.getParameter(g.DEPTH_CLEAR_VALUE))]}:{})};
++  rows.push(row);Reflect.apply(base[name],g,args);
++ }])) as APIs;
++ const tap:Direct=function(this:WebGLRenderer,...a:Slot){
++  if(r.renderBufferDirect!==tap||this!==r){bad('foreign render callback overwritten');Reflect.apply(leaf,this,a);return;}
++  const old=slot;
++  r.renderBufferDirect=leaf;
++  try{
++   const stage=want&&studies[want],isAlt=!!stage&&a[0]===e.camera&&a[1]===e.scene&&a[2]===stage.object.geometry&&
++    a[3]===stage.original&&a[4]===stage.object&&a[5]===null&&!leaves[want!];
++   if(!isAlt){slot=a;Reflect.apply(leaf,this,a);return;}
++   if(begun){bad('duplicate alternate driver call suppressed');slot=a;Reflect.apply(leaf,this,a);return;}
++   const put:Slot=[a[0],a[1],a[2],stage.alternate,a[4],a[5]];slot=put;
++   try{Reflect.apply(leaf,this,put);}
++   catch(e){bad(fmt(e));}
++   if(!begun){
++    // No alternate submitted. Only this original sorted leaf is allowed to
++    // fall back, and the comparison is still a terminal HOLD.
++    bad('zero candidate did not issue');slot=a;Reflect.apply(leaf,this,a);
++   }
++  }finally{
++   slot=old;
++   if(r.renderBufferDirect===leaf)r.renderBufferDirect=tap;else bad('unknown renderer callback replacement');
++  }
++ };
++ let raw:Uint8Array|undefined;
++ try{
++  for(const k of commands)x[k]=wrapper[k];
++  r.renderBufferDirect=tap;draw();
++  if(r.renderBufferDirect!==tap||commands.some(n=>x[n]!==wrapper[n]))bad('foreign callback lost');
++  if(!suitable(e,g)||g.getError()!==g.NO_ERROR)bad('native raster/readback continuity lost');
++  if(!LANES.every(k=>leaves[k]?.alternate===(k===want)))bad('missing original or required zero draw');
++  const readback=new Uint8Array(1200*760*4);
++  if(g.getParameter(g.PIXEL_PACK_BUFFER_BINDING)!==null||g.getParameter(g.PACK_ALIGNMENT)!==4)
++   bad('foreign readback storage');
++  else {
++   g.readPixels(0,0,1200,760,g.RGBA,g.UNSIGNED_BYTE,readback);
++   if(g.getError()!==g.NO_ERROR)bad('actual physical RGBA readback failed');else raw=readback;
++  }
++ }catch(e){bad(fmt(e));}
++ finally{
++  if(r.renderBufferDirect===tap)r.renderBufferDirect=leaf;
++  for(const k of commands)if(x[k]===wrapper[k])x[k]=base[k];
++ }
++ const clear=rows.filter(r=>r.name==='clear');
++ if(clear.length!==1||rows[0]!==clear[0]||!same(clear[0]?.args??[],[g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT|g.STENCIL_BUFFER_BIT]))
++  bad('missing actual first default color/depth/stencil clear');
++ return {name:phase,rows,raw,error,leaves};
++}
++function sameTrace(a:readonly Row[],b:readonly Row[],allowed:Lane|undefined){
++ if(a.length!==b.length)return false;
++ return a.every((q,i)=>{
++  const r=b[i];
++  const affected=allowed&&q.lane===allowed;
++  return q.name===r.name&&q.lane===r.lane&&same(q.args,r.args)&&same(q.native,r.native)&&
++   same(q.slot??[],r.slot??[])&&same(q.clear??[],r.clear??[])&&
++   (affected||q.program===r.program&&q.vao===r.vao);
++ });
++}
++async function compact(a:Arm){
++ if(!a.raw||a.error)throw Error(a.error??'missing raw native capture');
++ const lanes=await Promise.all(LANES.map(async k=>{
++  const l=a.leaves[k];if(!l)throw Error('no attested linked leaf for '+k);
++  const bs=await Promise.all(l.binds.map(async b=>{
++   if(!b.raw||await sha(b.raw)!==b.sha)throw Error('actual GPU lane byte digest differs: '+k+'/'+b.name);
++   return {name:b.name,handle:key(b.handle),index:b.index,type:b.type,stride:b.stride,size:b.size,normalized:b.normalized,
++    bytes:b.length,sha256:b.sha};
++  }));
++  const v=await shaText(l.source.vertex),f=await shaText(l.source.fragment);
++  return {lane:k,alternate:l.alternate,program:key(l.program),vao:key(l.vao),
++   actualSource:{vertex:v,fragment:f},matrices:l.matrices,raster:l.raster,buffers:bs,
++   samplers:l.samplers.map(s=>({name:s.name,unit:s.unit,handle:key(s.handle),source:key(s.source),
++    texture:key(s.texture),version:s.revision,sourceVersion:s.sourceRevision,params:s.config})),
++   stockNumericalUniformsSHA256:await shaText(JSON.stringify(l.scalars,(_k,v)=>Object.is(v,-0)?{signedNegativeZero:true}:v))};
++ }));
++ return {phase:a.name,rawBottomUpRGBASHA256:await shaPixelsRaw(a.raw),oldOrdinaryNativeQueueSHA256:await shaText(JSON.stringify(a.rows)),lanes,
++  commands:a.rows.length};
++}
++type Result=Readonly<{schema:string;status:'evidence-only';receiptSHA256:string;phases:Awaited<ReturnType<typeof compact>>[];
++ frameStamp:readonly(number|string|boolean)[];nativeOwnsArchivedReceipt:false;visibleCandidate:false}>;
++export async function createKensingtonNeutralHost(street:Street,ref:References,independent:(p:IndependentGo,r:Result)=>boolean){
++ const profiles=await freezeProfiles(ref);
++ let state:Stage='idle',hold:string|undefined,task:Promise<Result|undefined>|undefined;
++ let arms:Arm[]=[];let result:Result|undefined,captured:Epoch|undefined,actualGL:WebGL2RenderingContext|undefined,
++ delegate:Direct|undefined,seat:Record<Lane,Study>|undefined,liveGrant:IndependentGo|undefined;
++ function fail(x:string){if(state!=='closed'){hold=x;state='held';}}
++ const closed=()=>state==='closed';
++ function ready(e:Epoch){
++  return !!captured&&!!actualGL&&!!delegate&&!!seat&&e.renderer===captured.renderer&&e.scene===captured.scene&&e.camera===captured.camera&&
++   e.renderer.renderBufferDirect===delegate&&suitable(e,actualGL)&&LANES.every(k=>matchStudy(street.study(k),seat![k]));
++ }
++ return Object.freeze({
++  /** One synchronous cold batch, with one separate natural zero pass per lane, no stage positive. */
++  cold(e:Epoch,f:Frame){
++   if(state!=='idle'){f.draw();return false;}
++   let c:ReturnType<WebGLRenderer['getContext']>|undefined,a:ReturnType<Street['study']>=undefined,b:ReturnType<Street['study']>=undefined,good=false;
++   try{
++    c=e.renderer.getContext();a=street.study('road');b=street.study('ground');
++    good='drawArraysInstanced'in c&&!!a&&!!b&&suitable(e,c as WebGL2RenderingContext)&&f.holds();
++   }catch{}
++   if(!good||!a||!b||!c){f.draw();return false;}
++   const g=c as WebGL2RenderingContext;captured=Object.freeze({...e});actualGL=g;delegate=e.renderer.renderBufferDirect;seat={road:a,ground:b};
++   let stamp:ReturnType<Frame['stamp']>;
++   try{stamp=[...f.stamp()];if(!stamp.length)throw Error('missing genuine frozen frame stamp');}
++   catch(x){fail(fmt(x));f.draw();return false;}
++   state='running';arms=[];
++   try{
++    for(const name of phaseNames){
++     if(!ready(e)||!f.holds()||!same(stamp,f.stamp()))throw Error('original frame or owner changed during neutral batch');
++     const arm=renderWitness(e,g,seat,profiles,name,f.draw);arms.push(arm);
++     if(arm.error)throw Error(name+': '+arm.error);
++    }
++    if(!ready(e)||!f.holds()||!same(stamp,f.stamp()))throw Error('original pose/camera continuity lost after restore');
++    const [base,A,B,end]=arms;
++    if(!arms.every(a=>!!a.raw&&sameRaw(a.raw,base.raw!)))throw Error('native original/independent zeros/restore RGBA differ');
++    for(const k of LANES){
++     const a=base.leaves[k]!,road=A.leaves[k]!,ground=B.leaves[k]!,last=end.leaves[k]!;
++     if(!samePhysical(a,road)||!samePhysical(a,ground)||!samePhysical(a,last)||a.program!==last.program||a.vao!==last.vao)
++      throw Error('original physical uniform/VAO/buffer sampler custody drift '+k);
++     const neutral=k==='road'?road:ground;
++     if(neutral.program===a.program||!neutral.alternate)throw Error('no fresh device neutral material '+k);
++    }
++    if(!sameTrace(base.rows,A.rows,'road')||!sameTrace(base.rows,B.rows,'ground')||!sameTrace(base.rows,end.rows,undefined))
++     throw Error('original protected queue/VAO/program/command order changed');
++   }catch(x){
++    // Discard authority, not evidence. If the previous detected arm was not
++    // a restored original, paint a stock original once for the display.
++    if(!arms.length||arms.at(-1)?.name!=='restored'){
++     try{arms.push(renderWitness(e,g,seat,profiles,'restored',f.draw));}
++     catch{/* retain all collected partial traces */}
++    }
++    fail(fmt(x));return false;
++   }
++   state='checking';
++   task=(async()=>{
++    try{
++     const phases=await Promise.all(arms.map(compact));
++     if(closed())return;
++     // Native equality evidence only. A later ordinary pose must be checked anew.
++     const out={schema:'kensington-native-zero-two-owners-v1',status:'evidence-only',phases,frameStamp:[...stamp],
++      nativeOwnsArchivedReceipt:false,visibleCandidate:false} as const;
++     result=immutable({...out,receiptSHA256:await shaText(JSON.stringify(out))});
++     if(closed()){result=undefined;return;}
++     state='evidence-only';return result;
++    }catch(x){fail(fmt(x));return;}
++   })();
++   return true;
++  },
++  status(){return {state,hold,partial:arms.map(a=>({name:a.name,error:a.error??null,nativeCommands:a.rows.length,raw:!!a.raw})),
++   witness:liveGrant?1:0,artSubmitted:false};},
++  receipts(){return task;},
++  raw(name:Phase){return arms.find(a=>a.name===name)?.raw?.slice();},
++  /** User-independent archive hooks; no context, live handle, shader material
++   * or mutable internal buffer leaves this evidence observer. */
++  archive(name:Phase){
++   const a=arms.find(q=>q.name===name);if(!a)return;
++   return {name,error:a.error??null,rows:structuredClone(a.rows),
++    owners:LANES.flatMap(k=>{
++     const l=a.leaves[k];if(!l)return [];
++     return [{lane:k,alternate:l.alternate,program:key(l.program),vao:key(l.vao),
++      sources:{...l.source},matrices:structuredClone(l.matrices),uniformNumeric:structuredClone(l.scalars),
++      buffers:l.binds.map(x=>({name:x.name,handle:key(x.handle),index:x.index,length:x.length,
++       sha256:x.sha,raw:x.raw?.slice()})),
++      textures:l.samplers.map(x=>({name:x.name,unit:x.unit,handle:key(x.handle),source:key(x.source),
++       revision:x.revision,sourceRevision:x.sourceRevision,textureParams:[...x.config]}))}];
++    })};
++  },
++  /** Records one real independent decision for THIS in-context evidence only. */
++  authorize(p:IndependentGo){
++   if(state!=='evidence-only'||liveGrant||!result||p.receiptSHA256!==result.receiptSHA256||!p.review||!p.lanes.length||
++      new Set(p.lanes).size!==p.lanes.length||p.lanes.some(k=>!LANES.includes(k)))return false;
++   try{if(!independent(p,result))return false;}catch{return false;}
++   liveGrant=Object.freeze({...p,lanes:Object.freeze([...p.lanes])});return true;
++  },
++  /** Cheap steady qualification: references, a few active state/matrix queries;
++   * the production adapter alone can bring a gain to 1 at its actual leaf. */
++  current(e:Epoch):Partial<Record<Lane,NativeProof>>{
++   const g=actualGL,r=e.renderer,go=liveGrant;
++   try{
++   if(state!=='evidence-only'||!g||!go||!ready(e)||!delegate||!seat)return {};
++   const result:Partial<Record<Lane,NativeProof>>={},base=arms[0];
++   for(const k of go.lanes){
++    const zero=arms[k==='road'?1:2].leaves[k]!,old=base.leaves[k]!,s=seat[k],original=street.study(k)!;
++    const still=()=>state==='evidence-only'&&liveGrant===go&&ready(e)&&
++     materialProgram(r,s.original)===old.program&&materialProgram(r,s.alternate)===zero.program&&
++     currentTextureOwners(r,s.original,old.samplers)&&currentTextureOwners(r,s.alternate,zero.samplers);
++    if(!still())continue;
++    result[k]={renderer:r,scene:e.scene,camera:e.camera,lane:k,mesh:original.object,original:original.original,
++     substitute:original.alternate,oldProgram:old.program,activeProgram:zero.program,baseDelegate:delegate,
++     current:still,acceptActual(gl){try{return gl===g&&still()&&eligibleSteadyLeaf(g,r,e.camera,s,zero);}catch{return false;}}};
++   }
++   return result;
++   }catch{return {};}
++  },
++  close(){if(state==='running')return;liveGrant=undefined;actualGL=undefined;captured=undefined;seat=undefined;state='closed';}
++ });
++}
+--- /dev/null
++++ b/src/render/kensington-street/native-evidence.ts
+@@ -0,0 +1,248 @@
++import {BufferAttribute,Matrix4,Texture,type Material,type WebGLRenderer,type Camera,type Mesh} from 'three';
++import {LIVE_SCOPE,type Lane} from './renderer.ts';
++import {graftLiveRoad} from './live-road.ts';
++import {graftWorldVerge} from './verge.ts';
++type Text=Readonly<{vertex:string;fragment:string}>;
++export type References=Readonly<Record<Lane,Text>>;
++export type Study=Readonly<{object:Mesh;original:Material;alternate:Material}>;
++export const LANES:readonly Lane[]=['road','ground'];
++const utf8=new TextEncoder();
++export const same=(a:readonly unknown[],b:readonly unknown[])=>a.length===b.length&&a.every((x,i)=>Object.is(x,b[i]));
++export const sha=async (a:Uint8Array)=>Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',Uint8Array.from(a))),x=>x.toString(16).padStart(2,'0')).join('');
++export const shaText=(s:string)=>sha(utf8.encode(s));
++type TypeMap={position:number;normal:number;color:number;roadSurface:number;uv:number};
++const loc:Record<Lane,Partial<TypeMap>>={road:{position:0,normal:1,color:3,roadSurface:4},ground:{position:0,uv:2}};
++const names={road:['krOrigin','krAlong','krAcross','krGain'],ground:['kvOrigin','kvAlong','kvAcross','kvRoadHalf','kvGain']} as const;
++const allowedUniform=(k:Lane,n:string)=>names[k].some(x=>x===n);
++export const gainUniform=(k:Lane)=>k==='road'?'krGain':'kvGain';
++/** Whitespace only; preserve token boundaries, preprocessor lines, operators and literal SSA. */
++export function lex(source:string){
++ const A=source.replace(/\/\*[\s\S]*?\*\//g,s=>s.replace(/[^\r\n]/g,' ')).replace(/\/\/[^\r\n]*/g,'').replace(/\\\r?\n/g,' ');
++ const token=/[A-Za-z_][A-Za-z_0-9]*|(?:\d+\.\d*|\.\d+|\d+)(?:[Ee][+-]?\d+)?[uUfF]?|"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|<<=|>>=|\+\+|--|<<|>>|<=|>=|==|!=|&&|\|\||\^\^|\+=|-=|\*=|\/=|%=|&=|\|=|\^=|[^\s]/g;
++ const out:string[]=[];
++ for(const p of A.split(/\r?\n/)){
++  const t=p.match(token)??[];
++  if(t[0]==='#')out.push('\u0000',...t,'\u0000');
++  else out.push(...t);
++ }
++ return out.join('\u001f');
++}
++export async function freezeProfiles(ref:References){
++ if(!globalThis.crypto?.subtle)throw Error('no exact cryptographic receipt source');
++ for(const n of LANES){
++  const {vertex,fragment}=ref[n],p=LIVE_SCOPE.owners[n].shader;
++  if(await shaText(vertex)!==p.vertex||await shaText(fragment)!==p.fragment)throw Error('wrong signed stock shader bytes '+n);
++ }
++ return Object.freeze(Object.fromEntries(LANES.map(l=>{
++  const original=Object.freeze({...ref[l]});
++  const {vertexShader,fragmentShader}=l==='road'?graftLiveRoad(original.vertex,original.fragment,true):graftWorldVerge(original.vertex,original.fragment);
++  return [l,Object.freeze({original,neutral:Object.freeze({vertex:lex(vertexShader),fragment:lex(fragmentShader)})})];
++ }))) as Readonly<Record<Lane,Readonly<{original:Text;neutral:Text}>>>;
++}
++export type Profiles=Awaited<ReturnType<typeof freezeProfiles>>;
++export function rasterCap(gl:WebGL2RenderingContext){
++ const t=gl.getContextAttributes();
++ if(gl.isContextLost()||!t?.alpha||!t.antialias||gl.drawingBufferWidth!==1200||gl.drawingBufferHeight!==760||
++  gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null||gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)!==null||
++  gl.getParameter(gl.SAMPLES)!==4)return false;
++ return [gl.RED_BITS,gl.GREEN_BITS,gl.BLUE_BITS,gl.ALPHA_BITS,gl.DEPTH_BITS]
++ .map(p=>gl.getParameter(p)).every((v,i)=>v===(i===4?24:8));
++}
++type Param=(p:number)=>unknown;
++const bool=(a:unknown)=>a===true;
++export function verifyRaster(gl:WebGL2RenderingContext,lane:Lane){
++ const p:Param=x=>gl.getParameter(x),s=LIVE_SCOPE.owners[lane].layout;
++ const mask=Array.from(p(gl.COLOR_WRITEMASK) as boolean[]),view=Array.from(p(gl.VIEWPORT) as Int32Array);
++ if(!same(mask,[true,true,true,true])||!same(view,[0,0,1200,760])||
++    !gl.isEnabled(gl.DEPTH_TEST)||!bool(p(gl.DEPTH_WRITEMASK))||
++    gl.isEnabled(gl.BLEND)!==s.blend||gl.isEnabled(gl.CULL_FACE)!==s.cull||
++    gl.isEnabled(gl.SAMPLE_ALPHA_TO_COVERAGE)!==s.a2c||gl.isEnabled(gl.POLYGON_OFFSET_FILL)!==s.offset||
++    p(gl.DEPTH_FUNC)!==s.depthFunc||p(gl.FRONT_FACE)!==gl.CCW||gl.isEnabled(gl.SCISSOR_TEST)||
++    (s.cull&&p(gl.CULL_FACE_MODE)!==gl.BACK))throw Error('wrong old road/ground raster '+lane);
++ if(s.offset&&(p(gl.POLYGON_OFFSET_FACTOR)!==-2||p(gl.POLYGON_OFFSET_UNITS)!==-2))throw Error('wrong inherited polygon offset');
++ if(s.blend&&!same([p(gl.BLEND_EQUATION_RGB),p(gl.BLEND_SRC_RGB),p(gl.BLEND_DST_RGB),
++  p(gl.BLEND_EQUATION_ALPHA),p(gl.BLEND_SRC_ALPHA),p(gl.BLEND_DST_ALPHA)],[gl.FUNC_ADD,gl.ONE,gl.ZERO,gl.FUNC_ADD,gl.ZERO,gl.ONE]))
++  throw Error('wrong inherited scene-alpha coverage');
++ return Object.freeze({view,mask,depth:p(gl.DEPTH_FUNC),...s});
++}
++const num=(x:unknown):readonly(number|boolean)[]=>{
++ if(typeof x==='number'||typeof x==='boolean')return [x];
++ if(!x||typeof x!=='object'||!('length'in x))throw Error('bound native uniforms are not addressable');
++ return Array.from(x as ArrayLike<number|boolean>);
++};
++const readUniform=(g:WebGL2RenderingContext,p:WebGLProgram,n:string)=>{
++ const place=g.getUniformLocation(p,n);if(!place)throw Error('missing live linked uniform '+n);
++ return num(g.getUniform(p,place));
++};
++function compareMatrix(g:WebGL2RenderingContext,p:WebGLProgram,n:string,f:readonly number[]){
++ const got=readUniform(g,p,n);if(!same(got,f.map(Math.fround)))throw Error('actual uploaded matrix/vector drift '+n);
++ return [...got];
++}
++export function actualMatrices(g:WebGL2RenderingContext,p:WebGLProgram,kind:Lane,o:Mesh,c:Camera){
++ const d:Record<string,(number|boolean)[]>={};
++ d.P=compareMatrix(g,p,'projectionMatrix',c.projectionMatrix.elements);
++ d.M=compareMatrix(g,p,'modelMatrix',o.matrixWorld.elements);
++ d.V=compareMatrix(g,p,'viewMatrix',c.matrixWorldInverse.elements);
++ if(kind==='road')d.MV=compareMatrix(g,p,'modelViewMatrix',new Matrix4().multiplyMatrices(c.matrixWorldInverse,o.matrixWorld).elements);
++ d.camera=compareMatrix(g,p,'cameraPosition',c.matrixWorld.elements.slice(12,15));
++ return d;
++}
++type BufferRecord={name:string;handle:WebGLBuffer;index:number;type:number;size:number;stride:number;normalized:boolean;
++ length:number;sha:string;raw?:Uint8Array};
++function matchUniforms(u:UniformRecord[],v:UniformRecord[]){
++ return u.length===v.length&&u.every((a,i)=>a.name===v[i].name&&a.type===v[i].type&&same(a.value,v[i].value));
++}
++function liveSource(gl:WebGL2RenderingContext,p:WebGLProgram):Text{
++ const a=(gl.getAttachedShaders(p)??[]).map(o=>[gl.getShaderParameter(o,gl.SHADER_TYPE),gl.getShaderSource(o)] as const);
++ const V=a.find(([t])=>t===gl.VERTEX_SHADER)?.[1],F=a.find(([t])=>t===gl.FRAGMENT_SHADER)?.[1];
++ if(a.length!==2||!V||!F)throw Error('no actual linked full shader source');
++ return {vertex:V,fragment:F};
++}
++function laneBuffers(g:WebGL2RenderingContext,p:WebGLProgram,k:Lane,alt:boolean,o:Mesh,cold:boolean):BufferRecord[]{
++ const cfg=LIVE_SCOPE.owners[k].lanes,bindings=Object.entries(cfg);
++ const expected=new Set(bindings.filter(([n])=>n!=='index').map(([n])=>n));
++ const active=g.getProgramParameter(p,g.ACTIVE_ATTRIBUTES) as number;
++ if(!Number.isInteger(active)||active<expected.size||active>expected.size+(k==='road'&&alt?1:0))throw Error('unexpected native attribute roster');
++ for(let i=0;i<active;i++){
++  const a=g.getActiveAttrib(p,i);
++  if(!a)throw Error('unknown active attribute');
++  if(k==='road'&&alt&&a.name==='gl_VertexID'){
++   if(a.type!==g.INT||a.size!==1||g.getAttribLocation(p,a.name)!==-1)throw Error('foreign native builtin');
++  }else if(!expected.delete(a.name))throw Error('unknown or duplicate actual road attribute '+a.name);
++ }
++ if(expected.size)throw Error('missing known native attribute');
++ const was=g.getParameter(g.COPY_READ_BUFFER_BINDING) as WebGLBuffer|null,used=new Set<WebGLBuffer>();
++ try{
++  return bindings.map(([name,q])=>{
++   const a=name==='index'?o.geometry.index:o.geometry.getAttribute(name);
++   if(!(a instanceof BufferAttribute)||a.count!==q.count||a.array.constructor.name!==q.type||a.version!==q.version||a.itemSize!==q.size)
++    throw Error('no exact CPU owner lane '+name);
++   const f=a.array.BYTES_PER_ELEMENT;
++   const type=q.type==='Float32Array'?g.FLOAT:q.type==='Int8Array'?g.BYTE:g.UNSIGNED_SHORT;
++   let stride=f*q.size,h:WebGLBuffer|null,idx=-1;
++   if(name==='index'){h=g.getParameter(g.ELEMENT_ARRAY_BUFFER_BINDING);stride=0;}
++   else{
++    idx=g.getAttribLocation(p,name);
++    const get=(x:number)=>g.getVertexAttrib(idx,x);
++    if(idx<0||idx!==loc[k][name as keyof TypeMap]||!get(g.VERTEX_ATTRIB_ARRAY_ENABLED)||
++       get(g.VERTEX_ATTRIB_ARRAY_SIZE)!==q.size||get(g.VERTEX_ATTRIB_ARRAY_TYPE)!==type||
++       !!get(g.VERTEX_ATTRIB_ARRAY_NORMALIZED)!==q.normalized||!!get(g.VERTEX_ATTRIB_ARRAY_INTEGER)||
++       get(g.VERTEX_ATTRIB_ARRAY_STRIDE)!==stride||get(g.VERTEX_ATTRIB_ARRAY_DIVISOR)!==0||
++       g.getVertexAttribOffset(idx,g.VERTEX_ATTRIB_ARRAY_POINTER)!==0)throw Error('actual old VAO state differs '+name);
++    h=get(g.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING) as WebGLBuffer|null;
++   }
++   if(!h||used.has(h)||!g.isBuffer(h))throw Error('missing/aliased native lane buffer '+name);used.add(h);
++   let raw:Uint8Array|undefined;
++   if(cold){
++    g.bindBuffer(g.COPY_READ_BUFFER,h);
++    if(g.getBufferParameter(g.COPY_READ_BUFFER,g.BUFFER_SIZE)!==a.array.byteLength)throw Error('native buffer extent differs '+name);
++    raw=new Uint8Array(a.array.byteLength);g.getBufferSubData(g.COPY_READ_BUFFER,0,raw);
++   }
++   return {name,handle:h,index:idx,type,size:q.size,stride,normalized:q.normalized,length:a.array.byteLength,sha:q.sha256,raw};
++  });
++ }finally{if(cold)g.bindBuffer(g.COPY_READ_BUFFER,was);}
++}
++type UniformRecord={name:string;type:number;value:readonly(number|boolean)[]};
++type Sampler={name:string;unit:number;handle:WebGLTexture;texture:Texture;source:Texture['source'];revision:number;sourceRevision:number;
++ wire:Texture['source']['data'];wrapper:{value:unknown};queryType:number;binding:number;config:readonly number[]};
++type Bank=Record<string,{value:unknown}>;
++const bank=(r:WebGLRenderer,m:Material)=>(r.properties.get(m) as {uniforms?:Bank}).uniforms;
++function samplerBinding(gl:WebGL2RenderingContext,type:number):{queryType:number;binding:number}|undefined{
++ if([gl.SAMPLER_2D,gl.SAMPLER_2D_SHADOW,gl.INT_SAMPLER_2D,gl.UNSIGNED_INT_SAMPLER_2D].some(x=>x===type))return {queryType:gl.TEXTURE_2D,binding:gl.TEXTURE_BINDING_2D};
++ if([gl.SAMPLER_CUBE,gl.SAMPLER_CUBE_SHADOW,gl.INT_SAMPLER_CUBE,gl.UNSIGNED_INT_SAMPLER_CUBE].some(x=>x===type))return {queryType:gl.TEXTURE_CUBE_MAP,binding:gl.TEXTURE_BINDING_CUBE_MAP};
++}
++function samplerConfig(g:WebGL2RenderingContext,target:number){
++ return [g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER,g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T].map(v=>g.getTexParameter(target,v) as number);
++}
++function uniforms(g:WebGL2RenderingContext,r:WebGLRenderer,p:WebGLProgram,m:Material,k:Lane,alt:boolean){
++ const own=bank(r,m),a:UniformRecord[]=[],b:Sampler[]=[];
++ if(!own)throw Error('original Three material uniforms are not actually enrolled');
++ const old=g.getParameter(g.ACTIVE_TEXTURE) as number,used=new Set<string>();
++ try{
++  for(let i=0,n=g.getProgramParameter(p,g.ACTIVE_UNIFORMS) as number;i<n;i++){
++   const row=g.getActiveUniform(p,i);
++   if(!row||row.size<1||row.size>256)throw Error('native invalid linked uniform roster');
++   for(let j=0;j<row.size;j++){
++    if(row.size>1&&!row.name.includes('[0]'))throw Error('native unsupported active array layout');
++    const label=row.size===1?row.name:row.name.replace('[0]','['+j+']');
++    if(used.has(label))throw Error('native duplicate uniform');used.add(label);
++    if(allowedUniform(k,label)){
++     if(!alt)throw Error('original unexpectedly has authored uniform '+label);continue;
++    }
++    const value=readUniform(g,p,label),target=samplerBinding(g,row.type);
++    if(!target){a.push({name:label,type:row.type,value});continue;}
++    const unit=value[0];
++    if(row.size!==1||typeof unit!=='number'||!Number.isInteger(unit)||unit<0||unit>=g.getParameter(g.MAX_COMBINED_TEXTURE_IMAGE_UNITS))
++     throw Error('unsupported sampler slots in original profile '+label);
++    const wrapper=own[label],t=wrapper?.value;
++    if(!(t instanceof Texture))throw Error('unattested sampler owner or placeholder '+label);
++    const props=r.properties.get(t) as {__webglTexture?:WebGLTexture};
++    g.activeTexture(g.TEXTURE0+unit);
++    const h=g.getParameter(target.binding) as WebGLTexture|null;
++    if(!h||h!==props.__webglTexture||!g.isTexture(h)||g.getParameter(g.SAMPLER_BINDING)!==null)
++     throw Error('wrong live stock texture/SAMPLER binding '+label);
++    b.push({name:label,unit,handle:h,texture:t,source:t.source,revision:t.version,sourceRevision:t.source.version,
++     wire:t.source.data,wrapper,queryType:target.queryType,binding:target.binding,config:samplerConfig(g,target.queryType)});
++   }
++  }
++ }finally{g.activeTexture(old);}
++ return {scalars:a.sort((a,b)=>a.name.localeCompare(b.name)),samplers:b.sort((a,b)=>a.name.localeCompare(b.name))};
++}
++const sameSampler=(a:Sampler,b:Sampler)=>a.name===b.name&&a.handle===b.handle&&a.texture===b.texture&&a.source===b.source&&
++ a.wire===b.wire&&a.revision===b.revision&&a.sourceRevision===b.sourceRevision&&a.queryType===b.queryType&&a.binding===b.binding&&same(a.config,b.config);
++export function samePhysical(a:Leaf,b:Leaf){
++ return a.binds.length===b.binds.length&&a.binds.every((q,i)=>q.name===b.binds[i].name&&q.handle===b.binds[i].handle&&q.index===b.binds[i].index)&&
++  a.samplers.length===b.samplers.length&&a.samplers.every((q,i)=>sameSampler(q,b.samplers[i]))&&matchUniforms(a.scalars,b.scalars)&&
++  same(Object.keys(a.matrices),Object.keys(b.matrices))&&Object.keys(a.matrices).every(k=>same(a.matrices[k],b.matrices[k]))&&
++  JSON.stringify(a.raster)===JSON.stringify(b.raster);
++}
++function candidateChart(gl:WebGL2RenderingContext,p:WebGLProgram,k:Lane,gain:0|1){
++ const d=LIVE_SCOPE.owners[k].metric,a=k==='ground'?'kv':'kr';
++ for(const [name,arr]of [['Origin',d.origin],['Along',d.along],['Across',d.across]] as const)
++  compareMatrix(gl,p,a+name,arr);
++ if(k==='ground')compareMatrix(gl,p,'kvRoadHalf',[d.halfWidthM]);
++ if(!same(readUniform(gl,p,gainUniform(k)),[gain]))throw Error('non-neutral or unissued native gain');
++}
++export type Leaf=Readonly<{lane:Lane;alternate:boolean;program:WebGLProgram;vao:WebGLVertexArrayObject;binds:BufferRecord[];
++ source:Text;samplers:Sampler[];scalars:UniformRecord[];matrices:ReturnType<typeof actualMatrices>;raster:ReturnType<typeof verifyRaster>}>;
++export function coldLeaf(g:WebGL2RenderingContext,r:WebGLRenderer,c:Camera,s:Study,k:Lane,alt:boolean,profiles:Profiles):Leaf{
++ if(!rasterCap(g))throw Error('unsupported physical compositor raster');
++ const p=g.getParameter(g.CURRENT_PROGRAM) as WebGLProgram|null,v=g.getParameter(g.VERTEX_ARRAY_BINDING) as WebGLVertexArrayObject|null;
++ if(!p||!v||!g.isProgram(p)||!g.isVertexArray(v)||!g.getProgramParameter(p,g.LINK_STATUS))throw Error('missing actual original/zero program and VAO');
++ const text=liveSource(g,p),x=profiles[k];
++ if(alt?(lex(text.vertex)!==x.neutral.vertex||lex(text.fragment)!==x.neutral.fragment):
++         (text.vertex!==x.original.vertex||text.fragment!==x.original.fragment))throw Error('wrong actual linked signed source '+k);
++ const m=alt?s.alternate:s.original;
++ if(alt)candidateChart(g,p,k,0);
++ const u=uniforms(g,r,p,m,k,alt),matrices=actualMatrices(g,p,k,s.object,c),raster=verifyRaster(g,k),a=laneBuffers(g,p,k,alt,s.object,true);
++ if(g.getError()!==g.NO_ERROR)throw Error('native GL error before new paint');
++ return {lane:k,alternate:alt,program:p,vao:v,source:text,samplers:u.samplers,scalars:u.scalars,matrices,raster,binds:a};
++}
++/** No shader or pixel read, CPU/VBO byte copy or hashing in steady operation. */
++export function currentTextureOwners(r:WebGLRenderer,m:Material,a:readonly Sampler[]){
++ const u=bank(r,m);
++ return !!u&&a.every(s=>u[s.name]===s.wrapper&&u[s.name].value===s.texture&&
++  s.texture.version===s.revision&&s.texture.source===s.source&&s.source.version===s.sourceRevision&&s.source.data===s.wire&&
++  (r.properties.get(s.texture) as {__webglTexture?:WebGLTexture}).__webglTexture===s.handle);
++}
++export function eligibleSteadyLeaf(g:WebGL2RenderingContext,r:WebGLRenderer,c:Camera,s:Study,a:Leaf){
++ if(!a.alternate||!rasterCap(g)||g.getParameter(g.CURRENT_PROGRAM)!==a.program||
++    g.getParameter(g.VERTEX_ARRAY_BINDING)!==a.vao||
++    !currentTextureOwners(r,s.alternate,a.samplers))return false;
++ const k=a.lane;
++ // Same enrolled VAO/program; never walks all active attributes or copies
++ // VBO data in a live frame. These are the four (or two + EBO) exact handles.
++ if(!a.binds.every(q=>q.index<0?g.getParameter(g.ELEMENT_ARRAY_BUFFER_BINDING)===q.handle:
++    g.getVertexAttrib(q.index,g.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING)===q.handle))return false;
++ actualMatrices(g,a.program,k,s.object,c);verifyRaster(g,k);candidateChart(g,a.program,k,1);
++ const prior=g.getParameter(g.ACTIVE_TEXTURE) as number;
++ try{
++  for(const q of a.samplers){
++   const unit=readUniform(g,a.program,q.name);
++   if(!same(unit,[q.unit]))return false;
++   g.activeTexture(g.TEXTURE0+q.unit);
++   if(g.getParameter(q.binding)!==q.handle||g.getParameter(g.SAMPLER_BINDING)!==null||!same(samplerConfig(g,q.queryType),q.config))return false;
++  }
++ }finally{g.activeTexture(prior);}
++ return g.getError()===g.NO_ERROR;
++}
+--- /dev/null
++++ b/src/render/kensington-street/neutral-bridge.ts
+@@ -0,0 +1,10 @@
++import {createKensingtonNeutralHost} from './host.ts';
++import type {prepareKensingtonStreet} from './renderer.ts';
++import roadV from './reference/road.vert?raw';
++import roadF from './reference/road.frag?raw';
++import groundV from './reference/ground.vert?raw';
++import groundF from './reference/ground.frag?raw';
++/** This bundle has no switch capable of authorizing visible street changes. */
++export function makeNeutral(street:Awaited<ReturnType<typeof prepareKensingtonStreet>>){
++ return createKensingtonNeutralHost(street,{road:{vertex:roadV,fragment:roadF},ground:{vertex:groundV,fragment:groundF}},()=>false);
++}

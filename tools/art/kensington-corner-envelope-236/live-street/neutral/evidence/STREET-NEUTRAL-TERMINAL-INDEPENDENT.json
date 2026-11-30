@@ -1,0 +1,58 @@
+{
+  "disposition": "HOLD neutral verification only; never a paint/art pass",
+  "receiptSHA256": "83eaa68bb7065a12bb331bf81d2c26a33645a81a664eff8e667f8b1b1f840c89",
+  "matchingPermitAndConsumedSHA256": "181bd0f591c5d8e9aa89a8d034da1524471822b6111b98912756ea4705b5c50b",
+  "ids": {
+    "raster": "1200x760",
+    "source": "555564abbd88baa4aa26f7ed5a0448c4216c3e5a7752f926f12ccfd1b288ba8b",
+    "build": "493ec527e7fe52cf2472e2b9daf65b7d36380bd24ec50703d359a165cd5894af",
+    "assets": "6b02fd8339307b86d091d57fc7c32ad778f46e401c03734b11869d0e2a610e6b",
+    "observer": "7e08b2594064120e81af1fa457f08452c92cabff32f8ccb02460163b485a225f",
+    "browser": "ed65d54a43663fa60ed8a277329fe73f307c31dd5b5db8dcfe91fda4274cf963"
+  },
+  "input": {
+    "trustedOriginalStart": true,
+    "completedViewEpochDistanceM": [
+      14.720336470515024,
+      22.64743259632574,
+      26.044880413676974
+    ],
+    "physicalKeyVBeforeView": [
+      0,
+      1,
+      2
+    ]
+  },
+  "phaseNative": [
+    {
+      "name": "original",
+      "error": "unattested sampler owner or placeholder aggregateMap",
+      "nativeCommands": 178,
+      "raw": true
+    },
+    {
+      "name": "restored",
+      "error": "unattested sampler owner or placeholder aggregateMap",
+      "nativeCommands": 178,
+      "raw": true
+    }
+  ],
+  "decodedRGBAByteExactSHA256": "b7396fbf9c8a728e4b78c20776ea0b0ced690d79adb6a6c859d05e3ef2bcc1af",
+  "opaquePixels": 912000,
+  "transportFailures": [
+    {
+      "url": "/world/detail/index.json",
+      "why": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/world/woodland/hedgerows-v1/hedge-01.pack",
+      "why": "net::ERR_ABORTED"
+    }
+  ],
+  "noActualExactCutTickInHeldHostArchive": true,
+  "sourceDiagnosis": "Literal null original aggregateMap is a legitimate stock configuration when aggregateGain is zero; this observer rejects it before native scalar/raster certification. No actual gain/sampler fallback bytes or initialization custody were archived, so source diagnosis, not result admission.",
+  "futureProofLimits": [
+    "No same-packet retry or old aperture reuse as live data.",
+    "Any separately authorized technical observer must preserve the stock profile, prove its exact lawful sampler/fallback and actual linked numerical gate, keep no unauthorized alpha/shader gain/remote effects, and close both transport failures independently."
+  ]
+}
