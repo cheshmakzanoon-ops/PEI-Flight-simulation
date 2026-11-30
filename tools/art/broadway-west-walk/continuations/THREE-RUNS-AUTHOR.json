@@ -1,0 +1,31 @@
+{
+  "scope": "Real existing CPU emitters, no renderer or new asset mount",
+  "sourcePin": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+  "groundPin": "c81e74d9f28fce76389e3c25e022394d5ba662d61bfd77fbe5c8cbda10884019",
+  "physicalRuns": [
+    {
+      "i": 0,
+      "start": 0.3582898676395416,
+      "end": 91.77948760986328,
+      "vertices": 102,
+      "exactP": "07e94b831597ce8d8e5a2bdeea0bed4757116ca6f76954078485e20196bb83b0"
+    },
+    {
+      "i": 1,
+      "start": 99.05351257324219,
+      "end": 283.50970458984375,
+      "vertices": 228,
+      "exactP": "72f100496f5077f58a113e4ac886daac6c4d1061ee0f5267c5024c526a449641"
+    },
+    {
+      "i": 2,
+      "start": 290.7476806640625,
+      "end": 359.6128234863281,
+      "vertices": 66,
+      "exactP": "72422ef1611bbf795fbb0127010df303fa1f0a839fdfbba7c05ce5f7b4883336"
+    }
+  ],
+  "intentionalRoadGaps": true,
+  "availableToPlayer": false,
+  "triangleAttributes": "original typed P for each run unchanged; extra Float32 absolute source chainage verifies start/end within .05mm"
+}

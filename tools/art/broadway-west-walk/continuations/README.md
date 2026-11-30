@@ -64,3 +64,32 @@ bodies or third-party imagery are redistributed. Way topology and
 derived plan facts are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
 under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/).
 The original Canadian map assets retain their existing attribution.
+
+## Detached Three.js assembly
+
+The [three-run constructor](three-runs.ts) turns those pinned intervals
+into three distinct open ribbons, with 102, 228, and 66 vertices. It
+keeps the exact earlier stock-ground-fit position words and adds source
+station in meters as an independent lane. It returns a detached object
+and a disposer, never mounts it or edits the existing
+ground, roads, sidewalks, or rendering policy. Invalid plan/datum or
+interrupted original dry floor yields no object.
+
+The [composite experiment](composite-wear.ts) retains all 396 position
+vertices and original gaps in one compatible, non-indexed drawable,
+rather than managing three separate draws. Its color recipe uses an
+absolute source station, preserves the original weathering field, and
+has separate four-meter color end transitions inside the known runs.
+There is no added crossing or edge geometry, there are no alpha changes,
+and it hasn't been raster-tested at this extent. One expected draw is a
+shape/scene design claim, **not** a device performance result.
+
+[Factory check](THREE-RUNS-AUTHOR.json) ·
+[Exact merged positions and material-source check](COMPOSITE-AUTHOR.json).
+
+After fetching the same public OSM inputs, replay the real stock CPU
+engine fit followed by both factory tests:
+
+```sh
+bash tools/art/broadway-west-walk/continuations/replay-model.sh /path/to/inputs
+```

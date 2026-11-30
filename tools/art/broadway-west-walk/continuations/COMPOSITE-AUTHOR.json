@@ -1,0 +1,30 @@
+{
+  "scope": "Detached compositor and shader-source experiment only; never mounted or rendered here",
+  "sourcePin": "0bdf76ca639800d0b47e941bc6d7be0a2dfe9ec748494ea0010a96c9d40d9280",
+  "modelGradePin": "c81e74d9f28fce76389e3c25e022394d5ba662d61bfd77fbe5c8cbda10884019",
+  "allPositionsSHA": "6792b32afa9f6e3282d5c6eeafc2bb177e8af60a7d010f8d9f73b96730f2c775",
+  "countsPerRun": [
+    {
+      "run": 0,
+      "vertexCount": 102,
+      "pinPositions": "07e94b831597ce8d8e5a2bdeea0bed4757116ca6f76954078485e20196bb83b0",
+      "originalSideGapKept": true
+    },
+    {
+      "run": 1,
+      "vertexCount": 228,
+      "pinPositions": "72f100496f5077f58a113e4ac886daac6c4d1061ee0f5267c5024c526a449641",
+      "originalSideGapKept": true
+    },
+    {
+      "run": 2,
+      "vertexCount": 66,
+      "pinPositions": "72422ef1611bbf795fbb0127010df303fa1f0a839fdfbba7c05ce5f7b4883336",
+      "originalSideGapKept": true
+    }
+  ],
+  "nonindexedVertices": 396,
+  "expectedAdditionalDraws": 1,
+  "unchangedStockGeometry": true,
+  "mixedTextureSample": "continuous global station inside each physical run, independent color-only terminal margin for each"
+}
