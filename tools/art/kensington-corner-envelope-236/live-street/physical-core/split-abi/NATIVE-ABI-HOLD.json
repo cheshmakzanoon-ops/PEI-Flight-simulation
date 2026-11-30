@@ -1,0 +1,183 @@
+{
+  "receipt": "a374c741cc3a44bb66b6dc85e847140d488aede800410e7dd2909be15467480f",
+  "scope": "Actual scoped unchanged-road ABI controls on one native paused frame; nonzero resampling local to retessellation; no shipping or artwork activation.",
+  "artAndRoadSeatNotSubmitted": true,
+  "sameOriginalGroundProgramVAOEveryArm": true,
+  "sameOriginalRoadProgramForBothSplitABIsAndRecut": true,
+  "oldOpaqueRGBAEqualBothUnsplitControls": true,
+  "restoreRepeatExact": true,
+  "controls": {
+    "original": {
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155
+      ],
+      "selectedVAOs": [
+        1,
+        6
+      ]
+    },
+    "road-int8-split": {
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        18
+      ]
+    },
+    "road-float-split": {
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        23
+      ]
+    },
+    "road-neutral": {
+      "changed": 4855,
+      "strong3": 40,
+      "bins": {
+        "1": 4802,
+        "4": 6,
+        "3": 15,
+        "2": 13,
+        "6": 6,
+        "5": 7,
+        "7": 6
+      },
+      "outsideExactNoPad": 0,
+      "max": 7,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        28
+      ]
+    },
+    "repeat": {
+      "changed": 4855,
+      "strong3": 40,
+      "bins": {
+        "1": 4802,
+        "4": 6,
+        "3": 15,
+        "2": 13,
+        "6": 6,
+        "5": 7,
+        "7": 6
+      },
+      "outsideExactNoPad": 0,
+      "max": 7,
+      "selectedNativeOrdinals": [
+        148,
+        155,
+        156
+      ],
+      "selectedVAOs": [
+        1,
+        12,
+        28
+      ]
+    },
+    "restored": {
+      "changed": 0,
+      "strong3": 0,
+      "bins": {},
+      "outsideExactNoPad": 0,
+      "max": 0,
+      "selectedNativeOrdinals": [
+        148,
+        155
+      ],
+      "selectedVAOs": [
+        1,
+        6
+      ]
+    }
+  },
+  "transportAborted": [
+    {
+      "event": "failed",
+      "path": "world/detail/index.json",
+      "range": null,
+      "failure": "net::ERR_ABORTED",
+      "monotonicNs": 100992674423078,
+      "exactMatchingServerWrites": [
+        {
+          "when": "write",
+          "path": "world/detail/index.json",
+          "range": null,
+          "status": 200,
+          "bytes": 41987,
+          "ok": true,
+          "monotonicNs": 100992563816138
+        },
+        {
+          "when": "write",
+          "path": "world/detail/index.json",
+          "range": null,
+          "status": 200,
+          "bytes": 41987,
+          "ok": true,
+          "monotonicNs": 100992944766244
+        }
+      ],
+      "sameNameAndRangeSuccessfulPageCount": 1
+    },
+    {
+      "event": "failed",
+      "path": "world/woodland/hedgerows-v1/hedge-01.pack",
+      "range": "bytes=177221-198834",
+      "failure": "net::ERR_ABORTED",
+      "monotonicNs": 100992674511490,
+      "exactMatchingServerWrites": [
+        {
+          "when": "write",
+          "path": "world/woodland/hedgerows-v1/hedge-01.pack",
+          "range": "bytes=177221-198834",
+          "status": 206,
+          "bytes": 21614,
+          "ok": true,
+          "monotonicNs": 100992564609685
+        },
+        {
+          "when": "write",
+          "path": "world/woodland/hedgerows-v1/hedge-01.pack",
+          "range": "bytes=177221-198834",
+          "status": 206,
+          "bytes": 21614,
+          "ok": true,
+          "monotonicNs": 100992947896584
+        }
+      ],
+      "sameNameAndRangeSuccessfulPageCount": 1
+    }
+  ]
+}

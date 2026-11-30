@@ -1,0 +1,37 @@
+{
+  "slice": [
+    1914,
+    1938
+  ],
+  "nativeOldSHA": {
+    "position": "781b840e4e36db964e4cf2f54f00fb786b2e6521853222445d9e5a56a9a65423",
+    "normal": "979a9eeaa2e729b6f4459df5cbf80503d9aa4825a8836dcf3d960aa8ca584009",
+    "color": "ec4ea0a32c92f24b63956eb3391e043b5d6be8e71e6963e81f2ef2fa673f5f42",
+    "roadSurface": "a38a02d9d4e31ec6f891d596e0e3ea0c9a0d3860b79b5f9a23de315457009f72"
+  },
+  "localInt8SplitSHA": {
+    "position": "8da7f3b0c1ead7f37c6dc696c351de3e90cfc35b1136d5fbc8f8d0f29460ddf1",
+    "normal": "b1e27492e97d35e8ae3a48846e658a96d20daa2f802df18585cd50329dea713a",
+    "color": "4155be215711af69e171d4977d63e2c23032750bc8ec4ab99997167a8cac2e9b",
+    "roadSurface": "3576f5cc61efc11a668c551a638260d9394e471ac33b7b83d2d90f583dae6840"
+  },
+  "localFloat32SplitSHA": {
+    "position": "8da7f3b0c1ead7f37c6dc696c351de3e90cfc35b1136d5fbc8f8d0f29460ddf1",
+    "normal": "b1e27492e97d35e8ae3a48846e658a96d20daa2f802df18585cd50329dea713a",
+    "color": "4155be215711af69e171d4977d63e2c23032750bc8ec4ab99997167a8cac2e9b",
+    "roadSurface": "8ee307572d051069f3aaf11fa0960cd3cbdaa429840592290575eca388d8eeab"
+  },
+  "signedNormalizedTargets": {
+    "-127": -1.0,
+    "64": 0.5039370059967041,
+    "127": 1.0
+  },
+  "exactStockGroundShaderSHPins": {
+    "vert": "82b0e70cfb51e1520b71a2ed51c58567aec062d3571606ee8a5d11ddfa9e1c48",
+    "frag": "30d61f34a5807c0eacbfcb74333317438ca3a6d45f0ac4b1a2df260cc9947046"
+  },
+  "exactStockRoadShaderSHPins": {
+    "vert": "f106d6e3add81bf4b731bc845c1cb00357374444407070fd568afedde454c3f7",
+    "frag": "94910ec89dd08d9e111c300e33639df4f595b171693afd362c8954621952432e"
+  }
+}
