@@ -39,3 +39,7 @@ A separate [four-frame matched flight](evidence/matched-appearance-hold/)
 now verifies that the modeled path is visible in this Scenery profile,
 without repainting the existing road or trees. The bright finish was
 rejected at native scale and remains out of the player.
+
+The [weathered comparison](weathered/) subdues that glare and keeps the
+same mapped length and ground seat. Its four matched views remain a
+detached study, not an installed sidewalk.
