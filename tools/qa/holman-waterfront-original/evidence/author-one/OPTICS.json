@@ -1,0 +1,151 @@
+{
+  "raw": "b5bdbdf81485eeb7d006eb9fc780db43179d31e9888b75da9250a769fd8ce12c",
+  "nativeCompleted": true,
+  "errors": [],
+  "state": {
+    "state": "ready",
+    "reason": null,
+    "active": 4,
+    "pending": 0,
+    "ready": true
+  },
+  "rows": [
+    {
+      "window": 720,
+      "nativeDone": true,
+      "motion": {
+        "distance": 722.1816629965025,
+        "priorDistance": 717.1310884085644,
+        "time": 14.311111111111064,
+        "priorTime": 14.211111111111064,
+        "agl": 85.41917458151265,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "queue": 256,
+      "rawArms": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "paintNeutral",
+        "paintActive",
+        "paintRepeat",
+        "restore"
+      ],
+      "submittedActiveTotal": 2,
+      "supportBox": [
+        522,
+        456,
+        574,
+        526
+      ],
+      "boundPhysicalSquareN": 2393,
+      "oldRestoreAlphaEqual": true,
+      "markerExterior": 0,
+      "oldGeometricUpper": [
+        872,
+        104,
+        192
+      ],
+      "strongUnion": 1001,
+      "artAbsoluteExterior": 0,
+      "strongClosedBeforeShadeOrFloor": [
+        872,
+        104,
+        192
+      ],
+      "codeShiftMedianByChannel": [
+        24.0,
+        -13.0,
+        -18.0
+      ]
+    },
+    {
+      "window": 900,
+      "nativeDone": true,
+      "motion": {
+        "distance": 902.3454849451764,
+        "priorDistance": 897.2935069893563,
+        "time": 17.877777777778018,
+        "priorTime": 17.777777777778002,
+        "agl": 86.11952642380368,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "queue": 246,
+      "rawArms": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "paintNeutral",
+        "paintActive",
+        "paintRepeat",
+        "restore"
+      ],
+      "submittedActiveTotal": 4,
+      "supportBox": [
+        420,
+        636,
+        512,
+        760
+      ],
+      "boundPhysicalSquareN": 5544,
+      "oldRestoreAlphaEqual": true,
+      "markerExterior": 0,
+      "oldGeometricUpper": [
+        3480,
+        112,
+        1539
+      ],
+      "strongUnion": 5003,
+      "artAbsoluteExterior": 0,
+      "strongClosedBeforeShadeOrFloor": [
+        3469,
+        112,
+        1539
+      ],
+      "codeShiftMedianByChannel": [
+        18.0,
+        -30.0,
+        -31.0
+      ]
+    },
+    {
+      "window": 1080,
+      "nativeDone": true,
+      "motion": {
+        "distance": 1083.1154877864974,
+        "priorDistance": 1078.0623833027023,
+        "time": 21.455555555556355,
+        "priorTime": 21.35555555555634,
+        "agl": 84.77913326934242,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "queue": 246,
+      "rawArms": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "restore"
+      ],
+      "submittedActiveTotal": 4,
+      "supportBox": [],
+      "boundPhysicalSquareN": 0,
+      "oldRestoreAlphaEqual": true,
+      "markerExterior": 0,
+      "oldGeometricUpper": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "independentScope": "geometry/RGBA and queue custody only. Earlier old archive does not substitute. Reported per-band counts before conservative foreground floor/old shade must not be used to override numerics."
+}

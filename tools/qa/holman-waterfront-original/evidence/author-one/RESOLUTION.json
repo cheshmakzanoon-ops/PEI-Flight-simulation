@@ -1,0 +1,55 @@
+{
+  "scope": "Columns of original projected unoccluded physical face, derivatives only; not optics nor qualification",
+  "rows": [
+    {
+      "cut": "720",
+      "apparentPxPerVerticalM_Q10Q50Q90": [
+        2.2200818988586493,
+        2.313104315633409,
+        2.413218699491227
+      ],
+      "apparentPxPerHorizontalM_Q10Q50Q90": [
+        1.0825125622029084,
+        1.1754923509169006,
+        1.2823937218296115
+      ],
+      "brickCourse_0p073m": [
+        0.16206597861668137,
+        0.16885661504123883,
+        0.17616496506285956
+      ],
+      "reasonableRecessLine_0p18m": [
+        0.39961474179455686,
+        0.41635877681401356,
+        0.4343793659084208
+      ],
+      "minimumUniformVerticalBandFor2PxAt10P_m": 0.9008676666514898,
+      "minimumUniformHorizontalFeatureFor2PxAt10P_m": 1.8475536172347125
+    },
+    {
+      "cut": "900",
+      "apparentPxPerVerticalM_Q10Q50Q90": [
+        4.599150011628764,
+        5.014745327241925,
+        5.506506950580485
+      ],
+      "apparentPxPerHorizontalM_Q10Q50Q90": [
+        2.7403487234884003,
+        3.3011687828840794,
+        4.049982917486716
+      ],
+      "brickCourse_0p073m": [
+        0.33573795084889974,
+        0.3660764088886605,
+        0.4019750073923754
+      ],
+      "reasonableRecessLine_0p18m": [
+        0.8278470020931774,
+        0.9026541589035464,
+        0.9911712511044873
+      ],
+      "minimumUniformVerticalBandFor2PxAt10P_m": 0.43486296270899655,
+      "minimumUniformHorizontalFeatureFor2PxAt10P_m": 0.7298341203283232
+    }
+  ]
+}

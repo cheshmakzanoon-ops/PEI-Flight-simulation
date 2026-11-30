@@ -1,0 +1,67 @@
+{
+  "raw": "b5bdbdf81485eeb7d006eb9fc780db43179d31e9888b75da9250a769fd8ce12c",
+  "nativeAllThree": true,
+  "observedActualActiveSubmissions": 4,
+  "cuts": [
+    {
+      "window": "720",
+      "floorPristinePositions": "a239d9b7786b54879d0f4ac1cebd7167711594dbb3003f25bd41fe3b2470eb66",
+      "floorExactIndependentN112Index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "floorOriginalCpuShapeExact": true,
+      "exactOriginalDraws": 256,
+      "uniqueNativeBuffers": 435,
+      "nativeBytes": 8627864,
+      "oldRoles": {
+        "airframe": 119,
+        "held-wall": 1,
+        "floor": 1,
+        "shadow": 1,
+        "canopy": 1,
+        "road": 5,
+        "station": 10,
+        "wharf": 0
+      },
+      "successfulCumulativeAuthorDraws": 2
+    },
+    {
+      "window": "900",
+      "floorPristinePositions": "a239d9b7786b54879d0f4ac1cebd7167711594dbb3003f25bd41fe3b2470eb66",
+      "floorExactIndependentN112Index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "floorOriginalCpuShapeExact": true,
+      "exactOriginalDraws": 246,
+      "uniqueNativeBuffers": 391,
+      "nativeBytes": 8175182,
+      "oldRoles": {
+        "airframe": 119,
+        "held-wall": 1,
+        "floor": 1,
+        "shadow": 1,
+        "canopy": 1,
+        "road": 5,
+        "station": 0,
+        "wharf": 0
+      },
+      "successfulCumulativeAuthorDraws": 4
+    },
+    {
+      "window": "1080",
+      "floorPristinePositions": "a239d9b7786b54879d0f4ac1cebd7167711594dbb3003f25bd41fe3b2470eb66",
+      "floorExactIndependentN112Index": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+      "floorOriginalCpuShapeExact": null,
+      "exactOriginalDraws": 246,
+      "uniqueNativeBuffers": 391,
+      "nativeBytes": 8175182,
+      "oldRoles": {
+        "airframe": 119,
+        "held-wall": 1,
+        "floor": 1,
+        "shadow": 1,
+        "canopy": 1,
+        "road": 5,
+        "station": 0,
+        "wharf": 0
+      },
+      "successfulCumulativeAuthorDraws": 4
+    }
+  ]
+}

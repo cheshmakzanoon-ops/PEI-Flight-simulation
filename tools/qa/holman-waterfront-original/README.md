@@ -33,3 +33,5 @@ other building.
 
 This verifies the scope for a **separate** material comparison. No
 brick or stone alternate was drawn, added to the game, or qualified here.
+
+[First native surface trial (visual rejection, 1× frames)](evidence/author-one/README.md).

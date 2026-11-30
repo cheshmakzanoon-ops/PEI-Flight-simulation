@@ -1,0 +1,60 @@
+{
+  "oldReferenceOnly": false,
+  "numericalReplayOnly": true,
+  "visualJudgmentRequired": true,
+  "noRenderOrArming": true,
+  "certifiedPredecessor": "09f49d57c79303f953e98d63a57dbee329a6159218fdb1d1ca39db4172eac40f",
+  "cuts": [
+    {
+      "window": 720,
+      "box": [
+        518,
+        452,
+        578,
+        530
+      ],
+      "floorOnlyVeto": 32,
+      "oldPure": [
+        840,
+        104,
+        192
+      ],
+      "strong": [
+        840,
+        104,
+        192
+      ],
+      "exterior": 0,
+      "medianLowerLuma": 28.7204,
+      "medianUpperChroma": 51.0
+    },
+    {
+      "window": 900,
+      "box": [
+        416,
+        632,
+        516,
+        760
+      ],
+      "floorOnlyVeto": 21,
+      "oldPure": [
+        3459,
+        112,
+        1539
+      ],
+      "strong": [
+        3448,
+        112,
+        1539
+      ],
+      "exterior": 0,
+      "medianLowerLuma": 31.3562,
+      "medianUpperChroma": 51.0
+    },
+    {
+      "window": 1080,
+      "geometricExit": true,
+      "artArms": 0
+    }
+  ]
+}
