@@ -1,0 +1,73 @@
+diff --git a/src/main.ts b/src/main.ts
+index 6129605..93db446 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -208,7 +208,7 @@ async function run(){
+  const frontChoice=sourisCivicFrontOption(productProfile.internalStockSearch);
+  const streetStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetLiveStudy=2&sceneryObserver&diagnostics';
+  const physicalStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonStreetPhysical=1&sceneryObserver&diagnostics';
+- const midStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonMidFacade=1&sceneryObserver&diagnostics';
++ const midStudy=frontChoice.stockSearch==='?departure=kensington-broadway-low&kensingtonMidFacade=2&sceneryObserver&diagnostics';
+  const originalSearch=streetStudy||physicalStudy||midStudy?'?departure=kensington-broadway-low&sceneryObserver&diagnostics':frontChoice.stockSearch,
+   localShadow=localBuildingShadowOption(originalSearch);
+  // Probe the same renderer early only for an admitted UI preview. Stock and
+diff --git a/src/render/kensington-mid/mid-lease.ts b/src/render/kensington-mid/mid-lease.ts
+index 13227d8..df8004e 100644
+--- a/src/render/kensington-mid/mid-lease.ts
++++ b/src/render/kensington-mid/mid-lease.ts
+@@ -18,7 +18,7 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+  const gl=o.renderer.getContext(),stock=o.owner.geometry,material=o.stockMaterial,
+   matrix=o.owner.matrixWorld.clone(),version=material.version, vertex=material.vertexShader,fragment=material.fragmentShader,
+   previous=o.owner.onAfterRender,prior=o.owner.onBeforeRender,wrappers=Object.entries(material.uniforms);
+- if(REVISION!=='187'||!globalThis.crypto?.subtle||!material.isShaderMaterial||material.wireframe)return;
++ if(!(gl instanceof WebGL2RenderingContext)||REVISION!=='187'||!globalThis.crypto?.subtle||!material.isShaderMaterial||material.wireframe)return;
+  const contextOK=()=>o.renderer.getContext()===gl&&!gl.isContextLost()&&!o.renderer.getRenderTarget()&&
+    !o.renderer.xr.isPresenting&&!o.renderer.shadowMap.enabled&&!o.renderer.getScissorTest()&&!o.scene.overrideMaterial;
+  const laneRefs=LAYOUT.map(name=>({name,value:stock.getAttribute(name)}));
+@@ -49,19 +49,38 @@ export async function prepareMidFacadeLease(o:Admission,rawShader:{vertex:string
+  const draw=(submit:()=>void,enabled:0|1)=>{
+   if(busy)throw new Error('Mid range façade submission is not reentrant');
+   if(closed||!original()||!chart.still()||(enabled===1&&!o.authorized())){dispose();submit();return false;}
+-  let draws=0;busy=true;gain.value=enabled;const node=o.owner;
+-  const verify:typeof previous=(r,s,c,g,m,x)=>{
+-   previous.call(node,r,s,c,g,m,x);
+-   if(busy&&r===o.renderer&&s===o.scene&&c===o.camera&&g===alternate&&m===finish)draws++;
++  let draws=0,slots=0;busy=true;gain.value=enabled;const node=o.owner,renderer=o.renderer;
++  const originalDraw=renderer.renderBufferDirect;
++  const tap:typeof originalDraw=(camera,scene,geometry,shader,object,group)=>{
++   if(camera!==o.camera||scene!==o.scene||geometry!==alternate||shader!==material||object!==node||group!==null){
++    Reflect.apply(originalDraw,renderer,[camera,scene,geometry,shader,object,group]);return;
++   }
++   slots++;
++   const issue=gl.drawArrays;
++   const probe:typeof issue=function(mode,start,count){
++    Reflect.apply(issue,gl,[mode,start,count]);
++    const p=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null;
++    if(mode!==gl.TRIANGLES||start!==0||count!==28686||!p||!gl.getProgramParameter(p,gl.LINK_STATUS)||
++       gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)||gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)||
++       gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING))return;
++    const g=gl.getUniformLocation(p,'peiMidWallGain'),carrier=gl.getAttribLocation(p,'peiMidWallChart');
++    if(!g||carrier<0||gl.getUniform(p,g)!==enabled||
++       gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_SIZE)!==4||
++       gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_TYPE)!==gl.FLOAT||
++       !gl.getVertexAttrib(carrier,gl.VERTEX_ATTRIB_ARRAY_ENABLED))return;
++    draws++;
++   };
++   gl.drawArrays=probe;
++   try{Reflect.apply(originalDraw,renderer,[camera,scene,geometry,finish,object,group]);}
++   finally{if(gl.drawArrays===probe)gl.drawArrays=issue;}
+   };
+-  try{node.geometry=alternate;node.material=finish;node.onAfterRender=verify;submit();}
++  try{node.geometry=alternate;renderer.renderBufferDirect=tap;submit();}
+   finally{
++   if(renderer.renderBufferDirect===tap)renderer.renderBufferDirect=originalDraw;
+    if(node.geometry===alternate)node.geometry=stock;
+-   if(node.material===finish)node.material=material;
+-   if(node.onAfterRender===verify)node.onAfterRender=previous;
+    gain.value=0;busy=false;if(deferred||!original())dispose();
+   }
+-  if(draws!==1){dispose();submit();return false;}
++  if(draws!==1||slots!==1){dispose();submit();return false;}
+   return true;
+  };
+  return Object.freeze({draw,dispose,stats:chart.stats});
