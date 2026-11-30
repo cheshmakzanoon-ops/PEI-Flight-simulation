@@ -1,0 +1,94 @@
+{
+  "status": "HOLD all four; no shape or runtime change",
+  "preservedRoles": [
+    {
+      "role": 64,
+      "flatOldY": 44.00185775756836,
+      "realRoofTypedRange": [
+        4518,
+        4542
+      ],
+      "portOriginalCapAreaUnoccludedPx2": 1306.0717154573786,
+      "originalStrictCenters": 64,
+      "originalTrainGeometryCapacity": 20,
+      "originalWithheldGeometryCapacity": 19,
+      "status": "HOLD: all physically admissible hinge fits fail fixed author rules"
+    },
+    {
+      "role": 206,
+      "flatOldY": 41.78775405883789,
+      "realRoofTypedRange": [
+        13227,
+        13239
+      ],
+      "portOriginalCapAreaUnoccludedPx2": 1598.1487025277183,
+      "originalStrictCenters": 11,
+      "originalTrainGeometryCapacity": 0,
+      "originalWithheldGeometryCapacity": 6,
+      "status": "HOLD BEFORE Z: independent train+held capacity impossible"
+    },
+    {
+      "role": 59,
+      "flatOldY": 44.87446975708008,
+      "realRoofTypedRange": [
+        4218,
+        4236
+      ],
+      "portOriginalCapAreaUnoccludedPx2": 768.5721055449715,
+      "originalStrictCenters": 18,
+      "originalTrainGeometryCapacity": 1,
+      "originalWithheldGeometryCapacity": 7,
+      "status": "HOLD BEFORE Z: independent train+held capacity impossible"
+    },
+    {
+      "role": 5,
+      "flatOldY": 48.648033142089844,
+      "realRoofTypedRange": [
+        372,
+        396
+      ],
+      "portOriginalCapAreaUnoccludedPx2": 964.4520643054353,
+      "originalStrictCenters": 22,
+      "originalTrainGeometryCapacity": 6,
+      "originalWithheldGeometryCapacity": 5,
+      "status": "HOLD BEFORE Z: independent train+held capacity impossible"
+    }
+  ],
+  "intakeSHA256": "8a8a04f2bdac8d7810feb402866e59f0034455edd99b55004f97ffb0656bea70",
+  "onlyAuthorRole": 64,
+  "validAuthorObservationCount": 29,
+  "bothSideAuthorHypothesesRejected": 34,
+  "rejectionReasonsOverlappingCounts": {
+    "rightLowSlope": 20,
+    "axialSlope": 30,
+    "leftLowSlope": 12,
+    "rightHighSlope": 9
+  },
+  "hypotheticalNoOcclusionOnePoseScaleOnly": {
+    "originalEyeWasAuthenticHistoricPort": true,
+    "scope": "Author raw height observations vs theoretical identical-XY old flat ray; not a shape, not triangles, not current optical proof.",
+    "quantiles": [
+      0,
+      0.1,
+      0.5,
+      0.9,
+      1.0
+    ],
+    "signedRawMinusExactStockM": [
+      -5.113948822021484,
+      -3.8499031066894527,
+      -0.3357696533203125,
+      0.4003883361816404,
+      0.8567123413085938
+    ],
+    "projectedEuclideanPx": [
+      0.3105590321628689,
+      0.6215799468891426,
+      4.46286324002996,
+      19.333619829582037,
+      25.4835330063563
+    ]
+  },
+  "frozenIndependentCorrectedHoldNeverOpened": true,
+  "noRenderer": true
+}
