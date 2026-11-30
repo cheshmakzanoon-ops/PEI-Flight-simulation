@@ -1,0 +1,38 @@
+{
+  "actualD": 236.7650057219393,
+  "actualFlightTime": 4.644444444444431,
+  "actualRoute": "kensington-broadway-low",
+  "allChangedRGB": 13850,
+  "alphaIdentical": true,
+  "assets": "c8abadab36b39373de52f9eac046ec8b526a9dc990a9cd02af1a96ae9bc05f92",
+  "build": "e5b09b577303348064b77d20ce8339d9dded89bd342a14456a0d302c74f9274c",
+  "commands": 59,
+  "differenceMaxRGBDistribution": {
+    "1": 13742,
+    "19": 1,
+    "2": 83,
+    "3": 21,
+    "4": 2,
+    "5": 1
+  },
+  "frames": {
+    "neutral": "15440d804999e0e2f51ba7fceaff6fe7799ee1005d23c497df3223579ffefdd9",
+    "original": "41ee11d362f1b48fcf5b13bce0712282e8af1c8152d0086d67331563438579d6",
+    "restore": "41ee11d362f1b48fcf5b13bce0712282e8af1c8152d0086d67331563438579d6"
+  },
+  "onlyChangedCommand": 35,
+  "onlyChangedCommandCounts": [
+    75264,
+    76638
+  ],
+  "outsideClosedRecutSupportChangesIndependent": 0,
+  "raisedAndFinishSubmitted": false,
+  "reader": "a2e64b5890c2ab2eee28a88d4fd40836844dd0c8b2fb7455e59f4d4ed7c037d1",
+  "roadsUnchangedNativeSlot": true,
+  "sealReceiptSHA256": "6102d957a2a7fa0fcd14aeb45d56e7b649e21d1faabfb8f348ca5a130094a610",
+  "source": "75977353005d7552f51df146fef66ce4d868f7433ed979f8cab58dc6347b0920",
+  "status": "hold; native neutral differs; raised and finished never submitted",
+  "strictlyProtectedRoadCoreChangedPixelsIndependent": 0,
+  "strictlyProtectedRoadCorePixelsIndependent": 26001,
+  "terminalReceiptSHA256": "b00a26a236b2bc00bb2b1a8148cbd861deeadbabc93d149c8ca7423711b00a2e"
+}
