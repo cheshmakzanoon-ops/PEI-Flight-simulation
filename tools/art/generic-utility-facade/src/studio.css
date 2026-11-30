@@ -1,0 +1,15 @@
+:root{font-family:ui-sans-serif,system-ui,sans-serif;color:#e9e7df;background:#202725;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0}main{max-width:1016px;margin:auto;padding:clamp(18px,3.6vw,35px)}
+header{display:flex;justify-content:space-between;gap:1rem;align-items:end;margin:0 0 1rem}
+h1{font:500 clamp(1.6rem,4.6vw,2.5rem)/1.05 Georgia,serif;margin:.45rem 0}
+.kicker{color:#b0c5b4;text-transform:uppercase;letter-spacing:.17em;font-size:.72rem}
+p{margin:.45rem 0;color:#c4c6bc;line-height:1.43;max-width:700px}
+nav{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.7rem 0}
+button{font:inherit;font-size:.82rem;min-height:40px;border:1px solid #9ba69980;border-radius:5px;padding:.4rem .7rem;background:#303a36;color:inherit}
+button[aria-pressed=true]{color:#17241a;background:#dbdfbf;border-color:#dbdfbf}
+button:focus-visible{outline:2px solid #f1da9c;outline-offset:3px}
+figure{margin:0;padding:0;border:1px solid #9ba69955;border-radius:6px;overflow:hidden;background:#58645d}
+canvas{width:100%;height:auto;display:block}
+figcaption{display:flex;justify-content:space-between;gap:1rem;padding:.65rem .8rem;color:#e3e7de;background:#303b36;font-size:.8rem}
+footer{margin-top:.8rem;font-size:.78rem;color:#b5bbae;line-height:1.45}
+@media(max-width:530px){header,figcaption{display:block}.padded{display:none}button{min-height:44px}}

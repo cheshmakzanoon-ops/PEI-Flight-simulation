@@ -1,0 +1,61 @@
+{
+  "source": "c272fc1de8d7f2c445cb5557b71af2e71bcee229d85beb1b6fab93fe05a403e9",
+  "rawReceipt": "c788c6ac9ca39f10feb49ad5d2ca9b3fe0261e3737a27aa0514fb809f3fa1aae",
+  "scope": "actual detached 960\u00d7600 readback, no product scope, no measured finish/visibility",
+  "views": {
+    "joinery": {
+      "changedRGB": 37801,
+      "strongOver2": 37782,
+      "maxRGB": 87,
+      "checks": {
+        "f64": {
+          "oldWalls": 48224,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        },
+        "f32": {
+          "oldWalls": 48204,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        }
+      },
+      "identicalAlphaAndFallback": true
+    },
+    "low": {
+      "changedRGB": 3392,
+      "strongOver2": 3386,
+      "maxRGB": 79,
+      "checks": {
+        "f64": {
+          "oldWalls": 5263,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        },
+        "f32": {
+          "oldWalls": 5261,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        }
+      },
+      "identicalAlphaAndFallback": true
+    },
+    "return": {
+      "changedRGB": 35968,
+      "strongOver2": 35946,
+      "maxRGB": 87,
+      "checks": {
+        "f64": {
+          "oldWalls": 47286,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        },
+        "f32": {
+          "oldWalls": 47286,
+          "rgbOutsideOldWallClosedSquare": 0,
+          "rgbOutsideRoofOnlyClosedSquare": 0
+        }
+      },
+      "identicalAlphaAndFallback": true
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"pei-detached-utility-wall-study","private":true,"type":"module","scripts":{"build":"tsc -p tsconfig.json && vite build","test":"node --experimental-strip-types --test test/*.test.ts"},"dependencies":{"three":"0.187.0"},"devDependencies":{"@types/three":"0.183.1","typescript":"5.9.3","vite":"7.3.1"}}
