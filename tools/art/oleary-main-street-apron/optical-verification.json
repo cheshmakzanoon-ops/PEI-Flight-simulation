@@ -1,0 +1,36 @@
+{
+ "study": "Exact existing OSM-derived asphalt apron side edge, one existing piece only. Not installed.",
+ "testedBase": "ee796a9e3d51ec11cddcaecec7e82f28d0d838f6",
+ "actualNativeReceiptSha256": "30aa00d578a8efc9f05d7e88912b9de0dd3238bfaa679bd7abb840fc44a9479d",
+ "independentCloseSha256": "04f4d39a1699025864b87fe7b2fa7a7baaf8c802c4026673a8d7ac038bb201ce",
+ "nativeMetadataSha256": "efb688dba5542dd1612ae57a738b9d7e14d3a1063af196d6046ffe24f625de78",
+ "amount": "Source-bounded color only; no changed ground height, coverage, projection, saved scene, markings or new draw.",
+ "coherentMetres": 24,
+ "assessment": "Quiet and plausible change constrained to this lot. Barely visible at early normal scale, more legible later. Qualifies as a material component, not a standalone placeholder scenery fix.",
+ "registeredCuts": {
+  "early": {
+   "frame": 248,
+   "cameraStationM": 128.1907586143779,
+   "pureEdgePixels": 165,
+   "delta2Pixels": 142,
+   "largestConnectedDelta2": 142,
+   "delta3Pixels": 129,
+   "maxChannelDifference": 11,
+   "unchangedEverythingOutsideSignedLot": true,
+   "farCoreUnchanged": true,
+   "pairedCropSha256": "3c2c6b8fc6eaca01eb1071b6c1bf7fc4e93c089e06f7d6bcfa1d40783cab14c2"
+  },
+  "later": {
+   "frame": 278,
+   "cameraStationM": 191.88789984796574,
+   "pureEdgePixels": 494,
+   "delta2Pixels": 434,
+   "largestConnectedDelta2": 434,
+   "delta3Pixels": 406,
+   "maxChannelDifference": 12,
+   "unchangedEverythingOutsideSignedLot": true,
+   "farCoreUnchanged": true,
+   "pairedCropSha256": "7b12981e49e1f00459e36c562cecefbf03efd01895769fd94eef8feaa3967619"
+  }
+ }
+}
