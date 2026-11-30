@@ -1,0 +1,291 @@
+{
+  "main": "7c6c01bef1703c64a121024587345f624910c807",
+  "scope": "One genuinely advancing unmarked native original stock road/terrain capture. No candidate, altered draw, paint, mark, flight model, camera, or user feature.",
+  "site": "queens-meadow-low",
+  "windows": [
+    [
+      638,
+      646
+    ],
+    [
+      718,
+      726
+    ],
+    [
+      820,
+      828
+    ]
+  ],
+  "readout": [
+    1080,
+    700,
+    1,
+    4,
+    24
+  ],
+  "roadWorldSHA": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+  "owner": {
+    "ordinal": 10046,
+    "fid": 10047,
+    "sourceProperties": {
+      "R_PLACENAM": "Green Bay",
+      "STRUCTTYPE": "None",
+      "PAVSTATUS": "Paved",
+      "ROADCLASS": "Collector",
+      "NID": "c20bc30c914e4ead90d4b1052004162c",
+      "L_PLACENAM": "Green Bay",
+      "RTNUMBER1": "245",
+      "PAVSURF": "Flexible"
+    },
+    "packedOffset": 339012,
+    "packedBytes": 19,
+    "packedSHA256": "546b7ecdd913d526886cc4b1e26149ef77125819dc6c7ad77b3c3f0879146645",
+    "flags": 10,
+    "quantizedLonLat": [
+      [
+        165220,
+        125067
+      ],
+      [
+        165019,
+        125602
+      ]
+    ]
+  },
+  "ground": "14-16",
+  "road": "-3,5",
+  "selectedSubchords": [
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "stockAssets": {
+    "world/roads.bin.gz": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0",
+    "world/terrain.json": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98",
+    "world/cover.json": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab",
+    "world/height.bin.gz": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4",
+    "world/cover.bin.gz": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+  },
+  "minVirtualClearanceM": 32,
+  "localRoadMetadataSHA": "e41b1c3b361d3ebd29a296a90e401de8e6574b7f479475d4d0e2a1ced782d388",
+  "offline": {
+    "sourceEvidenceSHA256": "e6ddcd76b6ea8aeae087426c6f9544e1ffcf9663af62cbc4c55565fae6cb1500",
+    "roadWhole": {
+      "position": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+      "normal": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+      "color": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+      "roadSurface": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e"
+    },
+    "roadSelected": {
+      "position": "2039c37c0e2a8d9bf79860c7daf6d577c8bc9240d8fb8e56e9dfde6d289b1adc",
+      "color": "7aa0053ddec788883356b8ec51808c68023a91eaeec5e38e28856bfb7377eacd",
+      "roadSurface": "59dda4f68d1f205144fa7f6da8d58e5d5fce5d4fed086d0796b910984b585b17",
+      "normal": "ad25473420cc8066d9c421b773cc1749d26c13000c53ff6e7cb107048294ff97"
+    },
+    "roadSpan": [
+      4584,
+      4626
+    ],
+    "roadN": 5400,
+    "roadOrigin": [
+      -12500,
+      0,
+      27500
+    ],
+    "groundIndex": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+    "floorFacets": [
+      {
+        "primitive": 698,
+        "index": [
+          352,
+          465,
+          353
+        ]
+      },
+      {
+        "primitive": 699,
+        "index": [
+          465,
+          466,
+          353
+        ]
+      },
+      {
+        "primitive": 700,
+        "index": [
+          353,
+          466,
+          354
+        ]
+      },
+      {
+        "primitive": 701,
+        "index": [
+          466,
+          467,
+          354
+        ]
+      },
+      {
+        "primitive": 922,
+        "index": [
+          465,
+          578,
+          466
+        ]
+      },
+      {
+        "primitive": 923,
+        "index": [
+          578,
+          579,
+          466
+        ]
+      },
+      {
+        "primitive": 924,
+        "index": [
+          466,
+          579,
+          467
+        ]
+      },
+      {
+        "primitive": 925,
+        "index": [
+          579,
+          580,
+          467
+        ]
+      },
+      {
+        "primitive": 1146,
+        "index": [
+          578,
+          691,
+          579
+        ]
+      },
+      {
+        "primitive": 1147,
+        "index": [
+          691,
+          692,
+          579
+        ]
+      },
+      {
+        "primitive": 1148,
+        "index": [
+          579,
+          692,
+          580
+        ]
+      },
+      {
+        "primitive": 1149,
+        "index": [
+          692,
+          693,
+          580
+        ]
+      },
+      {
+        "primitive": 1370,
+        "index": [
+          691,
+          804,
+          692
+        ]
+      },
+      {
+        "primitive": 1371,
+        "index": [
+          804,
+          805,
+          692
+        ]
+      },
+      {
+        "primitive": 1372,
+        "index": [
+          692,
+          805,
+          693
+        ]
+      },
+      {
+        "primitive": 1373,
+        "index": [
+          805,
+          806,
+          693
+        ]
+      },
+      {
+        "primitive": 1594,
+        "index": [
+          804,
+          917,
+          805
+        ]
+      },
+      {
+        "primitive": 1595,
+        "index": [
+          917,
+          918,
+          805
+        ]
+      },
+      {
+        "primitive": 1596,
+        "index": [
+          805,
+          918,
+          806
+        ]
+      },
+      {
+        "primitive": 1597,
+        "index": [
+          918,
+          919,
+          806
+        ]
+      }
+    ],
+    "terrainRawSHA": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "coverRawSHA": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "preparationRevision": {
+    "supersedesUnlaunchedStockLock": "064dc93af0deb242c37dccc3896ffb5f8ed7c3e6160f54453e4f714884004bd0",
+    "motionOnlyReason": "Old 960 window was below the fixed 32 m virtual clearance. Independent 90Hz stock source and six simulated browser RAF schedules place all source \u00b11.10m geometry outside the unchanged camera before 790, above 37m AGL. 820\u2013828 allows margin while retaining \u226532m throughout; both positive windows unchanged. Never inspected any native image.",
+    "exitForecastSHA256": "db1f348befed3c91fc5fb47d5f7f9a7e72a9cfe715f96cb1c7480474089dba96"
+  }
+}

@@ -1,0 +1,1157 @@
+{
+  "scope": "One genuinely advancing unmarked native original stock road/terrain capture. No candidate, altered draw, paint, mark, flight model, camera, or user feature.",
+  "frozenSpec": "a5ba0109a8eb431a92c57f809bc54c00b1ed56e21f3b0bd0284908cb7fbd8086",
+  "errors": [],
+  "transport": {
+    "world/roads.bin.gz": {
+      "bytes": 364088,
+      "sha256": "27ea93f400d75b7f3f6673dfe7d91f0ef6e8ea5a207ba6e30908538fbeb3e0d0"
+    },
+    "nrn-row": "546b7ecdd913d526886cc4b1e26149ef77125819dc6c7ad77b3c3f0879146645",
+    "world/terrain.json": {
+      "bytes": 2177,
+      "sha256": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98"
+    },
+    "world/cover.json": {
+      "bytes": 1733,
+      "sha256": "4834b7598fe4c34fc9a1ac1f3a13229d4fe483a19361b2e90250adbf874c68ab"
+    },
+    "world/height.bin.gz": {
+      "bytes": 1387075,
+      "sha256": "02f3aa212664f267b013f476762940c5ffc0a4af74a5bbf7267e812ae4f3ffa4"
+    },
+    "world/cover.bin.gz": {
+      "bytes": 965943,
+      "sha256": "46a4f4736a885576fa0529cd0f91bacdbfd47e3bfd719130ba3446c52c245863"
+    }
+  },
+  "cuts": {
+    "638": {
+      "kind": "flight",
+      "time": 11.87777777777774,
+      "distance": 640.870420382183,
+      "prior": {
+        "time": 11.77777777777774,
+        "distance": 635.4709634613912
+      },
+      "flight": {
+        "x": -11602.46373169388,
+        "z": 27354.42816021219,
+        "y": 88.4518755401924,
+        "heading": 1.5707963267948966,
+        "pitch": 0.04000000129088031,
+        "bank": 0,
+        "gamma": 0.007123383164492658,
+        "speed": 52.09498605359509,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 11.87777777777774,
+        "vertical": 0.3710894082506059,
+        "alpha": 0.05687682445761512,
+        "stalled": false,
+        "status": "flying",
+        "notice": "",
+        "agl": 48.84333854799511,
+        "sim": "flight",
+        "view": 0,
+        "clean": true,
+        "authentic": true,
+        "begins": 1
+      },
+      "canvas": {
+        "w": 1080,
+        "h": 700,
+        "dpr": 1,
+        "samples": 4,
+        "depth": 24
+      },
+      "ground": {
+        "object": "ff04f6c5-ef90-4c58-a632-2c111f07ff21",
+        "geo": "5e3fc6b7-6a41-41e9-a834-2ea097fd8241",
+        "material": "991830ed-28f5-4f65-a4e3-37abfc22b0b9",
+        "parent": "bcff5482-9d4c-4d72-af26-faccd33befa9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -9139.54625015689,
+          0,
+          30013.492613549497,
+          1
+        ],
+        "index": {
+          "type": "Uint16Array",
+          "normalized": false,
+          "size": 1,
+          "n": 75264,
+          "bytes": 150528,
+          "version": 0,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "file": "638-ground-index.raw"
+        },
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 2,
+            "sha256": "a851809ca1ee031548cbb24a6a1e223cd1d1e0c732c4e5febdd5d216ab364825",
+            "file": "638-ground-position.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 1,
+            "sha256": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+            "file": "638-ground-normal.raw"
+          },
+          "uv": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 2,
+            "n": 12769,
+            "bytes": 102152,
+            "version": 0,
+            "sha256": "6c865061674d7e4ea9f4d4323dd28bedcac61e1bbcf1011a4f26e564ab94140f",
+            "file": "638-ground-uv.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "road": {
+        "object": "ccccf3c5-ad8d-4a76-b3ab-b23b0dc5525d",
+        "geo": "0f4c1961-d023-4d8b-9cf3-c43169fc6081",
+        "material": "7e833835-9d11-40f0-93c3-a27b048a6cbb",
+        "parent": "789e436f-4766-42bb-b94e-f798e8092ab9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -12500,
+          0,
+          27500,
+          1
+        ],
+        "index": null,
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+            "file": "638-road-position.raw"
+          },
+          "color": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+            "file": "638-road-color.raw"
+          },
+          "roadSurface": {
+            "type": "Int8Array",
+            "normalized": true,
+            "size": 2,
+            "n": 5400,
+            "bytes": 10800,
+            "version": 0,
+            "sha256": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e",
+            "file": "638-road-roadSurface.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 1,
+            "sha256": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+            "file": "638-road-normal.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "hits": [
+        {
+          "which": "ground",
+          "indexed": true,
+          "mode": 4,
+          "count": 75264,
+          "offset": 0,
+          "nativeType": 5123,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "onBeforeCompile(){}",
+          "group": false
+        },
+        {
+          "which": "road",
+          "indexed": false,
+          "mode": 4,
+          "count": 5400,
+          "offset": 0,
+          "nativeType": null,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+          "group": false
+        }
+      ],
+      "P": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "V": [
+        -0.0005313219511731179,
+        0.10484235888914492,
+        -0.9944887115898018,
+        0,
+        1.2319247184866541e-17,
+        0.9944888519634127,
+        0.1048423736878051,
+        -0.0,
+        0.9999998588484821,
+        5.570505455341842e-05,
+        -0.000528393757245111,
+        0,
+        -27360.566075870072,
+        1125.122601858923,
+        -11555.795749800694,
+        1
+      ],
+      "hud": [
+        {
+          "id": "bar",
+          "rect": [
+            34.546875,
+            17,
+            1045.453125,
+            54.03125
+          ]
+        },
+        {
+          "id": "telemetry",
+          "rect": [
+            34.546875,
+            592.6875,
+            390.96875,
+            655.90625
+          ]
+        },
+        {
+          "id": "inflight",
+          "rect": [
+            961.578125,
+            620.71875,
+            1045.453125,
+            655.90625
+          ]
+        },
+        {
+          "id": "FOOTER",
+          "rect": [
+            0,
+            677.8125,
+            1080,
+            700
+          ]
+        }
+      ],
+      "image": {
+        "name": "638-stock.png",
+        "sha256": "c3d2ecc82297e927c20578bd7ca1983990f1e11e04370bdabdeb2721d10542bc"
+      }
+    },
+    "718": {
+      "kind": "flight",
+      "time": 13.388888888888845,
+      "distance": 722.4683018070689,
+      "prior": {
+        "time": 13.288888888888845,
+        "distance": 717.0681002765359
+      },
+      "flight": {
+        "x": -11520.867564322294,
+        "z": 27354.95704910102,
+        "y": 89.01374332003937,
+        "heading": 1.5707963267948966,
+        "pitch": 0.040000000210554915,
+        "bank": 0,
+        "gamma": 0.007149834726223899,
+        "speed": 52.10242130066829,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 13.388888888888845,
+        "vertical": 0.3725205272335628,
+        "alpha": 0.05685034869501863,
+        "stalled": false,
+        "status": "flying",
+        "notice": "",
+        "agl": 42.997196951293894,
+        "sim": "flight",
+        "view": 0,
+        "clean": true,
+        "authentic": true,
+        "begins": 1
+      },
+      "canvas": {
+        "w": 1080,
+        "h": 700,
+        "dpr": 1,
+        "samples": 4,
+        "depth": 24
+      },
+      "ground": {
+        "object": "ff04f6c5-ef90-4c58-a632-2c111f07ff21",
+        "geo": "5e3fc6b7-6a41-41e9-a834-2ea097fd8241",
+        "material": "991830ed-28f5-4f65-a4e3-37abfc22b0b9",
+        "parent": "bcff5482-9d4c-4d72-af26-faccd33befa9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -9139.54625015689,
+          0,
+          30013.492613549497,
+          1
+        ],
+        "index": {
+          "type": "Uint16Array",
+          "normalized": false,
+          "size": 1,
+          "n": 75264,
+          "bytes": 150528,
+          "version": 0,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "file": "718-ground-index.raw"
+        },
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 2,
+            "sha256": "a851809ca1ee031548cbb24a6a1e223cd1d1e0c732c4e5febdd5d216ab364825",
+            "file": "718-ground-position.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 1,
+            "sha256": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+            "file": "718-ground-normal.raw"
+          },
+          "uv": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 2,
+            "n": 12769,
+            "bytes": 102152,
+            "version": 0,
+            "sha256": "6c865061674d7e4ea9f4d4323dd28bedcac61e1bbcf1011a4f26e564ab94140f",
+            "file": "718-ground-uv.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "road": {
+        "object": "ccccf3c5-ad8d-4a76-b3ab-b23b0dc5525d",
+        "geo": "0f4c1961-d023-4d8b-9cf3-c43169fc6081",
+        "material": "7e833835-9d11-40f0-93c3-a27b048a6cbb",
+        "parent": "789e436f-4766-42bb-b94e-f798e8092ab9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -12500,
+          0,
+          27500,
+          1
+        ],
+        "index": null,
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+            "file": "718-road-position.raw"
+          },
+          "color": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+            "file": "718-road-color.raw"
+          },
+          "roadSurface": {
+            "type": "Int8Array",
+            "normalized": true,
+            "size": 2,
+            "n": 5400,
+            "bytes": 10800,
+            "version": 0,
+            "sha256": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e",
+            "file": "718-road-roadSurface.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 1,
+            "sha256": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+            "file": "718-road-normal.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "hits": [
+        {
+          "which": "ground",
+          "indexed": true,
+          "mode": 4,
+          "count": 75264,
+          "offset": 0,
+          "nativeType": 5123,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "onBeforeCompile(){}",
+          "group": false
+        },
+        {
+          "which": "road",
+          "indexed": false,
+          "mode": 4,
+          "count": 5400,
+          "offset": 0,
+          "nativeType": null,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+          "group": false
+        }
+      ],
+      "P": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "V": [
+        -0.0005288480457527478,
+        0.10488481744794283,
+        -0.9944842358673446,
+        0,
+        -1.4047194397265317e-17,
+        0.9944843749361763,
+        0.10488483211505216,
+        -0.0,
+        0.9999998601598625,
+        5.5468138493171404e-05,
+        -0.0005259311182167068,
+        0,
+        -27361.023179449738,
+        1116.5046202193976,
+        -11474.713491688419,
+        1
+      ],
+      "hud": [
+        {
+          "id": "bar",
+          "rect": [
+            34.546875,
+            17,
+            1045.453125,
+            54.03125
+          ]
+        },
+        {
+          "id": "telemetry",
+          "rect": [
+            34.546875,
+            592.6875,
+            390.96875,
+            655.90625
+          ]
+        },
+        {
+          "id": "inflight",
+          "rect": [
+            961.578125,
+            620.71875,
+            1045.453125,
+            655.90625
+          ]
+        },
+        {
+          "id": "FOOTER",
+          "rect": [
+            0,
+            677.8125,
+            1080,
+            700
+          ]
+        }
+      ],
+      "image": {
+        "name": "718-stock.png",
+        "sha256": "3fb8786a63de37c375960cec2e67136e7e26ed2526c8a10290ce19c156230a26"
+      }
+    },
+    "820": {
+      "kind": "flight",
+      "time": 15.255555555555505,
+      "distance": 823.2803426822504,
+      "prior": {
+        "time": 15.155555555555505,
+        "distance": 817.8793146144036
+      },
+      "flight": {
+        "x": -11420.057640499046,
+        "z": 27355.610382434283,
+        "y": 89.71060423286218,
+        "heading": 1.5707963267948966,
+        "pitch": 0.04000000002241536,
+        "bank": 0,
+        "gamma": 0.007178410856058657,
+        "speed": 52.11067450690252,
+        "throttle": 0.56,
+        "engineOut": false,
+        "time": 15.255555555555505,
+        "vertical": 0.3740686189776193,
+        "alpha": 0.05682174683097471,
+        "stalled": false,
+        "status": "flying",
+        "notice": "",
+        "agl": 34.65769200978293,
+        "sim": "flight",
+        "view": 0,
+        "clean": true,
+        "authentic": true,
+        "begins": 1
+      },
+      "canvas": {
+        "w": 1080,
+        "h": 700,
+        "dpr": 1,
+        "samples": 4,
+        "depth": 24
+      },
+      "ground": {
+        "object": "ff04f6c5-ef90-4c58-a632-2c111f07ff21",
+        "geo": "5e3fc6b7-6a41-41e9-a834-2ea097fd8241",
+        "material": "991830ed-28f5-4f65-a4e3-37abfc22b0b9",
+        "parent": "bcff5482-9d4c-4d72-af26-faccd33befa9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -9139.54625015689,
+          0,
+          30013.492613549497,
+          1
+        ],
+        "index": {
+          "type": "Uint16Array",
+          "normalized": false,
+          "size": 1,
+          "n": 75264,
+          "bytes": 150528,
+          "version": 0,
+          "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+          "file": "820-ground-index.raw"
+        },
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 2,
+            "sha256": "a851809ca1ee031548cbb24a6a1e223cd1d1e0c732c4e5febdd5d216ab364825",
+            "file": "820-ground-position.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 12769,
+            "bytes": 153228,
+            "version": 1,
+            "sha256": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+            "file": "820-ground-normal.raw"
+          },
+          "uv": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 2,
+            "n": 12769,
+            "bytes": 102152,
+            "version": 0,
+            "sha256": "6c865061674d7e4ea9f4d4323dd28bedcac61e1bbcf1011a4f26e564ab94140f",
+            "file": "820-ground-uv.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "road": {
+        "object": "ccccf3c5-ad8d-4a76-b3ab-b23b0dc5525d",
+        "geo": "0f4c1961-d023-4d8b-9cf3-c43169fc6081",
+        "material": "7e833835-9d11-40f0-93c3-a27b048a6cbb",
+        "parent": "789e436f-4766-42bb-b94e-f798e8092ab9",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -12500,
+          0,
+          27500,
+          1
+        ],
+        "index": null,
+        "attrs": {
+          "position": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+            "file": "820-road-position.raw"
+          },
+          "color": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 0,
+            "sha256": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+            "file": "820-road-color.raw"
+          },
+          "roadSurface": {
+            "type": "Int8Array",
+            "normalized": true,
+            "size": 2,
+            "n": 5400,
+            "bytes": 10800,
+            "version": 0,
+            "sha256": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e",
+            "file": "820-road-roadSurface.raw"
+          },
+          "normal": {
+            "type": "Float32Array",
+            "normalized": false,
+            "size": 3,
+            "n": 5400,
+            "bytes": 64800,
+            "version": 1,
+            "sha256": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+            "file": "820-road-normal.raw"
+          }
+        },
+        "groups": 0,
+        "range": 0,
+        "defaultCount": true,
+        "visible": true,
+        "sceneLayers": 1
+      },
+      "hits": [
+        {
+          "which": "ground",
+          "indexed": true,
+          "mode": 4,
+          "count": 75264,
+          "offset": 0,
+          "nativeType": 5123,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "onBeforeCompile(){}",
+          "group": false
+        },
+        {
+          "which": "road",
+          "indexed": false,
+          "mode": 4,
+          "count": 5400,
+          "offset": 0,
+          "nativeType": null,
+          "program": true,
+          "vao": true,
+          "d24": true,
+          "depthWrite": true,
+          "defaultDraw": true,
+          "classKey": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+          "group": false
+        }
+      ],
+      "P": [
+        1.299984070167883,
+        0,
+        0,
+        0,
+        0,
+        2.0056897082590197,
+        0,
+        0,
+        0,
+        0,
+        -1.0000004571429617,
+        -1,
+        0,
+        0,
+        -0.16000003657143694,
+        0
+      ],
+      "V": [
+        -0.0005285584183214277,
+        0.10488642516794167,
+        -0.9944840664593313,
+        0,
+        3.360349108347259e-17,
+        0.994484205375857,
+        0.10488643981921489,
+        -0.0,
+        0.9999998603129893,
+        5.543861073418407e-05,
+        -0.0005256429986391253,
+        0,
+        -27361.619898215245,
+        1105.2574452121328,
+        -11374.537916219744,
+        1
+      ],
+      "hud": [
+        {
+          "id": "bar",
+          "rect": [
+            34.546875,
+            17,
+            1045.453125,
+            54.03125
+          ]
+        },
+        {
+          "id": "telemetry",
+          "rect": [
+            34.546875,
+            592.6875,
+            390.96875,
+            655.90625
+          ]
+        },
+        {
+          "id": "inflight",
+          "rect": [
+            961.578125,
+            620.71875,
+            1045.453125,
+            655.90625
+          ]
+        },
+        {
+          "id": "FOOTER",
+          "rect": [
+            0,
+            677.8125,
+            1080,
+            700
+          ]
+        }
+      ],
+      "image": {
+        "name": "820-stock.png",
+        "sha256": "0aec7e55ce527afc0a4cd5e14a6f3eca69ce0beac627714b73b8710b49932ec1"
+      }
+    }
+  },
+  "dispatch": {
+    "kind": "dispatch",
+    "time": 0,
+    "distance": 0,
+    "prior": null,
+    "flight": {
+      "x": -12243.320668321889,
+      "z": 27350.270937990415,
+      "y": 84.25405176398087,
+      "heading": 1.5707963267948966,
+      "pitch": 0.042,
+      "bank": 0,
+      "gamma": 0,
+      "speed": 52,
+      "throttle": 0.56,
+      "engineOut": false,
+      "time": 0,
+      "vertical": 0,
+      "alpha": 0,
+      "stalled": false,
+      "status": "flying",
+      "notice": "",
+      "agl": 55,
+      "sim": "dispatch",
+      "view": 0,
+      "clean": true,
+      "authentic": false,
+      "begins": 0
+    },
+    "canvas": {
+      "w": 1080,
+      "h": 700,
+      "dpr": 1,
+      "samples": 4,
+      "depth": 24
+    },
+    "ground": {
+      "object": "ff04f6c5-ef90-4c58-a632-2c111f07ff21",
+      "geo": "5e3fc6b7-6a41-41e9-a834-2ea097fd8241",
+      "material": "991830ed-28f5-4f65-a4e3-37abfc22b0b9",
+      "parent": "bcff5482-9d4c-4d72-af26-faccd33befa9",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -9139.54625015689,
+        0,
+        30013.492613549497,
+        1
+      ],
+      "index": {
+        "type": "Uint16Array",
+        "normalized": false,
+        "size": 1,
+        "n": 75264,
+        "bytes": 150528,
+        "version": 0,
+        "sha256": "33871cac1ee31a2c5e4cb22b35de67f6cf10e53758d3c0784b83790caee5fffa",
+        "file": "dispatch-ground-index.raw"
+      },
+      "attrs": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 3,
+          "n": 12769,
+          "bytes": 153228,
+          "version": 2,
+          "sha256": "a851809ca1ee031548cbb24a6a1e223cd1d1e0c732c4e5febdd5d216ab364825",
+          "file": "dispatch-ground-position.raw"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 3,
+          "n": 12769,
+          "bytes": 153228,
+          "version": 1,
+          "sha256": "25c0b802f5de393db35a237c1df4fa7cb66db176d9d923248c40c231bd906f11",
+          "file": "dispatch-ground-normal.raw"
+        },
+        "uv": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 2,
+          "n": 12769,
+          "bytes": 102152,
+          "version": 0,
+          "sha256": "6c865061674d7e4ea9f4d4323dd28bedcac61e1bbcf1011a4f26e564ab94140f",
+          "file": "dispatch-ground-uv.raw"
+        }
+      },
+      "groups": 0,
+      "range": 0,
+      "defaultCount": true,
+      "visible": true,
+      "sceneLayers": 1
+    },
+    "road": {
+      "object": "ccccf3c5-ad8d-4a76-b3ab-b23b0dc5525d",
+      "geo": "0f4c1961-d023-4d8b-9cf3-c43169fc6081",
+      "material": "7e833835-9d11-40f0-93c3-a27b048a6cbb",
+      "parent": "789e436f-4766-42bb-b94e-f798e8092ab9",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -12500,
+        0,
+        27500,
+        1
+      ],
+      "index": null,
+      "attrs": {
+        "position": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 3,
+          "n": 5400,
+          "bytes": 64800,
+          "version": 0,
+          "sha256": "a59eb322b9126003b4bc892f8cbe7b9e89b5364eae6606dd07dd9b729e58cd83",
+          "file": "dispatch-road-position.raw"
+        },
+        "color": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 3,
+          "n": 5400,
+          "bytes": 64800,
+          "version": 0,
+          "sha256": "94cdca9e106393610e04d5c8fcf1bb7afea037a7ba2b268020df6ac4791d56b0",
+          "file": "dispatch-road-color.raw"
+        },
+        "roadSurface": {
+          "type": "Int8Array",
+          "normalized": true,
+          "size": 2,
+          "n": 5400,
+          "bytes": 10800,
+          "version": 0,
+          "sha256": "ec0a32fc6089ab6ff031a44280150a2d75328c64f914aace530f779410da496e",
+          "file": "dispatch-road-roadSurface.raw"
+        },
+        "normal": {
+          "type": "Float32Array",
+          "normalized": false,
+          "size": 3,
+          "n": 5400,
+          "bytes": 64800,
+          "version": 1,
+          "sha256": "4ecf24ff0d3b8adb3ba641048ea36634cffa5a7135cd0b699f61ac2596e6f5b7",
+          "file": "dispatch-road-normal.raw"
+        }
+      },
+      "groups": 0,
+      "range": 0,
+      "defaultCount": true,
+      "visible": true,
+      "sceneLayers": 1
+    },
+    "hits": [
+      {
+        "which": "ground",
+        "indexed": true,
+        "mode": 4,
+        "count": 75264,
+        "offset": 0,
+        "nativeType": 5123,
+        "program": true,
+        "vao": true,
+        "d24": true,
+        "depthWrite": true,
+        "defaultDraw": true,
+        "classKey": "onBeforeCompile(){}",
+        "group": false
+      },
+      {
+        "which": "road",
+        "indexed": false,
+        "mode": 4,
+        "count": 5400,
+        "offset": 0,
+        "nativeType": null,
+        "program": true,
+        "vao": true,
+        "d24": true,
+        "depthWrite": true,
+        "defaultDraw": true,
+        "classKey": "pei-road-surface-v3-pavement|mapped-aggregate-b1",
+        "group": false
+      }
+    ],
+    "P": [
+      1.299984070167883,
+      0,
+      0,
+      0,
+      0,
+      2.0056897082590197,
+      0,
+      0,
+      0,
+      0,
+      -1.0000004571429617,
+      -1,
+      0,
+      0,
+      -0.16000003657143694,
+      0
+    ],
+    "V": [
+      0.6648273643303647,
+      0.11576524181794189,
+      -0.7379722111464454,
+      0,
+      0,
+      0.9879185231520284,
+      0.15497416434075365,
+      -0.0,
+      0.7469970385734743,
+      -0.10303106521796404,
+      0.6567952679203096,
+      0,
+      -12287.477947763567,
+      4149.25198829957,
+      -27029.517894480166,
+      1
+    ]
+  }
+}

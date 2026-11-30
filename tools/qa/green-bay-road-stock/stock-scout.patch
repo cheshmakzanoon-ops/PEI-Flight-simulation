@@ -1,0 +1,133 @@
+diff --git a/src/main.ts b/src/main.ts
+index b846bb0..2e5763a 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -953,6 +953,9 @@ async function run(){
+   return v[0]===0&&v[1]===0&&v[2]===width&&v[3]===height;
+  };
+  const start=(i:number,trustedBegin=false)=>{
++  if(originalSearch==='?departure=queens-meadow-low&diagnostics'&&SITES[i]?.id==='queens-meadow-low'){
++   route245Begins++;route245Authentic=trustedBegin&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&f.time===0;
++  }
+   capeLightDispatchCamera(i,true);
+   if(civicSite&&SITES[i]===MONTAGUE_CIVIC_SITE&&(!trustedBegin||ui.mode!=='dispatch'||i!==activeSite||i!==ui.selected||
+     !civicReady||!civicAtOwnSpawn()||!civicRaster()||!buildings?.montagueCivicPainted||!ui.isLocalSceneryReady(MONTAGUE_CIVIC_LABEL))){
+@@ -1670,12 +1673,108 @@ async function run(){
+  }).catch(()=>{/** The literal option remains stock if loading fails. */});
+  let beforeShoulderPaint:(()=>boolean)|undefined,shoulderDrawFault:(()=>boolean)|undefined;
+  let beforeWoodPaint:(()=>boolean)|undefined;
+- const drawWorld=()=>{
++ const route245Query=originalSearch==='?departure=queens-meadow-low&diagnostics';
++ const route245Cuts=[638,718,820] as const;
++ type Route245Frame={kind:'dispatch'|'flight';time:number;distance:number;prior:{time:number;distance:number}|null;flight:unknown;
++  canvas:unknown;ground:unknown;road:unknown;hits:unknown[];P:number[];V:number[];image?:string;hud?:unknown};
++ const route245Out=window as unknown as {__route245Board?:Route245Frame;__route245Flight?:Record<number,Route245Frame>;__route245Hold?:string};
++ let route245Begins=0,route245Authentic=false,route245Clean=true,route245Prior:{time:number;distance:number}|undefined;
++ let route245SeenEarly=false;
++ const route245Paint=(paint:()=>void)=>{
++  if(!route245Query||SITES[activeSite].id!=='queens-meadow-low'||view!==0){paint();return;}
++  const origin=projectSite(SITES[activeSite].lon,SITES[activeSite].lat),distance=Math.hypot(f.x-origin.x,f.z-origin.z);
++  const prior=route245Prior;
++  const stage=ui.mode==='dispatch'?'dispatch':'flight';
++  let cut:number|undefined;
++  const frames=route245Out.__route245Flight??={};
++  if(stage==='flight'&&route245Authentic&&route245Begins===1&&route245Clean&&f.status==='flying'&&f.time>(prior?.time??-1)&&!route245Out.__route245Hold){
++   if(!prior)route245SeenEarly=f.time<=.17&&distance<=9;
++   route245Prior={time:f.time,distance};
++   for(const k of route245Cuts)if(distance>=k&&!frames[k]){
++    if(!route245SeenEarly||!prior||prior.distance>=k||distance>=k+8)route245Out.__route245Hold='missed locked first monotonic cut';
++    else cut=k;
++    break;
++   }
++  }
++  const inspect=(stage==='dispatch'&&f.time===0)||cut!==undefined;
++  if(!inspect){paint();return;}
++  type StockMesh=THREE.Mesh<THREE.BufferGeometry,THREE.Material>;
++  const roadsState=roads as unknown as {visible?:Map<string,StockMesh>;tiles?:Map<string,{x:number;z:number}>;root?:THREE.Group;
++   material?:THREE.Material;seat?:unknown;sourceGeometrySha256?:string}|undefined;
++  const road=roadsState?.visible?.get('-3,5'),tile=roadsState?.tiles?.get('-3,5');
++  const receiver=world.mappedFieldGround(new Map(),'14-16',true)?.[0];
++  const terrain=(receiver?.mesh??null) as StockMesh|null;
++  type Hit={which:string;indexed:boolean;mode:number;count:number;offset:number;nativeType:number|null;program:boolean;vao:boolean;d24:boolean;
++   depthWrite:boolean;defaultDraw:boolean;classKey:string;group:boolean};
++  const hits:Hit[]=[];
++  const realDirect=renderer.renderBufferDirect,realArrays=gl.drawArrays,realElements=gl.drawElements;
++  let target:{key:'road'|'ground';m:StockMesh;group:boolean}|undefined;
++  const trace=(indexed:boolean,mode:number,count:number,offset:number,nativeType:number|null)=>{
++   if(!target)return;
++   const {key,m,group}=target;
++   const p=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null;
++   const native=(renderer.properties.get(m.material) as {currentProgram?:{program?:WebGLProgram}}).currentProgram?.program;
++   hits.push({which:key,indexed,mode,count,offset,nativeType,program:!!p&&p===native&&gl.getProgramParameter(p,gl.LINK_STATUS)===true,
++    vao:!!gl.getParameter(0x85b5),d24:gl.getParameter(gl.DEPTH_BITS)===24,depthWrite:gl.isEnabled(gl.DEPTH_TEST)&&gl.getParameter(gl.DEPTH_WRITEMASK)===true,
++    defaultDraw:gl.getParameter(gl.FRAMEBUFFER_BINDING)===null,classKey:m.material.customProgramCacheKey(),group});
++  };
++  gl.drawArrays=function(mode,first,count){trace(false,mode,count,first,null);return realArrays.call(gl,mode,first,count);};
++  gl.drawElements=function(mode,count,ty,offset){trace(true,mode,count,offset,ty);return realElements.call(gl,mode,count,ty,offset);};
++  renderer.renderBufferDirect=(...args)=>{
++   const m=args[4];
++   const key=m===road?'road':m===terrain?'ground':undefined;
++   const prev=target;
++   target=key&&m&&args[0]===camera&&args[1]===scene&&m instanceof THREE.Mesh&&args[2]===m.geometry&&args[3]===m.material?
++    {key,m,group:args[5]!==null}:undefined;
++   try{return realDirect.apply(renderer,args);}finally{target=prev;}
++  };
++  try{paint();}finally{renderer.renderBufferDirect=realDirect;gl.drawArrays=realArrays;gl.drawElements=realElements;}
++  const stockProof=(m:StockMesh,full:boolean)=>{
++   const g=m.geometry;
++   const encode=(a:THREE.BufferAttribute|THREE.InterleavedBufferAttribute)=>{
++    const bytes=new Uint8Array(a.array.buffer,a.array.byteOffset,a.array.byteLength);
++    let binary='';
++    for(let i=0;i<bytes.length;i+=16384)binary+=String.fromCharCode(...bytes.subarray(i,i+16384));
++    return btoa(binary);
++   };
++   const props=(a:THREE.BufferAttribute|THREE.InterleavedBufferAttribute)=>({type:a.array.constructor.name,normalized:a.normalized,size:a.itemSize,
++    n:a.count,bytes:a.array.byteLength,version:a instanceof THREE.InterleavedBufferAttribute?a.data.version:a.version,
++    ...(full?{data:encode(a)}:{})});
++   return {object:m.uuid,geo:g.uuid,material:m.material.uuid,parent:m.parent?.uuid,matrix:m.matrixWorld.toArray(),
++    index:g.index?props(g.index):null,attrs:Object.fromEntries(Object.entries(g.attributes).map(([k,a])=>[k,props(a)])),
++    groups:g.groups.length,range:g.drawRange.start,defaultCount:g.drawRange.count===Infinity,visible:m.visible,sceneLayers:m.layers.mask};
++  };
++  const acceptRoad=!!road&&!!tile&&road.visible&&road.parent===roadsState?.root&&road.parent?.parent===scene&&
++   road.material===roadsState?.material&&!roadsState?.seat&&road.userData.inlandMode===''&&
++   roadsState?.sourceGeometrySha256==='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'&&
++   road.position.x===tile.x&&road.position.y===0&&road.position.z===tile.z&&road.quaternion.x===0&&road.quaternion.y===0&&
++   road.quaternion.z===0&&road.quaternion.w===1&&road.scale.x===1&&road.scale.y===1&&road.scale.z===1&&!road.geometry.index;
++  const acceptGround=!!terrain&&terrain.parent===scene&&terrain.material===receiver?.stock&&terrain.visible;
++  const accepted=acceptRoad&&acceptGround&&hits.length===2&&hits.every(h=>h.mode===4&&h.offset===0&&h.program&&h.vao&&
++   h.d24&&h.depthWrite&&h.defaultDraw&&!h.group)&&hits.some(h=>h.which==='road'&&!h.indexed)&&
++   hits.some(h=>h.which==='ground'&&h.indexed&&h.count===112*112*6);
++  if(stage==='dispatch'&&(!accepted||route245Out.__route245Board))return;
++  if(cut!==undefined&&!accepted){route245Out.__route245Hold='missing exact actual old ground and road draw at locked cut';return;}
++  const props:Route245Frame={kind:stage,time:f.time,distance,prior:prior??null,flight:{...f,agl:f.y-world.groundHeight(f.x,f.z),
++    sim:ui.mode,view,clean:route245Clean,authentic:route245Authentic,begins:route245Begins},
++   canvas:{w:gl.drawingBufferWidth,h:gl.drawingBufferHeight,dpr:devicePixelRatio,samples:gl.getParameter(gl.SAMPLES),depth:gl.getParameter(gl.DEPTH_BITS)},
++   ground:terrain?stockProof(terrain,true):null,road:road&&acceptRoad?stockProof(road,true):null,hits,
++   P:camera.projectionMatrix.toArray(),V:camera.matrixWorldInverse.toArray()};
++  if(stage==='dispatch')route245Out.__route245Board=props;
++  if(cut!==undefined){
++   props.image=renderer.domElement.toDataURL('image/png');
++   props.hud=Array.from(document.querySelectorAll('.bar,#telemetry,#inflight,#modal,footer,#touch')).flatMap(e=>{
++    const s=getComputedStyle(e),b=e.getBoundingClientRect();
++    return s.display==='none'||s.visibility==='hidden'||b.width<=0||b.height<=0?[]:[{id:e.id||e.className||e.tagName,rect:[b.left,b.top,b.right,b.bottom]}];});
++   frames[cut]=props;
++  }
++ };
++ const drawWorld=()=>route245Paint(()=>{
+   if(beforeShoulderPaint&&!beforeShoulderPaint())return;
+   if(kingsShoulder?.measured){if(!kingsShoulder.draw(standardWorld,renderer,scene,camera)&&shoulderDrawFault?.())standardWorld();return;}
+   if(beforeWoodPaint&&!beforeWoodPaint())return;
+   if(woodDry?.usesMeasured)woodDry.draw(standardWorld);else standardWorld();
+- };
++ });
+  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
+  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
+  const basinContactReady=()=>basinRaster()&&world.basinStandardCoastReady({x:f.x,z:f.z,reserve:basinSweep});
+@@ -1706,6 +1805,7 @@ async function run(){
+   };
+   time+=delta;
+   const u=input.poll(pause);
++  if(route245Query&&SITES[activeSite].id==='queens-meadow-low'&&ui.mode==='flight'&&(u.pitch||u.roll||u.yaw||u.power||u.brake))route245Clean=false;
+   if(basinCoastLeaving)return;
+   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
+    eastWallPreview?.freshDispatch();
