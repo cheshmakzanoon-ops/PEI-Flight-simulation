@@ -1,0 +1,299 @@
+{
+  "scope": "Top-cap nominal geometry and arithmetic sign only; no visual continuity, occlusion or real reverse native claim.",
+  "originalBoundaryIsSimpleInXZ": true,
+  "twinOpposite": 17,
+  "mainBoundary20": true,
+  "containsAllTopVertices": true,
+  "exitWitness": [
+    {
+      "hz": 30,
+      "dCPU": 515.4329799377633,
+      "planes": {
+        "geometric-double:cap": {
+          "maximumHomogeneousW": -34.398001128914984,
+          "maximumNearPlaneSignedZplusW": -68.95601801920552
+        },
+        "geometric-double:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.533218598988242,
+          "maximumNearPlaneSignedZplusW": -59.22645073545094
+        },
+        "uncontracted-binary32:cap": {
+          "maximumHomogeneousW": -34.39697265625,
+          "maximumNearPlaneSignedZplusW": -68.95396041870117
+        },
+        "uncontracted-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.53369140625,
+          "maximumNearPlaneSignedZplusW": -59.22739601135254
+        },
+        "cpu-model-view-then-binary32:cap": {
+          "maximumHomogeneousW": -34.39800262451172,
+          "maximumNearPlaneSignedZplusW": -68.95602035522461
+        },
+        "cpu-model-view-then-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.53369140625,
+          "maximumNearPlaneSignedZplusW": -59.22739601135254
+        }
+      }
+    },
+    {
+      "hz": 45,
+      "dCPU": 516.0237925684123,
+      "planes": {
+        "geometric-double:cap": {
+          "maximumHomogeneousW": -34.67454868198638,
+          "maximumNearPlaneSignedZplusW": -69.50911325177009
+        },
+        "geometric-double:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.81004761231179,
+          "maximumNearPlaneSignedZplusW": -59.78010888864847
+        },
+        "uncontracted-binary32:cap": {
+          "maximumHomogeneousW": -34.67431640625,
+          "maximumNearPlaneSignedZplusW": -69.50864791870117
+        },
+        "uncontracted-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.8095703125,
+          "maximumNearPlaneSignedZplusW": -59.77915382385254
+        },
+        "cpu-model-view-then-binary32:cap": {
+          "maximumHomogeneousW": -34.6745491027832,
+          "maximumNearPlaneSignedZplusW": -69.50911331176758
+        },
+        "cpu-model-view-then-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.8095703125,
+          "maximumNearPlaneSignedZplusW": -59.77915382385254
+        }
+      }
+    },
+    {
+      "hz": 60,
+      "dCPU": 515.4329799377633,
+      "planes": {
+        "geometric-double:cap": {
+          "maximumHomogeneousW": -33.938211426953785,
+          "maximumNearPlaneSignedZplusW": -68.03643840509349
+        },
+        "geometric-double:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.07393563970345,
+          "maximumNearPlaneSignedZplusW": -58.30788460692338
+        },
+        "uncontracted-binary32:cap": {
+          "maximumHomogeneousW": -33.93603515625,
+          "maximumNearPlaneSignedZplusW": -68.03208541870117
+        },
+        "uncontracted-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.0732421875,
+          "maximumNearPlaneSignedZplusW": -58.30649757385254
+        },
+        "cpu-model-view-then-binary32:cap": {
+          "maximumHomogeneousW": -33.93821334838867,
+          "maximumNearPlaneSignedZplusW": -68.03644180297852
+        },
+        "cpu-model-view-then-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -29.0732421875,
+          "maximumNearPlaneSignedZplusW": -58.30649757385254
+        }
+      }
+    },
+    {
+      "hz": 120,
+      "dCPU": 515.4329799377633,
+      "planes": {
+        "geometric-double:cap": {
+          "maximumHomogeneousW": -33.697264516781615,
+          "maximumNearPlaneSignedZplusW": -67.55454447460198
+        },
+        "geometric-double:strict-containing-AABB": {
+          "maximumHomogeneousW": -28.83311584150306,
+          "maximumNearPlaneSignedZplusW": -57.82624490043352
+        },
+        "uncontracted-binary32:cap": {
+          "maximumHomogeneousW": -33.6962890625,
+          "maximumNearPlaneSignedZplusW": -67.55259323120117
+        },
+        "uncontracted-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -28.83349609375,
+          "maximumNearPlaneSignedZplusW": -57.82700538635254
+        },
+        "cpu-model-view-then-binary32:cap": {
+          "maximumHomogeneousW": -33.697261810302734,
+          "maximumNearPlaneSignedZplusW": -67.55453872680664
+        },
+        "cpu-model-view-then-binary32:strict-containing-AABB": {
+          "maximumHomogeneousW": -28.83349609375,
+          "maximumNearPlaneSignedZplusW": -57.82700538635254
+        }
+      }
+    }
+  ],
+  "positivePolygonWitness": [
+    {
+      "hz": 30,
+      "dCPU": 168.1841349705312,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 30,
+      "dCPU": 223.08408838640275,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 45,
+      "dCPU": 168.77440864462125,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 45,
+      "dCPU": 223.08408838640275,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "dCPU": 168.1841349705312,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "dCPU": 223.08408838640275,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "dCPU": 168.1841349705312,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "dCPU": 222.493718166745,
+      "profiles": [
+        {
+          "name": "geometric-double",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "uncontracted-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        },
+        {
+          "name": "cpu-model-view-then-binary32",
+          "boundarySimple": true,
+          "eachTriangleConsistentlyWound": true
+        }
+      ]
+    }
+  ]
+}

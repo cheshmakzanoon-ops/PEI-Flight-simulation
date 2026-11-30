@@ -1,0 +1,18 @@
+{
+ "scope":"One frozen separate unlaunched virtual southbound stock route looking down the mapped Kensington west footway. No old native retake, surface edits, grading, crossing, art or app changes.",
+ "physicalSource":{"orderedTrace":"e0ee9472c290d424ae995bfda64f2d73084e971f80cbbd2161ec814ec27a51a1","seatFit":"ec8217540789ac8bee6df3b744515ee0d09b983359101422588e095297cf796d","capModelWorldF64":"4d5058262ebd8307c6d7153581ebdedab07c514eeee33ea4e9dd5a70a785fa51","referenceCoOwners":"22addc3248bf3df637788230948946f542039a9fe63e143ae35c68fc3c1981a9","priorSeparateNorthStockCameraOnly":"c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832","oldNrnRoadOrdinal":3721,"oldSourcePathOSMWay":1285029105,"modelWidthOnly":1.35,"nearGroundLiftModelOnly":0.082},
+ "rootStart":"Derive heading by vector FROM exact northwest existing core endpoint TO exact southeast existing endpoint. Starting from northwest endpoint, move 250 m reverse to the chosen heading and 26 m physically right/west from the observed path. No alternate grid or heading search.",
+ "placeHeightAboveOriginalSpawnFloorM":57,
+ "existingStockModeRaw":"sceneryObserver",
+ "viewport":[1200,760,1,4],
+ "trustedFutureViewCycle":["Chase","Cockpit","Wide Chase","Scenery"],
+ "nominalModelNativeVTransitionTravelM":[5,13,23],
+ "lastVisibleSceneryBeforeTravelM":35,
+ "chronologicalSnapshotWindowsM":[[168,176],[222,230],[515,523]],
+ "modelPaintSchedulesHz":[30,45,60,120],
+ "worldClearanceNoSpecialGrades":{"minPlaneCenterAGLMThroughExit":42,"maxTrackPhysicalKnownTreeEnvelopeM":28,"neutralOnly":true,"landOnly":true,"noRunway":true},
+ "cropGuard":{"screenMargin":12,"allOldHudCeilingY":66,"allOldHudFloorY":648,"conservativeWholeAirframeAndPropBox":[340,0,860,174]},
+ "positiveForecastMinima":{"closedOwnPixelsEachScheduleFirstTwo":420,"minimumConsecutivePhysical2mStationsAcrossBoth":31,"atLeastClearPathForegroundIndependentOfNoSky":true,"projectedVergeGapAtSeparatedMappedEdgesMInWorld":3.0,"perspectiveProjectedVergeMinPxEachClearStation":3.0,"nominalVirtual1_35mCrossWidthPxMinimumAtAnyPositiveCommonStation":2.6},
+ "outsideAllScopeOnExit":true,
+ "method":"Pre-registered all windows before calculation. Exactly actual flight.step/spawn plus World.surface and camera observerView, exact real game projected stock source; representative FPS variation, no unusual input. Two conservative old-source continuous supports remain CPU forecast only and can never give native launch authority."
+}

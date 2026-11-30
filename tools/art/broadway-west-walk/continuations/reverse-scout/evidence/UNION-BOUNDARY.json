@@ -1,0 +1,286 @@
+{
+  "scope": "Nonoccluded projected candidate top only, except conservative screenshot edge bands; no depth, roofs/trees, visible continuity, old road reader, browser or deploy claim. Boundary joins certified mesh facets instead of eroding internal triangulation diagonals.",
+  "capBoundaryEdges": 20,
+  "closedAreaRows": [
+    {
+      "travel": 168.1841349705312,
+      "testWindowM": [
+        168,
+        176
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 1056,
+        "components": 1,
+        "largest": 1056
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1059,
+          "components": 1,
+          "largest": 1059
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1058,
+          "components": 1,
+          "largest": 1058
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1059,
+          "components": 1,
+          "largest": 1059
+        }
+      ]
+    },
+    {
+      "travel": 223.08408838640275,
+      "testWindowM": [
+        222,
+        230
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 3564,
+        "components": 1,
+        "largest": 3564
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 1.4551915228366852e-11,
+          "fullClosedSquares": 3570,
+          "components": 1,
+          "largest": 3570
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 2.1827872842550278e-11,
+          "fullClosedSquares": 3566,
+          "components": 1,
+          "largest": 3566
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3570,
+          "components": 1,
+          "largest": 3570
+        }
+      ]
+    },
+    {
+      "travel": 168.77440864462125,
+      "testWindowM": [
+        168,
+        176
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 1064,
+        "components": 1,
+        "largest": 1064
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1067,
+          "components": 1,
+          "largest": 1067
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1068,
+          "components": 1,
+          "largest": 1068
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1067,
+          "components": 1,
+          "largest": 1067
+        }
+      ]
+    },
+    {
+      "travel": 223.08408838640275,
+      "testWindowM": [
+        222,
+        230
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 3576,
+        "components": 1,
+        "largest": 3576
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3578,
+          "components": 1,
+          "largest": 3578
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 1.4551915228366852e-11,
+          "fullClosedSquares": 3581,
+          "components": 1,
+          "largest": 3581
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3578,
+          "components": 1,
+          "largest": 3578
+        }
+      ]
+    },
+    {
+      "travel": 168.1841349705312,
+      "testWindowM": [
+        168,
+        176
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 1044,
+        "components": 1,
+        "largest": 1044
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1048,
+          "components": 1,
+          "largest": 1048
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1044,
+          "components": 1,
+          "largest": 1044
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1048,
+          "components": 1,
+          "largest": 1048
+        }
+      ]
+    },
+    {
+      "travel": 223.08408838640275,
+      "testWindowM": [
+        222,
+        230
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 3590,
+        "components": 1,
+        "largest": 3590
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3595,
+          "components": 1,
+          "largest": 3595
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 2.1827872842550278e-11,
+          "fullClosedSquares": 3594,
+          "components": 1,
+          "largest": 3594
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3595,
+          "components": 1,
+          "largest": 3595
+        }
+      ]
+    },
+    {
+      "travel": 168.1841349705312,
+      "testWindowM": [
+        168,
+        176
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 1042,
+        "components": 1,
+        "largest": 1042
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1044,
+          "components": 1,
+          "largest": 1044
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1042,
+          "components": 1,
+          "largest": 1042
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 1044,
+          "components": 1,
+          "largest": 1044
+        }
+      ]
+    },
+    {
+      "travel": 222.493718166745,
+      "testWindowM": [
+        222,
+        230
+      ],
+      "allThreeIntersection": {
+        "fullClosedSquares": 3587,
+        "components": 1,
+        "largest": 3587
+      },
+      "profiles": [
+        {
+          "mode": "geometric-double",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3592,
+          "components": 1,
+          "largest": 3592
+        },
+        {
+          "mode": "uncontracted-binary32",
+          "projectedAreaConservationErrPx2": 0.0,
+          "fullClosedSquares": 3588,
+          "components": 1,
+          "largest": 3588
+        },
+        {
+          "mode": "cpu-model-view-then-binary32",
+          "projectedAreaConservationErrPx2": 7.275957614183426e-12,
+          "fullClosedSquares": 3592,
+          "components": 1,
+          "largest": 3592
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4309 @@
+{
+  "scope": "One unrelated reverse southbound virtual trial, CPU only. No browser, observed visibility, surface edit, modeled surface in stock bundle, or authority.",
+  "inputs": {
+    "prelock": "b70d54b81280b346de438a693c90ce431eab2e396fba0837e2b43e09b52132b9",
+    "course": "c8772b261ffc7f32cacf4a6f7261560a77b5304a4f3b2fb97663835f37cb60ee",
+    "airframe": "1ef4e8fcc846e8a32e4c8bd94917536877fbb5560541adfe228d3d1c93431faf",
+    "reusedPhysicsClipFunctions": "ce5843b4ca622e9e2f58c120a77a4af23244098fd8ff83074b281d02b535095d",
+    "oldSiblingOriginalReceipt": "c8edec14ff7d30c046120dfacb969aac05a57dea987394623c69befcab6e6832",
+    "oldOpaqueGeometricExport": "22addc3248bf3df637788230948946f542039a9fe63e143ae35c68fc3c1981a9"
+  },
+  "sourceTests": {
+    "actualRoadF64BitEqualsEarlierExport": true,
+    "N112ActiveGroundPoints": 25088,
+    "nominalWholeMappedPathLengthM": 162.99864213203742,
+    "allKnownCanopyUnique": 8235,
+    "crownOrShadeWithinPrism": 85,
+    "maxKnownNearFlightTrackCrownEnvelopeAboveStemM": 21.758832931518555,
+    "minWorldHorizontalSeparationOldWalkAndRoadM": 3.012813830214271,
+    "profileNames": [
+      "geometric-double",
+      "uncontracted-binary32",
+      "cpu-model-view-then-binary32"
+    ],
+    "oldOpaqueRoleReplays": 34,
+    "oldAirframeNumMeshRows": 118,
+    "opticalLimitation": "Occlusion only against known historical signed originals and forecast current neutral aircraft (including original high-RPM disc). No current draw ordering, old role/alpha, future canopy enrollment, terminal luminosity, actual width, crossings, surveyed toe, or guarantee of continuous native coverage."
+  },
+  "sameStationBinsAllEight": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "runsOfCommonBinsHalfOpen": [
+    [
+      26,
+      32
+    ],
+    [
+      41,
+      81
+    ]
+  ],
+  "commonConsecutiveStationBins": 40,
+  "cases": [
+    {
+      "hz": 30,
+      "window": [
+        168,
+        176
+      ],
+      "modeledTravel": 168.1841349705312,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 801,
+          "clear": 743,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 58,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 802,
+          "clear": 745,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 57,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 801,
+          "clear": 743,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 58,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 741,
+        "largestEight": 238,
+        "box": [
+          467,
+          175,
+          529,
+          379
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          26,
+          32
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 16,
+          "stations": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 238
+        },
+        {
+          "component": 14,
+          "stations": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "area": 175
+        },
+        {
+          "component": 12,
+          "stations": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 69
+        },
+        {
+          "component": 7,
+          "stations": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 68
+        },
+        {
+          "component": 10,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "area": 65
+        },
+        {
+          "component": 5,
+          "stations": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "area": 52
+        },
+        {
+          "component": 4,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 36
+        },
+        {
+          "component": 3,
+          "stations": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "area": 19
+        },
+        {
+          "component": 2,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 7
+        },
+        {
+          "component": 1,
+          "stations": [
+            26
+          ],
+          "area": 2
+        },
+        {
+          "component": 6,
+          "stations": [
+            49
+          ],
+          "area": 2
+        },
+        {
+          "component": 8,
+          "stations": [
+            52,
+            53
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        3.764311069343021,
+        8.7832273942326
+      ],
+      "stationMeasurements": [
+        [
+          26,
+          4.4924,
+          10.4068
+        ],
+        [
+          27,
+          4.5284,
+          10.4888
+        ],
+        [
+          28,
+          4.5634,
+          10.5688
+        ],
+        [
+          29,
+          4.5998,
+          10.6453
+        ],
+        [
+          30,
+          4.6371,
+          10.7259
+        ],
+        [
+          31,
+          4.6752,
+          10.808
+        ],
+        [
+          41,
+          5.0938,
+          11.5732
+        ],
+        [
+          42,
+          5.1398,
+          11.6529
+        ],
+        [
+          43,
+          5.1867,
+          11.734
+        ],
+        [
+          44,
+          5.2344,
+          11.8166
+        ],
+        [
+          45,
+          5.2963,
+          11.9312
+        ],
+        [
+          46,
+          5.3767,
+          12.0918
+        ],
+        [
+          47,
+          5.4307,
+          12.2484
+        ],
+        [
+          48,
+          5.4818,
+          12.3879
+        ],
+        [
+          49,
+          5.534,
+          12.5282
+        ],
+        [
+          50,
+          5.5871,
+          12.6713
+        ],
+        [
+          51,
+          5.6412,
+          12.8171
+        ],
+        [
+          52,
+          5.6964,
+          12.9658
+        ],
+        [
+          53,
+          5.7527,
+          13.1175
+        ],
+        [
+          54,
+          5.8102,
+          13.2723
+        ],
+        [
+          55,
+          5.8687,
+          13.4301
+        ],
+        [
+          56,
+          5.9231,
+          13.5812
+        ],
+        [
+          57,
+          5.9866,
+          13.693
+        ],
+        [
+          58,
+          6.043,
+          13.7975
+        ],
+        [
+          59,
+          6.1072,
+          13.9168
+        ],
+        [
+          60,
+          6.1727,
+          14.0387
+        ],
+        [
+          61,
+          6.2397,
+          14.1656
+        ],
+        [
+          62,
+          6.3081,
+          14.3105
+        ],
+        [
+          63,
+          6.3781,
+          14.4586
+        ],
+        [
+          64,
+          6.4496,
+          14.61
+        ],
+        [
+          65,
+          6.5229,
+          14.7651
+        ],
+        [
+          66,
+          6.5982,
+          14.9243
+        ],
+        [
+          67,
+          6.6749,
+          15.0876
+        ],
+        [
+          68,
+          6.7532,
+          15.2544
+        ],
+        [
+          69,
+          6.8335,
+          15.4253
+        ],
+        [
+          70,
+          6.9156,
+          15.6002
+        ],
+        [
+          71,
+          6.9998,
+          15.7794
+        ],
+        [
+          72,
+          7.086,
+          15.963
+        ],
+        [
+          73,
+          7.1744,
+          16.1512
+        ],
+        [
+          74,
+          7.265,
+          16.3441
+        ],
+        [
+          75,
+          7.3579,
+          16.5607
+        ],
+        [
+          76,
+          7.4532,
+          16.8095
+        ],
+        [
+          77,
+          7.5511,
+          17.0648
+        ],
+        [
+          78,
+          7.6515,
+          17.327
+        ],
+        [
+          79,
+          7.7547,
+          17.5963
+        ],
+        [
+          80,
+          7.8607,
+          17.873
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 30,
+      "window": [
+        222,
+        230
+      ],
+      "modeledTravel": 223.08408838640275,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 2955,
+          "clear": 2654,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 73,
+            "all-shadow": 228,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 2950,
+          "clear": 2650,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 73,
+            "all-shadow": 227,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 2955,
+          "clear": 2654,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 73,
+            "all-shadow": 228,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 2650,
+        "largestEight": 860,
+        "box": [
+          406,
+          236,
+          519,
+          648
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          22,
+          33
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 23,
+          "stations": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 860
+        },
+        {
+          "component": 19,
+          "stations": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "area": 709
+        },
+        {
+          "component": 17,
+          "stations": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 247
+        },
+        {
+          "component": 15,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "area": 224
+        },
+        {
+          "component": 13,
+          "stations": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 218
+        },
+        {
+          "component": 11,
+          "stations": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "area": 164
+        },
+        {
+          "component": 9,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 97
+        },
+        {
+          "component": 7,
+          "stations": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "area": 55
+        },
+        {
+          "component": 2,
+          "stations": [
+            23,
+            24,
+            25
+          ],
+          "area": 25
+        },
+        {
+          "component": 5,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 16
+        },
+        {
+          "component": 4,
+          "stations": [
+            25,
+            26,
+            27
+          ],
+          "area": 12
+        },
+        {
+          "component": 8,
+          "stations": [
+            41
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        4.6144552411998525,
+        10.752082033388689
+      ],
+      "stationMeasurements": [
+        [
+          22,
+          5.5399,
+          12.8669
+        ],
+        [
+          23,
+          5.5942,
+          12.9793
+        ],
+        [
+          24,
+          5.6495,
+          13.0939
+        ],
+        [
+          25,
+          5.7095,
+          13.2162
+        ],
+        [
+          26,
+          5.7725,
+          13.3509
+        ],
+        [
+          27,
+          5.8313,
+          13.4853
+        ],
+        [
+          28,
+          5.8902,
+          13.6195
+        ],
+        [
+          29,
+          5.9513,
+          13.751
+        ],
+        [
+          30,
+          6.0136,
+          13.8876
+        ],
+        [
+          31,
+          6.0774,
+          14.0273
+        ],
+        [
+          32,
+          6.1425,
+          14.1701
+        ],
+        [
+          41,
+          6.7982,
+          15.4369
+        ],
+        [
+          42,
+          6.8798,
+          15.5908
+        ],
+        [
+          43,
+          6.9634,
+          15.7485
+        ],
+        [
+          44,
+          7.0491,
+          15.91
+        ],
+        [
+          45,
+          7.1484,
+          16.1021
+        ],
+        [
+          46,
+          7.2709,
+          16.3517
+        ],
+        [
+          47,
+          7.3659,
+          16.6101
+        ],
+        [
+          48,
+          7.4598,
+          16.8528
+        ],
+        [
+          49,
+          7.5562,
+          17.0994
+        ],
+        [
+          50,
+          7.6551,
+          17.3525
+        ],
+        [
+          51,
+          7.7566,
+          17.6124
+        ],
+        [
+          52,
+          7.8608,
+          17.8794
+        ],
+        [
+          53,
+          7.9679,
+          18.1536
+        ],
+        [
+          54,
+          8.078,
+          18.4355
+        ],
+        [
+          55,
+          8.1911,
+          18.7253
+        ],
+        [
+          56,
+          8.3026,
+          19.0143
+        ],
+        [
+          57,
+          8.4308,
+          19.2614
+        ],
+        [
+          58,
+          8.5497,
+          19.4989
+        ],
+        [
+          59,
+          8.6779,
+          19.7547
+        ],
+        [
+          60,
+          8.81,
+          20.0182
+        ],
+        [
+          61,
+          8.9462,
+          20.2931
+        ],
+        [
+          62,
+          9.0867,
+          20.5971
+        ],
+        [
+          63,
+          9.2317,
+          20.9108
+        ],
+        [
+          64,
+          9.3813,
+          21.2347
+        ],
+        [
+          65,
+          9.536,
+          21.5694
+        ],
+        [
+          66,
+          9.6963,
+          21.9161
+        ],
+        [
+          67,
+          9.8616,
+          22.2751
+        ],
+        [
+          68,
+          10.0326,
+          22.6464
+        ],
+        [
+          69,
+          10.2095,
+          23.0307
+        ],
+        [
+          70,
+          10.3928,
+          23.4288
+        ],
+        [
+          71,
+          10.5829,
+          23.8415
+        ],
+        [
+          72,
+          10.78,
+          24.2695
+        ],
+        [
+          73,
+          10.9845,
+          24.7137
+        ],
+        [
+          74,
+          11.197,
+          25.1751
+        ],
+        [
+          75,
+          11.4179,
+          25.6823
+        ],
+        [
+          76,
+          11.6477,
+          26.2492
+        ],
+        [
+          77,
+          11.8869,
+          26.8396
+        ],
+        [
+          78,
+          12.1361,
+          27.455
+        ],
+        [
+          79,
+          12.396,
+          28.0969
+        ],
+        [
+          80,
+          12.6673,
+          28.7671
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 30,
+      "window": [
+        515,
+        523
+      ],
+      "modeledTravel": 515.4329799377633,
+      "geometricallyVisibleFacesByProfile": [
+        0,
+        0,
+        0
+      ],
+      "zeroAll": true
+    },
+    {
+      "hz": 45,
+      "window": [
+        168,
+        176
+      ],
+      "modeledTravel": 168.77440864462125,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 809,
+          "clear": 752,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 57,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 807,
+          "clear": 751,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 809,
+          "clear": 752,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 57,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 745,
+        "largestEight": 242,
+        "box": [
+          467,
+          175,
+          528,
+          380
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          25,
+          32
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 14,
+          "stations": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 242
+        },
+        {
+          "component": 12,
+          "stations": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "area": 171
+        },
+        {
+          "component": 10,
+          "stations": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 71
+        },
+        {
+          "component": 7,
+          "stations": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 70
+        },
+        {
+          "component": 9,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "area": 64
+        },
+        {
+          "component": 5,
+          "stations": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "area": 53
+        },
+        {
+          "component": 4,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 38
+        },
+        {
+          "component": 3,
+          "stations": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "area": 18
+        },
+        {
+          "component": 1,
+          "stations": [
+            25,
+            26
+          ],
+          "area": 5
+        },
+        {
+          "component": 2,
+          "stations": [
+            27,
+            28
+          ],
+          "area": 5
+        },
+        {
+          "component": 15,
+          "stations": [
+            77
+          ],
+          "area": 2
+        },
+        {
+          "component": 16,
+          "stations": [
+            77
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        3.768185470434513,
+        8.79219734550124
+      ],
+      "stationMeasurements": [
+        [
+          25,
+          4.4572,
+          10.3346
+        ],
+        [
+          26,
+          4.498,
+          10.4198
+        ],
+        [
+          27,
+          4.5341,
+          10.502
+        ],
+        [
+          28,
+          4.5692,
+          10.5821
+        ],
+        [
+          29,
+          4.6057,
+          10.6589
+        ],
+        [
+          30,
+          4.6431,
+          10.7397
+        ],
+        [
+          31,
+          4.6813,
+          10.822
+        ],
+        [
+          41,
+          5.1011,
+          11.5897
+        ],
+        [
+          42,
+          5.1472,
+          11.6696
+        ],
+        [
+          43,
+          5.1942,
+          11.751
+        ],
+        [
+          44,
+          5.242,
+          11.8339
+        ],
+        [
+          45,
+          5.3041,
+          11.9488
+        ],
+        [
+          46,
+          5.3846,
+          12.1097
+        ],
+        [
+          47,
+          5.4388,
+          12.2666
+        ],
+        [
+          48,
+          5.4901,
+          12.4065
+        ],
+        [
+          49,
+          5.5424,
+          12.5472
+        ],
+        [
+          50,
+          5.5956,
+          12.6907
+        ],
+        [
+          51,
+          5.65,
+          12.8369
+        ],
+        [
+          52,
+          5.7054,
+          12.9861
+        ],
+        [
+          53,
+          5.7618,
+          13.1382
+        ],
+        [
+          54,
+          5.8194,
+          13.2934
+        ],
+        [
+          55,
+          5.8782,
+          13.4517
+        ],
+        [
+          56,
+          5.9328,
+          13.6032
+        ],
+        [
+          57,
+          5.9965,
+          13.7156
+        ],
+        [
+          58,
+          6.0531,
+          13.8205
+        ],
+        [
+          59,
+          6.1175,
+          13.9403
+        ],
+        [
+          60,
+          6.1833,
+          14.0626
+        ],
+        [
+          61,
+          6.2505,
+          14.1901
+        ],
+        [
+          62,
+          6.3192,
+          14.3355
+        ],
+        [
+          63,
+          6.3894,
+          14.4841
+        ],
+        [
+          64,
+          6.4612,
+          14.636
+        ],
+        [
+          65,
+          6.5347,
+          14.7917
+        ],
+        [
+          66,
+          6.6103,
+          14.9516
+        ],
+        [
+          67,
+          6.6872,
+          15.1154
+        ],
+        [
+          68,
+          6.7659,
+          15.283
+        ],
+        [
+          69,
+          6.8464,
+          15.4545
+        ],
+        [
+          70,
+          6.9289,
+          15.6301
+        ],
+        [
+          71,
+          7.0134,
+          15.81
+        ],
+        [
+          72,
+          7.0999,
+          15.9943
+        ],
+        [
+          73,
+          7.1887,
+          16.1833
+        ],
+        [
+          74,
+          7.2796,
+          16.377
+        ],
+        [
+          75,
+          7.3729,
+          16.5945
+        ],
+        [
+          76,
+          7.4687,
+          16.8442
+        ],
+        [
+          77,
+          7.5669,
+          17.1005
+        ],
+        [
+          78,
+          7.6678,
+          17.3637
+        ],
+        [
+          79,
+          7.7714,
+          17.6341
+        ],
+        [
+          80,
+          7.8778,
+          17.9119
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 45,
+      "window": [
+        222,
+        230
+      ],
+      "modeledTravel": 223.08408838640275,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 2961,
+          "clear": 2661,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 74,
+            "all-shadow": 226,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 2964,
+          "clear": 2665,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 74,
+            "all-shadow": 225,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 2961,
+          "clear": 2661,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 74,
+            "all-shadow": 226,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 2653,
+        "largestEight": 885,
+        "box": [
+          406,
+          236,
+          519,
+          648
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          22,
+          33
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 21,
+          "stations": [
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 885
+        },
+        {
+          "component": 18,
+          "stations": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "area": 696
+        },
+        {
+          "component": 15,
+          "stations": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 245
+        },
+        {
+          "component": 13,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "area": 222
+        },
+        {
+          "component": 9,
+          "stations": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 216
+        },
+        {
+          "component": 7,
+          "stations": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ],
+          "area": 161
+        },
+        {
+          "component": 6,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 97
+        },
+        {
+          "component": 4,
+          "stations": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "area": 52
+        },
+        {
+          "component": 1,
+          "stations": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "area": 29
+        },
+        {
+          "component": 3,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 18
+        },
+        {
+          "component": 2,
+          "stations": [
+            25,
+            26,
+            27
+          ],
+          "area": 11
+        },
+        {
+          "component": 22,
+          "stations": [
+            78
+          ],
+          "area": 3
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        4.609127581502736,
+        10.73974072778559
+      ],
+      "stationMeasurements": [
+        [
+          22,
+          5.5322,
+          12.8492
+        ],
+        [
+          23,
+          5.5863,
+          12.9612
+        ],
+        [
+          24,
+          5.6415,
+          13.0754
+        ],
+        [
+          25,
+          5.7014,
+          13.1975
+        ],
+        [
+          26,
+          5.7641,
+          13.3318
+        ],
+        [
+          27,
+          5.8229,
+          13.4658
+        ],
+        [
+          28,
+          5.8815,
+          13.5996
+        ],
+        [
+          29,
+          5.9425,
+          13.7307
+        ],
+        [
+          30,
+          6.0046,
+          13.8669
+        ],
+        [
+          31,
+          6.0682,
+          14.0062
+        ],
+        [
+          32,
+          6.1331,
+          14.1486
+        ],
+        [
+          41,
+          6.7868,
+          15.411
+        ],
+        [
+          42,
+          6.8682,
+          15.5644
+        ],
+        [
+          43,
+          6.9515,
+          15.7215
+        ],
+        [
+          44,
+          7.0368,
+          15.8824
+        ],
+        [
+          45,
+          7.1359,
+          16.0738
+        ],
+        [
+          46,
+          7.258,
+          16.3228
+        ],
+        [
+          47,
+          7.3527,
+          16.5804
+        ],
+        [
+          48,
+          7.4463,
+          16.8223
+        ],
+        [
+          49,
+          7.5423,
+          17.0681
+        ],
+        [
+          50,
+          7.6409,
+          17.3204
+        ],
+        [
+          51,
+          7.742,
+          17.5794
+        ],
+        [
+          52,
+          7.8459,
+          17.8454
+        ],
+        [
+          53,
+          7.9525,
+          18.1187
+        ],
+        [
+          54,
+          8.0622,
+          18.3995
+        ],
+        [
+          55,
+          8.1749,
+          18.6883
+        ],
+        [
+          56,
+          8.2859,
+          18.9762
+        ],
+        [
+          57,
+          8.4136,
+          19.2222
+        ],
+        [
+          58,
+          8.532,
+          19.4587
+        ],
+        [
+          59,
+          8.6597,
+          19.7133
+        ],
+        [
+          60,
+          8.7913,
+          19.9757
+        ],
+        [
+          61,
+          8.9269,
+          20.2493
+        ],
+        [
+          62,
+          9.0668,
+          20.552
+        ],
+        [
+          63,
+          9.2111,
+          20.8643
+        ],
+        [
+          64,
+          9.3601,
+          21.1867
+        ],
+        [
+          65,
+          9.5141,
+          21.5199
+        ],
+        [
+          66,
+          9.6737,
+          21.865
+        ],
+        [
+          67,
+          9.8382,
+          22.2223
+        ],
+        [
+          68,
+          10.0084,
+          22.5918
+        ],
+        [
+          69,
+          10.1845,
+          22.9743
+        ],
+        [
+          70,
+          10.3669,
+          23.3704
+        ],
+        [
+          71,
+          10.556,
+          23.781
+        ],
+        [
+          72,
+          10.7521,
+          24.2068
+        ],
+        [
+          73,
+          10.9556,
+          24.6487
+        ],
+        [
+          74,
+          11.167,
+          25.1076
+        ],
+        [
+          75,
+          11.3867,
+          25.6122
+        ],
+        [
+          76,
+          11.6152,
+          26.1762
+        ],
+        [
+          77,
+          11.8531,
+          26.7635
+        ],
+        [
+          78,
+          12.101,
+          27.3756
+        ],
+        [
+          79,
+          12.3594,
+          28.0139
+        ],
+        [
+          80,
+          12.6291,
+          28.6804
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 45,
+      "window": [
+        515,
+        523
+      ],
+      "modeledTravel": 516.0237925684123,
+      "geometricallyVisibleFacesByProfile": [
+        0,
+        0,
+        0
+      ],
+      "zeroAll": true
+    },
+    {
+      "hz": 60,
+      "window": [
+        168,
+        176
+      ],
+      "modeledTravel": 168.1841349705312,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 795,
+          "clear": 739,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 791,
+          "clear": 735,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 795,
+          "clear": 739,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 735,
+        "largestEight": 234,
+        "box": [
+          468,
+          175,
+          529,
+          377
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          26,
+          32
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 16,
+          "stations": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 234
+        },
+        {
+          "component": 13,
+          "stations": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "area": 174
+        },
+        {
+          "component": 12,
+          "stations": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 69
+        },
+        {
+          "component": 7,
+          "stations": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 66
+        },
+        {
+          "component": 10,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "area": 65
+        },
+        {
+          "component": 5,
+          "stations": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "area": 53
+        },
+        {
+          "component": 4,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 37
+        },
+        {
+          "component": 3,
+          "stations": [
+            29,
+            30,
+            31
+          ],
+          "area": 18
+        },
+        {
+          "component": 2,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 7
+        },
+        {
+          "component": 1,
+          "stations": [
+            26
+          ],
+          "area": 2
+        },
+        {
+          "component": 6,
+          "stations": [
+            49
+          ],
+          "area": 2
+        },
+        {
+          "component": 15,
+          "stations": [
+            69,
+            70
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        3.7570304004481434,
+        8.766359648601988
+      ],
+      "stationMeasurements": [
+        [
+          26,
+          4.482,
+          10.3829
+        ],
+        [
+          27,
+          4.5178,
+          10.4646
+        ],
+        [
+          28,
+          4.5527,
+          10.5442
+        ],
+        [
+          29,
+          4.5889,
+          10.6204
+        ],
+        [
+          30,
+          4.6261,
+          10.7005
+        ],
+        [
+          31,
+          4.664,
+          10.7823
+        ],
+        [
+          41,
+          5.0806,
+          11.5432
+        ],
+        [
+          42,
+          5.1264,
+          11.6224
+        ],
+        [
+          43,
+          5.173,
+          11.703
+        ],
+        [
+          44,
+          5.2204,
+          11.7851
+        ],
+        [
+          45,
+          5.2821,
+          11.8993
+        ],
+        [
+          46,
+          5.3623,
+          12.0593
+        ],
+        [
+          47,
+          5.416,
+          12.2152
+        ],
+        [
+          48,
+          5.4669,
+          12.3541
+        ],
+        [
+          49,
+          5.5187,
+          12.4937
+        ],
+        [
+          50,
+          5.5715,
+          12.6361
+        ],
+        [
+          51,
+          5.6254,
+          12.7812
+        ],
+        [
+          52,
+          5.6803,
+          12.9292
+        ],
+        [
+          53,
+          5.7363,
+          13.0802
+        ],
+        [
+          54,
+          5.7934,
+          13.2341
+        ],
+        [
+          55,
+          5.8517,
+          13.3912
+        ],
+        [
+          56,
+          5.9057,
+          13.5413
+        ],
+        [
+          57,
+          5.9688,
+          13.6524
+        ],
+        [
+          58,
+          6.0248,
+          13.7561
+        ],
+        [
+          59,
+          6.0886,
+          13.8746
+        ],
+        [
+          60,
+          6.1537,
+          13.9957
+        ],
+        [
+          61,
+          6.2203,
+          14.1218
+        ],
+        [
+          62,
+          6.2883,
+          14.2657
+        ],
+        [
+          63,
+          6.3579,
+          14.4129
+        ],
+        [
+          64,
+          6.429,
+          14.5633
+        ],
+        [
+          65,
+          6.5018,
+          14.7174
+        ],
+        [
+          66,
+          6.5766,
+          14.8756
+        ],
+        [
+          67,
+          6.6528,
+          15.0377
+        ],
+        [
+          68,
+          6.7306,
+          15.2035
+        ],
+        [
+          69,
+          6.8103,
+          15.3732
+        ],
+        [
+          70,
+          6.8919,
+          15.5469
+        ],
+        [
+          71,
+          6.9755,
+          15.7249
+        ],
+        [
+          72,
+          7.0612,
+          15.9072
+        ],
+        [
+          73,
+          7.149,
+          16.094
+        ],
+        [
+          74,
+          7.2389,
+          16.2855
+        ],
+        [
+          75,
+          7.3312,
+          16.5007
+        ],
+        [
+          76,
+          7.4259,
+          16.7478
+        ],
+        [
+          77,
+          7.523,
+          17.0015
+        ],
+        [
+          78,
+          7.6227,
+          17.2619
+        ],
+        [
+          79,
+          7.7251,
+          17.5294
+        ],
+        [
+          80,
+          7.8303,
+          17.8042
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 60,
+      "window": [
+        222,
+        230
+      ],
+      "modeledTravel": 223.08408838640275,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 2987,
+          "clear": 2682,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 80,
+            "all-shadow": 225,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 2984,
+          "clear": 2681,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 80,
+            "all-shadow": 223,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 2987,
+          "clear": 2682,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 80,
+            "all-shadow": 225,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 2675,
+        "largestEight": 910,
+        "box": [
+          405,
+          235,
+          519,
+          648
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          22,
+          33
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 22,
+          "stations": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 910
+        },
+        {
+          "component": 18,
+          "stations": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "area": 696
+        },
+        {
+          "component": 15,
+          "stations": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 247
+        },
+        {
+          "component": 13,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "area": 220
+        },
+        {
+          "component": 10,
+          "stations": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 212
+        },
+        {
+          "component": 8,
+          "stations": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ],
+          "area": 160
+        },
+        {
+          "component": 6,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 99
+        },
+        {
+          "component": 5,
+          "stations": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "area": 53
+        },
+        {
+          "component": 2,
+          "stations": [
+            23,
+            24,
+            25
+          ],
+          "area": 28
+        },
+        {
+          "component": 4,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 15
+        },
+        {
+          "component": 3,
+          "stations": [
+            25,
+            26,
+            27
+          ],
+          "area": 12
+        },
+        {
+          "component": 9,
+          "stations": [
+            48
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        4.603764741104678,
+        10.727318599957032
+      ],
+      "stationMeasurements": [
+        [
+          22,
+          5.5245,
+          12.8313
+        ],
+        [
+          23,
+          5.5784,
+          12.943
+        ],
+        [
+          24,
+          5.6334,
+          13.0569
+        ],
+        [
+          25,
+          5.6931,
+          13.1786
+        ],
+        [
+          26,
+          5.7558,
+          13.3126
+        ],
+        [
+          27,
+          5.8143,
+          13.4462
+        ],
+        [
+          28,
+          5.8728,
+          13.5796
+        ],
+        [
+          29,
+          5.9336,
+          13.7103
+        ],
+        [
+          30,
+          5.9955,
+          13.8461
+        ],
+        [
+          31,
+          6.0589,
+          13.985
+        ],
+        [
+          32,
+          6.1237,
+          14.1268
+        ],
+        [
+          41,
+          6.7753,
+          15.3849
+        ],
+        [
+          42,
+          6.8564,
+          15.5377
+        ],
+        [
+          43,
+          6.9394,
+          15.6942
+        ],
+        [
+          44,
+          7.0245,
+          15.8545
+        ],
+        [
+          45,
+          7.1232,
+          16.0453
+        ],
+        [
+          46,
+          7.245,
+          16.2936
+        ],
+        [
+          47,
+          7.3394,
+          16.5504
+        ],
+        [
+          48,
+          7.4327,
+          16.7915
+        ],
+        [
+          49,
+          7.5283,
+          17.0365
+        ],
+        [
+          50,
+          7.6265,
+          17.2879
+        ],
+        [
+          51,
+          7.7273,
+          17.546
+        ],
+        [
+          52,
+          7.8308,
+          17.8111
+        ],
+        [
+          53,
+          7.937,
+          18.0834
+        ],
+        [
+          54,
+          8.0462,
+          18.3633
+        ],
+        [
+          55,
+          8.1585,
+          18.651
+        ],
+        [
+          56,
+          8.269,
+          18.9378
+        ],
+        [
+          57,
+          8.3963,
+          19.1827
+        ],
+        [
+          58,
+          8.5141,
+          19.4181
+        ],
+        [
+          59,
+          8.6413,
+          19.6716
+        ],
+        [
+          60,
+          8.7723,
+          19.9327
+        ],
+        [
+          61,
+          8.9074,
+          20.2051
+        ],
+        [
+          62,
+          9.0466,
+          20.5065
+        ],
+        [
+          63,
+          9.1904,
+          20.8174
+        ],
+        [
+          64,
+          9.3387,
+          21.1383
+        ],
+        [
+          65,
+          9.492,
+          21.47
+        ],
+        [
+          66,
+          9.6508,
+          21.8134
+        ],
+        [
+          67,
+          9.8146,
+          22.169
+        ],
+        [
+          68,
+          9.9839,
+          22.5367
+        ],
+        [
+          69,
+          10.1592,
+          22.9173
+        ],
+        [
+          70,
+          10.3407,
+          23.3115
+        ],
+        [
+          71,
+          10.5288,
+          23.7199
+        ],
+        [
+          72,
+          10.724,
+          24.1435
+        ],
+        [
+          73,
+          10.9264,
+          24.5831
+        ],
+        [
+          74,
+          11.1367,
+          25.0396
+        ],
+        [
+          75,
+          11.3552,
+          25.5414
+        ],
+        [
+          76,
+          11.5825,
+          26.1025
+        ],
+        [
+          77,
+          11.819,
+          26.6867
+        ],
+        [
+          78,
+          12.0654,
+          27.2953
+        ],
+        [
+          79,
+          12.3224,
+          27.9302
+        ],
+        [
+          80,
+          12.5904,
+          28.5928
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 60,
+      "window": [
+        515,
+        523
+      ],
+      "modeledTravel": 515.4329799377633,
+      "geometricallyVisibleFacesByProfile": [
+        0,
+        0,
+        0
+      ],
+      "zeroAll": true
+    },
+    {
+      "hz": 120,
+      "window": [
+        168,
+        176
+      ],
+      "modeledTravel": 168.1841349705312,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 792,
+          "clear": 736,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 791,
+          "clear": 735,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 792,
+          "clear": 736,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 0,
+            "all-shadow": 56,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 735,
+        "largestEight": 233,
+        "box": [
+          468,
+          174,
+          529,
+          376
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          25,
+          32
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 15,
+          "stations": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 233
+        },
+        {
+          "component": 12,
+          "stations": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "area": 170
+        },
+        {
+          "component": 6,
+          "stations": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 71
+        },
+        {
+          "component": 10,
+          "stations": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 69
+        },
+        {
+          "component": 8,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "area": 62
+        },
+        {
+          "component": 5,
+          "stations": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ],
+          "area": 54
+        },
+        {
+          "component": 4,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 37
+        },
+        {
+          "component": 3,
+          "stations": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "area": 20
+        },
+        {
+          "component": 1,
+          "stations": [
+            25,
+            26
+          ],
+          "area": 5
+        },
+        {
+          "component": 2,
+          "stations": [
+            27
+          ],
+          "area": 4
+        },
+        {
+          "component": 11,
+          "stations": [
+            63
+          ],
+          "area": 2
+        },
+        {
+          "component": 14,
+          "stations": [
+            69,
+            70
+          ],
+          "area": 2
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        3.753347223144731,
+        8.757827965889723
+      ],
+      "stationMeasurements": [
+        [
+          25,
+          4.4362,
+          10.2864
+        ],
+        [
+          26,
+          4.4768,
+          10.3708
+        ],
+        [
+          27,
+          4.5125,
+          10.4523
+        ],
+        [
+          28,
+          4.5473,
+          10.5317
+        ],
+        [
+          29,
+          4.5834,
+          10.6077
+        ],
+        [
+          30,
+          4.6205,
+          10.6876
+        ],
+        [
+          31,
+          4.6583,
+          10.7692
+        ],
+        [
+          41,
+          5.0738,
+          11.528
+        ],
+        [
+          42,
+          5.1195,
+          11.6069
+        ],
+        [
+          43,
+          5.166,
+          11.6873
+        ],
+        [
+          44,
+          5.2133,
+          11.7691
+        ],
+        [
+          45,
+          5.2749,
+          11.883
+        ],
+        [
+          46,
+          5.3549,
+          12.0428
+        ],
+        [
+          47,
+          5.4085,
+          12.1983
+        ],
+        [
+          48,
+          5.4592,
+          12.3368
+        ],
+        [
+          49,
+          5.5109,
+          12.4762
+        ],
+        [
+          50,
+          5.5636,
+          12.6182
+        ],
+        [
+          51,
+          5.6173,
+          12.7629
+        ],
+        [
+          52,
+          5.6721,
+          12.9106
+        ],
+        [
+          53,
+          5.7279,
+          13.0611
+        ],
+        [
+          54,
+          5.7849,
+          13.2146
+        ],
+        [
+          55,
+          5.8429,
+          13.3713
+        ],
+        [
+          56,
+          5.8968,
+          13.521
+        ],
+        [
+          57,
+          5.9597,
+          13.6317
+        ],
+        [
+          58,
+          6.0155,
+          13.7349
+        ],
+        [
+          59,
+          6.0791,
+          13.8531
+        ],
+        [
+          60,
+          6.144,
+          13.9737
+        ],
+        [
+          61,
+          6.2104,
+          14.0994
+        ],
+        [
+          62,
+          6.2782,
+          14.2429
+        ],
+        [
+          63,
+          6.3475,
+          14.3895
+        ],
+        [
+          64,
+          6.4184,
+          14.5394
+        ],
+        [
+          65,
+          6.491,
+          14.693
+        ],
+        [
+          66,
+          6.5656,
+          14.8507
+        ],
+        [
+          67,
+          6.6415,
+          15.0123
+        ],
+        [
+          68,
+          6.7191,
+          15.1775
+        ],
+        [
+          69,
+          6.7985,
+          15.3466
+        ],
+        [
+          70,
+          6.8799,
+          15.5197
+        ],
+        [
+          71,
+          6.9632,
+          15.697
+        ],
+        [
+          72,
+          7.0485,
+          15.8787
+        ],
+        [
+          73,
+          7.136,
+          16.0648
+        ],
+        [
+          74,
+          7.2256,
+          16.2556
+        ],
+        [
+          75,
+          7.3176,
+          16.47
+        ],
+        [
+          76,
+          7.4119,
+          16.7163
+        ],
+        [
+          77,
+          7.5086,
+          16.9691
+        ],
+        [
+          78,
+          7.608,
+          17.2286
+        ],
+        [
+          79,
+          7.71,
+          17.4951
+        ],
+        [
+          80,
+          7.8147,
+          17.7689
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 120,
+      "window": [
+        222,
+        230
+      ],
+      "modeledTravel": 222.493718166745,
+      "profiles": [
+        {
+          "style": "geometric-double",
+          "bareWithinCrop": 2982,
+          "clear": 2684,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 77,
+            "all-shadow": 221,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "uncontracted-binary32",
+          "bareWithinCrop": 2978,
+          "clear": 2680,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 77,
+            "all-shadow": 221,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        },
+        {
+          "style": "cpu-model-view-then-binary32",
+          "bareWithinCrop": 2982,
+          "clear": 2684,
+          "exclusiveLossAveragingNone": {
+            "ground": 0,
+            "aeb": 0,
+            "road": 0,
+            "whole-crown": 77,
+            "all-shadow": 221,
+            "airframe-opaque": 0,
+            "airframe-transparent": 0
+          }
+        }
+      ],
+      "wholeThreeIntersect": {
+        "area": 2674,
+        "largestEight": 943,
+        "box": [
+          405,
+          234,
+          519,
+          648
+        ]
+      },
+      "qualifiedPhysical2mStationBins": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "runs": [
+        [
+          22,
+          33
+        ],
+        [
+          41,
+          81
+        ]
+      ],
+      "largestConnectedComponents": [
+        {
+          "component": 22,
+          "stations": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "area": 943
+        },
+        {
+          "component": 18,
+          "stations": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "area": 679
+        },
+        {
+          "component": 15,
+          "stations": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "area": 242
+        },
+        {
+          "component": 13,
+          "stations": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "area": 214
+        },
+        {
+          "component": 11,
+          "stations": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "area": 212
+        },
+        {
+          "component": 9,
+          "stations": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "area": 159
+        },
+        {
+          "component": 7,
+          "stations": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "area": 96
+        },
+        {
+          "component": 5,
+          "stations": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "area": 51
+        },
+        {
+          "component": 2,
+          "stations": [
+            23,
+            24,
+            25
+          ],
+          "area": 26
+        },
+        {
+          "component": 4,
+          "stations": [
+            26,
+            27,
+            28
+          ],
+          "area": 16
+        },
+        {
+          "component": 3,
+          "stations": [
+            25,
+            26,
+            27
+          ],
+          "area": 12
+        },
+        {
+          "component": 21,
+          "stations": [
+            68,
+            69
+          ],
+          "area": 3
+        }
+      ],
+      "worstAcrossAllStationMids": [
+        4.589896192640558,
+        10.695201817613064
+      ],
+      "stationMeasurements": [
+        [
+          22,
+          5.5043,
+          12.7847
+        ],
+        [
+          23,
+          5.5578,
+          12.8955
+        ],
+        [
+          24,
+          5.6124,
+          13.0085
+        ],
+        [
+          25,
+          5.6717,
+          13.1293
+        ],
+        [
+          26,
+          5.7339,
+          13.2623
+        ],
+        [
+          27,
+          5.792,
+          13.395
+        ],
+        [
+          28,
+          5.8501,
+          13.5273
+        ],
+        [
+          29,
+          5.9104,
+          13.657
+        ],
+        [
+          30,
+          5.9718,
+          13.7917
+        ],
+        [
+          31,
+          6.0347,
+          13.9295
+        ],
+        [
+          32,
+          6.099,
+          14.0702
+        ],
+        [
+          41,
+          6.7451,
+          15.3165
+        ],
+        [
+          42,
+          6.8255,
+          15.4678
+        ],
+        [
+          43,
+          6.9078,
+          15.6228
+        ],
+        [
+          44,
+          6.9921,
+          15.7815
+        ],
+        [
+          45,
+          7.09,
+          15.9707
+        ],
+        [
+          46,
+          7.211,
+          16.2171
+        ],
+        [
+          47,
+          7.3045,
+          16.4718
+        ],
+        [
+          48,
+          7.3969,
+          16.7108
+        ],
+        [
+          49,
+          7.4917,
+          16.9536
+        ],
+        [
+          50,
+          7.5889,
+          17.2027
+        ],
+        [
+          51,
+          7.6887,
+          17.4585
+        ],
+        [
+          52,
+          7.7911,
+          17.7211
+        ],
+        [
+          53,
+          7.8963,
+          17.9908
+        ],
+        [
+          54,
+          8.0044,
+          18.268
+        ],
+        [
+          55,
+          8.1155,
+          18.5529
+        ],
+        [
+          56,
+          8.2248,
+          18.8367
+        ],
+        [
+          57,
+          8.3506,
+          19.0787
+        ],
+        [
+          58,
+          8.4672,
+          19.3112
+        ],
+        [
+          59,
+          8.5929,
+          19.5617
+        ],
+        [
+          60,
+          8.7225,
+          19.8197
+        ],
+        [
+          61,
+          8.856,
+          20.0888
+        ],
+        [
+          62,
+          8.9937,
+          20.3866
+        ],
+        [
+          63,
+          9.1357,
+          20.6938
+        ],
+        [
+          64,
+          9.2823,
+          21.0108
+        ],
+        [
+          65,
+          9.4337,
+          21.3384
+        ],
+        [
+          66,
+          9.5906,
+          21.6775
+        ],
+        [
+          67,
+          9.7523,
+          22.0286
+        ],
+        [
+          68,
+          9.9195,
+          22.3916
+        ],
+        [
+          69,
+          10.0925,
+          22.7672
+        ],
+        [
+          70,
+          10.2717,
+          23.156
+        ],
+        [
+          71,
+          10.4573,
+          23.559
+        ],
+        [
+          72,
+          10.6497,
+          23.9767
+        ],
+        [
+          73,
+          10.8494,
+          24.4101
+        ],
+        [
+          74,
+          11.0567,
+          24.86
+        ],
+        [
+          75,
+          11.2721,
+          25.3547
+        ],
+        [
+          76,
+          11.496,
+          25.908
+        ],
+        [
+          77,
+          11.729,
+          26.4838
+        ],
+        [
+          78,
+          11.9717,
+          27.0836
+        ],
+        [
+          79,
+          12.2246,
+          27.709
+        ],
+        [
+          80,
+          12.4884,
+          28.3616
+        ]
+      ],
+      "ownAreaFloor": true
+    },
+    {
+      "hz": 120,
+      "window": [
+        515,
+        523
+      ],
+      "modeledTravel": 515.4329799377633,
+      "geometricallyVisibleFacesByProfile": [
+        0,
+        0,
+        0
+      ],
+      "zeroAll": true
+    }
+  ],
+  "forecastPassOnly": true
+}
