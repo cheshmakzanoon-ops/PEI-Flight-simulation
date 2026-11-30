@@ -1,0 +1,168 @@
+{
+  "receipt": "09f49d57c79303f953e98d63a57dbee329a6159218fdb1d1ca39db4172eac40f",
+  "source": "25dbea9c90d340c5c1fb6a0241ec070d6b2cb8bb290b8230d4bd90339388ee4e",
+  "build": "f505fb1bdd3c3a575db61febbb549746e0c6c0ed29addf976baa5fe06cef79e0",
+  "dispatch": {
+    "mode": "dispatch",
+    "site": "spinnakers-low",
+    "camera": "Chase",
+    "buildingTiles": {
+      "wanted": 29,
+      "ready": 29,
+      "loading": 0,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "transport": {
+    "world/buildings/index.json": {
+      "status": 200,
+      "sha256": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+      "copies": 2
+    },
+    "art/canopy.webp": {
+      "status": 200,
+      "sha256": "bd199a74d29527714e0b214cb66cc95a544992380abc9df1645300ba2680403a",
+      "copies": 1
+    },
+    "art/summerside-station-C-v1.bin.gz": {
+      "status": 200,
+      "sha256": "c27cc8938301db66e5b59bd8d45271f7c92e7a7a1beef24d54f03bade5612c6e",
+      "copies": 1,
+      "decodedBytes": 1521780,
+      "decodedSHA256": "34ee6d8ab408ee31d563751c1c0479a05395a6635a3ede778f9f79a72208fc16"
+    },
+    "world/spinnakers/v0/measured-deck.gz": {
+      "status": 200,
+      "sha256": "8be344743bfa4ae2c7f83bac8c44db9376928132ee896f9d39ad8503524f5cff",
+      "copies": 1,
+      "decodedBytes": 56204,
+      "decodedSHA256": "3ed6c903345bd1c79d3d6dbed6bf50c3e0d38d031579006015d141c0f65c7dee"
+    },
+    "q032001": {
+      "status": 206,
+      "sha256": "b88c120e29513f42f5ad6e272981c21627b38634de29e5f9b3939a57a06fbe67",
+      "range": "bytes 710787-730949/3844984",
+      "copies": 1
+    }
+  },
+  "captures": {
+    "720": {
+      "flight": {
+        "distance": 722.7428406589822,
+        "priorDistance": 717.6922611915961,
+        "time": 14.322222222222175,
+        "priorTime": 14.222222222222175,
+        "agl": 85.41493348851748,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "phases": {
+        "original": {
+          "PNG": "f20509046ef13d55b7e7716de9d3f41e9519654d9ffb6b2ce18cd378d75b3d49",
+          "RGBA": "3933699f2091b200ccd77ebed2b8dea6ef17c102d7578955a08a3d0094387401",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "neutral": {
+          "PNG": "f20509046ef13d55b7e7716de9d3f41e9519654d9ffb6b2ce18cd378d75b3d49",
+          "RGBA": "3933699f2091b200ccd77ebed2b8dea6ef17c102d7578955a08a3d0094387401",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleA": {
+          "PNG": "c5cce1ab7c1e890a1b5c053e0dfb83c76c4d1d3f609be88f21d8afcd9cfab9b2",
+          "RGBA": "d731460881cab7cf77dd6b106128c3c8e2a835dad4fc31827979abb365aa943e",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleB": {
+          "PNG": "143555eb900e523d872dcc8d8a5199c89ca7c15ec9b3cff1167871d40bc9c3f5",
+          "RGBA": "d5da90fa2dfc62a7f71920fba0301c9a103b2ad5e589c22762c0705e639fcb10",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "restore": {
+          "PNG": "f20509046ef13d55b7e7716de9d3f41e9519654d9ffb6b2ce18cd378d75b3d49",
+          "RGBA": "3933699f2091b200ccd77ebed2b8dea6ef17c102d7578955a08a3d0094387401",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        }
+      }
+    },
+    "900": {
+      "flight": {
+        "distance": 903.4681514742607,
+        "priorDistance": 898.4161657212071,
+        "time": 17.900000000000244,
+        "priorTime": 17.800000000000228,
+        "agl": 86.11940641121565,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "phases": {
+        "original": {
+          "PNG": "cef8d291f1a1b03b2a6ec64201bd05a3b54fc518bf1399dfe89bed4d81975b74",
+          "RGBA": "5f48e420f47b0c70e09fc5a002df6c77a3ea68c85b39a36197cb84cb8ec2f3bc",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "neutral": {
+          "PNG": "cef8d291f1a1b03b2a6ec64201bd05a3b54fc518bf1399dfe89bed4d81975b74",
+          "RGBA": "5f48e420f47b0c70e09fc5a002df6c77a3ea68c85b39a36197cb84cb8ec2f3bc",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleA": {
+          "PNG": "5351dc8d43cf804ed93f2fe1cf06dd6bde66a8e2051d6bc7398a27c8b62c71a0",
+          "RGBA": "8c36bbbfe80c10b5a295e18ca2d07d6f8f0ccb476e2e7e38f2ead0dc1e465467",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleB": {
+          "PNG": "bf2cedb527cf1097e9f6d68bc67263e2bef22a8d6da9d14bf1612637899fdb9b",
+          "RGBA": "234153c34956e7a33d3d08f335e5b5ca25d6280b6cd135786ad02b3e1a94b70a",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "restore": {
+          "PNG": "cef8d291f1a1b03b2a6ec64201bd05a3b54fc518bf1399dfe89bed4d81975b74",
+          "RGBA": "5f48e420f47b0c70e09fc5a002df6c77a3ea68c85b39a36197cb84cb8ec2f3bc",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        }
+      }
+    },
+    "1080": {
+      "flight": {
+        "distance": 1084.2384037096085,
+        "priorDistance": 1079.185292977138,
+        "time": 21.47777777777858,
+        "priorTime": 21.377777777778565,
+        "agl": 84.75393059226731,
+        "neutral": true,
+        "trusted": true,
+        "view": "Chase"
+      },
+      "phases": {
+        "original": {
+          "PNG": "3345c4b1931061855d973d9f04a90a73ca99f2b74b446304f7283cfa5ea655ed",
+          "RGBA": "36dc093a8dbf6c39002d66232dcdcf1441b7c4924feb5107c9cfbe5f6151aa32",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "neutral": {
+          "PNG": "3345c4b1931061855d973d9f04a90a73ca99f2b74b446304f7283cfa5ea655ed",
+          "RGBA": "36dc093a8dbf6c39002d66232dcdcf1441b7c4924feb5107c9cfbe5f6151aa32",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleA": {
+          "PNG": "3345c4b1931061855d973d9f04a90a73ca99f2b74b446304f7283cfa5ea655ed",
+          "RGBA": "36dc093a8dbf6c39002d66232dcdcf1441b7c4924feb5107c9cfbe5f6151aa32",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "roleB": {
+          "PNG": "3345c4b1931061855d973d9f04a90a73ca99f2b74b446304f7283cfa5ea655ed",
+          "RGBA": "36dc093a8dbf6c39002d66232dcdcf1441b7c4924feb5107c9cfbe5f6151aa32",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        },
+        "restore": {
+          "PNG": "3345c4b1931061855d973d9f04a90a73ca99f2b74b446304f7283cfa5ea655ed",
+          "RGBA": "36dc093a8dbf6c39002d66232dcdcf1441b7c4924feb5107c9cfbe5f6151aa32",
+          "alpha": "2b110fb110e06c77b7bc0dc03fe22c7c5b0416238cb9ddd6736c5b6dc22ba4a1"
+        }
+      }
+    }
+  }
+}

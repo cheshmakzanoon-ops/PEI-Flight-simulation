@@ -1,0 +1,216 @@
+{
+  "status": "Source-only sufficient branch hypothesis, pending independently observed exact live typed tuple; old optical HOLD unchanged",
+  "sourceAttempt": "07bc8834d59d84015e46511e3030d0fd516d098f4f142c1e034aaea9ae985177",
+  "nativeImagesOrLanes": 0,
+  "exactRecordedSpawnTX": [
+    -44622.09541389061,
+    81.945,
+    12794.640740072133
+  ],
+  "modelXBaseAndNext": [
+    -44176.33503531042,
+    -44176.33503531043
+  ],
+  "sourceWire": "b88c120e29513f42f5ad6e272981c21627b38634de29e5f9b3939a57a06fbe67",
+  "sameShader": {
+    "vertex": "83fc669d8164768e4dc1af5c2e75386baf6805d44a30ae52ccc55695112603f4",
+    "fragment": "e772857bfaa58e549297d6c5a221bb6d4b419cbd672f56e99df202488ac752a4"
+  },
+  "roleSubject": {
+    "row": 132,
+    "baseAndNextAllSevenFaceSlicesExact": true
+  },
+  "coOwner": {
+    "literalWholeRow": 388,
+    "oldExplicitFront": 1,
+    "flankSlot0to2": true,
+    "oldAndNewAABBEqual": [
+      [
+        -702.3009643554688,
+        5.961119174957275,
+        -884.1752319335938
+      ],
+      [
+        -691.4006958007812,
+        15.9376220703125,
+        -871.3917236328125
+      ]
+    ],
+    "sameRoleOwnerVertexInterval": [
+      69048,
+      69486
+    ],
+    "provenance": "One signed existing home-envelope style10. Stable known front; old source selects flank by descending double body edge length among normals transverse to front. Picometre-scale F64 rounding reorders opposite very nearly equal edges in this emitter; selected recess detailing follows different side rather than moving the envelope. No source changes or surface treatment."
+  },
+  "profiles": [
+    {
+      "d": -1,
+      "scale": 76762.59317717302,
+      "coords": [
+        -44622.09541389059,
+        81.945,
+        12794.640740072133
+      ],
+      "front": 1,
+      "flank": 0,
+      "eligible": [
+        {
+          "i": 0,
+          "l": 10.889993907123605
+        },
+        {
+          "i": 2,
+          "l": 10.889993907122223
+        },
+        {
+          "i": 3,
+          "l": 8.47637375156046
+        },
+        {
+          "i": 1,
+          "l": 8.476373751553313
+        }
+      ]
+    },
+    {
+      "d": 0,
+      "scale": 76762.59317717304,
+      "coords": [
+        -44622.095413890595,
+        81.945,
+        12794.640740072133
+      ],
+      "front": 1,
+      "flank": 0,
+      "eligible": [
+        {
+          "i": 0,
+          "l": 10.889993907123605
+        },
+        {
+          "i": 2,
+          "l": 10.889993907122223
+        },
+        {
+          "i": 3,
+          "l": 8.47637375156046
+        },
+        {
+          "i": 1,
+          "l": 8.476373751553313
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "scale": 76762.59317717305,
+      "coords": [
+        -44622.09541389061,
+        81.945,
+        12794.640740072133
+      ],
+      "front": 1,
+      "flank": 2,
+      "eligible": [
+        {
+          "i": 2,
+          "l": 10.889993907123605
+        },
+        {
+          "i": 0,
+          "l": 10.889993907122223
+        },
+        {
+          "i": 1,
+          "l": 8.47637375156046
+        },
+        {
+          "i": 3,
+          "l": 8.476373751553313
+        }
+      ]
+    }
+  ],
+  "finiteDifferences": {
+    "position": {
+      "reviewPin": "7f8cc57c5725b1b87817d265ee4c644a37489dd4ed00418e4e1e8c15490a0318",
+      "plus1": "975c0603e3d8ce10bbccc78b13ec6e1be3dade24b96f909c8b2a395871a85a92",
+      "words": 983,
+      "vertices": 330,
+      "maxEvidencePairedPrimitiveSlotDifference": 11.90447998046875,
+      "stockRows": {
+        "388": 983
+      },
+      "selectedSubjectExact": true,
+      "subjectSHA": "000d8bc8f435f7bfe91d7a862d0286bf1a1d98cba141d52c45d6b3d1f7dbc9f6"
+    },
+    "uv": {
+      "reviewPin": "466365cb43752ca7372586f946be175c160024ee139bdeecdfc7062948c94022",
+      "plus1": "6ba2fe4898ae267deefed8a828b7bc2f8cda5b0897b3e506b5bf19c459fbf2a1",
+      "words": 512,
+      "vertices": 284,
+      "maxEvidencePairedPrimitiveSlotDifference": 10.889993667602539,
+      "stockRows": {
+        "388": 512
+      },
+      "selectedSubjectExact": true,
+      "subjectSHA": "ed3d9dee478af5e5a5b4a795e011935c6cb0b3672ef9122f9f7f4af3479c97aa"
+    },
+    "color": {
+      "reviewPin": "1d9b62d3c1aff4f4130e62d21480654185325e55f544cc539e12662c84881b19",
+      "plus1": "29455542ef9a3402459af09cccc026841febb7c9adcfda3008fd63b66cbd7692",
+      "words": 708,
+      "vertices": 240,
+      "maxEvidencePairedPrimitiveSlotDifference": 0.5762768760323524,
+      "stockRows": {
+        "388": 708
+      },
+      "selectedSubjectExact": true,
+      "subjectSHA": "05756aa76b92ec3b32eb83c56ae1aecbbc60371b1702bc2fd377793ccb96ff48"
+    },
+    "topFlag": {
+      "reviewPin": "2db7308591fd5236242e38163717582a110d38d60a1ac72ea71ce3709c0df05a",
+      "plus1": "6704b1ee394598f9ad13cf2cd8c128a4a2c8e0563acbf8cf7a78f9bf56e785e2",
+      "words": 252,
+      "vertices": 252,
+      "maxEvidencePairedPrimitiveSlotDifference": 7.0,
+      "stockRows": {
+        "388": 252
+      },
+      "selectedSubjectExact": true,
+      "subjectSHA": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0"
+    },
+    "facadeStyle": {
+      "reviewPin": "9e335552099a99d18f394670ab98f498b97a9fa40165e31976b4853cab8c7cc2",
+      "plus1": "9e335552099a99d18f394670ab98f498b97a9fa40165e31976b4853cab8c7cc2",
+      "words": 0,
+      "vertices": 0,
+      "maxEvidencePairedPrimitiveSlotDifference": 0.0,
+      "stockRows": {},
+      "selectedSubjectExact": true,
+      "subjectSHA": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+    },
+    "normal": {
+      "reviewPin": "ab6955b2d33f2cdf51392536554c4131e00f540ef7b18d4bf3aedb0b5b079d49",
+      "plus1": "b3706d2dc36ec58726175ac5a0df30405a945d67e75cb9393d5269bc2dff064b",
+      "words": 816,
+      "vertices": 330,
+      "maxEvidencePairedPrimitiveSlotDifference": 1.9641741514205933,
+      "stockRows": {
+        "388": 816
+      },
+      "selectedSubjectExact": true,
+      "subjectSHA": "1c9ae292bd25e0f4e5b164a8079c219f456ee6b1aa562154ea17f937da315a7d"
+    },
+    "townWallFit": {
+      "reviewPin": "a94aa3460236497cf08721c79e06b3cbf3da33fb52e2cd8782286bba7801d7d8",
+      "plus1": "a94aa3460236497cf08721c79e06b3cbf3da33fb52e2cd8782286bba7801d7d8",
+      "words": 0,
+      "vertices": 0,
+      "maxEvidencePairedPrimitiveSlotDifference": 0.0,
+      "stockRows": {},
+      "selectedSubjectExact": true,
+      "subjectSHA": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e"
+    }
+  }
+}

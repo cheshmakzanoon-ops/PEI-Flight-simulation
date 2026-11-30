@@ -1,0 +1,48 @@
+{
+  "classification": "Holman genuine old source wall only",
+  "qualified": true,
+  "strictGeometricExit": true,
+  "cuts": [
+    {
+      "window": 720,
+      "distance": 722.7428406589822,
+      "oldWholePixels": 875,
+      "potentialPaleStoneBand": 103,
+      "potentialRedBrickBand": 199,
+      "reachableScreenGeometry": 2398,
+      "nonownedOrMixedChangeNotCounted": 176,
+      "orderedOriginalDraws": 256,
+      "actualOldStationDraws": 10,
+      "actualOldWharfDraws": 0,
+      "outside": 0
+    },
+    {
+      "window": 900,
+      "distance": 903.4681514742607,
+      "oldWholePixels": 3314,
+      "potentialPaleStoneBand": 100,
+      "potentialRedBrickBand": 1469,
+      "reachableScreenGeometry": 5360,
+      "nonownedOrMixedChangeNotCounted": 1791,
+      "orderedOriginalDraws": 246,
+      "actualOldStationDraws": 0,
+      "actualOldWharfDraws": 0,
+      "outside": 0
+    },
+    {
+      "window": 1080,
+      "distance": 1084.2384037096085,
+      "oldWholePixels": 0,
+      "potentialPaleStoneBand": 0,
+      "potentialRedBrickBand": 0,
+      "reachableScreenGeometry": 0,
+      "nonownedOrMixedChangeNotCounted": 0,
+      "orderedOriginalDraws": 246,
+      "actualOldStationDraws": 0,
+      "actualOldWharfDraws": 0,
+      "outside": 0
+    }
+  ],
+  "candidatePlayback": false,
+  "authorControlStillNotRun": true
+}
