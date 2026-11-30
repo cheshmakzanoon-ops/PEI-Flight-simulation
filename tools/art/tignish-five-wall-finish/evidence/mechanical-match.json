@@ -1,0 +1,239 @@
+{
+  "classification": "Tignish five-wall finish mechanical native proof; independent art review still required",
+  "qualified": true,
+  "commonOriginalWalls": [
+    "q22301/48",
+    "q22301/237",
+    "q22301/262",
+    "q22301/354",
+    "q22301/573"
+  ],
+  "commonShapeClasses": [
+    1,
+    2
+  ],
+  "strictGeometricExit": true,
+  "cuts": [
+    {
+      "window": 280,
+      "distance": 282.3576008201313,
+      "pureOldWallsAfterHUDShadowAir": {
+        "q22301/48": 254,
+        "q22301/90": 0,
+        "q22301/237": 197,
+        "q22301/262": 277,
+        "q22301/354": 127,
+        "q22301/371": 0,
+        "q22301/573": 104
+      },
+      "fullEndpointPreExclusions": 4492,
+      "possibleClosedFootprint": 14481,
+      "excludedPotentialTransparentShadow": 3533,
+      "excludedAirframeBlendBox": 0,
+      "oldProtectedRidgeTileNativeDraws": 1,
+      "exterior": 0,
+      "finishOnly": [
+        {
+          "row": "q22301/48",
+          "pure": 254,
+          "deltaAtLeast3": 234,
+          "deltaAtLeast4": 182,
+          "p90AbsoluteLumaDelta": 27.541140000000002,
+          "nearestRankP99MaxChannelDelta": 33,
+          "peakMaxChannelDelta": 33,
+          "meanAbsoluteCodedLumaDelta": 9.231870078740158
+        },
+        {
+          "row": "q22301/237",
+          "pure": 197,
+          "deltaAtLeast3": 197,
+          "deltaAtLeast4": 197,
+          "p90AbsoluteLumaDelta": 26.38188,
+          "nearestRankP99MaxChannelDelta": 30,
+          "peakMaxChannelDelta": 30,
+          "meanAbsoluteCodedLumaDelta": 12.009777664974619
+        },
+        {
+          "row": "q22301/262",
+          "pure": 277,
+          "deltaAtLeast3": 268,
+          "deltaAtLeast4": 257,
+          "p90AbsoluteLumaDelta": 27.565599999999996,
+          "nearestRankP99MaxChannelDelta": 31,
+          "peakMaxChannelDelta": 32,
+          "meanAbsoluteCodedLumaDelta": 11.38216750902527
+        },
+        {
+          "row": "q22301/354",
+          "pure": 127,
+          "deltaAtLeast3": 119,
+          "deltaAtLeast4": 119,
+          "p90AbsoluteLumaDelta": 29.123640000000005,
+          "nearestRankP99MaxChannelDelta": 33,
+          "peakMaxChannelDelta": 33,
+          "meanAbsoluteCodedLumaDelta": 11.0211968503937
+        },
+        {
+          "row": "q22301/573",
+          "pure": 104,
+          "deltaAtLeast3": 69,
+          "deltaAtLeast4": 69,
+          "p90AbsoluteLumaDelta": 14.390760000000006,
+          "nearestRankP99MaxChannelDelta": 34,
+          "peakMaxChannelDelta": 34,
+          "meanAbsoluteCodedLumaDelta": 4.958065384615384
+        }
+      ],
+      "chosenPureRGBDeltaAtLeast4": 824,
+      "finishExterior": 0
+    },
+    {
+      "window": 308,
+      "distance": 308.9115260939465,
+      "pureOldWallsAfterHUDShadowAir": {
+        "q22301/48": 178,
+        "q22301/90": 0,
+        "q22301/237": 421,
+        "q22301/262": 382,
+        "q22301/354": 187,
+        "q22301/371": 0,
+        "q22301/573": 106
+      },
+      "fullEndpointPreExclusions": 6348,
+      "possibleClosedFootprint": 21089,
+      "excludedPotentialTransparentShadow": 5074,
+      "excludedAirframeBlendBox": 0,
+      "oldProtectedRidgeTileNativeDraws": 1,
+      "exterior": 0,
+      "finishOnly": [
+        {
+          "row": "q22301/48",
+          "pure": 178,
+          "deltaAtLeast3": 168,
+          "deltaAtLeast4": 133,
+          "p90AbsoluteLumaDelta": 28.35502000000001,
+          "nearestRankP99MaxChannelDelta": 33,
+          "peakMaxChannelDelta": 33,
+          "meanAbsoluteCodedLumaDelta": 8.919143820224718
+        },
+        {
+          "row": "q22301/237",
+          "pure": 421,
+          "deltaAtLeast3": 421,
+          "deltaAtLeast4": 421,
+          "p90AbsoluteLumaDelta": 26.71,
+          "nearestRankP99MaxChannelDelta": 30,
+          "peakMaxChannelDelta": 31,
+          "meanAbsoluteCodedLumaDelta": 11.712456532066508
+        },
+        {
+          "row": "q22301/262",
+          "pure": 382,
+          "deltaAtLeast3": 351,
+          "deltaAtLeast4": 344,
+          "p90AbsoluteLumaDelta": 27.565599999999996,
+          "nearestRankP99MaxChannelDelta": 32,
+          "peakMaxChannelDelta": 32,
+          "meanAbsoluteCodedLumaDelta": 10.596409947643979
+        },
+        {
+          "row": "q22301/354",
+          "pure": 187,
+          "deltaAtLeast3": 151,
+          "deltaAtLeast4": 150,
+          "p90AbsoluteLumaDelta": 28.16128,
+          "nearestRankP99MaxChannelDelta": 33,
+          "peakMaxChannelDelta": 33,
+          "meanAbsoluteCodedLumaDelta": 8.423826737967914
+        },
+        {
+          "row": "q22301/573",
+          "pure": 106,
+          "deltaAtLeast3": 93,
+          "deltaAtLeast4": 89,
+          "p90AbsoluteLumaDelta": 17.667299999999997,
+          "nearestRankP99MaxChannelDelta": 32,
+          "peakMaxChannelDelta": 33,
+          "meanAbsoluteCodedLumaDelta": 6.111698113207548
+        }
+      ],
+      "chosenPureRGBDeltaAtLeast4": 1137,
+      "finishExterior": 0
+    },
+    {
+      "window": 476,
+      "distance": 480.14337369878416,
+      "pureOldWallsAfterHUDShadowAir": {
+        "q22301/48": 0,
+        "q22301/90": 0,
+        "q22301/237": 0,
+        "q22301/262": 0,
+        "q22301/354": 0,
+        "q22301/371": 0,
+        "q22301/573": 0
+      },
+      "fullEndpointPreExclusions": 0,
+      "possibleClosedFootprint": 0,
+      "excludedPotentialTransparentShadow": 0,
+      "excludedAirframeBlendBox": 0,
+      "oldProtectedRidgeTileNativeDraws": 1,
+      "exterior": 0,
+      "finishOnly": [
+        {
+          "row": "q22301/48",
+          "pure": 0,
+          "deltaAtLeast3": 0,
+          "deltaAtLeast4": 0,
+          "p90AbsoluteLumaDelta": null,
+          "nearestRankP99MaxChannelDelta": null,
+          "peakMaxChannelDelta": null,
+          "meanAbsoluteCodedLumaDelta": null
+        },
+        {
+          "row": "q22301/237",
+          "pure": 0,
+          "deltaAtLeast3": 0,
+          "deltaAtLeast4": 0,
+          "p90AbsoluteLumaDelta": null,
+          "nearestRankP99MaxChannelDelta": null,
+          "peakMaxChannelDelta": null,
+          "meanAbsoluteCodedLumaDelta": null
+        },
+        {
+          "row": "q22301/262",
+          "pure": 0,
+          "deltaAtLeast3": 0,
+          "deltaAtLeast4": 0,
+          "p90AbsoluteLumaDelta": null,
+          "nearestRankP99MaxChannelDelta": null,
+          "peakMaxChannelDelta": null,
+          "meanAbsoluteCodedLumaDelta": null
+        },
+        {
+          "row": "q22301/354",
+          "pure": 0,
+          "deltaAtLeast3": 0,
+          "deltaAtLeast4": 0,
+          "p90AbsoluteLumaDelta": null,
+          "nearestRankP99MaxChannelDelta": null,
+          "peakMaxChannelDelta": null,
+          "meanAbsoluteCodedLumaDelta": null
+        },
+        {
+          "row": "q22301/573",
+          "pure": 0,
+          "deltaAtLeast3": 0,
+          "deltaAtLeast4": 0,
+          "p90AbsoluteLumaDelta": null,
+          "nearestRankP99MaxChannelDelta": null,
+          "peakMaxChannelDelta": null,
+          "meanAbsoluteCodedLumaDelta": null
+        }
+      ],
+      "chosenPureRGBDeltaAtLeast4": 0,
+      "finishExterior": 0
+    }
+  ],
+  "noArtApproval": true,
+  "productPermission": false
+}

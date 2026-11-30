@@ -1,0 +1,50 @@
+{
+  "method": "offline shaderc whole old and patched expanded GLSL; ES300 advanced to 310 for SPIR-V with the identical unused stock average() compatibility rename; no current WebGL program or render",
+  "allFourCompiled": true,
+  "negativeReservedCanary": {
+    "status": 2,
+    "messages": [
+      "shaderc-reserved-negative:4: error: 'patch' : Reserved word.",
+      "shaderc-reserved-negative:4: error: '' :  syntax error, unexpected PATCH, expecting COMMA or SEMICOLON"
+    ],
+    "SPIRVLength": 0
+  },
+  "cases": [
+    {
+      "kind": "stock",
+      "stage": "vert",
+      "originalES300": "5525932130cc7d2aa34bf5b58f83fb48b956fad3f60c6f617b39ca96e857875d",
+      "adaptedES310": "d361bbaf86c88b51704ce175ead09b29ad418b39ef054f6d2d8fc37c81fe1bff",
+      "status": 0,
+      "messages": [],
+      "SPIRVLength": 3168
+    },
+    {
+      "kind": "stock",
+      "stage": "frag",
+      "originalES300": "3f9e34cf6b5792411a4e7452dc984a1870239cf5e75ed07b775ef2bd25745c92",
+      "adaptedES310": "99815c2271a9606c779f8a3d7c7c4bcf9d151b7d3e57821a51cdeb5677881157",
+      "status": 0,
+      "messages": [],
+      "SPIRVLength": 62196
+    },
+    {
+      "kind": "candidate",
+      "stage": "vert",
+      "originalES300": "5d4f9053a008e61f91f34fef2e2d90fec17e63319a1a21e0537adc25b9ce9b44",
+      "adaptedES310": "655e8a7d0f07a69f24aef8c1536d5a34a700a3dd16730f1fc3e362187c53c412",
+      "status": 0,
+      "messages": [],
+      "SPIRVLength": 5136
+    },
+    {
+      "kind": "candidate",
+      "stage": "frag",
+      "originalES300": "d4b17114e706e34db2d588b43178c66eaf8812e5da1fdd1f7acd3a89a7726c9f",
+      "adaptedES310": "b0e835c9d9dbf24f44e0b53e20b5a897c7cd4b84068a0f7131af3299458262ef",
+      "status": 0,
+      "messages": [],
+      "SPIRVLength": 74428
+    }
+  ]
+}

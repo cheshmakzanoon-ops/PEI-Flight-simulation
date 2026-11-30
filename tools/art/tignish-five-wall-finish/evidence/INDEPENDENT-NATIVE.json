@@ -1,0 +1,331 @@
+{
+  "rawReceipt": "a3a514a4ab76591604a93d63dcc82f58249f698bf62d99e84ff1b1520e54e98b",
+  "immutableSource": "b09ed34bf572200b54147790b206d2de7de92610ec348da5d63b81b735ef9b7c",
+  "immutableBuild": "ed7a54d4f61824ea9bd5a8a0e388af5c338b0bc474fbecfb5579f5a022716d6b",
+  "nativeCompleted": true,
+  "faults": [],
+  "cuts": [
+    {
+      "window": 280,
+      "actual": 282.3576008201313,
+      "phaseNames": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "finishNeutral",
+        "finishActive",
+        "finishRepeat",
+        "restore"
+      ],
+      "complete": true,
+      "oldQueueRoles": {
+        "peer": 19,
+        "airframe": 119,
+        "canopy": 1,
+        "tignish-protected-tile": 1,
+        "held-wall": 1,
+        "shadow": 1
+      },
+      "signalOutsideAllowedClosedSupport": 0,
+      "actualChangedAllRGB": 2256,
+      "artProjectiveClosedSupport": 6458,
+      "oldMarkerExterior": 0,
+      "rows": {
+        "48": {
+          "pureOld": 254,
+          "delta3": 234,
+          "delta4": 182,
+          "largest8NeighborStrong": 68,
+          "p90luma": 27.541140000000002,
+          "meanLuma": 9.231870078740158,
+          "rankP99maxRGB": 33,
+          "peak": 33,
+          "bboxStrongTopLeft": [
+            1010,
+            516,
+            1051,
+            539
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "237": {
+          "pureOld": 197,
+          "delta3": 197,
+          "delta4": 197,
+          "largest8NeighborStrong": 188,
+          "p90luma": 26.38188,
+          "meanLuma": 12.009777664974619,
+          "rankP99maxRGB": 30,
+          "peak": 30,
+          "bboxStrongTopLeft": [
+            823,
+            461,
+            858,
+            477
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "262": {
+          "pureOld": 277,
+          "delta3": 268,
+          "delta4": 257,
+          "largest8NeighborStrong": 234,
+          "p90luma": 27.565599999999996,
+          "meanLuma": 11.38216750902527,
+          "rankP99maxRGB": 31,
+          "peak": 32,
+          "bboxStrongTopLeft": [
+            996,
+            448,
+            1045,
+            464
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "354": {
+          "pureOld": 127,
+          "delta3": 119,
+          "delta4": 119,
+          "largest8NeighborStrong": 89,
+          "p90luma": 29.123640000000005,
+          "meanLuma": 11.0211968503937,
+          "rankP99maxRGB": 33,
+          "peak": 33,
+          "bboxStrongTopLeft": [
+            1023,
+            499,
+            1059,
+            515
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "573": {
+          "pureOld": 104,
+          "delta3": 69,
+          "delta4": 69,
+          "largest8NeighborStrong": 69,
+          "p90luma": 14.390760000000006,
+          "meanLuma": 4.958065384615384,
+          "rankP99maxRGB": 34,
+          "peak": 34,
+          "bboxStrongTopLeft": [
+            1002,
+            480,
+            1010,
+            490
+          ],
+          "meetsBothFrozenNumericGates": true
+        }
+      },
+      "overallStrong": 824
+    },
+    {
+      "window": 308,
+      "actual": 308.9115260939465,
+      "phaseNames": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "finishNeutral",
+        "finishActive",
+        "finishRepeat",
+        "restore"
+      ],
+      "complete": true,
+      "oldQueueRoles": {
+        "peer": 19,
+        "airframe": 119,
+        "canopy": 1,
+        "tignish-protected-tile": 1,
+        "held-wall": 1,
+        "shadow": 1
+      },
+      "signalOutsideAllowedClosedSupport": 0,
+      "actualChangedAllRGB": 3287,
+      "artProjectiveClosedSupport": 8717,
+      "oldMarkerExterior": 0,
+      "rows": {
+        "48": {
+          "pureOld": 178,
+          "delta3": 168,
+          "delta4": 133,
+          "largest8NeighborStrong": 59,
+          "p90luma": 28.35502000000001,
+          "meanLuma": 8.919143820224718,
+          "rankP99maxRGB": 33,
+          "peak": 33,
+          "bboxStrongTopLeft": [
+            1070,
+            550,
+            1117,
+            556
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "237": {
+          "pureOld": 421,
+          "delta3": 421,
+          "delta4": 421,
+          "largest8NeighborStrong": 404,
+          "p90luma": 26.71,
+          "meanLuma": 11.712456532066508,
+          "rankP99maxRGB": 30,
+          "peak": 31,
+          "bboxStrongTopLeft": [
+            846,
+            481,
+            913,
+            502
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "262": {
+          "pureOld": 382,
+          "delta3": 351,
+          "delta4": 344,
+          "largest8NeighborStrong": 318,
+          "p90luma": 27.565599999999996,
+          "meanLuma": 10.596409947643979,
+          "rankP99maxRGB": 32,
+          "peak": 32,
+          "bboxStrongTopLeft": [
+            1033,
+            463,
+            1082,
+            481
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "354": {
+          "pureOld": 187,
+          "delta3": 151,
+          "delta4": 150,
+          "largest8NeighborStrong": 113,
+          "p90luma": 28.16128,
+          "meanLuma": 8.423826737967914,
+          "rankP99maxRGB": 33,
+          "peak": 33,
+          "bboxStrongTopLeft": [
+            1076,
+            526,
+            1119,
+            545
+          ],
+          "meetsBothFrozenNumericGates": true
+        },
+        "573": {
+          "pureOld": 106,
+          "delta3": 93,
+          "delta4": 89,
+          "largest8NeighborStrong": 85,
+          "p90luma": 17.667299999999997,
+          "meanLuma": 6.111698113207548,
+          "rankP99maxRGB": 32,
+          "peak": 33,
+          "bboxStrongTopLeft": [
+            1040,
+            496,
+            1052,
+            513
+          ],
+          "meetsBothFrozenNumericGates": true
+        }
+      },
+      "overallStrong": 1137
+    },
+    {
+      "window": 476,
+      "actual": 480.14337369878416,
+      "phaseNames": [
+        "original",
+        "neutral",
+        "roleA",
+        "roleB",
+        "finishNeutral",
+        "finishActive",
+        "finishRepeat",
+        "restore"
+      ],
+      "complete": true,
+      "oldQueueRoles": {
+        "peer": 19,
+        "airframe": 119,
+        "canopy": 1,
+        "tignish-protected-tile": 1,
+        "held-wall": 1,
+        "shadow": 1
+      },
+      "signalOutsideAllowedClosedSupport": 0,
+      "actualChangedAllRGB": 0,
+      "artProjectiveClosedSupport": 0,
+      "oldMarkerExterior": 0,
+      "rows": {
+        "48": {
+          "pureOld": 0,
+          "delta3": 0,
+          "delta4": 0,
+          "largest8NeighborStrong": 0,
+          "p90luma": null,
+          "meanLuma": null,
+          "rankP99maxRGB": null,
+          "peak": null,
+          "bboxStrongTopLeft": null,
+          "meetsBothFrozenNumericGates": true
+        },
+        "237": {
+          "pureOld": 0,
+          "delta3": 0,
+          "delta4": 0,
+          "largest8NeighborStrong": 0,
+          "p90luma": null,
+          "meanLuma": null,
+          "rankP99maxRGB": null,
+          "peak": null,
+          "bboxStrongTopLeft": null,
+          "meetsBothFrozenNumericGates": true
+        },
+        "262": {
+          "pureOld": 0,
+          "delta3": 0,
+          "delta4": 0,
+          "largest8NeighborStrong": 0,
+          "p90luma": null,
+          "meanLuma": null,
+          "rankP99maxRGB": null,
+          "peak": null,
+          "bboxStrongTopLeft": null,
+          "meetsBothFrozenNumericGates": true
+        },
+        "354": {
+          "pureOld": 0,
+          "delta3": 0,
+          "delta4": 0,
+          "largest8NeighborStrong": 0,
+          "p90luma": null,
+          "meanLuma": null,
+          "rankP99maxRGB": null,
+          "peak": null,
+          "bboxStrongTopLeft": null,
+          "meetsBothFrozenNumericGates": true
+        },
+        "573": {
+          "pureOld": 0,
+          "delta3": 0,
+          "delta4": 0,
+          "largest8NeighborStrong": 0,
+          "p90luma": null,
+          "meanLuma": null,
+          "rankP99maxRGB": null,
+          "peak": null,
+          "bboxStrongTopLeft": null,
+          "meetsBothFrozenNumericGates": true
+        }
+      },
+      "overallStrong": 0
+    }
+  ],
+  "clearsIndependentNumericGates": true,
+  "scope": "Native raw, exact same-art comparisons and mechanical gate only. Not an unscaled readability verdict, terrain/current material/roof inference, product integration or release."
+}

@@ -1,0 +1,222 @@
+{
+  "scope": "diagnostics only, prior genuine membership and reference color; candidate arithmetic sampled by CPU in already existing exact camera",
+  "screenshotOrCandidateNative": false,
+  "noCandidateLookDecision": true,
+  "notANativeScore": "CPU interpolation, derivative and sun approximation need not match native value even on valid full old masks.",
+  "cuts": [
+    {
+      "window": 280,
+      "oldNativeTrueDistance": 282.3576008201313,
+      "sumModeledStrong": 824,
+      "perRole": [
+        {
+          "signedRole": "q22301/48",
+          "exactPureOldEligible": 252,
+          "withPerspectiveSampleOnNearestNominatedPlane": 252,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 186,
+          "modeledStrongAtRecessedSashOrSill": 19,
+          "modeledMaxRGBP99AmongChanged": 33,
+          "modeledPeakRGB": 33,
+          "modeledMeanAbsolute709LumaChanged": 9.331274603174604,
+          "modeledMedianSigned709Luma": -0.4343999999999999,
+          "modeledLapFadeAbove0p3": 252,
+          "originalInferredUVFootprintMedianM": [
+            0.22357687607608634,
+            0.27473952795638423
+          ]
+        },
+        {
+          "signedRole": "q22301/237",
+          "exactPureOldEligible": 197,
+          "withPerspectiveSampleOnNearestNominatedPlane": 197,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 197,
+          "modeledStrongAtRecessedSashOrSill": 26,
+          "modeledMaxRGBP99AmongChanged": 30,
+          "modeledPeakRGB": 30,
+          "modeledMeanAbsolute709LumaChanged": 12.11302538071066,
+          "modeledMedianSigned709Luma": -4.9358,
+          "modeledLapFadeAbove0p3": 197,
+          "originalInferredUVFootprintMedianM": [
+            0.31980195639441256,
+            0.3496512941720331
+          ]
+        },
+        {
+          "signedRole": "q22301/262",
+          "exactPureOldEligible": 277,
+          "withPerspectiveSampleOnNearestNominatedPlane": 277,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            2.0
+          ],
+          "modeledStrongRGBGe4": 255,
+          "modeledStrongAtRecessedSashOrSill": 45,
+          "modeledMaxRGBP99AmongChanged": 31,
+          "modeledPeakRGB": 32,
+          "modeledMeanAbsolute709LumaChanged": 12.08094351145038,
+          "modeledMedianSigned709Luma": 0.0,
+          "modeledLapFadeAbove0p3": 261,
+          "originalInferredUVFootprintMedianM": [
+            0.33282569260465245,
+            0.38941943103737886
+          ]
+        },
+        {
+          "signedRole": "q22301/354",
+          "exactPureOldEligible": 127,
+          "withPerspectiveSampleOnNearestNominatedPlane": 127,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 119,
+          "modeledStrongAtRecessedSashOrSill": 18,
+          "modeledMaxRGBP99AmongChanged": 33,
+          "modeledPeakRGB": 33,
+          "modeledMeanAbsolute709LumaChanged": 12.083289075630251,
+          "modeledMedianSigned709Luma": -0.6561999999999999,
+          "modeledLapFadeAbove0p3": 119,
+          "originalInferredUVFootprintMedianM": [
+            0.24658418400090443,
+            0.3086276179640972
+          ]
+        },
+        {
+          "signedRole": "q22301/573",
+          "exactPureOldEligible": 104,
+          "withPerspectiveSampleOnNearestNominatedPlane": 104,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 67,
+          "modeledStrongAtRecessedSashOrSill": 7,
+          "modeledMaxRGBP99AmongChanged": 34,
+          "modeledPeakRGB": 34,
+          "modeledMeanAbsolute709LumaChanged": 5.439408080808082,
+          "modeledMedianSigned709Luma": -0.5387,
+          "modeledLapFadeAbove0p3": 68,
+          "originalInferredUVFootprintMedianM": [
+            0.2866914310757398,
+            0.3341840043777321
+          ]
+        }
+      ]
+    },
+    {
+      "window": 308,
+      "oldNativeTrueDistance": 308.9115260939465,
+      "sumModeledStrong": 1136,
+      "perRole": [
+        {
+          "signedRole": "q22301/48",
+          "exactPureOldEligible": 182,
+          "withPerspectiveSampleOnNearestNominatedPlane": 182,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 134,
+          "modeledStrongAtRecessedSashOrSill": 5,
+          "modeledMaxRGBP99AmongChanged": 33,
+          "modeledPeakRGB": 33,
+          "modeledMeanAbsolute709LumaChanged": 9.28418651685393,
+          "modeledMedianSigned709Luma": -1.3622,
+          "modeledLapFadeAbove0p3": 178,
+          "originalInferredUVFootprintMedianM": [
+            0.1898098569697355,
+            0.24168480616816446
+          ]
+        },
+        {
+          "signedRole": "q22301/237",
+          "exactPureOldEligible": 420,
+          "withPerspectiveSampleOnNearestNominatedPlane": 420,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 420,
+          "modeledStrongAtRecessedSashOrSill": 61,
+          "modeledMaxRGBP99AmongChanged": 30,
+          "modeledPeakRGB": 31,
+          "modeledMeanAbsolute709LumaChanged": 11.87355095238095,
+          "modeledMedianSigned709Luma": -4.9358,
+          "modeledLapFadeAbove0p3": 413,
+          "originalInferredUVFootprintMedianM": [
+            0.28194134993784514,
+            0.3178215286949502
+          ]
+        },
+        {
+          "signedRole": "q22301/262",
+          "exactPureOldEligible": 385,
+          "withPerspectiveSampleOnNearestNominatedPlane": 385,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            2.0
+          ],
+          "modeledStrongRGBGe4": 344,
+          "modeledStrongAtRecessedSashOrSill": 60,
+          "modeledMaxRGBP99AmongChanged": 32,
+          "modeledPeakRGB": 32,
+          "modeledMeanAbsolute709LumaChanged": 11.88556524216524,
+          "modeledMedianSigned709Luma": 0.0,
+          "modeledLapFadeAbove0p3": 351,
+          "originalInferredUVFootprintMedianM": [
+            0.2983934604221874,
+            0.35683271730264776
+          ]
+        },
+        {
+          "signedRole": "q22301/354",
+          "exactPureOldEligible": 188,
+          "withPerspectiveSampleOnNearestNominatedPlane": 188,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 147,
+          "modeledStrongAtRecessedSashOrSill": 16,
+          "modeledMaxRGBP99AmongChanged": 33,
+          "modeledPeakRGB": 33,
+          "modeledMeanAbsolute709LumaChanged": 11.407096644295303,
+          "modeledMedianSigned709Luma": -1.1175,
+          "modeledLapFadeAbove0p3": 149,
+          "originalInferredUVFootprintMedianM": [
+            0.21233983053630168,
+            0.27501999329112725
+          ]
+        },
+        {
+          "signedRole": "q22301/573",
+          "exactPureOldEligible": 105,
+          "withPerspectiveSampleOnNearestNominatedPlane": 105,
+          "oldCPUvsNativeMaxRGBAbsoluteP50P90": [
+            0.0,
+            1.0
+          ],
+          "modeledStrongRGBGe4": 91,
+          "modeledStrongAtRecessedSashOrSill": 18,
+          "modeledMaxRGBP99AmongChanged": 33,
+          "modeledPeakRGB": 34,
+          "modeledMeanAbsolute709LumaChanged": 6.350346666666666,
+          "modeledMedianSigned709Luma": -0.7152,
+          "modeledLapFadeAbove0p3": 44,
+          "originalInferredUVFootprintMedianM": [
+            1.2181500169673423,
+            0.5470236195162888
+          ]
+        }
+      ]
+    }
+  ]
+}
