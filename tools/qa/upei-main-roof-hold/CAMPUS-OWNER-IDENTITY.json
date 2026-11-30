@@ -1,0 +1,839 @@
+{
+  "scope": "Private/read-only identity check; source and CPU centre projection, not hardware visibility, field survey, candidate, route or fine point elevations.",
+  "pins": {
+    "index": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "atlas": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "qWire": "11560f74d476f94fecac4bb98299bd989ce89b0ed48d9d5f1a50a84ea4b0c571",
+    "qPosition": "0174c33071d0d0199fe73faf5c79826e2586945585d0f2c57a2ea854f3b637ec",
+    "october2026Map": "b7cefb566f8b62fac55c8849d445e95ecabda221c2f7bd0d1389a98d0676d8e6",
+    "context": "b2630091c3952417529f9754c61075b35076a7091958e5a3f0639429303e8871",
+    "stockGeometryGrouping": "0f60a750c5cdc703e00d472ddac2c667dc08178dbc3939abf5b384e99cf2777b",
+    "independentFullTilePositions": "bee760f368b88d61093b13c47019ab1f3472f41dfae3e4da5776debcca044c74"
+  },
+  "subjectStockRows": {
+    "q1200031/93": {
+      "exactVertexSpan": [
+        7647,
+        8181
+      ],
+      "oldTriangles": {
+        "all": 178,
+        "walls": 120,
+        "cap": 58
+      },
+      "oldGeneratedWorldYMinMax": [
+        22.780780792236328,
+        45.13702392578125
+      ],
+      "oldFlatCapWorldY": 45.13702392578125,
+      "rawStockFieldsMinMax": [
+        0.14,
+        18.6
+      ],
+      "storedRoofToneOverride": null
+    },
+    "q1200031/100": {
+      "exactVertexSpan": [
+        8604,
+        8706
+      ],
+      "oldTriangles": {
+        "all": 34,
+        "walls": 24,
+        "cap": 10
+      },
+      "oldGeneratedWorldYMinMax": [
+        28.172197341918945,
+        44.86000061035156
+      ],
+      "oldFlatCapWorldY": 44.86000061035156,
+      "rawStockFieldsMinMax": [
+        8.54,
+        15.81
+      ],
+      "storedRoofToneOverride": null
+    },
+    "q1200031/112": {
+      "exactVertexSpan": [
+        9693,
+        9966
+      ],
+      "oldTriangles": {
+        "all": 91,
+        "walls": 62,
+        "cap": 29
+      },
+      "oldGeneratedWorldYMinMax": [
+        27.44916343688965,
+        45.5948371887207
+      ],
+      "oldFlatCapWorldY": 45.5948371887207,
+      "rawStockFieldsMinMax": [
+        11.22,
+        17.34
+      ],
+      "storedRoofToneOverride": null
+    }
+  },
+  "projectionIntoActualUnmarkedViews": {
+    "334": {
+      "travelM": 337.55674223522794,
+      "clock": 6.311111111111091,
+      "eyeWorld": [
+        4554.596932871823,
+        77.47357644614769,
+        27139.445270205495
+      ],
+      "oldPNG": "b2a36095b4d2cd6c6308cb755b0f736b078d6bdab7ce913832a285272b8237bf",
+      "roles": {
+        "q1200031/93": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 26240,
+              "largest8": 25586,
+              "boxXYXY": [
+                540,
+                350,
+                1080,
+                445
+              ]
+            },
+            "roof": {
+              "count": 10122,
+              "largest8": 10122,
+              "boxXYXY": [
+                540,
+                350,
+                1080,
+                385
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 17926,
+              "largest8": 17308,
+              "boxXYXY": [
+                748,
+                350,
+                1080,
+                445
+              ]
+            },
+            "roof": {
+              "count": 7613,
+              "largest8": 7613,
+              "boxXYXY": [
+                748,
+                350,
+                1080,
+                385
+              ]
+            }
+          }
+        },
+        "q1200031/100": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 33707,
+              "largest8": 32171,
+              "boxXYXY": [
+                57,
+                426,
+                353,
+                663
+              ]
+            },
+            "roof": {
+              "count": 10683,
+              "largest8": 10683,
+              "boxXYXY": [
+                57,
+                423,
+                349,
+                538
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 24286,
+              "largest8": 22533,
+              "boxXYXY": [
+                57,
+                426,
+                353,
+                663
+              ]
+            },
+            "roof": {
+              "count": 10652,
+              "largest8": 10652,
+              "boxXYXY": [
+                57,
+                423,
+                340,
+                538
+              ]
+            }
+          }
+        },
+        "q1200031/112": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 8618,
+              "largest8": 8614,
+              "boxXYXY": [
+                467,
+                386,
+                602,
+                462
+              ]
+            },
+            "roof": {
+              "count": 1011,
+              "largest8": 1011,
+              "boxXYXY": [
+                467,
+                384,
+                600,
+                396
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 0,
+              "largest8": 0,
+              "boxXYXY": null
+            },
+            "roof": {
+              "count": 0,
+              "largest8": 0,
+              "boxXYXY": null
+            }
+          }
+        }
+      }
+    },
+    "382": {
+      "travelM": 386.31348062770394,
+      "clock": 7.222222222222199,
+      "eyeWorld": [
+        4596.715768754854,
+        77.8114837716599,
+        27115.041224753877
+      ],
+      "oldPNG": "e464edd179a48691801610d0cc80e8b95aa870476151fc34f25de49123d98992",
+      "roles": {
+        "q1200031/93": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 36757,
+              "largest8": 35523,
+              "boxXYXY": [
+                536,
+                364,
+                1080,
+                495
+              ]
+            },
+            "roof": {
+              "count": 15679,
+              "largest8": 12784,
+              "boxXYXY": [
+                537,
+                364,
+                1080,
+                419
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 26072,
+              "largest8": 24904,
+              "boxXYXY": [
+                691,
+                364,
+                1080,
+                495
+              ]
+            },
+            "roof": {
+              "count": 12113,
+              "largest8": 9218,
+              "boxXYXY": [
+                748,
+                364,
+                1080,
+                419
+              ]
+            }
+          }
+        },
+        "q1200031/100": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 25183,
+              "largest8": 23499,
+              "boxXYXY": [
+                0,
+                497,
+                244,
+                700
+              ]
+            },
+            "roof": {
+              "count": 18815,
+              "largest8": 18815,
+              "boxXYXY": [
+                0,
+                492,
+                238,
+                664
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 9297,
+              "largest8": 5076,
+              "boxXYXY": [
+                0,
+                497,
+                244,
+                677
+              ]
+            },
+            "roof": {
+              "count": 16403,
+              "largest8": 16403,
+              "boxXYXY": [
+                0,
+                492,
+                238,
+                664
+              ]
+            }
+          }
+        },
+        "q1200031/112": {
+          "cpuFrontmostBuildingCenters": {
+            "wall": {
+              "count": 15131,
+              "largest8": 15125,
+              "boxXYXY": [
+                438,
+                420,
+                616,
+                528
+              ]
+            },
+            "roof": {
+              "count": 2389,
+              "largest8": 2389,
+              "boxXYXY": [
+                438,
+                418,
+                616,
+                440
+              ]
+            }
+          },
+          "outsideLooseAirAndNamedHudButUnboundOtherPeers": {
+            "wall": {
+              "count": 10049,
+              "largest8": 10049,
+              "boxXYXY": [
+                438,
+                464,
+                616,
+                528
+              ]
+            },
+            "roof": {
+              "count": 0,
+              "largest8": 0,
+              "boxXYXY": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "mapRegistration": {
+    "scope": "Independent approximate map shape/label assignment, no surveyed outlines or image re-use.",
+    "raster": "108 dpi, 1188x918, page 1; PDF stays excluded from delivery.",
+    "anchorXYM": [
+      4720.822447816576,
+      27036.594251410817
+    ],
+    "approximatePxMatrix": [
+      [
+        0.32061244483231127,
+        0.7411043588440975
+      ],
+      [
+        -0.7411043588440975,
+        0.32061244483231127
+      ]
+    ],
+    "chartTranslation": [
+      756.8604564260603,
+      294.2199376386664
+    ],
+    "landmarkControls": {
+      "163": {
+        "registered": [
+          719,
+          305
+        ],
+        "predicted": [
+          719.9470029619837,
+          303.57113668636526
+        ],
+        "residualPx": 1.714195140308451
+      },
+      "112": {
+        "registered": [
+          757,
+          291
+        ],
+        "predicted": [
+          756.8604564260603,
+          294.2199376386664
+        ],
+        "residualPx": 3.222959944822224
+      },
+      "108": {
+        "registered": [
+          791,
+          330
+        ],
+        "predicted": [
+          789.8715108393563,
+          325.29202253323905
+        ],
+        "residualPx": 4.841336552360214
+      },
+      "160": {
+        "registered": [
+          784,
+          373
+        ],
+        "predicted": [
+          784.1199504222778,
+          374.8109436663828
+        ],
+        "residualPx": 1.8149118619416762
+      },
+      "188": {
+        "registered": [
+          798,
+          415
+        ],
+        "predicted": [
+          798.3996293300173,
+          415.6057168745589
+        ],
+        "residualPx": 0.725669713806129
+      },
+      "80": {
+        "registered": [
+          866,
+          322
+        ],
+        "predicted": [
+          865.8014500202831,
+          322.50024260077504
+        ],
+        "residualPx": 0.5382051226769768
+      }
+    },
+    "namedSubjects": {
+      "100": {
+        "mapBuildingNumber": 5,
+        "name": "SDU Main Building",
+        "sourceFootprintVertices": 12,
+        "latticeSceneFootprintM2": 1088.6290053372395,
+        "signedCentroidLonLat": [
+          -63.1396966380712,
+          46.25684081775012
+        ],
+        "signedVertexAverageLonLat": [
+          -63.13964883333333,
+          46.25688408333333
+        ],
+        "sourceFootprintWGS84": [
+          [
+            -63.140114,
+            46.256745
+          ],
+          [
+            -63.139659,
+            46.25686
+          ],
+          [
+            -63.139721,
+            46.256979
+          ],
+          [
+            -63.139622,
+            46.257001
+          ],
+          [
+            -63.13965,
+            46.257066
+          ],
+          [
+            -63.139435,
+            46.257112
+          ],
+          [
+            -63.139384,
+            46.257012
+          ],
+          [
+            -63.139538,
+            46.256974
+          ],
+          [
+            -63.139429,
+            46.256763
+          ],
+          [
+            -63.139584,
+            46.256724
+          ],
+          [
+            -63.139597,
+            46.256747
+          ],
+          [
+            -63.140053,
+            46.256626
+          ]
+        ],
+        "approximateChartBounds": [
+          705.0245773674507,
+          335.5232490704023,
+          735.4253528001075,
+          388.0015668143243
+        ],
+        "approximateNamedChartBounds": [
+          696,
+          327,
+          734,
+          387
+        ],
+        "approximateChartTargetCenter": [
+          715,
+          360
+        ],
+        "predictedChartCenter": [
+          722.4277217439226,
+          360.07243566787395
+        ],
+        "leaveOneReferenceOutChartCentreRange": [
+          [
+            722.0288501484494,
+            359.0342298008829
+          ],
+          [
+            723.0844501327376,
+            361.0441714832081
+          ]
+        ],
+        "positiveSameTileFootprintOverlap": []
+      },
+      "93": {
+        "mapBuildingNumber": 27,
+        "name": "Atlantic Veterinary College",
+        "sourceFootprintVertices": 60,
+        "latticeSceneFootprintM2": 10398.756352566277,
+        "signedCentroidLonLat": [
+          -63.13713369315458,
+          46.25614110327056
+        ],
+        "signedVertexAverageLonLat": [
+          -63.1372306,
+          46.25612168333333
+        ],
+        "sourceFootprintWGS84": [
+          [
+            -63.137628,
+            46.256017
+          ],
+          [
+            -63.13769,
+            46.256123
+          ],
+          [
+            -63.137724,
+            46.256114
+          ],
+          [
+            -63.137803,
+            46.256263
+          ],
+          [
+            -63.137761,
+            46.256273
+          ],
+          [
+            -63.137859,
+            46.25647
+          ],
+          [
+            -63.137725,
+            46.256506
+          ],
+          [
+            -63.137792,
+            46.256625
+          ],
+          [
+            -63.137747,
+            46.256636
+          ],
+          [
+            -63.137787,
+            46.256714
+          ],
+          [
+            -63.137844,
+            46.2567
+          ],
+          [
+            -63.137986,
+            46.256984
+          ],
+          [
+            -63.137795,
+            46.257031
+          ],
+          [
+            -63.137805,
+            46.257055
+          ],
+          [
+            -63.137476,
+            46.257124
+          ],
+          [
+            -63.137311,
+            46.256852
+          ],
+          [
+            -63.137509,
+            46.256795
+          ],
+          [
+            -63.1375,
+            46.256781
+          ],
+          [
+            -63.137635,
+            46.256742
+          ],
+          [
+            -63.137646,
+            46.256762
+          ],
+          [
+            -63.137671,
+            46.256755
+          ],
+          [
+            -63.137591,
+            46.256614
+          ],
+          [
+            -63.137358,
+            46.256678
+          ],
+          [
+            -63.13724,
+            46.256489
+          ],
+          [
+            -63.137262,
+            46.256483
+          ],
+          [
+            -63.137221,
+            46.256405
+          ],
+          [
+            -63.136999,
+            46.25646
+          ],
+          [
+            -63.136899,
+            46.256299
+          ],
+          [
+            -63.137124,
+            46.256232
+          ],
+          [
+            -63.137079,
+            46.25616
+          ],
+          [
+            -63.137054,
+            46.256167
+          ],
+          [
+            -63.136999,
+            46.256054
+          ],
+          [
+            -63.137067,
+            46.256036
+          ],
+          [
+            -63.136987,
+            46.255893
+          ],
+          [
+            -63.137046,
+            46.255877
+          ],
+          [
+            -63.137005,
+            46.255802
+          ],
+          [
+            -63.136977,
+            46.255809
+          ],
+          [
+            -63.136912,
+            46.255695
+          ],
+          [
+            -63.136854,
+            46.255711
+          ],
+          [
+            -63.137009,
+            46.255986
+          ],
+          [
+            -63.136268,
+            46.256202
+          ],
+          [
+            -63.136054,
+            46.255842
+          ],
+          [
+            -63.136645,
+            46.255673
+          ],
+          [
+            -63.136627,
+            46.255643
+          ],
+          [
+            -63.136676,
+            46.255629
+          ],
+          [
+            -63.136519,
+            46.255363
+          ],
+          [
+            -63.136824,
+            46.255276
+          ],
+          [
+            -63.136751,
+            46.255154
+          ],
+          [
+            -63.136771,
+            46.25515
+          ],
+          [
+            -63.136768,
+            46.255143
+          ],
+          [
+            -63.13681,
+            46.255136
+          ],
+          [
+            -63.136954,
+            46.255246
+          ],
+          [
+            -63.136673,
+            46.255424
+          ],
+          [
+            -63.136841,
+            46.255541
+          ],
+          [
+            -63.137141,
+            46.255463
+          ],
+          [
+            -63.137275,
+            46.255671
+          ],
+          [
+            -63.137331,
+            46.255654
+          ],
+          [
+            -63.137509,
+            46.255935
+          ],
+          [
+            -63.137491,
+            46.25594
+          ],
+          [
+            -63.137531,
+            46.256044
+          ]
+        ],
+        "approximateChartBounds": [
+          751.3381526948425,
+          187.78755385795893,
+          934.3741185460315,
+          273.75435955334086
+        ],
+        "approximateNamedChartBounds": [
+          751,
+          166,
+          943,
+          269
+        ],
+        "approximateChartTargetCenter": [
+          843,
+          229
+        ],
+        "predictedChartCenter": [
+          843.148321306193,
+          239.20638843153733
+        ],
+        "leaveOneReferenceOutChartCentreRange": [
+          [
+            841.984766192104,
+            237.8161940186765
+          ],
+          [
+            844.3378299343583,
+            240.493964417536
+          ]
+        ],
+        "positiveSameTileFootprintOverlap": []
+      }
+    }
+  }
+}

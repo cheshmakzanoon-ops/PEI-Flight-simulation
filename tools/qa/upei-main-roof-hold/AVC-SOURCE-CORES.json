@@ -1,0 +1,335 @@
+{
+  "scope": "Historical stock footprint source characterization only, not held geometry fitting, current structures, or any full roof. Reserved block local checks near sampled interior only. Native projection not measured.",
+  "rawSha256": "255319810a6281c4010560a78ae70ee25c2a8de87961fad9072c35045c166dc8",
+  "existingStockTopSceneM": 45.137,
+  "oldFlatInteriorMedianAbsM": 10.159708023071289,
+  "oldFlatInteriorP90AbsM": 16.138023376464844,
+  "eligibleInteriorCells": 9325,
+  "coreCellsCovered": 4167,
+  "distinctHistoricalFlatCores": [
+    {
+      "id": 1,
+      "historicalDsmPlateM": 32.78047561645508,
+      "fitCells": 524,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 176,
+      "reservedP90M": 0.11497306823730469,
+      "supportCells": 695,
+      "nativeCentreM": [
+        2382456.787769784,
+        302762.535971223
+      ],
+      "observedBoundsInWindow": [
+        39,
+        54,
+        88,
+        119
+      ]
+    },
+    {
+      "id": 2,
+      "historicalDsmPlateM": 37.590335845947266,
+      "fitCells": 219,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 75,
+      "reservedP90M": 0.05090255290269852,
+      "supportCells": 293,
+      "nativeCentreM": [
+        2382435.6399317407,
+        302829.0802047782
+      ],
+      "observedBoundsInWindow": [
+        26,
+        9,
+        57,
+        37
+      ]
+    },
+    {
+      "id": 3,
+      "historicalDsmPlateM": 28.046117782592773,
+      "fitCells": 254,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 80,
+      "reservedP90M": 0.19612006843090057,
+      "supportCells": 334,
+      "nativeCentreM": [
+        2382568.149700599,
+        302711.36826347304
+      ],
+      "observedBoundsInWindow": [
+        154,
+        123,
+        191,
+        164
+      ]
+    },
+    {
+      "id": 4,
+      "historicalDsmPlateM": 29.123573303222656,
+      "fitCells": 471,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 221,
+      "reservedP90M": 0.3578815460205078,
+      "supportCells": 629,
+      "nativeCentreM": [
+        2382556.5715421303,
+        302760.2376788553
+      ],
+      "observedBoundsInWindow": [
+        131,
+        58,
+        195,
+        124
+      ]
+    },
+    {
+      "id": 5,
+      "historicalDsmPlateM": 28.729019165039062,
+      "fitCells": 191,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 63,
+      "reservedP90M": 0.1250537931919098,
+      "supportCells": 251,
+      "nativeCentreM": [
+        2382560.599601594,
+        302759.8824701195
+      ],
+      "observedBoundsInWindow": [
+        132,
+        55,
+        198,
+        126
+      ]
+    },
+    {
+      "id": 6,
+      "historicalDsmPlateM": 29.533748626708984,
+      "fitCells": 174,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 91,
+      "reservedP90M": 0.20233154296875,
+      "supportCells": 240,
+      "nativeCentreM": [
+        2382555.783333333,
+        302760.00833333336
+      ],
+      "observedBoundsInWindow": [
+        136,
+        63,
+        190,
+        119
+      ]
+    },
+    {
+      "id": 7,
+      "historicalDsmPlateM": 29.896028518676758,
+      "fitCells": 315,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 129,
+      "reservedP90M": 0.32954251766204834,
+      "supportCells": 423,
+      "nativeCentreM": [
+        2382556.060283688,
+        302760.3557919622
+      ],
+      "observedBoundsInWindow": [
+        139,
+        65,
+        188,
+        116
+      ]
+    },
+    {
+      "id": 8,
+      "historicalDsmPlateM": 30.28692626953125,
+      "fitCells": 133,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 59,
+      "reservedP90M": 0.20401839911937714,
+      "supportCells": 174,
+      "nativeCentreM": [
+        2382555.9540229887,
+        302760.4885057471
+      ],
+      "observedBoundsInWindow": [
+        143,
+        70,
+        183,
+        111
+      ]
+    },
+    {
+      "id": 9,
+      "historicalDsmPlateM": 30.531166076660156,
+      "fitCells": 117,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 56,
+      "reservedP90M": 0.2084369659423828,
+      "supportCells": 159,
+      "nativeCentreM": [
+        2382556.3427672954,
+        302760.4685534591
+      ],
+      "observedBoundsInWindow": [
+        146,
+        72,
+        181,
+        109
+      ]
+    },
+    {
+      "id": 10,
+      "historicalDsmPlateM": 42.174644470214844,
+      "fitCells": 90,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 41,
+      "reservedP90M": 0.4229278564453125,
+      "supportCells": 119,
+      "nativeCentreM": [
+        2382478.3151260503,
+        302771.3403361345
+      ],
+      "observedBoundsInWindow": [
+        73,
+        69,
+        98,
+        90
+      ]
+    },
+    {
+      "id": 11,
+      "historicalDsmPlateM": 42.176170349121094,
+      "fitCells": 107,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 50,
+      "reservedP90M": 0.43128278851509094,
+      "supportCells": 139,
+      "nativeCentreM": [
+        2382508.845323741,
+        302733.3920863309
+      ],
+      "observedBoundsInWindow": [
+        97,
+        103,
+        132,
+        131
+      ]
+    },
+    {
+      "id": 12,
+      "historicalDsmPlateM": 43.66310119628906,
+      "fitCells": 97,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 38,
+      "reservedP90M": 0.2718421518802643,
+      "supportCells": 129,
+      "nativeCentreM": [
+        2382424.9496124033,
+        302816.5620155039
+      ],
+      "observedBoundsInWindow": [
+        22,
+        26,
+        42,
+        43
+      ]
+    },
+    {
+      "id": 13,
+      "historicalDsmPlateM": 34.60905456542969,
+      "fitCells": 97,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 41,
+      "reservedP90M": 0.3530464172363281,
+      "supportCells": 128,
+      "nativeCentreM": [
+        2382556.3125,
+        302760.34375
+      ],
+      "observedBoundsInWindow": [
+        155,
+        82,
+        172,
+        99
+      ]
+    },
+    {
+      "id": 14,
+      "historicalDsmPlateM": 35.204742431640625,
+      "fitCells": 68,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 27,
+      "reservedP90M": 0.2501381039619446,
+      "supportCells": 91,
+      "nativeCentreM": [
+        2382462.489010989,
+        302747.35714285716
+      ],
+      "observedBoundsInWindow": [
+        62,
+        96,
+        77,
+        111
+      ]
+    },
+    {
+      "id": 15,
+      "historicalDsmPlateM": 44.848968505859375,
+      "fitCells": 94,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 39,
+      "reservedP90M": 0.2674453854560852,
+      "supportCells": 129,
+      "nativeCentreM": [
+        2382416.5620155036,
+        302805.49224806204
+      ],
+      "observedBoundsInWindow": [
+        15,
+        37,
+        33,
+        54
+      ]
+    },
+    {
+      "id": 16,
+      "historicalDsmPlateM": 44.34613037109375,
+      "fitCells": 84,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 35,
+      "reservedP90M": 0.27440181374549866,
+      "supportCells": 115,
+      "nativeCentreM": [
+        2382420.3173913043,
+        302810.1956521739
+      ],
+      "observedBoundsInWindow": [
+        18,
+        32,
+        37,
+        49
+      ]
+    },
+    {
+      "id": 17,
+      "historicalDsmPlateM": 30.81031036376953,
+      "fitCells": 41,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 13,
+      "reservedP90M": 0.11204146593809128,
+      "supportCells": 54,
+      "nativeCentreM": [
+        2382548.092592593,
+        302751.64814814815
+      ],
+      "observedBoundsInWindow": [
+        148,
+        89,
+        166,
+        107
+      ]
+    },
+    {
+      "id": 18,
+      "historicalDsmPlateM": 43.36688995361328,
+      "fitCells": 47,
+      "reservedCellsByOneCellUpperDevelopmentHalo": 23,
+      "reservedP90M": 0.31025615334510803,
+      "supportCells": 65,
+      "nativeCentreM": [
+        2382495.7,
+        302750.8692307692
+      ],
+      "observedBoundsInWindow": [
+        94,
+        92,
+        110,
+        108
+      ]
+    }
+  ]
+}
