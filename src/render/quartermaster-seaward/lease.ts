@@ -19,6 +19,7 @@ type Phase='inactive'|'waiting'|'ready'|'held'|'active';
 type Prepared={resident:QuartermasterStockResident;guard:QuartermasterGuardWitness;material:T.ShaderMaterial;
  stock:T.ShaderMaterial;geometry:T.BufferGeometry;program:OlearyProgramProof;targetBounds:readonly [number,number,number,number]};
 type Direct=T.WebGLRenderer['renderBufferDirect'];
+export type SortedSeawardCompanion=(owner:T.Mesh,original:T.BufferGeometry,forward:(g:T.BufferGeometry)=>void)=>boolean;
 const signedSpawn=[-63.1338,46.2190] as const;
 const common=(q:SeawardFrame)=>q.route===SEAWARD_ROUTE&&q.selected&&q.view===0&&q.status==='flying'&&q.peers;
 const closeBound=(b:readonly number[],p:T.Vector3)=>Math.hypot(Math.max(b[0]-p.x,0,p.x-b[2]),Math.max(0,Math.abs(p.y-Math.fround(P.geometry.y))-.02),Math.max(b[1]-p.z,0,p.z-b[3]));
@@ -149,7 +150,7 @@ export class SeawardRoofLease {
   }
   this.current=q.flight;this.phase='active';
  }
- render(q:SeawardFrame,stockFrame:()=>void){
+ render(q:SeawardFrame,stockFrame:()=>void,companion?:SortedSeawardCompanion){
   this.submitted=false;
   if(this.retired){stockFrame();return;}
   if(q.mode==='dispatch'){
@@ -176,7 +177,9 @@ export class SeawardRoofLease {
    if(open&&r.renderBufferDirect===shim&&this.prepared===p&&this.current===q.flight&&!used&&owner===p.resident.mesh&&geometry===p.geometry&&material===p.stock&&
       group===null&&camera===this.camera&&scene===this.scene&&this.drawRaster()&&this.ready(p)){
     used=true;
-    raw.call(r,camera,scene,geometry,p.material,owner,group);
+    if(!companion?.(p.resident.mesh,geometry,unchangedOrRetained=>{
+     raw.call(r,camera,scene,unchangedOrRetained,p.material,owner,group);
+    }))raw.call(r,camera,scene,geometry,p.material,owner,group);
     this.submitted=true;return;
    }
    return raw.call(r,...args);

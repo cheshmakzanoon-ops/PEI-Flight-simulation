@@ -1008,6 +1008,7 @@ export class Buildings {
     if(this.chunkObserver?.id===id){this.chunkObserver.content=undefined;this.chunkObserver.mesh=undefined;}
     if(this.opticalOwnerObserver?.id===id){this.opticalOwnerObserver.content=undefined;this.opticalOwnerObserver.mesh=undefined;}
     if(this.waterfrontOwnerObserver?.id===id){this.waterfrontOwnerObserver.content=undefined;this.waterfrontOwnerObserver.mesh=undefined;}
+    if(this.queensWallOwnerObserver?.id===id){this.queensWallOwnerObserver.content=undefined;this.queensWallOwnerObserver.mesh=undefined;}
     if(this.eastVillageObserver?.id===id){this.eastVillageObserver.content=undefined;this.eastVillageObserver.mesh=undefined;}
     this.eastRoofLeases.get(m)?.();this.eastRoofLeases.delete(m);
     this.elmiraLeases.get(m)?.();this.elmiraLeases.delete(m);
@@ -1193,11 +1194,16 @@ export class Buildings {
  }
  private waterfrontOwnerObserver?:{id:string;offset:number;size:number;content?:ArrayBuffer;mesh?:THREE.Mesh};
  private opticalOwnerObserver?:{id:string;offset:number;size:number;content?:ArrayBuffer;mesh?:THREE.Mesh};
+ private queensWallOwnerObserver?:{id:string;offset:number;size:number;content?:ArrayBuffer;mesh?:THREE.Mesh};
  /** Exact original streamed building leases. The original mesh keeps its stock place in the draw order. */
+ observeQueensWaterfrontWallOwner(){
+  if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557')return;
+  return this.observeExactOpticalOwner('q12000111',2066452,11843,'queensWallOwnerObserver');
+ }
  observeEastRimOwner(){return this.observeExactOpticalOwner('q1333',3260377,9073);}
  observeSpinnakersFacadeOwner(){
   if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557')return;
-  const read=this.observeExactOpticalOwner('q032001',710787,20163,true);
+  const read=this.observeExactOpticalOwner('q032001',710787,20163,'waterfrontOwnerObserver');
   return ()=>{
    const q=read();if(!q)return;
    return {...q,pairedCohortRoots:()=>{
@@ -1209,12 +1215,13 @@ export class Buildings {
  }
  observeHangar9Owner(){return this.observeExactOpticalOwner('q0322',1073076,15510);}
  observeNorthCapeVisitorOwner(){return this.observeExactOpticalOwner('q2232',3842247,787);}
- private observeExactOpticalOwner(id:string,offset:number,size:number,waterfront=false){
+ private observeExactOpticalOwner(id:string,offset:number,size:number,
+  slot:'opticalOwnerObserver'|'waterfrontOwnerObserver'|'queensWallOwnerObserver'='opticalOwnerObserver'){
   const q={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
-  if(waterfront)this.waterfrontOwnerObserver=q;else this.opticalOwnerObserver=q;
+  this[slot]=q;
   return ()=>{
    const wire=q.content,mesh=q.mesh;
-   const current=()=>!!mesh&&!!wire&&(waterfront?this.waterfrontOwnerObserver:this.opticalOwnerObserver)===q&&q.mesh===mesh&&q.content===wire&&
+   const current=()=>!!mesh&&!!wire&&this[slot]===q&&q.mesh===mesh&&q.content===wire&&
     mesh.parent===this.scene&&mesh.visible&&this.meshes.get(q.id)===mesh&&this.wanted.has(q.id);
    if(!current()||!mesh||!wire||!(mesh.material instanceof THREE.ShaderMaterial))return;
    return {wire,mesh:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,current};
@@ -1307,6 +1314,7 @@ export class Buildings {
    let features:Bldg[],ownerBytes:ArrayBuffer|undefined,barnBytes:ArrayBuffer|undefined,stationBytes:ArrayBuffer|undefined,stDavidsBytes:ArrayBuffer|undefined,massingChunk:string|undefined;
    const observer=this.chunkObserver,tapped=observer&&observer.id===tile.id&&observer.offset===tile.offset&&observer.size===tile.bytes;
    const rim=[this.opticalOwnerObserver,this.waterfrontOwnerObserver].find(q=>q?.id===tile.id&&q.offset===tile.offset&&q.size===tile.bytes),rimTap=!!rim;
+   const queens=this.queensWallOwnerObserver,queensTap=queens&&queens.id===tile.id&&queens.offset===tile.offset&&queens.size===tile.bytes;
    const eye=this.eastVillageObserver,eastVillageTap=eye&&eye.id===tile.id&&eye.offset===tile.offset&&eye.size===tile.bytes;
    const seawardRoofTap=this.seawardRoofWatch&&!!this.residentProofIndex&&tile.id==='q12000111'&&tile.offset===2066452&&tile.bytes===11843;
    let seawardRoofBytes:ArrayBuffer|undefined;
@@ -1321,7 +1329,7 @@ export class Buildings {
    let primBytes:ArrayBuffer|undefined;
    const terminal=this.terminalWallFactory&&!this.spinnakers&&downtown?.id===TERMINAL_WIRE.id?this.terminalWallFactory:undefined;
    let terminalBytes:ArrayBuffer|undefined;
-   if(ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||kings||nativeChurch||seawardRoofTap){
+   if(ordinaryEast||vicVacant||candidate||capitalCandidate||daltonCandidate||tignishCandidate||elmiraCandidate||princeCandidate||rusticoCandidate||standardRusticoCandidate||newGlasgowRoofCandidate||harbourRoofCandidate||olearyAccessCandidate||sourisWestCandidate||foundersWest||tryStation||tryStDavids||schoolLink||east||downtown||tryPointPrim||seacow||knight||dalvay||oleary||standardIndustrial||olearyRoofCandidate||tapped||eastVillageTap||rimTap||queensTap||kings||nativeChurch||seawardRoofTap){
     const raw=await this.pack.read(tile.offset,tile.bytes);
     if(this.qaOrdinaryTile(tile))qaEnvelopeWire=raw; // borrow existing signed read; never change read/decode path
     // Only the signed downtown chunk needs this check, with no duplicate
@@ -1330,7 +1338,7 @@ export class Buildings {
     features=await Buildings.decodeChunk(raw);
     if(schoolLink)schoolWire=raw;
     if(foundersWest)foundersWire=raw;
-    if(tapped||eastVillageTap||rimTap)observed=raw;
+    if(tapped||eastVillageTap||rimTap||queensTap)observed=raw;
     if(ordinaryEast)eastRoofsWire=raw;
     if(seawardRoofTap)seawardRoofBytes=raw;
     if(kings)kingsWire=raw;
@@ -1380,6 +1388,7 @@ export class Buildings {
     mesh.userData.victoriaVacancy=true;
    if(tapped&&observer){observer.content=observed;observer.mesh=mesh;}
    if(rimTap&&rim){rim.content=observed;rim.mesh=mesh;}
+   if(queensTap&&this.queensWallOwnerObserver===queens){queens.content=observed;queens.mesh=mesh;}
    if(eastVillageTap&&eye){eye.content=observed;eye.mesh=mesh;}
    if(seawardRoofBytes&&this.residentProofIndex&&this.atlasHash)
     this.seawardRoofSource={mesh,wire:seawardRoofBytes,index:this.residentProofIndex,rows:features.length,atlas:this.atlasHash};

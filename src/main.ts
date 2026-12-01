@@ -1,3 +1,4 @@
+import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
 import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
 import {SpinnakersStreet,SPINNAKERS_STREET_ROUTE,SPINNAKERS_STREET_PROJECTION} from './render/summerside-street-grade/session.ts';
@@ -1254,6 +1255,13 @@ async function run(){
     if(after==='dispatch'&&shoulderAllowed&&ui.selected===activeSite&&SITES[activeSite]?.id==='kings-fields'&&f.time>0)reposition(activeSite);
    }
    if(before==='dispatch'&&after!=='flight')seawardRoof?.reset();
+   if(seawardRoof&&after==='dispatch'&&before!=='dispatch'&&ui.selected===activeSite&&
+      SITES[activeSite]?.id===SEAWARD_ROUTE&&f.time>0){
+    // Choose departure (not Resume) returns to the original harbour spawn
+    // before the independently signed roof/wall checks can run a new visit.
+    seawardRoof.reset();
+    reposition(activeSite);
+   }
    if(basinFinishAsked&&(after==='dispatch'||before==='dispatch'&&after!=='flight')){
     resetBasinFinish();
     // Re-arm from the same original spawn after actually choosing a departure
@@ -1506,8 +1514,11 @@ async function run(){
  const sourisEastShadows=showBuildingShadows&&renderer.capabilities.maxTextureSize>=1536?world.buildingShadows:undefined;
  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
+ const waterfrontWallsRequested=!!seawardRoof;
+ let queensWallOwner:ReturnType<Buildings['observeQueensWaterfrontWallOwner']>;
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
   if(summerFacadeEntry)summerFacadeRead=v.observeSpinnakersFacadeOwner();
+  if(waterfrontWallsRequested)queensWallOwner=v.observeQueensWaterfrontWallOwner();
   if(side4SupportedSearch)v.enableOrdinarySourisFaceSource();
   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
   else if(standardModules&&standardEnvelope?.state==='requested')v.qaEnableOrdinaryV2(standardModules[0]);
@@ -1880,7 +1891,7 @@ async function run(){
   try{
    const stopSouth21=world.beginSouth21RimDraw(camera);
    try{
-    if(seawardRoof&&SITES[activeSite].id===SEAWARD_ROUTE)seawardRoof.render(seawardFrame(),()=>renderer.render(scene,camera));
+    if(seawardRoof&&SITES[activeSite].id===SEAWARD_ROUTE)seawardRoof.render(seawardFrame(),()=>renderer.render(scene,camera),queensWaterfrontWalls?.cooperate);
     else if(basinFinish)basinFinish.render(basinFrame(),()=>renderer.render(scene,camera));
     else if(railShingle)railShingle.render(railFrame(),()=>renderer.render(scene,camera));
     else if(seacowClay)seacowClay.render(()=>renderer.render(scene,camera));
@@ -2233,7 +2244,7 @@ async function run(){
   let allowed:boolean|undefined;
   ctownCap.draw(f,()=>allowed??=cap44Permit('flight'),stockAndSourisWorld);
  };
- const drawWorld=()=>{
+ const originalQueensWaterfrontWorld=()=>{
   if(!spinnakersStreet){otherWorld();return;}
   if(ui.mode==='dispatch'){
    const frame=renderer.info.render.frame;
@@ -2249,6 +2260,21 @@ async function run(){
    else otherWorld();
   });
  };
+ const queensWaterfrontWalls=waterfrontWallsRequested?new QueensWallSeat({renderer,camera,scene,source:()=>queensWallOwner?.(),
+  frame:()=>{
+   const site=SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite;
+   const gl=renderer.getContext();
+   return {mode:ui.mode,flight:f,dispatch:site&&ui.mode==='dispatch'&&seawardRoof?.state.phase==='ready',
+    active:site&&(ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'&&seawardRoof?.state.phase==='active',
+    inRaster:site&&view===0&&renderer.sortObjects&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&
+     !showBuildingShadows&&!renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&
+     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&
+     gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&camera.aspect===1200/760&&
+     camera.layers.mask===1&&camera.fov===53&&camera.near===.08&&camera.far===350000};
+  },
+ }):undefined;
+ renderer.domElement.addEventListener('webglcontextlost',()=>queensWaterfrontWalls?.dispose(),{once:true});
+ const drawWorld=()=>queensWaterfrontWalls?queensWaterfrontWalls.paint(originalQueensWaterfrontWorld):originalQueensWaterfrontWorld();
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
  const basinContactReady=()=>basinRaster()&&world.basinStandardCoastReady({x:f.x,z:f.z,reserve:basinSweep});
