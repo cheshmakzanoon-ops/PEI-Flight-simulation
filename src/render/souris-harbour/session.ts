@@ -3,6 +3,7 @@ import {Group, Mesh,Texture} from 'three';
 import {unpackGzip} from '../../sim/compression.ts';
 import {olearyLinkPrograms} from '../oleary-railway/program-gate.ts';
 import type {HarbourOwner} from './geometry.ts';
+import type {RoadRoofChoice,SourceLease as PavementRoofSource} from '../souris-road-join/junction/native.types.ts';
 import type {detachedRoofCompose} from './compose-roof.ts';
 import {submitHarbourFrame} from './submission.ts';
 import {StableDispatchOwner,holdsDispatchAttempt} from './dispatch-owner.ts';
@@ -43,6 +44,7 @@ export class SourisHarbourSession<Flight extends object>{
  private abovePending?:AbortController;
  private attemptedAbove=false;
  private mountedAbove?:AboveGrade;
+ private roadRoofSlot?:RoadRoofChoice;
  private ready?:Art;
  private active?:Art&{flight:Flight};
  private blocked=false;
@@ -190,6 +192,22 @@ export class SourisHarbourSession<Flight extends object>{
    q.material.uniforms.capMap75===roof.uniforms.capMap75&&roof.uniforms.capMap75?.value instanceof Texture&&
    q.material.uniforms.srsWestLive===roof.uniforms.srsWestLive;
  }
+ /** Read-only original composed roof source for optional pavement prep.
+  * The pavement preflight binds its existing eight exact banks separately. */
+ junctionRoofSource():PavementRoofSource|undefined{
+  const a=this.ready;
+  if(!a?.roof||!this.contactRoofPrepared)return;
+  const {owner,roof,lease}=a,serial=this.serial;
+  return {mesh:owner.mesh,scene:owner.scene,prefix:lease.geometry,donor:lease.donor,current:()=>
+   serial===this.serial&&owner.current()&&a.linked()&&roof.linked()&&
+   ((this.ready?.lease===lease&&this.ready.roof===roof)||(this.active?.lease===lease&&this.active.roof===roof))};
+ }
+ /** Only available inside the existing selected physical Harbour draw.
+  * Tests/polls outside the actual geometry bracket cannot mint a slot. */
+ get junctionRoofDuringDraw(){
+  const q=this.roadRoofSlot;
+  return q?.live()?q:undefined;
+ }
  get inFlight(){return !!this.active;}
  draw(flight:Flight,ok:Permit,original:()=>void,groundCurrent:Permit=()=>false){
   const q=this.active;
@@ -213,10 +231,24 @@ export class SourisHarbourSession<Flight extends object>{
     count:a.geometry.index.count,material:mount,
     live:()=>!!above&&q.linked()&&!!roof?.linked()&&above.submitting()
    }:undefined;
+   const selected=above?.geometry??a.geometry;
+   // Read-only positive selection uses EXACTLY the original native
+   // submission gate below, not a hopeful future prefix fallback.
+   const drawable=()=>q.linked()&&(above?above.submitting()&&groundCurrent():a.submitting())&&(!liveRoof||!!roof?.linked());
+   if(liveRoof&&roof){
+    const u=roof.seat.material.uniforms;
+    const choice:RoadRoofChoice={mesh,scene,geometry:selected,prefix:a.geometry,donor:a.donor,branch:above?'above-grade':'published',
+     live:()=>this.roadRoofSlot===choice&&this.active===q&&this.failsafe&&mesh.geometry===selected&&mesh.material===a.donor&&
+       drawable()&&u.capGain75?.value===1&&u.srsWestLive?.value===1&&u.capMap75?.value instanceof Texture&&
+       (!above||(above===q.aboveGrade&&above===this.mountedAbove&&above.gain.value===1&&
+        above.material.uniforms.capGain75===u.capGain75&&above.material.uniforms.capMap75===u.capMap75&&
+        above.material.uniforms.srsWestLive===u.srsWestLive))};
+    this.roadRoofSlot=choice;
+   }
    const used=submitHarbourFrame({renderer:q.renderer,camera:q.camera,scene,mesh,
-    old:a.old,donor:a.donor,geometry:above?.geometry??a.geometry,material:above?.material??mount},
+    old:a.old,donor:a.donor,geometry:selected,material:above?.material??mount},
     ()=>{
-     const live=q.linked()&&(above?above.submitting()&&groundCurrent():a.submitting())&&(!liveRoof||!!roof?.linked());
+     const live=drawable();
      if(above&&!live)lostAbove=true;
      return live;
     },original,prefix);
@@ -224,7 +256,7 @@ export class SourisHarbourSession<Flight extends object>{
   }catch(error){this.reset(true);throw error;}finally{
    if(liveRoof){roof!.seat.gain.value=0;mount.uniformsNeedUpdate=true;}
    if(above){above.gain.value=0;above.material.uniformsNeedUpdate=true;}
-   this.mountedAbove=undefined;this.failsafe=false;
+   this.mountedAbove=undefined;this.roadRoofSlot=undefined;this.failsafe=false;
    if(above&&lostAbove&&q.aboveGrade===above){above.dispose();q.aboveGrade=undefined;}
   }
  }
@@ -233,7 +265,7 @@ export class SourisHarbourSession<Flight extends object>{
   this.ownerHistory.clear();
   this.pending?.abort();this.pending=undefined;
   this.roofPending?.abort();this.roofPending=undefined;
-  this.abovePending?.abort();this.abovePending=undefined;this.mountedAbove=undefined;this.attemptedAbove=false;
+  this.abovePending?.abort();this.abovePending=undefined;this.mountedAbove=undefined;this.roadRoofSlot=undefined;this.attemptedAbove=false;
   disposeArt(this.ready);disposeArt(this.active);
   this.ready=undefined;this.active=undefined;this.paint=false;this.blocked=block;
  }

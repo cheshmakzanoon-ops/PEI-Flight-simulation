@@ -15,6 +15,7 @@ export class SourisContactSession<Flight extends object>{
  private active?:Ready&{motion:Flight};
  private fence=0;
  private blocked=false;
+ private submitted?:Ready;
  private ownerHistory=new StableDispatchOwner();
  wait(prepare:Permit,owner:()=>OriginalSourisGround|undefined,scene:Scene,camera:Camera,renderer:WebGLRenderer){
   if(!prepare()){this.reset();return;}
@@ -63,6 +64,8 @@ export class SourisContactSession<Flight extends object>{
    }
   });
  }
+ /** Existing signed contact must have returned from its own sorted draw. */
+ get submittedReceiver(){return this.submitted?.lease.receiver;}
  get reliefReady(){return this.ready?.linked()===true&&this.ready.lease.current();}
  get reliefAlive(){return this.active?.linked()===true&&this.active.lease.current();}
  start(yes:boolean,permit:Permit){
@@ -80,11 +83,13 @@ export class SourisContactSession<Flight extends object>{
   const current=()=>this.active===a&&a.motion===motion&&a.linked()&&a.lease.current()&&permit();
   if(!current()){this.reset(true);body();return;}
   const k=a.lease;
-  if(!submitSourisGroundFrame({renderer:a.renderer,camera:a.camera,scene:k.scene,mesh:k.receiver,geometry:k.geometry,
-     stock:k.stock,art:k.material,live:current,gain:b=>k.set(b)},body))this.reset(true);
+  try{
+   if(!submitSourisGroundFrame({renderer:a.renderer,camera:a.camera,scene:k.scene,mesh:k.receiver,geometry:k.geometry,
+      stock:k.stock,art:k.material,live:current,gain:b=>k.set(b),submitted:()=>{this.submitted=a;}},body))this.reset(true);
+  }finally{if(this.submitted===a)this.submitted=undefined;}
  }
  reset(block=false){
-  this.fence++;this.ownerHistory.clear();this.pending?.abort();this.pending=undefined;
+  this.submitted=undefined;this.fence++;this.ownerHistory.clear();this.pending?.abort();this.pending=undefined;
   this.ready?.lease.dispose();this.active?.lease.dispose();this.ready=undefined;this.active=undefined;this.blocked=block;
  }
 }

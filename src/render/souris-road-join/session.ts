@@ -1,6 +1,5 @@
-import type {BufferGeometry,Mesh,Material} from 'three';
+import type {JoinedRoad,RoadOwner as Owner} from './junction/native.types.ts';
 import {prepareSourisCorner,SOURIS_JOIN_MATERIAL} from './geometry.ts';
-type Owner=Readonly<{mesh:Mesh,geometry:BufferGeometry,material:Material,sourceRoad:string,current:()=>boolean}>;
 type Prepared=NonNullable<Awaited<ReturnType<typeof prepareSourisCorner>>>;
 type Lease={o:Owner,a:Prepared};
 type Permit=()=>boolean;
@@ -25,6 +24,11 @@ export class SourisCornerSession<Flight extends object>{
     this.ready={o,a:value};
   }).catch(()=>{if(turn===this.turn)this.attempted=true}).finally(()=>{if(this.draft===o)this.draft=undefined;});
  }
+ /** Read the already verified unmounted geometry; never create a new owner. */
+ joinedSource():JoinedRoad|undefined{
+  const q=this.ready;
+  if(q?.a.current())return {owner:q.o,joined:q.a.geometry};
+ }
  snapshot(approved:boolean,ok:Permit){
   const q=this.ready;
   this.attempted=true;
@@ -34,17 +38,21 @@ export class SourisCornerSession<Flight extends object>{
   this.ready=undefined;
   return (flight:Flight)=>{if(this.attempted&&q.a.current())this.active={...q,flight};else q.a.dispose();};
  }
- draw(f:Flight,ok:Permit,body:()=>void){
+ draw(f:Flight,ok:Permit,body:()=>void,coat?:(q:JoinedRoad,paint:()=>void)=>void){
   const q=this.active;
   if(!q){body();return;}
   if(f!==q.flight||!ok()||!q.a.current()||q.o.mesh.geometry!==q.o.geometry||
    q.o.mesh.material!==q.o.material){this.reset(true);body();return;}
   const original=q.o.geometry;
-  try{q.o.mesh.geometry=q.a.geometry;body();}
-  finally{
-   if(q.o.mesh.geometry===q.a.geometry)q.o.mesh.geometry=original;
-   else this.reset(true);
-  }
+  const joined=()=>{
+   try{q.o.mesh.geometry=q.a.geometry;body();}
+   finally{
+    if(q.o.mesh.geometry===q.a.geometry)q.o.mesh.geometry=original;
+    else this.reset(true);
+   }
+  };
+  if(coat)coat({owner:q.o,joined:q.a.geometry},joined);
+  else joined();
  }
  reset(consumed=false){
   ++this.turn;

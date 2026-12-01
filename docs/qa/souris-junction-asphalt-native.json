@@ -1,0 +1,257 @@
+{
+  "scope": "1200×760, DPR 1, Standard Chase, neutral original departure",
+  "publishedBaseline": "3fb874bef21427edb1ef26c839a944fa501bd054",
+  "vettedCompiledClosure": "172166537049a82e2ded9d150c91d9417d85df72e4cb372eb766528b88596309",
+  "mockAndProjectTests": 1217,
+  "sameSourceRoadPositionNormalColourAndSurface": true,
+  "sameSignedGroundPositionUVAndIndices": true,
+  "samePassingCandidateBanksAtFourNaturalCutsPerCase": true,
+  "native": {
+    "normal": {
+      "status": "PASS_Q827_COMBINED_NORMAL",
+      "receiptSha256": "2e864349715d670379910b478adfdc022814baca8bb2bd2a5689ed1b790efd41",
+      "actualPhysicalSha256": "31820aafe310152ae0670c53a6932eb7fd8eda217413303bae02313c48c58b64",
+      "transfers": {
+        "aboveGrade": [
+          200,
+          "4c8f1de54dcdbd7dbac6502267b99aa0d209966a8e32d75b3477a1c7b35eec01"
+        ],
+        "roof": [
+          200,
+          "48d340e464bf04cc4f375f914cd78039fc26293d3bd3969903e81558ab543dda"
+        ],
+        "wall": [
+          200,
+          "bc01fd24175febbd4e20a2b68678b0f34602fbfdb3198ea3d645894ddaedfe9b"
+        ],
+        "ground": [
+          200,
+          "d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4"
+        ],
+        "roadFinish": [
+          200,
+          "985654bef3c656f76910724480e0090aec9081a183006f1e5b6ac3b3e08781c1"
+        ]
+      },
+      "startFrame": 96,
+      "cuts": [
+        {
+          "frame": 245,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            50446,
+            50450,
+            50460
+          ]
+        },
+        {
+          "frame": 248,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            50911,
+            50915,
+            50925
+          ]
+        },
+        {
+          "frame": 253,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            51686,
+            51690,
+            51700
+          ]
+        },
+        {
+          "frame": 257,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            52306,
+            52310,
+            52320
+          ]
+        }
+      ]
+    },
+    "missing-houses": {
+      "status": "PASS_Q827_COMBINED_MISSING_HOUSES",
+      "receiptSha256": "44d084d1a90eb258f8aa5c07a7e14bc857eb1b6c9f8f7b8eb9ab767cb892c673",
+      "actualPhysicalSha256": "23eb6b906bff61569677aeb68180e4cde6d75f707dc80ae5393c48414193113b",
+      "transfers": {
+        "aboveGrade": [
+          404,
+          "4c8f1de54dcdbd7dbac6502267b99aa0d209966a8e32d75b3477a1c7b35eec01"
+        ],
+        "roof": [
+          200,
+          "48d340e464bf04cc4f375f914cd78039fc26293d3bd3969903e81558ab543dda"
+        ],
+        "wall": [
+          200,
+          "bc01fd24175febbd4e20a2b68678b0f34602fbfdb3198ea3d645894ddaedfe9b"
+        ],
+        "ground": [
+          200,
+          "d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4"
+        ],
+        "roadFinish": [
+          200,
+          "985654bef3c656f76910724480e0090aec9081a183006f1e5b6ac3b3e08781c1"
+        ]
+      },
+      "startFrame": 85,
+      "cuts": [
+        {
+          "frame": 235,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 22065,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            47580,
+            47584,
+            47594
+          ]
+        },
+        {
+          "frame": 239,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 22065,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            48200,
+            48204,
+            48214
+          ]
+        },
+        {
+          "frame": 244,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 22065,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            48975,
+            48979,
+            48989
+          ]
+        },
+        {
+          "frame": 248,
+          "roadGain": 1,
+          "roadVertices": 8427,
+          "roofIndices": 22065,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            49595,
+            49599,
+            49609
+          ]
+        }
+      ]
+    },
+    "missing-road": {
+      "status": "PASS_Q827_COMBINED_MISSING_ROAD",
+      "receiptSha256": "8cc4d2b57665c102959e6f78707f7ee64d457dbcae69eabfef3c77f02821e1bb",
+      "actualPhysicalSha256": "7113e85a128dfe3f5c7fb497ae3c60352ad8432235d1be11b7fb3a4d5107e6ef",
+      "transfers": {
+        "aboveGrade": [
+          200,
+          "4c8f1de54dcdbd7dbac6502267b99aa0d209966a8e32d75b3477a1c7b35eec01"
+        ],
+        "roof": [
+          200,
+          "48d340e464bf04cc4f375f914cd78039fc26293d3bd3969903e81558ab543dda"
+        ],
+        "wall": [
+          200,
+          "bc01fd24175febbd4e20a2b68678b0f34602fbfdb3198ea3d645894ddaedfe9b"
+        ],
+        "ground": [
+          200,
+          "d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4"
+        ],
+        "roadFinish": [
+          404,
+          "985654bef3c656f76910724480e0090aec9081a183006f1e5b6ac3b3e08781c1"
+        ]
+      },
+      "startFrame": 92,
+      "cuts": [
+        {
+          "frame": 240,
+          "roadGain": null,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            49169,
+            49174,
+            49184
+          ]
+        },
+        {
+          "frame": 244,
+          "roadGain": null,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            49790,
+            49794,
+            49804
+          ]
+        },
+        {
+          "frame": 249,
+          "roadGain": null,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            50565,
+            50569,
+            50579
+          ]
+        },
+        {
+          "frame": 253,
+          "roadGain": null,
+          "roadVertices": 8427,
+          "roofIndices": 23667,
+          "groundIndices": 75264,
+          "groundGain": 1,
+          "drawOrder": [
+            51185,
+            51189,
+            51199
+          ]
+        }
+      ]
+    }
+  }
+}

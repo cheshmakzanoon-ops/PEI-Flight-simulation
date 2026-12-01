@@ -5,7 +5,7 @@ import type {BufferGeometry,Camera,Mesh,Scene,ShaderMaterial,WebGLRenderer} from
 type Args=Parameters<WebGLRenderer['renderBufferDirect']>;
 export type CurrentSourisGround=Readonly<{
  renderer:WebGLRenderer;camera:Camera;scene:Scene;mesh:Mesh;geometry:BufferGeometry;
- stock:ShaderMaterial;art:ShaderMaterial;live:()=>boolean;gain:(s:boolean)=>void;
+ stock:ShaderMaterial;art:ShaderMaterial;live:()=>boolean;gain:(s:boolean)=>void;submitted?:()=>void;
 }>;
 export function submitSourisGroundFrame(q:CurrentSourisGround,paint:()=>void){
  const {renderer:r,mesh,geometry,stock,art}=q;
@@ -21,7 +21,7 @@ export function submitSourisGroundFrame(q:CurrentSourisGround,paint:()=>void){
   if(this===r&&o===mesh){
    if(!used&&camera===q.camera&&scene===q.scene&&g===geometry&&m===stock&&k===null&&q.live()){
     used=true;
-    try{q.gain(true);return Reflect.apply(draw,this,[camera,scene,g,art,o,k]);}
+    try{q.gain(true);const result=Reflect.apply(draw,this,[camera,scene,g,art,o,k]);q.submitted?.();return result;}
     finally{q.gain(false);}
    }
    if(used)displaced=true;
