@@ -134,6 +134,8 @@ import {ReliefPacks} from './sim/relief-pack.ts';
 import { DIALS, dialAngle } from './render/instruments.ts';
 import { equivalentAirspeed } from './sim/aerodynamics.ts';
 import * as THREE from 'three';
+import {hasIndependentOlearyExteriorApproval} from './render/oleary-inboard/admission.ts';
+import {OlearyTwoExteriorSeat} from './render/oleary-inboard/lifecycle.ts';
 import {loadBowleyPond} from './sim/bowley-pond.ts';
 import { loadAtlas, World } from './render/world.ts';
 import { loadForestHeights } from './sim/forest-heights.ts';
@@ -717,6 +719,9 @@ async function run(){
  const olDryTarget='oleary-railway-low',olEntryPath=location.href;
  const olDryAllowed=location.search==='';type OlModule=typeof import('./render/oleary-pavement/lease.ts');
  let olDrySeat=olDryAllowed?optionalRoadAdmission<typeof f>():undefined;
+ const olearyExterior=olDryAllowed&&hasIndependentOlearyExteriorApproval()?
+  new OlearyTwoExteriorSeat<typeof f>(hasIndependentOlearyExteriorApproval):undefined;
+ let canCheckOlearyExterior=()=>false;
  let olDryActor:Awaited<ReturnType<OlModule['prepareDetachedOlearyRoad']>>;
  const stopOlDry=()=>{olDrySeat?.retire();olDryActor=undefined;};
  const refreshOlDry=()=>{if(olDryAllowed){stopOlDry();olDrySeat=optionalRoadAdmission<typeof f>();}};
@@ -1119,6 +1124,10 @@ async function run(){
   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
+  const exteriorAtBegin=olearyExterior?.begin(trustedBegin&&!requestedBuildingPreview,
+   !!olDryGate&&i===ui.selected&&i===activeSite&&ui.mode==='dispatch'&&canCheckOlearyExterior()&&
+   buildings?.standardIndustrialReady===true&&buildings?.standardOlearyStationReady===true,
+   ()=>olDrySeat?.phase()==='active');
   reposition(i);
   startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
@@ -1142,6 +1151,7 @@ async function run(){
   quayAdmitted=quaySeat?.beginFlight(f,quayFromDispatch)===true;
   standardLakeSeat?.beginFlight(f,lakeFromDispatch);cavendishSeat?.begin(f,cavendishFromDispatch);
   princeLowFieldSeat?.beginFlight(f,princeLowFieldFromDispatch);ui.departure(i);
+  exteriorAtBegin?.(f); // Original road is active and the real UI is now in Flight.
  };
  ui=new UI(terrain,input,{start,resume:()=>ui.set('flight'),view:cameraCycle,sound:()=>void audio.toggle().then(v=>ui.setSound(v)).catch(()=>{}),pause,restart:()=>start(activeSite),
   engineState:()=>({out:f.engineOut,airborne:f.status==='flying'}),
@@ -1150,6 +1160,7 @@ async function run(){
    if(ui.mode!=='dispatch')return;
    if(basinCoast&&SITES[i]?.id!==BASIN_CANNERY_ROUTE){leaveBasinCoast(i);return;}
    if(i!==activeSite&&olDryAllowed){if(SITES[i]?.id===olDryTarget)refreshOlDry();else stopOlDry();}
+   if(i!==activeSite)olearyExterior?.reset();
    if(i!==activeSite&&side4SupportedSearch){
     if(SITES[i]?.id===SOURIS_SIDE4_ROUTE)freshSide4();else retireSide4();
    }
@@ -1173,6 +1184,7 @@ async function run(){
   },
   modeChanged:(before,after)=>{
    if(after==='dispatch'&&before!=='dispatch')spinnakersStreet?.reset();
+   if(after==='dispatch'&&before!=='dispatch')olearyExterior?.reset();
    if(after==='dispatch'&&before!=='dispatch')contactGround?.reset();
    else if(after!=='dispatch'&&after!=='flight')contactGround?.reset(true);
    if(after==='dispatch'&&before!=='dispatch')ctownCap?.reset();
@@ -1329,13 +1341,19 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{olearyExterior?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
  window.addEventListener('pagehide',()=>{junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
  window.addEventListener('popstate',()=>{junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);},{once:true});
  if(olDryAllowed){
   window.addEventListener('pagehide',stopOlDry,{once:true});
+  if(olearyExterior){
+   const clear=()=>olearyExterior.reset(false);
+   window.addEventListener('pagehide',clear,{once:true});
+   window.addEventListener('popstate',clear);
+   renderer.domElement.addEventListener('webglcontextlost',clear,{once:true});
+  }
   window.addEventListener('popstate',stopOlDry);
   renderer.domElement.addEventListener('webglcontextlost',stopOlDry,{once:true});
  }
@@ -1852,7 +1870,10 @@ async function run(){
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
  };
- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(submitWorld):submitWorld();
+ const retainedOlearyPair=()=>buildings?.standardIndustrialDrawn===true&&buildings?.standardOlearyStationDrawn===true;
+ const ordinaryOlearyPaint=()=>olearyExterior?
+  olearyExterior.paint(f,retainedOlearyPair()&&canCheckOlearyExterior(),submitWorld):submitWorld();
+ const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(ordinaryOlearyPaint):submitWorld();
  let envelopeInputNeutral=true;
  const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1])=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
@@ -1979,6 +2000,25 @@ async function run(){
   return !!t?.fine&&!!p&&t.fine===p.mesh&&p.stock===t.fine.material&&t.fine.geometry.index?.count===75264&&
    !!mainland&&terrainSha===CANOPY_FENCE.pins.terrain&&cover.sourceSha===CANOPY_FENCE.pins.cover&&
    cover.sourceDecodedSha===CANOPY_FENCE.pins.coverDecoded&&roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road;
+ };
+ if(olearyExterior)canCheckOlearyExterior=()=>standardIndustrial&&standardOlearyStation&&!!mainland&&
+  location.href===olEntryPath&&!location.hash&&SITES[activeSite]?.id===olDryTarget&&ui.selected===activeSite&&view===0&&
+  (ui.mode==='dispatch'?olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady():
+   ui.mode==='flight'&&olDrySeat?.phase()==='active'&&olDryActor?.oldLive()===true)&&
+  !!buildings&&buildings.sourceAtlasSha256===CANOPY_FENCE.pins.buildings&&olDryGround()&&olDryRaster();
+ const warmOlearyExterior=()=>{
+  if(!olearyExterior||!buildings||!canCheckOlearyExterior()||ui.mode!=='dispatch')return;
+  const b=buildings,d=b.diagnostics(),w=world.detailState();
+  const source=b.ordinaryOlearyExteriorSource;
+  if(!source||!d.ready||d.loading||d.pending||d.failed||!w.ready||w.loading)return;
+  const current=()=>buildings===b&&b.ordinaryOlearyExteriorSource===source&&source.current()&&canCheckOlearyExterior();
+  const preparing=()=>current()&&ui.mode==='dispatch'&&b.standardIndustrialReady&&b.standardOlearyStationReady&&source.owner.geometry===source.stock;
+  olearyExterior.warm({current:preparing,prepare:async signal=>{
+   const m=await import('./render/oleary-inboard/prepare.ts');
+   if(signal.aborted||!preparing())return;
+   return m.prepareOlearyTwoExterior<typeof f>({runtime:{renderer,scene,camera},source,terrain,signal,preparing,
+    liveScope:current,peersAtDraw:()=>current()&&retainedOlearyPair()});
+  }},preparing());
  };
  const olDryState=(live:boolean)=>({
   scene:ui.mode==='dispatch'?'dispatch' as const:ui.mode==='flight'?'flight' as const:'other' as const,
@@ -2270,6 +2310,7 @@ async function run(){
   }else if(!dispatch&&oldMode==='dispatch'&&!playing)dispatchStand?.leave(ui.selected);
   if(standardIndustrial&&dispatch&&ui.selected===activeSite&&SITES[activeSite].id===OLEARY_STANDARD_INDUSTRIAL_ROUTE){
    buildings?.prepareStandardIndustrial();
+   warmOlearyExterior();
    ui.setOlearyIndustrial(buildings?.standardIndustrialReady?'ready':'checking');
    if(standardOlearyStation)ui.setOlearyStation(buildings?.standardOlearyStationReady?'ready':
     buildings?.standardOlearyStationUnavailable?'stock':'checking');

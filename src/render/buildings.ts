@@ -47,6 +47,7 @@ import type {ChurchArt} from './indian-river/runtime.ts';
 import {matchesRusticoMassing,emitRusticoMassing,RUSTICO_MASSING_TILE} from './rustico-neighbour.ts';
 import {prepareStandardRusticoNeighbour,standardRusticoNeighbourSource,standardRusticoNeighbourTile} from './rustico-neighbour-standard.ts';
 import * as THREE from 'three';
+import type {StandardExteriorSource} from './oleary-inboard/source.ts';
 import {BEACON_REVIEW} from './beaconsfield-review-spec.ts';
 import {CavendishBarnViews,retireCavendishHouseView} from './cavendish-owner-views.ts';
 import {GREEN_GABLES_BARN} from './green-gables-barn-spec.ts';
@@ -563,7 +564,8 @@ export class Buildings {
   terrainSha:string;cover:Cover;preparing:()=>boolean;flying:()=>boolean;
   ground:OlearySeat['ground'];link:OlearySeat['link'];stationLink?:OlearySeat['link'];
  };
- private standardIndustrial?:{owner:THREE.Mesh;view:StandardIndustrialSession};
+ private standardIndustrial?:{owner:THREE.Mesh;view:StandardIndustrialSession;exterior:StandardExteriorSource};
+ get ordinaryOlearyExteriorSource(){return this.standardIndustrial?.exterior;}
  enableStandardIndustrial(seat:NonNullable<Buildings['standardIndustrialOptions']>){this.standardIndustrialOptions=seat;}
  get standardIndustrialReady(){return this.standardIndustrial?.view.ready===true;}
  get standardIndustrialDrawn(){return this.standardIndustrial?.view.drawn===true;}
@@ -1459,7 +1461,8 @@ export class Buildings {
        terrain:this.t,cover,permit,signal,
        station:standardIndustrial.stationLink?{row:features[OLEARY.ordinal],link:standardIndustrial.stationLink}:undefined});
      }});
-    this.standardIndustrial={owner:mesh,view};
+    this.standardIndustrial={owner:mesh,view,exterior:{owner:mesh,stock:original.stock,tile,wire,atlas:atlasHash,
+      row108:features[108],row396:features[396],ground:standardIndustrial.ground,current}};
    }
    if(oleary&&olearyBytes){
     this.oleary?.dispose();
