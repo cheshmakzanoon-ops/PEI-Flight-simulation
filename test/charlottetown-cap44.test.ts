@@ -1,0 +1,45 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {BufferGeometry,Mesh,PerspectiveCamera,Scene,ShaderMaterial,Vector3} from 'three';
+import {CAP44_P,CAP44_ROUTE} from '../src/render/charlottetown-cap44/session.ts';
+import {originalCap44} from '../src/render/charlottetown-cap44/roof44.ts';
+import {resolveCap44} from '../src/render/charlottetown-cap44/owner.ts';
+import {submitCap44Frame} from '../src/render/charlottetown-cap44/submission.ts';
+import type {WebGLRenderer} from 'three';
+const tex=()=>new Uint8Array(readFileSync(new URL('../src/render/charlottetown-cap44/mineral-grey.rgba.gz',import.meta.url)));
+const sum=(x:Uint8Array)=>createHash('sha256').update(x).digest('hex');
+test('Charlottetown cap roles, compressed bytes and normal camera projection are strict',()=>{
+ assert.equal(CAP44_ROUTE,'harbour-low');
+ const c=new PerspectiveCamera(53,1080/640,.08,350000);
+ assert.deepEqual(c.projectionMatrix.elements.map(Math.fround),CAP44_P);
+ for(let i=68440;i<68562;i++)assert.equal(originalCap44(i,1,3),i>=68460&&i<68541);
+ assert.equal(originalCap44(68460,0,3),false);assert.equal(originalCap44(68460,1,0),false);
+ const packed=tex();
+ assert.equal(packed.length,27953);assert.equal(sum(packed),'285843b8928c2f14d3d62238cb19822bad7566d042525c7040cc451163ad6ffc');
+ const raw=gunzipSync(packed);
+ assert.equal(raw.length,256*384*4);assert.equal(sum(raw),'75c889f7a46ba36ff74a86337ac19645153d19a776c94c2e568f4efc68b82e08');
+});
+test('Charlottetown cap refuses to prepare for an unrelated owner without original native attributes',async()=>{
+ const mesh=new Mesh(new BufferGeometry(),new ShaderMaterial({vertexColors:true})),scene=new Scene();
+ scene.add(mesh);mesh.position.copy(new Vector3(5702.6162109375,0,29749.4296875));mesh.updateMatrixWorld();
+ assert.equal(await resolveCap44({mesh,scene,alive:()=>true},tex()),undefined);
+});
+test('Charlottetown cap material-only draw keeps original sorting and never repaints on native error',()=>{
+ const geom=new BufferGeometry(),stock=new ShaderMaterial(),art=new ShaderMaterial(),m=new Mesh(geom,stock),s=new Scene(),c=new PerspectiveCamera();
+ s.add(m);
+ const history:unknown[]=[];
+ const Good={renderBufferDirect(...args:unknown[]){history.push(args[3]);}};
+ const bad=new Error('exact renderer');
+ const r=Object.create(Good) as WebGLRenderer,draw=r.renderBufferDirect;
+ const q={renderer:r,camera:c,scene:s,mesh:m,geometry:geom,stock,art,live:()=>true,gain:(x:boolean)=>history.push(x)};
+ assert.equal(submitCap44Frame(q,()=>r.renderBufferDirect(c,s,geom,stock,m,null)),true);
+ assert.deepEqual(history,[true,art,false]);assert.equal(r.renderBufferDirect,draw);
+ assert.equal(m.material,stock);assert.equal(m.geometry,geom);
+ r.renderBufferDirect=()=>{throw bad;};history.length=0;
+ const desc=Object.getOwnPropertyDescriptor(r,'renderBufferDirect');
+ assert.throws(()=>submitCap44Frame(q,()=>r.renderBufferDirect(c,s,geom,stock,m,null)),e=>e===bad);
+ assert.deepEqual(history,[true,false]);assert.deepEqual(desc,Object.getOwnPropertyDescriptor(r,'renderBufferDirect'));
+});

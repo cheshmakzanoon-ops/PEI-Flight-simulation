@@ -255,6 +255,14 @@ export class Buildings {
   const current=()=>this.wanted.has(HARBOUR_TILE)&&this.meshes.get(HARBOUR_TILE)===mesh&&mesh.parent===scene&&mesh.visible;
   if(current())return {mesh,scene,current};
  }
+ /** Original authenticated cap tile only; no extra pack load or geometry. */
+ ordinaryCharlottetownCap44(){
+  if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557')return;
+  const id='q12000111',tile=this.tiles.find(t=>t.id===id),mesh=this.meshes.get(id),scene=this.scene;
+  if(!tile||tile.count!==193||tile.offset!==2066452||tile.bytes!==11843||!mesh)return;
+  const alive=()=>this.wanted.has(id)&&this.meshes.get(id)===mesh&&mesh.parent===scene&&mesh.visible;
+  if(alive())return {mesh,scene,alive};
+ }
  private pinnedMontagueCivic?:Bldg[];
  private civicPainted?:Readonly<{
   mesh:THREE.Mesh;geometry:THREE.BufferGeometry;material:THREE.Material;sky:THREE.Texture;

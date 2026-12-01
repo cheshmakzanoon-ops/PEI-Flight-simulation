@@ -1,3 +1,4 @@
+import {CAP44_ROUTE,CAP44_P,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
 import {SourisHarbourSession} from './render/souris-harbour/session.ts';
 import {SourisCornerSession} from './render/souris-road-join/session.ts';
 import {SOURIS_JOIN_PROJECTION,SOURIS_JOIN_ROUTE} from './render/souris-road-join/geometry.ts';
@@ -715,7 +716,7 @@ async function run(){
  let olDryActor:Awaited<ReturnType<OlModule['prepareDetachedOlearyRoad']>>;
  const stopOlDry=()=>{olDrySeat?.retire();olDryActor=undefined;};
  const refreshOlDry=()=>{if(olDryAllowed){stopOlDry();olDrySeat=optionalRoadAdmission<typeof f>();}};
- const cameraCycle=()=>{sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+ const cameraCycle=()=>{ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
  const input=new Input(code=>{if(!ui)return;
   if(code==='Escape'){
    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
@@ -1007,10 +1008,12 @@ async function run(){
  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
  let sourisJoin:SourisCornerSession<typeof f>|undefined;
  let sourisHarbour:SourisHarbourSession<typeof f>|undefined;
+ let ctownCap:CharlottetownCap44<typeof f>|undefined;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
   const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'));
+  const startedCap44=ctownCap?.start(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===CAP44_ROUTE,()=>cap44Permit('dispatch'));
   if(requestedBuildingPreview){
    if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
     if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='The building preview changed while you clicked. Try it when ready, or choose Begin flight for original scenery.';
@@ -1106,7 +1109,7 @@ async function run(){
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   reposition(i);
-  startedSouris?.(f);startedHarbour?.(f);
+  startedSouris?.(f);startedHarbour?.(f);startedCap44?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
    if(!side4?.begin(side4Departure,trustedBegin&&!requestedBuildingPreview,f))retireSide4();
@@ -1158,6 +1161,8 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'&&before!=='dispatch')ctownCap?.reset();
+   else if(after!=='dispatch'&&after!=='flight')ctownCap?.reset(true);
    if(after==='dispatch'&&before!=='dispatch'){sourisJoin?.reset();sourisHarbour?.reset();}
    else if(after!=='dispatch'&&after!=='flight'){sourisJoin?.reset(true);sourisHarbour?.reset(true);}
    if(after==='dispatch'&&before!=='dispatch')refreshOlDry();
@@ -1310,10 +1315,11 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
- window.addEventListener('pagehide',()=>{sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
+ window.addEventListener('pagehide',()=>{ctownCap?.reset(true);sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
+ window.addEventListener('popstate',()=>ctownCap?.reset(true),{once:true});
  if(olDryAllowed){
   window.addEventListener('pagehide',stopOlDry,{once:true});
   window.addEventListener('popstate',stopOlDry);
@@ -1324,7 +1330,7 @@ async function run(){
   window.addEventListener('popstate',retireSide4);
   renderer.domElement.addEventListener('webglcontextlost',retireSide4,{once:true});
  }
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();ctownCap?.reset(true);sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  if(daltonSite){
   const retireDalton=()=>{daltonReadyPainted=false;daltonRetired=true;buildings?.releaseDaltonCampusRoof();};
   window.addEventListener('popstate',retireDalton,{once:true});
@@ -1980,6 +1986,24 @@ async function run(){
    if(art&&seat.prepared(token,olDryState(current()),{current:art.oldLive,retire:art.retire}))olDryActor=art;
   }).catch(()=>{}).finally(()=>{if(olDrySeat===seat&&seat.phase()==='waiting')stopOlDry();});
  };
+ const cap44URL=location.href;
+ if(location.search==='?departure='+CAP44_ROUTE)ctownCap=new CharlottetownCap44<typeof f>();
+ const cap44Permit=(mode:'dispatch'|'flight')=>{
+  const g=renderer.getContext() as WebGL2RenderingContext;
+  if(!ctownCap||cap44URL!==location.href||ui.mode!==mode||ui.selected!==activeSite||SITES[activeSite].id!==CAP44_ROUTE||
+     view!==0||devicePixelRatio!==1||renderer.getPixelRatio()!==1||!(g instanceof WebGL2RenderingContext)||g.isContextLost()||
+     g.drawingBufferWidth!==1080||g.drawingBufferHeight!==640||g.getParameter(g.SAMPLES)!==4||
+     g.getParameter(g.DEPTH_BITS)!==24||g.getParameter(g.ALPHA_BITS)!==8||renderer.getRenderTarget()!==null||
+     g.getParameter(g.READ_FRAMEBUFFER_BINDING)!==null||g.getParameter(g.DRAW_FRAMEBUFFER_BINDING)!==null||
+     renderer.getScissorTest()||g.isEnabled(g.SCISSOR_TEST)||scene.overrideMaterial||
+     renderer.xr.enabled||renderer.xr.isPresenting||renderer.shadowMap.enabled||!renderer.sortObjects||
+     !renderer.autoClear||!renderer.autoClearColor||!renderer.autoClearDepth||renderer.localClippingEnabled||
+     renderer.clippingPlanes.length||!renderer.capabilities.logarithmicDepthBuffer||camera.view||camera.parent||
+     camera.layers.mask!==1||camera.aspect!==1080/640||camera.fov!==53||camera.zoom!==1||camera.reversedDepth||camera.near!==.08||camera.far!==350000||
+     !CAP44_P.every((x,i)=>Math.fround(camera.projectionMatrix.elements[i])===x))return false;
+  const b=renderer.domElement.getBoundingClientRect(),v=g.getParameter(g.VIEWPORT);
+  return b.x===0&&b.y===0&&b.width===1080&&b.height===640&&v[0]===0&&v[1]===0&&v[2]===1080&&v[3]===640;
+ };
  const sourisStartURL=location.href,sourisQuery=location.search;
  if(sourisQuery===''||sourisQuery==='?departure='+SOURIS_JOIN_ROUTE){
   sourisJoin=new SourisCornerSession<typeof f>();
@@ -2012,7 +2036,7 @@ async function run(){
   }
   drawWorldBeforeOlDry();
  };
- const drawWorld=()=>{
+ const stockAndSourisWorld=()=>{
   if(sourisJoin&&ui.mode==='dispatch'){
    originalDrawWorld();
    if(SITES[activeSite].id===SOURIS_JOIN_ROUTE){
@@ -2027,6 +2051,17 @@ async function run(){
   const streetDraw=()=>sourisJoin?sourisJoin.draw(f,permit,originalDrawWorld):originalDrawWorld();
   if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw);
   else streetDraw();
+ };
+ const drawWorld=()=>{
+  if(!ctownCap){stockAndSourisWorld();return;}
+  if(ui.mode==='dispatch'){
+   stockAndSourisWorld();
+   if(SITES[activeSite].id===CAP44_ROUTE)ctownCap.wait(()=>cap44Permit('dispatch'),buildings?.ordinaryCharlottetownCap44(),renderer,camera);
+   else ctownCap.reset();
+   return;
+  }
+  let allowed:boolean|undefined;
+  ctownCap.draw(f,()=>allowed??=cap44Permit('flight'),stockAndSourisWorld);
  };
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;

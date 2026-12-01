@@ -129,6 +129,11 @@ on a short part of the existing paved ribbon. It does not widen the road,
 add markings or alter the nearby buildings. If the detail is not ready,
 Begin Flight uses the original road immediately.
 
+At **1080×640 and 1×**, the explicit Charlottetown low-harbour bookmark has
+a [weathered roof finish](docs/qa/charlottetown-harbour-weathered-cap.md)
+on one originally flat cap. Its outline, height, surrounding façades and
+streets are unchanged. Other views keep the original material.
+
 ### Essential controls
 
 | Action | Keyboard | Gamepad |

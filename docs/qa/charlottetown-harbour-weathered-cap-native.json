@@ -1,0 +1,45 @@
+{
+  "scope": "One original anonymous q12000111 roof; exact 1080\u00d7640 DPR1 normal Standard Chase low harbour bookmark.",
+  "noGeometryOrPeersChanged": true,
+  "authoredOriginalCapTriangles": 27,
+  "finish": {
+    "packedBytes": 27953,
+    "packedSha256": "285843b8928c2f14d3d62238cb19822bad7566d042525c7040cc451163ad6ffc",
+    "rawSha256": "75c889f7a46ba36ff74a86337ac19645153d19a776c94c2e568f4efc68b82e08"
+  },
+  "pairedNative": {
+    "receiptSha256": "95ebaa5ec7e13040e800315657987c4920659d193847cfe91b4b0f2b2aeab309",
+    "independentSha256": "f3effaf29d5619df5c4423771b368c0c229f52ef465b3580d8e47e8d7223ff52",
+    "physicalScoreSha256": "81c9a9f5f633bedd999aafcd35d452f080f96f377506c07e5a555f5d0417de7b",
+    "actualChangedPixels": [
+      700,
+      3256
+    ],
+    "thresholdQualifiedConnectedPixels": [
+      564,
+      2995
+    ],
+    "exteriorChanged": [
+      0,
+      0
+    ]
+  },
+  "cleanPlayer": {
+    "compiledAppManifestSha256": "c13e50b64896bee1cb90891ffe333fbf6f83413ce5a3265d6bf2ccbf2fa28982",
+    "positiveReceiptSha256": "a736e0129a1092fc6e5776b1dac35e06f2d69edc1d04a181c8fbd482445a4052",
+    "naturalDraws": 254,
+    "afterCockpitDraws": 273,
+    "sameFlightChaseDraws": 273,
+    "freshDepartureDraws": 277,
+    "testCount": 1204,
+    "fullCompiledManifestSha256": "ad09212fee88302ad61957cb31738691fd4d28aedd5f3e7157f10c5cee21d664",
+    "fullCompiledFiles": 376,
+    "deliberateMissingTexture": {
+      "receiptSha256": "2b8338780afa1f64598ff9784cca6a6019ebb6952f7204a7437331314d2d8dd8",
+      "response": 404,
+      "normalOriginalDraws": 250,
+      "paintedNativeCuts": 2,
+      "capCompiledOrDrawn": false
+    }
+  }
+}
