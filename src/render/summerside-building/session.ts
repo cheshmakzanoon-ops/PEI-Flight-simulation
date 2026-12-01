@@ -1,3 +1,4 @@
+import type {PaintSlot} from '../summerside-block/lender.ts';
 import {REVISION} from 'three';
 import {firstRoadBracket,type ScopedRoadState} from './first-road-bracket.ts';
 import type {BufferGeometry, Mesh, Object3D, PerspectiveCamera, Scene, ShaderMaterial, WebGLRenderer} from 'three';
@@ -167,6 +168,14 @@ export class SummersideFacade<Flight extends object>{
    deadline:setTimeout(()=>{if(!this.flight)this.close(lease);},12000)};
   this.job=lease;void this.prepare(lease,permit);
  }
+ blockIntakeOffered(){
+  const l=this.job;
+  return !!l&&this.frames.ready(this.valid(l),l.borrow);
+ }
+ blockFlightHost(flight:Flight){
+  const l=this.job;
+  return this.flight===flight&&!!l&&this.valid(l);
+ }
  begin(ordinary:boolean,roadSeatReady:boolean){
   const l=this.job;
   if(!ordinary||!roadSeatReady||!l||!this.frames.ready(this.valid(l),l.borrow)){
@@ -178,7 +187,7 @@ export class SummersideFacade<Flight extends object>{
    else this.reset(false);
   };
  }
- paint(flight:Flight,host:FlightScope,originalRoad:()=>ScopedRoadState,paint:()=>void){
+ paint(flight:Flight,host:FlightScope,originalRoad:()=>ScopedRoadState,paint:()=>void,attached?:PaintSlot){
   const l=this.job;
   if(!l||!this.flight){paint();return;}
   if(this.flight!==flight||!this.valid(l)||!safely(host)){
@@ -187,6 +196,6 @@ export class SummersideFacade<Flight extends object>{
   const it=this.roadBracket.paint(originalRoad());
   if(it==='retire'){this.reset(false);paint();return;}
   if(it==='stock'){paint();return;}
-  if(!l.borrow!.draw(()=>this.valid(l)&&safely(host)&&originalRoad()==='drawing',paint))this.reset(false);
+  if(!l.borrow!.draw(()=>this.valid(l)&&safely(host)&&originalRoad()==='drawing',paint,attached))this.reset(false);
  }
 }

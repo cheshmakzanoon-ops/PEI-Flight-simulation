@@ -255,7 +255,7 @@ export class Sidewalks{
    !this.root.visible||!m?.visible||!g||m.parent!==this.root||m.material!==this.mat||m.geometry!==g||g.index||
    m.position.x!==-45475||m.position.y!==0||m.position.z!==12325||g.drawRange.start!==0||
    g.drawRange.count!==6492||g.getAttribute('position')?.count!==6492)return;
-  return {geometry:g};
+  return {mesh:m,geometry:g};
  }
  /** The original registered top-only predecessor in the same low-pass
   * approach. This is never a full sidewalk/road draw qualification. */

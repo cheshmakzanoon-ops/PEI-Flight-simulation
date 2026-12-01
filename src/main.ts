@@ -5,6 +5,8 @@ import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
 import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
 import {QueensQuietRoadSeat} from './render/queens-road-finish/seat.ts';
 import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
+import {reviewedSummerFour} from './render/summerside-block/review.ts';
+import type {SummersideBlock} from './render/summerside-block/session.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
 import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
 import {SpinnakersStreet,SPINNAKERS_STREET_ROUTE,SPINNAKERS_STREET_PROJECTION} from './render/summerside-street-grade/session.ts';
@@ -1036,6 +1038,8 @@ async function run(){
  let ctownCap:CharlottetownCap44<typeof f>|undefined;
  let spinnakersStreet:SpinnakersStreet<typeof f>|undefined;
  let summerFacade:SummersideFacade<typeof f>|undefined;
+ let summerBlock:SummersideBlock<typeof f>|undefined;
+ let summerBlockLoading=false;
  let summerFacadeRead:(()=>WaterfrontBuildingSource|undefined)|undefined;
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
@@ -1047,6 +1051,7 @@ async function run(){
    reviewedSourisRoadside&&!!startedContact&&!!startedSouris&&!!startedPavement);
   const shouldStartSummerArt=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite;
   const startedSummerArt=summerFacade?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),spinnakersStreet?.state==='ready');
+  const startedSummerBlock=summerBlock?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),!!startedSummerArt);
   const startedSpinnakersStreet=spinnakersStreet?.begin(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&
    i===activeSite&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE,()=>spinnakersStreetPermit('dispatch'));
   const startedCap44=ctownCap?.start(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===CAP44_ROUTE,()=>cap44Permit('dispatch'));
@@ -1175,6 +1180,7 @@ async function run(){
   princeLowFieldSeat?.beginFlight(f,princeLowFieldFromDispatch);ui.departure(i);
   exteriorAtBegin?.(f); // Original road is active and the real UI is now in Flight.
   startedSummerArt?.(f);
+  startedSummerBlock?.(f);
   groundAtBegin?.(f);
  };
  ui=new UI(terrain,input,{start,resume:()=>ui.set('flight'),view:cameraCycle,sound:()=>void audio.toggle().then(v=>ui.setSound(v)).catch(()=>{}),pause,restart:()=>start(activeSite),
@@ -1183,7 +1189,7 @@ async function run(){
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
    if(basinCoast&&SITES[i]?.id!==BASIN_CANNERY_ROUTE){leaveBasinCoast(i);return;}
-   if(i!==activeSite)summerFacade?.reset();
+   if(i!==activeSite){summerFacade?.reset();summerBlock?.reset();}
    if(i!==activeSite&&olDryAllowed){if(SITES[i]?.id===olDryTarget)refreshOlDry();else stopOlDry();}
    if(i!==activeSite)olearyExterior?.reset();
    if(i!==activeSite)olearyGround?.reset();
@@ -1209,8 +1215,8 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
-   if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();}
-   else if(before==='flight'&&after!=='flight')summerFacade?.reset(false);
+   if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();summerBlock?.reset();}
+   else if(before==='flight'&&after!=='flight'){summerFacade?.reset(false);summerBlock?.reset(false);}
    if(after==='dispatch'&&before!=='dispatch')olearyExterior?.reset();
    if(after==='dispatch'&&before!=='dispatch')olearyGround?.reset();
    else if(before==='flight'&&after!=='flight')olearyGround?.reset(false);
@@ -2223,7 +2229,7 @@ async function run(){
  if(!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE)spinnakersStreet=new SpinnakersStreet<typeof f>();
  if(summerFacadeEntry){
   summerFacade=new SummersideFacade<typeof f>(renderer,scene,camera);
-  const reset=()=>summerFacade?.reset(false);
+  const reset=()=>{summerFacade?.reset(false);summerBlock?.reset(false);};
   window.addEventListener('pagehide',reset,{once:true});
   window.addEventListener('popstate',reset);
   renderer.domElement.addEventListener('webglcontextlost',reset,{once:true});
@@ -2253,6 +2259,24 @@ async function run(){
   const top=summerFacade&&f.time<=15?sidewalks?.spinnakersStreetWalkApproach():undefined;
   if(ground&&top)return {ground,walk:top,walkTop:true};
  };
+ const blockHost=()=>ui.mode==='dispatch'?summerFacadePermit('dispatch'):summerFacadePermit('flight');
+ const maybeSummerBlock=()=>{
+  if(!reviewedSummerFour||summerBlock||summerBlockLoading||!summerFacade?.blockIntakeOffered()||
+     !summerFacadePermit('dispatch'))return;
+  summerBlockLoading=true;
+  void import('./render/summerside-block/session.ts').then(({SummersideBlock})=>{
+   if(reviewedSummerFour&&!summerBlock&&summerFacadePermit('dispatch'))
+    summerBlock=new SummersideBlock<typeof f>(renderer,scene,camera,blockHost);
+  }).catch(()=>{}).finally(()=>{summerBlockLoading=false;});
+ };
+ const blockPeers=()=>{
+  if(spinnakersStreet?.buildingCohortRoadState!=='drawing')return;
+  const ground=world.spinnakersStreetGround(),walk=sidewalks?.spinnakersStreetWalk(),road=roads?.ordinarySpinnakersStreet();
+  if(!ground||!walk||!road||road.geometry.getAttribute('position')?.count!==14163)return;
+  const gm=ground.mesh.material,wm=walk.mesh.material;
+  if(Array.isArray(gm)||Array.isArray(wm))return;
+  return {ground:{...ground,material:gm},walk:{...walk,material:wm},road:{...road,material:road.mesh.material}};
+ };
  const otherWorld=()=>{
   if(!ctownCap){stockAndSourisWorld();return;}
   if(ui.mode==='dispatch'){
@@ -2270,13 +2294,19 @@ async function run(){
    const frame=renderer.info.render.frame;
    otherWorld();
    spinnakersStreet.warm(()=>spinnakersStreetPermit('dispatch'),()=>roads?.ordinarySpinnakersStreet(),spinnakersStreetPeers);
-   summerFacade?.afterDispatchPaint(()=>summerFacadeRead?.(),()=>summerFacadePermit('dispatch'),
-    renderer.info.render.frame===frame+1,spinnakersStreet.state==='ready');
+   const painted=renderer.info.render.frame===frame+1;
+   summerFacade?.afterDispatchPaint(()=>summerFacadeRead?.(),()=>summerFacadePermit('dispatch'),painted,spinnakersStreet.state==='ready');
+   if(reviewedSummerFour){
+    maybeSummerBlock();
+    summerBlock?.afterDispatch(summerFacadeRead?.(),!!summerFacade?.blockIntakeOffered()&&spinnakersStreet.state==='ready',painted);
+   }
    return;
   }
   const road=spinnakersStreet;
+  const buildingSlot=summerBlock?.painter(f,!!summerFacade?.blockFlightHost(f),blockPeers);
   road.draw(f,()=>spinnakersStreetPermit('flight'),spinnakersStreetPeers,()=>{
-   if(summerFacade&&ui.mode==='flight')summerFacade.paint(f,()=>summerFacadePermit('flight'),()=>road.buildingCohortRoadState,otherWorld);
+   if(summerFacade&&ui.mode==='flight')summerFacade.paint(f,()=>summerFacadePermit('flight'),
+    ()=>road.buildingCohortRoadState,otherWorld,buildingSlot);
    else otherWorld();
   });
  };

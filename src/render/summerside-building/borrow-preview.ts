@@ -1,3 +1,4 @@
+import type {PaintSlot} from '../summerside-block/lender.ts';
 import {BROAD as PACK} from './broad-wire.ts';
 /** Detached same-scope adapter only. The original emitted roof and other parent
  * rows remain the sole base. No options/route behavior or admission lives here. */
@@ -37,7 +38,7 @@ export async function createDetachedFacadeBorrow(owner:Owner,art:Mesh<BufferGeom
  let disposed=false,busy=false;
  art.position.copy(mesh.position); // Do not recompute the current renderer-owned origin.
  art.visible=false;scene.add(art);
- const draw=(permit:()=>boolean,body:()=>void)=>{
+ const draw=(permit:()=>boolean,body:()=>void,attached?:PaintSlot)=>{
   if(disposed||busy||!permit()||!current()||!prepared.valid()||art.parent!==scene||art.visible||
      art.geometry!==a||art.material.transparent||!art.material.depthWrite||mesh.material!==mat||mesh.geometry!==geometry||
      mesh.parent!==scene||!mesh.visible||mesh.layers.mask!==art.layers.mask||!matrixMatches(mesh,S.localM)){
@@ -45,7 +46,11 @@ export async function createDetachedFacadeBorrow(owner:Owner,art:Mesh<BufferGeom
   }
   busy=true;mesh.geometry=remainder;art.visible=true;
   let restored=false;
-  try{body();}
+  try{
+   if(attached)attached({mesh:mesh as import('../summerside-block/lease.ts').NativeMesh,
+    remainder,incumbent:art,shape:prepared.shape},body);
+   else body();
+  }
   finally{
    art.visible=false;
    if(mesh.geometry===remainder){mesh.geometry=geometry;restored=true;}

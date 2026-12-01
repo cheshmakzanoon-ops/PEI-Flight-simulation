@@ -2276,7 +2276,7 @@ export class World {
    m.position.x!==t.x0+t.w/2||m.position.y!==0||m.position.z!==t.z0+t.d/2||
    m.geometry.index?.count!==75264||m.geometry.groups.length||m.geometry.drawRange.start!==0||
    m.geometry.drawRange.count!==Infinity)return;
-  return {geometry:m.geometry,seam:t.seams};
+  return {mesh:m,geometry:m.geometry,seam:t.seams};
  }
  /** Own exactly the already visible Standard fine grade at Knight Point. */
  knightGroundReady(){
