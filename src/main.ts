@@ -1,3 +1,4 @@
+import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
 import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
 import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
@@ -2262,6 +2263,7 @@ async function run(){
   });
  };
  const queensWaterfrontWalls=waterfrontWallsRequested?new QueensWallSeat({renderer,camera,scene,source:()=>queensWallOwner?.(),
+  upgrade:prepareQueensReturn,
   frame:()=>{
    const site=SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite;
    const gl=renderer.getContext();
