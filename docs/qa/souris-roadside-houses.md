@@ -1,7 +1,8 @@
 # Souris · two roadside houses
 
 For this piece of artwork, use **Souris · waterfront pass** with Standard
-scenery and Chase view at the supported 1200 × 760, 1× viewport. The two original streamable housing footprints and
+scenery and Chase view in a 1200 × 760 browser viewport. Both 1× and
+the [tested high-density profile](souris-roadside-retina.md) work. The two original streamable housing footprints and
 their existing roofs stay in place. Their new window groups and siding sit
 inside the selected walls. This is original architectural artwork for modeled
 houses, not a claim about the current openings or materials at real addresses.

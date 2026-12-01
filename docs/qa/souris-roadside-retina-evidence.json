@@ -1,0 +1,47 @@
+{
+  "scope": [
+    1200,
+    760,
+    2,
+    1800,
+    1140
+  ],
+  "normal": [
+    {
+      "wanted": "v3",
+      "plain": 17,
+      "start": 81,
+      "cuts": [
+        {
+          "raf": 238,
+          "station": -1.716854314889068,
+          "q": 24411,
+          "g": 75264,
+          "r": 8427,
+          "hash": "95bd7c0aef74528523bf72bc8dd49f4a0c90b028f6934301f83a11fb27524c09"
+        },
+        {
+          "raf": 242,
+          "station": -0.03539652685111233,
+          "q": 24411,
+          "g": 75264,
+          "r": 8427,
+          "hash": "2c57317d5fd56909e1fba76fe8bdab32bbb297f07e0c7a40d7a67251116aac50"
+        }
+      ]
+    }
+  ],
+  "stock": {
+    "view": "Cockpit V",
+    "nativeRAF": 279,
+    "clicked": 278,
+    "counts": [
+      13953,
+      8424,
+      75264
+    ]
+  },
+  "localTests": 1268,
+  "actual": "c100090b503510055713d56d2b2129cc7a03d2dcbadb791c76888bd4cf4a276f",
+  "independent": "753aaf9a24bd648cf11a72754612af394160903ebef55367651af86db218c741"
+}

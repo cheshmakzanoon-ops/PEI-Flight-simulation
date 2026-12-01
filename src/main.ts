@@ -1,3 +1,4 @@
+import {sourisViewport} from './render/souris-harbour/viewport.ts';
 import {streetHostBox} from './render/queens-harbour-walls/street-raster-size.ts';
 import {classifyStreetRaster} from './render/queens-harbour-walls/desktop-raster.ts';
 import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
@@ -2130,9 +2131,11 @@ async function run(){
  }
  const sourisCornerPermit=(mode:'dispatch'|'flight')=>{
   const gl=renderer.getContext() as WebGL2RenderingContext;
+  const raster=gl instanceof WebGL2RenderingContext?sourisViewport(gl.drawingBufferWidth,gl.drawingBufferHeight,
+   devicePixelRatio,renderer.getPixelRatio(),innerWidth,innerHeight,!location.hash&&sourisQuery==='?departure='+SOURIS_JOIN_ROUTE):undefined;
   if(!sourisJoin||location.href!==sourisStartURL||ui.mode!==mode||ui.selected!==activeSite||SITES[activeSite].id!==SOURIS_JOIN_ROUTE||
-   view!==0||!standardIndustrial||world.buildingShadows||devicePixelRatio!==1||renderer.getPixelRatio()!==1||
-   !(gl instanceof WebGL2RenderingContext)||gl.isContextLost()||gl.drawingBufferWidth!==1200||gl.drawingBufferHeight!==760||
+   view!==0||!standardIndustrial||world.buildingShadows||!raster||
+   !(gl instanceof WebGL2RenderingContext)||gl.isContextLost()||
    gl.getParameter(gl.SAMPLES)!==4||gl.getParameter(gl.ALPHA_BITS)!==8||gl.getParameter(gl.DEPTH_BITS)!==24||
    renderer.getRenderTarget()!==null||renderer.getScissorTest()||scene.overrideMaterial||renderer.xr.enabled||renderer.xr.isPresenting||
    renderer.shadowMap.enabled||!renderer.sortObjects||!renderer.autoClear||!renderer.autoClearColor||!renderer.autoClearDepth||
@@ -2142,7 +2145,7 @@ async function run(){
    camera.layers.mask!==1||camera.aspect!==1200/760||
    !SOURIS_JOIN_PROJECTION.every((p,i)=>Math.fround(camera.projectionMatrix.elements[i])===p))return false;
   const a=renderer.domElement.getBoundingClientRect(),v=gl.getParameter(gl.VIEWPORT);
-  return a.x===0&&a.y===0&&a.width===1200&&a.height===760&&v[0]===0&&v[1]===0&&v[2]===1200&&v[3]===760;
+  return a.x===0&&a.y===0&&a.width===1200&&a.height===760&&v[0]===0&&v[1]===0&&v[2]===raster[0]&&v[3]===raster[1];
 
  };
  const groundContactNone=new Map<string,THREE.Material>();
