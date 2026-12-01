@@ -4,6 +4,7 @@ import {Group,Mesh,type Camera,type Scene,type WebGLRenderer} from 'three';
 import {terrainAuth, type OriginalSourisGround, type resolveSourisContact} from './owner.ts';
 import {olearyLinkPrograms} from '../oleary-railway/program-gate.ts';
 import {submitSourisGroundFrame} from './submission.ts';
+import type {RoadsidePaint} from '../souris-harbour-roadside/roadside-frame.ts';
 import {StableDispatchOwner,holdsDispatchAttempt} from '../souris-harbour/dispatch-owner.ts';
 type Lease=NonNullable<Awaited<ReturnType<typeof resolveSourisContact>>>;
 type Ready={lease:Lease;renderer:WebGLRenderer;camera:Camera;linked:()=>boolean};
@@ -77,7 +78,11 @@ export class SourisContactSession<Flight extends object>{
    this.blocked=true;this.active={...q,motion};
   };
  }
- draw(motion:Flight,permit:Permit,body:()=>void){
+ roadsideSource(motion:Flight){
+  const a=this.active;
+  if(a?.motion===motion&&a.linked()&&a.lease.current())return {mesh:a.lease.receiver,geometry:a.lease.geometry};
+ }
+ draw(motion:Flight,permit:Permit,body:()=>void,rail?:RoadsidePaint){
   const a=this.active;
   if(!a){body();return;}
   const current=()=>this.active===a&&a.motion===motion&&a.linked()&&a.lease.current()&&permit();
@@ -85,7 +90,13 @@ export class SourisContactSession<Flight extends object>{
   const k=a.lease;
   try{
    if(!submitSourisGroundFrame({renderer:a.renderer,camera:a.camera,scene:k.scene,mesh:k.receiver,geometry:k.geometry,
-      stock:k.stock,art:k.material,live:current,gain:b=>k.set(b),submitted:()=>{this.submitted=a;}},body))this.reset(true);
+      stock:k.stock,art:k.material,live:current,gain:b=>k.set(b),submitted:()=>{this.submitted=a;},
+      returned:rail?{
+       before:()=>k.material.uniforms.harbourContactGain?.value===1?
+        rail.before('ground',{renderer:a.renderer,camera:a.camera,scene:k.scene,flight:motion,mesh:k.receiver,geometry:k.geometry,
+         current:()=>this.submitted===a&&current()}):rail.disturb(),
+       disturb:()=>rail.disturb(),
+      }:undefined},body))this.reset(true);
   }finally{if(this.submitted===a)this.submitted=undefined;}
  }
  reset(block=false){

@@ -1,6 +1,7 @@
 import {Object3D,REVISION,type WebGLRenderer} from 'three';
 import type {Artwork,Context,JoinedRoad,RoadRoofChoice} from './native.types.ts';
 type Args=Parameters<WebGLRenderer['renderBufferDirect']>;
+type ReturnProof=Readonly<{before:()=>void|(()=>void);disturb:()=>void}>;
 export const safe=(p:()=>boolean)=>{try{return p()===true;}catch{return false;}};
 /** Non-mutating guard on the already constructed r187 default sorted queue.
  * Exact ordinals vary with genuine movement: require one road and one later
@@ -26,7 +27,7 @@ export function stillQueuedAfterRoad(ctx:Context,j:JoinedRoad,roof:RoadRoofChoic
 }
 /** Replace the *material argument* of one genuine existing joined sorted
  * draw. Never repeat the world callback, including exceptions. */
-export function submitJunctionMaterial(ctx:Context,source:JoinedRoad,art:Artwork,canSubstitute:()=>boolean,paint:()=>void){
+export function submitJunctionMaterial(ctx:Context,source:JoinedRoad,art:Artwork,canSubstitute:()=>boolean,paint:()=>void,returned?:ReturnProof){
  const {renderer:r,camera,scene}=ctx,o=source.owner,mesh=o.mesh,key='renderBufferDirect';
  const prior=Object.getOwnPropertyDescriptor(r,key),draw=r[key];
  if(typeof draw!=='function'||(prior&&(!prior.configurable||prior.value!==draw))||(!prior&&!Object.isExtensible(r))||
@@ -38,11 +39,14 @@ export function submitJunctionMaterial(ctx:Context,source:JoinedRoad,art:Artwork
  const wrapper=function(this:WebGLRenderer,...a:Args){
   const [c,s,g,m,obj,k]=a;
   if(this===r&&obj===mesh){
-   if(used)duplicate=true;
+   if(used){duplicate=true;returned?.disturb();}
    else if(c===camera&&s===scene&&g===source.joined&&g===mesh.geometry&&m===o.material&&m===mesh.material&&k===null&&
       art.gain.value===0&&safe(canSubstitute)&&safe(art.currentDraw)){
     used=true;
-    try{art.gain.value=1;return Reflect.apply(draw,this,[c,s,g,art.material,obj,k]);}
+    try{
+     art.gain.value=1;const receipt=returned?.before();
+     const result=Reflect.apply(draw,this,[c,s,g,art.material,obj,k]);receipt?.();return result;
+    }
     finally{art.gain.value=0;}
    }
   }

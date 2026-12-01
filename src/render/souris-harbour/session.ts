@@ -7,14 +7,17 @@ import type {RoadRoofChoice,SourceLease as PavementRoofSource} from '../souris-r
 import type {detachedRoofCompose} from './compose-roof.ts';
 import {submitHarbourFrame} from './submission.ts';
 import {StableDispatchOwner,holdsDispatchAttempt} from './dispatch-owner.ts';
+import {DepartureVariant} from '../souris-harbour-roadside/latched-variant.ts';
+import type {RoadsideExtension} from '../souris-harbour-roadside/index.ts';
+import type {RoadsidePaint,RoadsidePeers} from '../souris-harbour-roadside/roadside-frame.ts';
 type Lease=NonNullable<Awaited<ReturnType<typeof import('./geometry.ts')['prepareHarbour']>>>;
 type Permit=()=>boolean;
 type Roof=NonNullable<Awaited<ReturnType<typeof detachedRoofCompose>>>;
 type AboveGrade=NonNullable<Awaited<ReturnType<typeof import('../souris-harbour-relief/index.ts')['prepareSourisAboveGradeArt']>>>;
 type Art={owner:HarbourOwner;lease:Lease;linked:()=>boolean;camera:Camera;renderer:WebGLRenderer;
- roof?:{seat:Roof;linked:()=>boolean};aboveGrade?:AboveGrade};
+ roof?:{seat:Roof;linked:()=>boolean};aboveGrade?:AboveGrade;roadside?:DepartureVariant<RoadsideExtension>};
 const roofLength=73686,roofSHA='48d340e464bf04cc4f375f914cd78039fc26293d3bd3969903e81558ab543dda';
-function disposeArt(a:Art|undefined){a?.aboveGrade?.dispose();a?.roof?.seat.dispose();a?.lease.dispose();}
+function disposeArt(a:Art|undefined){a?.roadside?.dispose();a?.aboveGrade?.dispose();a?.roof?.seat.dispose();a?.lease.dispose();}
 async function roofAsset(src:string,signal:AbortSignal){
  const r=await fetch(src,{signal,credentials:'same-origin'});
  if(!r.ok||signal.aborted)return;
@@ -45,6 +48,7 @@ export class SourisHarbourSession<Flight extends object>{
  private attemptedAbove=false;
  private mountedAbove?:AboveGrade;
  private roadRoofSlot?:RoadRoofChoice;
+ private roadsideRoof?:Permit;
  private ready?:Art;
  private active?:Art&{flight:Flight};
  private blocked=false;
@@ -159,8 +163,26 @@ export class SourisHarbourSession<Flight extends object>{
    else{art.aboveGrade=staged;}
   })().catch(()=>{}).finally(()=>{if(this.abovePending===control)this.abovePending=undefined;});
  }
+ /** Extra shoreline houses are entirely optional to the already prepared
+  * original roof/grade art. Never wait for them at the trusted Start. */
+ waitRoadside(ok:Permit,url:URL){
+  const a=this.ready,v=a?.aboveGrade,r=a?.roof;
+  if(!a||!v?.current()||!r?.linked()||!ok())return;
+  const serial=this.serial;
+  const identity=()=>serial===this.serial&&a.aboveGrade===v&&a.roof===r&&a.owner.current()&&a.linked()&&
+   (this.ready===a||this.active?.lease===a.lease&&this.active.aboveGrade===v&&this.active.roof===r);
+  const prepare=()=>this.ready===a&&identity()&&this.contactRoofPrepared&&v.current()&&ok();
+  const lane=a.roadside??=new DepartureVariant<RoadsideExtension>();
+  lane.prepare(prepare,async signal=>{
+   const m=await import('../souris-harbour-roadside/index.ts');
+   if(signal.aborted||!prepare())return;
+   return m.prepareRoadsideExtension({above:v.geometry,foundation:a.lease.geometry,ancestor:v.material,current:identity,
+    prepared:prepare,linkedAbove:v.current,accept:q=>prepare()?a.lease.bindRoadsideAlternate(q):undefined,
+    renderer:a.renderer,camera:a.camera,scene:a.owner.scene,url},signal);
+  });
+ }
  get aboveGradeReady(){return !!this.ready?.aboveGrade?.current();}
- start(trusted:boolean,ok:Permit,groundStarting=false){
+ start(trusted:boolean,ok:Permit,groundStarting=false,roadsidePeersStarting=false){
   const q=this.ready;
   if(!trusted||!ok()||!this.paint||!q||!q.linked()||!q.lease.current()||!q.lease.exact()){
    this.reset(true);return;
@@ -168,8 +190,8 @@ export class SourisHarbourSession<Flight extends object>{
   this.roofPending?.abort();this.roofPending=undefined;
   this.abovePending?.abort();this.abovePending=undefined;
   if(!groundStarting||!q.aboveGrade?.current()||!q.roof?.linked()){
-   q.aboveGrade?.dispose();q.aboveGrade=undefined;
-  }
+   q.roadside?.dispose();q.aboveGrade?.dispose();q.aboveGrade=undefined;
+  }else q.roadside?.depart(trusted,ok,roadsidePeersStarting);
   this.ready=undefined;
   const serial=this.serial;
   return (flight:Flight)=>{
@@ -186,6 +208,7 @@ export class SourisHarbourSession<Flight extends object>{
  get contactRoofDuringDraw(){
   const a=this.active;
   if(!a||!this.failsafe||!a.linked()||!a.roof?.linked())return false;
+  if(this.roadsideRoof)return this.roadsideRoof();
   if(a.lease.submitting())return true;
   const q=this.mountedAbove,roof=a.roof.seat.material;
   return !!q&&q===a.aboveGrade&&q.gain.value===1&&q.submitting()&&roof.uniforms.capGain75?.value===1&&
@@ -209,7 +232,8 @@ export class SourisHarbourSession<Flight extends object>{
   return q?.live()?q:undefined;
  }
  get inFlight(){return !!this.active;}
- draw(flight:Flight,ok:Permit,original:()=>void,groundCurrent:Permit=()=>false){
+ draw(flight:Flight,ok:Permit,original:(rail?:RoadsidePaint)=>void,groundCurrent:Permit=()=>false,
+  roadsidePeers?:()=>RoadsidePeers|undefined){
   const q=this.active;
   if(!q){original();return;}
   if(this.failsafe){original();return;}
@@ -220,7 +244,18 @@ export class SourisHarbourSession<Flight extends object>{
   const roof=q.roof,liveRoof=!!roof?.linked(),mount=liveRoof?roof!.seat.material:a.material;
   let above=q.aboveGrade;
   if(above&&(!liveRoof||!above.current()||!groundCurrent())){
-   above.dispose();above=undefined;q.aboveGrade=undefined;
+   q.roadside?.dispose();above.dispose();above=undefined;q.aboveGrade=undefined;
+  }
+  const option=q.roadside?.use(()=>!!above&&!!liveRoof);
+  if(option&&above&&roof){
+   const signature=option.shape.above===above.geometry&&option.shape.foundation===a.geometry;
+   if(!signature)q.roadside?.retire(option);
+   const peers=signature?roadsidePeers?.():undefined;
+   if(peers){
+    if(this.drawRoadside(q,above,roof,option,peers,ok,groundCurrent,original))return;
+   }
+   // A culled/not-yet-physically-returned peer is not loss of the
+   // Begin-latched art. Render the unchanged original world now.
   }
   let lostAbove=false;
   try{
@@ -260,12 +295,51 @@ export class SourisHarbourSession<Flight extends object>{
    if(above&&lostAbove&&q.aboveGrade===above){above.dispose();q.aboveGrade=undefined;}
   }
  }
+ private drawRoadside(q:Art&{flight:Flight},above:AboveGrade,roof:NonNullable<Art['roof']>,option:RoadsideExtension,
+  peers:RoadsidePeers,ok:Permit,groundCurrent:Permit,original:(rail?:RoadsidePaint)=>void){
+  const {mesh,scene}=q.owner,a=q.lease;
+  const g=option.shape.geometry,m=roof.seat.material,u=m.uniforms;
+  const root=()=>this.active===q&&this.failsafe&&ok()&&q.owner.current()&&q.linked()&&
+    q.aboveGrade===above&&q.roof===roof&&mesh.material===a.donor;
+  const foundation=()=>root()&&roof.linked()&&u.capGain75?.value===1&&u.srsWestLive?.value===1&&u.capMap75?.value instanceof Texture;
+  const incumbent=()=>foundation()&&above.current()&&groundCurrent()&&above.gain.value===1&&
+    above.material.uniforms.capGain75===u.capGain75&&above.material.uniforms.capMap75===u.capMap75&&
+    above.material.uniforms.srsWestLive===u.srsWestLive;
+  // Ground and road ask this about the later normal Q placement, before
+  // their own paint. No actual return receipt may enter this look-ahead.
+  const roofPort=()=>foundation()&&mesh.geometry===g&&option.submitting();
+  let lostAbove=false;
+  try{
+   this.failsafe=true;roof.seat.gain.value=1;m.uniformsNeedUpdate=true;
+   above.gain.value=1;above.material.uniformsNeedUpdate=true;
+   this.roadsideRoof=roofPort;
+   const choice:RoadRoofChoice={mesh,scene,geometry:g,prefix:a.geometry,donor:a.donor,branch:'above-grade',
+    live:()=>this.roadRoofSlot===choice&&roofPort()};
+   this.roadRoofSlot=choice;
+   const tag=option.paint({renderer:q.renderer,camera:q.camera,scene,flight:q.flight,mesh,donor:a.donor,old:a.old,
+    option,peers,root,incumbent:{material:above.material,current:incumbent},foundation:{material:m,current:foundation}},original);
+   // The world has not painted on a pre-mount rejection. Resume the
+   // existing incumbent wrapper only after these temporary ports unwind.
+   if(tag==='unmounted'){q.roadside?.retire(option);return false;}
+   lostAbove=tag==='foundation'||!incumbent();
+   if(tag==='owner-lost'||tag==='ordinary'||!option.shape.current()||!option.linked()||lostAbove)q.roadside?.retire(option);
+   return true;
+  }catch(error){
+   try{this.reset(true);}catch{/* keep the original renderer exception */}
+   throw error;
+  }finally{
+   roof.seat.gain.value=0;m.uniformsNeedUpdate=true;
+   above.gain.value=0;above.material.uniformsNeedUpdate=true;
+   this.roadsideRoof=undefined;this.roadRoofSlot=undefined;this.failsafe=false;
+   if(lostAbove&&q.aboveGrade===above){above.dispose();q.aboveGrade=undefined;}
+  }
+ }
  reset(block=false){
   ++this.serial;
   this.ownerHistory.clear();
   this.pending?.abort();this.pending=undefined;
   this.roofPending?.abort();this.roofPending=undefined;
-  this.abovePending?.abort();this.abovePending=undefined;this.mountedAbove=undefined;this.roadRoofSlot=undefined;this.attemptedAbove=false;
+  this.abovePending?.abort();this.abovePending=undefined;this.mountedAbove=undefined;this.roadsideRoof=undefined;this.roadRoofSlot=undefined;this.attemptedAbove=false;
   disposeArt(this.ready);disposeArt(this.active);
   this.ready=undefined;this.active=undefined;this.paint=false;this.blocked=block;
  }

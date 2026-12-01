@@ -1,4 +1,5 @@
 import type {BufferGeometry,Mesh} from 'three';
+import type {RoadsidePaint} from '../../souris-harbour-roadside/roadside-frame.ts';
 import {safe,stillQueuedAfterRoad,submitJunctionMaterial} from './sorted.ts';
 import type {Artwork,Context,JoinedRoad,Load,Peers,RoadRoofChoice} from './native.types.ts';
 type Stage={source:JoinedRoad;peers:Peers;roofOld:BufferGeometry;groundOld:BufferGeometry;ctx:Context;
@@ -72,7 +73,7 @@ export class SourisJunctionPavement<Flight extends object>{
   * paired roof must be mounted and scheduled later; the canonical signed
   * ground must already have been submitted by its own unchanged hook. */
  paint(f:Flight,source:JoinedRoad,ok:Eligibility,roof:()=>RoadRoofChoice|undefined,
-  ground:()=>Mesh|undefined,original:()=>void){
+  ground:()=>Mesh|undefined,original:()=>void,rail?:RoadsidePaint){
   const a=this.taking,p=a?.q;
   if(!a||!p?.a||this.busy){original();return;}
   const m=p.a;
@@ -93,7 +94,11 @@ export class SourisJunctionPavement<Flight extends object>{
   let used=false;
   try{used=submitJunctionMaterial(p.ctx,source,m,()=>{
    const r=choice();return !!r&&m.linked()&&this.queued(p.ctx,source,r);
-  },original);}
+  },original,rail?{
+   before:()=>m.gain.value===1?rail.before('road',{...p.ctx,flight:f,mesh:source.owner.mesh,geometry:source.joined,
+    current:()=>!!choice()&&m.linked()&&m.currentDraw()}):rail.disturb(),
+   disturb:()=>rail.disturb(),
+  }:undefined);}
   finally{
    p.during=undefined;this.busy=false;
    const retired=this.pendingFree;this.pendingFree=undefined;dispose(retired);

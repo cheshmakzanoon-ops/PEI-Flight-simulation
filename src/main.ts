@@ -10,6 +10,8 @@ import {SpinnakersStreet,SPINNAKERS_STREET_ROUTE,SPINNAKERS_STREET_PROJECTION} f
 import type {SourisContactSession} from './render/souris-harbour-contact/session.ts';
 import {CAP44_ROUTE,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
 import {charlottetownRaster,charlottetownRasterLatch} from './render/charlottetown-cap44/viewport.ts';
+import {reviewedSourisRoadside} from './render/souris-harbour-roadside/reviewed.ts';
+import type {RoadsidePaint} from './render/souris-harbour-roadside/roadside-frame.ts';
 import {SourisHarbourSession} from './render/souris-harbour/session.ts';
 import {SourisCornerSession} from './render/souris-road-join/session.ts';
 import {SourisJunctionPavement} from './render/souris-road-join/junction/session.ts';
@@ -1040,7 +1042,8 @@ async function run(){
   const startedPavement=junctionPave?.begin(matchingSouris,junctionDispatchPermit,sourisJoin?.joinedSource());
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
   const startedContact=contactGround?.start(matchingSouris,contactGroundDispatch);
-  const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact);
+  const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact,
+   reviewedSourisRoadside&&!!startedContact&&!!startedSouris&&!!startedPavement);
   const shouldStartSummerArt=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite;
   const startedSummerArt=summerFacade?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),spinnakersStreet?.state==='ready');
   const startedSpinnakersStreet=spinnakersStreet?.begin(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&
@@ -2147,6 +2150,7 @@ async function run(){
  let groundProof:typeof import('./render/souris-harbour-contact/session.ts')['signedSourisGround']|undefined;
  let triedGround=false;
  const supportedContactBookmark=sourisQuery==='?departure='+SOURIS_JOIN_ROUTE;
+ const roadsideURL=reviewedSourisRoadside&&supportedContactBookmark?new URL(sourisStartURL):undefined;
  if(supportedContactBookmark)junctionPave=new SourisJunctionPavement<typeof f>();
  const lazyGround=()=>{
   if(!supportedContactBookmark||triedGround||!sourisHarbour?.contactRoofPrepared||!sourisCornerPermit('dispatch'))return;
@@ -2192,16 +2196,24 @@ async function run(){
     contactGround?.wait(contactGroundDispatch,contactGroundOwner,scene,camera,renderer);
     sourisHarbour?.waitAboveGrade(()=>contactGroundDispatch()&&contactGround?.reliefReady===true);
     junctionPave?.wait(junctionDispatchPermit,()=>sourisJoin?.joinedSource(),junctionPeers,junctionContext);
+    if(roadsideURL)sourisHarbour?.waitRoadside(junctionDispatchPermit,roadsideURL);
    }else{junctionPave?.reset();sourisJoin.reset();sourisHarbour?.reset();contactGround?.reset();}
    return;
   }
   let supported:boolean|undefined;
   const permit=()=>supported??=sourisCornerPermit('flight');
-  const groundDraw=()=>contactGround?contactGround.draw(f,()=>permit()&&!!sourisHarbour?.contactRoofDuringDraw&&contactGeo(),originalDrawWorld):originalDrawWorld();
   const pavement=junctionPave;
-  const streetDraw=()=>sourisJoin?sourisJoin.draw(f,permit,groundDraw,pavement?(source,paint)=>
-   pavement.paint(f,source,permit,()=>contactGeo()?sourisHarbour?.junctionRoofDuringDraw:undefined,()=>contactGround?.submittedReceiver,paint):undefined):groundDraw();
-  if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw,()=>contactGeo()&&contactGround?.reliefAlive===true);
+  const streetDraw=(rail?:RoadsidePaint)=>{
+   const groundDraw=()=>contactGround?contactGround.draw(f,()=>permit()&&!!sourisHarbour?.contactRoofDuringDraw&&contactGeo(),
+    originalDrawWorld,rail):originalDrawWorld();
+   return sourisJoin?sourisJoin.draw(f,permit,groundDraw,pavement?(source,paint)=>
+    pavement.paint(f,source,permit,()=>contactGeo()?sourisHarbour?.junctionRoofDuringDraw:undefined,
+     ()=>contactGround?.submittedReceiver,paint,rail):undefined):groundDraw();
+  };
+  if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw,()=>contactGeo()&&contactGround?.reliefAlive===true,roadsideURL?()=>{
+   const ground=contactGround?.roadsideSource(f),road=sourisJoin?.roadsideSource(f);
+   return ground&&road?{ground,road}:undefined;
+  }:undefined);
   else streetDraw();
  };
  const spinnakersURL=location.href;

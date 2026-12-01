@@ -3,9 +3,10 @@
 import {Object3D} from 'three';
 import type {BufferGeometry,Camera,Mesh,Scene,ShaderMaterial,WebGLRenderer} from 'three';
 type Args=Parameters<WebGLRenderer['renderBufferDirect']>;
+type ReturnProof=Readonly<{before:()=>void|(()=>void);disturb:()=>void}>;
 export type CurrentSourisGround=Readonly<{
  renderer:WebGLRenderer;camera:Camera;scene:Scene;mesh:Mesh;geometry:BufferGeometry;
- stock:ShaderMaterial;art:ShaderMaterial;live:()=>boolean;gain:(s:boolean)=>void;submitted?:()=>void;
+ stock:ShaderMaterial;art:ShaderMaterial;live:()=>boolean;gain:(s:boolean)=>void;submitted?:()=>void;returned?:ReturnProof;
 }>;
 export function submitSourisGroundFrame(q:CurrentSourisGround,paint:()=>void){
  const {renderer:r,mesh,geometry,stock,art}=q;
@@ -21,10 +22,13 @@ export function submitSourisGroundFrame(q:CurrentSourisGround,paint:()=>void){
   if(this===r&&o===mesh){
    if(!used&&camera===q.camera&&scene===q.scene&&g===geometry&&m===stock&&k===null&&q.live()){
     used=true;
-    try{q.gain(true);const result=Reflect.apply(draw,this,[camera,scene,g,art,o,k]);q.submitted?.();return result;}
+    try{
+     q.gain(true);const receipt=q.returned?.before();
+     const result=Reflect.apply(draw,this,[camera,scene,g,art,o,k]);q.submitted?.();receipt?.();return result;
+    }
     finally{q.gain(false);}
    }
-   if(used)displaced=true;
+   if(used){displaced=true;q.returned?.disturb();}
   }
   return Reflect.apply(draw,this,a);
  };

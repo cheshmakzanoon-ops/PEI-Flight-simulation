@@ -2,6 +2,8 @@ import {Box3, BufferAttribute, BufferGeometry, DoubleSide, ShaderMaterial, Stati
 import type {Mesh, Scene} from 'three';
 import {BLOCK} from './pins.ts';
 import {wallFinish} from './shader.ts';
+import {ownRoadsideShape} from '../souris-harbour-roadside/roadside-suffix-geometry.ts';
+import type {RoadsideShape} from '../souris-harbour-roadside/shape-authority.ts';
 
 const OLD=13953, ART=8322;
 const keys=['position','normal','color','uv','topFlag','facadeStyle'] as const;
@@ -118,6 +120,15 @@ export async function prepareHarbour(o:HarbourOwner,packet:Uint8Array<ArrayBuffe
      !selected.groups.length&&selected.drawRange.start===0&&selected.drawRange.count===Infinity&&selected.getIndirect()===null&&
      !selected.morphTargetsRelative&&!Object.keys(selected.morphAttributes).length&&Object.keys(selected.attributes).length===attrs.length&&
      stamps.every(v=>!!v&&selected.getAttribute(v.k)===v.a&&v.a.version===v.gen&&v.a.array===v.words);
+   },
+   bindRoadsideAlternate:(proof:RoadsideShape)=>{
+    // Separate from the published V5 binder. An approved range is
+    // structurally valid even if the optional shader later loses linkage.
+    if(!ownRoadsideShape(proof)||proof.foundation!==geometry||proof.geometry===geometry||sealed||
+       !exact()||!proof.current()||!proof.geometry.boundingBox?.equals(geometry.boundingBox!)||
+       !proof.geometry.boundingSphere?.equals(geometry.boundingSphere!))return;
+    return (range=Infinity)=>!sealed&&ownRoadsideShape(proof)&&s===g.boundingSphere&&
+     state(proof.geometry)&&proof.supportedRange(range);
    },
    dispose:()=>{if(!sealed){sealed=true;geometry.dispose();material!.dispose();}}};
  }finally{if(!complete){geometry.dispose();material?.dispose();}}

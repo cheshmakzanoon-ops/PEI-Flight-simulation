@@ -1,0 +1,88 @@
+{
+  "scope": "Two original illustrative houses on ordinary Standard Chase Souris waterfront pass only.",
+  "cleanCases": [
+    {
+      "role": "normal",
+      "receipt": "29d41171d16b07937c5d7aa3b5d891810e83ceca76cf385cb42356ca266aca29",
+      "verified": [
+        {
+          "wanted": "v3",
+          "plain": 18,
+          "start": 85,
+          "cuts": [
+            {
+              "raf": 242,
+              "station": -2.291110239618139,
+              "q": 24411,
+              "g": 75264,
+              "r": 8427,
+              "hash": "7dc507e6a73bb317528e777992e909fa643b72cb364cae90d0c3c07389075226"
+            },
+            {
+              "raf": 246,
+              "station": -1.1036921390840344,
+              "q": 24411,
+              "g": 75264,
+              "r": 8427,
+              "hash": "dfc85dd079c5ef7369713c5c33302102f604b5c1967146d9d8ff5ce7a19fc3e5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "recover",
+      "receipt": "47915701a8d76fa86a024eefd653719ba0494499fb57a29df915f53a982d4a7d",
+      "verified": [
+        {
+          "wanted": "above-grade",
+          "plain": 18,
+          "start": 81,
+          "cuts": [
+            {
+              "raf": 238,
+              "station": -2.5531453792743664,
+              "q": 23667,
+              "g": 75264,
+              "r": 8427,
+              "hash": "b35a67de335ac93711091f94f3e17959d7316597da92304a3630599c19c0362d"
+            },
+            {
+              "raf": 242,
+              "station": 0.024683620865101813,
+              "q": 23667,
+              "g": 75264,
+              "r": 8427,
+              "hash": "cd73d61de0e2e444e61736156c1922659fccc28fe1be2d51f5128c4f22c0c21f"
+            }
+          ]
+        },
+        {
+          "wanted": "v3",
+          "plain": 298,
+          "start": 340,
+          "cuts": [
+            {
+              "raf": 497,
+              "station": -0.5715405745892923,
+              "q": 24411,
+              "g": 75264,
+              "r": 8427,
+              "hash": "04afe8dc85b1d26405f012f01d808f2015431fb1ecba83f53cc4b5efe67b20fd"
+            },
+            {
+              "raf": 501,
+              "station": -1.167942289769267,
+              "q": 24411,
+              "g": 75264,
+              "r": 8427,
+              "hash": "fca6b0f4d501faafee4c7a147fd47775133824df70b0df4dbf8bad6367a0a38f"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "independentReview": "b9292953a0bf1bba790ff3d812031285abb4cd8084f8af25e2e33bcc9bbac4f3",
+  "localTests": 1266
+}

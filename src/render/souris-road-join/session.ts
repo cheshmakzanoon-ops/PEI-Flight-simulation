@@ -38,6 +38,11 @@ export class SourisCornerSession<Flight extends object>{
   this.ready=undefined;
   return (flight:Flight)=>{if(this.attempted&&q.a.current())this.active={...q,flight};else q.a.dispose();};
  }
+ roadsideSource(f:Flight){
+  const q=this.active;
+  if(q?.flight===f&&q.a.current()&&q.o.mesh.geometry===q.o.geometry&&q.o.mesh.material===q.o.material)
+   return {mesh:q.o.mesh,geometry:q.a.geometry};
+ }
  draw(f:Flight,ok:Permit,body:()=>void,coat?:(q:JoinedRoad,paint:()=>void)=>void){
   const q=this.active;
   if(!q){body();return;}
