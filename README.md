@@ -139,7 +139,8 @@ a [weathered roof finish](docs/qa/charlottetown-harbour-weathered-cap.md)
 on one originally flat cap. Its outline, height, surrounding façades and
 streets are unchanged. Other views keep the original material.
 The same pass now has a [rebuilt lower façade](docs/qa/charlottetown-harbour-facade.md)
-for that building, with larger window bays and the same roof.
+for that building, with larger window bays and the same roof. It is verified at
+1080 × 640 and 1280 × 720 in Standard Chase at 1× display scale.
 
 ### Essential controls
 

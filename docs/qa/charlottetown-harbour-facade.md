@@ -15,4 +15,7 @@ strong changes on verified old wall pixels. Neither comparison changed pure
 roof pixels or pixels outside the original wall coverage. Separate real-flight
 runs confirmed that the new walls draw in the clean player and that blocking
 only the optional wall asset leaves the existing weathered roof intact.
+The same finish is supported at 1280 × 720, 1× display scale. Resizing
+during a flight returns to the stock building until a fresh departure from
+Dispatch, even if the window returns to the first size.
 [Native flight evidence](charlottetown-harbour-facade-native.json).

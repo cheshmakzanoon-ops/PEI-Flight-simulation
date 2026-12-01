@@ -1,5 +1,6 @@
 import type {SourisContactSession} from './render/souris-harbour-contact/session.ts';
-import {CAP44_ROUTE,CAP44_P,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
+import {CAP44_ROUTE,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
+import {charlottetownRaster,charlottetownRasterLatch} from './render/charlottetown-cap44/viewport.ts';
 import {SourisHarbourSession} from './render/souris-harbour/session.ts';
 import {SourisCornerSession} from './render/souris-road-join/session.ts';
 import {SOURIS_JOIN_PROJECTION,SOURIS_JOIN_ROUTE} from './render/souris-road-join/geometry.ts';
@@ -1991,23 +1992,27 @@ async function run(){
    if(art&&seat.prepared(token,olDryState(current()),{current:art.oldLive,retire:art.retire}))olDryActor=art;
   }).catch(()=>{}).finally(()=>{if(olDrySeat===seat&&seat.phase()==='waiting')stopOlDry();});
  };
- const cap44URL=location.href;
+ const cap44URL=location.href,cap44RasterKey=charlottetownRasterLatch();
  if(location.search==='?departure='+CAP44_ROUTE)ctownCap=new CharlottetownCap44<typeof f>();
  const cap44Permit=(mode:'dispatch'|'flight')=>{
   const g=renderer.getContext() as WebGL2RenderingContext;
-  if(!ctownCap||cap44URL!==location.href||ui.mode!==mode||ui.selected!==activeSite||SITES[activeSite].id!==CAP44_ROUTE||
+  const raster=charlottetownRaster(g.drawingBufferWidth,g.drawingBufferHeight);
+  if(!raster||!ctownCap||cap44URL!==location.href||ui.mode!==mode||ui.selected!==activeSite||SITES[activeSite].id!==CAP44_ROUTE||
      view!==0||devicePixelRatio!==1||renderer.getPixelRatio()!==1||!(g instanceof WebGL2RenderingContext)||g.isContextLost()||
-     g.drawingBufferWidth!==1080||g.drawingBufferHeight!==640||g.getParameter(g.SAMPLES)!==4||
+     g.getParameter(g.SAMPLES)!==4||
      g.getParameter(g.DEPTH_BITS)!==24||g.getParameter(g.ALPHA_BITS)!==8||renderer.getRenderTarget()!==null||
      g.getParameter(g.READ_FRAMEBUFFER_BINDING)!==null||g.getParameter(g.DRAW_FRAMEBUFFER_BINDING)!==null||
      renderer.getScissorTest()||g.isEnabled(g.SCISSOR_TEST)||scene.overrideMaterial||
      renderer.xr.enabled||renderer.xr.isPresenting||renderer.shadowMap.enabled||!renderer.sortObjects||
      !renderer.autoClear||!renderer.autoClearColor||!renderer.autoClearDepth||renderer.localClippingEnabled||
      renderer.clippingPlanes.length||!renderer.capabilities.logarithmicDepthBuffer||camera.view||camera.parent||
-     camera.layers.mask!==1||camera.aspect!==1080/640||camera.fov!==53||camera.zoom!==1||camera.reversedDepth||camera.near!==.08||camera.far!==350000||
-     !CAP44_P.every((x,i)=>Math.fround(camera.projectionMatrix.elements[i])===x))return false;
+     camera.layers.mask!==1||camera.aspect!==raster.width/raster.height||camera.fov!==53||camera.zoom!==1||camera.reversedDepth||camera.near!==.08||camera.far!==350000||
+     !raster.P.every((x,i)=>Math.fround(camera.projectionMatrix.elements[i])===x)){if(mode==='dispatch')cap44RasterKey.forgetDispatch();return false;}
   const b=renderer.domElement.getBoundingClientRect(),v=g.getParameter(g.VIEWPORT);
-  return b.x===0&&b.y===0&&b.width===1080&&b.height===640&&v[0]===0&&v[1]===0&&v[2]===1080&&v[3]===640;
+  if(!(b.x===0&&b.y===0&&b.width===raster.width&&b.height===raster.height&&v[0]===0&&v[1]===0&&v[2]===raster.width&&v[3]===raster.height)){
+   if(mode==='dispatch')cap44RasterKey.forgetDispatch();return false;
+  }
+  return cap44RasterKey.admit(mode,raster.width,raster.height);
  };
  const sourisStartURL=location.href,sourisQuery=location.search;
  if(sourisQuery===''||sourisQuery==='?departure='+SOURIS_JOIN_ROUTE){

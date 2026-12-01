@@ -53,7 +53,13 @@ export function paintWallsWithReleased44(q:Route,paint:()=>void){
  };
  const project:Render=function(this:WebGLRenderer,...args){
   if(this!==r||args[0]!==scene||args[1]!==c)return Reflect.apply(original,this,args);
-  if(++projects!==1||!allowed()||!q.candidateLinked()||!fit.current()){good=false;return Reflect.apply(original,this,args);}
+  if(++projects!==1||!allowed()){good=false;return Reflect.apply(original,this,args);}
+  if(!q.candidateLinked()||!fit.current()){
+   // This first genuine projection has not run yet. Use exactly one
+   // released-cap-only render, never replay the outer world body.
+   good=false;
+   return paintReleased44(cap,r,c,allowed,()=>Reflect.apply(original,this,args));
+  }
   mesh.geometry=alternate;active=true;
   try{return Reflect.apply(original,this,args);}
   finally{
