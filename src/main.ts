@@ -1,3 +1,4 @@
+import {classifyStreetRaster} from './render/queens-harbour-walls/desktop-raster.ts';
 import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
 import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
 import {QueensQuietRoadSeat} from './render/queens-road-finish/seat.ts';
@@ -2268,12 +2269,24 @@ async function run(){
   frame:()=>{
    const site=SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite;
    const gl=renderer.getContext();
+   const raster=()=>{
+    if(!site||view!==0||devicePixelRatio!==2||renderer.getPixelRatio()!==1.5||!(gl instanceof WebGL2RenderingContext)||gl.isContextLost())return false;
+    const viewport=gl.getParameter(gl.VIEWPORT);
+    if(!viewport||viewport.length!==4)return false;
+    return classifyStreetRaster({
+     css:[innerWidth,innerHeight],buffer:[gl.drawingBufferWidth,gl.drawingBufferHeight],
+     viewport:[viewport[0],viewport[1],viewport[2],viewport[3]],
+     deviceScale:devicePixelRatio,rendererScale:renderer.getPixelRatio(),
+     defaultRead:gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null,defaultDraw:gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null,
+     depthBits:gl.getParameter(gl.DEPTH_BITS),alphaBits:gl.getParameter(gl.ALPHA_BITS),samples:gl.getParameter(gl.SAMPLES),
+    })==='prospect-retina';
+   };
    return {mode:ui.mode,flight:f,dispatch:site&&ui.mode==='dispatch'&&seawardRoof?.state.phase==='ready',
     active:site&&(ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'&&seawardRoof?.state.phase==='active',
     inRaster:site&&view===0&&renderer.sortObjects&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&
      !showBuildingShadows&&!renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&
-     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&
-     gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&camera.aspect===1200/760&&
+     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&(renderer.getPixelRatio()===1&&devicePixelRatio===1&&gl.drawingBufferWidth===1200&&
+      gl.drawingBufferHeight===760||raster())&&camera.aspect===1200/760&&
      camera.layers.mask===1&&camera.fov===53&&camera.near===.08&&camera.far===350000};
   },
  }):undefined;

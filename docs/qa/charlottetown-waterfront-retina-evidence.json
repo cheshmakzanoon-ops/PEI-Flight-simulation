@@ -1,0 +1,30 @@
+{
+  "only": "Charlottetown waterfront wall and side under tested layout",
+  "css": [
+    1200,
+    760
+  ],
+  "deviceDPR": 2,
+  "renderScale": 1.5,
+  "native": [
+    1800,
+    1140
+  ],
+  "tested": {
+    "normal": {
+      "receipt": "badb3e84df995b01145010ac0131800a0b3504814f501de16249817404876f67",
+      "stations": [
+        1504.7091630322439,
+        1590.2663400363747
+      ]
+    },
+    "fallback": {
+      "receipt": "5e35b1e0f5917d0fa3a97a8e6cfd4bdc607a4e0280115280ef6d5a189277dcd9",
+      "stations": [
+        1505.1534673181393,
+        1504.0996250627068
+      ]
+    }
+  },
+  "localTests": 1257
+}

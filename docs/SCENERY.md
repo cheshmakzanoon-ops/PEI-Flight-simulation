@@ -29,7 +29,7 @@ headland. This uses the original terrain and atlas buildings, not the
 
 **Tignish, Prince County:** choose **Tignish · neighbourhood pass** to compare the low town skyline with a [2020 LiDAR-supported roof](qa/tignish-neighbour-roof.md) north of the church.
 
-**Charlottetown, Queens County:** on **Charlottetown · northern rooftops**, look left of the nose for a [surveyed pitched roof among the trees](qa/charlottetown-north-roof.md). On **Charlottetown waterfront · low pass**, the near street-facing wall has [recessed windows and modelled trim](qa/charlottetown-waterfront-recessed-wall.md). The [short side and gable](qa/charlottetown-waterfront-wall-return.md) keep the roof and footprint unchanged. The [mapped asphalt apron](qa/charlottetown-asphalt-apron.md) adds muted material detail without moving or repainting the road and sidewalk edges.
+**Charlottetown, Queens County:** on **Charlottetown · northern rooftops**, look left of the nose for a [surveyed pitched roof among the trees](qa/charlottetown-north-roof.md). On **Charlottetown waterfront · low pass**, the near street-facing wall has [recessed windows and modelled trim](qa/charlottetown-waterfront-recessed-wall.md). The [short side and gable](qa/charlottetown-waterfront-wall-return.md) keep the roof and footprint unchanged. The [mapped asphalt apron](qa/charlottetown-asphalt-apron.md) adds muted material detail without moving or repainting the road and sidewalk edges. The same walls also support the [tested high-density desktop viewport](qa/charlottetown-waterfront-retina.md).
 
 | System | What is in this build |
 | --- | --- |
