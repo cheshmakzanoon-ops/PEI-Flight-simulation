@@ -1,0 +1,67 @@
+{
+  "source": "9a7422ad3859cf2a0ca15b47294a19c637d291ee",
+  "documentedScope": "The lower walls of a single existing waterfront building; no roof, footprint, street or surveyed records modified.",
+  "wholeNativeComparison": "2dadf57e11fa5e2c73adc2a1c11695cf69024f2a32803e088d3a4a8e269fef6d",
+  "nativeStrongOriginalWall": [
+    1329,
+    3970
+  ],
+  "changedPureRoof": [
+    0,
+    0
+  ],
+  "outsideOriginalWall": [
+    0,
+    0
+  ],
+  "cleanPlayer": {
+    "normal": {
+      "receiptSHA256": "ca4875a1098e32326b07a68e660ff0ef4e5f3cc245fa0db3efd881997f6e70f0",
+      "scopeSHA256": "5e89e1ec57f844d676a8d65d53818b8da9d035a0b0d8caf012ebd6a974fc6f2d",
+      "wallResponse": 200,
+      "originalRoofGainInBothCuts": true,
+      "actualWorldNativeCuts": 2,
+      "physicalDraws": [
+        [
+          4,
+          86748,
+          5125,
+          0
+        ],
+        [
+          4,
+          86748,
+          5125,
+          0
+        ]
+      ],
+      "images": [
+        "1c78ad5065768ffd7f3113325bc5d451a210fcfe78b87510f1d65c5593b54c94",
+        "f770555606a70c2b01338bc3d48229e8db949f8404a549c3a4906f5214ffb475"
+      ]
+    },
+    "missing": {
+      "receiptSHA256": "6b2bb2ec0fa2b12e2208a7244be0c3fffd3653bc906712554712a19cca5ce3b9",
+      "scopeSHA256": "4a58ad5cc097a0cff4200d53d90ff656cc6d5b71c439a2d361959894ca86ab5a",
+      "wallResponse": 404,
+      "originalRoofGainInBothCuts": true,
+      "actualWorldNativeCuts": 2,
+      "physicalDraws": [
+        [
+          4,
+          0,
+          79632
+        ],
+        [
+          4,
+          0,
+          79632
+        ]
+      ],
+      "images": [
+        "bdbb2b32f854dd5c5350734e42bf48cca31ee7e11b1c1b55284dc207976e46b3",
+        "f5e6c71b4e64c26731216096b6a9d5bd6f36e59493dd25fc960b96fa8c26f68c"
+      ]
+    }
+  }
+}
