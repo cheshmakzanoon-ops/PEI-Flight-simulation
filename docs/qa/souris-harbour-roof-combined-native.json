@@ -1,0 +1,91 @@
+{
+  "scope": "Souris original 13 roof triangles on retained clean Q819 fa\u00e7ade geometry; first comparative proof only.",
+  "beforeRoofRelease": true,
+  "oldWallRelease": "905c4793d2b42b1bc3ea4c842a3a533ff7e036d5",
+  "literalReceipt": "fd1a2409c0f1b4fda280e1998a10493d88300ce9af1eda59d13a310d2210c9f5",
+  "motion": "103f4e637fb70f0a13623a3c98ea5062859d9dcb5c6d72d1f3b1234366ec612b",
+  "roster": "57471ef33f6a007413be5001686ac1625b7a82ffda145ed8e8934e8aae5976b8",
+  "nativeScope": [
+    {
+      "phase": 0,
+      "frame": 236,
+      "time": 15.688888888888837,
+      "changed": 5482,
+      "outside": 0,
+      "strongConnected": 5274
+    },
+    {
+      "phase": 1,
+      "frame": 253,
+      "time": 16.077777777777737,
+      "changed": 6885,
+      "outside": 0,
+      "strongConnected": 6671
+    }
+  ],
+  "independentLiteralProof": "b8ae132c354ed8a63197d4a148c5ba46c4f11c5d2145be26b15238d2ee9ea5f7",
+  "croppedExactImage": "3d1fe271b550a4ad05ca1275c0fb3890ff2d6e7e1393bfa566a3aa6186372950",
+  "cropProvenance": {
+    "sources": [
+      {
+        "phase": 0,
+        "time": 15.688888888888837,
+        "crop": [
+          456,
+          460,
+          825,
+          612
+        ],
+        "sources": [
+          "57cd27fae6cb51a6c3ba7da30dc68a862e21119978ad508bfe5c277c117c0258",
+          "a26c1c555eb100d1e8a8008cb1b3998b9cde7657966d1f32a78a931a8cf50c4f"
+        ]
+      },
+      {
+        "phase": 1,
+        "time": 16.077777777777737,
+        "crop": [
+          457,
+          480,
+          826,
+          632
+        ],
+        "sources": [
+          "9c1ddc480d89dad26df1085c1d5aa5f68e0ff5d480843e73300ee431c55b58f0",
+          "d773e22d250c09245918684156126a83d689a2568d8d9779a6850d74155a72d8"
+        ]
+      }
+    ],
+    "png": "d58e755a4e33f552bed22917a2d17a0c94f3bc4d561806fd6aee37e8dea76ff6",
+    "proof": "9787d1d52149df9510447bc3103218701d96925bc50aa5243b9aea510805f809"
+  },
+  "cleanProductionBuild": {
+    "compiledManifestSha256": "06f2034b4cd6b3f268f670a97ee7ae409f6b7d8c12fd5aff446c2ddb3b83de5a",
+    "compiledFilesMatched": 373,
+    "testsPassed": 1201,
+    "viewport": [
+      1200,
+      760
+    ],
+    "devicePixelRatio": 1,
+    "ordinaryFlight": {
+      "receiptSha256": "e9d23add3f8b4dc44f623b02aada49c9ae7013876cd25c2f4031a910c79388e5",
+      "status": "normal-roof-facades-native-at-both-and-retirement",
+      "paintedFlightSlots": 2,
+      "nativeRebuiltWallDraws": 195,
+      "nativeRoofDraws": 195,
+      "nativeOriginalRoadDraws": 195,
+      "nativeRoofDrawsAfterCockpit": 217,
+      "nativeRoofDrawsAfterSameFlightChase": 217,
+      "nativeRoofDrawsAfterFreshDeparture": 222
+    },
+    "controlledMissingRoofAsset": {
+      "receiptSha256": "3335143f023ccd186bf79d8d3c35765f6eb66e596bfdc4bdd489a00ff8e99796",
+      "status": "normal-retained-walls-when-roof-texture-missing",
+      "paintedFlightSlots": 2,
+      "nativeRebuiltWallDraws": 187,
+      "nativeRoofDraws": 0,
+      "nativeOriginalRoadDraws": 187
+    }
+  }
+}

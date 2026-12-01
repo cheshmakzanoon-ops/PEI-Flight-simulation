@@ -23,4 +23,5 @@ The renderer retains the original tile and material in Three.js’s opaque sort.
 
 The 1:1 pictures above crop two advancing ordinary flight frames, with no enlargement or retouching. The [scope report](souris-harbour-walls-native.json) records five same-frame arms at each pose: original, original again, treatment, treatment again, and restored original. The final paired render changed 10,330 and 12,567 RGB pixels in the two views; zero changes escaped the original projected 35 wall planes. The full scene and the existing native road draw agreed across arms. The separate named school’s uniform and geometry remained bound correctly; the actual school wall was offscreen in these two views, so this is not a direct visual comparison of the school.
 
-The new roof and street-material studies are not installed by this change. See the [authoring source](../../tools/art/souris-harbour/) for exact regeneration and attribution.
+The [separate roof material](souris-harbour-roof-finish.md) builds on this
+fixed façade geometry. The street-material study is still not installed. See the [authoring source](../../tools/art/souris-harbour/) for exact regeneration and attribution.

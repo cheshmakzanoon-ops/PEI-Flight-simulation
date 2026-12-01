@@ -119,7 +119,9 @@ street surfaces, or terrain are changed.
 At **1200×760 and 1×** on the same route, a separate [five-building frontage
 finish](docs/qa/souris-harbour-buildings.md) gives the original shells individual
 siding, frames, and real recessed openings. Their roofs, existing road, and
-terrain stay in place.
+terrain stay in place. When the companion [roof finish](docs/qa/souris-harbour-roof-finish.md)
+is ready, it adds distinct tones and seams to the same original thirteen cap
+triangles; the façades do not wait for it.
 
 On **O’Leary · railway station pass**, Chase at **1200×760** (DPR 1) can
 use [authored Main Street asphalt weathering](docs/qa/oleary-main-street/)
