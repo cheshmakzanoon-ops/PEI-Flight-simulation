@@ -56,5 +56,10 @@ export class OlearyTwoExteriorSeat<T extends object>{
   this.run?.abort();this.run=undefined;
   const a=this.ready;this.ready=undefined;a?.dispose();
  }
+ /** A companion finish may wait for this offer without altering its deadline or Begin. */
+ get prepared(){
+  const a=this.ready;
+  return !this.armed&&this.enabled&&!!a&&safe(this.grant)&&safe(a.alive);
+ }
  get active(){return this.armed;}
 }

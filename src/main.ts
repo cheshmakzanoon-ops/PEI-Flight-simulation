@@ -137,6 +137,7 @@ import { DIALS, dialAngle } from './render/instruments.ts';
 import { equivalentAirspeed } from './sim/aerodynamics.ts';
 import * as THREE from 'three';
 import {hasIndependentOlearyExteriorApproval} from './render/oleary-inboard/admission.ts';
+import {hasOlearyGroundContact,PAIR_FIELD} from './render/oleary-ground/admission.ts';
 import {OlearyTwoExteriorSeat} from './render/oleary-inboard/lifecycle.ts';
 import {loadBowleyPond} from './sim/bowley-pond.ts';
 import { loadAtlas, World } from './render/world.ts';
@@ -723,6 +724,8 @@ async function run(){
  let olDrySeat=olDryAllowed?optionalRoadAdmission<typeof f>():undefined;
  const olearyExterior=olDryAllowed&&hasIndependentOlearyExteriorApproval()?
   new OlearyTwoExteriorSeat<typeof f>(hasIndependentOlearyExteriorApproval):undefined;
+ const olearyGround=olearyExterior&&hasOlearyGroundContact()?
+  new OlearyTwoExteriorSeat<typeof f>(hasOlearyGroundContact,13500):undefined;
  let canCheckOlearyExterior=()=>false;
  let olDryActor:Awaited<ReturnType<OlModule['prepareDetachedOlearyRoad']>>;
  const stopOlDry=()=>{olDrySeat?.retire();olDryActor=undefined;};
@@ -1135,6 +1138,8 @@ async function run(){
    !!olDryGate&&i===ui.selected&&i===activeSite&&ui.mode==='dispatch'&&canCheckOlearyExterior()&&
    buildings?.standardIndustrialReady===true&&buildings?.standardOlearyStationReady===true,
    ()=>olDrySeat?.phase()==='active');
+  const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
+   !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
   startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
@@ -1160,6 +1165,7 @@ async function run(){
   princeLowFieldSeat?.beginFlight(f,princeLowFieldFromDispatch);ui.departure(i);
   exteriorAtBegin?.(f); // Original road is active and the real UI is now in Flight.
   startedSummerArt?.(f);
+  groundAtBegin?.(f);
  };
  ui=new UI(terrain,input,{start,resume:()=>ui.set('flight'),view:cameraCycle,sound:()=>void audio.toggle().then(v=>ui.setSound(v)).catch(()=>{}),pause,restart:()=>start(activeSite),
   engineState:()=>({out:f.engineOut,airborne:f.status==='flying'}),
@@ -1170,6 +1176,7 @@ async function run(){
    if(i!==activeSite)summerFacade?.reset();
    if(i!==activeSite&&olDryAllowed){if(SITES[i]?.id===olDryTarget)refreshOlDry();else stopOlDry();}
    if(i!==activeSite)olearyExterior?.reset();
+   if(i!==activeSite)olearyGround?.reset();
    if(i!==activeSite&&side4SupportedSearch){
     if(SITES[i]?.id===SOURIS_SIDE4_ROUTE)freshSide4();else retireSide4();
    }
@@ -1195,6 +1202,8 @@ async function run(){
    if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();}
    else if(before==='flight'&&after!=='flight')summerFacade?.reset(false);
    if(after==='dispatch'&&before!=='dispatch')olearyExterior?.reset();
+   if(after==='dispatch'&&before!=='dispatch')olearyGround?.reset();
+   else if(before==='flight'&&after!=='flight')olearyGround?.reset(false);
    if(after==='dispatch'&&before!=='dispatch')contactGround?.reset();
    else if(after!=='dispatch'&&after!=='flight')contactGround?.reset(true);
    if(after==='dispatch'&&before!=='dispatch')ctownCap?.reset();
@@ -1351,7 +1360,7 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{olearyExterior?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{olearyExterior?.reset(ui.mode==='dispatch');olearyGround?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
  window.addEventListener('pagehide',()=>{junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
@@ -1359,7 +1368,7 @@ async function run(){
  if(olDryAllowed){
   window.addEventListener('pagehide',stopOlDry,{once:true});
   if(olearyExterior){
-   const clear=()=>olearyExterior.reset(false);
+   const clear=()=>{olearyExterior.reset(false);olearyGround?.reset(false);};
    window.addEventListener('pagehide',clear,{once:true});
    window.addEventListener('popstate',clear);
    renderer.domElement.addEventListener('webglcontextlost',clear,{once:true});
@@ -2031,6 +2040,27 @@ async function run(){
     liveScope:current,peersAtDraw:()=>current()&&retainedOlearyPair()});
   }},preparing());
  };
+ const warmOlearyGround=()=>{
+  if(!olearyGround||ui.mode!=='dispatch'||!canCheckOlearyExterior()||olearyExterior?.prepared!==true)return;
+  const tile=world.olearyRenderGround(),mesh=tile?.fine;
+  if(!mesh||tile?.seams!=='112:112,56,56,112')return;
+  const holder=()=>canCheckOlearyExterior()&&world.olearyRenderGround()?.fine===mesh&&tile.seams==='112:112,56,56,112';
+  const preparing=()=>ui.mode==='dispatch'&&holder()&&olearyExterior.prepared&&
+   buildings?.standardIndustrialReady===true&&buildings.standardOlearyStationReady===true;
+  olearyGround.warm({current:preparing,prepare:async signal=>{
+   const [data,material]=await Promise.all([
+    import('./render/oleary-ground/receiver.ts'),import('./render/oleary-ground/detached-receiver.ts'),
+   ]);
+   if(signal.aborted||!preparing())return;
+   const proof=await data.exactLiveN112(mesh,holder);
+   if(!proof||signal.aborted||!preparing())return;
+   const field=await data.readOlearyShadowField(signal);
+   if(!field||signal.aborted||!proof()||!preparing())return;
+   const q=await material.prepareLandContact({renderer,scene,camera,mesh,current:proof},PAIR_FIELD,field,signal);
+   if(!q)return;
+   return {alive:q.alive,dispose:q.dispose,draw:(_air,body)=>q.paint(body,()=>holder()&&olearyExterior?.active===true)};
+  }},preparing());
+ };
  const olDryState=(live:boolean)=>({
   scene:ui.mode==='dispatch'?'dispatch' as const:ui.mode==='flight'?'flight' as const:'other' as const,
   route:SITES[activeSite].id,selected:ui.selected===activeSite,view,edition:olDryAllowed?'standard' as const:'other' as const,
@@ -2121,7 +2151,7 @@ async function run(){
   return roof&&ground?{roof,ground}:undefined;
  };
  const junctionContext={renderer,scene,camera};
- const originalDrawWorld=()=>{
+ const originalOlearyDrawWorld=()=>{
   if(olDrySeat?.phase()==='active'){
    if(olDryActor&&olDrySeat.active(olDryState(true),f)){
     if(!olDryActor.draw(renderer,scene,camera,drawWorldBeforeOlDry,1))stopOlDry();
@@ -2130,6 +2160,10 @@ async function run(){
    stopOlDry();
   }
   drawWorldBeforeOlDry();
+ };
+ const originalDrawWorld=()=>{
+  if(!olearyGround){originalOlearyDrawWorld();return;}
+  olearyGround.paint(f,olearyExterior?.active===true&&canCheckOlearyExterior(),originalOlearyDrawWorld);
  };
  const stockAndSourisWorld=()=>{
   if(sourisJoin&&ui.mode==='dispatch'){
@@ -2347,6 +2381,7 @@ async function run(){
   if(standardIndustrial&&dispatch&&ui.selected===activeSite&&SITES[activeSite].id===OLEARY_STANDARD_INDUSTRIAL_ROUTE){
    buildings?.prepareStandardIndustrial();
    warmOlearyExterior();
+   warmOlearyGround();
    ui.setOlearyIndustrial(buildings?.standardIndustrialReady?'ready':'checking');
    if(standardOlearyStation)ui.setOlearyStation(buildings?.standardOlearyStationReady?'ready':
     buildings?.standardOlearyStationUnavailable?'stock':'checking');

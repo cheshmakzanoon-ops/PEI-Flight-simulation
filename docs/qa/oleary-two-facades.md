@@ -13,7 +13,9 @@ Main Street pavement finish keep their existing rendering paths.
 
 These are original scenery finishes. The patterns, windows, and materials are
 not photographic reproductions or a survey of the real buildings. The
-surrounding streetscape and roofs still use the existing simulator scenery.
+surrounding streetscape and roofs still use the existing simulator scenery. The separate
+[daylight ground finish](oleary-ground-daylight.md) adds soft shade under
+both original roof shapes without affecting the existing road.
 
 [Later same-camera comparison at 1×](oleary-two-facades-chase.png).
 
