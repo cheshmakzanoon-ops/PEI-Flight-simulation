@@ -524,7 +524,7 @@ export class Buildings {
  private pendingStDavids?:{tile:BoundTile;owner:THREE.Mesh;source:ArrayBuffer};
  private standardWharf?:WharfLoader;
  private wharfOwner?:{owner:THREE.Mesh;mask:Cohort;started:boolean;near:boolean;
-  art?:{variant:NonNullable<OwnerSlot>;dispose:()=>void}};
+  art?:{variant:NonNullable<OwnerSlot>;dispose:()=>void;group:THREE.Group}};
  enableStandardWharf(load:WharfLoader){this.standardWharf=load;}
  private syncStandardWharf(x:number,y:number,z:number){
   const w=this.wharfOwner,load=this.standardWharf;
@@ -549,7 +549,7 @@ export class Buildings {
    const v=current()&&pins?w.mask.addMany(art.group,pins):undefined;
    if(!v){art.dispose();return;}
    this.scene.add(art.group);
-   w.art={variant:v,dispose:art.dispose};
+   w.art={variant:v,dispose:art.dispose,group:art.group};
   }).catch(()=>{/** A missing optional package never hides the stock shells. */});
  }
  private schoolWall?:SchoolWallLease;
@@ -1007,6 +1007,7 @@ export class Buildings {
     if(this.daltonSeat?.owner===m){this.daltonSeat.dispose();this.daltonSeat=undefined;}
     if(this.chunkObserver?.id===id){this.chunkObserver.content=undefined;this.chunkObserver.mesh=undefined;}
     if(this.opticalOwnerObserver?.id===id){this.opticalOwnerObserver.content=undefined;this.opticalOwnerObserver.mesh=undefined;}
+    if(this.waterfrontOwnerObserver?.id===id){this.waterfrontOwnerObserver.content=undefined;this.waterfrontOwnerObserver.mesh=undefined;}
     if(this.eastVillageObserver?.id===id){this.eastVillageObserver.content=undefined;this.eastVillageObserver.mesh=undefined;}
     this.eastRoofLeases.get(m)?.();this.eastRoofLeases.delete(m);
     this.elmiraLeases.get(m)?.();this.elmiraLeases.delete(m);
@@ -1190,16 +1191,30 @@ export class Buildings {
     versions:[position.version,townWallFit.version,topFlag.version] as const};
   };
  }
+ private waterfrontOwnerObserver?:{id:string;offset:number;size:number;content?:ArrayBuffer;mesh?:THREE.Mesh};
  private opticalOwnerObserver?:{id:string;offset:number;size:number;content?:ArrayBuffer;mesh?:THREE.Mesh};
  /** Exact original streamed building leases. The original mesh keeps its stock place in the draw order. */
  observeEastRimOwner(){return this.observeExactOpticalOwner('q1333',3260377,9073);}
+ observeSpinnakersFacadeOwner(){
+  if(this.atlasHash!=='538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557')return;
+  const read=this.observeExactOpticalOwner('q032001',710787,20163,true);
+  return ()=>{
+   const q=read();if(!q)return;
+   return {...q,pairedCohortRoots:()=>{
+    const w=this.wharfOwner,station=this.station;
+    return {wharf:w?.owner===q.mesh&&w.art?.variant.visible&&w.art.group.parent===this.scene&&w.art.group.visible?w.art.group:undefined,
+     station:station?.owner===q.mesh&&station.variant.visible&&station.art.group.parent===this.scene&&station.art.group.visible?station.art.group:undefined};
+   }};
+  };
+ }
  observeHangar9Owner(){return this.observeExactOpticalOwner('q0322',1073076,15510);}
  observeNorthCapeVisitorOwner(){return this.observeExactOpticalOwner('q2232',3842247,787);}
- private observeExactOpticalOwner(id:string,offset:number,size:number){
-  const q=this.opticalOwnerObserver={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
+ private observeExactOpticalOwner(id:string,offset:number,size:number,waterfront=false){
+  const q={id,offset,size,content:undefined as ArrayBuffer|undefined,mesh:undefined as THREE.Mesh|undefined};
+  if(waterfront)this.waterfrontOwnerObserver=q;else this.opticalOwnerObserver=q;
   return ()=>{
    const wire=q.content,mesh=q.mesh;
-   const current=()=>!!mesh&&!!wire&&this.opticalOwnerObserver===q&&q.mesh===mesh&&q.content===wire&&
+   const current=()=>!!mesh&&!!wire&&(waterfront?this.waterfrontOwnerObserver:this.opticalOwnerObserver)===q&&q.mesh===mesh&&q.content===wire&&
     mesh.parent===this.scene&&mesh.visible&&this.meshes.get(q.id)===mesh&&this.wanted.has(q.id);
    if(!current()||!mesh||!wire||!(mesh.material instanceof THREE.ShaderMaterial))return;
    return {wire,mesh:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,current};
@@ -1291,7 +1306,7 @@ export class Buildings {
    let downtownVerified=false;
    let features:Bldg[],ownerBytes:ArrayBuffer|undefined,barnBytes:ArrayBuffer|undefined,stationBytes:ArrayBuffer|undefined,stDavidsBytes:ArrayBuffer|undefined,massingChunk:string|undefined;
    const observer=this.chunkObserver,tapped=observer&&observer.id===tile.id&&observer.offset===tile.offset&&observer.size===tile.bytes;
-   const rim=this.opticalOwnerObserver,rimTap=rim&&rim.id===tile.id&&rim.offset===tile.offset&&rim.size===tile.bytes;
+   const rim=[this.opticalOwnerObserver,this.waterfrontOwnerObserver].find(q=>q?.id===tile.id&&q.offset===tile.offset&&q.size===tile.bytes),rimTap=!!rim;
    const eye=this.eastVillageObserver,eastVillageTap=eye&&eye.id===tile.id&&eye.offset===tile.offset&&eye.size===tile.bytes;
    const seawardRoofTap=this.seawardRoofWatch&&!!this.residentProofIndex&&tile.id==='q12000111'&&tile.offset===2066452&&tile.bytes===11843;
    let seawardRoofBytes:ArrayBuffer|undefined;

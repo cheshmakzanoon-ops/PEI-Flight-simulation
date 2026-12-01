@@ -257,6 +257,20 @@ export class Sidewalks{
    g.drawRange.count!==6492||g.getAttribute('position')?.count!==6492)return;
   return {geometry:g};
  }
+ /** The original registered top-only predecessor in the same low-pass
+  * approach. This is never a full sidewalk/road draw qualification. */
+ spinnakersStreetWalkApproach(){
+  const item=this.resident.get('-54,14'),m=item?.mesh,g=item?.model.geometry;
+  if(SIDEWALKS.sha256!=='e2dce7c86c4b5cd45ea45fb92ed89c2ae504306e4349e1291e627a669630e384'||
+   !item||!this.root.visible||!m?.visible||!g||m.parent!==this.root||m.material!==this.mat||m.geometry!==g||g.index||
+   item.tile.id!=='-54,14'||m.position.x!==-45475||m.position.y!==0||m.position.z!==12325||
+   item.model.top!==1920||g.drawRange.start!==0||g.drawRange.count!==1920||this.pastEpoch!==this.world.visualGroundEpoch||
+   g.getAttribute('position')?.count!==6492)return;
+  // Use the real most recent refresh (not today's raw camera position).
+  const d=boxDistance(item.tile.box,this.lastX,this.lastZ);
+  if(d<CLOSE||d>770)return;
+  return {geometry:g};
+ }
  /** The actual receiver refreshes its existing vertex heights when the ground changes. */
  basilicaSunWalk(ours?:THREE.Material){
   const m=this.resident.get('6,34')?.mesh;

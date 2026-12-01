@@ -1,3 +1,5 @@
+import {reviewedSummerFacade} from './render/summerside-building/review.ts';
+import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
 import {SpinnakersStreet,SPINNAKERS_STREET_ROUTE,SPINNAKERS_STREET_PROJECTION} from './render/summerside-street-grade/session.ts';
 import type {SourisContactSession} from './render/souris-harbour-contact/session.ts';
 import {CAP44_ROUTE,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
@@ -1021,12 +1023,17 @@ async function run(){
  let contactGround:SourisContactSession<typeof f>|undefined;
  let ctownCap:CharlottetownCap44<typeof f>|undefined;
  let spinnakersStreet:SpinnakersStreet<typeof f>|undefined;
+ let summerFacade:SummersideFacade<typeof f>|undefined;
+ let summerFacadeRead:(()=>WaterfrontBuildingSource|undefined)|undefined;
+ const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedPavement=junctionPave?.begin(matchingSouris,junctionDispatchPermit,sourisJoin?.joinedSource());
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
   const startedContact=contactGround?.start(matchingSouris,contactGroundDispatch);
   const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact);
+  const shouldStartSummerArt=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite;
+  const startedSummerArt=summerFacade?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),spinnakersStreet?.state==='ready');
   const startedSpinnakersStreet=spinnakersStreet?.begin(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&
    i===activeSite&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE,()=>spinnakersStreetPermit('dispatch'));
   const startedCap44=ctownCap?.start(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===CAP44_ROUTE,()=>cap44Permit('dispatch'));
@@ -1152,6 +1159,7 @@ async function run(){
   standardLakeSeat?.beginFlight(f,lakeFromDispatch);cavendishSeat?.begin(f,cavendishFromDispatch);
   princeLowFieldSeat?.beginFlight(f,princeLowFieldFromDispatch);ui.departure(i);
   exteriorAtBegin?.(f); // Original road is active and the real UI is now in Flight.
+  startedSummerArt?.(f);
  };
  ui=new UI(terrain,input,{start,resume:()=>ui.set('flight'),view:cameraCycle,sound:()=>void audio.toggle().then(v=>ui.setSound(v)).catch(()=>{}),pause,restart:()=>start(activeSite),
   engineState:()=>({out:f.engineOut,airborne:f.status==='flying'}),
@@ -1159,6 +1167,7 @@ async function run(){
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
    if(basinCoast&&SITES[i]?.id!==BASIN_CANNERY_ROUTE){leaveBasinCoast(i);return;}
+   if(i!==activeSite)summerFacade?.reset();
    if(i!==activeSite&&olDryAllowed){if(SITES[i]?.id===olDryTarget)refreshOlDry();else stopOlDry();}
    if(i!==activeSite)olearyExterior?.reset();
    if(i!==activeSite&&side4SupportedSearch){
@@ -1183,7 +1192,8 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
-   if(after==='dispatch'&&before!=='dispatch')spinnakersStreet?.reset();
+   if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();}
+   else if(before==='flight'&&after!=='flight')summerFacade?.reset(false);
    if(after==='dispatch'&&before!=='dispatch')olearyExterior?.reset();
    if(after==='dispatch'&&before!=='dispatch')contactGround?.reset();
    else if(after!=='dispatch'&&after!=='flight')contactGround?.reset(true);
@@ -1488,6 +1498,7 @@ async function run(){
  const sourisEastRequest=(showBuildingShadows&&!sourisEastShadows)||options.get('scenery')==='detail'||options.has('surveyRelief')||options.has('inlandRelief')?undefined:
   sourisEastGround(world,terrainSha,()=>roads?.sourceGeometrySha256);
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
+  if(summerFacadeEntry)summerFacadeRead=v.observeSpinnakersFacadeOwner();
   if(side4SupportedSearch)v.enableOrdinarySourisFaceSource();
   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
   else if(standardModules&&standardEnvelope?.state==='requested')v.qaEnableOrdinaryV2(standardModules[0]);
@@ -2145,6 +2156,13 @@ async function run(){
  };
  const spinnakersURL=location.href;
  if(!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE)spinnakersStreet=new SpinnakersStreet<typeof f>();
+ if(summerFacadeEntry){
+  summerFacade=new SummersideFacade<typeof f>(renderer,scene,camera);
+  const reset=()=>summerFacade?.reset(false);
+  window.addEventListener('pagehide',reset,{once:true});
+  window.addEventListener('popstate',reset);
+  renderer.domElement.addEventListener('webglcontextlost',reset,{once:true});
+ }
  const spinnakersStreetPermit=(mode:'dispatch'|'flight')=>!!spinnakersStreet&&location.href===spinnakersURL&&
   ui.mode===mode&&ui.selected===activeSite&&SITES[activeSite].id===SPINNAKERS_STREET_ROUTE&&view===0&&
   (mode==='dispatch'||f.status==='flying')&&standardIndustrial&&!world.buildingShadows&&devicePixelRatio===1&&
@@ -2155,9 +2173,20 @@ async function run(){
   !camera.parent&&!camera.view&&camera.zoom===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
   camera.far===350000&&camera.layers.mask===1&&camera.aspect===1200/760&&
   SPINNAKERS_STREET_PROJECTION.every((v,i)=>Math.fround(camera.projectionMatrix.elements[i])===v);
+ const summerFacadePermit=(mode:'dispatch'|'flight')=>{
+  if(!summerFacade||!spinnakersStreetPermit(mode)||!(gl instanceof WebGL2RenderingContext)||
+   gl.getParameter(gl.SAMPLES)!==4||gl.getParameter(gl.DEPTH_BITS)!==24||gl.getParameter(gl.ALPHA_BITS)!==8||
+   gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null||gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)!==null)return false;
+  const vp=gl.getParameter(gl.VIEWPORT) as Int32Array,screen=renderer.domElement.getBoundingClientRect();
+  return vp[0]===0&&vp[1]===0&&vp[2]===1200&&vp[3]===760&&screen.x===0&&screen.y===0&&screen.width===1200&&screen.height===760;
+ };
  const spinnakersStreetPeers=()=>{
   const ground=world.spinnakersStreetGround(),walk=sidewalks?.spinnakersStreetWalk();
   if(ground&&walk)return {ground,walk};
+  // This never mounts road art; it allows a ready-at-Begin façade to
+  // retain its exact lease through the registered far sidewalk stock tier.
+  const top=summerFacade&&f.time<=15?sidewalks?.spinnakersStreetWalkApproach():undefined;
+  if(ground&&top)return {ground,walk:top,walkTop:true};
  };
  const otherWorld=()=>{
   if(!ctownCap){stockAndSourisWorld();return;}
@@ -2173,11 +2202,18 @@ async function run(){
  const drawWorld=()=>{
   if(!spinnakersStreet){otherWorld();return;}
   if(ui.mode==='dispatch'){
+   const frame=renderer.info.render.frame;
    otherWorld();
    spinnakersStreet.warm(()=>spinnakersStreetPermit('dispatch'),()=>roads?.ordinarySpinnakersStreet(),spinnakersStreetPeers);
+   summerFacade?.afterDispatchPaint(()=>summerFacadeRead?.(),()=>summerFacadePermit('dispatch'),
+    renderer.info.render.frame===frame+1,spinnakersStreet.state==='ready');
    return;
   }
-  spinnakersStreet.draw(f,()=>spinnakersStreetPermit('flight'),spinnakersStreetPeers,otherWorld);
+  const road=spinnakersStreet;
+  road.draw(f,()=>spinnakersStreetPermit('flight'),spinnakersStreetPeers,()=>{
+   if(summerFacade&&ui.mode==='flight')summerFacade.paint(f,()=>summerFacadePermit('flight'),()=>road.buildingCohortRoadState,otherWorld);
+   else otherWorld();
+  });
  };
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;

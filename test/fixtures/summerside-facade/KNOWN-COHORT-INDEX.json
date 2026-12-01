@@ -1,0 +1,113 @@
+{
+  "status": "OFFLINE_EXACT_CANONICAL_ALGO_NO_CURRENT_LIVE_ROLE_CLAIM",
+  "provenance": "Canonical q032001 generator, native official asset survey ranges, real authenticatedOwnerCohort code, dummy restore-only groups; no browser art/real current registration.",
+  "railBounds": [
+    30618,
+    30666
+  ],
+  "stockPins": [
+    {
+      "span": [
+        51228,
+        51429
+      ],
+      "proof": {
+        "vertices": 69906,
+        "start": 51228,
+        "end": 51429
+      }
+    },
+    {
+      "span": [
+        65946,
+        65988
+      ],
+      "proof": {
+        "vertices": 69906,
+        "start": 65946,
+        "end": 65988
+      }
+    }
+  ],
+  "result": [
+    {
+      "mode": "whole",
+      "liveOldIndex": null,
+      "nativePrevRows": 69906,
+      "prospectiveSameExactOldExcludeOnly24": {
+        "type": "Uint32Array",
+        "n": 69882,
+        "bytes": 279528,
+        "sha": "6ecadad33ede079dfcb595f82be9fc0aa1804491a922300f13c6f461eff254ec"
+      },
+      "currentOldOmissionAdmits": true,
+      "canonicalLaneStates": {
+        "wharf": false,
+        "station": false
+      }
+    },
+    {
+      "mode": "near-wharf-ordinary",
+      "liveOldIndex": {
+        "type": "Uint32Array",
+        "n": 69663,
+        "bytes": 278652,
+        "sha": "dd53bdd1f83103e2184a0e705caf96fea755a6e415f94648a2be491082e50808"
+      },
+      "nativePrevRows": 69663,
+      "prospectiveSameExactOldExcludeOnly24": {
+        "type": "Uint32Array",
+        "n": 69639,
+        "bytes": 278556,
+        "sha": "88d83d5ce54d4853d10dfed83ffa22e41788ebea0af08af79411e33d5c16ca3a"
+      },
+      "currentOldOmissionAdmits": false,
+      "canonicalLaneStates": {
+        "wharf": true,
+        "station": false
+      }
+    },
+    {
+      "mode": "station-ordinary",
+      "liveOldIndex": {
+        "type": "Uint32Array",
+        "n": 69858,
+        "bytes": 279432,
+        "sha": "4fb3b7900558cb45468ab5434cf33ea3a917502e35f5a6d6250418dd8d133cbb"
+      },
+      "nativePrevRows": 69858,
+      "prospectiveSameExactOldExcludeOnly24": {
+        "type": "Uint32Array",
+        "n": 69834,
+        "bytes": 279336,
+        "sha": "3b4e50d08d93014ffbc241604e8144fb6b1e8f9aeb3c5a323a4ba164da2dff31"
+      },
+      "currentOldOmissionAdmits": false,
+      "canonicalLaneStates": {
+        "wharf": false,
+        "station": true
+      }
+    },
+    {
+      "mode": "wharf-and-station-ordinary",
+      "liveOldIndex": {
+        "type": "Uint32Array",
+        "n": 69615,
+        "bytes": 278460,
+        "sha": "ed7dd6f62206c1511a0f83c919b427efcc77b905aef30ac96cb6e5506d1e1a64"
+      },
+      "nativePrevRows": 69615,
+      "prospectiveSameExactOldExcludeOnly24": {
+        "type": "Uint32Array",
+        "n": 69591,
+        "bytes": 278364,
+        "sha": "54a69a091ca909b6d09eb60c3c8bde76035a61a90222d3c98abe13f54e84271e"
+      },
+      "currentOldOmissionAdmits": false,
+      "canonicalLaneStates": {
+        "wharf": true,
+        "station": true
+      }
+    }
+  ]
+}
