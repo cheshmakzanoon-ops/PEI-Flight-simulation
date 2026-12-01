@@ -1,0 +1,130 @@
+{
+  "scope": "Literal whole-block physical scene; projected old signed wall planes only and independent HUD exclusion, no occlusion or installation claim",
+  "preregisteredConnectedRGB8": {
+    "75": 64,
+    "visible smaller": 9,
+    "1 late": null
+  },
+  "results": [
+    {
+      "phase": 0,
+      "firstNativeRAF": 232,
+      "oldOwnerChangedFull": 10330,
+      "outsideEveryOldPhysicalWallPixel": 0,
+      "rows": {
+        "1": {
+          "rawRgbChangedOverOwnOldWallSupport": 1366,
+          "connectedRGB8OutsideExpandedHud": 1323
+        },
+        "75": {
+          "rawRgbChangedOverOwnOldWallSupport": 5555,
+          "connectedRGB8OutsideExpandedHud": 4387
+        },
+        "169": {
+          "rawRgbChangedOverOwnOldWallSupport": 1041,
+          "connectedRGB8OutsideExpandedHud": 998
+        },
+        "180": {
+          "rawRgbChangedOverOwnOldWallSupport": 1248,
+          "connectedRGB8OutsideExpandedHud": 1172
+        },
+        "183": {
+          "rawRgbChangedOverOwnOldWallSupport": 1120,
+          "connectedRGB8OutsideExpandedHud": 1071
+        }
+      }
+    },
+    {
+      "phase": 1,
+      "firstNativeRAF": 253,
+      "oldOwnerChangedFull": 12567,
+      "outsideEveryOldPhysicalWallPixel": 0,
+      "rows": {
+        "1": {
+          "rawRgbChangedOverOwnOldWallSupport": 1741,
+          "connectedRGB8OutsideExpandedHud": 26
+        },
+        "75": {
+          "rawRgbChangedOverOwnOldWallSupport": 6593,
+          "connectedRGB8OutsideExpandedHud": 5251
+        },
+        "169": {
+          "rawRgbChangedOverOwnOldWallSupport": 1282,
+          "connectedRGB8OutsideExpandedHud": 1222
+        },
+        "180": {
+          "rawRgbChangedOverOwnOldWallSupport": 1557,
+          "connectedRGB8OutsideExpandedHud": 1392
+        },
+        "183": {
+          "rawRgbChangedOverOwnOldWallSupport": 1394,
+          "connectedRGB8OutsideExpandedHud": 1343
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "captureReceipt": "72e743b4ec3beaee6cedb618e98a5ea95cf232b4bb0c598f9fafd96a5c030946",
+    "captureMotion": "f22a9455374dad230e0c371304057ecb563eaa66a6af9826ca1ee8062404ca8d",
+    "physicalRoster": "ec4c71be97ab3e457e583ff8661e05b71adea51c71b8219417c5c27c8ea77cac",
+    "pairedScope": "b16fb0e84d2cb82fdbdd97705b8499946c2bda245e2625977d5a4f24c4759c81",
+    "losslessOneToOneComparison": "eafc186ece44f5c82c2205b88157e794976d513a78d343251095cdd10e7da7a5",
+    "frames": [
+      {
+        "pose": 232,
+        "timeS": 15.644444444444392,
+        "crop": [
+          516,
+          489,
+          940,
+          748
+        ],
+        "stock": "34067e82adc790ef7086cbd95fcb28a2034fd4c76c483ee090052a1d313753fc",
+        "edited": "5c70b5756a714d6d149cd3f1004ef56e56d97a56d47a1b9ea136d1e3c81b8e63"
+      },
+      {
+        "pose": 253,
+        "timeS": 16.077777777777737,
+        "crop": [
+          516,
+          489,
+          940,
+          748
+        ],
+        "stock": "df6d3a9fff1d432f0942e547d053c267da6a6fde3364098955fac367ea87e9e5",
+        "edited": "2b77430da97e278f1c13de0170ef7e6251a41844221f70f31b6783ed81e29da3"
+      }
+    ],
+    "unsupported1280x720": {
+      "receipt": "7d000a15a7d62ae9354047c2ea57257cead3af68d18af0575d394a0d94ddbe2e",
+      "actualOrdinaryFlightStockDraws": 13,
+      "artTransfers": 0
+    },
+    "cleanProduct": {
+      "receipt": "f734f1b20252a35d11c5414f9e5a25311b377c872f0ecb93e4253e21f3c9c656",
+      "compiledManifest": "ec31f626f08e3e46127d0c25eec22cfbf14b1a66ca63fa1bd3e8f31e697e84fd",
+      "width": 1200,
+      "height": 760,
+      "devicePixelRatio": 1,
+      "completeSuiteTestsPassed": 1199,
+      "signedNativeAuthoritativeDrawsAtCapture": 190,
+      "afterCockpit": 212,
+      "returnedChaseSameFlight": 212,
+      "newDispatchArtDraws": 216,
+      "physicalCuts": [
+        {
+          "sideM": 0.0034997948953522425,
+          "alongM": -2.2926843171454534,
+          "pixels": "f2b52f429d950c94627359c1166e17916df8d636283a02ca18d472598a3abc1d",
+          "schoolLive": 1
+        },
+        {
+          "sideM": 0.002444363472791594,
+          "alongM": -2.3707580564410398,
+          "pixels": "fa947387084c2b74c4a75f0472081884531f9550fb27039dc81e44c0c08549f4",
+          "schoolLive": 1
+        }
+      ]
+    }
+  }
+}

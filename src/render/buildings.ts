@@ -1,3 +1,4 @@
+import {HARBOUR_ATLAS,HARBOUR_SOURCE_COUNT,HARBOUR_TILE} from './souris-harbour/identity.ts';
 import type {ReadyOwner,studyRows} from '../ordinary-flight/owner.ts';
 import {SOURIS_CIVIC_FRONT,type FrontOwner} from './souris-civic-front.ts';
 import {forkLiveShaderUniforms} from './live-shader-uniforms.ts';
@@ -244,6 +245,15 @@ export class Buildings {
   const SOURCE=this.qaOrdinaryModule?.SOURCE;
   return !!SOURCE&&this.atlasHash===SOURCE.atlas&&tile.id===SOURCE.tile&&tile.offset===SOURCE.offset&&
    tile.bytes===SOURCE.bytes&&tile.count===SOURCE.count&&stDavidsAtlasAllows(this.atlasHash,tile);
+ }
+ /** Ordinary streamed Harbour Pass owner. Cold or replaced geometry stays stock. */
+ ordinarySourisHarbour(){
+  if(this.atlasHash!==HARBOUR_ATLAS)return;
+  const tile=this.tiles.find(t=>t.id===HARBOUR_TILE);
+  const mesh=this.meshes.get(HARBOUR_TILE),scene=this.scene;
+  if(!tile||tile.count!==HARBOUR_SOURCE_COUNT||tile.offset!==3149036||tile.bytes!==11110||!mesh)return;
+  const current=()=>this.wanted.has(HARBOUR_TILE)&&this.meshes.get(HARBOUR_TILE)===mesh&&mesh.parent===scene&&mesh.visible;
+  if(current())return {mesh,scene,current};
  }
  private pinnedMontagueCivic?:Bldg[];
  private civicPainted?:Readonly<{

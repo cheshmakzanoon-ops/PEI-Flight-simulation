@@ -1,3 +1,4 @@
+import {SourisHarbourSession} from './render/souris-harbour/session.ts';
 import {SourisCornerSession} from './render/souris-road-join/session.ts';
 import {SOURIS_JOIN_PROJECTION,SOURIS_JOIN_ROUTE} from './render/souris-road-join/geometry.ts';
 import {optionalRoadAdmission} from './render/oleary-pavement/road-admission.ts';
@@ -714,7 +715,7 @@ async function run(){
  let olDryActor:Awaited<ReturnType<OlModule['prepareDetachedOlearyRoad']>>;
  const stopOlDry=()=>{olDrySeat?.retire();olDryActor=undefined;};
  const refreshOlDry=()=>{if(olDryAllowed){stopOlDry();olDrySeat=optionalRoadAdmission<typeof f>();}};
- const cameraCycle=()=>{sourisJoin?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+ const cameraCycle=()=>{sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
  const input=new Input(code=>{if(!ui)return;
   if(code==='Escape'){
    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
@@ -1005,9 +1006,11 @@ async function run(){
  let sourisCivicOpted=false;
  const sourisCivicHistory:{time:number;d:number;painted:boolean;mode:string;view:number;native:unknown}[]=[];
  let sourisJoin:SourisCornerSession<typeof f>|undefined;
+ let sourisHarbour:SourisHarbourSession<typeof f>|undefined;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
-  const startedSouris=sourisJoin?.snapshot(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&
-   SITES[i]?.id===SOURIS_JOIN_ROUTE,()=>sourisCornerPermit('dispatch'));
+  const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
+  const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
+  const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'));
   if(requestedBuildingPreview){
    if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
     if(ordinaryPreviewFeedback)ordinaryPreviewFeedback.textContent='The building preview changed while you clicked. Try it when ready, or choose Begin flight for original scenery.';
@@ -1103,7 +1106,7 @@ async function run(){
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   reposition(i);
-  startedSouris?.(f);
+  startedSouris?.(f);startedHarbour?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
    if(!side4?.begin(side4Departure,trustedBegin&&!requestedBuildingPreview,f))retireSide4();
@@ -1155,8 +1158,8 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
-   if(after==='dispatch'&&before!=='dispatch')sourisJoin?.reset();
-   else if(after!=='dispatch'&&after!=='flight')sourisJoin?.reset(true);
+   if(after==='dispatch'&&before!=='dispatch'){sourisJoin?.reset();sourisHarbour?.reset();}
+   else if(after!=='dispatch'&&after!=='flight'){sourisJoin?.reset(true);sourisHarbour?.reset(true);}
    if(after==='dispatch'&&before!=='dispatch')refreshOlDry();
    else if(after!=='flight'&&before!=='dispatch')stopOlDry();
    if(after==='dispatch'&&before!=='dispatch')freshSide4();
@@ -1307,9 +1310,9 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{sourisJoin?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
- window.addEventListener('pagehide',()=>{kingsShoulder?.reset();stopCapeLight();},{once:true});
+ window.addEventListener('pagehide',()=>{sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
  if(olDryAllowed){
   window.addEventListener('pagehide',stopOlDry,{once:true});
@@ -1321,7 +1324,7 @@ async function run(){
   window.addEventListener('popstate',retireSide4);
   renderer.domElement.addEventListener('webglcontextlost',retireSide4,{once:true});
  }
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  if(daltonSite){
   const retireDalton=()=>{daltonReadyPainted=false;daltonRetired=true;buildings?.releaseDaltonCampusRoof();};
   window.addEventListener('popstate',retireDalton,{once:true});
@@ -1978,7 +1981,10 @@ async function run(){
   }).catch(()=>{}).finally(()=>{if(olDrySeat===seat&&seat.phase()==='waiting')stopOlDry();});
  };
  const sourisStartURL=location.href,sourisQuery=location.search;
- if(sourisQuery===''||sourisQuery==='?departure='+SOURIS_JOIN_ROUTE)sourisJoin=new SourisCornerSession<typeof f>();
+ if(sourisQuery===''||sourisQuery==='?departure='+SOURIS_JOIN_ROUTE){
+  sourisJoin=new SourisCornerSession<typeof f>();
+  sourisHarbour=new SourisHarbourSession<typeof f>();
+ }
  const sourisCornerPermit=(mode:'dispatch'|'flight')=>{
   const gl=renderer.getContext() as WebGL2RenderingContext;
   if(!sourisJoin||location.href!==sourisStartURL||ui.mode!==mode||ui.selected!==activeSite||SITES[activeSite].id!==SOURIS_JOIN_ROUTE||
@@ -2009,12 +2015,18 @@ async function run(){
  const drawWorld=()=>{
   if(sourisJoin&&ui.mode==='dispatch'){
    originalDrawWorld();
-   if(SITES[activeSite].id===SOURIS_JOIN_ROUTE)sourisJoin.wait(()=>sourisCornerPermit('dispatch'),()=>roads?.ordinarySourisCorner());
-   else sourisJoin.reset();
+   if(SITES[activeSite].id===SOURIS_JOIN_ROUTE){
+    const permit=()=>sourisCornerPermit('dispatch');
+    sourisJoin.wait(permit,()=>roads?.ordinarySourisCorner());
+    sourisHarbour?.wait(permit,buildings?.ordinarySourisHarbour(),renderer,camera);
+   }else{sourisJoin.reset();sourisHarbour?.reset();}
    return;
   }
-  if(sourisJoin)sourisJoin.draw(f,()=>sourisCornerPermit('flight'),originalDrawWorld);
-  else originalDrawWorld();
+  let supported:boolean|undefined;
+  const permit=()=>supported??=sourisCornerPermit('flight');
+  const streetDraw=()=>sourisJoin?sourisJoin.draw(f,permit,originalDrawWorld):originalDrawWorld();
+  if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw);
+  else streetDraw();
  };
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;

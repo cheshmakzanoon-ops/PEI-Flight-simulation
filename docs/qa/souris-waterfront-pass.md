@@ -28,3 +28,11 @@ pausing. Eight of eight streamed building tiles were ready at the closest
 observed point. No world or building warning was reported. The
 [deterministic flight test](../../test/souris-waterfront-pass.test.ts)
 checks the shoreline crossing, lateral offset, and terrain clearance.
+
+
+## Current optional detail
+
+The [five-building frontage finish](souris-harbour-buildings.md) is available in
+the independently checked Standard Chase configuration of 1200×760 at 1×.
+It leaves the departure, aircraft, roofs, and the region outside five ordinary
+waterfront shells as before. Other configurations use their existing scenery.

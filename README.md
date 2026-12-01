@@ -116,6 +116,11 @@ adds restrained weathering to the same building’s flat roof if it is ready whe
 you begin. An early departure does not wait for that finish. No other buildings,
 street surfaces, or terrain are changed.
 
+At **1200×760 and 1×** on the same route, a separate [five-building frontage
+finish](docs/qa/souris-harbour-buildings.md) gives the original shells individual
+siding, frames, and real recessed openings. Their roofs, existing road, and
+terrain stay in place.
+
 On **O’Leary · railway station pass**, Chase at **1200×760** (DPR 1) can
 use [authored Main Street asphalt weathering](docs/qa/oleary-main-street/)
 on a short part of the existing paved ribbon. It does not widen the road,
