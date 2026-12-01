@@ -63,6 +63,8 @@ export class SourisContactSession<Flight extends object>{
    }
   });
  }
+ get reliefReady(){return this.ready?.linked()===true&&this.ready.lease.current();}
+ get reliefAlive(){return this.active?.linked()===true&&this.active.lease.current();}
  start(yes:boolean,permit:Permit){
   const q=this.ready,gen=this.fence;
   if(!yes||!permit()||!q?.linked()||!q.lease.exact()){this.reset(true);return;}

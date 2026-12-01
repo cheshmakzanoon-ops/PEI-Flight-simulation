@@ -1,0 +1,61 @@
+{
+  "matchingFullWorldComparisonSHA256": "1335d61c8f4010d6bed76df2db4b5b846d161547fbefc84d0987b5c88a1d8339",
+  "matchingFullWorldOpticsSHA256": "af94fae80f2aa9271ec90bfc0aeda9100ee4ce16eab842b05a7624cff99e6f25",
+  "cleanProductCases": {
+    "normal": {
+      "receiptSHA256": "6ac039d5aac06f178b057f934be91d5d1d8ea4577e036f77e68cc3970a90eaee",
+      "nativeSHA256": "a4d50ee62a854428241b004402dca3eb5e3a4a275d0190c677438727f6e0c069",
+      "optionalHTTP": 200,
+      "actualGeometry": [
+        [
+          241,
+          [
+            4,
+            23667,
+            5123,
+            0
+          ]
+        ],
+        [
+          245,
+          [
+            4,
+            23667,
+            5123,
+            0
+          ]
+        ]
+      ]
+    },
+    "missing": {
+      "receiptSHA256": "ea12df42bbf699717dc66e693e5389ce4248f2bb88900b55a8097531dc18155a",
+      "nativeSHA256": "da3481af78f5b93ec247beb3f4c16b483300c8f3a805ac108e887163efa1be81",
+      "optionalHTTP": 404,
+      "actualGeometry": [
+        [
+          247,
+          [
+            4,
+            22065,
+            5123,
+            0
+          ]
+        ],
+        [
+          251,
+          [
+            4,
+            22065,
+            5123,
+            0
+          ]
+        ]
+      ]
+    }
+  },
+  "verifiedViewport": [
+    1200,
+    760,
+    1
+  ]
+}

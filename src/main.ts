@@ -1016,7 +1016,7 @@ async function run(){
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
   const startedContact=contactGround?.start(matchingSouris,contactGroundDispatch);
-  const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'));
+  const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact);
   const startedCap44=ctownCap?.start(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===CAP44_ROUTE,()=>cap44Permit('dispatch'));
   if(requestedBuildingPreview){
    if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
@@ -2074,6 +2074,7 @@ async function run(){
     sourisHarbour?.wait(permit,buildings?.ordinarySourisHarbour(),renderer,camera);
     lazyGround();
     contactGround?.wait(contactGroundDispatch,contactGroundOwner,scene,camera,renderer);
+    sourisHarbour?.waitAboveGrade(()=>contactGroundDispatch()&&contactGround?.reliefReady===true);
    }else{sourisJoin.reset();sourisHarbour?.reset();contactGround?.reset();}
    return;
   }
@@ -2081,7 +2082,7 @@ async function run(){
   const permit=()=>supported??=sourisCornerPermit('flight');
   const groundDraw=()=>contactGround?contactGround.draw(f,()=>permit()&&!!sourisHarbour?.contactRoofDuringDraw&&contactGeo(),originalDrawWorld):originalDrawWorld();
   const streetDraw=()=>sourisJoin?sourisJoin.draw(f,permit,groundDraw):groundDraw();
-  if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw);
+  if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw,()=>contactGeo()&&contactGround?.reliefAlive===true);
   else streetDraw();
  };
  const drawWorld=()=>{

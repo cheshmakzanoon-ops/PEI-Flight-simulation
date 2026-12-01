@@ -95,6 +95,30 @@ export async function prepareHarbour(o:HarbourOwner,packet:Uint8Array<ArrayBuffe
   let sealed=false;
   return {geometry,material,old:g,donor:m,exact,current:()=>!sealed&&state()&&s===g.boundingSphere,
    submitting:()=>!sealed&&state(geometry)&&s===g.boundingSphere,
+   bindAuthoredAlternate:(source:BufferGeometry,selected:BufferGeometry,exact:()=>boolean)=>{
+    // Instance-owned proof for one already authenticated inboard V5 bank only.
+    // The untouched shipping submission below remains geometry-exact.
+    if(sealed||source!==geometry||selected===source||!state()||!exact())return;
+    const p=selected.getAttribute('position'),e=selected.index;
+    if(!(p instanceof BufferAttribute)||p.count!==23877||!(e?.array instanceof Uint16Array)||e.count!==23667||
+       !selected.boundingBox?.equals(geometry.boundingBox!)||!selected.boundingSphere?.equals(geometry.boundingSphere!)||
+       selected.groups.length||selected.drawRange.start!==0||selected.drawRange.count!==Infinity)return;
+    const attrs=Object.keys(selected.attributes).sort(),keys=Object.keys(geometry.attributes).sort();
+    if(attrs.join(',')!==keys.join(',')||selected.getIndirect()!==null||selected.morphTargetsRelative||
+      Object.keys(selected.morphAttributes).length)return;
+    const stamps=attrs.map(k=>{
+     const a=selected.getAttribute(k);
+     return a instanceof BufferAttribute?{k,a,gen:a.version,words:a.array}:undefined;
+    });
+    if(stamps.some(v=>!v))return;
+    const oldBox=selected.boundingBox!,oldSphere=selected.boundingSphere!,ref=oldBox.clone(),radius=oldSphere.clone();
+    const b=e.array,version=e.version;
+    return ()=>!sealed&&s===g.boundingSphere&&exact()&&state(selected)&&selected.index===e&&e.array===b&&e.version===version&&
+     selected.boundingBox===oldBox&&oldBox.equals(ref)&&selected.boundingSphere===oldSphere&&oldSphere.equals(radius)&&
+     !selected.groups.length&&selected.drawRange.start===0&&selected.drawRange.count===Infinity&&selected.getIndirect()===null&&
+     !selected.morphTargetsRelative&&!Object.keys(selected.morphAttributes).length&&Object.keys(selected.attributes).length===attrs.length&&
+     stamps.every(v=>!!v&&selected.getAttribute(v.k)===v.a&&v.a.version===v.gen&&v.a.array===v.words);
+   },
    dispose:()=>{if(!sealed){sealed=true;geometry.dispose();material!.dispose();}}};
  }finally{if(!complete){geometry.dispose();material?.dispose();}}
 }

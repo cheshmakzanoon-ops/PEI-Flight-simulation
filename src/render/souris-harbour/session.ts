@@ -1,5 +1,5 @@
 import type {Camera, WebGLRenderer} from 'three';
-import {Group, Mesh} from 'three';
+import {Group, Mesh,Texture} from 'three';
 import {unpackGzip} from '../../sim/compression.ts';
 import {olearyLinkPrograms} from '../oleary-railway/program-gate.ts';
 import type {HarbourOwner} from './geometry.ts';
@@ -9,10 +9,11 @@ import {StableDispatchOwner,holdsDispatchAttempt} from './dispatch-owner.ts';
 type Lease=NonNullable<Awaited<ReturnType<typeof import('./geometry.ts')['prepareHarbour']>>>;
 type Permit=()=>boolean;
 type Roof=NonNullable<Awaited<ReturnType<typeof detachedRoofCompose>>>;
+type AboveGrade=NonNullable<Awaited<ReturnType<typeof import('../souris-harbour-relief/index.ts')['prepareSourisAboveGradeArt']>>>;
 type Art={owner:HarbourOwner;lease:Lease;linked:()=>boolean;camera:Camera;renderer:WebGLRenderer;
- roof?:{seat:Roof;linked:()=>boolean}};
+ roof?:{seat:Roof;linked:()=>boolean};aboveGrade?:AboveGrade};
 const roofLength=73686,roofSHA='48d340e464bf04cc4f375f914cd78039fc26293d3bd3969903e81558ab543dda';
-function disposeArt(a:Art|undefined){a?.roof?.seat.dispose();a?.lease.dispose();}
+function disposeArt(a:Art|undefined){a?.aboveGrade?.dispose();a?.roof?.seat.dispose();a?.lease.dispose();}
 async function roofAsset(src:string,signal:AbortSignal){
  const r=await fetch(src,{signal,credentials:'same-origin'});
  if(!r.ok||signal.aborted)return;
@@ -39,6 +40,9 @@ export class SourisHarbourSession<Flight extends object>{
  private serial=0;
  private pending?:AbortController;
  private roofPending?:AbortController;
+ private abovePending?:AbortController;
+ private attemptedAbove=false;
+ private mountedAbove?:AboveGrade;
  private ready?:Art;
  private active?:Art&{flight:Flight};
  private blocked=false;
@@ -124,12 +128,46 @@ export class SourisHarbourSession<Flight extends object>{
    }
   });
  }
- start(trusted:boolean,ok:Permit){
+ /** Optional and prepared only after the already released roof and signed ground.
+  * A failed or unfinished request must not delay Begin or retire them. */
+ waitAboveGrade(ok:Permit){
+  const art=this.ready,roof=art?.roof;
+  if(!art||!roof||art.aboveGrade||this.abovePending||this.attemptedAbove||!this.contactRoofPrepared||!ok())return;
+  this.attemptedAbove=true;
+  const token=this.serial,control=this.abovePending=new AbortController();
+  const {lease,owner,renderer,camera}=art,old=roof.seat.material;
+  const prepared=()=>token===this.serial&&this.ready===art&&art.roof===roof&&this.contactRoofPrepared&&owner.current()&&ok();
+  const during=()=>token===this.serial&&((this.ready===art&&this.contactRoofPrepared)||
+   this.active?.lease===lease&&this.active?.roof===roof&&roof.linked()&&art.linked());
+  void (async()=>{
+   const m=await import('../souris-harbour-relief/index.ts');
+   if(control.signal.aborted||!prepared())return;
+   const staged=await m.prepareSourisAboveGradeArt({
+    geometry:lease.geometry,material:old,ownerCurrent:owner.current,prepared,
+    accept({source,candidate,current,material}){
+     const own=()=>during()&&current()&&old.uniforms.capMap75?.value instanceof Texture&&
+      material.uniforms.capGain75===old.uniforms.capGain75&&material.uniforms.capMap75===old.uniforms.capMap75&&
+      material.uniforms.srsWestLive===old.uniforms.srsWestLive;
+     if(!prepared()||!own())return;
+     return lease.bindAuthoredAlternate(source,candidate,own);
+    }
+   },renderer,camera,owner.scene,control.signal);
+   if(!staged)return;
+   if(!prepared()||control.signal.aborted||!staged.current())staged.dispose();
+   else{art.aboveGrade=staged;}
+  })().catch(()=>{}).finally(()=>{if(this.abovePending===control)this.abovePending=undefined;});
+ }
+ get aboveGradeReady(){return !!this.ready?.aboveGrade?.current();}
+ start(trusted:boolean,ok:Permit,groundStarting=false){
   const q=this.ready;
   if(!trusted||!ok()||!this.paint||!q||!q.linked()||!q.lease.current()||!q.lease.exact()){
    this.reset(true);return;
   }
   this.roofPending?.abort();this.roofPending=undefined;
+  this.abovePending?.abort();this.abovePending=undefined;
+  if(!groundStarting||!q.aboveGrade?.current()||!q.roof?.linked()){
+   q.aboveGrade?.dispose();q.aboveGrade=undefined;
+  }
   this.ready=undefined;
   const serial=this.serial;
   return (flight:Flight)=>{
@@ -145,10 +183,15 @@ export class SourisHarbourSession<Flight extends object>{
  }
  get contactRoofDuringDraw(){
   const a=this.active;
-  return !!a&&this.failsafe&&a.linked()&&a.lease.submitting()&&!!a.roof?.linked();
+  if(!a||!this.failsafe||!a.linked()||!a.roof?.linked())return false;
+  if(a.lease.submitting())return true;
+  const q=this.mountedAbove,roof=a.roof.seat.material;
+  return !!q&&q===a.aboveGrade&&q.gain.value===1&&q.submitting()&&roof.uniforms.capGain75?.value===1&&
+   q.material.uniforms.capMap75===roof.uniforms.capMap75&&roof.uniforms.capMap75?.value instanceof Texture&&
+   q.material.uniforms.srsWestLive===roof.uniforms.srsWestLive;
  }
  get inFlight(){return !!this.active;}
- draw(flight:Flight,ok:Permit,original:()=>void){
+ draw(flight:Flight,ok:Permit,original:()=>void,groundCurrent:Permit=()=>false){
   const q=this.active;
   if(!q){original();return;}
   if(this.failsafe){original();return;}
@@ -157,15 +200,32 @@ export class SourisHarbourSession<Flight extends object>{
   }
   const {mesh,scene}=q.owner,a=q.lease;
   const roof=q.roof,liveRoof=!!roof?.linked(),mount=liveRoof?roof!.seat.material:a.material;
+  let above=q.aboveGrade;
+  if(above&&(!liveRoof||!above.current()||!groundCurrent())){
+   above.dispose();above=undefined;q.aboveGrade=undefined;
+  }
+  let lostAbove=false;
   try{
    this.failsafe=true;
    if(liveRoof){roof!.seat.gain.value=1;mount.uniformsNeedUpdate=true;}
-   submitHarbourFrame({renderer:q.renderer,camera:q.camera,scene,mesh,
-    old:a.old,donor:a.donor,geometry:a.geometry,material:mount},
-    ()=>q.linked()&&a.submitting()&&(!liveRoof||!!roof?.linked()),original);
+   if(above){above.gain.value=1;above.material.uniformsNeedUpdate=true;this.mountedAbove=above;}
+   const prefix=above&&liveRoof&&a.geometry.index?{
+    count:a.geometry.index.count,material:mount,
+    live:()=>!!above&&q.linked()&&!!roof?.linked()&&above.submitting()
+   }:undefined;
+   const used=submitHarbourFrame({renderer:q.renderer,camera:q.camera,scene,mesh,
+    old:a.old,donor:a.donor,geometry:above?.geometry??a.geometry,material:above?.material??mount},
+    ()=>{
+     const live=q.linked()&&(above?above.submitting()&&groundCurrent():a.submitting())&&(!liveRoof||!!roof?.linked());
+     if(above&&!live)lostAbove=true;
+     return live;
+    },original,prefix);
+   if(above&&!used)lostAbove=true;
   }catch(error){this.reset(true);throw error;}finally{
    if(liveRoof){roof!.seat.gain.value=0;mount.uniformsNeedUpdate=true;}
-   this.failsafe=false;
+   if(above){above.gain.value=0;above.material.uniformsNeedUpdate=true;}
+   this.mountedAbove=undefined;this.failsafe=false;
+   if(above&&lostAbove&&q.aboveGrade===above){above.dispose();q.aboveGrade=undefined;}
   }
  }
  reset(block=false){
@@ -173,6 +233,7 @@ export class SourisHarbourSession<Flight extends object>{
   this.ownerHistory.clear();
   this.pending?.abort();this.pending=undefined;
   this.roofPending?.abort();this.roofPending=undefined;
+  this.abovePending?.abort();this.abovePending=undefined;this.mountedAbove=undefined;this.attemptedAbove=false;
   disposeArt(this.ready);disposeArt(this.active);
   this.ready=undefined;this.active=undefined;this.paint=false;this.blocked=block;
  }

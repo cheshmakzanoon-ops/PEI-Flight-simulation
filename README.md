@@ -129,6 +129,13 @@ on a short part of the existing paved ribbon. It does not widen the road,
 add markings or alter the nearby buildings. If the detail is not ready,
 Begin Flight uses the original road immediately.
 
+At that same **1200 × 760 and 1×** setting, two additional houses have
+[modeled windows and entry recesses](docs/qa/souris-two-houses.md) tied to the
+signed original terrain. For a direct approach open
+`?departure=souris-waterfront-pass` in Standard Chase. Give Dispatch time to
+prepare the scenery before selecting **Begin flight**. If the optional finish
+is missing or unfinished, the previous building, roof and ground still render.
+
 The matching Souris waterfront route also supports a
 [ground-contact finish](docs/qa/souris-harbour-ground-contact.md) beneath five
 existing buildings. It softens their edges against the land without changing
