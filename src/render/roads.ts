@@ -97,6 +97,20 @@ export class Roads {
     base.customProgramCacheKey()!=='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1')return;
    return {mesh:m,base:base as THREE.Material};
   }
+  /** One original registered ordinary Souris tile; do not borrow another
+   * edition, surface program, relief seat or live replacement. */
+  ordinarySourisCorner(){
+   const id='14,3',t=this.tiles.get(id),o=this.visible.get(id),sha=this.sourceGeometrySha256;
+   if(!t||!o||!sha||this.seat||this.bridgePreviewActive)return;
+   const g=o.geometry,m=this.tileMaterial(t);
+   const M=[1,0,0,0,0,1,0,0,0,0,1,0,72500,0,17500,1];
+   const current=()=>this.root.visible&&o.parent===this.root&&o.visible&&o.material===m&&m.visible&&
+    this.tiles.get(id)===t&&this.visible.get(id)===o&&m.customProgramCacheKey()==='pei-road-surface-v3-pavement|mapped-aggregate-b1'&&
+    o.position.x===72500&&o.position.y===0&&o.position.z===17500&&o.quaternion.x===0&&o.quaternion.y===0&&
+    o.quaternion.z===0&&o.quaternion.w===1&&o.scale.x===1&&o.scale.y===1&&o.scale.z===1&&o.geometry===g&&
+    M.every((v,i)=>o.matrixWorld.elements[i]===v);
+   if(current())return {mesh:o,geometry:g,material:m,sourceRoad:sha,current};
+  }
   /** Borrow the ordinary receiver without requesting another road pack. */
   ordinaryOlearyDryPavement(){
    const id='-16,-5',tile=this.tiles.get(id),owner=this.visible.get(id);
