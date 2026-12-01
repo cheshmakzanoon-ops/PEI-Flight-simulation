@@ -188,5 +188,15 @@ export class ParkingSurfaces{
    q.mesh.geometry===q.model.geometry&&q.mesh.material===this.material;
   return {mesh:q.mesh,current};
  }
+ /** One scoped ordinary owner lookup. No scans, allocation of geometry,
+  * sorting hooks, material assignment, or reload of the signed PKG1 pack. */
+ observeSummersideApron31(){
+  const key='-45,11',q=this.active.get(key);
+  if(!q||!q.mesh.visible||!this.group.visible)return;
+  const geometry=q.model.geometry,material=this.material,parent=this.group;
+  const current=()=>this.active.get(key)===q&&q.mesh.parent===parent&&q.mesh.visible&&parent.visible&&
+   q.mesh.geometry===geometry&&q.mesh.material===material;
+  if(current())return {mesh:q.mesh,current};
+ }
  get state(){return {id:MAPPED_PARKING.id,tiles:this.active.size,pending:this.todo.length,visible:this.group.visible};}
 }

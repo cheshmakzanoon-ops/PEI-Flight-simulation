@@ -6,6 +6,9 @@ import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
 import {QueensQuietRoadSeat} from './render/queens-road-finish/seat.ts';
 import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
 import {reviewedSummerFour} from './render/summerside-block/review.ts';
+import {reviewedSummerApron31} from './render/summerside-apron31/review.ts';
+import {ApronSeat,type Phase as Apron31Phase} from './render/summerside-apron31/apron-seat.ts';
+import {apron31Strength} from './render/summerside-apron31/strength.ts';
 import type {SummersideBlock} from './render/summerside-block/session.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
 import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
@@ -741,7 +744,7 @@ async function run(){
  let olDryActor:Awaited<ReturnType<OlModule['prepareDetachedOlearyRoad']>>;
  const stopOlDry=()=>{olDrySeat?.retire();olDryActor=undefined;};
  const refreshOlDry=()=>{if(olDryAllowed){stopOlDry();olDrySeat=optionalRoadAdmission<typeof f>();}};
- const cameraCycle=()=>{junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
+ const cameraCycle=()=>{summerApron31?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');stopOlDry();retireSide4();forestPreview?.reset(true);seacowClay?.reset(true);view=(view+1)%names.length;ui.setCamera(names[view]);snap=true;};
  const input=new Input(code=>{if(!ui)return;
   if(code==='Escape'){
    if(ui.mode==='flight'||ui.mode==='paused')pause();else if(['map','credits','help'].includes(ui.mode))ui.close();
@@ -1039,6 +1042,7 @@ async function run(){
  let spinnakersStreet:SpinnakersStreet<typeof f>|undefined;
  let summerFacade:SummersideFacade<typeof f>|undefined;
  let summerBlock:SummersideBlock<typeof f>|undefined;
+ let summerApron31:ApronSeat<THREE.Mesh,typeof f>|undefined;
  let summerBlockLoading=false;
  let summerFacadeRead:(()=>WaterfrontBuildingSource|undefined)|undefined;
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
@@ -1050,6 +1054,7 @@ async function run(){
   const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact,
    reviewedSourisRoadside&&!!startedContact&&!!startedSouris&&!!startedPavement);
   const shouldStartSummerArt=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite;
+  const apron31FromDispatch=!!summerApron31&&shouldStartSummerArt&&ui.mode==='dispatch'&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE;
   const startedSummerArt=summerFacade?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),spinnakersStreet?.state==='ready');
   const startedSummerBlock=summerBlock?.begin(shouldStartSummerArt&&summerFacadePermit('dispatch'),!!startedSummerArt);
   const startedSpinnakersStreet=spinnakersStreet?.begin(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&
@@ -1156,6 +1161,7 @@ async function run(){
   const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
+  summerApron31?.begin(f,apron31FromDispatch&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE);
   startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
@@ -1189,7 +1195,7 @@ async function run(){
   chooseDeparture:(i:number)=>{
    if(ui.mode!=='dispatch')return;
    if(basinCoast&&SITES[i]?.id!==BASIN_CANNERY_ROUTE){leaveBasinCoast(i);return;}
-   if(i!==activeSite){summerFacade?.reset();summerBlock?.reset();}
+   if(i!==activeSite){summerFacade?.reset();summerBlock?.reset();summerApron31?.reset(true);}
    if(i!==activeSite&&olDryAllowed){if(SITES[i]?.id===olDryTarget)refreshOlDry();else stopOlDry();}
    if(i!==activeSite)olearyExterior?.reset();
    if(i!==activeSite)olearyGround?.reset();
@@ -1215,6 +1221,8 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'&&before!=='dispatch')summerApron31?.reset(true);
+   else if(after!=='flight'&&(before==='flight'||before==='dispatch'))summerApron31?.reset(false);
    if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();summerBlock?.reset();}
    else if(before==='flight'&&after!=='flight'){summerFacade?.reset(false);summerBlock?.reset(false);}
    if(after==='dispatch'&&before!=='dispatch')olearyExterior?.reset();
@@ -2251,6 +2259,28 @@ async function run(){
   const vp=gl.getParameter(gl.VIEWPORT) as Int32Array,screen=renderer.domElement.getBoundingClientRect();
   return vp[0]===0&&vp[1]===0&&vp[2]===1200&&vp[3]===760&&screen.x===0&&screen.y===0&&screen.width===1200&&screen.height===760;
  };
+ if(reviewedSummerApron31&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE){
+  const readApron31=()=>{
+   const phase:Apron31Phase=ui.mode==='dispatch'?'dispatch':ui.mode==='flight'?'flight':'unsupported';
+   const permitted=phase!=='unsupported'&&summerFacadePermit(phase)&&renderer.outputColorSpace===THREE.SRGBColorSpace&&
+    renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&camera.filmOffset===0;
+   const scopeStrength=permitted&&phase==='flight'?apron31Strength(camera.position.x,camera.position.y,camera.position.z):0;
+   return {phase,permitted,flight:phase==='flight'?f:null,time:f.time,scopeStrength};
+  };
+  summerApron31=new ApronSeat<THREE.Mesh,typeof f>(async(owner,signal,permit)=>{
+   if(signal.aborted||!permit())return;
+   const [{prepareK31},{draftK31}]=await Promise.all([
+    import('./render/summerside-apron31/compile-sorted-material.ts'),import('./render/summerside-apron31/shade31.ts')]);
+   if(signal.aborted||!permit())return;
+   return prepareK31({r:renderer,scene,camera,source:{mesh:owner.id,current:owner.current},permit,signal,draft:draftK31});
+  },()=>{
+   const a=parking?.observeSummersideApron31();return a&&{id:a.mesh,current:a.current};
+  },readApron31);
+  const closeApron31=()=>summerApron31?.reset(false);
+  window.addEventListener('pagehide',closeApron31,{once:true});
+  window.addEventListener('popstate',closeApron31);
+  renderer.domElement.addEventListener('webglcontextlost',closeApron31,{once:true});
+ }
  const spinnakersStreetPeers=()=>{
   const ground=world.spinnakersStreetGround(),walk=sidewalks?.spinnakersStreetWalk();
   if(ground&&walk)return {ground,walk};
@@ -2288,7 +2318,7 @@ async function run(){
   let allowed:boolean|undefined;
   ctownCap.draw(f,()=>allowed??=cap44Permit('flight'),stockAndSourisWorld);
  };
- const originalQueensWaterfrontWorld=()=>{
+ const originalSpinnakersAndQueensWorld=()=>{
   if(!spinnakersStreet){otherWorld();return;}
   if(ui.mode==='dispatch'){
    const frame=renderer.info.render.frame;
@@ -2310,6 +2340,11 @@ async function run(){
    else otherWorld();
   });
  };
+ // This enclosing seat alters only the admitted K row after the original
+ // opaque sort. Existing road and façade renderBufferDirect authority keeps
+ // its normal nested lifetime and exactly the same scene world callback.
+ const originalQueensWaterfrontWorld=()=>summerApron31?
+  summerApron31.paint(originalSpinnakersAndQueensWorld):originalSpinnakersAndQueensWorld();
  const queensWaterfrontWalls=waterfrontWallsRequested?new QueensWallSeat({renderer,camera,scene,source:()=>queensWallOwner?.(),
   upgrade:prepareQueensReturn,
   frame:()=>{
