@@ -1,3 +1,4 @@
+import {streetNativeBox} from '../queens-harbour-walls/street-raster-size.ts';
 /** Private R-only Three r187 row lender. No automatic mounting, native run,
  * scene render, or flight/edit authorization is provided by this module. */
 import {ACESFilmicToneMapping,BufferAttribute,BufferGeometry,Group,Material,Mesh,MeshBasicMaterial,
@@ -72,16 +73,17 @@ const native=(gl:WebGL2RenderingContext,p:NativeProgram|undefined):p is NativePr
 const stockCode=()=>({vertexShader:ShaderLib.standard.vertexShader,fragmentShader:ShaderLib.standard.fragmentShader,uniforms:{} as U});
 function rasterOK(x:QuietRoadSetup,g:WebGL2RenderingContext){
  const {renderer:r,scene:s,camera:c}=x,a=g.getContextAttributes(),p=g.getParameter(g.VIEWPORT) as Int32Array;
+ const z=streetNativeBox(r.getPixelRatio(),g.drawingBufferWidth,g.drawingBufferHeight);
  return REVISION==='187'&&r.getContext()===g&&!g.isContextLost()&&!x.signal.aborted&&pass(x.allowed)&&
   a?.alpha===true&&a.depth===true&&a.antialias===true&&r.getRenderTarget()===null&&r.sortObjects&&
   r.capabilities.isWebGL2===true&&r.capabilities.logarithmicDepthBuffer&&!r.capabilities.reversedDepthBuffer&&
   !r.shadowMap.enabled&&!r.xr.enabled&&!r.xr.isPresenting&&!r.getScissorTest()&&!g.isEnabled(g.SCISSOR_TEST)&&
   r.autoClear&&r.autoClearColor&&r.autoClearDepth&&r.autoClearStencil&&r.info.autoReset&&
-  r.outputColorSpace===SRGBColorSpace&&r.toneMapping===ACESFilmicToneMapping&&r.toneMappingExposure===1&&r.getPixelRatio()===1&&
+  r.outputColorSpace===SRGBColorSpace&&r.toneMapping===ACESFilmicToneMapping&&r.toneMappingExposure===1&&!!z&&
   r.clippingPlanes.length===0&&!r.localClippingEnabled&&s.overrideMaterial===null&&s.fog===null&&unchangedMeshHooks(s)&&
-  g.drawingBufferWidth===1200&&g.drawingBufferHeight===760&&g.getParameter(g.SAMPLES)===4&&g.getParameter(g.DEPTH_BITS)===24&&
+  g.getParameter(g.SAMPLES)===4&&g.getParameter(g.DEPTH_BITS)===24&&
   g.getParameter(g.ALPHA_BITS)===8&&g.getParameter(g.DRAW_FRAMEBUFFER_BINDING)===null&&g.getParameter(g.READ_FRAMEBUFFER_BINDING)===null&&
-  p?.length===4&&p[0]===0&&p[1]===0&&p[2]===1200&&p[3]===760&&
+  p?.length===4&&p[0]===0&&p[1]===0&&p[2]===z[0]&&p[3]===z[1]&&
   c.constructor===PerspectiveCamera&&c.parent===null&&c.layers.mask===1&&!c.view&&!c.reversedDepth&&
   c.aspect===1200/760&&c.fov===53&&c.near===.08&&c.far===350000&&c.zoom===1&&c.filmOffset===0&&
   c.projectionMatrix.elements.every((v,i)=>Math.fround(v)===raster[i])&&

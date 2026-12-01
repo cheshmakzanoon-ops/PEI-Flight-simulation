@@ -1,3 +1,4 @@
+import {streetHostBox} from './render/queens-harbour-walls/street-raster-size.ts';
 import {classifyStreetRaster} from './render/queens-harbour-walls/desktop-raster.ts';
 import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
 import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
@@ -2301,8 +2302,8 @@ async function run(){
     permitted:SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite&&view===0&&
      (ui.mode==='dispatch'||((ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'))&&
      !showBuildingShadows&&!renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&
-     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&
-     gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&camera.aspect===1200/760&&camera.layers.mask===1};
+     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&
+     !!streetHostBox(renderer.getPixelRatio(),gl.drawingBufferWidth,gl.drawingBufferHeight)&&camera.aspect===1200/760&&camera.layers.mask===1};
   },
  }):undefined;
  renderer.domElement.addEventListener('webglcontextlost',()=>queensApron?.dispose(),{once:true});
@@ -2320,8 +2321,8 @@ async function run(){
      (ui.mode==='dispatch'||((ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'&&seawardRoof?.state.phase==='active'))&&
      renderer.sortObjects&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&!showBuildingShadows&&
      !renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&renderer.getRenderTarget()===null&&
-     !scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&gl.drawingBufferWidth===1200&&
-     gl.drawingBufferHeight===760&&camera.aspect===1200/760&&camera.layers.mask===1&&camera.fov===53};
+     !scene.overrideMaterial&&!!streetHostBox(renderer.getPixelRatio(),gl.drawingBufferWidth,gl.drawingBufferHeight)&&
+     camera.aspect===1200/760&&camera.layers.mask===1&&camera.fov===53};
   },
  }):undefined;
  renderer.domElement.addEventListener('webglcontextlost',()=>quietQueensRoad?.dispose(),{once:true});

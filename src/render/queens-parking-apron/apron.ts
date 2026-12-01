@@ -1,3 +1,4 @@
+import {streetNativeBox} from '../queens-harbour-walls/street-raster-size.ts';
 import {BufferAttribute,BufferGeometry,Mesh,MeshBasicMaterial,Object3D,ShaderMaterial,REVISION} from 'three';
 import type {PerspectiveCamera,Scene,WebGLRenderer} from 'three';
 import {forkLiveShaderUniforms} from '../live-shader-uniforms.ts';
@@ -10,12 +11,13 @@ type Setup=Readonly<{renderer:WebGLRenderer;scene:Scene;camera:PerspectiveCamera
 const allow=(f:()=>boolean)=>{try{return f()}catch{return false;}};
 const names=Object.keys(APRON.attributes).sort();
 const exactProjection=[1.2702701091766357,0,0,0,0,2.0056896209716797,0,0,0,0,-1.0000004768371582,-1,0,0,-.1600000411272049,0] as const;
-function sameRaster(gl:WebGL2RenderingContext,camera:PerspectiveCamera){
+function sameRaster(renderer:WebGLRenderer,gl:WebGL2RenderingContext,camera:PerspectiveCamera){
  const v=gl.getParameter(gl.VIEWPORT) as Int32Array;
- return gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&
+ const z=streetNativeBox(renderer.getPixelRatio(),gl.drawingBufferWidth,gl.drawingBufferHeight);
+ return !!z&&
   gl.getParameter(gl.SAMPLES)===4&&gl.getParameter(gl.DEPTH_BITS)===24&&gl.getParameter(gl.ALPHA_BITS)===8&&
   gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null&&gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null&&
-  v.length===4&&v[0]===0&&v[1]===0&&v[2]===1200&&v[3]===760&&
+  v.length===4&&v[0]===0&&v[1]===0&&v[2]===z[0]&&v[3]===z[1]&&
   camera.aspect===1200/760&&camera.fov===53&&camera.near===.08&&camera.far===350000&&
   camera.projectionMatrix.elements.every((p,i)=>Math.fround(p)===exactProjection[i]);
 }
@@ -53,7 +55,7 @@ export async function prepareQueensApron(x:Setup){
   Object.keys(old.attributes).length===fields.length&&fields.every(q=>!!q&&old.getAttribute(q.name)===q.a&&q.a.array===q.array&&q.a.version===q.version);
  const still=()=>!signal.aborted&&allow(x.allowed)&&allow(source.current)&&r.getContext()===gl&&!gl.isContextLost()&&
   r.getRenderTarget()===null&&r.sortObjects&&!r.xr.enabled&&!r.shadowMap.enabled&&!scene.overrideMaterial&&
-  r.getPixelRatio()===1&&sameRaster(gl,camera)&&
+  sameRaster(r,gl,camera)&&
   m.material===stock&&m.parent===parent&&parent.parent===scene&&m.visible&&parent.visible&&
   m.renderOrder===renderOrder&&m.layers.test(camera.layers)&&m.onBeforeRender===Object3D.prototype.onBeforeRender&&
   m.onAfterRender===Object3D.prototype.onAfterRender&&m.matrixWorld.elements.every((a,i)=>Math.fround(a)===APRON.matrix[i])&&
