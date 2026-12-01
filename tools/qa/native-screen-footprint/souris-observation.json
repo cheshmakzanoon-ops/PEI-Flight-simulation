@@ -1,0 +1,45 @@
+{
+  "proof": "Diagnostic only after existing score held; cannot calibrate foreground draw winner. HOLD unchanged, no release.",
+  "originalHeldReceipt": "fb19700e153746fdea92844defcc7ae0d8a6dd0b70cf9625da830502614dd17e",
+  "records": [
+    {
+      "phase": 0,
+      "markerOnlyXY": [
+        [
+          943,
+          623
+        ]
+      ],
+      "supportedOriginalBendSquares": [
+        true
+      ],
+      "actualArtRGBChanged": 5103,
+      "actualArtOutsideSignedRoadSquares": 0,
+      "markerOnlySameCodeBoth": true,
+      "markerOnlyActualRGBUnchanged": true
+    },
+    {
+      "phase": 1,
+      "markerOnlyXY": [
+        [
+          977,
+          658
+        ]
+      ],
+      "supportedOriginalBendSquares": [
+        true
+      ],
+      "actualArtRGBChanged": 6047,
+      "actualArtOutsideSignedRoadSquares": 0,
+      "markerOnlySameCodeBoth": true,
+      "markerOnlyActualRGBUnchanged": true
+    }
+  ],
+  "independentAfterHold": "38ec9899094f79c44b69dbbd08646f812fe43e8e3062bcdaef766c800ff84db2",
+  "noScopeUpgrade": true,
+  "otherRequirements": {
+    "firstDonorFarHudFree": 0,
+    "secondBodyHudFree": 943,
+    "secondBodyRequired": 1000
+  }
+}
