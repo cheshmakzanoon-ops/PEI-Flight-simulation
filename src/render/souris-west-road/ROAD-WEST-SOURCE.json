@@ -1,0 +1,47 @@
+{
+  "place": "Souris central-west, two NRN original paved runs only",
+  "rows": 8424,
+  "orig": [
+    72486.91673720494,
+    16101.68298175025
+  ],
+  "roads": [
+    {
+      "id": 12840,
+      "rows": [
+        2604,
+        2634
+      ],
+      "axis": [
+        -0.94690020670615,
+        -0.32152760152100507
+      ],
+      "length": 117.5475085114905,
+      "roleBankP": "a6cd6bd3ad56a3b5bb260bf0e7654dabf35c75d37dbc01041a4d5ba9ead4e6a0"
+    },
+    {
+      "id": 12823,
+      "rows": [
+        2208,
+        2238
+      ],
+      "axis": [
+        0.6707229907426369,
+        -0.7417079409641322
+      ],
+      "length": 125.89228885902453,
+      "roleBankP": "9f827f4fae3f4230fce7e885b2edfcabbfa013a84fa406732e287b636fc3c8a9"
+    }
+  ],
+  "excluded": [
+    [
+      570,
+      606
+    ],
+    [
+      2808,
+      2820
+    ]
+  ],
+  "scope": "source model only, no runtime authority"
+}

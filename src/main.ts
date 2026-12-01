@@ -27,6 +27,8 @@ import {SOURIS_JOIN_PROJECTION,SOURIS_JOIN_ROUTE} from './render/souris-road-joi
 import {optionalRoadAdmission} from './render/oleary-pavement/road-admission.ts';
 import {allowsStandardSide4,Side4Session,SOURIS_SIDE4_ROUTE} from './render/souris-side4/side4-policy.ts';
 import type {CurrentSide4Offer,PreparedSide4} from './render/souris-side4/assembled-side4.mjs';
+import {hasSourisWestRoadReview} from './render/souris-west-road/review.ts';
+import {makeSourisWestRoadSession} from './render/souris-west-road/session.ts';
 import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
 import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
 import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
@@ -738,7 +740,10 @@ async function run(){
   try{a?.abort();p?.retire();}catch{/* The old Side4 lease remains independent. */}
  };
  const westCanArm=()=>{try{return westSeat?.arm()===true;}catch{return false;}};
- const retireSide4=()=>{suspendWest();side4?.retire();side4Offer=undefined;side4Art=undefined;};
+ // Road approval and lifetime are independent of the optional recessed Q.
+ const westRoad=side4SupportedSearch&&side4Search==='?departure=souris-waterfront-pass'&&hasSourisWestRoadReview()?
+  makeSourisWestRoadSession<Side4Session<typeof f>,typeof f>():undefined;
+ const retireSide4=()=>{westRoad?.retire();suspendWest();side4?.retire();side4Offer=undefined;side4Art=undefined;};
  const freshSide4=()=>{
   if(!side4SupportedSearch)return;
   retireSide4();side4=new Side4Session<typeof f>();
@@ -1210,6 +1215,8 @@ async function run(){
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
   const clearedWest=!!side4Departure&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&westCanArm();
+  westRoad?.seal(side4,!!side4Departure&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE);
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   const exteriorAtBegin=olearyExterior?.begin(trustedBegin&&!requestedBuildingPreview,
    !!olDryGate&&i===ui.selected&&i===activeSite&&ui.mode==='dispatch'&&canCheckOlearyExterior()&&
@@ -1226,6 +1233,7 @@ async function run(){
    else{
     side4Art?.sealRoof();
     if(clearedWest)westFlight=f;else suspendWest();
+    westRoad?.begin(side4!,f);
    }
   }else retireSide4();
   princeDispatchClearance=princeReadyAtClick?f:undefined;
@@ -1978,6 +1986,23 @@ async function run(){
  const paintWithSide4=()=>{
   const paint=()=>renderer.render(scene,camera);
   const run=side4;
+  const narrow=()=>innerWidth===1080&&innerHeight===700&&location.search==='?departure=souris-waterfront-pass';
+  if(westRoad&&run?.phase==='ready'&&narrow()&&ui.mode==='dispatch'&&ui.selected===activeSite&&
+    SITES[activeSite]?.id===SOURIS_SIDE4_ROUTE&&side4Raster()&&side4Peer()&&side4Offer?.still()===true){
+   const road=roads?.ordinarySourisCorner();
+   // Wait for the real original R draw. The separate optional Q asset is
+   // neither read nor awaited by this road preparation.
+   if(road&&(renderer.properties.get(road.material) as {currentProgram?:{isReady:()=>boolean}})
+      .currentProgram?.isReady()===true){
+    const dispatch=()=>side4===run&&run.phase==='ready'&&ui.mode==='dispatch'&&ui.selected===activeSite&&narrow()&&
+     SITES[activeSite]?.id===SOURIS_SIDE4_ROUTE&&side4Raster()&&side4Peer()&&side4Offer?.still()===true&&road.current();
+    westRoad.warm(run,dispatch,async(signal,present)=>{
+     const m=await import('./render/souris-west-road/option.ts');
+     if(!present())return;
+     return m.prepareSourisWestRoadOption({renderer,scene,camera,source:road,signal,present});
+    });
+   }
+  }
   if(run?.phase==='active'){
    if(run.inFlight({...side4DispatchState(),flight:f,
     contextGood:f.status==='flying'&&side4Raster()&&!!side4Art})){
@@ -1987,9 +2012,14 @@ async function run(){
     // paint. The leased renderer still verifies the actual mesh and owner.
     side4PaintPermit=run;
     try{if(!side4Art!.draw(()=>{
-     if(westFlight!==f||!westSeat){paint();return;}
-     const applied=westSeat.paint(paint);
-     if(applied==='stock'||applied==='lost-after-draw')suspendWest();
+     const publishedWest=()=>{
+      if(westFlight!==f||!westSeat){paint();return;}
+      const applied=westSeat.paint(paint);
+      if(applied==='stock'||applied==='lost-after-draw')suspendWest();
+     };
+     if(westRoad)westRoad.paint(run,f,()=>side4===run&&side4PaintPermit===run&&run.phase==='active'&&
+      ui.mode==='flight'&&f.status==='flying'&&view===0&&narrow()&&side4Peer(),publishedWest);
+     else publishedWest();
     }))retireSide4();}
     finally{side4PaintPermit=undefined;}
     return;
