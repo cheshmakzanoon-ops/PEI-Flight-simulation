@@ -146,6 +146,15 @@ export const INLAND_ORTHO_WINDOWS=[
  {"name":"east-field-colour-20-16s","first":"20-16","second":"20-17","axis":"z","edge":17,"nsha":"e648abe93b665ad26dff2d94f762fb6cd4788e87aa5bd7a6aae5617d6d69b765","ssha":"724d4f258daba31929cf919f33825b08949e538f02cd77b63361f5cb897e63da","alongSourceTexels":[384,386,402,404],"coverBox":[2636,2101,6,2],"coverRG":[40,255,40,255,40,255,40,255,40,255,40,255,40,255,40,255,40,255,40,255,40,255,40,255]}
 ,
   {"name":"central-east-field-colour-16-14e","first":"16-14","second":"17-14","axis":"x","edge":17,"nsha":"1fabf23f82606871ae96141b9fcff69cdf14311c54b23055314e52733f8870b3","ssha":"61c0d9f91d59e88ba1afff69414fcdecde025acfbedf48e3e47784bd1e4d067a","alongSourceTexels":[187,189,205,207],"coverBox":[2175,1766,2,6],"coverRG":[40,255,40,255,30,255,30,255,30,255,40,255,40,255,40,255,40,255,40,255,30,255,30,255]}
+,
+  // Positive signed Cover and zero Quartermaster inset at every source tap.
+  // Only the two outer source centers, across a measured dry corridor.
+  {"name":"queens-waterfront-street-edge","first":"16-16","second":"17-16","axis":"x","edge":17,
+   "nsha":"0fdc66f34e4552ab31ee7a8fc1eb3507e9f717a486b7da41d48b0bc10242d03f",
+   "ssha":"2af710030f61caef2e61c18f29462b795c09cff1fde33e4218de22d49d1b0f4c",
+   "alongSourceTexels":[286.55,287.15,289.8,290.35],"coverBox":[2175,2033,2,2],
+   "coverRG":[30,163,50,142,30,148,50,132],
+   "rangeFade":[300,430],"coastMin":25,"nativeBlendHalf":true}
 ] as const;
 export type InlandWindowId=typeof INLAND_ORTHO_WINDOWS[number]['name'];
 type CurrentCover={width:number;height:number;bytes:Uint8Array};

@@ -1,0 +1,37 @@
+{
+  "scope": "Local dry pigmentation only, approximately 35m; both untouched source ranges required",
+  "type": "Local Three.js shader blend, no elevations or geometry changes",
+  "tests": 1252,
+  "pairedNative": "8c46690c099ddfc261172aa8e4df35c94ae6c589865c36e6f1dc759a28b0291f",
+  "observedLocality": [
+    {
+      "station": 1591.7564424523084,
+      "projected": 1596,
+      "changed": 1346,
+      "strong": 593,
+      "outside": 0
+    },
+    {
+      "station": 1610.2662406165975,
+      "projected": 1984,
+      "changed": 1688,
+      "strong": 752,
+      "outside": 0
+    }
+  ],
+  "clean": {
+    "normal": {
+      "receipt": "d1372bdb7d980f025066241dfdfed827376e97bf484a7ec3fe7eeb3c38cc3649",
+      "stations": [
+        1593.12986,
+        1612.812541
+      ]
+    },
+    "donor-unavailable": {
+      "receipt": "4f4e0c4322279d7bd064c536db924327941ed380b0ffdda0bfa4f65c61c067d0",
+      "stations": [
+        1594.092729
+      ]
+    }
+  }
+}

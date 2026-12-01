@@ -32,6 +32,7 @@ export function seamOptions(q:URLSearchParams){
 }
 const target='  col=textureGrad(detailMap,detailUV,du,dv).rgb;';
 const globals='uniform highp sampler2D orthoSharedRows;\nuniform float orthoRowsGain;\n';
+const glFloat=(n:number)=>Number.isInteger(n)?n+'.':String(n);
 function sample(plan:Plan,closeRange:boolean){
  const eastWest=plan.axis==='x',bound=eastWest?WORLD_COLS:WORLD_ROWS;
  const cross=eastWest?'x':'y',along=eastWest?'y':'x';
@@ -40,19 +41,25 @@ function sample(plan:Plan,closeRange:boolean){
  // detailUV is bottom-origin; X shader coordinates already increase east.
  const alongCoord=eastWest?'(1.-detailUV.y)':'detailUV.x';
  const atRow=window?`float ${alongSource}=${alongCoord}*640.;`:'';
- const bounded=window?`&&${alongSource}>${window[0]}.&&${alongSource}<${window[3]}.`:'';
- const feather=window?`*smoothstep(${window[0]}.,${window[1]}.,${alongSource})*(1.-smoothstep(${window[2]}.,${window[3]}.,${alongSource}))`:'';
+ const bounded=window?`&&${alongSource}>${glFloat(window[0])}&&${alongSource}<${glFloat(window[3])}`:'';
+ const feather=window?`*smoothstep(${glFloat(window[0])},${glFloat(window[1])},${alongSource})*(1.-smoothstep(${glFloat(window[2])},${glFloat(window[3])},${alongSource}))`:'';
+ const [near,far]='rangeFade' in plan?plan.rangeFade:[205,330];
+ const narrow='nativeBlendHalf' in plan&&plan.nativeBlendHalf;
+ const limit=narrow?'.5':'1.25';
+ const crossWeight=narrow?'':'*(1.-smoothstep(.55,1.25,abs(crossTexel)))';
+ const coastGate='coastMin' in plan?`&&coast>${glFloat(plan.coastMin)}`:'';
+
  const combined=eastWest?'vec2(.5+crossTexel*.25,detailUV.y)':'vec2(detailUV.x,.5-crossTexel*.25)';
  return `
   if(orthoRowsGain>0.){
-   ${closeRange?'float localRange=1.-smoothstep(205.,330.,distance(cameraPosition,p));':'float localRange=1.;'}
+   ${closeRange?`float localRange=1.-smoothstep(${glFloat(near)},${glFloat(far)},distance(cameraPosition,p));`:'float localRange=1.;'}
    float crossTexel=(vuv.${cross}*${bound}. - ${plan.edge}.)*640.;
    float flank=640.*min(detailUV.${along},1.-detailUV.${along});${atRow}
-   if(localRange>0.&&abs(crossTexel)<1.25&&flank>3.${bounded}){
+   if(localRange>0.&&abs(crossTexel)<${limit}&&flank>3.${bounded}${coastGate}){
     vec2 dx=du*640.,dy=dv*640.;
     float rho2=dot(dx,dx)+dot(dy,dy);
     if(rho2<.81){
-     float w=localRange${feather}*(1.-smoothstep(.3025,.81,rho2))*(1.-smoothstep(.55,1.25,abs(crossTexel)))*smoothstep(3.,5.,flank);
+     float w=localRange${feather}*(1.-smoothstep(.3025,.81,rho2))${crossWeight}*smoothstep(3.,5.,flank);
      vec3 canonical=textureLod(orthoSharedRows,${combined},0.).rgb;
      col=mix(col,canonical,w*orthoRowsGain);
     }

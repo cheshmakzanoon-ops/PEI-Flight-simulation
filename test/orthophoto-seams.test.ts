@@ -141,28 +141,28 @@ test('constrained inland windows retain separate source cohorts, historical owne
  const next=["edge-17-14s","edge-9-13s","edge-6-10s","edge-12-14s","edge-13-12e"];
  const added=[...westExtra,...next];
  const prior='east-field-colour-20-16s',newest='central-east-field-colour-16-14e';
- assert.deepEqual(ids.slice(-2),[prior,newest]);
- const historical=ids.slice(0,-2);
+ assert.deepEqual(ids.slice(-3),[prior,newest,'queens-waterfront-street-edge']);
+ const historical=ids.slice(0,-3);
  assert.deepEqual(historical.slice(-3-added.length,-added.length),ink);
  assert.deepEqual(historical.slice(-added.length),added);
- assert.equal(standard.diagnostics().length,25+ink.length+added.length);
- const lockOwners=new Set(standard.diagnostics().slice(0,-added.length-2).flatMap(p=>p.edge.split(' / ')));
+ assert.equal(standard.diagnostics().length,26+ink.length+added.length);
+ const lockOwners=new Set(standard.diagnostics().slice(0,-added.length-3).flatMap(p=>p.edge.split(' / ')));
  for(const id of ['20-16','20-17','20-18','20-19'])lockOwners.add(id);
  for(const plan of INLAND_ORTHO_WINDOWS.filter(p=>added.includes(p.name)))for(const key of [plan.first,plan.second]){
   assert(!lockOwners.has(key));lockOwners.add(key);
  }
  assert.equal(new Set(INLAND_ORTHO_WINDOWS.map(p=>p.axis)).size,2);
  assert.equal(all.size,standard.diagnostics().length*2-8);
- const recent=INLAND_ORTHO_WINDOWS.at(-2)!;
+ const recent=INLAND_ORTHO_WINDOWS.at(-3)!;
  assert.deepEqual([recent.first,recent.second,recent.axis,recent.edge],['20-16','20-17','z',17]);
  assert('alongSourceTexels' in recent);assert.deepEqual(recent.alongSourceTexels,[384,386,402,404]);
  assert(INLAND_ORTHO_WINDOWS.filter(p=>p.name!==prior).every(p=>![p.first,p.second].some(k=>k===recent.first||k===recent.second)));
  const near=recent.coverBox;cover.bytes[2*(near[1]*4096+near[0])]^=1;
  assert.deepEqual(inlandSourceWindows(cover),ids.filter(n=>n!=='west'&&n!==prior));
- const here=INLAND_ORTHO_WINDOWS.at(-1)!;
+ const here=INLAND_ORTHO_WINDOWS.at(-2)!;
  assert.deepEqual([here.first,here.second,here.axis,here.edge],['16-14','17-14','x',17]);
  assert('alongSourceTexels' in here);assert.deepEqual(here.alongSourceTexels,[187,189,205,207]);
- const priorOwners=INLAND_ORTHO_WINDOWS.slice(0,-1).filter(p=>[p.first,p.second].some(id=>id==='16-14'||id==='17-14'));
+ const priorOwners=INLAND_ORTHO_WINDOWS.slice(0,-2).filter(p=>[p.first,p.second].some(id=>id==='16-14'||id==='17-14'));
  assert.deepEqual(priorOwners.map(p=>p.name),['edge-17-14s']);
  assert.equal(priorOwners[0].nsha,here.ssha);
  cover.bytes[2*(here.coverBox[1]*4096+here.coverBox[0])+1]^=1;
@@ -177,9 +177,10 @@ test('constrained inland windows retain separate source cohorts, historical owne
   const v='northRows' in p?'northSourceRow':'sourceAlong';
   assert.equal(a.fragmentShader,b.fragmentShader);assert.equal(a.uniforms.orthoRowsGain,b.uniforms.orthoRowsGain);
   assert(a.fragmentShader.includes(p.axis==='x'?'(1.-detailUV.y)*640.':'detailUV.x*640.'));
-  assert(a.fragmentShader.includes(v+'>'+lo+'.&&'+v+'<'+hi+'.'));
-  assert(a.fragmentShader.includes('smoothstep('+lo+'.,'+core+'.,'+v+')'));
-  assert(a.fragmentShader.includes('smoothstep('+top+'.,'+hi+'.,'+v+')'));
+  const fp=(n:number)=>Number.isInteger(n)?n+'.':String(n);
+  assert(a.fragmentShader.includes(v+'>'+fp(lo)+'&&'+v+'<'+fp(hi)));
+  assert(a.fragmentShader.includes('smoothstep('+fp(lo)+','+fp(core)+','+v+')'));
+  assert(a.fragmentShader.includes('smoothstep('+fp(top)+','+fp(hi)+','+v+')'));
   assert.equal('orthoRowsGain' in fx(legacy,p.first).uniforms,false);
   assert.equal('orthoRowsGain' in fx(new OrthophotoSeams(gpu,base,'study'),p.first).uniforms,false);
  }
