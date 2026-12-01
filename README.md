@@ -129,6 +129,11 @@ on a short part of the existing paved ribbon. It does not widen the road,
 add markings or alter the nearby buildings. If the detail is not ready,
 Begin Flight uses the original road immediately.
 
+The matching Souris waterfront route also supports a
+[ground-contact finish](docs/qa/souris-harbour-ground-contact.md) beneath five
+existing buildings. It softens their edges against the land without changing
+the road or grade.
+
 At **1080×640 and 1×**, the explicit Charlottetown low-harbour bookmark has
 a [weathered roof finish](docs/qa/charlottetown-harbour-weathered-cap.md)
 on one originally flat cap. Its outline, height, surrounding façades and

@@ -5,6 +5,7 @@ import {olearyLinkPrograms} from '../oleary-railway/program-gate.ts';
 import type {HarbourOwner} from './geometry.ts';
 import type {detachedRoofCompose} from './compose-roof.ts';
 import {submitHarbourFrame} from './submission.ts';
+import {StableDispatchOwner,holdsDispatchAttempt} from './dispatch-owner.ts';
 type Lease=NonNullable<Awaited<ReturnType<typeof import('./geometry.ts')['prepareHarbour']>>>;
 type Permit=()=>boolean;
 type Roof=NonNullable<Awaited<ReturnType<typeof detachedRoofCompose>>>;
@@ -43,6 +44,7 @@ export class SourisHarbourSession<Flight extends object>{
  private blocked=false;
  private paint=false;
  private failsafe=false;
+ private ownerHistory=new StableDispatchOwner();
  wait(ok:Permit,owner:HarbourOwner|undefined,renderer:WebGLRenderer,camera:Camera){
   if(!ok()){this.reset();return;}
   if(this.ready){
@@ -51,36 +53,42 @@ export class SourisHarbourSession<Flight extends object>{
    this.paint=true;
    return;
   }
-  if(this.blocked||this.pending||this.active||!owner?.mesh.geometry.boundingSphere)return;
-  const {mesh,scene}=owner;
-  if(!owner.current()||mesh.geometry.getAttribute('position')?.count!==13953||
-     mesh.geometry.getAttribute('facadeStyle')?.getX(1989)!==87)return;
+  if(this.blocked||this.pending||this.active)return;
+  if(!owner?.mesh.geometry.boundingSphere){this.ownerHistory.clear();return;}
+  const {mesh,scene}=owner,geometry=mesh.geometry,material=mesh.material;
+  if(!owner.current()||geometry.getAttribute('position')?.count!==13953||
+     geometry.getAttribute('facadeStyle')?.getX(1989)!==87){this.ownerHistory.clear();return;}
+  if(!this.ownerHistory.see(mesh,geometry,material,renderer.info.render.frame))return;
   const ctrl=new AbortController();this.pending=ctrl;
   const ticket=++this.serial;
   const current=()=>this.serial===ticket&&owner.current();
+  const dispatchCurrent=()=>!ctrl.signal.aborted&&current()&&mesh.geometry===geometry&&mesh.material===material&&ok();
+  let failed=false;
   void (async()=>{
    const [a,u]=await Promise.all([import('./geometry.ts'),import('./facades.bin.gz?url')]);
-   if(!ok()||!current()||ctrl.signal.aborted)return;
+   if(!dispatchCurrent())return;
    const res=await fetch(u.default,{signal:ctrl.signal,credentials:'same-origin'});
-   if(!res.ok)return;
+   if(!dispatchCurrent())return;
+   if(!res.ok){failed=true;return;}
    const size=res.headers.get('content-length');
-   if(size!==null&&![transferBytes,bytes].includes(Number(size)))return;
+   if(size!==null&&![transferBytes,bytes].includes(Number(size))){failed=true;return;}
    const body=await exactTransfer(await res.arrayBuffer());
-   if(!body||!ok()||!current()||ctrl.signal.aborted)return;
+   if(!dispatchCurrent())return;
+   if(!body){failed=true;return;}
    const lease=await a.prepareHarbour({...owner,current},body);
-   if(!lease)return;
+   if(!lease){failed=dispatchCurrent();return;}
    let accepted=false;
    const bench=new Group(),sample=new Mesh(lease.geometry,lease.material);
    sample.frustumCulled=false;bench.add(sample);
    try{
-    if(!ok()||!lease.current())return;
+    if(!dispatchCurrent()||!lease.current())return;
     const ready=await olearyLinkPrograms(renderer,camera,scene,1,false,14000)(bench,ctrl.signal);
     const gl=renderer.getContext();
     const at=()=>((renderer.properties.get(lease.material) as {currentProgram?:{program?:WebGLProgram}}).currentProgram?.program);
     const program=at();
     const linked=()=>!!ready&&ready()&&!!program&&!gl.isContextLost()&&at()===program;
-    if(!ok()||!lease.current()||!linked()||!program||
-     !gl.getProgramParameter(program,gl.LINK_STATUS)||gl.getAttribLocation(program,'homeFinish')<0)return;
+    if(!dispatchCurrent()||!lease.current())return;
+    if(!linked()||!program||!gl.getProgramParameter(program,gl.LINK_STATUS)||gl.getAttribLocation(program,'homeFinish')<0){failed=true;return;}
     const art:Art={owner,lease,linked,camera,renderer};
     this.ready=art;accepted=true;
     const roofController=new AbortController();this.roofPending=roofController;
@@ -106,10 +114,13 @@ export class SourisHarbourSession<Flight extends object>{
      }finally{sceneProof.clear();if(!used)roof.dispose();}
     })().catch(()=>{}).finally(()=>{if(this.roofPending===roofController)this.roofPending=undefined;});
    }finally{bench.clear();if(!accepted)lease.dispose();}
-  })().catch(()=>{}).finally(()=>{
+  })().catch(()=>{failed=dispatchCurrent();}).finally(()=>{
    if(this.pending===ctrl){
     this.pending=undefined;
-    if(!this.ready)this.blocked=true;
+    if(!this.ready){
+     this.blocked=holdsDispatchAttempt(dispatchCurrent(),failed);
+     this.ownerHistory.clear();
+    }
    }
   });
  }
@@ -128,6 +139,14 @@ export class SourisHarbourSession<Flight extends object>{
   };
  }
  get prepared(){return this.paint&&!!this.ready&&this.ready.lease.current()&&this.ready.linked();}
+ /** A companion original-terrain finish is admitted only alongside this live roof. */
+ get contactRoofPrepared(){
+  return this.prepared&&!!this.ready?.roof?.linked();
+ }
+ get contactRoofDuringDraw(){
+  const a=this.active;
+  return !!a&&this.failsafe&&a.linked()&&a.lease.submitting()&&!!a.roof?.linked();
+ }
  get inFlight(){return !!this.active;}
  draw(flight:Flight,ok:Permit,original:()=>void){
   const q=this.active;
@@ -151,6 +170,7 @@ export class SourisHarbourSession<Flight extends object>{
  }
  reset(block=false){
   ++this.serial;
+  this.ownerHistory.clear();
   this.pending?.abort();this.pending=undefined;
   this.roofPending?.abort();this.roofPending=undefined;
   disposeArt(this.ready);disposeArt(this.active);

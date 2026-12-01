@@ -1,0 +1,49 @@
+{
+  "scope": "Souris waterfront, exact 1200\u00d7760 DPR 1 Standard Chase bookmark; original Q822 combined roofs, fa\u00e7ades and joined road retained.",
+  "asset": {
+    "packedBytes": 4822,
+    "packedSha256": "d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4",
+    "decodedSha256": "d076c88406aa496c0366d183fe9ce34ec098e296e44c3ada165b50ccb1ac1705"
+  },
+  "pairedNative": {
+    "receiptSha256": "4607bd940dca9b3a60d29a384c6511a982e5d1c6bf65b993810a062bdbd9ca24",
+    "visualProofSha256": "3d7ee0d32d7fa71514a7d10bd733fe6f437dfe0228c915576172240c7189685d",
+    "independentProofSha256": "536387cc00f934708f67bf4c4e9123378b5827f29b7741a89b37292f9975326d",
+    "changedPixels": [
+      1106,
+      2411
+    ],
+    "visibleStrongRGB5": [
+      473,
+      747
+    ],
+    "exteriorChanged": [
+      0,
+      0
+    ]
+  },
+  "geometryTerrainRoadAndCollisionChanged": false,
+  "cleanPlayer": {
+    "startup": "Original owner identity held through three distinct completed Dispatch renders before optional preparation. Transient owner replacement is retryable; a stable source failure remains original.",
+    "positiveReceiptSHA256": "4ed544d11b7a97cb6654de669f7e76f6aebdbb37cbd591d94d88a777b7dbb7f2",
+    "compiledAllFilesManifestSHA256": "65bbabe91cf33be71deb4187e2ca1efacdf08cf0809632c41e786ea07c33af7c",
+    "compiledFiles": 379,
+    "testCount": 1210,
+    "physicalCuts": 2,
+    "matchedExistingRoofAndWallDraws": 190,
+    "provenOldRoadDraws": 190,
+    "provenGroundDraws": 190,
+    "groundDrawsAfterCockpit": 211,
+    "groundDrawsAfterSameFlightChase": 211,
+    "groundDrawsAfterFreshDispatch": 215,
+    "controlledMissingContact": {
+      "receiptSHA256": "bc6a215a5d8607241aa491378bbe14b6179a6a86eee1c98a0932d0ad62b6cedc",
+      "response": 404,
+      "previousRoofAndFacadeDraws": 188,
+      "previousRoadDraws": 188,
+      "originalN112Occurrences": 226,
+      "nativeOriginalCuts": 2,
+      "newGroundLinkedOrRendered": false
+    }
+  }
+}

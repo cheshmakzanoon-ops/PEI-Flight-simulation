@@ -1,0 +1,41 @@
+{
+  "scope": "Detached original q130333 five-shell analytical ground contact. Stock coordinates, unmeasured material; no role in flight physics.",
+  "layout": "RG unsigned bytes, row 0 north, world X east, world Z south. Linear UNORM RG stores bounded shade and matte blend only. Clamp with zero outside.",
+  "width": 230,
+  "height": 262,
+  "dx": 0.5,
+  "filter": "No mipmap. Linear bilinear kernel support audited at center + full diagonal; sample only inside the texture bounds.",
+  "bounds": [
+    72503,
+    15708,
+    72618,
+    15839
+  ],
+  "rawSHA": "d076c88406aa496c0366d183fe9ce34ec098e296e44c3ada165b50ccb1ac1705",
+  "gzipSHA": "d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4",
+  "bytes": 4822,
+  "inputs": {
+    "seal": "78c5218da1fa7f567713cdfbe3ccecd6a87d9bb414146e13140ccab41826c7c6",
+    "terrain": "661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d",
+    "stockRoad": "1a19b242a331db7f24f31002f19bd7b83f72f1c41239ff9cc0a44a7f1664a54c",
+    "cover": "e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9"
+  },
+  "audit": {
+    "samples": 60260,
+    "painted": 2311,
+    "perBuilding": {
+      "1": 202,
+      "75": 1467,
+      "169": 221,
+      "180": 210,
+      "183": 211
+    },
+    "protected": {
+      "boundary": 980,
+      "noLand": 0,
+      "road": 0
+    },
+    "farthestCenter": 1.9397791372269988,
+    "minimumModeledRoadClearanceM": 8.937649677557081
+  }
+}

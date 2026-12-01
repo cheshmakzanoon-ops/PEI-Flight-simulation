@@ -1,0 +1,44 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {BufferGeometry,Mesh,PerspectiveCamera,Scene,ShaderMaterial} from 'three';
+import type {WebGLRenderer} from 'three';
+import {signedSourisGround} from '../src/render/souris-harbour-contact/session.ts';
+import {resolveSourisContact} from '../src/render/souris-harbour-contact/owner.ts';
+import {submitSourisGroundFrame} from '../src/render/souris-harbour-contact/submission.ts';
+const atlas=()=>new Uint8Array(readFileSync(new URL('../src/render/souris-harbour-contact/harbour-contact.rg.gz',import.meta.url)));
+const sha=(x:Uint8Array)=>createHash('sha256').update(x).digest('hex');
+const terrain='661f78b0ede8782741231e4b58196c138a8a3d5d8076da5cfce4106c350f925d';
+const cover='e5055290c88d844b7ec655d33b1336e5ce446cd6a460f7fddd28c81b7d989ea9';
+test('Souris contact uses only the exact decoded terrain and cover, and finite original texture',()=>{
+ assert.ok(signedSourisGround({elevation:terrain,cover}));
+ assert.equal(signedSourisGround({elevation:terrain}),false);assert.equal(signedSourisGround({elevation:'foreign',cover}),false);
+ const a=atlas(),b=gunzipSync(a);
+ assert.equal(a.length,4822);assert.equal(b.length,230*262*2);
+ assert.equal(sha(a),'d12dc6c75e548f1326b7a0be5950aa5f5786f5f887a71dddd4b420ec84a950c4');
+ assert.equal(sha(b),'d076c88406aa496c0366d183fe9ce34ec098e296e44c3ada165b50ccb1ac1705');
+ assert.equal(b.slice(0,230*2).some(Boolean),false);assert.equal(b.slice(-230*2).some(Boolean),false);
+});
+test('unrelated or coarse original ground rejects without material and geometry changes',async()=>{
+ const scene=new Scene(),stock=new ShaderMaterial(),g=new BufferGeometry(),mesh=new Mesh(g,stock);
+ scene.add(mesh);
+ const q={id:'27-14',mesh,stock};assert.equal(await resolveSourisContact(q,scene,()=>q,atlas()),undefined);
+ assert.equal(mesh.material,stock);assert.equal(mesh.geometry,g);
+});
+test('Souris ground material changes only the single viable original renderer call and never repaints on exception',()=>{
+ const scene=new Scene(),camera=new PerspectiveCamera(),stock=new ShaderMaterial(),art=new ShaderMaterial(),geometry=new BufferGeometry();
+ const mesh=new Mesh(geometry,stock),peer=new Mesh(geometry,stock);scene.add(mesh,peer);
+ const log:unknown[]=[];const prototype={renderBufferDirect(...a:unknown[]){log.push(a[3]);}};
+ const r=Object.create(prototype) as WebGLRenderer;
+ let live=true;const input={renderer:r,camera,scene,mesh,geometry,stock,art,live:()=>live,gain:(b:boolean)=>log.push(b)};
+ const paint=()=>r.renderBufferDirect(camera,scene,geometry,stock,mesh,null);
+ assert.equal(submitSourisGroundFrame(input,()=>{r.renderBufferDirect(camera,scene,geometry,stock,peer,null);paint();}),true);
+ assert.deepEqual(log,[stock,true,art,false]);assert.equal(mesh.material,stock);assert.equal(mesh.geometry,geometry);
+ log.length=0;assert.equal(submitSourisGroundFrame(input,()=>{live=false;paint();}),false);assert.deepEqual(log,[stock]);
+ live=true;const failure=new Error('normal render failed');let n=0;
+ r.renderBufferDirect=()=>{n++;throw failure;};const old=r.renderBufferDirect;log.length=0;
+ assert.throws(()=>submitSourisGroundFrame(input,paint),e=>e===failure);assert.equal(n,1);
+ assert.deepEqual(log,[true,false]);assert.equal(r.renderBufferDirect,old);
+});
