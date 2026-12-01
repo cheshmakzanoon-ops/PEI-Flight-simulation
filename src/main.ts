@@ -1,5 +1,6 @@
 import {prepareQueensReturn} from './render/queens-harbour-walls/return.ts';
 import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
+import {QueensQuietRoadSeat} from './render/queens-road-finish/seat.ts';
 import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
 import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
@@ -2293,7 +2294,25 @@ async function run(){
  }):undefined;
  renderer.domElement.addEventListener('webglcontextlost',()=>queensApron?.dispose(),{once:true});
  const withQueensWall=()=>queensWaterfrontWalls?queensWaterfrontWalls.paint(originalQueensWaterfrontWorld):originalQueensWaterfrontWorld();
- const drawWorld=()=>queensApron?queensApron.paint(withQueensWall):withQueensWall();
+ const quietQueensRoad=waterfrontWallsRequested?new QueensQuietRoadSeat({renderer,camera,scene,apron:queensApron,
+  source:()=>roads?.observeQueensQuietRoad(),
+  frame:()=>{
+   const gl=renderer.getContext(),p=camera.position;
+   // Bounds enclose only the two signed existing paving spans.
+   const d=Math.hypot(Math.max(5997.33-p.x,0,p.x-6123.10),Math.max(1.56-p.y,0,p.y-4.35),
+    Math.max(29467.25-p.z,0,p.z-29706.39));
+   const x=Math.max(0,Math.min(1,(d-445)/100));
+   return {dispatch:ui.mode==='dispatch',clock:f.time,strength:1-x*x*(3-2*x),
+    permitted:SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite&&view===0&&
+     (ui.mode==='dispatch'||((ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'&&seawardRoof?.state.phase==='active'))&&
+     renderer.sortObjects&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&!showBuildingShadows&&
+     !renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&renderer.getRenderTarget()===null&&
+     !scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&gl.drawingBufferWidth===1200&&
+     gl.drawingBufferHeight===760&&camera.aspect===1200/760&&camera.layers.mask===1&&camera.fov===53};
+  },
+ }):undefined;
+ renderer.domElement.addEventListener('webglcontextlost',()=>quietQueensRoad?.dispose(),{once:true});
+ const drawWorld=()=>quietQueensRoad?quietQueensRoad.paint(withQueensWall):queensApron?queensApron.paint(withQueensWall):withQueensWall();
 
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;

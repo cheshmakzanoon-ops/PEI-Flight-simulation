@@ -1,3 +1,4 @@
+import type {QueensQuietRoadSource} from './queens-road-finish/actor.ts';
 import * as THREE from 'three';
 import {crossingBatch,crossingMaterial} from './mapped-crossings.ts';
 import {buildBaywalkRoad,type BaywalkRoad,type RoadPoint} from './baywalk-road.ts';
@@ -87,6 +88,20 @@ async function roadNetwork(signal?:AbortSignal):Promise<PackedRoadNetwork>{
 type Tile = {x: number; z: number; segments: number[]; victoria?:boolean; gravel?:boolean};
 export class Roads {
   private readonly root = new THREE.Group();
+  /** Read-only authorization for the original mapped Charlottetown road draw. */
+  observeQueensQuietRoad():QueensQuietRoadSource|undefined{
+   const tileId='1,5' as const,network='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1' as const;
+   const tile=this.tiles.get(tileId),mesh=this.visible.get(tileId),material=this.crossingMats.get(tileId);
+   if(!tile||!mesh||!material||mesh.material!==material)return;
+   const geometry=mesh.geometry;
+   const current=()=>this.sourceGeometrySha256===network&&this.crossingsEnabled&&!this.seat&&!this.nearPatches&&!this.bridgePreviewActive&&
+    this.tiles.get(tileId)===tile&&this.visible.get(tileId)===mesh&&this.crossingMats.get(tileId)===material&&
+    this.root.visible&&mesh.parent===this.root&&mesh.visible&&mesh.geometry===geometry&&mesh.material===material&&
+    material.customProgramCacheKey()==='pei-road-surface-v3-pavement-victoria|mapped-aggregate-b1|mapped-crossings-v1'&&
+    mesh.position.x===tile.x&&mesh.position.y===0&&mesh.position.z===tile.z;
+   if(current())return {tile:tileId,network,mesh:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,current};
+  }
+
   private readonly pavement=new RoadPavement(import.meta.env?.BASE_URL??"/");
   /** Original local mesh identity only; no editing the province-wide shared road material. */
   basilicaSunRoad(ours?:THREE.Material){
