@@ -1049,6 +1049,7 @@ async function run(){
  let summerFacadeRead:(()=>WaterfrontBuildingSource|undefined)|undefined;
  let northStreetRead:(()=>NorthStreetSource|undefined)|undefined;
  let northStreetFlight=false,northStreetWasDispatch=false;
+ let northRoadFlight=false;
  const northStreetProfile=!location.hash&&[...options.keys()].every(k=>k==='departure')&&!showBuildingShadows;
  const northStreetSeat=northStreetProfile?new ResidentialStreetSeat(
   ()=>northStreetRead?.(),
@@ -1066,10 +1067,32 @@ async function run(){
    return northStreetArtwork(a,renderer,scene,camera,signal,permit);
   },()=>ui.mode==='dispatch'):undefined;
 
+ const northRoadSeat=northStreetProfile?new ResidentialStreetSeat(
+  ()=>{
+   const source=roads?.observeQueensQuietRoad();
+   return source&&{target:source.mesh,live:source.current};
+  },
+  ()=>SITES[activeSite].id===NORTH_STREET_ROUTE&&ui.selected===activeSite&&view===0&&
+    (ui.mode==='dispatch'||ui.mode==='flight'&&northRoadFlight&&f.status==='flying')&&
+    !world.buildingShadows&&renderer.getRenderTarget()===null&&renderer.sortObjects&&!renderer.getScissorTest()&&
+    !scene.overrideMaterial&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&!renderer.localClippingEnabled&&
+    renderer.autoClear&&renderer.autoClearColor&&renderer.autoClearDepth&&!camera.parent&&!camera.view&&camera.zoom===1&&
+    renderer.outputColorSpace===THREE.SRGBColorSpace&&renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&
+    renderer.capabilities.logarithmicDepthBuffer&&gl instanceof WebGL2RenderingContext&&!gl.isContextLost(),
+  async(o,signal,permit)=>{
+   const source=roads?.observeQueensQuietRoad();
+   if(!source||source.mesh!==o.target||signal.aborted||!permit())return;
+   const [{prepareNorthernRoadMaterials},{NORTH_WEAR_PLAN}]=await Promise.all([
+    import('./render/queens-north-road/road-material-seat.ts'),import('./render/queens-north-road/plan.generated.ts')]);
+   return prepareNorthernRoadMaterials(renderer,scene,camera,source,signal,permit,NORTH_WEAR_PLAN);
+  },()=>ui.mode==='dispatch'):undefined;
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
   northStreetFlight=!!northStreetSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&SITES[i]?.id===NORTH_STREET_ROUTE&&northStreetSeat.readyForBegin();
+  northRoadFlight=!!northRoadSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&SITES[i]?.id===NORTH_STREET_ROUTE&&northRoadSeat.readyForBegin();
+
 
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedPavement=junctionPave?.begin(matchingSouris,junctionDispatchPermit,sourisJoin?.joinedSource());
@@ -1956,9 +1979,12 @@ async function run(){
  const standardBody=()=>{
   if(!northStreetSeat){ordinaryStandardBody();return;}
   const dispatch=ui.mode==='dispatch'&&SITES[activeSite].id===NORTH_STREET_ROUTE;
-  if(dispatch&&!northStreetWasDispatch){northStreetFlight=false;northStreetSeat.reset();}
+  if(dispatch&&!northStreetWasDispatch){
+   northStreetFlight=false;northStreetSeat.reset();northRoadFlight=false;northRoadSeat?.reset();
+  }
   northStreetWasDispatch=dispatch;
-  northStreetSeat.paint(ordinaryStandardBody);
+  const houses=()=>northStreetSeat.paint(ordinaryStandardBody);
+  if(northRoadSeat)northRoadSeat.paint(houses);else houses();
  };
 
  let envelopeInputNeutral=true;
