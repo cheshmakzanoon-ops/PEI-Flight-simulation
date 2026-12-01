@@ -1,3 +1,4 @@
+import {SpinnakersStreet,SPINNAKERS_STREET_ROUTE,SPINNAKERS_STREET_PROJECTION} from './render/summerside-street-grade/session.ts';
 import type {SourisContactSession} from './render/souris-harbour-contact/session.ts';
 import {CAP44_ROUTE,CharlottetownCap44} from './render/charlottetown-cap44/session.ts';
 import {charlottetownRaster,charlottetownRasterLatch} from './render/charlottetown-cap44/viewport.ts';
@@ -1014,12 +1015,15 @@ async function run(){
  let sourisHarbour:SourisHarbourSession<typeof f>|undefined;
  let contactGround:SourisContactSession<typeof f>|undefined;
  let ctownCap:CharlottetownCap44<typeof f>|undefined;
+ let spinnakersStreet:SpinnakersStreet<typeof f>|undefined;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedPavement=junctionPave?.begin(matchingSouris,junctionDispatchPermit,sourisJoin?.joinedSource());
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
   const startedContact=contactGround?.start(matchingSouris,contactGroundDispatch);
   const startedHarbour=sourisHarbour?.start(matchingSouris,()=>sourisCornerPermit('dispatch'),!!startedContact);
+  const startedSpinnakersStreet=spinnakersStreet?.begin(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&
+   i===activeSite&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE,()=>spinnakersStreetPermit('dispatch'));
   const startedCap44=ctownCap?.start(trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===CAP44_ROUTE,()=>cap44Permit('dispatch'));
   if(requestedBuildingPreview){
    if(!ordinaryGrant||!ordinaryBegin(trustedBegin&&i===activeSite&&i===ui.selected&&SITES[i]?.id===ORDINARY_V2_SITE)){
@@ -1116,7 +1120,7 @@ async function run(){
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   reposition(i);
-  startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);
+  startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
    if(!side4?.begin(side4Departure,trustedBegin&&!requestedBuildingPreview,f))retireSide4();
@@ -1168,6 +1172,7 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'&&before!=='dispatch')spinnakersStreet?.reset();
    if(after==='dispatch'&&before!=='dispatch')contactGround?.reset();
    else if(after!=='dispatch'&&after!=='flight')contactGround?.reset(true);
    if(after==='dispatch'&&before!=='dispatch')ctownCap?.reset();
@@ -2098,7 +2103,23 @@ async function run(){
   if(sourisHarbour)sourisHarbour.draw(f,permit,streetDraw,()=>contactGeo()&&contactGround?.reliefAlive===true);
   else streetDraw();
  };
- const drawWorld=()=>{
+ const spinnakersURL=location.href;
+ if(!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE)spinnakersStreet=new SpinnakersStreet<typeof f>();
+ const spinnakersStreetPermit=(mode:'dispatch'|'flight')=>!!spinnakersStreet&&location.href===spinnakersURL&&
+  ui.mode===mode&&ui.selected===activeSite&&SITES[activeSite].id===SPINNAKERS_STREET_ROUTE&&view===0&&
+  (mode==='dispatch'||f.status==='flying')&&standardIndustrial&&!world.buildingShadows&&devicePixelRatio===1&&
+  renderer.getPixelRatio()===1&&gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&!gl.isContextLost()&&
+  renderer.getRenderTarget()===null&&!renderer.getScissorTest()&&!scene.overrideMaterial&&!renderer.xr.enabled&&
+  !renderer.shadowMap.enabled&&renderer.sortObjects&&renderer.autoClear&&renderer.autoClearColor&&renderer.autoClearDepth&&
+  !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&renderer.capabilities.logarithmicDepthBuffer&&
+  !camera.parent&&!camera.view&&camera.zoom===1&&!camera.reversedDepth&&camera.fov===53&&camera.near===.08&&
+  camera.far===350000&&camera.layers.mask===1&&camera.aspect===1200/760&&
+  SPINNAKERS_STREET_PROJECTION.every((v,i)=>Math.fround(camera.projectionMatrix.elements[i])===v);
+ const spinnakersStreetPeers=()=>{
+  const ground=world.spinnakersStreetGround(),walk=sidewalks?.spinnakersStreetWalk();
+  if(ground&&walk)return {ground,walk};
+ };
+ const otherWorld=()=>{
   if(!ctownCap){stockAndSourisWorld();return;}
   if(ui.mode==='dispatch'){
    stockAndSourisWorld();
@@ -2108,6 +2129,15 @@ async function run(){
   }
   let allowed:boolean|undefined;
   ctownCap.draw(f,()=>allowed??=cap44Permit('flight'),stockAndSourisWorld);
+ };
+ const drawWorld=()=>{
+  if(!spinnakersStreet){otherWorld();return;}
+  if(ui.mode==='dispatch'){
+   otherWorld();
+   spinnakersStreet.warm(()=>spinnakersStreetPermit('dispatch'),()=>roads?.ordinarySpinnakersStreet(),spinnakersStreetPeers);
+   return;
+  }
+  spinnakersStreet.draw(f,()=>spinnakersStreetPermit('flight'),spinnakersStreetPeers,otherWorld);
  };
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
@@ -2894,7 +2924,7 @@ async function run(){
    if(kingsFields)Object.assign(window,{islandAirKingsFields:{state:kingsFields.state,gain:kingsFields.gain}});
    if(queensFields)Object.assign(window,{islandAirQueensFields:{state:queensFields.state,gain:queensFields.gain}});
    if(princeFields)Object.assign(window,{islandAirPrinceFields:{state:princeFields.state,gain:princeFields.gain}});
-   Object.assign(window,{islandAirDiagnostics:{woodShoreJoin:world.woodSeamState,eastPointWallAvailable:eastWallPreview?.available??false,eastPointWallSubmitted:eastWallDrawn,eastPointWalls:eastWallPreview?{phase:eastWallPreview.phase,gain:eastWallDrawn?1:0}:null,seawardRoof:seawardRoof?.state??{phase:'inactive',submitted:false},regularNorthRim:world.regularNorthRimState,west2Rim:world.west2RimState,south21Rim:world.south21RimState,foundersWestWall:buildings?.foundersWestActive??false,georgetownSchoolWallStage:buildings?.georgetownSchoolWallStage,georgetownSchoolWalls:buildings?.georgetownSchoolWallsActive??false,olearyWarehouse150:buildings?.olearyWarehouseActive?'authored':'stock',olearyIndustrial192:buildings?.standardIndustrialDrawn||buildings?.olearyIndustrialActive?'authored':'stock',olearyIndustrialStandard:standardIndustrial,olearyIndustrialReady:buildings?.standardIndustrialReady??false,olearyExterior:buildings?.olearyExteriorActive||buildings?.standardOlearyStationDrawn?'authored':'stock',olearyStationReady:buildings?.standardOlearyStationReady??false,olearyStationUnavailable:buildings?.standardOlearyStationUnavailable??false,dalvayExterior:buildings?.dalvayExteriorActive?'authored':'stock',dalvayGlazing:buildings?.dalvayExteriorActive&&dalvayGlazingActive?'reflected':'stock',dalvayWaterOptics:endLake?{active:true,visualOnly:true,receivers:['17-12','17-13']}:dalvayVisual?.state??null,dalvayWaterAdmission:dalvayOpticsAdmission,dalvayWaterStandard:standardLake,dalvayWaterReady:standardLakeSeat?.ready??false,standardKnight:knightStandard,standardKnightReady:buildings?.knightExteriorReady??false,standardKnightUnavailable:knightDispatch()&&buildings?.knightExteriorUnavailable===true,sourisKnightExterior:buildings?.knightExteriorActive?'authored':'stock',seacowExterior:buildings?.seacowExteriorActive?'authored':'stock',basilicaSun:basilicaSun?.state??null,basilicaExterior,regionalWind:regionalWind?.diagnostics()??null,sourisShoreline:sourisShoreline?.state??null,panmurePasture:panmurePasture?.state??null,standardMeadow:standardMeadow?.state??null,regionalCanopy:regionalCanopy?.state??null,pointPrim:pointPrim?.state??null,hogPhoto:world.hogPhoto?.opacity.value===1,hogWestAerial:world.westDuneOptics?.gain.value===1,duneSand:duneSand?.note()??null,grassCoast:grassCoast?.diagnostics()??null,basinSandStandard:basinSandStandard?.state??null,indianRiver:buildings?.indianRiverActive??false,indianRiverLocalLens:localRiverLens,indianRiverStandard:standardRiver,indianRiverStandardReady:standardRiverSeat?.ready??false,kingsRidgePreview:ridgePreview,kingsRidgeStandard:standardRidge,kingsRidgeAuthority:!!(ridgePreview?crownGround:standardRidgeGround)&&buildings?.kingsRidgeOwnerLive===true,kingsRidgeContact:world.kingsRidgeContactActive,princeLandscape:world.princeLandscapeActive,princeLandscapeReady:world.princeLandscapeReady,indianRiverSun:churchCohort?.groundSun.live.value===1||!!endRiver,indianRiverDetail:churchCohort?.art.detail??standardRiverSeat?.activeCohort?.detail()??null,indianRiverPrepared:buildings?.indianRiverPrepared??false,indianRiverShadowReceivers:endRiver?4:vegetation.stMarysShadowReceivers,indianRiverShadowTriangles:riverReceiver?.triangles??vegetation.stMarysShadowTriangles,indianRiverReceiverState:riverReceiver??null,provinceGrass:grass?.stream.state??null,provinceFields:fieldStudy?.stream.state??null,cropRowsReview:!!world.fieldPilot,beaconsfieldReview:buildings?.beaconsfieldPreviewActive??false,beaconsfieldGrade:!!museumShadow?.live,beaconsfieldGradeShadows:museumShadow?.count??0,beaconsfieldGradeShadowTriangles:museumShadow?.triangles??0,greenGablesReview:buildings?.greenGablesPreviewActive??false,greenGablesBarnReview:buildings?.greenGablesBarnPreviewActive??false,summersideStation:buildings?.summersideStationActive??false,stDavids:buildings?.stDavidsActive??false,stDavidsGroundSun:georgetownGroundSun?.live.value===1,site:SITES[activeSite].id,mode:ui.mode,camera:names[view],x:f.x,z:f.z,altitude:f.y,heading:f.heading,bank:f.bank,speed:f.speed,throttle:f.throttle,engineOut:f.engineOut,
+   Object.assign(window,{islandAirDiagnostics:{spinnakersStreetGrade:spinnakersStreet?.state??'stock',woodShoreJoin:world.woodSeamState,eastPointWallAvailable:eastWallPreview?.available??false,eastPointWallSubmitted:eastWallDrawn,eastPointWalls:eastWallPreview?{phase:eastWallPreview.phase,gain:eastWallDrawn?1:0}:null,seawardRoof:seawardRoof?.state??{phase:'inactive',submitted:false},regularNorthRim:world.regularNorthRimState,west2Rim:world.west2RimState,south21Rim:world.south21RimState,foundersWestWall:buildings?.foundersWestActive??false,georgetownSchoolWallStage:buildings?.georgetownSchoolWallStage,georgetownSchoolWalls:buildings?.georgetownSchoolWallsActive??false,olearyWarehouse150:buildings?.olearyWarehouseActive?'authored':'stock',olearyIndustrial192:buildings?.standardIndustrialDrawn||buildings?.olearyIndustrialActive?'authored':'stock',olearyIndustrialStandard:standardIndustrial,olearyIndustrialReady:buildings?.standardIndustrialReady??false,olearyExterior:buildings?.olearyExteriorActive||buildings?.standardOlearyStationDrawn?'authored':'stock',olearyStationReady:buildings?.standardOlearyStationReady??false,olearyStationUnavailable:buildings?.standardOlearyStationUnavailable??false,dalvayExterior:buildings?.dalvayExteriorActive?'authored':'stock',dalvayGlazing:buildings?.dalvayExteriorActive&&dalvayGlazingActive?'reflected':'stock',dalvayWaterOptics:endLake?{active:true,visualOnly:true,receivers:['17-12','17-13']}:dalvayVisual?.state??null,dalvayWaterAdmission:dalvayOpticsAdmission,dalvayWaterStandard:standardLake,dalvayWaterReady:standardLakeSeat?.ready??false,standardKnight:knightStandard,standardKnightReady:buildings?.knightExteriorReady??false,standardKnightUnavailable:knightDispatch()&&buildings?.knightExteriorUnavailable===true,sourisKnightExterior:buildings?.knightExteriorActive?'authored':'stock',seacowExterior:buildings?.seacowExteriorActive?'authored':'stock',basilicaSun:basilicaSun?.state??null,basilicaExterior,regionalWind:regionalWind?.diagnostics()??null,sourisShoreline:sourisShoreline?.state??null,panmurePasture:panmurePasture?.state??null,standardMeadow:standardMeadow?.state??null,regionalCanopy:regionalCanopy?.state??null,pointPrim:pointPrim?.state??null,hogPhoto:world.hogPhoto?.opacity.value===1,hogWestAerial:world.westDuneOptics?.gain.value===1,duneSand:duneSand?.note()??null,grassCoast:grassCoast?.diagnostics()??null,basinSandStandard:basinSandStandard?.state??null,indianRiver:buildings?.indianRiverActive??false,indianRiverLocalLens:localRiverLens,indianRiverStandard:standardRiver,indianRiverStandardReady:standardRiverSeat?.ready??false,kingsRidgePreview:ridgePreview,kingsRidgeStandard:standardRidge,kingsRidgeAuthority:!!(ridgePreview?crownGround:standardRidgeGround)&&buildings?.kingsRidgeOwnerLive===true,kingsRidgeContact:world.kingsRidgeContactActive,princeLandscape:world.princeLandscapeActive,princeLandscapeReady:world.princeLandscapeReady,indianRiverSun:churchCohort?.groundSun.live.value===1||!!endRiver,indianRiverDetail:churchCohort?.art.detail??standardRiverSeat?.activeCohort?.detail()??null,indianRiverPrepared:buildings?.indianRiverPrepared??false,indianRiverShadowReceivers:endRiver?4:vegetation.stMarysShadowReceivers,indianRiverShadowTriangles:riverReceiver?.triangles??vegetation.stMarysShadowTriangles,indianRiverReceiverState:riverReceiver??null,provinceGrass:grass?.stream.state??null,provinceFields:fieldStudy?.stream.state??null,cropRowsReview:!!world.fieldPilot,beaconsfieldReview:buildings?.beaconsfieldPreviewActive??false,beaconsfieldGrade:!!museumShadow?.live,beaconsfieldGradeShadows:museumShadow?.count??0,beaconsfieldGradeShadowTriangles:museumShadow?.triangles??0,greenGablesReview:buildings?.greenGablesPreviewActive??false,greenGablesBarnReview:buildings?.greenGablesBarnPreviewActive??false,summersideStation:buildings?.summersideStationActive??false,stDavids:buildings?.stDavidsActive??false,stDavidsGroundSun:georgetownGroundSun?.live.value===1,site:SITES[activeSite].id,mode:ui.mode,camera:names[view],x:f.x,z:f.z,altitude:f.y,heading:f.heading,bank:f.bank,speed:f.speed,throttle:f.throttle,engineOut:f.engineOut,
     summersideTerminalWallPreview:buildings?.terminalWallActive??false,summersideTerminalWallDrawn:buildings?.terminalWallDrawn??false,
     newGlasgowRoofTone:buildings?.newGlasgowRoofToneActive??false,
     legacyShore:world.legacyShoreState,openCoast:world.openCoastState,panmureCoast:world.panmureCoastState,tryonCoast:world.tryonCoastState,tryonRockPreview:world.tryonRockActive,tryonRockState:world.tryonRockState,capeWetState:world.capeWetState,...(world.capeTryonSkySeat?{capeTryonSkySeat:world.capeTryonSkySeat.state}:{}),shoreFoamDetail:standardBreakers,openRipples,hangar9ApronPhase:hangar9Apron?.phase??null,hangar9ApronDrawn:hangar9Apron?.active??false,princeRoofContact:buildings?.princeRoofContactActive??false,princeSurveyRoof:buildings?.princeSurveyRoofActive??false,townWallStudy:buildings?.townWallReview??false,townWallProfile:buildings?.townWallProfile??null,nearshoreStandard:nearshoreStandard?.state??null,nearshoreFoamStudy:world.nearshoreFoamArmed&&world.nearshoreFoamMode.value>=1.5&&world.nearshoreLocalGain.value>0,canopyLight:directionalCanopy,northCape:(northCape??streamedCape?.art)?.counts??null,adaptiveTerrain:world.adaptiveState,forestFloor:world.floorState,dispatchStandHeight:dispatchStand?{state:dispatchStand.state,adjusted:vegetation.dispatchStandAdjusted}:null,buildingShadows:world.buildingShadows?.state??null,hedgerows:{...hedgeStream.state,visible:vegetation.hedgeCount},woodlandStream:forestStream.state,miscoucheFill:miscoucheArt?.mesh.visible?miscoucheArt.total:0,miscoucheFillGain:miscoucheArt?.gain??0,woodlandVolume:vegetation.volumeCount,woodlandCull:vegetation.woodlandCull,woodlandBark:barkLoader?vegetation.woodlandBark:null,woodlandCrown:crownStream?{...crownStream.state,rosterEligible:vegetation.crownBaseCount}:null,woodlandGroundedShadows:vegetation.groundedShadowCount,rollingForestShadows:vegetation.rollingShadowState,rollingForestPreflight:rollingPreflight,woodlandHeights:forestHeights?.ids??[],mappedLaneCanopy:tryMappedLaneCanopy?vegetation.openRoadLaneState:null,summersideOpenGround:frontageArmed?vegetation.openRoadLaneState:null,aerialPerspective:daylight?.armed&&daylight.gain.value>0,orthophotoSeams:ortho?.diagnostics(),marsh:marsh?.diagnostics(),marshFoliage:foliage?.diagnostics(),rudderAngle:aircraft.rudderAngle(),altitudeAngles:aircraft.altitudeAngles(),controlAngles:aircraft.controlAngles(),inlandSurveys:terrain.inlandGrids.map(g=>g.spec.id),coastalSurveys:terrain.coastalSurveys,coastalRefinements:terrain.coastalRefinements,coastalBenches:world.coastalBenches,shelteredWater:world.shelteredWater,bowleyPond:world.bowleyPond,cavendishWaterCore:world.hasFreshwaterSource(DUNELANDS.id)?DUNELANDS.id:null,standardCavendishWater:standardDunelands,standardCavendishReady:cavendishSeat?.ready??false,standardCavendishUnavailable:cavendishSeat?.unavailable??false,

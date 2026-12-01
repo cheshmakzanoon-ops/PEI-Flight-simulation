@@ -1,0 +1,57 @@
+{
+  "title": "Summerside Spinnakers street grade: normal, missing, and genuine repeat",
+  "visualComparison": {
+    "originalWorld": "7b30f26ce4563b2bb4d4a3c68ac1b6434d706fff",
+    "sameFrameNativeReceipt": "4fa47385109a764b4f7848878a6cab1d23f9ba4a834e959c931edf6ef946e0b8",
+    "independentVisualReceipt": "be10037547375cfec2edefb6fa3dd1a6ed739a123fbbb7d5a9bca73638222709",
+    "strongHudFreePavementPixels": [
+      285,
+      489
+    ],
+    "outsideClosedProjectedPavementChanges": [
+      0,
+      0
+    ],
+    "exactOriginalRestored": true,
+    "alphaUnchanged": true,
+    "view": "Ordinary Spinnakers waterfront; Standard Chase, 1200 × 760 at 1×"
+  },
+  "cleanFirstFlights": {
+    "normal": "b7121568928bec4c4afa19294572f5ed1c08149c6f6e9b41348f6993c88cb7b3",
+    "missing": "4969f37fad40059792e78c0db106a7ff7ee837c146425fcce781f0d2d46916d5"
+  },
+  "cleanRepeat": {
+    "witness": "190035447352babdadd52914a03aca9bc214950719011cb92752f7086aa3d39a",
+    "frameMetadata": "fab28f7a9cba5f2cec9c9a70286c62e410d2e186a4ca5e2d4d88e1e7f751b3bd",
+    "rasterSHA256": [
+      "63f8a4237560df9605925f47f741c2baab4a27f3575cc3b8223c55b96de5829d",
+      "fe992e1ca8fc8259229e199e7e04c26ffb7c3bfdfd4146699ff6a299ec77179c",
+      "ff7fcadfc2b894f21938710488f781760fa7580ffc7192b3bc2e366532929dff",
+      "839dd19780d432594681bbdeddb4af105c70bf1989095cccaf3ffe30b538d402"
+    ],
+    "relevantHTTPResponses": [
+      404,
+      200
+    ],
+    "trustedExistingControls": [
+      "Begin flight",
+      "Pause",
+      "Choose departure",
+      "Begin flight"
+    ],
+    "actualNativeEmissionCounts": [
+      12990,
+      12990,
+      14163,
+      14163
+    ],
+    "roadMaterialAndMappedCrossingsUnchanged": true,
+    "groundSidewalkRoadOrderEachCut": [
+      201,
+      225,
+      238
+    ],
+    "poseRule": "Same two natural positions on both flights; not a same-frame optical comparison."
+  },
+  "scope": "One modeled street section only. No road-profile survey, real traffic marking claim, collision change, or performance benchmark."
+}

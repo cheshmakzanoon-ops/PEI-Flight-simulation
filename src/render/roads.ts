@@ -111,6 +111,20 @@ export class Roads {
     M.every((v,i)=>o.matrixWorld.elements[i]===v);
    if(current())return {mesh:o,geometry:g,material:m,sourceRoad:sha,current};
   }
+  /** Lease the sole Summerside road bearing the original mapped crossings. */
+  ordinarySpinnakersStreet():import('./summerside-street-grade/session.ts').RoadOwner|undefined{
+   const id='-10,2',tile=this.tiles.get(id),owner=this.visible.get(id),m=this.crossingMats.get(id);
+   if(!tile||!owner||!m||!this.crossingsEnabled||this.seat||this.nearPatches||this.bridgePreviewActive||
+      this.sourceGeometrySha256!=='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1')return;
+   const geometry=owner.geometry,M=[1,0,0,0,0,1,0,0,0,0,1,0,-47500,0,12500,1];
+   const current=()=>this.tiles.get(id)===tile&&this.visible.get(id)===owner&&this.crossingMats.get(id)===m&&
+    owner.geometry===geometry&&owner.material===m&&owner.visible&&m.visible&&this.root.visible&&owner.parent===this.root&&
+    m.customProgramCacheKey()==='pei-road-surface-v3-pavement|mapped-aggregate-b1|mapped-crossings-v1'&&
+    owner.position.x===-47500&&owner.position.y===0&&owner.position.z===12500&&owner.quaternion.x===0&&
+    owner.quaternion.y===0&&owner.quaternion.z===0&&owner.quaternion.w===1&&owner.scale.x===1&&owner.scale.y===1&&owner.scale.z===1&&
+    M.every((a,i)=>owner.matrixWorld.elements[i]===a);
+   if(current())return {mesh:owner as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,geometry,current};
+  }
   /** Borrow the ordinary receiver without requesting another road pack. */
   ordinaryOlearyDryPavement(){
    const id='-16,-5',tile=this.tiles.get(id),owner=this.visible.get(id);

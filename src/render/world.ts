@@ -2268,6 +2268,16 @@ export class World {
   }
   return out;
  }
+ /** Use the current regular town terrain only; no grade or coastal substitutes. */
+ spinnakersStreetGround(){
+  const id='8-13',t=this.byId.get(id),m=t?.fine;
+  if(!t||!m||!t.seams?.startsWith('112:')||!m.visible||m.parent!==this.scene||t.coarse.visible||
+   m.material!==t.local||m.userData.coastalRefinement||!this.nativeRegularGroundStill(id,m.geometry)||
+   m.position.x!==t.x0+t.w/2||m.position.y!==0||m.position.z!==t.z0+t.d/2||
+   m.geometry.index?.count!==75264||m.geometry.groups.length||m.geometry.drawRange.start!==0||
+   m.geometry.drawRange.count!==Infinity)return;
+  return {geometry:m.geometry,seam:t.seams};
+ }
  /** Own exactly the already visible Standard fine grade at Knight Point. */
  knightGroundReady(){
   const p=this.byId.get('28-14'),g=p?.fine;
