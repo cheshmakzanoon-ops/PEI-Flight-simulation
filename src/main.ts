@@ -1955,8 +1955,9 @@ async function run(){
    if(!bytes||!present())return;
    const p=await prepareOptionalWestFacades({renderer,scene,camera,source,signal:controller.signal,present,inside,data:bytes});
    if(!p)return;
-   if(!present()||!p.arm()){p.retire();return;}
+   if(!present()||!p.ready()){p.retire();return;}
    westSeat=p;
+   p.warmCover();
   })().catch(()=>{/* Setup cannot interfere with original Side4. */});
  };
  const warmSide4=(compatible:boolean)=>{

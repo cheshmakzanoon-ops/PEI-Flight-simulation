@@ -4,7 +4,8 @@ type Owner=Mesh<BufferGeometry,Material>;
 type Replacement=Readonly<{source:BufferGeometry;art:BufferGeometry;material:Material;carrier:Owner;current:()=>boolean}>;
 type Dispatch=Readonly<{
  renderer:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;owner:Owner;
- sourceMaterial:Material;branch:()=>Replacement|undefined;permit:()=>boolean
+ sourceMaterial:Material;branch:()=>Replacement|undefined;permit:()=>boolean;
+ chooseMaterial?:()=>Material|undefined
 }>;
 /** Must be called INSIDE Side4's painter. Never uses the owner before Side4's
  * renderer gate or adds/removes the separate original wall. Preparation and
@@ -40,9 +41,10 @@ export function makePostSide4Draw(o:Dispatch){
       list.transmissive.some(i=>i.object===owner||i.object===carrier)){
     invalid=true;return Reflect.apply(base,this,args);
    }
+   const selected=o.chooseMaterial?check(o.chooseMaterial)??b!.material:b!.material;
    const draws=r.info.render.calls;
    attempted=true;
-   const out=Reflect.apply(base,this,[args[0],args[1],b!.art,b!.material,args[4],args[5]]);
+   const out=Reflect.apply(base,this,[args[0],args[1],b!.art,selected,args[4],args[5]]);
    actual=r.info.render.calls===draws+1;invalid||=!actual;
    return out;
   }

@@ -3,6 +3,9 @@ import {
  type PerspectiveCamera,type Scene,type WebGLRenderer
 } from 'three';
 import {appendIndexedSouris} from './indexed-tail.ts';
+import {makeSealOnlyOption} from './seal-only-option.ts';
+import {composeNeutralSourisCover} from './sourced-cover-composer.ts';
+import {readSourisCoverOption} from './sourced-cover-option.ts';
 import {composeWestSiding} from './souris-west-siding.ts';
 type Owner=Mesh<BufferGeometry,ShaderMaterial>;
 type Program={program:WebGLProgram;isReady:()=>boolean};
@@ -78,46 +81,98 @@ export async function prepareSashVariant(o:Input){
  const resultMesh=await appendIndexedSouris(geometry,tail,pin,signal);
  if(!resultMesh)return;
  const z=resultMesh.geometry,E=z.index;
- let m:ShaderMaterial|undefined,skip:MeshBasicMaterial|undefined,kept=false;
+ let skip:MeshBasicMaterial|undefined,keepGeometry=false;
+ const validBank=()=>resultMesh.sourceCurrent(true)&&resultMesh.candidateCurrent(true);
+ type ShaderPair=Readonly<{vertex:string;fragment:string}>;
+ const buildMaterial=async (pair:ShaderPair,keyPart:string,fence:()=>boolean)=>{
+  if(!fence())return;
+  const m=new ShaderMaterial().copy(Object.create(stock,{uniforms:{value:{}}}) as ShaderMaterial);
+  let kept=false;
+  try{
+   m.uniforms=uniforms;m.vertexShader=pair.vertex;m.fragmentShader=pair.fragment;
+   m.name=stock.name; // the stock shader preamble and uniforms remain shared
+   const key=stock.customProgramCacheKey();
+   m.customProgramCacheKey=()=>key+'|pei-souris-west-original-shell-recesses-v1'+keyPart;
+   const warm=new Mesh(z,m);warm.layers.mask=mesh.layers.mask;
+   const compiled=r.compile(warm,camera,scene),p=get(m);
+   if(compiled.size!==1||!compiled.has(m)||!p||!gl.isProgram(p.program))return;
+   const end=performance.now()+7000;
+   while(!p.isReady()){
+    if(!fence()||get(m)!==p||performance.now()>=end)return;
+    await new Promise(resolve=>setTimeout(resolve,20));
+   }
+   if(!fence()||!validBank()||get(m)!==p||!gl.getProgramParameter(p.program,gl.LINK_STATUS)||
+      gl.getAttribLocation(p.program,'swSiding')<0)return;
+   const versionArt=m.version,compiledKey=m.customProgramCacheKey;
+   const alive=()=>stockSurface(m)&&m.version===versionArt&&m.customProgramCacheKey===compiledKey&&
+    m.onBeforeCompile===stock.onBeforeCompile&&m.onBeforeRender===stock.onBeforeRender&&
+    m.uniforms===uniforms&&m.vertexShader===pair.vertex&&m.fragmentShader===pair.fragment&&
+    get(m)===p&&p.isReady()&&gl.isProgram(p.program);
+   kept=true;
+   return {material:m,alive};
+  }finally{if(!kept)m.dispose();}
+ };
+ let incumbent:Awaited<ReturnType<typeof buildMaterial>>;
  try{
-  if(!E||await arrayHash(E.array)!==o.resultIndex||!preparing()||!resultMesh.sourceCurrent(true)||!resultMesh.candidateCurrent(true))return;
-  // Default ShaderMaterial.copy clones Texture uniforms and increments shared
-  // Texture source versions. Clone state with zero uniforms, then share live refs.
-  m=new ShaderMaterial().copy(Object.create(stock,{uniforms:{value:{}}}) as ShaderMaterial);
-  m.uniforms=uniforms;m.vertexShader=shader.vertex;m.fragmentShader=shader.fragment;
-  m.name=stock.name; // preserve the inherited native shader preamble name
-  const key=stock.customProgramCacheKey();
-  m.customProgramCacheKey=()=>key+'|pei-souris-west-original-shell-recesses-v1';
-  const warm=new Mesh(z,m);warm.layers.mask=mesh.layers.mask;
-  const compiled=r.compile(warm,camera,scene),p=get(m);
-  if(compiled.size!==1||!compiled.has(m)||!p||!gl.isProgram(p.program))return;
-  const end=performance.now()+7000;
-  while(!p.isReady()){
-   if(!preparing()||get(m)!==p||performance.now()>=end)return;
-   await new Promise(resolve=>setTimeout(resolve,20));
-  }
-  if(!preparing()||!resultMesh.sourceCurrent(true)||!resultMesh.candidateCurrent(true)||get(m)!==p||
-    !gl.getProgramParameter(p.program,gl.LINK_STATUS)||gl.getAttribLocation(p.program,'swSiding')<0)return;
+  if(!E||await arrayHash(E.array)!==o.resultIndex||!preparing()||!validBank())return;
+  incumbent=await buildMaterial(shader,'',preparing);
+  if(!incumbent)return;
+  const base=incumbent;
   skip=new MeshBasicMaterial({visible:false});
-  // No carrier is visible or attached during this phase. The owner can install
-  // it once, outside a renderer invocation, then the painter only uploads its geometry.
   const upload=new Mesh<BufferGeometry,ShaderMaterial|MeshBasicMaterial>(z,skip);
   upload.visible=false;upload.frustumCulled=false;upload.layers.mask=mesh.layers.mask;
-  const material=m;
-  const versionArt=m.version,compiledKey=m.customProgramCacheKey;
-  const artStill=()=>stockSurface(material)&&material.version===versionArt&&material.customProgramCacheKey===compiledKey&&
-   material.onBeforeCompile===stock.onBeforeCompile&&material.onBeforeRender===stock.onBeforeRender&&
-   material.uniforms===uniforms&&material.vertexShader===shader.vertex&&material.fragmentShader===shader.fragment&&
-   get(material)===p&&p.isReady()&&gl.isProgram(p.program);
   let active=true;
-  kept=true;
+  const aliveBank=()=>active&&sameState()&&mesh.geometry===geometry&&resultMesh.sourceCurrent()&&resultMesh.candidateCurrent();
+  const branch=(a:typeof base)=>({source:geometry,art:z,material:a.material,carrier:upload,current:()=>aliveBank()&&a.alive()});
+  const baseBranch=branch(base);
+  type OptionBranch=Readonly<{eligible:()=>boolean;release:()=>void;candidate:ReturnType<typeof branch>}>;
+  const options=makeSealOnlyOption<OptionBranch>(), optionAbort=new AbortController();
+  const optionSignal=AbortSignal.any([signal,optionAbort.signal]);
+  const optionFence=()=>active&&options.mayPrepare()&&!optionSignal.aborted&&preparing()&&base.alive();
+  const armed=()=>active&&preparing()&&base.alive()&&validBank();
+  let begunOption=false;
+  keepGeometry=true;
   return {
-   source:geometry,art:z,material,carrier:upload,
-   armed:()=>active&&preparing()&&artStill()&&resultMesh.sourceCurrent(true)&&resultMesh.candidateCurrent(true), // one-time byte fence
-   current:()=>active&&sameState()&&mesh.geometry===geometry&&resultMesh.sourceCurrent()&&resultMesh.candidateCurrent()&&artStill(),
-   dispose(){if(!active)return;active=false;upload.removeFromParent();material.dispose();skip?.dispose();z.dispose();}
+   carrier:upload,armed,
+   warmOption(){
+    if(begunOption||!optionFence())return;
+    begunOption=true;
+    void (async()=>{
+     // The owner already has a ready incumbent before this independent request.
+     const option=await readSourisCoverOption(optionSignal);
+     if(!option||!optionFence())return;
+     const pair=composeNeutralSourisCover(shader.vertex,shader.fragment,option.plane,'shader-owned');
+     if(!pair)return;
+     const sh=await Promise.all([textHash(pair.vertex),textHash(pair.fragment)]);
+     if(!optionFence()||sh.some((hash,i)=>hash!==option.shaders[i]))return;
+     const art=await buildMaterial(pair,'|source-cover-182-v1',optionFence);
+     if(!art)return;
+     const alternate=branch(art);
+     // A compiled optional material shares the existing buffer and carrier.
+     options.offer({candidate:alternate,eligible:()=>active&&preparing()&&art.alive(),
+       release:()=>art.material.dispose()});
+    })().catch(()=>{ /* A failed enhancement leaves the original windows ready. */ });
+   },
+   seal(){
+    if(!armed()||!options.seal())return false;
+    optionAbort.abort(); // bounded; leave the elected linked material owned.
+    return true;
+   },
+   baseline:()=>options.status()!=='open'&&baseBranch.current()?baseBranch:undefined,
+   electedMaterial(){
+    // Selected only at the exact Q draw. A dead cover cannot change the
+    // common baseline geometry, material ownership, sort row, or painter.
+    return options.current(art=>art.candidate.current())?.candidate.material;
+   },
+   dispose(){
+    if(!active)return;
+    active=false;optionAbort.abort();
+    upload.removeFromParent();
+    try{options.close();}
+    finally{try{base.material.dispose();}finally{skip?.dispose();z.dispose();}}
+   }
   };
  }finally{
-  if(!kept){skip?.dispose();m?.dispose();z.dispose();}
+  if(!keepGeometry){skip?.dispose();incumbent?.material.dispose();z.dispose();}
  }
 }

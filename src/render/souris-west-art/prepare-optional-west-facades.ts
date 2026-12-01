@@ -29,7 +29,7 @@ export async function prepareOptionalWestFacades(d:Dependencies){
   if(!outer()||!v.armed())return;
   const rendererFork=makePostSide4Draw({
    renderer,scene,camera,owner:source.owner,sourceMaterial:source.owner.material,
-   permit:d.inside,branch:()=>v.current()?v:undefined
+   permit:d.inside,branch:v.baseline,chooseMaterial:v.electedMaterial
   });
   // Invisible holder uploads BufferAttributes when projected. Its Invisible
   // material leaves it out of every renderer material/sort list.
@@ -37,7 +37,9 @@ export async function prepareOptionalWestFacades(d:Dependencies){
   let closed=false,painting=false;
   kept=true;
   return {
-   arm:()=>!closed&&v.carrier.parent===scene&&v.armed(),
+   ready:()=>!closed&&v.carrier.parent===scene&&v.armed(),
+   warmCover:()=>{if(!closed&&v.carrier.parent===scene)v.warmOption();},
+   arm:()=>!closed&&v.carrier.parent===scene&&v.seal(),
    paint(body:()=>void){
     if(closed){body();return 'stock' as const;}
     if(painting)throw new Error('reentrant owned Souris West paint');
