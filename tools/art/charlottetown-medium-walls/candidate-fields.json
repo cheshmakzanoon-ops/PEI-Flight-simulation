@@ -1,0 +1,90 @@
+{
+  "hash": "584e06ef50cb254d0f08e3cda5b364d363ab082bbffb6c8bbd7df7d97f85bda8",
+  "size": 313560,
+  "compressed": "888c118f35cab26ba572c90a0f202791c418a474bf34e5bca5f70bd0207a6939",
+  "compressedBytes": 29398,
+  "banks": {
+    "position": {
+      "offset": 0,
+      "size": 57888,
+      "itemSize": 3,
+      "sha": "9bc5a87e3b9b876fb06a9ec1048ddef63f367db138c2b427c21dcec21cd45d7a",
+      "constructor": "Float32Array"
+    },
+    "normal": {
+      "offset": 57888,
+      "size": 57888,
+      "itemSize": 3,
+      "sha": "3519ea18cd82e0e685b8b91267a3991fcc875fa2a4703010cf4fea8b92a956f4",
+      "constructor": "Float32Array"
+    },
+    "color": {
+      "offset": 115776,
+      "size": 57888,
+      "itemSize": 3,
+      "sha": "a38bde39b798105aeb1312d92bdf6568b86c9723ea9a43d88e26046cb9f2891c",
+      "constructor": "Float32Array"
+    },
+    "uv": {
+      "offset": 173664,
+      "size": 38592,
+      "itemSize": 2,
+      "sha": "04d9cc93168ac7bad151d09db27be1af1c584b6605c56df60e04fd3ddb47dbcb",
+      "constructor": "Float32Array"
+    },
+    "topFlag": {
+      "offset": 212256,
+      "size": 19296,
+      "itemSize": 1,
+      "sha": "e43186e5ee2675e22e91f9b7db332155b0a8f6ca74ffc5ba4eaca36a3b2046d7",
+      "constructor": "Float32Array"
+    },
+    "homeFinish": {
+      "offset": 231552,
+      "size": 77184,
+      "itemSize": 4,
+      "sha": "1d46baf71e9d2783dee1987309f52c4b52b8dfe6f721d55680725c5d56472c0b",
+      "constructor": "Float32Array"
+    },
+    "facadeStyle": {
+      "offset": 308736,
+      "size": 4824,
+      "itemSize": 1,
+      "sha": "2efc841a29307b93931355d3ad24aef40cc5a7ddac70b0258a6a55d94b24adab",
+      "constructor": "Uint8Array"
+    }
+  },
+  "scope": "Detached Charlottetown /57 native owner seed; procedural material plan only",
+  "authoredDensity": "mid-distance; same recess boundaries and depths, simpler connected single frame/back",
+  "subject": 57,
+  "tile": "q12000111",
+  "groups": {
+    "oldWall": [
+      69726,
+      69798
+    ],
+    "roof": [
+      69798,
+      69828
+    ],
+    "baseCount": 79632,
+    "authoredCount": 4824,
+    "combinedSubmitted": 84384,
+    "Uint32Tail": {
+      "0": 84453,
+      "1": 84454,
+      "2": 84455
+    },
+    "indexSHA": "3aac5b880df7666f347737ab526b81fe1254ef3aa9331e553b2b4f9faccb8a2c",
+    "type": "Uint32Array"
+  },
+  "xyz": [
+    5702.616284539301,
+    0,
+    29749.429459092007
+  ],
+  "aperture": 91,
+  "recessedCornices": 8,
+  "artist": "2a8ec57374a078f44e811888a098faa0ec7d76e189642ba23dfd9b96ca3d84a7",
+  "whileRotatingCamera": false
+}
