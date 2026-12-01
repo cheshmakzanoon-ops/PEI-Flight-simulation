@@ -1,0 +1,64 @@
+import {Mesh,Object3D,type BufferGeometry,type Material,type PerspectiveCamera,type Scene,type WebGLRenderer} from 'three';
+type Direct=WebGLRenderer['renderBufferDirect'];
+type Owner=Mesh<BufferGeometry,Material>;
+type Replacement=Readonly<{source:BufferGeometry;art:BufferGeometry;material:Material;carrier:Owner;current:()=>boolean}>;
+type Dispatch=Readonly<{
+ renderer:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;owner:Owner;
+ sourceMaterial:Material;branch:()=>Replacement|undefined;permit:()=>boolean
+}>;
+/** Must be called INSIDE Side4's painter. Never uses the owner before Side4's
+ * renderer gate or adds/removes the separate original wall. Preparation and
+ * the byte-deep source fence happen once when a replacement is armed. */
+export function makePostSide4Draw(o:Dispatch){
+ const {renderer:r,scene,camera,owner,sourceMaterial:stockMaterial}=o;
+ const base=r.renderBufferDirect;
+ const check=<T>(f:()=>T):T|undefined=>{try{return f();}catch{return;}};
+ let busy=false,retired=false;
+ const topology=(b:Replacement)=>owner.parent===scene&&owner.visible&&owner.geometry===b.source&&owner.material===stockMaterial&&
+  owner.onBeforeRender===Object3D.prototype.onBeforeRender&&owner.onAfterRender===Object3D.prototype.onAfterRender&&
+  b.art!==b.source&&b.material!==stockMaterial&&b.carrier!==owner&&b.carrier.parent===scene&&b.carrier.geometry===b.art&&
+  !b.carrier.material.visible&&!b.carrier.frustumCulled&&b.carrier.layers.mask===owner.layers.mask;
+ function paint(body:()=>void){
+  const fallback=()=>{body();return 'stock' as const;};
+  const attr=Object.getOwnPropertyDescriptor(r,'renderBufferDirect');
+  if(busy)throw new Error('reentrant Souris post-Side4 paint');
+  if(retired||!check(o.permit)||!attr?.configurable||!Object.hasOwn(attr,'value')||attr.value!==base)return fallback();
+  const b=check(o.branch);
+  if(!b||!check(b.current)||!topology(b)||b.carrier.visible)return fallback();
+  const frame=r.info.render.frame,carrier=b.carrier;
+  let called=false,invalid=false,actual=false,restored=false,attempted=false;
+  function partial(this:WebGLRenderer,...args:Parameters<Direct>){
+   if(args[4]!==owner)return Reflect.apply(base,this,args);
+   const valid=!called&&!retired&&this===r&&r.renderBufferDirect===partial&&r.info.render.frame===frame+1&&
+    args[0]===camera&&args[1]===scene&&args[2]===b!.source&&args[3]===stockMaterial&&args[5]===null&&
+    topology(b!)&&check(o.permit)&&check(o.branch)===b&&check(b!.current);
+   called=true;
+   if(!valid){invalid=true;return Reflect.apply(base,this,args);}
+   const list=r.renderLists.get(scene,0),matches=list.opaque.filter(i=>i.object===owner);
+   if(matches.length!==1||matches[0].geometry!==b!.source||matches[0].material!==stockMaterial||matches[0].group!==null||
+      list.opaque.some(i=>i.object===carrier)||list.transparent.some(i=>i.object===owner||i.object===carrier)||
+      list.transmissive.some(i=>i.object===owner||i.object===carrier)){
+    invalid=true;return Reflect.apply(base,this,args);
+   }
+   const draws=r.info.render.calls;
+   attempted=true;
+   const out=Reflect.apply(base,this,[args[0],args[1],b!.art,b!.material,args[4],args[5]]);
+   actual=r.info.render.calls===draws+1;invalid||=!actual;
+   return out;
+  }
+  busy=true;
+  try{
+   try{Object.defineProperty(r,'renderBufferDirect',{...attr,value:partial});}catch{return fallback();}
+   carrier.visible=true;
+   try{body();}
+   finally{
+    carrier.visible=false;
+    // Do not overwrite a distinct subsequently installed renderer callback.
+    if(r.renderBufferDirect===partial){Object.defineProperty(r,'renderBufferDirect',attr);restored=true;}
+   }
+   if(!restored||invalid||r.info.render.frame!==frame+1||!topology(b)||!check(b.current))return attempted?'lost-after-draw' as const:'stock' as const;
+   return actual?'authored' as const:'not-visible' as const;
+  }finally{busy=false;}
+ }
+ return {paint,retire(){retired=true;}};
+}

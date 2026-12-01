@@ -730,7 +730,15 @@ async function run(){
  let side4=side4SupportedSearch?new Side4Session<typeof f>():undefined;
  let side4Offer:CurrentSide4Offer|undefined,side4Art:PreparedSide4|undefined;
  let side4PaintPermit:Side4Session<typeof f>|undefined;
- const retireSide4=()=>{side4?.retire();side4Offer=undefined;side4Art=undefined;};
+ type WestSource=typeof import('./render/souris-west-art/prepare-optional-west-facades.ts');
+ type WestSeat=NonNullable<Awaited<ReturnType<WestSource['prepareOptionalWestFacades']>>>;
+ let westSeat:WestSeat|undefined,westSignal:AbortController|undefined,westFlight:typeof f|undefined;
+ const suspendWest=()=>{
+  const a=westSignal,p=westSeat;westFlight=undefined;westSignal=undefined;westSeat=undefined;
+  try{a?.abort();p?.retire();}catch{/* The old Side4 lease remains independent. */}
+ };
+ const westCanArm=()=>{try{return westSeat?.arm()===true;}catch{return false;}};
+ const retireSide4=()=>{suspendWest();side4?.retire();side4Offer=undefined;side4Art=undefined;};
  const freshSide4=()=>{
   if(!side4SupportedSearch)return;
   retireSide4();side4=new Side4Session<typeof f>();
@@ -1200,6 +1208,8 @@ async function run(){
   const quayFromDispatch=i===activeSite&&quayDispatch();
   const standFromDispatch=ui.mode==='dispatch'&&i===activeSite&&i===ui.selected&&!!standRoute(i);
   const side4Departure=side4?.phase==='ready'&&ui.isLocalSceneryReady(side4Label)?side4DispatchState():undefined;
+  const clearedWest=!!side4Departure&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&westCanArm();
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   const exteriorAtBegin=olearyExterior?.begin(trustedBegin&&!requestedBuildingPreview,
    !!olDryGate&&i===ui.selected&&i===activeSite&&ui.mode==='dispatch'&&canCheckOlearyExterior()&&
@@ -1213,7 +1223,10 @@ async function run(){
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
   if(side4Departure&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE){
    if(!side4?.begin(side4Departure,trustedBegin&&!requestedBuildingPreview,f))retireSide4();
-   else side4Art?.sealRoof();
+   else{
+    side4Art?.sealRoof();
+    if(clearedWest)westFlight=f;else suspendWest();
+   }
   }else retireSide4();
   princeDispatchClearance=princeReadyAtClick?f:undefined;
   princeMeasuredFlight=undefined;princeHeldFlight=undefined;
@@ -1916,6 +1929,28 @@ async function run(){
   selected:ui.selected===activeSite,view:view===0?'Chase' as const:'other' as const,
   exactSource:offer?.still()===true&&side4Peer()
  });
+ const warmSourisWest=(run:typeof side4,art:PreparedSide4,offer:CurrentSide4Offer)=>{
+  // This optional enhancement is qualified on the exact bookmark and
+  // original hydrated Side4 type. Existing Dispatch never waits for it.
+  if(westSignal||!run||location.search!=='?departure=souris-waterfront-pass'||innerWidth!==1080||innerHeight!==700)return;
+  const source=art.borrowNarrowRemainder();if(!source)return;
+  const controller=new AbortController();westSignal=controller;
+  const present=()=>!controller.signal.aborted&&side4===run&&run.phase==='ready'&&side4Art===art&&side4Offer===offer&&
+   ui.mode==='dispatch'&&ui.selected===activeSite&&SITES[activeSite]?.id===SOURIS_SIDE4_ROUTE&&side4Peer()&&side4Raster();
+  const inside=()=>!controller.signal.aborted&&side4===run&&side4PaintPermit===run&&run.phase==='active'&&
+   side4Art===art&&ui.mode==='flight'&&f===westFlight&&source.owner.geometry===source.geometry&&
+   view===0&&innerWidth===1080&&innerHeight===700;
+  void (async()=>{
+   const {prepareOptionalWestFacades}=await import('./render/souris-west-art/prepare-optional-west-facades.ts');
+   if(!present())return;
+   const bytes=await (await import('./render/souris-west-art/local-data.ts')).readWestCore(controller.signal);
+   if(!bytes||!present())return;
+   const p=await prepareOptionalWestFacades({renderer,scene,camera,source,signal:controller.signal,present,inside,data:bytes});
+   if(!p)return;
+   if(!present()||!p.arm()){p.retire();return;}
+   westSeat=p;
+  })().catch(()=>{/* Setup cannot interfere with original Side4. */});
+ };
  const warmSide4=(compatible:boolean)=>{
   const run=side4;
   if(!run||run.phase!=='cold'||SITES[activeSite]?.id!==SOURIS_SIDE4_ROUTE||ui.mode!=='dispatch'||
@@ -1935,7 +1970,9 @@ async function run(){
     ()=>side4PaintPermit===run&&run.phase==='active',innerWidth===1280&&innerHeight===720);
    if(!art)return;
    if(!dispatch()){art.retire();return;}
-   if(run.accept(token,side4DispatchState(offer),{present:art.ready,dispose:art.retire}))side4Art=art;
+   if(run.accept(token,side4DispatchState(offer),{present:art.ready,dispose:art.retire})){
+    side4Art=art;warmSourisWest(run,art,offer);
+   }
   })().catch(()=>{}).finally(()=>{if(side4===run&&run.phase==='preparing')retireSide4();});
  };
  const paintWithSide4=()=>{
@@ -1949,7 +1986,11 @@ async function run(){
     // Share the single physical raster check only across this synchronous
     // paint. The leased renderer still verifies the actual mesh and owner.
     side4PaintPermit=run;
-    try{if(!side4Art!.draw(paint))retireSide4();}
+    try{if(!side4Art!.draw(()=>{
+     if(westFlight!==f||!westSeat){paint();return;}
+     const applied=westSeat.paint(paint);
+     if(applied==='stock'||applied==='lost-after-draw')suspendWest();
+    }))retireSide4();}
     finally{side4PaintPermit=undefined;}
     return;
    }

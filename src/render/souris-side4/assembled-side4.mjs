@@ -43,12 +43,17 @@ export async function prepareSide4ForVerifiedOwner(offer,scene,frameAllowed,hash
     roofFork=candidate;
    }).catch(()=>{});
   const release=()=>{if(disposed)return;disposed=true;roofFork?.dispose();remainder.dispose();artist.dispose();};
-  return {sealRoof(){
+  // Hand out identity only during original, unmounted preparation. The
+  // borrower never owns/disposes this geometry or drives the old paint.
+  const ready=()=>!retired&&!drawing&&still()&&remainder.still();
+  const westBorrow=Object.freeze({owner:q,geometry:remainder.geometry,still:ready});
+  return {borrowNarrowRemainder:()=>!wantWideRoof&&!roofSealed&&ready()?westBorrow:undefined,
+   sealRoof(){
     if(roofSealed||retired)return;
     roofSealed=true;roofOn=roofFork?.valid()===true;
     if(!roofOn){roofFork?.dispose();roofFork=undefined;}
    },
-   ready:()=>!retired&&!drawing&&still()&&remainder.still(),
+   ready,
    draw:paint=>{
     if(drawing)throw Error('reentrant assembled wall');
     if(retired){paint();return false;}
