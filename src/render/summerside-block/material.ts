@@ -1,18 +1,21 @@
+import {finishFaces148,finishInner148,seatFaces148,type Face148} from './finish148.ts';
 import {materialLook} from './look.ts';
 export type Panel=Readonly<{id:number;style:0|1|2|3;width:number;origin:readonly number[];axis:readonly number[];
  foot:readonly number[];cap:readonly number[];opening:readonly Readonly<{l:number;b:number;r:number;t:number}>[]}>;
 const f=(x:number)=>x.toFixed(9);
 const vec=(a:readonly number[])=>'vec'+a.length+'('+a.map(f).join(',')+')';
 const each=(a:string,k:string,v:string)=>a.split(k).length===2?a.replace(k,()=>v):undefined;
-export function authorBlock(vertex:string,fragment:string,w:readonly Panel[],rosterMax:number){
+export function authorBlock(vertex:string,fragment:string,w:readonly Panel[],rosterMax:number,more?:readonly Face148[]){
  if(w.length!==12||rosterMax!==69906)return;
  const common='varying vec2 uv2d;varying vec3 tint,wp,normalW;varying float roof,facade;';
  const q=each(vertex,common,common+'\nattribute vec4 sbLook;flat out highp int sbSide;flat out highp int sbBack;out highp vec2 sbXY;out highp vec4 sbData;');
  const pos='gl_Position=projectionMatrix*viewMatrix*p;';
  const match=w.map((s,i)=>'if(gl_VertexID>='+s.id+'&&gl_VertexID<'+(s.id+6)+'){sbSide='+(i+1)+
   ';sbXY=vec2(dot(position.xz-'+vec(s.origin)+','+vec(s.axis)+'),position.y);}').join('\n');
+ const extraMatch=more?seatFaces148(more,w.length)+'\n':'';
+ const extraFinish=more?finishFaces148(more,w.length):'';
  const v=q&&each(q,pos,
-  'sbSide=0;sbBack=gl_VertexID>='+rosterMax+'?1:0;sbXY=vec2(0.);sbData=sbBack==1?sbLook:vec4(0.);\n'+match+'\n'+pos);
+  'sbSide=0;sbBack=gl_VertexID>='+rosterMax+'?1:0;sbXY=vec2(0.);sbData=sbBack==1?sbLook:vec4(0.);\n'+match+'\n'+extraMatch+pos);
  const a=each(fragment,common,common+'\nflat in highp int sbSide;flat in highp int sbBack;in highp vec2 sbXY;in highp vec4 sbData;\n');
  if(!v||!a)return;
  const main='void main(){';
@@ -39,7 +42,7 @@ export function authorBlock(vertex:string,fragment:string,w:readonly Panel[],ros
  `;
  const c=optical&&each(optical,main,helper+main);
  const shape=`
- if(sbSide>0&&dot(normalW,cameraPosition-wp)>0.){
+ if(sbSide>0${more?'&&sbSide<=12':''}&&dot(normalW,cameraPosition-wp)>0.){
   float toe=0.,cap=0.,st=0.,look=0.,rel=0.;
   vec2 edge;vec2 bed=max(vec2(.018),.52*sbScale),bays=vec2(.35,.68);
   vec3 body=tint,mineral=tint;
@@ -90,7 +93,7 @@ export function authorBlock(vertex:string,fragment:string,w:readonly Panel[],ros
    c=mix(c,c*vec3(.47,.52,.56),mouth);
   }
  }
- if(sbBack==1){
+${extraFinish} if(sbBack==1){
   float role=sbData.x,look=sbData.y;
   vec3 A=normalize(cameraPosition-wp);
   float facing=clamp(dot(n,A),0.,1.0),grazing=1.-facing;
@@ -114,7 +117,7 @@ export function authorBlock(vertex:string,fragment:string,w:readonly Panel[],ros
     c+=(.009+.024*clamp(luma,.08,.73))*(.45+.55*grazing)*vec3(.94,.99,1.06);
    }
   }
- }
+${more?finishInner148:''} }
  `;
  const patched=c&&each(c,light,shape+light);
  if(!patched)return;

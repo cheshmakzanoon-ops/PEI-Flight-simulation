@@ -4,6 +4,10 @@ import {forkLiveShaderUniforms} from '../live-shader-uniforms.ts';
 import {authorBlock} from './material.ts';
 import walls from './fields.json' with {type:'json'};
 import {BLOCK} from './authority.ts';
+import {decodeSignedTail,loadSignedTail,sha} from './tail-reader.ts';
+export {sha} from './tail-reader.ts';
+import type {Variant148} from './intake148.ts';
+import type {Tail} from './tail-reader.ts';
 
 export type NativeMesh=Mesh<BufferGeometry,ShaderMaterial>;
 export type Source={wire:ArrayBuffer;mesh:NativeMesh;current:()=>boolean;
@@ -11,50 +15,18 @@ export type Source={wire:ArrayBuffer;mesh:NativeMesh;current:()=>boolean;
 export type Mounted=Readonly<{mesh:NativeMesh;remainder:BufferGeometry;incumbent:NativeMesh;shape:Readonly<{id:string;out:number;outSha:string}>}>;
 type A=Float32Array<ArrayBuffer>|Int16Array<ArrayBuffer>|Uint8Array<ArrayBuffer>|Uint32Array<ArrayBuffer>;
 export const bytes=(a:BufferAttribute)=>new Uint8Array(a.array.buffer,a.array.byteOffset,a.array.byteLength);
-export const sha=async(a:Uint8Array<ArrayBuffer>)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),n=>n.toString(16).padStart(2,'0')).join('');
 export const equal=(v:ArrayLike<unknown>,w:ArrayLike<unknown>)=>v.length===w.length&&Array.from(v).every((x,i)=>x===w[i]);
 export const types={Float32Array,Int16Array,Uint8Array,Uint32Array};
 const names=Object.keys(BLOCK.S).filter(k=>k!=='E') as (Exclude<keyof typeof BLOCK.S,'E'>)[];
-const exact=(a:BufferAttribute,key:keyof typeof BLOCK.A,d:typeof BLOCK.A[keyof typeof BLOCK.A],count:number)=>a instanceof BufferAttribute&&
+const exact=(a:BufferAttribute,key:keyof typeof BLOCK.A,d:Readonly<{type:keyof typeof types;size:number;nBytes:number}>,count:number)=>a instanceof BufferAttribute&&
  !a.normalized&&a.usage===StaticDrawUsage&&a.itemSize===d.size&&a.count===count&&
  a.array instanceof types[d.type]&&a.array.byteLength===d.nBytes&&key in BLOCK.A;
-const bounded=async(stream:ReadableStream<Uint8Array<ArrayBuffer>>,n:number)=>{
- const b=new Uint8Array(n),r=stream.getReader();
- let at=0;
- try{for(;;){const p=await r.read();if(p.done)return at===n?b:undefined;if(at+p.value.length>n){await r.cancel();return;}b.set(p.value,at);at+=p.value.length;}}
- finally{r.releaseLock();}
-};
-type Tail=Partial<Record<keyof typeof BLOCK.A,BufferAttribute>>;
-export async function decodeTail(p:Uint8Array<ArrayBuffer>){
- const plan=BLOCK.tail;
- if(p.length!==plan.wireBytes||await sha(p)!==plan.gzip)return;
- const v=await bounded(new Blob([p]).stream().pipeThrough(new DecompressionStream('gzip')),plan.rawBytes);
- if(!v||await sha(v)!==plan.raw||new TextDecoder().decode(v.subarray(0,8))!=='S4VF0001')return;
- const d=new DataView(v.buffer);
- if(d.getUint32(8,true)!==plan.rows||d.getUint32(12,true)!==Object.keys(plan.parts).length)return;
- const out:Tail={};
- let at=16;
- for(const [name,row] of Object.entries(plan.parts)){
-  if(row.offset!==at)return;
-  const data=v.slice(at,at+row.nBytes);
-  at+=row.nBytes;
-  if(data.length!==row.nBytes||await sha(data)!==row.sha)return;
-  const f=new Float32Array(data.buffer);
-  if(f.length!==row.size*plan.rows||!f.every(Number.isFinite))return;
-  out[name as keyof Tail]=new BufferAttribute(f,row.size,false);
- }
- return at===plan.rawBytes?out:undefined;
-}
-export const readBlockAsset=async(signal:AbortSignal,origin=location.origin,request=fetch)=>{
- const u=new URL('./authored-4shells.sp4pack',import.meta.url);
- if(signal.aborted||u.origin!==origin)return;
- const res=await request(u,{redirect:'error',credentials:'same-origin',signal});
- if(!res.ok||res.redirected||res.url!==u.href||res.headers.has('Content-Encoding')||!res.body)return;
- const v=await bounded(res.body,BLOCK.tail.wireBytes);
- if(v&&!signal.aborted)return decodeTail(v);
-};
-export const candidateIndex=()=>{
- const idx=new Uint32Array(BLOCK.candidateE.count),omit=new Set(SOURCE_264.starts.flatMap(j=>[j,j+1,j+2]));
+export const decodeTail=(p:Uint8Array<ArrayBuffer>)=>decodeSignedTail(p,BLOCK.tail,'S4VF0001');
+export const readBlockAsset=(signal:AbortSignal,origin=location.origin,request=fetch)=>
+ loadSignedTail(new URL('./authored-4shells.sp4pack',import.meta.url),BLOCK.tail,'S4VF0001',signal,origin,request);
+export const candidateIndex=(extraRows=0)=>{
+ if(extraRows!==0&&extraRows!==270)throw Error('unexpected signed extension row count');
+ const idx=new Uint32Array(BLOCK.candidateE.count+extraRows),omit=new Set(SOURCE_264.starts.flatMap(j=>[j,j+1,j+2]));
  let o=0;
  for(let j=0;j<69906;j++){
   if(omit.has(j)||BLOCK.oldProtected.some(([a,b])=>j>=a&&j<b))continue;
@@ -62,7 +34,7 @@ export const candidateIndex=()=>{
   idx[o++]=j;
  }
  if(o!==BLOCK.S.E.rows)throw Error('wrong signed retained index prefix arithmetic');
- for(let k=0;k<BLOCK.tail.rows;k++)idx[o++]=69906+k;
+ for(let k=0;k<BLOCK.tail.rows+extraRows;k++)idx[o++]=69906+k;
  if(o!==idx.length)throw Error('wrong bounded candidate index');
  return idx;
 };
@@ -71,7 +43,12 @@ export const program=(r:WebGLRenderer,m:ShaderMaterial)=>(r.properties.get(m) as
 const validGeom=(g:BufferGeometry)=>g.drawRange.start===0&&g.drawRange.count===Infinity&&
  !g.groups.length&&!g.getIndirect()&&!Object.keys(g.morphAttributes).length;
 type AbortedSetup={renderer:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;source:Source;signal:AbortSignal;allowed:()=>boolean};
-export async function prepareBlock({renderer:r,scene,camera,source:s,signal,allowed}:AbortedSetup,read=readBlockAsset){
+type ReadBase=(signal:AbortSignal)=>Promise<Tail|undefined>;
+type ReadExtension=(signal:AbortSignal)=>Promise<Variant148|undefined>;
+export const prepareBlock=(args:AbortedSetup,read:ReadBase=readBlockAsset)=>prepareBank(args,read);
+export const prepareExtendedBlock=(args:AbortedSetup,read:ReadBase,extension:ReadExtension)=>prepareBank(args,read,extension);
+
+async function prepareBank({renderer:r,scene,camera,source:s,signal,allowed}:AbortedSetup,read:ReadBase,readExtension?:ReadExtension){
  const gl=r.getContext(),direct=r.renderBufferDirect,m=s.mesh,stock=m.material,base=m.geometry,oldRef=Object.entries(base.attributes),oldBounds=base.boundingSphere;
  if(REVISION!=='187'||!(gl instanceof WebGL2RenderingContext)||!(stock instanceof ShaderMaterial)||!validGeom(base)||!oldBounds||
   !oldBounds.center.toArray().every(Number.isFinite)||!(oldBounds.radius>0)||!s.current()||
@@ -103,22 +80,32 @@ export async function prepareBlock({renderer:r,scene,camera,source:s,signal,allo
  const [wire,vs,fs,...hash]=await Promise.all([sha(new Uint8Array(s.wire).slice()),sha(enc.encode(v)),sha(enc.encode(f)),
   ...snap.map(x=>sha(bytes(x.a).slice()))]);
  if(wire!==BLOCK.chunk||vs!==BLOCK.shader[0]||fs!==BLOCK.shader[1]||!snap.every((a,i)=>a.p.sha===hash[i])||!current())return;
- const tail=await read(signal),sh=authorBlock(v,f,walls as Parameters<typeof authorBlock>[2],69906);
- if(!tail||!sh||!current())return;
+ const [tail,extra]=await Promise.all([read(signal),readExtension?.(signal)]);
+ if(!tail||(readExtension&&!extra)||!current())return;
+ const sh=authorBlock(v,f,walls as Parameters<typeof authorBlock>[2],69906,extra?.pin.faces);
+ if(!sh)return;
+ const extraRows=extra?.pin.tail.rows??0;
+ const full=candidateIndex(extraRows),index=new BufferAttribute(full,1,false);
+ if(await sha(bytes(index).slice(0,BLOCK.candidateE.count*4))!==BLOCK.candidateE.sha||
+    (extra&&(full.length!==extra.pin.candidateE.count||await sha(bytes(index).slice())!==extra.pin.candidateE.sha))||!current())return;
  const g=new BufferGeometry();
- const full=candidateIndex(),index=new BufferAttribute(full,1,false);
- if(await sha(bytes(index).slice(0,BLOCK.S.E.rows*4))!==BLOCK.S.E.sha||await sha(bytes(index).slice())!==BLOCK.candidateE.sha||!current())return;
  g.setIndex(index);
- const aRows=69906+BLOCK.tail.rows;
+ const aRows=69906+BLOCK.tail.rows+extraRows;
  for(const q of snap){
   const existing=q.a.array as A,target=new types[q.p.type](aRows*q.p.size) as A;
   target.set(existing);
-  if(tail[q.name])target.set(tail[q.name]!.array as A,existing.length);
+  const bank=tail[q.name],ext=extra?.tail[q.name];
+  if(bank)target.set(bank.array as A,existing.length);
+  if(ext)target.set(ext.array as A,(69906+BLOCK.tail.rows)*q.p.size);
   g.setAttribute(q.name,new BufferAttribute(target,q.p.size,false));
  }
- const role=new Float32Array(aRows*4);if(!tail.sbLook){g.dispose();return;}role.set(tail.sbLook.array as Float32Array,69906*4);
+ const role=new Float32Array(aRows*4);
+ if(!tail.sbLook||(extra&&!extra.tail.sbLook)){g.dispose();return;}
+ role.set(tail.sbLook.array as Float32Array,69906*4);
+ if(extra?.tail.sbLook)role.set(extra.tail.sbLook.array as Float32Array,(69906+BLOCK.tail.rows)*4);
  g.setAttribute('sbLook',new BufferAttribute(role,4,false));
- const att=Object.entries(BLOCK.A);
+ const att=Object.entries(extra?.pin.banks??BLOCK.A);
+ if(att.length!==Object.keys(BLOCK.A).length){g.dispose();return;}
  if(!(await Promise.all(att.map(async([k,d])=>{
   const a=g.getAttribute(k) as BufferAttribute;
   return exact(a,k as keyof typeof BLOCK.A,d,aRows)&&await sha(bytes(a).slice())===d.sha;
@@ -131,8 +118,8 @@ export async function prepareBlock({renderer:r,scene,camera,source:s,signal,allo
  const art=forkLiveShaderUniforms(stock);
  art.uniforms=U;art.vertexShader=sh.v;art.fragmentShader=sh.f;
  const cache=stock.customProgramCacheKey();
- art.customProgramCacheKey=()=>cache+'|summerside-four-block-art-v3';
- art.name='Summerside four-building masonry and joinery';
+ art.customProgramCacheKey=()=>cache+(extra?'|summerside-signed-block-art-v4':'|summerside-four-block-art-v3');
+ art.name=extra?'Summerside waterfront masonry and joinery':'Summerside four-building masonry and joinery';
  art.needsUpdate=true;
  const carrierMaterial=new MeshBasicMaterial({visible:false}),carrier=new Mesh(g,carrierMaterial);
  carrier.visible=false;carrier.frustumCulled=false;carrier.layers.mask=m.layers.mask;
@@ -144,7 +131,7 @@ export async function prepareBlock({renderer:r,scene,camera,source:s,signal,allo
   const work=program(r,art);
   if(all.size!==1||!all.has(art)||!work||!gl.isProgram(work.program))return;
   for(let i=0;!work.isReady();i++){
-   if(i>=300||!current()||program(r,art)!==work)return;
+   if(i>=(extra?54:300)||!current()||program(r,art)!==work)return;
    await new Promise(resolve=>setTimeout(resolve,16));
   }
   if(program(r,art)!==work||!gl.getProgramParameter(work.program,gl.LINK_STATUS)||gl.getAttribLocation(work.program,'sbLook')<0||

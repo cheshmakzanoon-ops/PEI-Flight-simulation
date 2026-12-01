@@ -1,9 +1,16 @@
 import type {PerspectiveCamera,Scene,WebGLRenderer} from 'three';
-import {prepareBlock,type Candidate,type Source} from './lease.ts';
+import {prepareBlock,prepareExtendedBlock,readBlockAsset,type Candidate,type Source} from './lease.ts';
 import {lendBlock,type PaintSlot,type PublishedPeers} from './lender.ts';
+import {reviewedWaterfrontRecesses} from './review.ts';
 type Build=typeof prepareBlock;
+const prepareExtension:Build=(args,read=readBlockAsset)=>prepareExtendedBlock(args,read,async signal=>{
+ if(signal.aborted)return;
+ const {waterfront148}=await import('./authored148.ts');
+ return waterfront148(signal);
+});
 type Time=ReturnType<typeof setTimeout>;
-type Job={source:Source;abort:AbortController;work?:Candidate;timer?:Time;latched:boolean};
+type Job={source:Source;abort:AbortController;work?:Candidate;extensionAbort?:AbortController;
+ extension?:Candidate;timer?:Time;latched:boolean};
 const yes=(f:()=>boolean)=>{try{return f()===true;}catch{return false;}};
 /** Entirely optional, per ordinary Dispatch. It never changes existing /264,
  * road, input, rendering mode, initial stock geometry or UI readiness. */
@@ -16,13 +23,17 @@ export class SummersideBlock<F extends object>{
  private readonly camera:PerspectiveCamera;
  private readonly supported:()=>boolean;
  private readonly make:Build;
- constructor(r:WebGLRenderer,scene:Scene,camera:PerspectiveCamera,supported:()=>boolean,make:Build=prepareBlock){
-  this.r=r;this.scene=scene;this.camera=camera;this.supported=supported;this.make=make;
+ private readonly makeExtension?:Build;
+ constructor(r:WebGLRenderer,scene:Scene,camera:PerspectiveCamera,supported:()=>boolean,make:Build=prepareBlock,
+  makeExtension:Build|undefined=make===prepareBlock&&reviewedWaterfrontRecesses?prepareExtension:undefined){
+  this.r=r;this.scene=scene;this.camera=camera;this.supported=supported;this.make=make;this.makeExtension=makeExtension;
  }
  private close(j:Job){
   if(j.timer!==undefined){clearTimeout(j.timer);j.timer=undefined;}
   j.abort.abort();
+  j.extensionAbort?.abort();
   j.work?.dispose();
+  j.extension?.dispose();
   if(this.job===j){this.job=undefined;this.flight=undefined;}
  }
  reset(retry=true){
@@ -48,20 +59,42 @@ export class SummersideBlock<F extends object>{
   this.job=work;
   work.timer=setTimeout(()=>{if(this.job===work)this.close(work);},12000);
   const allowed=()=>this.job===work&&!work.abort.signal.aborted&&yes(this.supported);
-  void this.make({renderer:this.r,scene:this.scene,camera:this.camera,source:s,signal:work.abort.signal,allowed}).then(candidate=>{
+  const args={renderer:this.r,scene:this.scene,camera:this.camera,source:s,signal:work.abort.signal,allowed};
+  // Share the original request. Its owner and readiness are never handed to
+  // optional art. A deadline or a true Begin can cancel only the extension.
+  let intake:ReturnType<typeof readBlockAsset>|undefined;
+  const readBase=()=>intake??=readBlockAsset(work.abort.signal);
+  void this.make(args,readBase).then(candidate=>{
    if(!candidate||!allowed()||!s.current()||work.latched||this.flight){
     candidate?.dispose();this.close(work);return;
    }
    clearTimeout(work.timer);work.timer=undefined;
    work.work=candidate;
-  }).catch(()=>this.close(work));
+  }).catch(()=>{if(this.job===work&&!work.latched)this.close(work);});
+  if(this.makeExtension){
+   const extension=work.extensionAbort=new AbortController();
+   const valid=()=>allowed()&&!extension.signal.aborted;
+   void this.makeExtension({...args,signal:extension.signal,allowed:valid},readBase).then(candidate=>{
+    if(!candidate)return;
+    if(!valid()||!s.current()||work.latched||this.flight)candidate.dispose();
+    else work.extension=candidate;
+   }).catch(()=>{ /* The original art is independently available. */ });
+  }
  }
  begin(ordinary:boolean,legacyReady:boolean){
-  const job=this.job,candidate=job?.work;
-  if(!ordinary||!legacyReady||!job||!candidate||job.latched||this.flight||!yes(this.supported)||!candidate.readyNow()){
+  const job=this.job,base=job?.work;
+  if(!ordinary||!legacyReady||!job||!base||job.latched||this.flight||!yes(this.supported)||!base.readyNow()){
    this.reset(false);return;
   }
+  const extra=job.extension;
+  const candidate=extra&&yes(extra.readyNow)?extra:base;
   job.latched=true;
+  job.extension=undefined;
+  if(candidate===base){
+   job.extensionAbort?.abort();extra?.dispose();
+  }else{
+   base.dispose();job.work=candidate;
+  }
   return (flight:F)=>{
    if(this.job===job&&job.latched&&!this.flight&&candidate.readyNow()&&yes(this.supported))this.flight=flight;
    else if(this.job===job)this.reset(false);
