@@ -16,6 +16,7 @@ export type Placement=Readonly<{
  raw:ArrayBuffer;tile:{id:string;atlas:string};wire:WirePin;permit:()=>boolean;signal:AbortSignal;
  pin:StreetTilePin;tail:Readonly<Record<string,BufferAttribute>>;
  faces:Parameters<typeof attachResidentialStreetLook>[3];proof:Parameters<typeof exactBackedMouths>[1];
+ validateCombined?:()=>boolean;
 }>;
 const h=async(b:Uint8Array<ArrayBuffer>)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),
  x=>x.toString(16).padStart(2,'0')).join('');
@@ -42,7 +43,7 @@ export async function prepareStreetPlacement(o:Placement){
  if(!preflight())return;
  const [digest,vsha,fsha]=await Promise.all([h(new Uint8Array(raw).slice()),h(enc.encode(vs)),h(enc.encode(fs))]);
  if(digest!==wire.chunk||vsha!==wire.normalSource[0]||fsha!==wire.normalSource[1]||!preflight())return;
- if(!exactBackedMouths(tail,o.proof,o.faces))return;
+ if(!(o.validateCombined?o.validateCombined():exactBackedMouths(tail,o.proof,o.faces)))return;
  const shaders=attachResidentialStreetLook(vs,fs,pin.rows,o.faces);
  const g=shaders&&await prepareStreetTilePrefix(stock,tail,pin,signal);
  if(!shaders||!g)return;
@@ -51,7 +52,7 @@ export async function prepareStreetPlacement(o:Placement){
  const m=forkLiveShaderUniforms(old);
  m.uniforms=u;m.vertexShader=shaders.vertex;m.fragmentShader=shaders.fragment;
  const inherited=old.customProgramCacheKey();
- m.customProgramCacheKey=()=>inherited+'|pei-queens-houses-r1538-v1';
+ m.customProgramCacheKey=()=>inherited+(pin.appearance?.upperStyle===5?'|pei-queens-houses-plus-406-v1':'|pei-queens-houses-r1538-v1');
  m.name='Queens residential street materials';m.needsUpdate=true;
  const skip=new MeshBasicMaterial({visible:false});
  const carrier=new Mesh(g.geometry,skip);

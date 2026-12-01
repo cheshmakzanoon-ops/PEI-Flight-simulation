@@ -1064,7 +1064,7 @@ async function run(){
    const a=northStreetRead?.();
    if(!a||a.target!==o.target||signal.aborted||!permit())return;
    const {northStreetArtwork}=await import('./render/queens-north-street/player.ts');
-   return northStreetArtwork(a,renderer,scene,camera,signal,permit);
+   return northStreetArtwork(a,renderer,scene,camera,signal,permit,()=>ui.mode==='dispatch');
   },()=>ui.mode==='dispatch'):undefined;
 
  const northRoadSeat=northStreetProfile?new ResidentialStreetSeat(

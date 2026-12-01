@@ -8,7 +8,7 @@ export type StreetTilePin=Readonly<{
   appendedRows:number;
   before:Readonly<Record<string,Bank>>;
   tail:Readonly<Record<string,Bank>>;
-  appearance?:Readonly<{sha:string}>;
+  appearance?:Readonly<{sha:string;upperStyle?:5}>;
   affectedFaces:readonly Readonly<{begin:number;end:number}>[];
 }>;
 type Tail=Readonly<Record<string,BufferAttribute>>;
@@ -58,7 +58,7 @@ export async function prepareStreetTilePrefix(base:BufferGeometry,tail:Tail,pin:
   if(pin.appearance){
    const [role,f,mullion,w]=[look.getX(i),look.getY(i),look.getZ(i),look.getW(i)];
    const first=i-i%3;
-   if(![1,2,3].includes(role)||![0,1,2,3].includes(f)||!(mullion===-1||mullion>=.13&&mullion<=.87)||w!==0||
+   if(![1,2,3].includes(role)||!Number.isInteger(f)||f<0||f>(pin.appearance.upperStyle??3)||!(mullion===-1||mullion>=.13&&mullion<=.87)||w!==0||
      look.getX(first)!==role||look.getY(first)!==f||look.getZ(first)!==mullion)return;
   }
  }

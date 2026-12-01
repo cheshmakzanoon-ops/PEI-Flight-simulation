@@ -5,7 +5,7 @@ type Face=Readonly<{
  pitch:number;footFinish:XY;eaveFinish:XY;broadness:number;
  // A set of original artist-designed mouths bounded by corresponding geometry.
  mouth:readonly (readonly [number,number,number,number])[];
- family:0|1|2|3;
+ family:0|1|2|3|4|5;
 }>;
 const scalar=(x:number)=>x.toFixed(9);
 const glArray=(x:readonly number[])=>'vec'+x.length+'('+x.map(scalar).join(',')+')';
@@ -14,9 +14,9 @@ const finite=(q:readonly number[])=>q.every(Number.isFinite);
 const supported=(face:Face,stock:number)=>Number.isSafeInteger(face.first)&&Number.isSafeInteger(face.last)&&
  face.first>=0&&face.last<=stock&&face.last-face.first===6&&face.first%3===0&&
  finite([...face.origin,...face.direction,face.span,...face.foot,...face.cap,...face.body,...face.plinth,face.pitch,...face.footFinish,...face.eaveFinish,face.broadness])&&
- Math.abs(Math.hypot(...face.direction)-1)<1e-5&&face.span>=2&&face.span<=45&&face.body.every(x=>x>=.03&&x<=.8)&&
+ Math.abs(Math.hypot(...face.direction)-1)<1e-5&&face.span>=2&&face.span<=(face.family<=3?45:64)&&face.body.every(x=>x>=.03&&x<=.8)&&
  face.pitch>.09&&face.pitch<.35&&face.footFinish[0]>0&&face.footFinish[1]>face.footFinish[0]&&
- face.eaveFinish[0]>0&&face.eaveFinish[1]>face.eaveFinish[0]&&face.broadness>=0&&face.broadness<=1&&face.cap[0]>face.foot[0]+1&&face.cap[1]>face.foot[1]+1&&face.mouth.length<=12&&
+ face.eaveFinish[0]>0&&face.eaveFinish[1]>face.eaveFinish[0]&&face.broadness>=0&&face.broadness<=1&&face.cap[0]>face.foot[0]+1&&face.cap[1]>face.foot[1]+1&&face.mouth.length<=(face.family<=3?12:24)&&
  face.mouth.every(q=>finite(q)&&q[0]>=.15&&q[2]<=face.span-.15&&q[2]-q[0]>.30&&
  q[1]>=Math.max(...face.foot)+.10&&q[3]<=Math.min(...face.cap)-.10&&q[3]-q[1]>.30);
 
