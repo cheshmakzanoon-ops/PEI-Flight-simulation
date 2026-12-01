@@ -1,3 +1,5 @@
+import {ResidentialStreetSeat} from './render/queens-north-street/street-seat.ts';
+import {NORTH_STREET_ROUTE,type NorthStreetSource} from './render/queens-north-street/source.ts';
 import {sourisViewport} from './render/souris-harbour/viewport.ts';
 import {streetHostBox} from './render/queens-harbour-walls/street-raster-size.ts';
 import {classifyStreetRaster} from './render/queens-harbour-walls/desktop-raster.ts';
@@ -1045,8 +1047,30 @@ async function run(){
  let summerApron31:ApronSeat<THREE.Mesh,typeof f>|undefined;
  let summerBlockLoading=false;
  let summerFacadeRead:(()=>WaterfrontBuildingSource|undefined)|undefined;
+ let northStreetRead:(()=>NorthStreetSource|undefined)|undefined;
+ let northStreetFlight=false,northStreetWasDispatch=false;
+ const northStreetProfile=!location.hash&&[...options.keys()].every(k=>k==='departure')&&!showBuildingShadows;
+ const northStreetSeat=northStreetProfile?new ResidentialStreetSeat(
+  ()=>northStreetRead?.(),
+  ()=>SITES[activeSite].id===NORTH_STREET_ROUTE&&ui.selected===activeSite&&view===0&&
+    (ui.mode==='dispatch'||ui.mode==='flight'&&northStreetFlight&&f.status==='flying')&&
+    !world.buildingShadows&&renderer.getRenderTarget()===null&&renderer.sortObjects&&!renderer.getScissorTest()&&
+    !scene.overrideMaterial&&!renderer.xr.enabled&&!renderer.shadowMap.enabled&&!renderer.localClippingEnabled&&
+    renderer.autoClear&&renderer.autoClearColor&&renderer.autoClearDepth&&!camera.parent&&!camera.view&&camera.zoom===1&&
+    renderer.outputColorSpace===THREE.SRGBColorSpace&&renderer.toneMapping===THREE.ACESFilmicToneMapping&&renderer.toneMappingExposure===1&&
+    renderer.capabilities.logarithmicDepthBuffer&&gl instanceof WebGL2RenderingContext&&!gl.isContextLost(),
+  async(o,signal,permit)=>{
+   const a=northStreetRead?.();
+   if(!a||a.target!==o.target||signal.aborted||!permit())return;
+   const {northStreetArtwork}=await import('./render/queens-north-street/player.ts');
+   return northStreetArtwork(a,renderer,scene,camera,signal,permit);
+  },()=>ui.mode==='dispatch'):undefined;
+
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
+  northStreetFlight=!!northStreetSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&SITES[i]?.id===NORTH_STREET_ROUTE&&northStreetSeat.readyForBegin();
+
   const matchingSouris=trustedBegin&&!requestedBuildingPreview&&i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_JOIN_ROUTE;
   const startedPavement=junctionPave?.begin(matchingSouris,junctionDispatchPermit,sourisJoin?.joinedSource());
   const startedSouris=sourisJoin?.snapshot(matchingSouris,()=>sourisCornerPermit('dispatch'));
@@ -1542,6 +1566,7 @@ async function run(){
  const buildingReady=Buildings.create(scene,terrain,sourisLighting,world.buildingShadows,spinnakers,preBuildingJob,options.has('beaconsfieldReview')&&!sceneryReviewBlock('beaconsfieldReview',options),greenGablesGate,barnGate,rusticoEnvelopeAllowed,churchCohort?.art,railReview,stDavidsReview,townWallOptics,standardRidge||standardRiver,eastWallOptics).then(v=>{
   if(summerFacadeEntry)summerFacadeRead=v.observeSpinnakersFacadeOwner();
   if(waterfrontWallsRequested)queensWallOwner=v.observeQueensWaterfrontWallOwner();
+  if(northStreetSeat)northStreetRead=v.observeNorthStreetOwner();
   if(side4SupportedSearch)v.enableOrdinarySourisFaceSource();
   if(enabledModules)v.qaEnableOrdinaryV2(enabledModules[0]);
   else if(standardModules&&standardEnvelope?.state==='requested')v.qaEnableOrdinaryV2(standardModules[0]);
@@ -1927,7 +1952,15 @@ async function run(){
  const retainedOlearyPair=()=>buildings?.standardIndustrialDrawn===true&&buildings?.standardOlearyStationDrawn===true;
  const ordinaryOlearyPaint=()=>olearyExterior?
   olearyExterior.paint(f,retainedOlearyPair()&&canCheckOlearyExterior(),submitWorld):submitWorld();
- const standardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(ordinaryOlearyPaint):submitWorld();
+ const ordinaryStandardBody=()=>buildings&&standardIndustrial?buildings.drawStandardIndustrial(ordinaryOlearyPaint):submitWorld();
+ const standardBody=()=>{
+  if(!northStreetSeat){ordinaryStandardBody();return;}
+  const dispatch=ui.mode==='dispatch'&&SITES[activeSite].id===NORTH_STREET_ROUTE;
+  if(dispatch&&!northStreetWasDispatch){northStreetFlight=false;northStreetSeat.reset();}
+  northStreetWasDispatch=dispatch;
+  northStreetSeat.paint(ordinaryStandardBody);
+ };
+
  let envelopeInputNeutral=true;
  const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1])=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
