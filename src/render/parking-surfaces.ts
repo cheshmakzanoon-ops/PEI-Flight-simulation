@@ -181,5 +181,12 @@ export class ParkingSurfaces{
   if(live.mesh.visible)seatParking(live.model,live.data,(x,z)=>w.visualGroundHeight(x,z));
   live.stamp=stamp;
  }
+ observeQueensApron(){
+  const q=this.active.get('5,28');
+  if(!q||!q.mesh.visible||!this.group.visible)return;
+  const current=()=>this.active.get('5,28')===q&&q.mesh.parent===this.group&&q.mesh.visible&&this.group.visible&&
+   q.mesh.geometry===q.model.geometry&&q.mesh.material===this.material;
+  return {mesh:q.mesh,current};
+ }
  get state(){return {id:MAPPED_PARKING.id,tiles:this.active.size,pending:this.todo.length,visible:this.group.visible};}
 }

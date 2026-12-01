@@ -1,3 +1,4 @@
+import {QueensApronSeat} from './render/queens-parking-apron/seat.ts';
 import {QueensWallSeat} from './render/queens-harbour-walls/seat.ts';
 import {reviewedSummerFacade} from './render/summerside-building/review.ts';
 import {SummersideFacade,type WaterfrontBuildingSource} from './render/summerside-building/session.ts';
@@ -2274,7 +2275,24 @@ async function run(){
   },
  }):undefined;
  renderer.domElement.addEventListener('webglcontextlost',()=>queensWaterfrontWalls?.dispose(),{once:true});
- const drawWorld=()=>queensWaterfrontWalls?queensWaterfrontWalls.paint(originalQueensWaterfrontWorld):originalQueensWaterfrontWorld();
+ const queensApron=waterfrontWallsRequested?new QueensApronSeat({renderer,camera,scene,source:()=>parking?.observeQueensApron(),
+  frame:()=>{
+   const gl=renderer.getContext(),p=camera.position;
+   const dist=Math.hypot(Math.max(6087.36-p.x,0,p.x-6153.09),Math.max(p.y-2.58,0,2.11-p.y),
+     Math.max(29491.24-p.z,0,p.z-29580.37));
+   const q=Math.max(0,Math.min(1,(dist-450)/75));
+   return {dispatch:ui.mode==='dispatch',clock:f.time,strength:1-q*q*(3-2*q),
+    permitted:SITES[activeSite].id==='harbour-low'&&ui.selected===activeSite&&view===0&&
+     (ui.mode==='dispatch'||((ui.mode==='flight'||ui.mode==='paused')&&f.status==='flying'))&&
+     !showBuildingShadows&&!renderer.getScissorTest()&&renderer.capabilities.logarithmicDepthBuffer&&
+     renderer.getRenderTarget()===null&&!scene.overrideMaterial&&renderer.getPixelRatio()===1&&devicePixelRatio===1&&
+     gl.drawingBufferWidth===1200&&gl.drawingBufferHeight===760&&camera.aspect===1200/760&&camera.layers.mask===1};
+  },
+ }):undefined;
+ renderer.domElement.addEventListener('webglcontextlost',()=>queensApron?.dispose(),{once:true});
+ const withQueensWall=()=>queensWaterfrontWalls?queensWaterfrontWalls.paint(originalQueensWaterfrontWorld):originalQueensWaterfrontWorld();
+ const drawWorld=()=>queensApron?queensApron.paint(withQueensWall):withQueensWall();
+
  const rE=new THREE.Euler(0,0,0,'YXZ');let oldMode=ui.mode;
  let ridgeDeparture:typeof f|undefined,princeDeparture:typeof f|undefined;
  const basinContactReady=()=>basinRaster()&&world.basinStandardCoastReady({x:f.x,z:f.z,reserve:basinSweep});
