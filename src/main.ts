@@ -1,6 +1,7 @@
 import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer} from './render/kensington-east-buildings/sorted-east.ts';
 import {eastFrontReveal} from './render/kensington-east-buildings/near-frontages.ts';
 import type {Prepared as EastPreparedFaces} from './render/kensington-east-buildings/prepare-clean-facades.ts';
+import type {qualifyEastDistrict} from './render/kensington-east-district/qualify-district-material.ts';
 import {KENSINGTON_MAPLE_DEPARTURE,EAST_KENSINGTON_GABLES_REVIEW} from './sim/places.ts';
 import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
 import {makeRoadFinishSession} from './render/maple-lane/road-finish/road-finish-session.ts';
@@ -1142,6 +1143,10 @@ async function run(){
  const eastCourseSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  const eastLightSeat=makeGroundFinishSession<typeof f,EastStreetOffer>();
  const eastBuildingSeat=makeRoadFinishSession<typeof f,EastPreparedFaces>();
+ type PreparedEastDistrict=NonNullable<Awaited<ReturnType<typeof qualifyEastDistrict>>>;
+ const eastDistrictSeat=makeRoadFinishSession<typeof f,PreparedEastDistrict>();
+ let eastDistrictBase:EastPreparedFaces|undefined;
+
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1284,7 +1289,9 @@ async function run(){
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
   eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
   eastLightSeat.start(eastCourseEpoch,f,eastFromDispatch,mapleGroundClock());
-  eastBuildingSeat.start(eastCourseEpoch,f,eastFromDispatch);
+  const eastBaseStarted=eastBuildingSeat.start(eastCourseEpoch,f,eastFromDispatch);
+  eastDistrictSeat.start(eastCourseEpoch,f,eastFromDispatch&&eastBaseStarted);
+  eastDistrictBase=undefined;
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2129,9 +2136,9 @@ async function run(){
  const paintEastWearingCourse=(body:()=>void)=>{
   // Private exact bookmark, no implicit work on another departure or view.
   const profile=()=>mapleVisualRoom(eastCourseRoute);
-  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();eastBuildingSeat.retire();return false;}
+  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();eastBuildingSeat.retire();eastDistrictBase=undefined;eastDistrictSeat.retire();return false;}
   if(ui.mode==='dispatch'){
-   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);eastBuildingSeat.reset(eastCourseEpoch);}
+   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);eastBuildingSeat.reset(eastCourseEpoch);eastDistrictSeat.reset(eastCourseEpoch);eastDistrictBase=undefined;}
    if(eastCourseSeat.cold(eastCourseEpoch)&&profile()){
     const offer=roads?.observeMapleOriginalRoad(),e=eastCourseEpoch;
     const p=offer&&(renderer.properties.get(offer.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
@@ -2158,9 +2165,21 @@ async function run(){
       if(!dispatch())return;
       const pack=await m.prepareCleanEastFaces({...a,renderer,scene,camera,signal,dispatch,room:()=>mapleVisualRoom(eastCourseRoute,false)});
       if(!pack)return;
+      if(dispatch())eastDistrictBase=pack;
       return{ready:pack.ready,seal:pack.ready,offer:()=>pack.ready()?pack:undefined,close:pack.close};
      });
     }
+   }
+   const base=eastDistrictBase;
+   if(base?.ready()&&eastDistrictSeat.cold(eastCourseEpoch)&&profile()){
+    const e=eastCourseEpoch,room=()=>e===eastCourseEpoch&&eastDistrictBase===base&&eastDispatchFlight===f&&ui.mode==='dispatch'&&profile();
+    eastDistrictSeat.warm(e,room,async(signal,ownedDispatch)=>{
+     const art=await import('./render/kensington-east-district/qualify-district-material.ts');
+     if(!ownedDispatch())return;
+     const v=await art.qualifyEastDistrict({base,renderer,scene,camera,signal,ownedDispatch});
+     if(!v)return;
+     return{ready:v.ready,seal:v.ready,offer:()=>v.ready()?v:undefined,close:v.close};
+    });
    }
    if(eastLightSeat.cold(eastCourseEpoch)&&profile()){
     const g=world.mappedFieldGround(eastLightOwners,'10-12',true)?.[0],u=g?.stock.uniforms;
@@ -2200,19 +2219,28 @@ async function run(){
     const lender=chart&&captureEastBuildingsAndPeers(renderer,scene,camera);
     if(lender)try{
      const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
+     const district=ground&&road?eastDistrictSeat.offer(eastCourseEpoch,f,flight):undefined;
+     let usedDistrict=false;
      const labeled=packed.withOffer(chart,1,reveal,q=>{
       if(!q)return;
-      const offers:EastBuildingOffer[]=[q,...candidates];
-      return lender.paint(offers,()=>inDraw()&&lender.unwrapped(),inDraw,body);
+      const frame=renderer.info.render.frame;
+      const invoke=(trial:EastBuildingOffer)=>lender.paint([trial,...candidates],()=>inDraw()&&lender.unwrapped(),inDraw,body);
+      if(district){
+       const v=district.offer(q,reveal,x=>x?invoke(x):undefined);
+       if(v){usedDistrict=true;return v;}
+       if(!lender.unwrapped()||renderer.info.render.frame!==frame)
+        throw Error('East district optional lane lost the original renderer epoch before entering');
+      }
+      return invoke(q);
      });
      if(labeled){
       const lost=(x:'original'|'culled'|'lent'|'lost-after-draw')=>!labeled.restored||x==='original'||x==='lost-after-draw';
-      if(lost(labeled.state.Q))eastBuildingSeat.retire();
+      if(lost(labeled.state.Q)){if(usedDistrict)eastDistrictSeat.retire();else{eastDistrictSeat.retire();eastBuildingSeat.retire();}}
       if(road&&lost(labeled.state.R))eastCourseSeat.retire();
       if(ground&&lost(labeled.state.G))eastLightSeat.retire();
       return true;
      }
-    }catch(err){eastBuildingSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
+    }catch(err){eastDistrictSeat.retire();eastBuildingSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
    }
   }
   if(!candidates.length)return false;
