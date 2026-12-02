@@ -6,6 +6,8 @@ import {append296,digest} from './append296.ts';
 import {PIN296 as PIN} from './clean-return-pins.ts';
 import {stages} from './clean-return-stages.generated.ts';
 import {copySourisReturnTail} from './clean-return-wire.ts';
+import {loadDatedPond} from './dated-pond/load-dated-pond.ts';
+import {prepareDatedPondSeat} from './dated-pond/seat-dated-pond.ts';
 
 type Owner=Mesh<BufferGeometry,ShaderMaterial>;
 type Program={program:WebGLProgram;isReady():boolean};
@@ -64,12 +66,28 @@ export async function prepareCleanReturn(d:Input){
   });
   return typeof data[0]==='string'&&typeof data[1]==='string'&&await exact([data[0],data[1]],PIN.expanded[tag]);
  };
- if(!dispatch()||!(await Promise.all([exact(source,PIN.raw.stock),attached(pa,'stock'),
+ if(!dispatch())return;
+ // This optional source fetch never delays or retries the incumbent. A missed
+ // preparation keeps the original clean return in this flight.
+ const pondBytes=loadDatedPond(signal);
+ if(!(await Promise.all([exact(source,PIN.raw.stock),attached(pa,'stock'),
   exact([stages.vertex,stages.fragment],PIN.raw.clean)])).every(Boolean)||!dispatch())return;
  const add=await append296(old,copySourisReturnTail(),signal);
  if(!add)return;
  const m=new ShaderMaterial().copy(Object.create(A,{uniforms:{value:{}}}) as ShaderMaterial);
- let keep=false,skip:MeshBasicMaterial|undefined;
+ let keep=false,skip:MeshBasicMaterial|undefined,pondOpen=true;
+ type Pond=NonNullable<Awaited<ReturnType<typeof prepareDatedPondSeat>>>;
+ let offeredPond:Pond|undefined,pond:Pond|undefined;
+ let presentPond:((p:Pond)=>boolean)|undefined;
+ const pondOwner=()=>stableContext()&&oldLive()&&add.current();
+ void pondBytes.then(async data=>{
+  if(!data||!pondOpen||!dispatch())return;
+  const candidate=await prepareDatedPondSeat(add.art,data,signal,pondOwner);
+  if(!candidate)return;
+  if(!pondOpen||!dispatch()||!candidate.current())candidate.release();
+  else if(presentPond){if(!presentPond(candidate))candidate.release();}
+  else offeredPond=candidate;
+ }).catch(()=>{});
  try{
   if(!dispatch()||!add.current())return;
   m.name=name;m.vertexShader=stages.vertex;m.fragmentShader=stages.fragment;m.uniforms=un;
@@ -87,23 +105,35 @@ export async function prepareCleanReturn(d:Input){
    !await attached(p,'clean')||!dispatch()||!add.current())return;
   skip=new MeshBasicMaterial({visible:false});
   const carrier=new Mesh(add.art,skip);
+  const art=()=>pond?.geometry??add.art;
+  presentPond=candidate=>{
+   if(pond||!pondOpen||!dispatch()||!candidate.current()||carrier.visible||carrier.parent!==scene||
+      carrier.geometry!==add.art)return false;
+   pond=candidate;
+   carrier.geometry=art();
+   return true;
+  };
   carrier.visible=false;carrier.frustumCulled=false;carrier.layers.mask=owner.layers.mask;
   let freed=false;
   const current=()=>!freed&&stableContext()&&oldLive()&&add.current()&&marked(m)&&eq(aWords,words(m))&&
    m.version===mv&&m.name===name&&m.uniforms===un&&m.vertexShader===stages.vertex&&m.fragmentShader===stages.fragment&&
    m.customProgramCacheKey===key&&get(m)===p&&p.isReady()&&carrier.parent===scene&&
-   carrier.geometry===add.art&&!carrier.material.visible&&!carrier.frustumCulled&&carrier.layers.mask===owner.layers.mask;
+   (!pond||pond.current())&&carrier.geometry===art()&&!carrier.material.visible&&!carrier.frustumCulled&&carrier.layers.mask===owner.layers.mask;
   const nativeAtOwnedRow=()=>current()&&gl.isProgram(pa.program)&&gl.isProgram(p.program);
   const release=()=>{
    if(freed)return;
-   freed=true;
+   freed=true;pondOpen=false;
    try{carrier.removeFromParent();}finally{
-    try{m.dispose();}finally{try{skip!.dispose();}finally{add.dispose();}}
+    try{pond?.release();}finally{try{m.dispose();}finally{try{skip!.dispose();}finally{add.dispose();}}}
    }
   };
   scene.add(carrier);
+  if(offeredPond&&!presentPond(offeredPond))offeredPond.release();
+  offeredPond=undefined;
   keep=true; // the idempotent close now owns this carrier and material
   if(!current()){release();return;}
-  return Object.freeze({old,incumbent:A,geometry:add.art,material:m,carrier,current,nativeAtOwnedRow,release});
- }finally{if(!keep){try{m.dispose();}finally{try{skip?.dispose();}finally{add.dispose();}}}}
+  return Object.freeze({old,incumbent:A,get geometry(){return art();},material:m,carrier,current,nativeAtOwnedRow,release});
+ }finally{
+  if(!keep){pondOpen=false;offeredPond?.release();try{pond?.release();}finally{try{m.dispose();}finally{try{skip?.dispose();}finally{add.dispose();}}}}
+ }
 }

@@ -1,0 +1,9 @@
+# Souris Pond Street area: dated warehouse envelope
+
+This is a model of the long inland roof beside the trail and tennis courts in Souris, not a model of a wharf building. The underlying footprint and the building's assigned role in the renderer are unchanged. The source does not establish a current occupant, an address, a particular roof coating, exact wall materials, or an opening schedule.
+
+- **Elevation:** [NRCan's Prince Edward Island 2020 HRDEM acquisition](https://datacube.services.geo.ca/pgstac/api/collections/hrdem-lidar/items/PEI-Prince_Edward_Island_2020-1m), provided under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada). The dated measured response is used to shape the roof volume within the existing plan, with lower mass, a rounded transition and separate upper roof sections. The original lower boundary is retained.
+- **Appearance references:** the Province of Prince Edward Island's 2020 orthophoto and [Quintin Soloviev's December 2024 aerial photograph](https://commons.wikimedia.org/wiki/File:Souris,_PEI_aerial_view_(2024).jpg), the latter licensed CC BY 4.0. They support a general pale roof. The model uses an original, illustrative neutral tint, not sampled imagery, photographs, or a photo texture. No part of either image is bundled.
+- **Scope:** This removes the previous generic multi-floor office-window pattern. The simple walls are intentionally not treated as measured façade detail. The three-dimensional roof shape is dated and is not a current survey or a guarantee of every visible surface.
+
+The optional artifact is signed to exactly one existing indexed building geometry. The matching renderer uses the same material and existing draw slot; the current view remains on the prior geometry if the artifact cannot be safely loaded and accepted during preparation. No airport, road, ground, controls, or flight-physics behavior is changed.
