@@ -162,7 +162,13 @@ export function prepareStandardRusticoNeighbour(owner:Mesh,scene:Scene,resident:
   admitted=false;
   if(owner.geometry===alternate)owner.geometry=stock;
  };
+ const ready=()=>!admitted&&owner.geometry===stock&&intact(),active=()=>admitted&&owner.geometry===alternate&&intact();
+ // Private test overlay only: expose the already-made geometry by identity,
+ // without borrowing, allocating, changing admission or calling Begin.
+ const reserve=Object.freeze({mesh:owner,stock,reserved:alternate,originalReady:ready,originalActive:active,
+  current:()=>ready()||active()});
  return {
+  observeAlreadyPreparedForPrivateFacade(){return ready()?reserve:undefined;},
   get ready(){return owner.geometry===stock&&intact();},
   get active(){return admitted&&owner.geometry===alternate&&intact();},
   begin(eligible:boolean){

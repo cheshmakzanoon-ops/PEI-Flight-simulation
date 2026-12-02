@@ -1,6 +1,8 @@
+import type{ExactRowOffer}from'../rustico-timber-finish/shared-post-sort-loan.ts';
 export type RoadDisposition='original'|'owner-culled'|'one-sorted-slot';
 export type RoadLease=Readonly<{
  live():boolean;reserve():boolean;
+ exactCoownedRow?:(permit:()=>boolean)=>ExactRowOffer|undefined;
  paint(permit:()=>boolean,body:()=>void):RoadDisposition;
  dispose():void;
 }>;
@@ -73,5 +75,20 @@ export function makeHarbourviewSession<H extends object,F extends object>(){
    inside=false;const q=postpone;postpone=undefined;release(q);
   }
  }
- return {warm,seal,begin,paint,retire};
+ /** Scratch handoff is bound to the same existing admitted road flight. */
+ function withExactCoownedRow<T>(host:H,flight:F,inSlot:()=>boolean,use:(offer:ExactRowOffer)=>T):T|undefined{
+  if(inside)return;
+  const j=current,p=j?.lease;
+  if(!j||!p||j.host!==host||j.flight!==flight||j.status!=='flight'||!p.exactCoownedRow)return;
+  let presenting=true;
+  const live=()=>presenting&&current===j&&j.status==='flight'&&j.host===host&&j.flight===flight&&yes(inSlot)&&yes(p.live);
+  if(!live())return;
+  const offer=p.exactCoownedRow(live);
+  if(!offer)return;
+  inside=true;
+  try{return use(offer);}
+  catch(e){retire();throw e;}
+  finally{presenting=false;inside=false;const dead=postpone;postpone=undefined;release(dead);}
+ }
+ return {warm,seal,begin,paint,retire,withExactCoownedRow};
 }

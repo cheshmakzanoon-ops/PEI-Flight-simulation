@@ -332,8 +332,10 @@ export class Buildings {
   return !!owner?.visible&&owner.parent===this.scene&&owner.userData.olearyAccessRoofTone===true;
  }
  private standardRusticoNeighbour=false;
- private standardRusticoCandidate?:{owner:THREE.Mesh;stock:THREE.BufferGeometry;current:()=>boolean};
- private standardRusticoView?:{owner:THREE.Mesh;view:NonNullable<ReturnType<typeof prepareStandardRusticoNeighbour>>};
+ private standardRusticoCandidate?:{owner:THREE.Mesh;stock:THREE.BufferGeometry;current:()=>boolean;
+  authority:Readonly<{atlas:string;tile:string;chunk:string;rows:number}>};
+ private standardRusticoView?:{owner:THREE.Mesh;view:NonNullable<ReturnType<typeof prepareStandardRusticoNeighbour>>;
+  authority:Readonly<{atlas:string;tile:string;chunk:string;rows:number}>};
  enableStandardRusticoNeighbour(){if(!this.rusticoRoof&&!this.shadowedBuildings)this.standardRusticoNeighbour=true;}
  get standardRusticoNeighbourReady(){return this.standardRusticoView?.view.ready===true;}
  get standardRusticoNeighbourUnavailable(){
@@ -348,8 +350,18 @@ export class Buildings {
   if(q.owner.geometry!==q.stock||!q.current())return;
   try{
    const view=prepareStandardRusticoNeighbour(q.owner,this.scene,q.current);
-   if(view){this.standardRusticoView?.view.dispose();this.standardRusticoView={owner:q.owner,view};}
+   if(view){this.standardRusticoView?.view.dispose();this.standardRusticoView={owner:q.owner,view,authority:q.authority};}
   }catch{/** Optional preparation failure must leave the stock arrived draw in place. */}
+ }
+ /** Private exact-source handoff, never obtains a new active geometry. */
+ observePreparedRusticoTimberOwner(isActualDispatch:()=>boolean){
+  try{if(isActualDispatch()!==true)return;}catch{return;}
+  const q=this.standardRusticoView,copy=q?.view.observeAlreadyPreparedForPrivateFacade();
+  if(!q||!copy||copy.mesh!==q.owner||q.authority.tile!==RUSTICO_MASSING_TILE||q.authority.rows!==674||
+   this.meshes.get(q.authority.tile)!==q.owner||!this.wanted.has(q.authority.tile))return;
+  const owner=Object.freeze({...copy,...q.authority,current:()=>this.standardRusticoView===q&&copy.current()&&
+    this.meshes.get(q.authority.tile)===q.owner&&this.wanted.has(q.authority.tile)});
+  return owner;
  }
  beginStandardRusticoNeighbour(eligible:boolean){this.standardRusticoView?.view.begin(eligible);}
  syncStandardRusticoNeighbour(retain:boolean,ground?:()=>boolean){this.standardRusticoView?.view.sync(retain,ground);}
@@ -1453,7 +1465,8 @@ export class Buildings {
     // Dispatch. Seal the construction-born owner before retaining its input.
     const original=this.pinAuthoredOwner(mesh),materialVersion=this.mat.version,
      frag=this.mat.fragmentShader,before=mesh.onBeforeRender,after=mesh.onAfterRender;
-    this.standardRusticoCandidate={owner:mesh,stock:original.stock,current:()=>
+    this.standardRusticoCandidate={owner:mesh,stock:original.stock,
+      authority:Object.freeze({atlas:this.atlasHash??'',tile:tile.id,chunk:massingChunk??'',rows:features.length}),current:()=>
      this.meshes.get(tile.id)===mesh&&this.wanted.has(tile.id)&&original.baseOwner()&&
      this.mat.version===materialVersion&&this.mat.vertexShader===buildingV&&this.mat.fragmentShader===frag&&
      mesh.onBeforeRender===before&&mesh.onAfterRender===after};

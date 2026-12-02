@@ -30,6 +30,8 @@ import type {CurrentSide4Offer,PreparedSide4} from './render/souris-side4/assemb
 import {hasSourisWestRoadReview} from './render/souris-west-road/review.ts';
 import {makeSourisWestRoadSession} from './render/souris-west-road/session.ts';
 import {makeHarbourviewSession} from './render/harbourview-wear/harbourview-session.ts';
+import{makeRusticoTimberSession}from'./render/rustico-timber-finish/session.ts';
+import{lendOriginalOpaqueRows,capturePristineOpaqueSort}from'./render/rustico-timber-finish/shared-post-sort-loan.ts';
 import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
 import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
 import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
@@ -756,7 +758,11 @@ async function run(){
   gl.getParameter(gl.SAMPLES)===4&&view===0&&camera.fov===53&&camera.zoom===1;
  const harbourviewDispatch=()=>ui.mode==='dispatch'&&ui.selected===activeSite&&
   SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&harbourviewRoom()&&document.hasFocus();
- const stopHarbourview=()=>{harbourview?.retire();harbourviewEpoch={};};
+ // The optional finish borrows only the already-authenticated ordinary rows.
+ const timberFinish=harbourview?makeRusticoTimberSession<object,typeof f>():undefined;
+ const coownedSort=timberFinish?capturePristineOpaqueSort(renderer,scene):undefined;
+ let facadeModule:typeof import('./render/rustico-timber-finish/lease.ts')|undefined,facadeModulePending=false;
+ const stopHarbourview=()=>{timberFinish?.retire();harbourview?.retire();harbourviewEpoch={};};
  const retireSide4=()=>{westRoad?.retire();suspendWest();side4?.retire();side4Offer=undefined;side4Art=undefined;};
  const freshSide4=()=>{
   if(!side4SupportedSearch)return;
@@ -1211,6 +1217,7 @@ async function run(){
   eastWallPreview?.begin(SITES[i]?.id??'',ui.mode==='dispatch'&&i===activeSite&&i===ui.selected,eastWallRenderer());
   forestStream.clearDispatchHeightRecovery();
   const seawardDeparture=!!seawardRoof&&ui.mode==='dispatch'&&i===activeSite&&i===ui.selected;
+  timberFinish?.seal(harbourviewEpoch,i===activeSite&&trustedBegin&&!requestedBuildingPreview&&harbourviewDispatch());
   buildings?.beginStandardRusticoNeighbour(rusticoNeighbourCover==='ready'&&ui.mode==='dispatch'&&
    i===activeSite&&i===ui.selected&&SITES[i]?.id===RUSTICO_LIGHT_ROUTE&&rusticoNeighbourGround());
   knightCleared=knightStandard&&i===activeSite&&knightDispatch()&&buildings?.knightExteriorReady===true;
@@ -1241,6 +1248,8 @@ async function run(){
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
   harbourview?.begin(harbourviewEpoch,f);
+  timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
+   ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
   summerApron31?.begin(f,apron31FromDispatch&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE);
   startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
@@ -2015,8 +2024,31 @@ async function run(){
      });
     }
    }
-   harbourview.paint(harbourviewEpoch,f,()=>document.hasFocus()&&harbourviewRoom()&&ui.mode==='flight'&&
-    ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying',paint);
+   const inSlot=()=>document.hasFocus()&&harbourviewRoom()&&ui.mode==='flight'&&
+    ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying';
+   if(timberFinish&&harbourviewDispatch()){
+    const source=buildings?.observePreparedRusticoTimberOwner(harbourviewDispatch);
+    if(source&&!facadeModule&&!facadeModulePending){
+     facadeModulePending=true;void import('./render/rustico-timber-finish/lease.ts').then(q=>{facadeModule=q;}).catch(()=>{});
+    }
+    if(source&&facadeModule&&!Array.isArray(source.mesh.material)&&
+       (renderer.properties.get(source.mesh.material) as {currentProgram?:{isReady:()=>boolean}}).currentProgram?.isReady()===true){
+     const q=facadeModule;const epoch=harbourviewEpoch;
+     timberFinish.dispatch(epoch,()=>epoch===harbourviewEpoch&&harbourviewDispatch()&&source.current(),
+      (signal,admits)=>q.createTimber428Lease({r:renderer,scene,camera,source,signal,admits}));
+    }
+
+   }
+   if(timberFinish&&inSlot()){
+    const both=timberFinish.withOffer(harbourviewEpoch,f,q=>harbourview.withExactCoownedRow(harbourviewEpoch,f,inSlot,r=>
+     lendOriginalOpaqueRows(renderer,scene,camera,[r,q],'r-required-for-q',paint,coownedSort)));
+    if(both){
+
+     if(both.state==='lost'||both.details.Q==='refused')timberFinish.retire();
+     return; // A real paint happened even if one group was not visible. No replay.
+    }
+   }
+   harbourview.paint(harbourviewEpoch,f,inSlot,paint);
    return;
   }
   const run=side4;
