@@ -1,3 +1,5 @@
+import {KENSINGTON_MAPLE_DEPARTURE} from './sim/places.ts';
+import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
 import {ResidentialStreetSeat} from './render/queens-north-street/street-seat.ts';
 import {NORTH_STREET_ROUTE,type NorthStreetSource} from './render/queens-north-street/source.ts';
 import {sourisViewport} from './render/souris-harbour/viewport.ts';
@@ -337,7 +339,8 @@ async function run(){
  const bookmark=options.get('departure');
  const directDeparture=bookmark===CAPE_EGMONT_COASTAL_DEPARTURE.id?
   CAPE_EGMONT_COASTAL_DEPARTURE:SITES.find(q=>q.id===bookmark);
- const woodlandStart=crownDeparture?SITES[crownDeparture]:miscoucheStart??regionalStart??directDeparture;
+ const originalBookmark=bookmark===KENSINGTON_MAPLE_DEPARTURE.id?KENSINGTON_MAPLE_DEPARTURE:directDeparture;
+ const woodlandStart=crownDeparture?SITES[crownDeparture]:miscoucheStart??regionalStart??originalBookmark;
  const warmPoint=woodlandStart?projectSite(woodlandStart.lon,woodlandStart.lat):undefined;
  const startPoint=projectSite(SITES[0].lon,SITES[0].lat);
  // Do not warm the explicit approach using unverified terrain. The left
@@ -473,6 +476,8 @@ async function run(){
   startOnLand:terrain.isLand(civicStart.x,civicStart.z)&&cover.distance(terrain,civicStart.x,civicStart.z)>0,
   ...civicStart,y:terrain.contactHeight(civicStart.x,civicStart.z,true)})&&!!await civicBuildingJob;
  if(civicSite)SITES.push(MONTAGUE_CIVIC_SITE);
+ // Append only after all existing ordinary and optional departure ordinals.
+ SITES.push(KENSINGTON_MAPLE_DEPARTURE);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -1120,7 +1125,11 @@ async function run(){
    return prepareNorthernRoadMaterials(renderer,scene,camera,source,signal,permit,NORTH_WEAR_PLAN);
   },()=>ui.mode==='dispatch'):undefined;
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
+ const mapleSeat=makeMapleFlightSeat<typeof f>();
+ let mapleDispatchFlight:typeof f|undefined,mapleEpoch={};
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
+  const mapleFromDispatch=trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id&&mapleDispatchFlight===f&&mapleVisualRoom();
   northStreetFlight=!!northStreetSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&SITES[i]?.id===NORTH_STREET_ROUTE&&northStreetSeat.readyForBegin();
   northRoadFlight=!!northRoadSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
@@ -1247,6 +1256,7 @@ async function run(){
   const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
+  mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2010,8 +2020,47 @@ async function run(){
    }
   })().catch(()=>{}).finally(()=>{if(side4===run&&run.phase==='preparing')retireSide4();});
  };
+ const mapleVisualRoute=()=>location.search==='?departure='+KENSINGTON_MAPLE_DEPARTURE.id&&
+  SITES[activeSite]?.id===KENSINGTON_MAPLE_DEPARTURE.id&&ui.selected===activeSite&&view===0&&innerWidth===1200&&innerHeight===760&&
+  devicePixelRatio===1&&document.hasFocus();
+ const mapleVisualRoom=()=>{
+  if(!mapleVisualRoute()||location.hash||
+    !(gl instanceof WebGL2RenderingContext)||renderer.getPixelRatio()!==1||gl.drawingBufferWidth!==1200||gl.drawingBufferHeight!==760||
+    renderer.renderBufferDirect!==side4Native||renderer.getContext()!==gl||gl.isContextLost()||renderer.getRenderTarget()!==null||
+    renderer.xr.enabled||renderer.xr.isPresenting||renderer.getScissorTest()||!renderer.sortObjects||!renderer.autoClear||
+    !renderer.autoClearColor||!renderer.autoClearDepth||renderer.shadowMap.enabled||renderer.localClippingEnabled||
+    renderer.clippingPlanes.length||scene.overrideMaterial||!renderer.capabilities.logarithmicDepthBuffer||
+    renderer.capabilities.reversedDepthBuffer||renderer.outputColorSpace!==THREE.SRGBColorSpace||
+    renderer.toneMapping!==THREE.ACESFilmicToneMapping||renderer.toneMappingExposure!==1)return false;
+  if(camera.parent||camera.layers.mask!==1||camera.reversedDepth||camera.fov!==53||camera.near!==.08||
+    camera.far!==350000||camera.zoom!==1||camera.aspect!==1200/760||camera.view!==null||camera.filmOffset!==0)return false;
+  const q=renderer.getViewport(side4Viewport),a=gl.getContextAttributes();
+  return q.x===0&&q.y===0&&q.z===1200&&q.w===760&&a?.antialias===true&&a?.alpha===true&&a?.depth===true&&
+    gl.getParameter(gl.SAMPLES)===4&&gl.getParameter(gl.ALPHA_BITS)===8&&gl.getParameter(gl.DEPTH_BITS)===24&&
+    gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null&&gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null;
+ };
+ const paintMapleLane=(body:()=>void)=>{
+  if(ui.mode==='dispatch'&&mapleDispatchFlight!==f){
+   mapleDispatchFlight=f;mapleEpoch={};mapleSeat.reset(mapleEpoch);
+  }
+  if(ui.mode==='dispatch'&&mapleSeat.state()==='cold'&&mapleVisualRoom()){
+   const src=buildings?.observeMapleOriginal(),p=src&&(renderer.properties.get(src.owner.material) as {currentProgram?:{isReady:()=>boolean}}).currentProgram;
+   if(src&&p?.isReady()===true){
+    const epoch=mapleEpoch,allow=()=>mapleEpoch===epoch&&ui.mode==='dispatch'&&mapleDispatchFlight===f&&mapleVisualRoom()&&src.exists();
+    mapleSeat.warm(epoch,allow,async (signal,dispatch)=>{
+     const q=await import('./render/maple-lane/prepare.ts');if(!dispatch())return;
+     return q.prepareMapleSiding({r:renderer,camera,scene,...src,signal,dispatch,room:mapleVisualRoom,
+       inFlight:()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying'});
+    });
+   }
+  }
+  if(mapleSeat.state()!=='active')return false;
+  mapleSeat.paint(mapleEpoch,f,()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying',body);
+  return true;
+ };
  const paintWithSide4=()=>{
   const paint=()=>renderer.render(scene,camera);
+  if(paintMapleLane(paint))return;
   if(harbourview&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE){
    if(harbourviewDispatch()){
     const source=roads?.ordinaryHarbourviewRoad(),epoch=harbourviewEpoch;

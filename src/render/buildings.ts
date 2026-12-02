@@ -353,6 +353,17 @@ export class Buildings {
    if(view){this.standardRusticoView?.view.dispose();this.standardRusticoView={owner:q.owner,view,authority:q.authority};}
   }catch{/** Optional preparation failure must leave the stock arrived draw in place. */}
  }
+ /** Maple Lane source: no new mesh, buffer, material, or data request. */
+ observeMapleOriginal(){
+  const tile='q032122',mesh=this.meshes.get(tile);
+  if(!mesh||!(mesh.material instanceof THREE.ShaderMaterial)||mesh.material!==this.mat||
+    mesh.geometry.getAttribute('position')?.count!==28686||mesh.geometry.index)return;
+  const source=mesh.geometry,mat=mesh.material;
+  const always=()=>this.meshes.get(tile)===mesh&&this.wanted.has(tile)&&!this.shadowedBuildings&&mesh.parent===this.scene&&
+   mesh.visible&&mesh.geometry===source&&mesh.material===mat;
+  if(!always())return;
+  return {owner:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,exists:always};
+ }
  /** Private exact-source handoff, never obtains a new active geometry. */
  observePreparedRusticoTimberOwner(isActualDispatch:()=>boolean){
   try{if(isActualDispatch()!==true)return;}catch{return;}

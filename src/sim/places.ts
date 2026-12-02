@@ -142,3 +142,15 @@ export const CAPE_EGMONT_COASTAL_DEPARTURE:Site={
  lon:-64.14312980659052,lat:46.402723545106895,heading:90,height:64,
  note:'Begin over the Northumberland Strait and fly east toward Cape Egmont in the original scenery. Virtual sightseeing only, not a navigation route.',
 };
+
+/** Original scenery only. A virtual inland sightseeing departure, not a navigation route. */
+export const KENSINGTON_MAPLE_DEPARTURE:Site={
+  "id": "kensington-maple-low",
+  "name": "Kensington · Maple Lane pass",
+  "region": "Prince County",
+  "height": 53,
+  "lon": -63.642660172156816,
+  "lat": 46.44358976168295,
+  "heading": 159,
+  "note": "Virtual sightseeing. Start northwest of town at 53 metres above the starting surface and fly southeast toward Maple Lane."
+};
