@@ -1,13 +1,14 @@
 import {makeOptionalFoldSeat} from './fold-frontage/optional-fold-seat.ts';
 import{DoubleSide,LessEqualDepth,Mesh,MeshBasicMaterial,REVISION,ShaderMaterial,type BufferGeometry,type Material,type PerspectiveCamera,type Scene,type WebGLRenderer}from'three';
-import{captureDualMaplePaint,type Offer}from './road-finish/dual-maple-draw.ts';
+import{captureSharedMaplePaint,type Offer as SharedOffer}from './ground-light/shared-maple-paint.ts';
+import{type Offer}from './road-finish/dual-maple-draw.ts';
 import{appendMaple}from './append-maple.ts';
 import{prepareMapleLoan}from './maple-private-loan.ts';
 import{mapleSiding,mapleTail,priorStage}from './siding-source.ts';
 type Mesh0=Mesh<BufferGeometry,ShaderMaterial>;
 type Linked={program:WebGLProgram;isReady:()=>boolean};
 type Input=Readonly<{r:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;owner:Mesh0;exists:()=>boolean;
- dispatch:()=>boolean;room:()=>boolean;inFlight:()=>boolean;signal:AbortSignal;roadOffer:()=>Offer|undefined;roadRefused:()=>void;foldDispatch:()=>boolean}>;
+ dispatch:()=>boolean;room:()=>boolean;inFlight:()=>boolean;signal:AbortSignal;roadOffer:()=>Offer|undefined;roadRefused:()=>void;foldDispatch:()=>boolean;groundOffer:()=>SharedOffer|undefined;groundRefused:()=>void}>;
 const digest=async(s:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),v=>v.toString(16).padStart(2,'0')).join('');
 /** Opt-in through the supported departure. No markers or measurements. */
 export async function prepareMapleSiding(i:Input){
@@ -47,7 +48,7 @@ export async function prepareMapleSiding(i:Input){
   if(!preparation()||!all(true)||!holding())return;
   const loan=prepareMapleLoan(r,scene,camera,owner,source,stock,()=>i.inFlight()&&holding());
   if(!loan)return;
-  const dual=captureDualMaplePaint(r,scene,camera);
+  const dual=captureSharedMaplePaint(r,scene,camera);
   const carrier=new Mesh(geometry,new MeshBasicMaterial({visible:false}));
   carry=carrier;carrier.visible=false;carrier.frustumCulled=false;carrier.layers.mask=owner.layers.mask;scene.add(carrier);
   const valid=()=>holding()&&carrier.parent===scene&&!carrier.visible;
@@ -74,13 +75,18 @@ export async function prepareMapleSiding(i:Input){
     if(!safeBegin){safeBegin=true;folded.begin(published);}
     return published;
   },paint(body:()=>void){
-    if(!valid()||!i.room()){body();return 'stock' as const;}
+    if(!valid()||!i.room()){i.groundRefused();body();return 'stock' as const;}
     // Deep byte fences are taken on arming. Typed/value/version guards keep
     // the exact source and candidate read-only through every live draw.
     const road=dual&&i.roadOffer(),newFront=folded.select();
-    if(road){
+    if(!road||!newFront)i.groundRefused();
+    const ground=road&&newFront?i.groundOffer():undefined;
+    if(dual&&road){
      const original:Offer={role:'Q',owner,parent:scene,source,original:stock,geometry,material:mat,carrier,valid:holding,armed:()=>all()};
-     const {Q,R}=dual.draw([newFront??original,road],()=>i.inFlight()&&holding(),body).roles;
+     const {G,Q,R}=dual.draw(ground?[ground,newFront??original,road]:[newFront??original,road],
+      ()=>i.inFlight()&&holding(),body).roles;
+     if(ground&&(G==='lost-after-draw'||G==='original'&&Q==='lent'&&R==='lent'||
+      Q==='lost-after-draw'||Q==='original'||R==='lost-after-draw'||R==='original'))i.groundRefused();
      if(R==='lost-after-draw'||R==='original'&&Q==='lent')i.roadRefused();
      // A refusal before any alternate draw falls back on the next world
      // paint. Never undo or replay the just-submitted original scene.

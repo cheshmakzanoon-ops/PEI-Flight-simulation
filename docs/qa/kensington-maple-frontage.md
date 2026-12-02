@@ -19,3 +19,5 @@ Both images are unscaled crops of the simulator’s default buffer. In the priva
 The footprint source is the project’s existing [Natural Resources Canada airborne building atlas](residential-envelopes.md). Road reference uses the [Statistics Canada National Road Network](road-surface-types.md), with no change to the source road data. No street imagery is included.
 
 The nearby [stepped frontage](kensington-folded-frontage.md) adds six deeper window groups as a separate optional upgrade.
+
+The separate [foundation shadows](kensington-maple-ground-light.md) tie the buildings to the original terrain without changing its shape.
