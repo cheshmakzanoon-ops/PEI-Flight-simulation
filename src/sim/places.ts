@@ -154,3 +154,15 @@ export const KENSINGTON_MAPLE_DEPARTURE:Site={
   "heading": 159,
   "note": "Virtual sightseeing. Start northwest of town at 53 metres above the starting surface and fly southeast toward Maple Lane."
 };
+
+/** Exact detached route candidate, available only on the private explicit bookmark. */
+export const EAST_KENSINGTON_GABLES_REVIEW:Site={
+  "region": "Prince County",
+  "lon": -63.65094357087182,
+  "lat": 46.4364077087635,
+  "heading": 88,
+  "height": 56,
+  "id": "kensington-gables-review",
+  "name": "Kensington · measured gables pass",
+  "note": "Virtual sightseeing eastbound over original scenery and three measured roof shapes. Not a real navigation route."
+};

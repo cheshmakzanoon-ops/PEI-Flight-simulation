@@ -1,7 +1,7 @@
-import {KENSINGTON_MAPLE_DEPARTURE} from './sim/places.ts';
+import {KENSINGTON_MAPLE_DEPARTURE,EAST_KENSINGTON_GABLES_REVIEW} from './sim/places.ts';
 import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
 import {makeRoadFinishSession} from './render/maple-lane/road-finish/road-finish-session.ts';
-import {type Offer as MapleRoadOffer} from './render/maple-lane/road-finish/dual-maple-draw.ts';
+import {captureDualMaplePaint,type Offer as MapleRoadOffer} from './render/maple-lane/road-finish/dual-maple-draw.ts';
 import {type Offer as MapleGroundOffer} from './render/maple-lane/ground-light/shared-maple-paint.ts';
 import {makeGroundFinishSession} from './render/maple-lane/ground-light/ground-flight-session.ts';
 import {reviewedGroundTexturePolicy} from './render/maple-lane/ground-light/reviewed-stock-epoch.ts';
@@ -345,7 +345,8 @@ async function run(){
  const bookmark=options.get('departure');
  const directDeparture=bookmark===CAPE_EGMONT_COASTAL_DEPARTURE.id?
   CAPE_EGMONT_COASTAL_DEPARTURE:SITES.find(q=>q.id===bookmark);
- const originalBookmark=bookmark===KENSINGTON_MAPLE_DEPARTURE.id?KENSINGTON_MAPLE_DEPARTURE:directDeparture;
+ const originalBookmark=bookmark===EAST_KENSINGTON_GABLES_REVIEW.id?EAST_KENSINGTON_GABLES_REVIEW:
+  bookmark===KENSINGTON_MAPLE_DEPARTURE.id?KENSINGTON_MAPLE_DEPARTURE:directDeparture;
  const woodlandStart=crownDeparture?SITES[crownDeparture]:miscoucheStart??regionalStart??originalBookmark;
  const warmPoint=woodlandStart?projectSite(woodlandStart.lon,woodlandStart.lat):undefined;
  const startPoint=projectSite(SITES[0].lon,SITES[0].lat);
@@ -484,6 +485,7 @@ async function run(){
  if(civicSite)SITES.push(MONTAGUE_CIVIC_SITE);
  // Append only after all existing ordinary and optional departure ordinals.
  SITES.push(KENSINGTON_MAPLE_DEPARTURE);
+ if(bookmark===EAST_KENSINGTON_GABLES_REVIEW.id)SITES.push(EAST_KENSINGTON_GABLES_REVIEW);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -1133,10 +1135,15 @@ async function run(){
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const mapleSeat=makeMapleFlightSeat<typeof f>();
  const mapleRoadSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
+ const eastCourseSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
+ let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
  const mapleGroundClock=()=>({sim:time,wall:performance.now()});
  let mapleDispatchFlight:typeof f|undefined,mapleEpoch={};
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
+  const eastFromDispatch=trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
+   i===ui.selected&&i===activeSite&&SITES[i]?.id===EAST_KENSINGTON_GABLES_REVIEW.id&&eastDispatchFlight===f&&
+   mapleVisualRoom(eastCourseRoute);
   const mapleFromDispatch=trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id&&mapleDispatchFlight===f&&mapleVisualRoom();
   northStreetFlight=!!northStreetSeat&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
@@ -1268,6 +1275,7 @@ async function run(){
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
+  eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2034,10 +2042,13 @@ async function run(){
  const mapleVisualRoute=()=>location.search==='?departure='+KENSINGTON_MAPLE_DEPARTURE.id&&
   SITES[activeSite]?.id===KENSINGTON_MAPLE_DEPARTURE.id&&ui.selected===activeSite&&view===0&&innerWidth===1200&&innerHeight===760&&
   devicePixelRatio===1&&document.hasFocus();
- const mapleVisualRoom=()=>{
-  if(!mapleVisualRoute()||location.hash||
+ const eastCourseRoute=()=>location.search==='?departure='+EAST_KENSINGTON_GABLES_REVIEW.id&&
+  SITES[activeSite]?.id===EAST_KENSINGTON_GABLES_REVIEW.id&&ui.selected===activeSite&&view===0&&innerWidth===1200&&innerHeight===760&&
+  devicePixelRatio===1&&document.hasFocus();
+ const mapleVisualRoom=(route=mapleVisualRoute,requireUnwrapped=true)=>{
+  if(!route()||location.hash||
     !(gl instanceof WebGL2RenderingContext)||renderer.getPixelRatio()!==1||gl.drawingBufferWidth!==1200||gl.drawingBufferHeight!==760||
-    renderer.renderBufferDirect!==side4Native||renderer.getContext()!==gl||gl.isContextLost()||renderer.getRenderTarget()!==null||
+    requireUnwrapped&&renderer.renderBufferDirect!==side4Native||renderer.getContext()!==gl||gl.isContextLost()||renderer.getRenderTarget()!==null||
     renderer.xr.enabled||renderer.xr.isPresenting||renderer.getScissorTest()||!renderer.sortObjects||!renderer.autoClear||
     !renderer.autoClearColor||!renderer.autoClearDepth||renderer.shadowMap.enabled||renderer.localClippingEnabled||
     renderer.clippingPlanes.length||scene.overrideMaterial||!renderer.capabilities.logarithmicDepthBuffer||
@@ -2106,9 +2117,48 @@ async function run(){
   if(mapleSeat.state()!=='active'){mapleRoadSeat.retire();mapleGroundSeat.retire();}
   return true;
  };
+ const paintEastWearingCourse=(body:()=>void)=>{
+  // Private exact bookmark, no implicit work on another departure or view.
+  const profile=()=>mapleVisualRoom(eastCourseRoute);
+  if(!eastCourseRoute()){eastCourseSeat.retire();return false;}
+  if(ui.mode==='dispatch'){
+   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);}
+   if(eastCourseSeat.cold(eastCourseEpoch)&&profile()){
+    const offer=roads?.observeMapleOriginalRoad(),e=eastCourseEpoch;
+    const p=offer&&(renderer.properties.get(offer.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
+    if(offer&&p?.isReady()&&offer.exists()){
+     const admitted=()=>eastCourseEpoch===e&&eastDispatchFlight===f&&ui.mode==='dispatch'&&profile()&&offer.exists();
+     eastCourseSeat.warm(e,admitted,async(signal,dispatch)=>{
+      const m=await import('./render/kensington-east-course/prepare-course-option.ts');
+      if(!dispatch())return;
+      const course=await m.prepareEastCourseOption({renderer,scene,camera,...offer,signal,dispatch});
+      if(!course)return;
+      const row:MapleRoadOffer={role:'R',owner:course.owner,parent:course.parent,source:course.geometry,original:course.original,
+       geometry:course.geometry,material:course.material,valid:course.current,armed:course.current};
+      return {ready:course.ready,seal:course.seal,offer:()=>course.current()?row:undefined,close:course.dispose};
+     });
+    }
+   }
+   return false;
+  }
+  const flight=()=>ui.mode==='flight'&&f.status==='flying'&&profile();
+  const v=eastCourseSeat.offer(eastCourseEpoch,f,flight);
+  if(!v)return false;
+  const pair=captureDualMaplePaint(renderer,scene,camera);
+  if(!pair){eastCourseSeat.retire();return false;}
+  try{
+   // The wrapper already verifies its own active draw descriptor. Inside
+   // it, retain all other profile and exact route checks without demanding
+   // that the function just wrapped is still exposed as the unwrapped one.
+   const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
+   const state=pair.draw([v],inDraw,body);
+   if(!state.restored||state.roles.R==='original'||state.roles.R==='lost-after-draw')eastCourseSeat.retire();
+  }catch(err){eastCourseSeat.retire();throw err;}finally{pair.close();}
+  return true;
+ };
  const paintWithSide4=()=>{
   const paint=()=>renderer.render(scene,camera);
-  if(paintMapleLane(paint))return;
+  if(paintMapleLane(paint)||paintEastWearingCourse(paint))return;
   if(harbourview&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE){
    if(harbourviewDispatch()){
     const source=roads?.ordinaryHarbourviewRoad(),epoch=harbourviewEpoch;
