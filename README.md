@@ -130,7 +130,9 @@ On **O’Leary · railway station pass**, Chase at **1200×760** (DPR 1) can
 use [authored Main Street asphalt weathering](docs/qa/oleary-main-street/)
 on a short part of the existing paved ribbon. The road finish does not widen
 the pavement or add markings. If it is not ready, Begin Flight uses the
-original road immediately. On the same standard route, two models can also
+original road immediately. A separate [asphalt service turnoff](docs/qa/oleary-service-turnoff.md)
+follows the mapped alignment beside the parking lot without delaying Begin.
+On the same standard route, two models can also
 show [authored siding and recessed windows](docs/qa/oleary-two-facades.md)
 without moving their footprints or replacing their roofs.
 

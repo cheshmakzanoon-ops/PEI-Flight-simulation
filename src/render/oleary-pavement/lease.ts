@@ -2,6 +2,7 @@
 import {BufferGeometry,BufferAttribute,Mesh,MeshStandardMaterial,DoubleSide,LessEqualDepth,CustomBlending,AddEquation,OneFactor,ZeroFactor,
  type Camera,type Scene,type WebGLRenderer,type Material,type Object3D} from 'three';
 import {KEY,SPAN,replaceAsphaltColorOnly} from './material.ts';
+import {pickServiceGeometryAtRSlot,type ServiceRoadPick} from '../oleary-service-link/road-slot.ts';
 const VERTICES=5532;
 const pin={
  position:['19a8fc5b802c81d19f48ee93de82fcfe71f75a918a0aebb3dc2efc0fcb5dd0de',3,Float32Array],
@@ -57,13 +58,18 @@ export async function prepareDetachedOlearyRoad(owner:Mesh<BufferGeometry,MeshSt
  let retired=false,active=false,disposed=false;
  function free(){if(disposed)return;disposed=true;material.dispose();}
  return {material,oldLive,retire(){retired=true;if(!active)free();},
-  draw(renderer:WebGLRenderer,scene:Scene,camera:Camera,paint:()=>void,level:0|1){
+  draw(renderer:WebGLRenderer,scene:Scene,camera:Camera,paint:()=>void,level:0|1,servicePick?:ServiceRoadPick){
    if(retired||active||!oldLive()){paint();return false;}
    const original=renderer.renderBufferDirect;
    let draws=0;
    const dispatch=function(this:WebGLRenderer,c:Camera,s:Scene,geometry:BufferGeometry,m:Material,obj:Object3D,grp:Parameters<WebGLRenderer['renderBufferDirect']>[5]){
     if(obj===owner&&s===scene&&c===camera&&geometry===geo&&m===base&&oldLive()&&!retired){
-      draws++;return original.call(this,c,s,geometry,material,obj,grp);
+      draws++;
+      // The original sorted R slot owns the released pavement material/gain.
+      // An admitted local link may extend only its geometry argument.
+      const borrowed=servicePick&&draws===1&&this===renderer&&grp===null?
+       pickServiceGeometryAtRSlot(renderer,scene,camera,owner,geo,base,servicePick):undefined;
+      return original.call(this,c,s,borrowed??geometry,material,obj,grp);
     }
     return original.call(this,c,s,geometry,m,obj,grp);
    };
