@@ -1,8 +1,9 @@
 import {KENSINGTON_MAPLE_DEPARTURE,EAST_KENSINGTON_GABLES_REVIEW} from './sim/places.ts';
 import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
 import {makeRoadFinishSession} from './render/maple-lane/road-finish/road-finish-session.ts';
-import {captureDualMaplePaint,type Offer as MapleRoadOffer} from './render/maple-lane/road-finish/dual-maple-draw.ts';
+import {type Offer as MapleRoadOffer} from './render/maple-lane/road-finish/dual-maple-draw.ts';
 import {type Offer as MapleGroundOffer} from './render/maple-lane/ground-light/shared-maple-paint.ts';
+import {captureEastGroundAndRoad,type Offer as EastStreetOffer} from './render/kensington-east-light/east-ground-and-road.ts';
 import {makeGroundFinishSession} from './render/maple-lane/ground-light/ground-flight-session.ts';
 import {reviewedGroundTexturePolicy} from './render/maple-lane/ground-light/reviewed-stock-epoch.ts';
 
@@ -1136,6 +1137,8 @@ async function run(){
  const mapleSeat=makeMapleFlightSeat<typeof f>();
  const mapleRoadSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  const eastCourseSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
+ const eastLightSeat=makeGroundFinishSession<typeof f,EastStreetOffer>();
+ const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
  const mapleGroundClock=()=>({sim:time,wall:performance.now()});
@@ -1276,6 +1279,7 @@ async function run(){
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
   eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
+  eastLightSeat.start(eastCourseEpoch,f,eastFromDispatch,mapleGroundClock());
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2120,9 +2124,9 @@ async function run(){
  const paintEastWearingCourse=(body:()=>void)=>{
   // Private exact bookmark, no implicit work on another departure or view.
   const profile=()=>mapleVisualRoom(eastCourseRoute);
-  if(!eastCourseRoute()){eastCourseSeat.retire();return false;}
+  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();return false;}
   if(ui.mode==='dispatch'){
-   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);}
+   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);}
    if(eastCourseSeat.cold(eastCourseEpoch)&&profile()){
     const offer=roads?.observeMapleOriginalRoad(),e=eastCourseEpoch;
     const p=offer&&(renderer.properties.get(offer.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
@@ -2139,21 +2143,44 @@ async function run(){
      });
     }
    }
+   if(eastLightSeat.cold(eastCourseEpoch)&&profile()){
+    const g=world.mappedFieldGround(eastLightOwners,'10-12',true)?.[0],u=g?.stock.uniforms;
+    const p=g&&(renderer.properties.get(g.stock)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
+    if(g&&p?.isReady()&&u?.hasDetail?.value===1&&u?.forestFloorMix?.value===1&&
+       typeof u.detailClock?.value==='number'&&typeof u.detailReady?.value==='number'&&u.detailClock.value-u.detailReady.value>=.9){
+     const e=eastCourseEpoch;
+     const source=()=>{
+      const now=world.mappedFieldGround(eastLightOwners,'10-12',true)?.[0];
+      return eastCourseEpoch===e&&now?.mesh===g.mesh&&now?.stock===g.stock;
+     };
+     const warm=()=>eastDispatchFlight===f&&ui.mode==='dispatch'&&profile()&&source();
+     eastLightSeat.warm(e,warm,async(signal,dispatch)=>{
+      const m=await import('./render/kensington-east-light/qualify-east-ground.ts');
+      if(!dispatch())return;
+      const g0=await m.qualifyEastGround({renderer,scene,camera,owner:g.mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,
+       signal,source,dispatch,meadow:()=>standardMeadow?.state,inDispatch:()=>ui.mode==='dispatch'});
+      if(!g0)return;
+      return{ready:g0.ready,seal:g0.ready,sample:g0.sample,offer:()=>g0.offer.valid()?g0.offer:undefined,close:g0.dispose};
+     });
+    }
+   }
    return false;
   }
   const flight=()=>ui.mode==='flight'&&f.status==='flying'&&profile();
-  const v=eastCourseSeat.offer(eastCourseEpoch,f,flight);
-  if(!v)return false;
-  const pair=captureDualMaplePaint(renderer,scene,camera);
-  if(!pair){eastCourseSeat.retire();return false;}
+  const road=eastCourseSeat.offer(eastCourseEpoch,f,flight);
+  const ground=eastLightSeat.offer(eastCourseEpoch,f,flight,mapleGroundClock());
+  const candidates:EastStreetOffer[]=[];
+  if(road?.role==='R')candidates.push({...road,role:'R'});
+  if(ground)candidates.push(ground);
+  if(!candidates.length)return false;
+  const pair=captureEastGroundAndRoad(renderer,scene,camera);
+  if(!pair){eastCourseSeat.retire();eastLightSeat.retire();return false;}
   try{
-   // The wrapper already verifies its own active draw descriptor. Inside
-   // it, retain all other profile and exact route checks without demanding
-   // that the function just wrapped is still exposed as the unwrapped one.
    const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
-   const state=pair.draw([v],inDraw,body);
-   if(!state.restored||state.roles.R==='original'||state.roles.R==='lost-after-draw')eastCourseSeat.retire();
-  }catch(err){eastCourseSeat.retire();throw err;}finally{pair.close();}
+   const state=pair.draw(candidates,inDraw,body);
+   if(!state.restored||state.roles.R==='original'||state.roles.R==='lost-after-draw')if(road)eastCourseSeat.retire();
+   if(!state.restored||state.roles.G==='original'||state.roles.G==='lost-after-draw')if(ground)eastLightSeat.retire();
+  }catch(err){eastCourseSeat.retire();eastLightSeat.retire();throw err;}finally{pair.close();}
   return true;
  };
  const paintWithSide4=()=>{
