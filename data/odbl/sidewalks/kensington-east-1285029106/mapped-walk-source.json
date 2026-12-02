@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "source": {
+    "provider": "OpenStreetMap",
+    "way": 1285029106,
+    "publicReference": "https://www.openstreetmap.org/way/1285029106",
+    "observedDatasetDate": "2026-12-02",
+    "pointOrder": "WGS84 longitude, latitude, original order",
+    "sourceSnapshotSHA256": "207a6b79869e69fb1361726b6c0f3be4a0b60c9ffb76be745107f6436233b7c4",
+    "sourceWayVersion": 2,
+    "sourceTags": {
+      "footway": "sidewalk",
+      "highway": "footway"
+    }
+  },
+  "license": "Open Database License 1.0",
+  "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "mappedCenterlineWgs84": [
+    [
+      -63.6460055,
+      46.4343524
+    ],
+    [
+      -63.6463322,
+      46.4352314
+    ],
+    [
+      -63.6467209,
+      46.4362549
+    ],
+    [
+      -63.6467359,
+      46.4362944
+    ]
+  ],
+  "illustrativeClip": {
+    "coordinatesInSimulationLocalMetresXZ": [
+      [
+        -34262.04061964891,
+        7198.132816642169
+      ],
+      [
+        -34290.62191617152,
+        7089.149915001428
+      ]
+    ],
+    "lengthM": 112.66837782159037,
+    "widthM": 1.2,
+    "sourceWidthKnown": false,
+    "sourceSurfaceKnown": false,
+    "curbKnown": false,
+    "scope": "Only a separated regular-terrain prototype section; no routing, recorded curb, paint, or surveyed material."
+  }
+}

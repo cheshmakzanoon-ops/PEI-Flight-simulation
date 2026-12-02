@@ -53,3 +53,60 @@ test('an entered error propagates once without touching foreign descriptor or le
  assert.throws(()=>x.seat.paint(x.offers,yes,yes,()=>{calls++;x.gl.renderBufferDirect=foreign;throw Error('own error');}),/own error/);
  assert.equal(calls,1);assert.equal(x.gl.renderBufferDirect,foreign);assert.equal(x.carrier.visible,false);
 });
+
+function optionalMappedWalk(x){
+ const g=new BufferGeometry();
+ g.setAttribute('position',new BufferAttribute(new Float32Array(156*3),3));
+ const m=new ShaderMaterial();
+ const mesh=new Mesh(g,m);mesh.renderOrder=9400;mesh.visible=false;x.s.add(mesh);
+ let live=true;
+ return {row:{mesh,geometry:g,material:m,current:()=>live},stop:()=>{live=false;}};
+}
+const withWalkOrder=(x,u,list)=>{
+ const {mesh:object}=u.row;
+ x.rows.opaque.push({object,geometry:object.geometry,material:object.material,group:null});
+ x.body(list??[x.G,x.Q,x.R,object]);
+};
+test('allows the mapped footpath only on one original render after both existing peers',()=>{
+ const x=fixture(),u=optionalMappedWalk(x);
+ const done=x.seat.paint(x.offers,yes,yes,()=>{
+  assert.ok(u.row.mesh.visible);
+  withWalkOrder(x,u);
+ },u.row);
+ assert.equal(done.walked,'painted');
+ assert.deepEqual(done.state,{G:'lent',Q:'lent',R:'lent'});
+ assert.equal(x.info.render.frame,1);assert.equal(x.info.render.calls,4);
+ assert.equal(x.trace.at(-1)[2],u.row.material);assert.equal(u.row.mesh.visible,false);
+});
+test('skips only the extra footpath if real G or R is absent, stale or ordered later',()=>{
+ for(const bad of ['no G','late R','stale material']){
+  const x=fixture(),u=optionalMappedWalk(x),m=u.row.mesh;
+  const list=bad==='no G'?[x.Q,x.R,m]:bad==='late R'?[x.G,x.Q,m,x.R]:[x.G,x.Q,x.R,m];
+  if(bad==='no G')x.rows.opaque.shift();
+  const done=x.seat.paint(x.offers,yes,yes,()=>{
+   if(bad==='stale material')u.stop();
+   withWalkOrder(x,u,list);
+  },u.row);
+  assert.equal(done.walked,'did-not-draw');
+  assert.equal(u.row.mesh.visible,false);
+  assert.equal(done.state.R,'lent');
+  assert.equal(x.trace.find(t=>t[0]===x.R)[2],x.offers[2].material);
+  assert.equal(x.trace.some(t=>t[0]===m),false);
+ }
+});
+test('prevents replays and cleans the extra visibility when a foreign world throws',()=>{
+ const x=fixture(),u=optionalMappedWalk(x);let count=0;
+ const fail=()=>{count++;withWalkOrder(x,u);throw Error('original world failed');};
+ assert.throws(()=>x.seat.paint(x.offers,yes,yes,fail,u.row),/original world failed/);
+ assert.equal(count,1);assert.equal(x.trace.at(-1)[0],u.row.mesh);
+ assert.equal(u.row.mesh.visible,false);assert.equal(x.gl.renderBufferDirect,x.base);
+});
+test('does not submit the mapped footpath if the opaque entry was ambiguous',()=>{
+ const x=fixture(),u=optionalMappedWalk(x),object=u.row.mesh;
+ const done=x.seat.paint(x.offers,yes,yes,()=>{
+  x.rows.opaque.push({object,geometry:object.geometry,material:object.material,group:null});
+  withWalkOrder(x,u);
+ },u.row);
+ assert.equal(done.walked,'did-not-draw');
+ assert.equal(x.info.render.calls,3);assert.equal(done.state.Q,'lent');
+});

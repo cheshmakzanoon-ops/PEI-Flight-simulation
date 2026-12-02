@@ -1,4 +1,6 @@
-import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer} from './render/kensington-east-buildings/sorted-east.ts';
+import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer,type WalkOverlay as EastWalkOverlay} from './render/kensington-east-buildings/sorted-east.ts';
+import type {qualifyEastGround} from './render/kensington-east-light/qualify-east-ground.ts';
+import type {prepareEastCourseOption} from './render/kensington-east-course/prepare-course-option.ts';
 import {eastFrontReveal} from './render/kensington-east-buildings/near-frontages.ts';
 import type {Prepared as EastPreparedFaces} from './render/kensington-east-buildings/prepare-clean-facades.ts';
 import type {qualifyEastDistrict} from './render/kensington-east-district/qualify-district-material.ts';
@@ -1141,6 +1143,10 @@ async function run(){
  const mapleSeat=makeMapleFlightSeat<typeof f>();
  const mapleRoadSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  const eastCourseSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
+ const eastWalkSeat=makeRoadFinishSession<typeof f,EastWalkOverlay>();
+ let eastWalkGround:Awaited<ReturnType<typeof qualifyEastGround>>;
+ let eastWalkRoad:Awaited<ReturnType<typeof prepareEastCourseOption>>;
+ let eastWalkBeginEpoch:object|undefined,eastWalkDrew=false;
  const eastLightSeat=makeGroundFinishSession<typeof f,EastStreetOffer>();
  const eastBuildingSeat=makeRoadFinishSession<typeof f,EastPreparedFaces>();
  type PreparedEastDistrict=NonNullable<Awaited<ReturnType<typeof qualifyEastDistrict>>>;
@@ -1287,8 +1293,14 @@ async function run(){
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
-  eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
-  eastLightSeat.start(eastCourseEpoch,f,eastFromDispatch,mapleGroundClock());
+  const eastRoadAtBegin=eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
+  const eastGroundAtBegin=eastLightSeat.start(eastCourseEpoch,f,eastFromDispatch,mapleGroundClock());
+  // Dispatch's flight object was replaced by reposition() above. The
+  // only handoff for a prepared local path is this trusted Start callback.
+  eastWalkDrew=false;
+  eastWalkBeginEpoch=eastFromDispatch&&eastRoadAtBegin&&eastGroundAtBegin?eastCourseEpoch:undefined;
+  try{eastWalkSeat.start(eastCourseEpoch,f,eastWalkBeginEpoch===eastCourseEpoch);}
+  finally{eastWalkBeginEpoch=undefined;}
   const eastBaseStarted=eastBuildingSeat.start(eastCourseEpoch,f,eastFromDispatch);
   eastDistrictSeat.start(eastCourseEpoch,f,eastFromDispatch&&eastBaseStarted);
   eastDistrictBase=undefined;
@@ -2136,9 +2148,16 @@ async function run(){
  const paintEastWearingCourse=(body:()=>void)=>{
   // Private exact bookmark, no implicit work on another departure or view.
   const profile=()=>mapleVisualRoom(eastCourseRoute);
-  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();eastBuildingSeat.retire();eastDistrictBase=undefined;eastDistrictSeat.retire();return false;}
+  if(!eastCourseRoute()){
+   eastWalkSeat.retire();eastWalkGround=eastWalkRoad=undefined;eastWalkDrew=false;
+   eastCourseSeat.retire();eastLightSeat.retire();eastBuildingSeat.retire();eastDistrictBase=undefined;eastDistrictSeat.retire();return false;
+  }
   if(ui.mode==='dispatch'){
-   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);eastBuildingSeat.reset(eastCourseEpoch);eastDistrictSeat.reset(eastCourseEpoch);eastDistrictBase=undefined;}
+   if(eastDispatchFlight!==f){
+    eastDispatchFlight=f;eastCourseEpoch={};eastWalkSeat.reset(eastCourseEpoch);eastWalkGround=eastWalkRoad=undefined;eastWalkDrew=false;
+    eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);
+    eastBuildingSeat.reset(eastCourseEpoch);eastDistrictSeat.reset(eastCourseEpoch);eastDistrictBase=undefined;
+   }
    if(eastCourseSeat.cold(eastCourseEpoch)&&profile()){
     const offer=roads?.observeMapleOriginalRoad(),e=eastCourseEpoch;
     const p=offer&&(renderer.properties.get(offer.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
@@ -2149,6 +2168,7 @@ async function run(){
       if(!dispatch())return;
       const course=await m.prepareEastCourseOption({renderer,scene,camera,...offer,signal,dispatch});
       if(!course)return;
+      if(dispatch())eastWalkRoad=course;
       const row:MapleRoadOffer={role:'R',owner:course.owner,parent:course.parent,source:course.geometry,original:course.original,
        geometry:course.geometry,material:course.material,valid:course.current,armed:course.current};
       return {ready:course.ready,seal:course.seal,offer:()=>course.current()?row:undefined,close:course.dispose};
@@ -2198,15 +2218,37 @@ async function run(){
       const g0=await m.qualifyEastGround({renderer,scene,camera,owner:g.mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,
        signal,source,dispatch,meadow:()=>standardMeadow?.state,inDispatch:()=>ui.mode==='dispatch'});
       if(!g0)return;
+      if(dispatch())eastWalkGround=g0;
       return{ready:g0.ready,seal:g0.ready,sample:g0.sample,offer:()=>g0.offer.valid()?g0.offer:undefined,close:g0.dispose};
      });
     }
+   }
+   const bg=eastWalkGround,br=eastWalkRoad;
+   if(bg?.ready()&&br?.ready()&&eastWalkSeat.cold(eastCourseEpoch)&&profile()){
+    const epoch=eastCourseEpoch;
+    const same=()=>epoch===eastCourseEpoch&&bg===eastWalkGround&&br===eastWalkRoad&&br.current();
+    const warm=()=>same()&&ui.mode==='dispatch'&&eastDispatchFlight===f&&profile();
+    eastWalkSeat.warm(epoch,warm,async(signal,dispatch)=>{
+     const v=await import('./render/kensington-mapped-walk/qualify-authority.ts');
+     if(!dispatch())return;
+     const p=await v.prepareKensingtonWalk({renderer,scene,camera,ground:bg,signal,dispatch,
+      room:()=>same()&&mapleVisualRoom(eastCourseRoute,false),
+      beforeBegin:()=>same()&&ui.mode==='dispatch'&&(eastDispatchFlight===f||eastWalkBeginEpoch===epoch),
+      flight:()=>same()&&ui.mode==='flight'&&f.status==='flying',
+      altitude:()=>Math.max(0,camera.position.y-world.visualGroundHeight(camera.position.x,camera.position.z))});
+     if(p)return {ready:p.ready,seal:p.begin,offer:p.offer,close:p.release};
+    });
    }
    return false;
   }
   const flight=()=>ui.mode==='flight'&&f.status==='flying'&&profile();
   const road=eastCourseSeat.offer(eastCourseEpoch,f,flight);
   const ground=eastLightSeat.offer(eastCourseEpoch,f,flight,mapleGroundClock());
+  const walk=road&&ground?eastWalkSeat.offer(eastCourseEpoch,f,flight):undefined;
+  const walkEnd=(out:'not-in-body'|'did-not-draw'|'painted'|'lost-after-draw'|undefined)=>{
+   if(out==='painted')eastWalkDrew=true;
+   if(out==='lost-after-draw'||out==='did-not-draw'&&eastWalkDrew)eastWalkSeat.retire();
+  };
   const candidates:EastStreetOffer[]=[];
   if(road?.role==='R')candidates.push({...road,role:'R'});
   if(ground)candidates.push(ground);
@@ -2224,7 +2266,7 @@ async function run(){
      const labeled=packed.withOffer(chart,1,reveal,q=>{
       if(!q)return;
       const frame=renderer.info.render.frame;
-      const invoke=(trial:EastBuildingOffer)=>lender.paint([trial,...candidates],()=>inDraw()&&lender.unwrapped(),inDraw,body);
+      const invoke=(trial:EastBuildingOffer)=>lender.paint([trial,...candidates],()=>inDraw()&&lender.unwrapped(),inDraw,body,walk);
       if(district){
        const v=district.offer(q,reveal,x=>x?invoke(x):undefined);
        if(v){usedDistrict=true;return v;}
@@ -2236,22 +2278,37 @@ async function run(){
      if(labeled){
       const lost=(x:'original'|'culled'|'lent'|'lost-after-draw')=>!labeled.restored||x==='original'||x==='lost-after-draw';
       if(lost(labeled.state.Q)){if(usedDistrict)eastDistrictSeat.retire();else{eastDistrictSeat.retire();eastBuildingSeat.retire();}}
-      if(road&&lost(labeled.state.R))eastCourseSeat.retire();
-      if(ground&&lost(labeled.state.G))eastLightSeat.retire();
+      walkEnd(labeled.walked);
+      if(road&&lost(labeled.state.R)){eastWalkSeat.retire();eastCourseSeat.retire();}
+      if(ground&&lost(labeled.state.G)){eastWalkSeat.retire();eastLightSeat.retire();}
       return true;
      }
-    }catch(err){eastDistrictSeat.retire();eastBuildingSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
+    }catch(err){eastWalkSeat.retire();eastDistrictSeat.retire();eastBuildingSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
    }
   }
   if(!candidates.length)return false;
+  if(walk&&road&&ground){
+   const joint=captureEastBuildingsAndPeers(renderer,scene,camera);
+   if(joint)try{
+    const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
+    const state=joint.paint(candidates,()=>inDraw()&&joint.unwrapped(),inDraw,body,walk);
+    if(state){
+     walkEnd(state.walked);
+     const lost=(v:'original'|'culled'|'lent'|'lost-after-draw')=>!state.restored||v==='original'||v==='lost-after-draw';
+     if(lost(state.state.G)){eastWalkSeat.retire();eastLightSeat.retire();}
+     if(lost(state.state.R)){eastWalkSeat.retire();eastCourseSeat.retire();}
+     return true;
+    }
+   }catch(err){eastWalkSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
+  }
   const pair=captureEastGroundAndRoad(renderer,scene,camera);
-  if(!pair){eastCourseSeat.retire();eastLightSeat.retire();return false;}
+  if(!pair){eastWalkSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();return false;}
   try{
    const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
    const state=pair.draw(candidates,inDraw,body);
    if(!state.restored||state.roles.R==='original'||state.roles.R==='lost-after-draw')if(road)eastCourseSeat.retire();
    if(!state.restored||state.roles.G==='original'||state.roles.G==='lost-after-draw')if(ground)eastLightSeat.retire();
-  }catch(err){eastCourseSeat.retire();eastLightSeat.retire();throw err;}finally{pair.close();}
+  }catch(err){eastWalkSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}finally{pair.close();}
   return true;
  };
  const paintWithSide4=()=>{

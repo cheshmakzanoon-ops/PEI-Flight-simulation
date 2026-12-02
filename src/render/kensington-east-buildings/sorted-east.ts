@@ -10,6 +10,8 @@ export type Offer=Readonly<{
  geometry:BufferGeometry;material:Material;carrier?:Owner;
  valid:()=>boolean;armed:()=>boolean;
 }>;
+export type WalkOverlay=Readonly<{mesh:Owner;geometry:BufferGeometry;material:Material;current:()=>boolean}>;
+type WalkResult='not-in-body'|'did-not-draw'|'painted'|'lost-after-draw';
 const yes=(p:()=>boolean)=>{try{return p()===true;}catch{return false;}};
 const ds=(a:PropertyDescriptor|undefined,b:PropertyDescriptor)=>!!a&&Object.hasOwn(a,'value')&&a.value===b.value&&
  a.writable===b.writable&&a.configurable===b.configurable&&a.enumerable===b.enumerable;
@@ -44,7 +46,7 @@ export function exactEastRows(r:WebGLRenderer,s:Scene,c:Camera){
    (q.role==='R'||q.parent===s)&&(isQ||same)&&geo(q.source,count,isG)&&geo(q.geometry,isQ&&!same?29334:count,isG)&&
    (same?!q.carrier:exactCarrier())&&yes(q.valid);
  }
- function paint(input:readonly Offer[],unwrapped:()=>boolean,inside:()=>boolean,body:()=>void){
+ function paint(input:readonly Offer[],unwrapped:()=>boolean,inside:()=>boolean,body:()=>void,walk?:WalkOverlay){
   if(inPaint)throw Error('East scenery draw may not re-enter');
   if(!yes(unwrapped)||!ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),original)||input.length>3||
    new Set(input.map(v=>v.role)).size!==input.length||new Set(input.map(v=>v.owner)).size!==input.length)return;
@@ -53,9 +55,35 @@ export function exactEastRows(r:WebGLRenderer,s:Scene,c:Camera){
   for(const v of input)if(!v.carrier?.visible&&live(v)&&yes(v.armed)){offers.set(v.owner,v);states[v.role]='culled';}
   if(!offers.size){body();return {state:states,restored:ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),original)};}
   const carrier=[...offers.values()].find(v=>v.role==='Q')?.carrier;
+  const peers=[...offers.values()],g=peers.find(x=>x.role==='G'),rr=peers.find(x=>x.role==='R');
+  const validWalk=()=>!!walk&&!!g&&!!rr&&walk.mesh!==carrier&&!offers.has(walk.mesh)&&walk.mesh.parent===s&&
+   walk.mesh.geometry===walk.geometry&&walk.mesh.material===walk.material&&walk.mesh.layers.test(c.layers)&&
+   walk.mesh.renderOrder===9400&&meshInert(walk.mesh)&&inert(walk.material)&&
+   walk.material.visible&&!walk.material.transparent&&walk.material.depthTest&&walk.material.depthWrite&&walk.material.colorWrite&&
+   geo(walk.geometry,156)&&yes(walk.current);
+  const keep=!!walk&&!walk.mesh.visible&&yes(validWalk);
+  const walking:{result:WalkResult}={result:'not-in-body'};let walkCalls=0;
   const done=new Set<Role>(),found=new Set<Role>(),frame=r.info.render.frame;
   const any=(a:readonly {object:Object3D}[],o:Offer)=>a.some(x=>x.object===o.owner||x.object===o.carrier);
   function owned(this:WebGLRenderer,...a:Parameters<Direct>){
+   // Conditioning a new object never invokes a second world body. If the
+   // two unchanged ordinary owners have not returned, skip only this mesh.
+   if(walk&&a[4]===walk.mesh){
+    if(++walkCalls!==1){if(walking.result==='painted')walking.result='lost-after-draw';return;}
+    const qualified=keep&&!!g&&!!rr&&this===r&&ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),active)&&
+     r.info.render.frame===frame+1&&yes(inside)&&states.G==='lent'&&states.R==='lent'&&live(g)&&live(rr)&&
+     walk.mesh.visible&&yes(validWalk)&&a[0]===c&&a[1]===s&&a[2]===walk.geometry&&a[3]===walk.material&&a[5]===null;
+    if(!qualified){walking.result='did-not-draw';return;}
+    const lists=r.renderLists.get(s,0),rows=lists.opaque.filter(q=>q.object===walk.mesh);
+    if(rows.length!==1||rows[0].geometry!==walk.geometry||rows[0].material!==walk.material||rows[0].group!==null||
+       lists.transparent.some(q=>q.object===walk.mesh)||lists.transmissive.some(q=>q.object===walk.mesh)){
+     walking.result='did-not-draw';return;
+    }
+    const before=r.info.render.calls;
+    const q=Reflect.apply(base,this,a);
+    walking.result=r.info.render.calls===before+1?'painted':'lost-after-draw';
+    return q;
+   }
    const o=offers.get(a[4] as Owner);if(!o)return Reflect.apply(base,this,a);
    const fallback=()=>{states[o.role]=done.has(o.role)?'lost-after-draw':'original';return Reflect.apply(base,this,a);};
    // Never require the *old* exposed function here. Never query the
@@ -78,10 +106,12 @@ export function exactEastRows(r:WebGLRenderer,s:Scene,c:Camera){
   inPaint=true;let restored=false;
   try{
    if(carrier)carrier.visible=true;
+   if(keep&&walk)walk.mesh.visible=true;
    // Once entered, foreign callback errors propagate; no replay.
    body();
   }finally{
    if(carrier)carrier.visible=false;
+   if(keep&&walk)walk.mesh.visible=false;
    if(ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),active))
       restored=Reflect.defineProperty(r,'renderBufferDirect',original)&&ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),original);
    inPaint=false;
@@ -93,7 +123,8 @@ export function exactEastRows(r:WebGLRenderer,s:Scene,c:Camera){
    else if(states[o.role]==='culled'&&(!rows||!live(o)||any(rows.opaque,o)||any(rows.transparent,o)||any(rows.transmissive,o)))
     states[o.role]='original';
   }
-  return {state:states,restored};
+  if(walking.result==='painted'&&(!exactWorld||!yes(validWalk)||states.R!=='lent'||states.G!=='lent'))walking.result='lost-after-draw';
+  return walk?{state:states,restored,walked:walking.result}:{state:states,restored};
  }
  return {unwrapped:()=>ds(Object.getOwnPropertyDescriptor(r,'renderBufferDirect'),original),paint};
 }
