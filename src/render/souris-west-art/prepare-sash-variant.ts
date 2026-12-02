@@ -16,6 +16,7 @@ type Input=Readonly<{
  sourceShader:readonly [string,string];resultShader:readonly [string,string];resultIndex:string;
  tail:Readonly<Record<string,BufferAttribute>>;
  faces:Parameters<typeof composeWestSiding>[2];
+ onCoverReady?:(input:Readonly<{geometry:BufferGeometry;material:ShaderMaterial;stillDispatch():boolean}>)=>void;
 }>;
 const b64=(a:Uint8Array)=>[...a].map(b=>b.toString(16).padStart(2,'0')).join('');
 const hash=async (b:Uint8Array<ArrayBuffer>)=>b64(new Uint8Array(await crypto.subtle.digest('SHA-256',b)));
@@ -149,8 +150,11 @@ export async function prepareSashVariant(o:Input){
      if(!art)return;
      const alternate=branch(art);
      // A compiled optional material shares the existing buffer and carrier.
-     options.offer({candidate:alternate,eligible:()=>active&&preparing()&&art.alive(),
+     const offered=options.offer({candidate:alternate,eligible:()=>active&&preparing()&&art.alive(),
        release:()=>art.material.dispose()});
+     if(offered&&o.onCoverReady)try{o.onCoverReady(Object.freeze({
+       geometry:z,material:art.material,stillDispatch:()=>optionFence()&&art.alive()
+     }));}catch{/* refinement must not veto the previously offered Cover */}
     })().catch(()=>{ /* A failed enhancement leaves the original windows ready. */ });
    },
    seal(){

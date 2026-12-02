@@ -2,10 +2,13 @@ import {Mesh,Object3D,type BufferGeometry,type Material,type PerspectiveCamera,t
 type Direct=WebGLRenderer['renderBufferDirect'];
 type Owner=Mesh<BufferGeometry,Material>;
 type Replacement=Readonly<{source:BufferGeometry;art:BufferGeometry;material:Material;carrier:Owner;current:()=>boolean}>;
+type ReturnOffer=Readonly<{old:BufferGeometry;incumbent:Material;geometry:BufferGeometry;material:Material;
+ carrier:Owner;current:()=>boolean;nativeAtOwnedRow:()=>boolean}>;
 type Dispatch=Readonly<{
  renderer:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;owner:Owner;
  sourceMaterial:Material;branch:()=>Replacement|undefined;permit:()=>boolean;
- chooseMaterial?:()=>Material|undefined
+ chooseMaterial?:()=>Material|undefined;
+ chooseReturn?:()=>ReturnOffer|undefined;retireReturn?:()=>void
 }>;
 /** Must be called INSIDE Side4's painter. Never uses the owner before Side4's
  * renderer gate or adds/removes the separate original wall. Preparation and
@@ -27,7 +30,17 @@ export function makePostSide4Draw(o:Dispatch){
   const b=check(o.branch);
   if(!b||!check(b.current)||!topology(b)||b.carrier.visible)return fallback();
   const frame=r.info.render.frame,carrier=b.carrier;
-  let called=false,invalid=false,actual=false,restored=false,attempted=false;
+  const request=o.chooseReturn?check(o.chooseReturn):undefined;
+  const childTopology=(w:ReturnOffer)=>w.old===b.art&&w.incumbent!==stockMaterial&&w.material!==stockMaterial&&
+   w.material!==w.incumbent&&w.material.visible&&!w.material.transparent&&w.geometry!==b.source&&w.geometry!==b.art&&
+   w.carrier!==owner&&w.carrier!==carrier&&w.carrier.parent===scene&&w.carrier.geometry===w.geometry&&
+   !w.carrier.material.visible&&!w.carrier.frustumCulled&&w.carrier.layers.mask===owner.layers.mask;
+  const extra=request&&!request.carrier.visible&&childTopology(request)?request:undefined;
+  const sameDescriptor=()=>{
+   const q=Object.getOwnPropertyDescriptor(r,'renderBufferDirect');
+   return q?.value===partial&&q.configurable===attr.configurable&&q.enumerable===attr.enumerable&&q.writable===attr.writable;
+  };
+  let called=false,invalid=false,actual=false,restored=false,attempted=false,usedReturn=false,returnLost=false;
   function partial(this:WebGLRenderer,...args:Parameters<Direct>){
    if(args[4]!==owner)return Reflect.apply(base,this,args);
    const valid=!called&&!retired&&this===r&&r.renderBufferDirect===partial&&r.info.render.frame===frame+1&&
@@ -42,21 +55,31 @@ export function makePostSide4Draw(o:Dispatch){
     invalid=true;return Reflect.apply(base,this,args);
    }
    const selected=o.chooseMaterial?check(o.chooseMaterial)??b!.material:b!.material;
+   const child=extra&&extra.incumbent===selected&&sameDescriptor()&&extra.carrier.visible&&
+    childTopology(extra)&&!list.opaque.some(i=>i.object===extra.carrier)&&
+    !list.transparent.some(i=>i.object===extra.carrier)&&!list.transmissive.some(i=>i.object===extra.carrier)&&
+    check(extra.nativeAtOwnedRow)===true?extra:undefined;
+   if(extra?.incumbent===selected&&!child)returnLost=true;
    const draws=r.info.render.calls;
-   attempted=true;
-   const out=Reflect.apply(base,this,[args[0],args[1],b!.art,selected,args[4],args[5]]);
-   actual=r.info.render.calls===draws+1;invalid||=!actual;
+   attempted=true;usedReturn=!!child;
+   const out=Reflect.apply(base,this,[args[0],args[1],child?.geometry??b!.art,child?.material??selected,args[4],args[5]]);
+   actual=r.info.render.calls===draws+1;
+   if(child)returnLost||=!actual;else invalid||=!actual;
    return out;
   }
   busy=true;
   try{
    try{Object.defineProperty(r,'renderBufferDirect',{...attr,value:partial});}catch{return fallback();}
    carrier.visible=true;
+   if(extra)extra.carrier.visible=true;
    try{body();}
+   catch(e){if(usedReturn)returnLost=true;throw e;}
    finally{
+    if(extra)extra.carrier.visible=false;
     carrier.visible=false;
     // Do not overwrite a distinct subsequently installed renderer callback.
-    if(r.renderBufferDirect===partial){Object.defineProperty(r,'renderBufferDirect',attr);restored=true;}
+    if(sameDescriptor()){Object.defineProperty(r,'renderBufferDirect',attr);restored=true;}
+    if(returnLost&&o.retireReturn)check(o.retireReturn);
    }
    if(!restored||invalid||r.info.render.frame!==frame+1||!topology(b)||!check(b.current))return attempted?'lost-after-draw' as const:'stock' as const;
    return actual?'authored' as const:'not-visible' as const;

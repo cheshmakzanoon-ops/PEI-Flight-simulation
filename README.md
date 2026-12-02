@@ -124,7 +124,7 @@ finish](docs/qa/souris-harbour-buildings.md) gives the original shells individua
 siding, frames, and real recessed openings. Their roofs, existing road, and
 terrain stay in place. When the companion [roof finish](docs/qa/souris-harbour-roof-finish.md)
 is ready, it adds distinct tones and seams to the same original thirteen cap
-triangles; the façades do not wait for it.
+triangles; the façades do not wait for it. The same pass can add [recessed windows on one side wall](docs/qa/souris-framed-return.md).
 
 On **O’Leary · railway station pass**, Chase at **1200×760** (DPR 1) can
 use [authored Main Street asphalt weathering](docs/qa/oleary-main-street/)
