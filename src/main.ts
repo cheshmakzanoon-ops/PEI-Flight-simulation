@@ -1,3 +1,6 @@
+import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer} from './render/kensington-east-buildings/sorted-east.ts';
+import {eastFrontReveal} from './render/kensington-east-buildings/near-frontages.ts';
+import type {Prepared as EastPreparedFaces} from './render/kensington-east-buildings/prepare-clean-facades.ts';
 import {KENSINGTON_MAPLE_DEPARTURE,EAST_KENSINGTON_GABLES_REVIEW} from './sim/places.ts';
 import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
 import {makeRoadFinishSession} from './render/maple-lane/road-finish/road-finish-session.ts';
@@ -1138,6 +1141,7 @@ async function run(){
  const mapleRoadSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  const eastCourseSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  const eastLightSeat=makeGroundFinishSession<typeof f,EastStreetOffer>();
+ const eastBuildingSeat=makeRoadFinishSession<typeof f,EastPreparedFaces>();
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1280,6 +1284,7 @@ async function run(){
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
   eastCourseSeat.start(eastCourseEpoch,f,eastFromDispatch);
   eastLightSeat.start(eastCourseEpoch,f,eastFromDispatch,mapleGroundClock());
+  eastBuildingSeat.start(eastCourseEpoch,f,eastFromDispatch);
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2124,9 +2129,9 @@ async function run(){
  const paintEastWearingCourse=(body:()=>void)=>{
   // Private exact bookmark, no implicit work on another departure or view.
   const profile=()=>mapleVisualRoom(eastCourseRoute);
-  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();return false;}
+  if(!eastCourseRoute()){eastCourseSeat.retire();eastLightSeat.retire();eastBuildingSeat.retire();return false;}
   if(ui.mode==='dispatch'){
-   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);}
+   if(eastDispatchFlight!==f){eastDispatchFlight=f;eastCourseEpoch={};eastCourseSeat.reset(eastCourseEpoch);eastLightSeat.reset(eastCourseEpoch);eastBuildingSeat.reset(eastCourseEpoch);}
    if(eastCourseSeat.cold(eastCourseEpoch)&&profile()){
     const offer=roads?.observeMapleOriginalRoad(),e=eastCourseEpoch;
     const p=offer&&(renderer.properties.get(offer.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram;
@@ -2140,6 +2145,20 @@ async function run(){
       const row:MapleRoadOffer={role:'R',owner:course.owner,parent:course.parent,source:course.geometry,original:course.original,
        geometry:course.geometry,material:course.material,valid:course.current,armed:course.current};
       return {ready:course.ready,seal:course.seal,offer:()=>course.current()?row:undefined,close:course.dispose};
+     });
+    }
+   }
+   if(eastBuildingSeat.cold(eastCourseEpoch)&&profile()){
+    const a=buildings?.observeMapleOriginal(),e=eastCourseEpoch;
+    const linked=a&&(renderer.properties.get(a.owner.material) as {currentProgram?:{isReady:()=>boolean}}).currentProgram;
+    if(a&&linked?.isReady()){
+     const permitted=()=>e===eastCourseEpoch&&eastDispatchFlight===f&&ui.mode==='dispatch'&&profile()&&a.exists();
+     eastBuildingSeat.warm(e,permitted,async(signal,dispatch)=>{
+      const m=await import('./render/kensington-east-buildings/prepare-clean-facades.ts');
+      if(!dispatch())return;
+      const pack=await m.prepareCleanEastFaces({...a,renderer,scene,camera,signal,dispatch,room:()=>mapleVisualRoom(eastCourseRoute,false)});
+      if(!pack)return;
+      return{ready:pack.ready,seal:pack.ready,offer:()=>pack.ready()?pack:undefined,close:pack.close};
      });
     }
    }
@@ -2172,6 +2191,30 @@ async function run(){
   const candidates:EastStreetOffer[]=[];
   if(road?.role==='R')candidates.push({...road,role:'R'});
   if(ground)candidates.push(ground);
+  const packed=eastBuildingSeat.offer(eastCourseEpoch,f,flight);
+  if(packed){
+   const P=camera.projectionMatrix.elements.map(Math.fround), V=camera.matrixWorldInverse.elements.map(Math.fround);
+   const reveal=eastFrontReveal(P,V);
+   if(reveal>0){
+    const chart=packed.charts(P,V);
+    const lender=chart&&captureEastBuildingsAndPeers(renderer,scene,camera);
+    if(lender)try{
+     const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&mapleVisualRoom(eastCourseRoute,false);
+     const labeled=packed.withOffer(chart,1,reveal,q=>{
+      if(!q)return;
+      const offers:EastBuildingOffer[]=[q,...candidates];
+      return lender.paint(offers,()=>inDraw()&&lender.unwrapped(),inDraw,body);
+     });
+     if(labeled){
+      const lost=(x:'original'|'culled'|'lent'|'lost-after-draw')=>!labeled.restored||x==='original'||x==='lost-after-draw';
+      if(lost(labeled.state.Q))eastBuildingSeat.retire();
+      if(road&&lost(labeled.state.R))eastCourseSeat.retire();
+      if(ground&&lost(labeled.state.G))eastLightSeat.retire();
+      return true;
+     }
+    }catch(err){eastBuildingSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}
+   }
+  }
   if(!candidates.length)return false;
   const pair=captureEastGroundAndRoad(renderer,scene,camera);
   if(!pair){eastCourseSeat.retire();eastLightSeat.retire();return false;}
