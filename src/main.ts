@@ -1,3 +1,5 @@
+import {WEST_DAYLIGHT_WORKBENCH} from './render/kensington-west-daylight/authority.ts';
+import type {prepareWestGroundDaylight} from './render/kensington-west-daylight/prepare-west-ground-daylight.ts';
 import {WEST_HISTORICAL_ROAD_WORKBENCH} from './render/kensington-west-street/authority.ts';
 import type {prepareHistoricalVictoriaRoad} from './render/kensington-west-street/prepare-historical-victoria-road.ts';
 import type {paintConservedWestStreet} from './render/kensington-west-street/conserved-composition.ts';
@@ -1176,7 +1178,11 @@ async function run(){
  let historicRoad:PreparedHistoricRoad|undefined,historicPainter:typeof paintConservedWestStreet|undefined;
  let historicAttempt:typeof f|undefined,historicFlight:typeof f|undefined,historicToken:object|undefined;
  const retireHistoricRoad=()=>{historicToken=undefined;historicPainter=undefined;historicRoad?.dispose();historicRoad=undefined;historicFlight=undefined;};
- const retireE1=()=>{retireHistoricRoad();retireVictorianBlock();e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
+ type PreparedWestDaylight=NonNullable<Awaited<ReturnType<typeof prepareWestGroundDaylight>>>;
+ let westDaylight:PreparedWestDaylight|undefined,daylightPainter:typeof paintConservedWestStreet|undefined;
+ let daylightAttempt:typeof f|undefined,daylightFlight:typeof f|undefined,daylightToken:object|undefined;
+ const retireWestDaylight=()=>{daylightToken=undefined;daylightPainter=undefined;westDaylight?.close();westDaylight=undefined;daylightFlight=undefined;};
+ const retireE1=()=>{retireWestDaylight();retireHistoricRoad();retireVictorianBlock();e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1319,10 +1325,14 @@ async function run(){
   else if(requestedBuildingPreview||!victorianBlock?.begin())retireVictorianBlock();
   const armHistoric=!!historicRoad&&armE1&&!requestedBuildingPreview&&historicRoad.seal();
   if(!armHistoric)retireHistoricRoad();
+  const armDaylight=!!westDaylight&&!!victorianBlock&&armHistoric&&westDaylight.ready();
+  if(!armDaylight)retireWestDaylight();
+
 
   reposition(i);
   if(armE1)e1Flight=f;
   if(armHistoric)historicFlight=f;
+  if(armDaylight)daylightFlight=f;
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
@@ -2392,6 +2402,29 @@ async function run(){
    if(candidate&&candidate.ready()&&dispatch()){historicRoad=candidate;historicPainter=sort.paintConservedWestStreet;candidate=undefined;}
   })().catch(()=>{}).finally(()=>candidate?.dispose());
  };
+ const warmWestDaylight=()=>{
+  if(!WEST_DAYLIGHT_WORKBENCH||ui.mode!=='dispatch'||!e1Room()||!e1Pending||
+   e1Pending.flight!==f||e1Pending.signal.signal.aborted||daylightAttempt===f)return;
+  const pending=e1Pending,original=()=>world.mappedFieldGround(privateBlockEmpty,'10-12',true)?.[0];
+  const soil=original();
+  if(!soil||!(soil.stock instanceof THREE.ShaderMaterial)||soil.mesh.material!==soil.stock||
+    !(renderer.properties.get(soil.stock)as{currentProgram?:{isReady:()=>boolean}}).currentProgram?.isReady())return;
+  const owner=soil.mesh as THREE.Mesh<THREE.BufferGeometry,THREE.ShaderMaterial>,token={};
+  daylightAttempt=f;daylightToken=token;
+  const source=()=>{const q=original();return q?.mesh===soil.mesh&&q?.stock===soil.stock;};
+  const compiling=()=>daylightToken===token&&e1Pending===pending&&f===pending.flight&&ui.mode==='dispatch'&&e1Room()&&source();
+  const active=()=>daylightToken===token&&daylightFlight===f&&f===e1Flight&&ui.mode==='flight'&&f.status==='flying'&&e1Room(false)&&source();
+  let candidate:PreparedWestDaylight|undefined;
+  void (async()=>{
+   const [material,asset,sort,view]=await Promise.all([import('./render/kensington-west-daylight/prepare-west-ground-daylight.ts'),
+    import('./render/kensington-west-daylight/authority.ts'),import('./render/kensington-west-street/conserved-composition.ts'),
+    import('./render/kensington-victorian-block/prepare.ts')]);
+   if(!compiling())return;
+   candidate=await material.prepareWestGroundDaylight({owner,renderer,scene,camera,gz:Uint8Array.from(atob(asset.DAYLIGHT_GZIP),c=>c.charCodeAt(0)),
+    signal:pending.signal.signal,source,compiling,active:()=>active()&&view.cameraInBlockSurvey(camera)});
+   if(candidate&&candidate.ready()&&compiling()){westDaylight=candidate;daylightPainter=sort.paintConservedWestStreet;candidate=undefined;}
+  })().catch(()=>{}).finally(()=>candidate?.close());
+ };
  const paintE1=(paint:()=>void)=>{
   if(!e1Route()){retireE1();return false;}
   if(ui.mode==='dispatch'){
@@ -2419,6 +2452,7 @@ async function run(){
    }
    warmVictorianBlock();
    warmHistoricRoad();
+   warmWestDaylight();
    return false;
   }
   if(e1Flight!==f||ui.mode!=='flight'||!e1Room()){retireE1();return false;}
@@ -2431,14 +2465,17 @@ async function run(){
    role:'R',owner:h.owner,parent:h.parent,source:h.geometry,original:h.original,geometry:h.geometry,
    material:h.material,valid:liveHistoric,armed:liveHistoric,
   }:undefined;
-  if(block&&stripe&&historicPainter)try{
-   const outcome=historicPainter(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint,{R:stripe});
+  const bright=westDaylight?.offer,phase=historicPainter??daylightPainter;
+  const ground=block&&stripe&&daylightFlight===f&&bright?.valid()?bright:undefined;
+  if(block&&(stripe||ground)&&phase)try{
+   const outcome=phase(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint,{G:ground,R:stripe});
    if(outcome){
     if(!outcome.restored||outcome.surfaces.R==='lost-after-draw')retireHistoricRoad();
+    if(!outcome.restored||outcome.surfaces.G==='lost-after-draw'||(ground&&(outcome.surfaces.R!=='replaced'||outcome.state!=='block')))retireWestDaylight();
     if(!outcome.restored||outcome.state==='lost-after-draw')retireVictorianBlock();
     return true;
    }
-  }catch(err){retireHistoricRoad();retireVictorianBlock();throw err;}
+  }catch(err){retireWestDaylight();retireHistoricRoad();retireVictorianBlock();throw err;}
   if(block&&blockPainter)try{
    const outcome=blockPainter(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint);
    if(outcome){
@@ -2449,7 +2486,7 @@ async function run(){
   }catch(err){retireVictorianBlock();throw err;}
   const scope=captureEastBuildingsAndPeers(renderer,scene,camera);
   if(!scope){retireE1();return false;}
-  const out=scope.paint(stripe?[slot,stripe]:[slot],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
+  const out=scope.paint([slot,...(stripe?[stripe]:[])],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
   if(!out){retireE1();return false;}
   if(stripe&&(!out.restored||out.state.R==='lost-after-draw'))retireHistoricRoad();
   if(!out.restored||out.state.Q==='original'||out.state.Q==='lost-after-draw')retireE1();
