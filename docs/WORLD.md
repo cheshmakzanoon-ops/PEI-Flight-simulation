@@ -207,6 +207,8 @@ The [measured O’Leary railway-approach roof](qa/oleary-compound-roof.md) repla
 
 ## Woodland height and clearance
 
+The offline [neighbourhood vegetation screen](../tools/geodata/cover-evidence/README.md) identifies places worth a separate scenery study from registered optical and elevation data. Its report does not place vegetation or change terrain.
+
 [Measured provincial stand heights](qa/forest-height-stream.md) set the
 local canopy scale where inventory coverage is available. The optional
 layer does not place individual trees or affect collision.
