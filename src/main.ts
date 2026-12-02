@@ -1,3 +1,6 @@
+import {WEST_HISTORICAL_ROAD_WORKBENCH} from './render/kensington-west-street/authority.ts';
+import type {prepareHistoricalVictoriaRoad} from './render/kensington-west-street/prepare-historical-victoria-road.ts';
+import type {paintConservedWestStreet} from './render/kensington-west-street/conserved-composition.ts';
 import type {prepareVictorianE1} from './render/kensington-victorian-e1-study/prepare-victorian-e1.ts';
 import {VICTORIAN_BLOCK_WORKBENCH} from './render/kensington-victorian-block/authority.ts';
 import type {PreparedBlock} from './render/kensington-victorian-block/prepare.ts';
@@ -1169,7 +1172,11 @@ async function run(){
  let victorianBlock:PreparedBlock|undefined,blockPainter:typeof paintVictorianBlock|undefined;
  let blockAttemptedFor:typeof f|undefined,blockPrepareToken:object|undefined;
  const retireVictorianBlock=()=>{blockPrepareToken=undefined;victorianBlock?.close();victorianBlock=undefined;blockPainter=undefined;};
- const retireE1=()=>{retireVictorianBlock();e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
+ type PreparedHistoricRoad=NonNullable<Awaited<ReturnType<typeof prepareHistoricalVictoriaRoad>>>;
+ let historicRoad:PreparedHistoricRoad|undefined,historicPainter:typeof paintConservedWestStreet|undefined;
+ let historicAttempt:typeof f|undefined,historicFlight:typeof f|undefined,historicToken:object|undefined;
+ const retireHistoricRoad=()=>{historicToken=undefined;historicPainter=undefined;historicRoad?.dispose();historicRoad=undefined;historicFlight=undefined;};
+ const retireE1=()=>{retireHistoricRoad();retireVictorianBlock();e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1310,8 +1317,12 @@ async function run(){
    ui.mode==='dispatch'&&e1Pending?.flight===f&&e1Option.begin();
   if(!armE1)retireE1();
   else if(requestedBuildingPreview||!victorianBlock?.begin())retireVictorianBlock();
+  const armHistoric=!!historicRoad&&armE1&&!requestedBuildingPreview&&historicRoad.seal();
+  if(!armHistoric)retireHistoricRoad();
+
   reposition(i);
   if(armE1)e1Flight=f;
+  if(armHistoric)historicFlight=f;
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
@@ -2362,6 +2373,25 @@ async function run(){
    if(answer&&dispatch()){victorianBlock=answer;blockPainter=lender.paintVictorianBlock;answer=undefined;}
   })().catch(()=>{}).finally(()=>answer?.close());
  };
+ const warmHistoricRoad=()=>{
+  if(!WEST_HISTORICAL_ROAD_WORKBENCH||ui.mode!=='dispatch'||!e1Room()||!e1Pending||
+    e1Pending.flight!==f||e1Pending.signal.signal.aborted||historicAttempt===f)return;
+  const pending=e1Pending, road=roads?.observeMapleOriginalRoad();
+  if(!road||!(road.owner.material instanceof THREE.MeshStandardMaterial)||!road.exists()||
+    !(renderer.properties.get(road.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram?.isReady())return;
+  const owner=road.owner as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>;
+  const token={};historicAttempt=f;historicToken=token;
+  const dispatch=()=>historicToken===token&&e1Pending===pending&&f===pending.flight&&ui.mode==='dispatch'&&e1Room()&&road.exists();
+  let candidate:PreparedHistoricRoad|undefined;
+  void (async()=>{
+   const [material,sort]=await Promise.all([import('./render/kensington-west-street/prepare-historical-victoria-road.ts'),
+    import('./render/kensington-west-street/conserved-composition.ts')]);
+   if(!dispatch())return;
+   candidate=await material.prepareHistoricalVictoriaRoad({owner,exists:road.exists,renderer,scene,camera,
+    signal:pending.signal.signal,dispatch});
+   if(candidate&&candidate.ready()&&dispatch()){historicRoad=candidate;historicPainter=sort.paintConservedWestStreet;candidate=undefined;}
+  })().catch(()=>{}).finally(()=>candidate?.dispose());
+ };
  const paintE1=(paint:()=>void)=>{
   if(!e1Route()){retireE1();return false;}
   if(ui.mode==='dispatch'){
@@ -2388,13 +2418,27 @@ async function run(){
     }
    }
    warmVictorianBlock();
+   warmHistoricRoad();
    return false;
   }
   if(e1Flight!==f||ui.mode!=='flight'||!e1Room()){retireE1();return false;}
   const slot=e1Option?.offer();
   if(!slot){retireE1();return false;}
   const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&e1Flight===f&&e1Room(false);
-  const block=victorianBlock?.offer();
+  const block=victorianBlock?.offer(), h=historicRoad;
+  const liveHistoric=()=>historicFlight===f&&inDraw()&&historicRoad===h&&h?.current()===true;
+  const stripe:EastBuildingOffer|undefined=liveHistoric()&&h?{
+   role:'R',owner:h.owner,parent:h.parent,source:h.geometry,original:h.original,geometry:h.geometry,
+   material:h.material,valid:liveHistoric,armed:liveHistoric,
+  }:undefined;
+  if(block&&stripe&&historicPainter)try{
+   const outcome=historicPainter(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint,{R:stripe});
+   if(outcome){
+    if(!outcome.restored||outcome.surfaces.R==='lost-after-draw')retireHistoricRoad();
+    if(!outcome.restored||outcome.state==='lost-after-draw')retireVictorianBlock();
+    return true;
+   }
+  }catch(err){retireHistoricRoad();retireVictorianBlock();throw err;}
   if(block&&blockPainter)try{
    const outcome=blockPainter(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint);
    if(outcome){
@@ -2405,8 +2449,9 @@ async function run(){
   }catch(err){retireVictorianBlock();throw err;}
   const scope=captureEastBuildingsAndPeers(renderer,scene,camera);
   if(!scope){retireE1();return false;}
-  const out=scope.paint([slot],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
+  const out=scope.paint(stripe?[slot,stripe]:[slot],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
   if(!out){retireE1();return false;}
+  if(stripe&&(!out.restored||out.state.R==='lost-after-draw'))retireHistoricRoad();
   if(!out.restored||out.state.Q==='original'||out.state.Q==='lost-after-draw')retireE1();
   return true;
  };
