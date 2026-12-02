@@ -2056,7 +2056,7 @@ async function run(){
      return q.prepareMapleSiding({r:renderer,camera,scene,...src,signal,dispatch,room:mapleVisualRoom,
        inFlight:()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying',
        roadOffer:()=>mapleRoadSeat.offer(epoch,f,()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying'),
-       roadRefused:()=>mapleRoadSeat.retire()});
+       roadRefused:()=>mapleRoadSeat.retire(),foldDispatch:allow});
     });
    }
   }
