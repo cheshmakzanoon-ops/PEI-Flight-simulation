@@ -1,3 +1,4 @@
+import type {prepareVictorianE1} from './render/kensington-victorian-e1-study/prepare-victorian-e1.ts';
 import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer,type WalkOverlay as EastWalkOverlay} from './render/kensington-east-buildings/sorted-east.ts';
 import type {qualifyEastGround} from './render/kensington-east-light/qualify-east-ground.ts';
 import type {prepareEastCourseOption} from './render/kensington-east-course/prepare-course-option.ts';
@@ -352,7 +353,11 @@ async function run(){
  const bookmark=options.get('departure');
  const directDeparture=bookmark===CAPE_EGMONT_COASTAL_DEPARTURE.id?
   CAPE_EGMONT_COASTAL_DEPARTURE:SITES.find(q=>q.id===bookmark);
- const originalBookmark=bookmark===EAST_KENSINGTON_GABLES_REVIEW.id?EAST_KENSINGTON_GABLES_REVIEW:
+ const victorianOnly=location.search==='?departure=kensington-victorian-close-review'&&
+  location.protocol==='http:'&&location.hostname==='127.0.0.1'&&!location.hash;
+ const victorianStock={"id":"kensington-victorian-close-review","name":"Kensington \u00b7 Victorian house close review","region":"Prince County","lon":-63.63946778814822,"lat":46.43770390067294,"heading":179,"height":25,"note":"Private screenshot forecast. Virtual simulator flight, not a navigational route."};
+ const originalBookmark=victorianOnly?victorianStock:
+ bookmark===EAST_KENSINGTON_GABLES_REVIEW.id?EAST_KENSINGTON_GABLES_REVIEW:
   bookmark===KENSINGTON_MAPLE_DEPARTURE.id?KENSINGTON_MAPLE_DEPARTURE:directDeparture;
  const woodlandStart=crownDeparture?SITES[crownDeparture]:miscoucheStart??regionalStart??originalBookmark;
  const warmPoint=woodlandStart?projectSite(woodlandStart.lon,woodlandStart.lat):undefined;
@@ -493,6 +498,7 @@ async function run(){
  // Append only after all existing ordinary and optional departure ordinals.
  SITES.push(KENSINGTON_MAPLE_DEPARTURE);
  if(bookmark===EAST_KENSINGTON_GABLES_REVIEW.id)SITES.push(EAST_KENSINGTON_GABLES_REVIEW);
+ if(victorianOnly)SITES.push(victorianStock);
  const daylightModule=await daylightJob;
  const daylight=certifiedSky?daylightModule?.verifiedAerialOptics(certifiedSky):undefined;
  if(daylight)daylight.gain.value=0; // Require both independently loaded horizon meshes.
@@ -1153,6 +1159,11 @@ async function run(){
  const eastDistrictSeat=makeRoadFinishSession<typeof f,PreparedEastDistrict>();
  let eastDistrictBase:EastPreparedFaces|undefined;
 
+ // Private one-face material study. No other player room enables it.
+ type E1Option=NonNullable<Awaited<ReturnType<typeof prepareVictorianE1>>>;
+ let e1Pending:Readonly<{signal:AbortController;flight:typeof f}>|undefined,e1AttemptedFor:typeof f|undefined;
+ let e1Option:E1Option|undefined, e1Flight:typeof f|undefined;
+ const retireE1=()=>{e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1289,7 +1300,11 @@ async function run(){
    ()=>olDrySeat?.phase()==='active');
   const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
+  const armE1=!!e1Option&&victorianOnly&&trustedBegin&&i===activeSite&&i===ui.selected&&
+   ui.mode==='dispatch'&&e1Pending?.flight===f&&e1Option.begin();
+  if(!armE1)retireE1();
   reposition(i);
+  if(armE1)e1Flight=f;
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
   const mapleRoadStarted=mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   mapleGroundSeat.start(mapleEpoch,f,mapleStarted&&mapleRoadStarted,mapleGroundClock());
@@ -2311,9 +2326,48 @@ async function run(){
   }catch(err){eastWalkSeat.retire();eastCourseSeat.retire();eastLightSeat.retire();throw err;}finally{pair.close();}
   return true;
  };
+ const e1Route=()=>victorianOnly&&location.search==='?departure='+victorianStock.id&&ui.selected===activeSite&&
+  SITES[activeSite]?.id===victorianStock.id&&view===0&&innerWidth===1200&&innerHeight===760&&devicePixelRatio===1&&document.hasFocus();
+ const e1Room=(unwrapped=true)=>mapleVisualRoom(e1Route,unwrapped);
+ const paintE1=(paint:()=>void)=>{
+  if(!e1Route()){retireE1();return false;}
+  if(ui.mode==='dispatch'){
+   if(e1Pending&&e1Pending.flight!==f)retireE1();
+   if(!e1Pending&&e1AttemptedFor!==f&&e1Room()){
+    const original=buildings?.observeMapleOriginal();
+    if(original?.exists()&&(renderer.properties.get(original.owner.material)as{currentProgram?:{isReady:()=>boolean}}).currentProgram?.isReady()){
+     const pending={flight:f,signal:new AbortController()};e1Pending=pending;e1AttemptedFor=f;
+     const dispatch=()=>e1Pending===pending&&ui.mode==='dispatch'&&f===pending.flight&&e1Room();
+     const run=async()=>{
+      const [impl,art]=await Promise.all([import('./render/kensington-victorian-e1-study/prepare-victorian-e1.ts'),
+       import('./render/kensington-victorian-e1-study/victorian-e1-material.ts')]);
+      if(!dispatch())return;
+      const k=art.VICTORIAN_E1_PROGRAMS;
+      const pin=(o:{bytes:number;sha256:string})=>({bytes:o.bytes,sha:o.sha256});
+      const signature=(p:{vertex:{bytes:number;sha256:string};fragment:{bytes:number;sha256:string}})=>({vertex:pin(p.vertex),fragment:pin(p.fragment)});
+      const out=await impl.prepareVictorianE1({renderer,scene,camera,owner:original.owner,source:original.exists,
+       input:{compose:art.composeVictorianE1,id:'e1-902aa64ddef6a4b0',raw:signature(k.raw.finish),linked:signature(k.linked.finish)},
+       signal:pending.signal.signal,dispatch,flight:()=>e1Flight===f&&ui.mode==='flight'&&f.status==='flying'&&e1Room(false)});
+      if(out){if(dispatch())e1Option=out;else out.close();}
+     };
+     // Never refetch a missing optional art module during the same Dispatch flight.
+     void run().catch(()=>{if(e1Pending===pending){pending.signal.abort();e1Option?.close();e1Option=undefined;}});
+    }
+   }
+   return false;
+  }
+  if(e1Flight!==f||ui.mode!=='flight'||!e1Room()){retireE1();return false;}
+  const slot=e1Option?.offer(),scope=slot&&captureEastBuildingsAndPeers(renderer,scene,camera);
+  if(!slot||!scope){retireE1();return false;}
+  const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&e1Flight===f&&e1Room(false);
+  const out=scope.paint([slot],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
+  if(!out){retireE1();return false;}
+  if(!out.restored||out.state.Q==='original'||out.state.Q==='lost-after-draw')retireE1();
+  return true;
+ };
  const paintWithSide4=()=>{
   const paint=()=>renderer.render(scene,camera);
-  if(paintMapleLane(paint)||paintEastWearingCourse(paint))return;
+  if(paintE1(paint)||paintMapleLane(paint)||paintEastWearingCourse(paint))return;
   if(harbourview&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE){
    if(harbourviewDispatch()){
     const source=roads?.ordinaryHarbourviewRoad(),epoch=harbourviewEpoch;
