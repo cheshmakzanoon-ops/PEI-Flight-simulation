@@ -1,4 +1,7 @@
 import type {prepareVictorianE1} from './render/kensington-victorian-e1-study/prepare-victorian-e1.ts';
+import {VICTORIAN_BLOCK_WORKBENCH} from './render/kensington-victorian-block/authority.ts';
+import type {PreparedBlock} from './render/kensington-victorian-block/prepare.ts';
+import type {paintVictorianBlock} from './render/kensington-victorian-block/sorted-private.ts';
 import {exactEastRows as captureEastBuildingsAndPeers,type Offer as EastBuildingOffer,type WalkOverlay as EastWalkOverlay} from './render/kensington-east-buildings/sorted-east.ts';
 import type {qualifyEastGround} from './render/kensington-east-light/qualify-east-ground.ts';
 import type {prepareEastCourseOption} from './render/kensington-east-course/prepare-course-option.ts';
@@ -1163,7 +1166,10 @@ async function run(){
  type E1Option=NonNullable<Awaited<ReturnType<typeof prepareVictorianE1>>>;
  let e1Pending:Readonly<{signal:AbortController;flight:typeof f}>|undefined,e1AttemptedFor:typeof f|undefined;
  let e1Option:E1Option|undefined, e1Flight:typeof f|undefined;
- const retireE1=()=>{e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
+ let victorianBlock:PreparedBlock|undefined,blockPainter:typeof paintVictorianBlock|undefined;
+ let blockAttemptedFor:typeof f|undefined,blockPrepareToken:object|undefined;
+ const retireVictorianBlock=()=>{blockPrepareToken=undefined;victorianBlock?.close();victorianBlock=undefined;blockPainter=undefined;};
+ const retireE1=()=>{retireVictorianBlock();e1Pending?.signal.abort();e1Option?.close();e1Pending=undefined;e1Option=undefined;e1Flight=undefined;};
  const eastLightOwners=new Map<string,THREE.Material>();
  let eastDispatchFlight:typeof f|undefined,eastCourseEpoch={};
  const mapleGroundSeat=makeGroundFinishSession<typeof f,MapleGroundOffer>();
@@ -1303,6 +1309,7 @@ async function run(){
   const armE1=!!e1Option&&victorianOnly&&trustedBegin&&i===activeSite&&i===ui.selected&&
    ui.mode==='dispatch'&&e1Pending?.flight===f&&e1Option.begin();
   if(!armE1)retireE1();
+  else if(requestedBuildingPreview||!victorianBlock?.begin())retireVictorianBlock();
   reposition(i);
   if(armE1)e1Flight=f;
   const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
@@ -2329,6 +2336,32 @@ async function run(){
  const e1Route=()=>victorianOnly&&location.search==='?departure='+victorianStock.id&&ui.selected===activeSite&&
   SITES[activeSite]?.id===victorianStock.id&&view===0&&innerWidth===1200&&innerHeight===760&&devicePixelRatio===1&&document.hasFocus();
  const e1Room=(unwrapped=true)=>mapleVisualRoom(e1Route,unwrapped);
+ const privateBlockEmpty=new Map<string,THREE.Material>();
+ const warmVictorianBlock=()=>{
+  if(!VICTORIAN_BLOCK_WORKBENCH||ui.mode!=='dispatch'||!e1Room()||!e1Pending||
+     e1Pending.flight!==f||e1Pending.signal.signal.aborted||blockAttemptedFor===f)return;
+  const pending=e1Pending, q=buildings?.observeMapleOriginal(), r=roads?.observeMapleOriginalRoad();
+  const ground=()=>world.mappedFieldGround(privateBlockEmpty,'10-12',true)?.[0];
+  const g=ground();
+  const linked=(a:THREE.Material)=>(renderer.properties.get(a)as{currentProgram?:{isReady:()=>boolean}}).currentProgram?.isReady()===true;
+  if(!q?.exists()||!r?.exists()||!g||g.mesh.material!==g.stock||!linked(q.owner.material)||!linked(r.owner.material)||!linked(g.stock))return;
+  const ownedG=g.mesh as THREE.Mesh<THREE.BufferGeometry,THREE.Material>;
+  const token={};blockPrepareToken=token;blockAttemptedFor=f;
+  const dispatch=()=>e1Pending===pending&&blockPrepareToken===token&&ui.mode==='dispatch'&&f===pending.flight&&
+   e1Room()&&!pending.signal.signal.aborted;
+  const sameG=()=>{const v=ground();return v?.mesh===g.mesh&&v.stock===g.stock;};
+  let answer:PreparedBlock|undefined;
+  void (async()=>{
+   const [producer,lender]=await Promise.all([import('./render/kensington-victorian-block/prepare.ts'),
+      import('./render/kensington-victorian-block/sorted-private.ts')]);
+   if(!dispatch())return;
+   answer=await producer.prepareVictorianBlock({renderer,scene,camera,owner:q.owner,source:q.exists,
+    peers:{G:{owner:ownedG,exists:sameG},R:r},room:()=>e1Room(false),dispatch,
+    flight:()=>blockPrepareToken===token&&e1Flight===f&&ui.mode==='flight'&&f.status==='flying'&&e1Room(false),
+    signal:pending.signal.signal});
+   if(answer&&dispatch()){victorianBlock=answer;blockPainter=lender.paintVictorianBlock;answer=undefined;}
+  })().catch(()=>{}).finally(()=>answer?.close());
+ };
  const paintE1=(paint:()=>void)=>{
   if(!e1Route()){retireE1();return false;}
   if(ui.mode==='dispatch'){
@@ -2354,12 +2387,24 @@ async function run(){
      void run().catch(()=>{if(e1Pending===pending){pending.signal.abort();e1Option?.close();e1Option=undefined;}});
     }
    }
+   warmVictorianBlock();
    return false;
   }
   if(e1Flight!==f||ui.mode!=='flight'||!e1Room()){retireE1();return false;}
-  const slot=e1Option?.offer(),scope=slot&&captureEastBuildingsAndPeers(renderer,scene,camera);
-  if(!slot||!scope){retireE1();return false;}
+  const slot=e1Option?.offer();
+  if(!slot){retireE1();return false;}
   const inDraw=()=>ui.mode==='flight'&&f.status==='flying'&&e1Flight===f&&e1Room(false);
+  const block=victorianBlock?.offer();
+  if(block&&blockPainter)try{
+   const outcome=blockPainter(renderer,scene,camera,slot,block,()=>inDraw()&&e1Room(),inDraw,paint);
+   if(outcome){
+    if(!outcome.restored||outcome.state==='lost-after-draw')retireVictorianBlock();
+    // A body was consumed even when it selected original E1. Never call it again.
+    return true;
+   }
+  }catch(err){retireVictorianBlock();throw err;}
+  const scope=captureEastBuildingsAndPeers(renderer,scene,camera);
+  if(!scope){retireE1();return false;}
   const out=scope.paint([slot],()=>inDraw()&&scope.unwrapped(),inDraw,paint);
   if(!out){retireE1();return false;}
   if(!out.restored||out.state.Q==='original'||out.state.Q==='lost-after-draw')retireE1();
