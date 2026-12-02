@@ -29,6 +29,7 @@ import {allowsStandardSide4,Side4Session,SOURIS_SIDE4_ROUTE} from './render/sour
 import type {CurrentSide4Offer,PreparedSide4} from './render/souris-side4/assembled-side4.mjs';
 import {hasSourisWestRoadReview} from './render/souris-west-road/review.ts';
 import {makeSourisWestRoadSession} from './render/souris-west-road/session.ts';
+import {makeHarbourviewSession} from './render/harbourview-wear/harbourview-session.ts';
 import {SourisCivicRoutePreview,sourisCivicFrontOption,SOURIS_CIVIC_ROUTE} from './render/souris-civic-route-preview.ts';
 import {PrinceStandardSweep} from './render/prince-grassland/standard-sweep.ts';
 import {forestViewportDeviceStillMatches,forestViewportMode} from './render/georgetown-woodland-air/viewport.ts';
@@ -743,6 +744,19 @@ async function run(){
  // Road approval and lifetime are independent of the optional recessed Q.
  const westRoad=side4SupportedSearch&&side4Search==='?departure=souris-waterfront-pass'&&hasSourisWestRoadReview()?
   makeSourisWestRoadSession<Side4Session<typeof f>,typeof f>():undefined;
+ // Keep this proof-limited profile out of other departures and previews.
+ const harbourview=location.search==='?departure=north-rustico-harbour-low'?
+  makeHarbourviewSession<object,typeof f>():undefined;
+ let harbourviewEpoch={};
+ const harbourviewRoom=()=>innerWidth===1200&&innerHeight===760&&devicePixelRatio===1&&
+  renderer.getRenderTarget()===null&&!renderer.xr.enabled&&!renderer.xr.isPresenting&&!renderer.shadowMap.enabled&&
+  !renderer.localClippingEnabled&&!renderer.clippingPlanes.length&&renderer.sortObjects&&
+  renderer.autoClear&&renderer.autoClearDepth&&renderer.autoClearColor&&
+  !scene.overrideMaterial&&!gl.isContextLost()&&renderer.getContext()===gl&&supportsOpaqueCoverage(gl)&&
+  gl.getParameter(gl.SAMPLES)===4&&view===0&&camera.fov===53&&camera.zoom===1;
+ const harbourviewDispatch=()=>ui.mode==='dispatch'&&ui.selected===activeSite&&
+  SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&harbourviewRoom()&&document.hasFocus();
+ const stopHarbourview=()=>{harbourview?.retire();harbourviewEpoch={};};
  const retireSide4=()=>{westRoad?.retire();suspendWest();side4?.retire();side4Offer=undefined;side4Art=undefined;};
  const freshSide4=()=>{
   if(!side4SupportedSearch)return;
@@ -1217,6 +1231,7 @@ async function run(){
    i===ui.selected&&i===activeSite&&westCanArm();
   westRoad?.seal(side4,!!side4Departure&&trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
    i===ui.selected&&i===activeSite&&SITES[i]?.id===SOURIS_SIDE4_ROUTE);
+  harbourview?.seal(harbourviewEpoch,i===activeSite&&trustedBegin&&!requestedBuildingPreview&&harbourviewDispatch());
   const olDryGate=olDrySeat?.phase()==='ready'&&ui.isOlearyPavementReady()?olDryState(true):undefined;
   const exteriorAtBegin=olearyExterior?.begin(trustedBegin&&!requestedBuildingPreview,
    !!olDryGate&&i===ui.selected&&i===activeSite&&ui.mode==='dispatch'&&canCheckOlearyExterior()&&
@@ -1225,6 +1240,7 @@ async function run(){
   const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
+  harbourview?.begin(harbourviewEpoch,f);
   summerApron31?.begin(f,apron31FromDispatch&&SITES[i]?.id===SPINNAKERS_STREET_ROUTE);
   startedSouris?.(f);startedHarbour?.(f);startedContact?.(f);startedPavement?.(f);startedCap44?.(f);startedSpinnakersStreet?.(f);
   if(!olDryGate||i!==ui.selected||SITES[i]?.id!==olDryTarget||!olDrySeat?.begin(olDryGate,f,trustedBegin&&!requestedBuildingPreview))stopOlDry();
@@ -1289,6 +1305,7 @@ async function run(){
    }
   },
   modeChanged:(before,after)=>{
+   if(after==='dispatch'&&before!=='dispatch'||before==='flight'&&after!=='flight')stopHarbourview();
    if(after==='dispatch'&&before!=='dispatch')summerApron31?.reset(true);
    else if(after!=='flight'&&(before==='flight'||before==='dispatch'))summerApron31?.reset(false);
    if(after==='dispatch'&&before!=='dispatch'){spinnakersStreet?.reset();summerFacade?.reset();summerBlock?.reset();}
@@ -1459,7 +1476,7 @@ async function run(){
   });
  }
  if(dispatchForestEnabled)dispatchStand=new DispatchStand(ui.selected);
- const resize=()=>{olearyExterior?.reset(ui.mode==='dispatch');olearyGround?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
+ const resize=()=>{stopHarbourview();olearyExterior?.reset(ui.mode==='dispatch');olearyGround?.reset(ui.mode==='dispatch');junctionPave?.reset(ui.mode!=='dispatch');contactGround?.reset(ui.mode!=='dispatch');ctownCap?.reset(ui.mode!=='dispatch');sourisJoin?.reset(ui.mode!=='dispatch');sourisHarbour?.reset(ui.mode!=='dispatch');if(olDrySeat&&olDrySeat.phase()!=='idle')stopOlDry();if(side4&&side4.phase!=='cold')retireSide4();if(civicAsked)clearCivicReady();renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();snap=true;};resize();window.addEventListener('resize',resize);
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&ui.mode==='flight')ui.set('paused');acc=0;last=performance.now();input.clear();});
  window.addEventListener('pagehide',()=>{junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);kingsShoulder?.reset();stopCapeLight();},{once:true});
  window.addEventListener('popstate',stopCapeLight,{once:true});
@@ -1480,7 +1497,7 @@ async function run(){
   window.addEventListener('popstate',retireSide4);
   renderer.domElement.addEventListener('webglcontextlost',retireSide4,{once:true});
  }
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();stopHarbourview();junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  if(daltonSite){
   const retireDalton=()=>{daltonReadyPainted=false;daltonRetired=true;buildings?.releaseDaltonCampusRoof();};
   window.addEventListener('popstate',retireDalton,{once:true});
@@ -1986,6 +2003,22 @@ async function run(){
  };
  const paintWithSide4=()=>{
   const paint=()=>renderer.render(scene,camera);
+  if(harbourview&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE){
+   if(harbourviewDispatch()){
+    const source=roads?.ordinaryHarbourviewRoad(),epoch=harbourviewEpoch;
+    if(source&&(renderer.properties.get(source.material) as {currentProgram?:{isReady:()=>boolean}})
+       .currentProgram?.isReady()===true){
+     const ready=()=>epoch===harbourviewEpoch&&harbourviewDispatch()&&source.current();
+     harbourview.warm(epoch,ready,async(signal,present)=>{
+      const m=await import('./render/harbourview-wear/harbourview-option.ts');
+      return present()?m.prepareHarbourviewOption({renderer,scene,camera,source,signal,present}):undefined;
+     });
+    }
+   }
+   harbourview.paint(harbourviewEpoch,f,()=>document.hasFocus()&&harbourviewRoom()&&ui.mode==='flight'&&
+    ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying',paint);
+   return;
+  }
   const run=side4;
   const narrow=()=>innerWidth===1080&&innerHeight===700&&location.search==='?departure=souris-waterfront-pass';
   if(westRoad&&run?.phase==='ready'&&narrow()&&ui.mode==='dispatch'&&ui.selected===activeSite&&

@@ -126,6 +126,23 @@ export class Roads {
     M.every((v,i)=>o.matrixWorld.elements[i]===v);
    if(current())return {mesh:o,geometry:g,material:m,sourceRoad:sha,current};
   }
+  /** Read-only owner offer for the original North Rustico Harbourview Drive draw.
+   * This does not start an asset load or alter any competing road treatment. */
+  ordinaryHarbourviewRoad(){
+   const id='-2,0',t=this.tiles.get(id),o=this.visible.get(id),sha=this.sourceGeometrySha256;
+   if(!t||!o||sha!=='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1'||
+      this.seat||this.nearPatches||this.bridgePreviewActive||this.crossingMats.has(id))return;
+   const g=o.geometry,m=this.tileMaterial(t);
+   const M=[1,0,0,0,0,1,0,0,0,0,1,0,-7500,0,2500,1];
+   const current=()=>this.root.visible&&o.parent===this.root&&o.visible&&o.material===m&&m.visible&&
+    this.tiles.get(id)===t&&this.visible.get(id)===o&&m.customProgramCacheKey()==='pei-road-surface-v3-pavement|mapped-aggregate-b1'&&
+    !this.seat&&!this.nearPatches&&!this.bridgePreviewActive&&!this.crossingMats.has(id)&&!g.index&&
+    g.getAttribute('position')?.count===5694&&g.getAttribute('roadSurface')?.count===5694&&
+    o.position.x===-7500&&o.position.y===0&&o.position.z===2500&&o.quaternion.x===0&&o.quaternion.y===0&&
+    o.quaternion.z===0&&o.quaternion.w===1&&o.scale.x===1&&o.scale.y===1&&o.scale.z===1&&o.geometry===g&&
+    M.every((v,i)=>o.matrixWorld.elements[i]===v);
+   if(current())return {mesh:o,geometry:g,material:m,sourceRoad:sha,current};
+  }
   /** Lease the sole Summerside road bearing the original mapped crossings. */
   ordinarySpinnakersStreet():import('./summerside-street-grade/session.ts').RoadOwner|undefined{
    const id='-10,2',tile=this.tiles.get(id),owner=this.visible.get(id),m=this.crossingMats.get(id);
