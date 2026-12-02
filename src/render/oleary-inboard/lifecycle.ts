@@ -1,5 +1,5 @@
 import {safe}from './codec.ts';
-export type Ready<T>={alive:()=>boolean;draw:(f:T,paint:()=>void)=>boolean;dispose:()=>void};
+export type Ready<T>={alive:()=>boolean;draw:(f:T,paint:()=>void)=>boolean;dispose:()=>void;reserveChild?:()=>((f:T)=>boolean)|undefined};
 type Plan<T>={current:()=>boolean;prepare:(sig:AbortSignal)=>Promise<Ready<T>|undefined>};
 /** A bounded optional decoration: load only after given old peers settled.
  * No slow load can prevent or retroactively opt in to ordinary flight. */
@@ -32,13 +32,18 @@ export class OlearyTwoExteriorSeat<T extends object>{
   if(!a||!this.looked||!trusted||!originalRouteIsReady||!safe(this.grant)||!safe(a.alive)){
    this.reset();this.looked=true;return undefined;
   }
+  // Existing genuine Begin is sole authority for a compatible child.
+  let child:((f:T)=>boolean)|undefined;
+  try{child=a.reserveChild?.();}catch{/* A remains ready and untouched. */}
   this.armed=false;this.retained=undefined;this.run?.abort();this.run=undefined;
   let used=false;
   return (f:T)=>{
    if(used)return false;used=true;
    if(this.ready!==a)return false;
    if(!safe(a.alive)||!safe(after)){this.reset(false);return false;}
-   this.retained=f;this.armed=true;return true;
+   this.retained=f;this.armed=true;
+   try{child?.(f);}catch{/* Never change the already successful old latch. */}
+   return true;
   };
  }
  paint(f:T,ownPeersAndWorld:boolean,paint:()=>void){

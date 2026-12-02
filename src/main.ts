@@ -2750,7 +2750,7 @@ async function run(){
    const m=await import('./render/oleary-inboard/prepare.ts');
    if(signal.aborted||!preparing())return;
    return m.prepareOlearyTwoExterior<typeof f>({runtime:{renderer,scene,camera},source,terrain,signal,preparing,
-    liveScope:current,peersAtDraw:()=>current()&&retainedOlearyPair()});
+    liveScope:current,peersAtDraw:()=>current()&&retainedOlearyPair(),roof:{admit:()=>canCheckOlearyExterior()}});
   }},preparing());
  };
  const warmOlearyGround=()=>{

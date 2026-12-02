@@ -2,7 +2,8 @@ import {Object3D,REVISION,type WebGLRenderer,type Camera,type Scene,type Mesh,ty
 import {safe,type PreparedGeometry}from './codec.ts';
 import {ART}from './asset.generated.ts';
 export type Context={renderer:WebGLRenderer;camera:Camera;scene:Scene};
-export type ArtDraw={owned:PreparedGeometry;material:ShaderMaterial;gain:{value:number};live:()=>boolean};
+export type RoofChoice=Readonly<{material:ShaderMaterial;gain:{value:number};amount:number}>;
+export type ArtDraw={owned:PreparedGeometry;material:ShaderMaterial;gain:{value:number};live:()=>boolean;roof?:()=>RoofChoice|undefined};
 type Args=Parameters<WebGLRenderer['renderBufferDirect']>;
 const isExpectedSorted=(ctx:Context,m:Mesh,art:ArtDraw,stock:ShaderMaterial)=>{
  const list=ctx.renderer.renderLists.get(ctx.scene,0);
@@ -35,9 +36,22 @@ export function drawTwoExteriors(ctx:Context,mesh:Mesh,stock:ShaderMaterial,art:
    if(!used&&c===camera&&s===scene&&g===alternate&&mesh.geometry===g&&mat===stock&&mesh.material===stock&&k===null&&
       art.gain.value===0&&safe(pairAndWorld)&&safe(art.live)&&safe(()=>art.owned.ready(true))&&
       safe(()=>isExpectedSorted(ctx,mesh,art,stock))){
+    // Choose only after the true A slot qualifies. Optional failure
+    // cannot undo A, admit bare Q or trigger an extra renderer descriptor.
+    let roof:RoofChoice|undefined;
+    try{
+     const q=art.roof?.();
+     if(q&&q.material!==art.material&&q.gain!==art.gain&&q.gain.value===0&&Number.isFinite(q.amount)&&q.amount>0&&q.amount<=1)roof=q;
+    }catch{/* Unknown optional ownership declines to warmed A. */}
     used=true;alternate.setDrawRange(0,Infinity);art.gain.value=1;art.material.uniformsNeedUpdate=true;
-    try{return Reflect.apply(old,this,[c,s,alternate,art.material,o,k]);}
-    finally{art.gain.value=0;art.material.uniformsNeedUpdate=true;alternate.setDrawRange(0,ART.oldIndexed);}
+    try{
+     if(!roof)return Reflect.apply(old,this,[c,s,alternate,art.material,o,k]);
+     roof.gain.value=roof.amount;roof.material.uniformsNeedUpdate=true;
+     return Reflect.apply(old,this,[c,s,alternate,roof.material,o,k]);
+    }finally{
+     if(roof){roof.gain.value=0;roof.material.uniformsNeedUpdate=true;}
+     art.gain.value=0;art.material.uniformsNeedUpdate=true;alternate.setDrawRange(0,ART.oldIndexed);
+    }
    }
   }
   return Reflect.apply(old,this,args);

@@ -6,7 +6,9 @@ import {ART}from './asset.generated.ts';
 import {MATERIAL}from './material.generated.ts';
 import {composeOlearySkin,ATTR,PART,FINISH,PROFILE,LIVE}from './skin.ts';
 import {safe,sha,takeExactBytes,buildTwoExteriors,type PreparedGeometry}from './codec.ts';
-import {drawTwoExteriors,type Context}from './sorted.ts';
+import {drawTwoExteriors,type ArtDraw,type Context,type RoofChoice}from './sorted.ts';
+import {optionalRoofChild} from './roof-finish/child.ts';
+import {gainOnCurrentChase} from './roof-finish/world-room.ts';
 import type {StandardExteriorSource}from './source.ts';
 import type {Ready}from './lifecycle.ts';
 const enc=new TextEncoder();
@@ -15,7 +17,9 @@ const core=(m:ShaderMaterial)=>m.visible&&!m.transparent&&m.side===DoubleSide&&m
  m.depthFunc===LessEqualDepth&&m.blending===NormalBlending&&m.opacity===1&&m.alphaTest===0&&!m.alphaToCoverage&&!m.polygonOffset&&
  !m.wireframe&&!m.stencilWrite&&!m.clipping&&!m.premultipliedAlpha&&m.glslVersion===null&&m.onBeforeCompile===ShaderMaterial.prototype.onBeforeCompile&&m.customProgramCacheKey===ShaderMaterial.prototype.customProgramCacheKey;
 type Options={runtime:Context;source:StandardExteriorSource;terrain:Terrain;signal:AbortSignal;
- preparing:()=>boolean;liveScope:()=>boolean;peersAtDraw:()=>boolean;request?:typeof fetch};
+ preparing:()=>boolean;liveScope:()=>boolean;peersAtDraw:()=>boolean;request?:typeof fetch;
+ /** No canonical caller: the independent normal release and broader safe-room proof are still required. */
+ roof?:Readonly<{admit:()=>boolean}>};
 export async function prepareOlearyTwoExterior<F extends object>(o:Options):Promise<Ready<F>|undefined>{
  const {source,runtime:ctx,signal}=o,{renderer,scene,camera}=ctx;
  const {owner,stock}=source,old=owner.material;
@@ -84,13 +88,29 @@ export async function prepareOlearyTwoExterior<F extends object>(o:Options):Prom
    m.vertexShader===s.vertex&&m.fragmentShader===s.fragment&&m.version===version&&core(m)&&m.uniforms===uniforms&&
    Object.keys(m.uniforms).length===3&&m.uniforms[LIVE]===gain&&m.uniforms[FINISH]?.value===finish&&m.uniforms[PROFILE]?.value===contact;
   if(!live())return;
+  const original:ArtDraw={owned:a,material:m,gain,live};
+  // Old A returns immediately, including on child 404, early Begin, or late link.
+  const approval=o.roof;
+  const roof=approval?optionalRoofChild<F,Omit<RoofChoice,'amount'>>(signal,()=>safe(approval.admit)):undefined;
+  roof?.warm(()=>CurrentDispatch()&&safe(live),async (own,ready)=>{
+   const leaf=await import('./roof-finish/prepare-roof.ts');
+   if(!ready())return;
+   return leaf.prepareRoofFinish(ctx,original,own,ready);
+  });
   success=true;
-  const retire=()=>{try{a.dispose();}finally{m.dispose();}};
-  return {alive:live,draw(_f,paint){
+  const retire=()=>{roof?.close();try{a.dispose();}finally{m.dispose();}};
+  return {alive:live,...(roof?{reserveChild:roof.reserve}:{}),draw(f,paint){
    if(drawing||!safe(live)){paint();return false;}
    drawing=true;
-   try{return drawTwoExteriors(ctx,owner,old,{owned:a,material:m,gain,live},o.peersAtDraw,paint);}
-   finally{drawing=false;if(dead)retire();}
+   try{
+    const draw:ArtDraw=roof?{...original,roof:()=>{
+     const amount=gainOnCurrentChase(camera);
+     if(amount<=0)return;
+     const slot=roof.forDraw(f);
+     if(slot)return {...slot,amount};
+    }}:original;
+    return drawTwoExteriors(ctx,owner,old,draw,o.peersAtDraw,paint);
+   }finally{drawing=false;if(dead)retire();}
   },dispose(){if(dead)return;dead=true;if(!drawing)retire();}};
  }catch{return;}
  finally{if(!success){owned?.dispose();material?.dispose();}}
