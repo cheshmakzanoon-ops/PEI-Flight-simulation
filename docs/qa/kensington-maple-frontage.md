@@ -2,7 +2,7 @@
 
 Three existing building fronts now have nine modeled window recesses. The widths and grouping differ from one front to the next. The 24 cm inboard sills, jambs and opaque window backs sit inside the original walls. Weathering follows the simulator’s existing ground at the foot of each wall. The finishes are original art, not a survey of actual doors, windows, colors, or businesses.
 
-The original rooflines, wall outlines, opposite building, pavement, terrain and flight model are unchanged. There are no new driveways, sidewalks, curbs or road markings.
+The façade pass preserves the original rooflines, wall outlines, opposite building, terrain and flight model. The separate [Maple Lane asphalt pass](kensington-maple-asphalt.md) changes only the pavement finish, not its shape, width or grade. There are no new driveways, sidewalks, curbs or road markings.
 
 ## Finding the pass
 

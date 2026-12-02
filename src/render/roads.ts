@@ -102,6 +102,19 @@ export class Roads {
    if(current())return {tile:tileId,network,mesh:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,current};
   }
 
+  /** Read-only original Maple Lane road; no world import or geometry change. */
+  observeMapleOriginalRoad(){
+   const tileId='-7,1',network='72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1';
+   const tile=this.tiles.get(tileId),mesh=this.visible.get(tileId);
+   if(!tile||!mesh||!(mesh.material instanceof THREE.MeshStandardMaterial)||mesh.material!==this.tileMaterial(tile))return;
+   const geometry=mesh.geometry,material=mesh.material;
+   const exists=()=>this.sourceGeometrySha256===network&&!this.seat&&!this.nearPatches&&!this.bridgePreviewActive&&
+     this.tiles.get(tileId)===tile&&this.visible.get(tileId)===mesh&&this.root.visible&&mesh.parent===this.root&&mesh.visible&&
+     mesh.material===material&&mesh.geometry===geometry&&!geometry.index&&geometry.getAttribute('position')?.count===9258&&
+     !this.crossingMats.has(tileId)&&mesh.position.x===-32500&&mesh.position.y===0&&mesh.position.z===7500;
+   if(!exists())return;
+   return {owner:mesh as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>,exists};
+  }
   private readonly pavement=new RoadPavement(import.meta.env?.BASE_URL??"/");
   /** Original local mesh identity only; no editing the province-wide shared road material. */
   basilicaSunRoad(ours?:THREE.Material){

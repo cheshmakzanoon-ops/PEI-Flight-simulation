@@ -1,11 +1,12 @@
 import{DoubleSide,LessEqualDepth,Mesh,MeshBasicMaterial,REVISION,ShaderMaterial,type BufferGeometry,type Material,type PerspectiveCamera,type Scene,type WebGLRenderer}from'three';
+import{captureDualMaplePaint,type Offer}from './road-finish/dual-maple-draw.ts';
 import{appendMaple}from './append-maple.ts';
 import{prepareMapleLoan}from './maple-private-loan.ts';
 import{mapleSiding,mapleTail,priorStage}from './siding-source.ts';
 type Mesh0=Mesh<BufferGeometry,ShaderMaterial>;
 type Linked={program:WebGLProgram;isReady:()=>boolean};
 type Input=Readonly<{r:WebGLRenderer;scene:Scene;camera:PerspectiveCamera;owner:Mesh0;exists:()=>boolean;
- dispatch:()=>boolean;room:()=>boolean;inFlight:()=>boolean;signal:AbortSignal}>;
+ dispatch:()=>boolean;room:()=>boolean;inFlight:()=>boolean;signal:AbortSignal;roadOffer:()=>Offer|undefined;roadRefused:()=>void}>;
 const digest=async(s:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),v=>v.toString(16).padStart(2,'0')).join('');
 /** Opt-in through the supported departure. No markers or measurements. */
 export async function prepareMapleSiding(i:Input){
@@ -43,6 +44,7 @@ export async function prepareMapleSiding(i:Input){
   if(!preparation()||!all(true)||!holding())return;
   const loan=prepareMapleLoan(r,scene,camera,owner,source,stock,()=>i.inFlight()&&holding());
   if(!loan)return;
+  const dual=captureDualMaplePaint(r,scene,camera);
   const carrier=new Mesh(geometry,new MeshBasicMaterial({visible:false}));
   carry=carrier;carrier.visible=false;carrier.frustumCulled=false;carrier.layers.mask=owner.layers.mask;scene.add(carrier);
   const valid=()=>holding()&&carrier.parent===scene&&!carrier.visible;
@@ -52,9 +54,18 @@ export async function prepareMapleSiding(i:Input){
     if(!valid()||!i.room()){body();return 'stock' as const;}
     // Deep byte fences are taken on arming. Typed/value/version guards keep
     // the exact source and candidate read-only through every live draw.
+    const road=dual&&i.roadOffer();
+    if(road){
+     const {Q,R}=dual.draw([{role:'Q',owner,parent:scene,source,original:stock,geometry,material:mat,carrier,valid:holding,armed:()=>all()},road],
+       ()=>i.inFlight()&&holding(),body).roles;
+     // Only a genuine R refusal after an independent Q success revokes the
+     // road seat. Missing/culled Q legitimately prevents R for that paint.
+     if(R==='lost-after-draw'||R==='original'&&Q==='lent')i.roadRefused();
+     return Q==='lent'?'loaned':Q==='culled'?'not-visible':Q==='lost-after-draw'?'lost-after-draw':'stock';
+    }
     return loan.tryOne({geometry,material:mat,carrier,fence:holding,assembled:all},body);
    },drop(){
-    if(closed)return;closed=true;loan.stop();carrier.removeFromParent();carrier.material.dispose();
+    if(closed)return;closed=true;loan.stop();dual?.close();carrier.removeFromParent();carrier.material.dispose();
     try{mat.dispose();}finally{geometry.dispose();}
    }};
  }finally{if(!kept){if(carry){carry.removeFromParent();carry.material.dispose();}try{mat.dispose();}finally{geometry.dispose();}}}

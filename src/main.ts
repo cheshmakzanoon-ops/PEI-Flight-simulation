@@ -1,5 +1,7 @@
 import {KENSINGTON_MAPLE_DEPARTURE} from './sim/places.ts';
 import {makeMapleFlightSeat} from './render/maple-lane/maple-flight-seat.ts';
+import {makeRoadFinishSession} from './render/maple-lane/road-finish/road-finish-session.ts';
+import {type Offer as MapleRoadOffer} from './render/maple-lane/road-finish/dual-maple-draw.ts';
 import {ResidentialStreetSeat} from './render/queens-north-street/street-seat.ts';
 import {NORTH_STREET_ROUTE,type NorthStreetSource} from './render/queens-north-street/source.ts';
 import {sourisViewport} from './render/souris-harbour/viewport.ts';
@@ -1126,6 +1128,7 @@ async function run(){
   },()=>ui.mode==='dispatch'):undefined;
  const summerFacadeEntry=reviewedSummerFacade&&!location.hash&&location.search==='?departure='+SPINNAKERS_STREET_ROUTE;
  const mapleSeat=makeMapleFlightSeat<typeof f>();
+ const mapleRoadSeat=makeRoadFinishSession<typeof f,MapleRoadOffer>();
  let mapleDispatchFlight:typeof f|undefined,mapleEpoch={};
  const start=(i:number,trustedBegin=false,requestedBuildingPreview=false)=>{
   const mapleFromDispatch=trustedBegin&&!requestedBuildingPreview&&ui.mode==='dispatch'&&
@@ -1256,7 +1259,8 @@ async function run(){
   const groundAtBegin=olearyGround?.begin(trustedBegin&&!requestedBuildingPreview,
    !!exteriorAtBegin&&!!olDryGate,()=>olearyExterior?.active===true&&olDrySeat?.phase()==='active');
   reposition(i);
-  mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
+  const mapleStarted=mapleSeat.begin(mapleEpoch,f,()=>mapleFromDispatch&&SITES[i]?.id===KENSINGTON_MAPLE_DEPARTURE.id);
+  mapleRoadSeat.start(mapleEpoch,f,mapleStarted);
   harbourview?.begin(harbourviewEpoch,f);
   timberFinish?.afterOriginalBegin(harbourviewEpoch,f,()=>buildings?.standardRusticoNeighbourActive===true,
    ()=>ui.mode==='flight'&&harbourviewRoom()&&document.hasFocus()&&ui.selected===activeSite&&SITES[activeSite]?.id===RUSTICO_LIGHT_ROUTE&&f.status==='flying');
@@ -2041,7 +2045,7 @@ async function run(){
  };
  const paintMapleLane=(body:()=>void)=>{
   if(ui.mode==='dispatch'&&mapleDispatchFlight!==f){
-   mapleDispatchFlight=f;mapleEpoch={};mapleSeat.reset(mapleEpoch);
+   mapleDispatchFlight=f;mapleEpoch={};mapleSeat.reset(mapleEpoch);mapleRoadSeat.reset(mapleEpoch);
   }
   if(ui.mode==='dispatch'&&mapleSeat.state()==='cold'&&mapleVisualRoom()){
    const src=buildings?.observeMapleOriginal(),p=src&&(renderer.properties.get(src.owner.material) as {currentProgram?:{isReady:()=>boolean}}).currentProgram;
@@ -2050,12 +2054,26 @@ async function run(){
     mapleSeat.warm(epoch,allow,async (signal,dispatch)=>{
      const q=await import('./render/maple-lane/prepare.ts');if(!dispatch())return;
      return q.prepareMapleSiding({r:renderer,camera,scene,...src,signal,dispatch,room:mapleVisualRoom,
-       inFlight:()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying'});
+       inFlight:()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying',
+       roadOffer:()=>mapleRoadSeat.offer(epoch,f,()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying'),
+       roadRefused:()=>mapleRoadSeat.retire()});
+    });
+   }
+  }
+  if(ui.mode==='dispatch'&&mapleRoadSeat.cold(mapleEpoch)&&mapleVisualRoom()){
+   const source=roads?.observeMapleOriginalRoad();
+   const old=source&&(renderer.properties.get(source.owner.material)as {currentProgram?:{isReady:()=>boolean}}).currentProgram;
+   if(source&&old?.isReady()===true){
+    const epoch=mapleEpoch,allow=()=>mapleEpoch===epoch&&mapleDispatchFlight===f&&ui.mode==='dispatch'&&mapleVisualRoom()&&source.exists();
+    mapleRoadSeat.warm(epoch,allow,async (signal,present)=>{
+     const m=await import('./render/maple-lane/road-finish/prepare-road-finish.ts');
+     return present()?m.prepareRoadFinish<typeof f>({r:renderer,scene,camera,...source,signal,present}):undefined;
     });
    }
   }
   if(mapleSeat.state()!=='active')return false;
   mapleSeat.paint(mapleEpoch,f,()=>mapleVisualRoute()&&ui.mode==='flight'&&f.status==='flying',body);
+  if(mapleSeat.state()!=='active')mapleRoadSeat.retire();
   return true;
  };
  const paintWithSide4=()=>{
