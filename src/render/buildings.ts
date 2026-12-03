@@ -1667,8 +1667,11 @@ export class Buildings {
    if(!current()||!range||environment?.mapping!==THREE.EquirectangularReflectionMapping||this.scene.environmentIntensity!==.77||
       !this.waterStreetMat||!this.victoriaMat||!this.montagueMat||!this.sourisMcleanMat||
       !await stDavidsOwnerBytes(source)||!await stDavidsDrawAllows(owner,range,stock)||!current())return;
+   // World streaming can finish the small signed modules after the normal
+   // Dispatch frame is already visible. Keep the optional Standard art
+   // eligible a little longer; flight never waits on this import.
    const mod=await Promise.race([
-    import('./st-davids/runtime.ts'),new Promise<undefined>(ok=>{timer=setTimeout(()=>ok(undefined),1200);}),
+    import('./st-davids/runtime.ts'),new Promise<undefined>(ok=>{timer=setTimeout(()=>ok(undefined),request.standard?6000:1200);}),
    ]).finally(()=>{if(timer!==undefined)clearTimeout(timer);});
    if(!mod||!current())return;
    const art=await mod.loadStDavids((import.meta.env?.BASE_URL??'./')+'art/',request.shadows);

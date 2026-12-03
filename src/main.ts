@@ -3551,7 +3551,10 @@ async function run(){
     }else mask.uniforms.churchSunMask.value.dispose();
    }else if(hasChurch&&!georgetownSunFetched){
     georgetownSunFetched=true;
-    void loadChurchGroundSun(GEORGETOWN_GROUND_SUN,worldBase).then(mask=>georgetownSunPending=mask).catch(()=>{});
+    // This checked 262-byte local asset is optional. Slow compatibility
+    // rendering can delay processing its response during Dispatch; give it
+    // a bounded budget without holding up an ordinary Begin.
+    void loadChurchGroundSun(GEORGETOWN_GROUND_SUN,worldBase,fetch,6000).then(mask=>georgetownSunPending=mask).catch(()=>{});
    }
   }
   if(frontageAllowed&&!frontageProbe&&buildings?.summersideWaterRoofActive&&roads?.sourceGeometrySha256&&

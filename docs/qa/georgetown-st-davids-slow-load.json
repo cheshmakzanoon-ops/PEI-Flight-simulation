@@ -1,0 +1,85 @@
+{
+  "base": "3f54fd0cf7ac2e57b18d1d282f5a11d636c5f9e0",
+  "originalControlledGroundAbort": {
+    "rawSha256": "1f54922d4a1c48bceefcca2c5ed2b32023aac0bbd1b9bb586d9d413d98f817c5",
+    "additionalDelaySeconds": 2.25,
+    "departureNotStarted": true
+  },
+  "patchedControlledCohort": {
+    "rawSha256": "171f19ac5ae486bc0f57245b8e1662949eae1a9660464db4ee9b68500e45dd65",
+    "additionalDelayPerTargetSeconds": 2.25,
+    "eyes": [
+      {
+        "frame": 180,
+        "writers": 335,
+        "elements": 31113,
+        "groundLight": true
+      },
+      {
+        "frame": 204,
+        "writers": 335,
+        "elements": 31113,
+        "groundLight": true
+      }
+    ],
+    "verifiedAssets": {
+      "/world/lighting/v1/georgetown-st-davids-ground-A.gz": {
+        "sha256": "503f901755fcac71f661e5f37d5bb7306958a6de3bec740334efcb7221093d22",
+        "bytes": 262
+      },
+      "/art/st-davids-B3-v1.bin.gz": {
+        "sha256": "ee50a277d3892916f4111500ff820a65ab4b42bc1ae8f019ae1553f962b7c39f",
+        "bytes": 374243
+      },
+      "/assets/runtime-DZtK0L3a.js": {
+        "sha256": "96a088aac5158c0e979f1f919a81223adae7711950fead71a9b7347d17f9fa26",
+        "bytes": 6029
+      }
+    },
+    "otherBrowserAborts": [
+      "art/aggregate/compact-aggregate-v1.rgba.gz"
+    ],
+    "programStageSha256": [
+      "3ff70780371323c0081b9728dcc1d4ec72b4cefc8fa662bff82f94bb7ad7803a",
+      "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+    ]
+  },
+  "patchedOrdinaryCohort": {
+    "rawSha256": "0f8edbc86a3351f672aea7f744f470ee4746fcc3fdd160893e8ffd13e1e1f773",
+    "strictReceiptSha256": "8b70fa1f139d3c63d29cc0ac69715a8af5c965299c97a5c602071e609b461176",
+    "requests": 109,
+    "eyes": [
+      {
+        "frame": 186,
+        "writers": 335,
+        "elements": 31113,
+        "groundLight": true
+      },
+      {
+        "frame": 204,
+        "writers": 335,
+        "elements": 31113,
+        "groundLight": true
+      }
+    ],
+    "verifiedAssets": {
+      "/world/lighting/v1/georgetown-st-davids-ground-A.gz": {
+        "sha256": "503f901755fcac71f661e5f37d5bb7306958a6de3bec740334efcb7221093d22",
+        "bytes": 262
+      },
+      "/art/st-davids-B3-v1.bin.gz": {
+        "sha256": "ee50a277d3892916f4111500ff820a65ab4b42bc1ae8f019ae1553f962b7c39f",
+        "bytes": 374243
+      },
+      "/assets/runtime-DZtK0L3a.js": {
+        "sha256": "96a088aac5158c0e979f1f919a81223adae7711950fead71a9b7347d17f9fa26",
+        "bytes": 6029
+      }
+    },
+    "otherBrowserAborts": [],
+    "programStageSha256": [
+      "3ff70780371323c0081b9728dcc1d4ec72b4cefc8fa662bff82f94bb7ad7803a",
+      "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+    ]
+  }
+}
