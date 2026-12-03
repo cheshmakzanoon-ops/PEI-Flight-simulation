@@ -1,0 +1,206 @@
+{
+  "testedRuntimeBaseline": "ba659ceb0653f80fa2b804784a1a99490d772e5a",
+  "scope": "standard Georgetown departure, Standard Chase, 1200×760 CSS at 1×",
+  "normalWindowDetailAtOneMappedHouse": true,
+  "measuredRealWindowLocations": false,
+  "nativeReplay": {
+    "clean200": {
+      "receiptSha256": "089bc4b32d0680a4d678dc95628bc68b51a2d368815938a0b0c0216e9f5d7cc5",
+      "requests": 112,
+      "eyes": [
+        {
+          "frame": 180,
+          "writers": 335,
+          "elements": 31977,
+          "programStageSha256": [
+            "c3003e76cf328443270821d8b5d9dec6adc1a16dd762ceaff69f54cc4d30118a",
+            "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+          ],
+          "selectedAttributeSha256": {
+            "position": "81fbd8b0a3e85d7252b56762555ea90a3889d6e879e0d052a2585fecebda388d",
+            "normal": "a271e4d72815a8f824666d2e0bd35503bd1db6c424b9eff99ebf15ee08966ed1",
+            "color": "3c68808835cd766612960f0619d456e30bd0ffa3f40c96a10b6379fda9ed993a",
+            "topFlag": "80e71f900bf994316ca400902ddbf0a5ddfce3d19cb5cb881e53cdb75c2ca6c4",
+            "facadeStyle": "cfa680ce32041ff8ce363a5f3669253df9ebf2fe0a0cfda58014731892cb9c64",
+            "uv": "21ba10f5faeaffe320dcbf3177f96af2110825ff65d37fe5e06faab5563f7ace",
+            "owShellLane": "6b1b3067993239d7b1b0341f730d4598839a3173d74f634b795bdf37e56d8c41",
+            "E": "09f1ce2de0818a9b9bc36a037a42d8af35a591d2557841601a5eb5356e16b497"
+          }
+        },
+        {
+          "frame": 204,
+          "writers": 335,
+          "elements": 31977,
+          "programStageSha256": [
+            "c3003e76cf328443270821d8b5d9dec6adc1a16dd762ceaff69f54cc4d30118a",
+            "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+          ],
+          "selectedAttributeSha256": {
+            "position": "81fbd8b0a3e85d7252b56762555ea90a3889d6e879e0d052a2585fecebda388d",
+            "normal": "a271e4d72815a8f824666d2e0bd35503bd1db6c424b9eff99ebf15ee08966ed1",
+            "color": "3c68808835cd766612960f0619d456e30bd0ffa3f40c96a10b6379fda9ed993a",
+            "topFlag": "80e71f900bf994316ca400902ddbf0a5ddfce3d19cb5cb881e53cdb75c2ca6c4",
+            "facadeStyle": "cfa680ce32041ff8ce363a5f3669253df9ebf2fe0a0cfda58014731892cb9c64",
+            "uv": "21ba10f5faeaffe320dcbf3177f96af2110825ff65d37fe5e06faab5563f7ace",
+            "owShellLane": "6b1b3067993239d7b1b0341f730d4598839a3173d74f634b795bdf37e56d8c41",
+            "E": "09f1ce2de0818a9b9bc36a037a42d8af35a591d2557841601a5eb5356e16b497"
+          }
+        }
+      ]
+    },
+    "clean404": {
+      "receiptSha256": "ec1658c3e2f9610fc63e20275e7c3b0a7c68b8151ce7b4f14ae15a59fd3b5062",
+      "requests": 112,
+      "eyes": [
+        {
+          "frame": 180,
+          "writers": 335,
+          "elements": 31113,
+          "programStageSha256": [
+            "3ff70780371323c0081b9728dcc1d4ec72b4cefc8fa662bff82f94bb7ad7803a",
+            "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+          ],
+          "selectedAttributeSha256": {
+            "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+            "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+            "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+            "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+            "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69",
+            "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+            "owShellLane": "3bcf37e7a1cfefb13094e9ccbecc1f5a124276c70788552aaf0dd652d6a45c26",
+            "E": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be"
+          }
+        },
+        {
+          "frame": 204,
+          "writers": 335,
+          "elements": 31113,
+          "programStageSha256": [
+            "3ff70780371323c0081b9728dcc1d4ec72b4cefc8fa662bff82f94bb7ad7803a",
+            "8776d7c3e944f89ac271f126e32b04fa59fb70835325bfe50b5be954f881808b"
+          ],
+          "selectedAttributeSha256": {
+            "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+            "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+            "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+            "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+            "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69",
+            "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+            "owShellLane": "3bcf37e7a1cfefb13094e9ccbecc1f5a124276c70788552aaf0dd652d6a45c26",
+            "E": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be"
+          }
+        }
+      ]
+    },
+    "early": {
+      "receiptSha256": "b986036fb563343a98674c14908f0883d7134f245bc64f5052284d4926b8fe08",
+      "requests": 109,
+      "eyes": [
+        {
+          "frame": 216,
+          "writers": 335,
+          "elements": 31113,
+          "programStageSha256": [
+            "fda7d0ca4ce31538b29d13156e4cd47a87b7074ca3effc6b652f172946a30507",
+            "a83d883bfdd16f848fbb56bfad924f08d067ae363ea8be9ebdb7a26790d20b6c"
+          ],
+          "selectedAttributeSha256": {
+            "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+            "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+            "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+            "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+            "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69",
+            "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+            "E": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be"
+          }
+        },
+        {
+          "frame": 234,
+          "writers": 335,
+          "elements": 31113,
+          "programStageSha256": [
+            "fda7d0ca4ce31538b29d13156e4cd47a87b7074ca3effc6b652f172946a30507",
+            "a83d883bfdd16f848fbb56bfad924f08d067ae363ea8be9ebdb7a26790d20b6c"
+          ],
+          "selectedAttributeSha256": {
+            "position": "c1ba6a09ceaa872d14c5b420784bb18b733340ccfd4d744a9817dd240e64e8d6",
+            "normal": "dc8e36e3ae3b92510cc61104022c5af14478e2df17cabe92078495d77a6a316f",
+            "color": "5a2875f5bacf8d483a780a68a1fd14e70e177cd3ccb03677d8bcfc2d41a4ccd7",
+            "topFlag": "4e6fa46892a48bc7dc0994b924641536a9f10d59f8e41695c3305ee2ad39cbda",
+            "facadeStyle": "769c21e08897c5a96c84897ea30fdd725a8d32c6209561347c3efe8112692d69",
+            "uv": "b6decc727fd02a2ba7dd914b02f8461d298855bb03743986fca0740bd35f7061",
+            "E": "3650b47bd283d708f4c67f277577dcc574234b6a8b554741ab4be3af113f23be"
+          }
+        }
+      ]
+    }
+  },
+  "initialEarlyObservation": {
+    "rawSha256": "da5380681c1824071c9d89f1feed663c8dc98121b8b69da8288b35ff2af5356e",
+    "windowRequests": 0,
+    "originalGeometryFrames": 2,
+    "strictNetworkComplete": false,
+    "soleNetworkAbort": "/art/st-davids-B3-v1.bin.gz",
+    "cleanRepeat": "nativeReplay.early"
+  },
+  "literal": {
+    "rawSha256": "8335e5d4ec8caa064134a1be8e34ab4b67b744dbb1429dc5c563352ec60efa88",
+    "summarySha256": "8314ced72f2ab5e059634a825d71be16d1ebbca3ff5330ce494b7134ea00a850",
+    "cuts": [
+      {
+        "eye": 1,
+        "along": 4.028658785950359,
+        "guardedMaskPixels": 1165,
+        "changedInside": 423,
+        "strongInside": 235,
+        "outside": 0,
+        "alpha": 0,
+        "rollback": 0,
+        "authors": [
+          "A",
+          "B",
+          "A2"
+        ]
+      },
+      {
+        "eye": 2,
+        "along": 42.22359429426575,
+        "guardedMaskPixels": 1887,
+        "changedInside": 669,
+        "strongInside": 388,
+        "outside": 0,
+        "alpha": 0,
+        "rollback": 0,
+        "authors": [
+          "A",
+          "B",
+          "A2"
+        ]
+      }
+    ]
+  },
+  "matchedBrowserTiming": {
+    "summarySha256": "02bd268eb9f0f6d3a713fde0a2a7200e89830ee51a286347347715a7e2a7bb01",
+    "profile": "matched browser callback time; 24m same world-writer buckets in ±144m corridor",
+    "pairs": [
+      {
+        "qualifies": true,
+        "passes": true,
+        "sampleCountPerArm": 56,
+        "oldP95": 1713.5999999996275,
+        "newP95": 1706,
+        "oldMedian": 850.2999999998137,
+        "newMedian": 843.8499999996275
+      },
+      {
+        "qualifies": true,
+        "passes": true,
+        "sampleCountPerArm": 51,
+        "oldP95": 1836.6000000014901,
+        "newP95": 1805.800000000745,
+        "oldMedian": 853.2000000011176,
+        "newMedian": 833.5999999996275
+      }
+    ]
+  }
+}

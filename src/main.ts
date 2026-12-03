@@ -2626,7 +2626,7 @@ async function run(){
  };
 
  let envelopeInputNeutral=true;
- const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1])=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
+ const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1],housing=false)=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
   const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
   const peers=buildings?.stDavidsActive===true&&buildings.georgetownSchoolWallsActive===true&&
    buildings.georgetownSchoolWallStage==='linked'&&!!mainland&&!world.buildingShadows&&terrainSha===CANOPY_FENCE.pins.terrain&&
@@ -2637,7 +2637,9 @@ async function run(){
    dispatchBound:ui.selected===activeSite&&!!bd,
    dispatchSettle:ui.selected===activeSite&&!!bd&&bd.ready>0&&bd.loading===0&&bd.pending===0&&bd.failed===0&&wd.ready>0&&wd.loading===0,
    peers};
- }):undefined;
+  },housing&&ordinaryViewport.width===1200&&ordinaryViewport.height===760&&ordinaryViewport.dpr===1&&
+    location.search==='?departure=georgetown-low'&&!location.hash?()=>location.search==='?departure=georgetown-low'&&
+     !location.hash&&georgetownGroundSun?.live.value===1:undefined):undefined;
  const envelopeStudy=enabledModules?makeEnvelopeStudy(enabledModules[1]):undefined;
  let standardEnvelopeStudy:typeof envelopeStudy;
  const resetStandardEnvelope=()=>{
@@ -2654,7 +2656,7 @@ async function run(){
   void loadStandardEnvelope().then(modules=>{
    if(!modules||!standardEnvelope.canAttach(token)||!standardEnvelopeAtDispatch())return;
    buildings?.qaEnableOrdinaryV2(modules[0]);
-   standardEnvelopeStudy=makeEnvelopeStudy(modules[1]);
+   standardEnvelopeStudy=makeEnvelopeStudy(modules[1],true);
   });
  };
  normalEnvelopeBegin=(trusted,i)=>{

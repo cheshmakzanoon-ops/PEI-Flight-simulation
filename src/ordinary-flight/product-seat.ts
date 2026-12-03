@@ -2,6 +2,8 @@
  * q through the renderer's ordinary sort boundary. No marked colors or
  * repeated ordinary per-frame rendering after prewarm. */
 import {ACESFilmicToneMapping,BufferAttribute,BufferGeometry,Mesh,Object3D,PerspectiveCamera,REVISION,Scene,ShaderMaterial,SRGBColorSpace,WebGLRenderer} from 'three';
+import {broadMatteDraw,broadMatteSlot} from '../render/georgetown-matte/broad-slot.ts';
+import {captureBroadNative,exactBroadUploads,type BroadNative,type BroadUpload} from '../render/georgetown-matte/broad-native.ts';
 import {forkVariants,originalChurchIndex,ownedAlternate,type ReadyOwner} from './owner.ts';
 import {supportsOpaqueCoverage} from '../render/opaque-coverage-alpha.ts';
 import {boundNativeMatrices} from './matrix-words.ts';
@@ -14,7 +16,7 @@ type Install={
 };
 const exact=(q:Mesh,g:BufferGeometry,m:ShaderMaterial,s:Scene)=>
   q.geometry===g&&q.material===m&&q.parent===s&&q.visible&&q.onBeforeRender===Object3D.prototype.onBeforeRender&&q.onAfterRender===Object3D.prototype.onAfterRender;
-export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:PerspectiveCamera,viewport:GeorgetownPreviewViewport,owner:()=>ReadyOwner|undefined,frame:()=>Actual){
+export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:PerspectiveCamera,viewport:GeorgetownPreviewViewport,owner:()=>ReadyOwner|undefined,frame:()=>Actual,matteGround?:()=>boolean){
  if(!GEORGETOWN_PREVIEW_VIEWPORTS.includes(viewport))return;
  const {width:W,height:H,dpr:D}=viewport;
  const g=r.getContext();
@@ -22,6 +24,10 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
  const gl=g;
  let seat:Install|undefined,phase:'waiting'|'ready'|'painted'|'stock'='waiting',started=false,closed=false;
  let strokes=0,warm=0,consecutiveOldReady=0;
+ type Matte={geometry:BufferGeometry;material:ShaderMaterial;current:()=>boolean;dispose:()=>void;linked:WebGLProgram;native?:BroadNative};
+ const matte=matteGround?broadMatteSlot<Matte>(()=>seat):undefined;
+ const remote=new AbortController();
+ const removeMatte=()=>{remote.abort();matte?.close();};
  const raster=()=>{
   const b=r.domElement.getBoundingClientRect(),a=gl.getContextAttributes(),v=gl.getParameter(gl.VIEWPORT);
   return REVISION==='187'&&r.getRenderTarget()===null&&!r.xr.isPresenting&&!s.overrideMaterial&&!gl.isContextLost()&&
@@ -48,7 +54,7 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
     frozen.every(({a,version,array})=>a.version===version&&a.array===array);
  };
  const close=()=>{
-  if(closed)return;closed=true;phase='stock';
+  if(closed)return;closed=true;phase='stock';removeMatte();
   const old=seat;seat=undefined;
   old?.reset();old?.alt.dispose();old?.coat.dispose();
  };
@@ -104,11 +110,108 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
    return true;
   }finally{gl.bindBuffer(gl.COPY_READ_BUFFER,prev);}
  }
+ function prepareMatte(u:Install){
+  if(!matte||!matteGround?.()||consecutiveOldReady<3)return;
+  matte.prepare(true,async identity=>{
+   // Hold short of the actual draw until the authenticated original seat
+   // has reached ordinary readiness; do not hold the Begin action itself.
+   function atDispatch(){
+    return seat===identity&&seat===u&&!closed&&!started&&isBoundPreviewDispatch(frame())&&
+     !!matteGround?.()&&!!current(u);
+   }
+   if(!atDispatch())return;
+   const [{fetchOptionalMatte},{buildBroadMattePayload}]=await Promise.all([
+    import('../render/georgetown-matte/load-optional.ts'),import('../render/georgetown-matte/broad-composition.ts')]);
+   if(!atDispatch())return;
+   const root=new URL(import.meta.env.BASE_URL,location.href);
+   const signal=AbortSignal.any([remote.signal,AbortSignal.timeout(4500)]);
+   const pack=await fetchOptionalMatte(root,new URL(location.href),signal,atDispatch);
+   if(!pack||!atDispatch())return;
+   // current() is stricter on the protected stock path. During the verified
+   // broad sort only, sortedPaint owns the synchronous x.alt substitution.
+   const result=await buildBroadMattePayload({originalSchool:u.stock,alt:u.alt,lane:u.q.lane,pack,
+    exactExistingBroadMaterial:u.coat,existingGain:u.gain,
+    originalSeatCurrent:()=>seat===u&&!closed&&u.q.still()&&u.stable()&&
+      (u.q.mesh.geometry===u.stock||sorting===u&&u.q.mesh.geometry===u.alt)&&u.q.mesh.material===u.original
+   });
+   if(!result)return;
+   const dispose=()=>queueMicrotask(()=>{result.geometry.dispose();result.material.dispose();});
+   if(!atDispatch()){dispose();return;}
+   try{
+    // Program creation and the Three r187 parallel-ready poll run outside a
+    // visible frame and before the nonpainting draw binds B's separate VAO.
+    const orphan=new Mesh(result.geometry,result.material);
+    let id:number|undefined;
+    try{
+     const ready=await Promise.race([r.compileAsync(orphan,c,s).then(()=>true),
+      new Promise<false>(ok=>{id=window.setTimeout(()=>ok(false),4500);})]);
+     const tracked=r.properties.get(result.material)as {currentProgram?:{program?:WebGLProgram}};
+     const linked=tracked.currentProgram?.program;
+     if(ready&&linked&&atDispatch()&&result.current()&&gl.getProgramParameter(linked,gl.LINK_STATUS)){
+      return {...result,linked,dispose};
+     }
+    }finally{if(id!==undefined)window.clearTimeout(id);}
+   }catch{ /* Optional compile failures have no authority over the stock seat. */ }
+   dispose();
+  });
+ }
+ let sorting:Install|undefined;
  function witnessUnchangedDispatch(x:Install,draw:()=>void){
   const p=x.stock.index,base=r.renderBufferDirect,f=gl.drawElements,d=Object.getOwnPropertyDescriptor(gl,'drawElements');
   if(!p||!current(x)){draw();return false;}
-  let yes=false,n=0,armed=false,observation:Install['stockNative'];
+  let yes=false,n=0,armed=false,observeMatte=false,bDraws=0,originalGlError=false,observation:Install['stockNative'],seenMatte:BroadNative|undefined;
+  const candidate=matte?.prepared();
+  let upload:Mesh|undefined,uploadMaterial:ShaderMaterial|undefined,carryInstalled=false,optionalUploadError=false;
+  if(candidate&&candidate.current()&&x.native&&matteGround?.()){
+   uploadMaterial=new ShaderMaterial({visible:false});
+   upload=new Mesh(candidate.geometry,uploadMaterial);
+   upload.frustumCulled=false;
+  }else if(candidate){removeMatte();}
+
+  const oldUpload=upload?gl.bufferData:undefined,uploadDescriptor=upload?Object.getOwnPropertyDescriptor(gl,'bufferData'):undefined;
+  const submitted=upload?[] as BroadUpload[]:undefined;
+  const lanes=upload&&candidate?new Map<unknown,BufferAttribute>(
+   [...Object.values(candidate.geometry.attributes),candidate.geometry.index].flatMap(a=>
+    a instanceof BufferAttribute?[[a.array,a]]:[])
+  ):undefined;
+  const observeUploads:typeof oldUpload=(...args:[target:number,payload:unknown,usage:number,srcOffset?:number,length?:number])=>{
+   // The pinned r187 WebGLAttributes uses the three-argument bufferData
+   // overload on first upload of each independent BufferAttribute.
+   if(!oldUpload)return;
+   const [target,payload,usage]=args,a=lanes?.get(payload);
+   if(!a){Reflect.apply(oldUpload,gl,args);return;}
+   // Keep any preexisting original error as part of the A verdict. Only
+   // errors raised by this known B upload belong to the optional seat.
+   if(gl.getError()!==gl.NO_ERROR){
+    originalGlError=true;
+    for(let i=0;i<8&&!gl.isContextLost();++i)if(gl.getError()===gl.NO_ERROR)break;
+   }
+   try{Reflect.apply(oldUpload,gl,args);}catch{optionalUploadError=true;return;}
+   if(gl.getError()!==gl.NO_ERROR){
+    optionalUploadError=true;
+    for(let i=0;i<8&&!gl.isContextLost();++i)if(gl.getError()===gl.NO_ERROR)break;
+    return;
+   }
+   if(args.length!==3||usage!==gl.STATIC_DRAW||
+      (target!==gl.ARRAY_BUFFER&&target!==gl.ELEMENT_ARRAY_BUFFER))return;
+   const binding=gl.getParameter(target===gl.ARRAY_BUFFER?gl.ARRAY_BUFFER_BINDING:gl.ELEMENT_ARRAY_BUFFER_BINDING) as WebGLBuffer|null;
+   if(binding)submitted?.push({target,array:a.array,version:a.version,buffer:binding});
+  };
   const ext:typeof f=(...a)=>{
+   if(observeMatte){
+    // Let Three establish the real B program/VAO with its ordinary code,
+    // but do not let this optional preflight write Dispatch color or depth.
+    bDraws++;
+    if(candidate&&x.native&&bDraws===1&&a[0]===gl.TRIANGLES&&a[1]===31977&&a[2]===gl.UNSIGNED_SHORT&&a[3]===0){
+     const prop=r.properties.get(candidate.material)as {currentProgram?:{program?:WebGLProgram}};
+     const program=prop.currentProgram?.program;
+     if(program===candidate.linked){
+      seenMatte=captureBroadNative(gl,candidate.geometry,program,x.native);
+      if(seenMatte)boundNativeMatrices(gl,program,matrices(x));
+     }
+    }
+    return;
+   }
    if(armed){
     const program=gl.getParameter(gl.CURRENT_PROGRAM) as WebGLProgram|null;
     const vao=gl.getParameter(gl.VERTEX_ARRAY_BINDING) as WebGLVertexArrayObject|null;
@@ -143,27 +246,88 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
    f.apply(gl,a);
   };
   const direct:typeof base=function(camera,world,geometry,material,o,group){
-    armed=o===x.q.mesh&&geometry===x.stock&&material===x.original&&camera===c&&world===s&&!group;
+    const target=o===x.q.mesh&&geometry===x.stock&&material===x.original&&camera===c&&world===s&&!group;
+    armed=target;
     try{base.apply(r,[camera,world,geometry,material,o,group]);}finally{armed=false;}
+    if(carryInstalled&&!optionalUploadError&&candidate&&target&&bDraws===0&&gl.drawElements===ext){
+     // Observe the original draw's error separately. A failed optional bind
+     // cannot undo the old Church/broad eligibility or its readiness count.
+     originalGlError=gl.getError()!==gl.NO_ERROR||originalGlError;
+     if(originalGlError||gl.isContextLost())return;
+     observeMatte=true;
+     try{base.apply(r,[camera,world,candidate.geometry,candidate.material,o,group]);}catch{seenMatte=undefined;}
+     finally{
+      observeMatte=false;
+      if(gl.getError()!==gl.NO_ERROR){
+       seenMatte=undefined;
+       // Only newly raised optional errors after the clear A verdict.
+       for(let i=0;i<8&&!gl.isContextLost();++i)if(gl.getError()===gl.NO_ERROR)break;
+      }
+     }
+    }
   };
   try{
+   if(upload){
+    try{
+     Object.defineProperty(gl,'bufferData',{configurable:true,writable:true,value:observeUploads});
+     s.add(upload);carryInstalled=true;
+    }catch{removeMatte();}
+   }
    r.renderBufferDirect=direct;Object.defineProperty(gl,'drawElements',{configurable:true,writable:true,value:ext});
    draw();
-   const ok=yes&&n===1&&!!observation&&current(x)&&r.renderBufferDirect===direct&&gl.drawElements===ext&&gl.getError()===gl.NO_ERROR;
+   const ok=yes&&n===1&&!originalGlError&&!!observation&&current(x)&&r.renderBufferDirect===direct&&gl.drawElements===ext&&gl.getError()===gl.NO_ERROR;
    if(ok&&!x.stockNative)x.stockNative=observation;
+   if(carryInstalled&&candidate){
+    const verified=ok&&!optionalUploadError&&bDraws===1&&seenMatte&&submitted&&
+     gl.bufferData===observeUploads&&exactBroadUploads(gl,seenMatte,submitted);
+    if(verified)candidate.native=seenMatte;
+    if(!matte?.witness(known=>!!verified&&known===candidate&&candidate.current()&&!!matteGround?.()))removeMatte();
+   }
    return ok;
   }finally{
-   if(r.renderBufferDirect===direct)r.renderBufferDirect=base;
-   if(gl.drawElements===ext){if(d)Object.defineProperty(gl,'drawElements',d);else Reflect.deleteProperty(gl,'drawElements');}
+   try{
+    if(oldUpload&&gl.bufferData===observeUploads){
+     if(uploadDescriptor)Object.defineProperty(gl,'bufferData',uploadDescriptor);
+     else Reflect.deleteProperty(gl,'bufferData');
+    }
+   }finally{
+    try{
+     if(r.renderBufferDirect===direct)r.renderBufferDirect=base;
+    }finally{
+     try{if(gl.drawElements===ext){if(d)Object.defineProperty(gl,'drawElements',d);else Reflect.deleteProperty(gl,'drawElements');}}
+     finally{
+      try{if(upload?.parent===s)s.remove(upload);}finally{uploadMaterial?.dispose();}
+     }
+    }
+   }
   }
  }
- function sortedPaint(x:Install,old:()=>void,level:0|1):'good'|'stock'|'failed'{
+ function sortedPaint(x:Install,old:()=>void,level:0|1):'good'|'stock'|'defer'|'failed'{
   if(!current(x))return 'failed';
   const o=x.q.mesh,base=r.renderBufferDirect,p=x.stock.index;
   if(!p)return 'failed';
+  if(level===1&&matte&&matte.phase()==='elected'&&!matteGround?.())removeMatte();
+  const candidate=level===1?matte?.active():undefined;
   let ownerCalls=0,native=0,hit=false,armed=false,proofFailed=false,enteredStockRender=false;
+  let visitB:{check:()=>boolean;wrote:()=>void}|undefined;
+  let attemptsB=0,bForwarded=false,bUncertain=false;
   const f=gl.drawElements,d=Object.getOwnPropertyDescriptor(gl,'drawElements');
   const actual:typeof f=(...a)=>{
+   if(visitB){
+    // Do not count a rejected proposal as a scene submission. A verified
+    // compound draw remains the same one authoritative sorted Q writer.
+    attemptsB++;
+    const pin=candidate?.native;
+    if(attemptsB!==1||!pin||!visitB.check()||a[0]!==gl.TRIANGLES||a[1]!==31977||a[2]!==gl.UNSIGNED_SHORT||a[3]!==0||
+       gl.getParameter(gl.CURRENT_PROGRAM)!==pin.program||gl.getParameter(gl.VERTEX_ARRAY_BINDING)!==pin.vao||
+       gl.getParameter(gl.ELEMENT_ARRAY_BUFFER_BINDING)!==pin.ebo||x.gain.value!==1)return;
+    const carrier=pin.lanes[pin.lanes.length-1];
+    if(gl.getVertexAttrib(carrier.slot,gl.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING)!==carrier.buffer)return;
+    visitB.wrote();bForwarded=true;
+    f.apply(gl,a);
+    native++;hit=true;
+    return;
+   }
    if(armed){
     if(gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null||gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)!==null){proofFailed=true;return;}
     try{
@@ -200,26 +364,62 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
    f.apply(gl,a);
   };
   const direct:typeof base=function(camera,world,geometry,material,object,group){
-   if(object!==o){base.apply(r,[camera,world,geometry,material,object,group]);return;}
+   if(object!==o){base.call(r,camera,world,geometry,material,object,group);return;}
    if(r.getRenderTarget()!==null||gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)!==null){
-    base.apply(r,[camera,world,geometry,material,object,group]);return;
+    base.call(r,camera,world,geometry,material,object,group);return;
    }
    ownerCalls++;
    if(camera!==c||world!==s||geometry!==x.alt||material!==x.original||group||
-    o.geometry!==x.alt||o.material!==x.original){base.apply(r,[camera,world,geometry,material,object,group]);return;}
-   armed=true;try{base.apply(r,[camera,world,geometry,x.coat,object,group]);}finally{armed=false;}
+    o.geometry!==x.alt||o.material!==x.original){base.call(r,camera,world,geometry,material,object,group);return;}
+   const callA=()=>{
+    armed=true;try{base.call(r,camera,world,geometry,x.coat,object,group);}finally{armed=false;}
+   };
+   if(!candidate?.native||!candidate.current()||ownerCalls!==1||matte?.phase()!=='elected'){callA();return;}
+   const items=r.renderLists.get(s,0);
+   let sole=false,ambiguous=false;
+   for(const row of items.opaque){
+    if(row.object!==o)continue;
+    if(sole||row.geometry!==x.alt||row.material!==x.original||row.group){ambiguous=true;break;}
+    sole=true;
+   }
+   if(!sole||ambiguous||items.transmissive.some(v=>v.object===o)||items.transparent.some(v=>v.object===o)){
+    removeMatte();callA();return;
+   }
+   const healthy=()=>!gl.isContextLost()&&sorting===x&&o.geometry===x.alt&&o.material===x.original&&
+    r.renderBufferDirect===direct&&gl.drawElements===actual&&r.getRenderTarget()===null&&
+    gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING)===null&&gl.getParameter(gl.READ_FRAMEBUFFER_BINDING)===null;
+   const outcome=broadMatteDraw(cb=>{
+    visitB=cb;attemptsB=0;
+    try{base.call(r,camera,world,candidate.geometry,candidate.material,object,group);}
+    finally{visitB=undefined;}
+    return attemptsB===1&&native===1&&hit;
+   },healthy,()=>{
+    if(seat!==x||!x.stable()||!x.q.still()||r.renderLists.get(s,0)!==items){
+     bUncertain=true;return;
+    }
+    callA();
+   },removeMatte);
+   if(outcome==='unavailable'||outcome==='retired')bUncertain=true;
   };
   try{
-   o.geometry=x.alt;x.gain.value=level;
+   o.geometry=x.alt;x.gain.value=level;sorting=x;
    r.renderBufferDirect=direct;Object.defineProperty(gl,'drawElements',{configurable:true,writable:true,value:actual});
    enteredStockRender=true;old();
+   if(bUncertain||bForwarded&&(!x.stable()||r.renderBufferDirect!==direct||gl.drawElements!==actual)){
+    removeMatte();return 'defer';
+   }
    if(proofFailed||r.renderBufferDirect!==direct||gl.drawElements!==actual||!x.stable())return 'failed';
    if(!ownerCalls)return 'stock';
    return ownerCalls===1&&native===1&&hit&&(level===1||gl.getError()===gl.NO_ERROR)?'good':'failed';
-  }catch(err){if(enteredStockRender)throw err;return 'failed';}
+  }catch(err){
+   if(bForwarded){removeMatte();return 'defer';}
+   if(enteredStockRender)throw err;
+   return 'failed';
+  }
   finally{
    if(r.renderBufferDirect===direct)r.renderBufferDirect=base;
    if(gl.drawElements===actual){if(d)Object.defineProperty(gl,'drawElements',d);else Reflect.deleteProperty(gl,'drawElements');}
+   if(sorting===x)sorting=undefined;
    x.reset();
   }
  }
@@ -229,9 +429,11 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
    // A dedicated preview click which has gone stale stays in Dispatch.
    // Normal Begin takes the separate immediate stock path in the caller.
    if(!seat||!mayAcceptPreviewStart(a,trusted,phase==='ready'&&consecutiveOldReady>=3)||!current(seat)){
+    removeMatte();
     consecutiveOldReady=0;
     return false;
    }
+   if(!matte?.begin(!!matteGround?.()))removeMatte();
    started=true;
    return true;
   },
@@ -251,19 +453,22 @@ export function makeOrdinaryEnvelopeCandidate(r:WebGLRenderer,s:Scene,c:Perspect
     if(seat&&phase==='ready'&&isBoundPreviewDispatch(a)&&current(seat)){
      // Keep proving the unchanged signed local owner through the actual
      // stock draw. Higher LOD streaming elsewhere can come and go.
-     if(witnessUnchangedDispatch(seat,draw))consecutiveOldReady=Math.min(65536,consecutiveOldReady+1);
-     else consecutiveOldReady=0;
+     if(witnessUnchangedDispatch(seat,draw)){
+      consecutiveOldReady=Math.min(65536,consecutiveOldReady+1);prepareMatte(seat);
+     }else{consecutiveOldReady=0;removeMatte();}
      return;
     }
     draw();consecutiveOldReady=0;
     return;
    }
-   if(!started||!seat||a.mode!=='flight'||a.view!==0||a.sim!=='flying'||!Number.isFinite(a.agl)||a.agl<35||a.agl>165||!a.peers||!current(seat)){
+   if(!started||!seat||a.mode!=='flight'||a.view!==0||a.sim!=='flying'||!Number.isFinite(a.agl)||a.agl<35||a.agl>165||!a.peers){
     close();draw();return;
    }
+   // sortedPaint immediately checks the same current seat and physical
+   // raster before changing anything. Keep that one check, not two.
    const result=sortedPaint(seat,draw,1);
    if(result==='good'){phase='painted';strokes++;return;}
-   if(result==='stock')return;
+   if(result==='stock'||result==='defer')return;
    close();draw();
   },
   status(){return Object.freeze({phase,ready:phase==='ready'&&consecutiveOldReady>=3,oldReadyFrames:consecutiveOldReady,strokes,warm,started});},close
