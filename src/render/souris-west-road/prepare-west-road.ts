@@ -10,7 +10,9 @@ type Request=Readonly<{
  mesh:Standard;scene:Scene;camera:PerspectiveCamera;renderer:WebGLRenderer;signal:AbortSignal;
  witnesses:Readonly<Record<'position'|'normal'|'color'|'roadSurface',string>>;
  matrix:readonly number[];materialKey:string;shaderWitness:readonly [string,string];authoredWitness:readonly [string,string];
- plan:Parameters<typeof westRoadShader>[2];present:()=>boolean
+ plan:Parameters<typeof westRoadShader>[2];present:()=>boolean;
+ compoundFinish?:Readonly<{build:(v:string,f:string)=>Readonly<{vertex:string;fragment:string}>|undefined;
+ checks:readonly [string,string]; name:string}>
 }>;
 const clauses=['position','normal','color','roadSurface'] as const;
 const sameBytes=(a:Uint8Array,b:Uint8Array)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
@@ -64,26 +66,35 @@ export async function prepareWestRoad(o:Request){
  if(!draft)return;
  const oldResult=await shaShader(probe.vertexShader,probe.fragmentShader),newResult=await shaShader(draft.vertex,draft.fragment);
  if(!exact()||oldResult.some((s,i)=>s!==o.shaderWitness[i])||newResult.some((s,i)=>s!==o.authoredWitness[i]))return;
- const art=old.clone(),gain={value:1};
+ const trial=o.compoundFinish;
+ const compiled=trial?trial.build(draft.vertex,draft.fragment):draft;
+ if(!compiled)return;
+ if(trial){
+  const words=await shaShader(compiled.vertex,compiled.fragment);
+  if(!exact()||words.some((s,i)=>s!==trial.checks[i]))return;
+ }
+ const art=old.clone(),gain={value:1},trialGain={value:1};
  let accepted=false,compileMatch=false;
  try{
-  art.customProgramCacheKey=()=>o.materialKey+'|pei-souris-west-asphalt-v1';
+  art.customProgramCacheKey=()=>o.materialKey+'|pei-souris-west-asphalt-v1'+(trial?'|'+trial.name:'');
   art.onBeforeCompile=(s,rr)=>{
    hook.call(old,s,rr);
    compileMatch=s.vertexShader===probe.vertexShader&&s.fragmentShader===probe.fragmentShader;
    if(!compileMatch)return;
-   s.vertexShader=draft.vertex;s.fragmentShader=draft.fragment;s.uniforms.sourisWestAsphaltGain=gain;
+   s.vertexShader=compiled.vertex;s.fragmentShader=compiled.fragment;s.uniforms.sourisWestAsphaltGain=gain;
+   if(trial)s.uniforms.cohortPavedGain=trialGain;
   };
   const warm=new Mesh(g,art);warm.layers.mask=mesh.layers.mask;
   const sym=r.compile(warm,camera,scene),p=get(art);
   if(sym.size!==1||!sym.has(art)||!p||!compileMatch||!gl.isProgram(p.program))return;
   const end=performance.now()+7000;
   while(!p.isReady()){
-   if(!common()||get(art)!==p||performance.now()>=end)return;
+   if(!common()||(trial&&!o.present())||get(art)!==p||performance.now()>=end)return;
    await new Promise(resolve=>setTimeout(resolve,20));
   }
   if(!exact()||!compileMatch||get(art)!==p||!gl.getProgramParameter(p.program,gl.LINK_STATUS)||
-     gl.getUniformLocation(p.program,'sourisWestAsphaltGain')===null)return;
+     gl.getUniformLocation(p.program,'sourisWestAsphaltGain')===null||
+     (trial&&gl.getUniformLocation(p.program,'cohortPavedGain')===null))return;
   let alive=true;
   accepted=true;
   return {geometry:g,material:art,arm:()=>alive&&exact(),current:()=>alive&&common()&&compileMatch&&get(art)===p,
