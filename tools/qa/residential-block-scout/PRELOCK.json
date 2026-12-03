@@ -1,0 +1,49 @@
+{
+  "researchScope": "existing ordinal + WGS84 plan + dated mapped house type + original signed road centreline, not current property, true frontage apertures, curb or visibility",
+  "publishedMain": "3d732f9f03bd6f3ec2a25c6324221a891ea697f8",
+  "selectionUsesNoCamera": true,
+  "input": {
+    "atlasIndex": "fcc2bb4d890eafd08ac41136a3bff7bebeafe2f9c25a066fdcf756ed39badce0",
+    "atlasPack": "538bcf3cb372be782e6f29d1c9226ca9d05cea9f3a0ac173b9844cc5174fe557",
+    "roleJSONDecoded": "8c39b168b5c908c21b71e00d4518851e00bfeb466cc880d6da7d9822bafa2481",
+    "rolePEF1": "597bd4681817df6e8ae7f0af7c9d1924df56ec3bfb332bc7242450247d8c59c3",
+    "mapSource": "a194019961a640669474f9679a23a8fb9a7522d3ff08f0852e61c4d20d6d4bd7",
+    "reverseReceipt": "d0c0e8768bcb16912d1ad39c46715016f1fc7c0d082f96c08e20f7de02e9e13e",
+    "roadsIndex": "e41b1c3b361d3ebd29a296a90e401de8e6574b7f479475d4d0e2a1ced782d388",
+    "roadsDecoded": "72528a1b26b68ee345e5047f30f2c9b49a3c18edeaccaf3e759ead296d3276c1",
+    "terrainManifest": "77c9417c6bd4f4286ea4ca86a4625be30f779f33272dd7a8a4af13e001de7e98",
+    "buildingsTS": "115f5fff4f152baa02ac13d377b48e7909188666831afe347de5f7b17da183f1",
+    "roadsTS": "65499eba77e32141de628fc66cf61ea993ff0cb54aaac6fd3a0934bcce86ca37",
+    "geoTS": "615dfa83789123f718109e32faf74334dc510139baa99639a62766ff9dfb4106",
+    "townWallTS": "c112d092d5bc4c5ebd6824e1c38cbb60bf6291bad21a007701870ae0f15dd6ea"
+  },
+  "expected": {"house":632,"roleRows":852,"roleTiles":76,"roads":19465,"housesWithAlternateAeb":0,"atlasAllRows":85866},
+  "heldOrProtectedWholeTile": {
+    "q103301":"existing Montague former Town Hall source/optics HOLD",
+    "q1200031":"known Gower/Parkdale district held; absent from role census",
+    "q12000111":"existing private downtown frontage tests; independent Q44 and seaward marker owners",
+    "q120010":"north-material route, signed street extension and roof co-owner; conservatively whole-tile protected"
+  },
+  "heldOrProtectedExactOwners": {
+    "q1200120/6":"independent north house CAD/native pair in flight",
+    "q1200120/100":"independent north house CAD/native pair in flight",
+    "q1200120/104":"previous six stock facade study",
+    "q12000133/81":"St Peters hold",
+    "q12000133/90":"St Peters hold",
+    "q12000133/101":"St Peters source-only",
+    "q12000113/38":"Province House registration hold",
+    "q12000110/120":"Beaconsfield actor",
+    "q03230/423":"explicit historic church scope; additionally derive actual owner from current TS export",
+    "q20213/17":"prior archived O’Leary hold",
+    "q20213/119":"prior archived O’Leary hold",
+    "q20213/154":"prior archived O’Leary hold",
+    "q20213/269":"prior archived O’Leary hold",
+    "q20213/271":"prior archived O’Leary hold"
+  },
+  "dynamicExclusions": ["AEB parser invalid or non-simple plan", "fixed existing author attributes/material region", "fitted roofs and inline nonzero downtown style", "committed direct author registry including home/farm, measured roofs and tone", "exact regional prior-nomination registry", "known local replacement seats from current source in applicable screened tile", "any substantial centerline competitor for street association", "ambiguous overlapping exact old owners"],
+  "houseRole": {"kind":"house","sourceKinds":["house","detached","semidetached_house"],"minIoU":0.84,"minBidirectionalCoverage":0.9,"maxCentreOffsetM":1.4,"requireUniqueMappedAndOldOwner":true},
+  "road": {"flags":9,"allowedClassification":"packed NRN Local / Street, Strata or Unknown that was marked paved and not bridge in this edition", "anyOtherNonBridgeRoadCanVeto":true,"nearestRoadMaxM":36,"nearestRoadMinM":6,"otherRoadMarginM":3,"nearestOutlineMinM":2.5,"exactFaceMinM":3.5,"faceTowardAxisMin":0.62,"frontageMaxEndDistanceM":40,"sameRoadEndClearanceM":3.5},
+  "group": {"minMembers":3,"maxMembers":5,"stationStepMinM":5,"stationStepMaxM":36,"planGapMinM":0.25,"planGapMaxM":23,"adjacentSetbackDeltaMaxM":9,"tangentDotMin":0.94,"maxRunStationM":130,"competingRoadToIntervalM":1.5,"blockerMinAebAreaM2":34,"blockerMinAebHeightM":2.4,"blockerMinSetbackM":2.5,"blockerSetbackExtraM":6,"blockerEndToleranceM":0.5,"distinctGroupCentreMinM":125,"scoutWitnessRadiusM":116,"maxOutputGroups":3},
+  "ranking":"Descending count, lowest worst adjacent exact plan gap, descending weakest individual IoU, shorter station run, then exact road/side/ordered owner IDs. Groups cannot share an owner or NRN ordinal; spatially separate by at least 125m. No archive/view data in scoring.",
+  "negativeScope":"Known holds and exact current inputs only; status cannot make new datasets, current-use claims, browser/render tests, or runtime admission."
+}
