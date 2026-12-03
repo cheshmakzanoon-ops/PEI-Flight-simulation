@@ -6,7 +6,8 @@ import {gunzipSync} from 'node:zlib';
 import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
-const [root,out]=process.argv.slice(2), world=join(root,'public','world');
+const [root,out,mode]=process.argv.slice(2), world=join(root,'public','world');
+assert.ok(!mode||mode==='--include-nominations');
 const rel=p=>import(pathToFileURL(join(root,'src',p)).href);
 const [{SITES},{spawn,step,neutral,FIXED_STEP},{Terrain},{Cover},geo]=await Promise.all([
  rel('sim/places.ts'),rel('sim/flight.ts'),rel('sim/terrain.ts'),rel('sim/cover.ts'),rel('sim/geo.ts')]);
@@ -72,7 +73,8 @@ for(const name of routeIds){
  }
  candidates.sort((a,b)=>Math.min(...b.estimatedScreenStages.map(p=>p.approxRoofPixelArea))-Math.min(...a.estimatedScreenStages.map(p=>p.approxRoofPixelArea)));
  routes.push({route:name,county:site.region,verifiedLeafReads:readTiles.length,screenedRows:readTiles.reduce((a,b)=>a+b.features.length,0),
-  nominationCount:candidates.length,firstEight:candidates.slice(0,8)});
+  nominationCount:candidates.length,firstEight:candidates.slice(0,8),
+  ...(mode==='--include-nominations'?{nominations:candidates}:{})});
 }
 write(out,JSON.stringify({meaning:'Inland clear candidate AEB profiles using fixed-step simulator positions. No proof stock meshes are flat, roofs are survey-qualifiable, or anything is visible (no native camera, occlusion or lighting). Verify exact roof and official licence/source/held samples before implementation.',
  atlasSHA:build.sha256,shapeIndexSHA:h(manifest),terrainSHA:terrainSpec.sha256,coverSHA:h(cz),routes},null,2)+'\n');
