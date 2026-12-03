@@ -1,0 +1,33 @@
+{
+  "baseline": "3d732f9f03bd6f3ec2a25c6324221a891ea697f8",
+  "viewport": [
+    1200,
+    760,
+    1
+  ],
+  "dispatchScope": {
+    "cases": 32256,
+    "unchangedDispatchCases": 4608,
+    "otherModesWithBothSnapshotsSkipped": 27648,
+    "ordinaryReadinessDecisionsIdentical": true
+  },
+  "scopeCheckSha256": "2de1ea2b089921bd76ddc9dd231e16ef05ca01d970aa550943793ec9de5bf948",
+  "ordinaryFlight": {
+    "requests": 112,
+    "receiptSha256": "954dcb5a47aaeca556f04cb91bfd46bea879d6c795a1d68b4ca43d175e88c1a8",
+    "samePhysicalProgramAndAttributeBanksAsPublishedW8": true,
+    "baselineReceiptSha256": "089bc4b32d0680a4d678dc95628bc68b51a2d368815938a0b0c0216e9f5d7cc5",
+    "nativeElementCounts": [
+      31977,
+      31977
+    ]
+  },
+  "earlyDeparture": {
+    "requests": 109,
+    "receiptSha256": "d8854a503e64d075052d9c0220abccc2a9f766372f54d6e84756ff3c391fd8ce",
+    "nativeElementCounts": [
+      31113,
+      31113
+    ]
+  }
+}

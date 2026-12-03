@@ -2627,15 +2627,19 @@ async function run(){
 
  let envelopeInputNeutral=true;
  const makeEnvelopeStudy=(seat:NonNullable<typeof enabledModules>[1],housing=false)=>ordinaryViewport?seat.makeOrdinaryEnvelopeCandidate(renderer,scene,camera,ordinaryViewport,()=>buildings?.qaOrdinaryOwner(),()=>{
-  const site=SITES[activeSite],start=projectSite(site.lon,site.lat), bd=buildings?.diagnostics(),wd=world.detailState();
+  const site=SITES[activeSite],start=projectSite(site.lon,site.lat),mode=ui.mode;
+  // Global streaming readiness is only consumed by Dispatch admission.
+  // Ordinary flight still checks the actual local owners and native raster.
+  const inDispatch=mode==='dispatch';
+  const bd=inDispatch?buildings?.diagnostics():undefined,wd=inDispatch?world.detailState():undefined;
   const peers=buildings?.stDavidsActive===true&&buildings.georgetownSchoolWallsActive===true&&
    buildings.georgetownSchoolWallStage==='linked'&&!!mainland&&!world.buildingShadows&&terrainSha===CANOPY_FENCE.pins.terrain&&
    cover.sourceSha===CANOPY_FENCE.pins.cover&&cover.sourceDecodedSha===CANOPY_FENCE.pins.coverDecoded&&
    roads?.sourceGeometrySha256===CANOPY_FENCE.pins.road&&buildings.sourceAtlasSha256===CANOPY_FENCE.pins.buildings;
-  return {site:site.id,mode:ui.mode,view,neutral:envelopeInputNeutral,time:f.time,travel:Math.hypot(f.x-start.x,f.z-start.z),
+  return {site:site.id,mode,view,neutral:envelopeInputNeutral,time:f.time,travel:Math.hypot(f.x-start.x,f.z-start.z),
    agl:f.y-world.groundHeight(f.x,f.z),x:f.x,y:f.y,z:f.z,heading:f.heading,pitch:f.pitch,bank:f.bank,sim:f.status,
    dispatchBound:ui.selected===activeSite&&!!bd,
-   dispatchSettle:ui.selected===activeSite&&!!bd&&bd.ready>0&&bd.loading===0&&bd.pending===0&&bd.failed===0&&wd.ready>0&&wd.loading===0,
+   dispatchSettle:ui.selected===activeSite&&!!bd&&!!wd&&bd.ready>0&&bd.loading===0&&bd.pending===0&&bd.failed===0&&wd.ready>0&&wd.loading===0,
    peers};
   },housing&&ordinaryViewport.width===1200&&ordinaryViewport.height===760&&ordinaryViewport.dpr===1&&
     location.search==='?departure=georgetown-low'&&!location.hash?()=>location.search==='?departure=georgetown-low'&&
