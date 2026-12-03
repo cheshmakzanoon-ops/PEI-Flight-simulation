@@ -50,21 +50,32 @@ test('all known scenery predicates see exact stock options with editor key, veto
 });
 test('the actual frame submits once, restoring Cape and Wood options with all ordinary terrain leases',()=>{
  const main=R(new URL('../src/main.ts',import.meta.url),'utf8');
- const capePaint='const paintCapeWorld=';
- const capeBoundary='const clearCapeLightDispatch=';
- const dispatch='const submitWorld=';
- const frame='const rE=new THREE.Euler';
+ // Keep the real submit chain, not the unrelated route/bootstrap statements
+ // interleaved between its declarations in run().
+ const painterNames=[
+  'paintCapeWorld','paintMapleLane','paintEastWearingCourse','e1Route','paintE1','paintWithSide4','submitWorld',
+  'retainedOlearyPair','ordinaryOlearyPaint','ordinaryStandardBody','standardBody','standardWorld',
+  'drawWorldBeforeOlDry','originalOlearyDrawWorld','originalDrawWorld','stockAndSourisWorld','otherWorld',
+  'originalSpinnakersAndQueensWorld','originalQueensWaterfrontWorld','withQueensWall','drawWorld',
+ ];
+ const source=ts.createSourceFile('main.ts',main,ts.ScriptTarget.Latest,true);
+ const run=source.statements.find(node=>ts.isFunctionDeclaration(node)&&node.name?.text==='run');
+ assert.ok(run?.body,'main run body');
+ const declarations=new Map();
+ for(const statement of run.body.statements){
+  if(!ts.isVariableStatement(statement))continue;
+  const [first,...rest]=statement.declarationList.declarations;
+  if(!first||!ts.isIdentifier(first.name)||!painterNames.includes(first.name.text))continue;
+  const name=first.name.text;
+  assert.ok(!rest.length&&first.initializer&&ts.isArrowFunction(first.initializer)&&!declarations.has(name),name);
+  declarations.set(name,statement.getText(source));
+ }
+ for(const name of painterNames)assert.ok(declarations.has(name),name);
  const start='const endRidge=world.beginKingsRidgeDraw(camera);';
  const boundary="if(world.tryonRockState==='pending'";
- assert.equal(main.split(capePaint).length,2);
- assert.equal(main.split(capeBoundary).length,2);
- assert.equal(main.split(dispatch).length,2);
- assert.equal(main.split(frame).length,2);
  assert.equal(main.split(start).length,2);
  assert.equal(main.split(boundary).length,2);
- const body=main.slice(main.indexOf(capePaint),main.indexOf(capeBoundary))+
-  main.slice(main.indexOf(dispatch),main.indexOf(frame))+
-  '\nbeforeWoodPaint=fixtureWoodPrepaint;\n'+main.slice(main.indexOf(start),main.indexOf(boundary));
+ const body=[...declarations.values()].join('\n')+'\n'+main.slice(main.indexOf(start),main.indexOf(boundary));
  assert(body.length>0);
  const script=new Script(ts.transpile('(()=>{'+body+'})()', {target:ts.ScriptTarget.ES2022}));
  const woodRoute='wood-islands-harbour';
@@ -78,6 +89,22 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
    princeLowFieldSeat:undefined,KINGS_DUNES_MAPPED_PASS:{id:'kings-sand-dunes'},
    f:{status:'flying'},playing:true,dalvayDefaultFlight:()=>true,lakeFrame:()=>true,cavendishFrame:()=>true,
    QUAY_ROUTE:'harbour-low',quayCandidate:undefined,quaySeat:undefined,quayAdmitted:!!quay};
+  // None of these flight fixtures opts into the foreign departure painters.
+  // Their cold gates/owners are supplied instead of running page bootstrap.
+  const search='?departure='+route, off=()=>false, idle=()=>{};
+  const retiredSeat={retire:idle};
+  Object.assign(scope,{
+   location:{search},standardEnvelopeURL:search,envelopeStudy:undefined,standardEnvelopeStudy:undefined,
+   quietQueensRoad:undefined,queensApron:undefined,queensWaterfrontWalls:undefined,summerApron31:undefined,
+   spinnakersStreet:undefined,ctownCap:undefined,sourisJoin:undefined,sourisHarbour:undefined,
+   junctionPave:undefined,contactGround:undefined,olearyGround:undefined,olearyExterior:undefined,
+   olDrySeat:undefined,olService:undefined,northStreetSeat:undefined,
+   beforeShoulderPaint:undefined,courtElected:false,harbourview:undefined,side4:undefined,westRoad:undefined,
+   victorianOnly:false,retireE1:idle,mapleSeat:{state:()=> 'cold'},eastCourseRoute:off,
+   eastWalkSeat:retiredSeat,eastCourseSeat:retiredSeat,eastLightSeat:retiredSeat,
+   eastBuildingSeat:retiredSeat,eastDistrictSeat:retiredSeat,eastWalkGround:undefined,eastWalkRoad:undefined,
+   eastWalkDrew:false,eastDistrictBase:undefined,civicFrontPreview:undefined,capeLightReadyDisplayed:false,
+  });
   // The extracted frame has no query bootstrap. Bind its optional diagnostic
   // exactly as a plain page, or as a ready lighthouse page for the opt-in case.
   // This frame fixture has no explicit Hangar 9 Dispatch selection.
@@ -102,7 +129,7 @@ test('the actual frame submits once, restoring Cape and Wood options with all or
   // ready, and rejected output of the checked pre-paint custody decision.
   scope.woodDryOption={allowed:false};
   const dryChecked=cape==='wood-dry-ready'||cape==='wood-dry-refused';
-  scope.fixtureWoodPrepaint=dryChecked?()=>{
+  scope.beforeWoodPaint=dryChecked?()=>{
    calls.push('check wood dry');return cape==='wood-dry-ready';
   }:undefined;
   scope.woodDry=dryChecked?{
