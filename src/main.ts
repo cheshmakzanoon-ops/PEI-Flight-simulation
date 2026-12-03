@@ -852,6 +852,12 @@ async function run(){
   supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
  const knightDispatch=()=>ui.mode==='dispatch'&&ui.selected===activeSite&&SITES[activeSite].id===KNIGHT_STANDARD_ROUTE;
  let knightCleared=false;
+ const courtRoute=()=>SITES[activeSite]?.id===KNIGHT_STANDARD_ROUTE;
+ const courtOrdinary=new URLSearchParams(standardSearch).toString()==='departure=souris-waterfront-pass'&&
+   supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
+ const courtSeat=courtOrdinary?
+  new OpticalDeparture<typeof f,NonNullable<Awaited<ReturnType<typeof import('./render/st-marys-hardstand/local-hardstand.ts')['prepareStMarysHardstand']>>>>(knightDispatch):undefined;
+ let courtElected=false;
  const rusticoNeighbourStandard=standardRusticoNeighbourRequested(new URLSearchParams(standardSearch))&&
   standardLandAtlasMatches(terrain,terrainSha,cover)&&supportsOpaqueCoverage(gl)&&gl.getParameter(gl.SAMPLES)===4;
  let rusticoNeighbourCover:'cold'|'checking'|'ready'|'held'=!rusticoNeighbourStandard?'held':
@@ -1381,6 +1387,7 @@ async function run(){
   dispatchStand?.begin(i,standFromDispatch,(p,plan)=>dispatchForestRaster()&&plan===standRoute(i)&&vegetation.takeDispatchStand(p,f.x,f.z,plan));
   standardRiverSeat?.begin(f,riverFromDispatch);
   quayAdmitted=quaySeat?.beginFlight(f,quayFromDispatch)===true;
+  courtElected=courtSeat?.beginFlight(f,i===activeSite&&trustedBegin&&knightDispatch())===true;
   standardLakeSeat?.beginFlight(f,lakeFromDispatch);cavendishSeat?.begin(f,cavendishFromDispatch);
   princeLowFieldSeat?.beginFlight(f,princeLowFieldFromDispatch);ui.departure(i);
   exteriorAtBegin?.(f); // Original road is active and the real UI is now in Flight.
@@ -1613,7 +1620,7 @@ async function run(){
   window.addEventListener('popstate',retireSide4);
   renderer.domElement.addEventListener('webglcontextlost',retireSide4,{once:true});
  }
- renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();stopHarbourview();junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
+ renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();stopHarbourview();junctionPave?.reset(true);contactGround?.reset(true);ctownCap?.reset(true);sourisHarbour?.reset(true);stopCapeLight();kingsShoulder?.reset();woodDry?.dispose();seawardRoof?.dispose();basinFinish?.dispose();eastRim?.dispose();railShingle?.dispose();princeLowFieldSeat?.reset();quaySeat?.reset();courtSeat?.reset();buildings?.syncStandardRusticoNeighbour(false);renderer.setAnimationLoop(null);failUI('Your browser lost the graphics context. Reload to restart the atlas; other GPU-heavy tabs can use the same memory.');});
  if(daltonSite){
   const retireDalton=()=>{daltonReadyPainted=false;daltonRetired=true;buildings?.releaseDaltonCampusRoof();};
   window.addEventListener('popstate',retireDalton,{once:true});
@@ -2585,6 +2592,9 @@ async function run(){
   paint();
  };
  const submitWorld=()=>{
+  const endCourt=courtElected&&courtRoute()&&view===0&&f.status==='flying'&&ui.mode==='flight'?
+   courtSeat?.beginDraw(f,true):undefined;
+  try{
   const stopWest2=world.beginWest2RimDraw(camera);
   try{
    const stopSouth21=world.beginSouth21RimDraw(camera);
@@ -2598,6 +2608,7 @@ async function run(){
     else paintWithSide4();
    }finally{stopSouth21?.();}
   }finally{stopWest2?.();}
+  }finally{endCourt?.();}
  };
  const retainedOlearyPair=()=>buildings?.standardIndustrialDrawn===true&&buildings?.standardOlearyStationDrawn===true;
  const ordinaryOlearyPaint=()=>olearyExterior?
@@ -3162,7 +3173,7 @@ async function run(){
   if(ui.mode==='dispatch'&&(ui.selected!==activeSite||oldMode!=='dispatch')){
    eastWallPreview?.freshDispatch();
    standardRiverSeat?.resetDispatch();standardLakeSeat?.reset();cavendishSeat?.resetDispatch();princeLowFieldSeat?.reset();
-   quaySeat?.reset();quayAdmitted=false;quayCandidate=undefined;
+   quaySeat?.reset();quayAdmitted=false;quayCandidate=undefined;courtSeat?.reset();courtElected=false;
   }
   if(ui.mode==='dispatch'&&ui.selected!==activeSite)reposition(ui.selected);
   if(standardEnvelopeStudy){
@@ -3275,6 +3286,15 @@ async function run(){
     });
    }
    ui.setIndianRiverStandard(standardRiverSeat.ready?'ready':standardRiverSeat.unavailable?'stock':'waiting');
+  }
+  if(courtSeat&&knightDispatch()&&buildings?.knightExteriorReady&&
+     roads?.sourceGeometrySha256===MAPPED_PARKING.pinRoadGeometrySha256&&
+     buildings.sourceAtlasSha256===MAPPED_PARKING.pinBuildingAtlasSha256&&cover.sourceSha===MAPPED_PARKING.pinCoverSha256){
+   const r0=world.rollingCanopyOwner([72650.78,15616.325,72720.976,15699.709]);
+   if(r0?.key==='27-14')courtSeat.prepare(async signal=>{
+    const {prepareStMarysHardstand}=await import('./render/st-marys-hardstand/local-hardstand.ts');
+    return prepareStMarysHardstand(world,scene,renderer,camera,signal,knightDispatch);
+   });
   }
   if(knightStandard)ui.setKnightExterior(knightDispatch()?
    (buildings?.knightExteriorReady?'ready':buildings?.knightExteriorUnavailable?'stock':'waiting'):'other');
